@@ -1,0 +1,574 @@
+{
+  "id": "c2-07",
+  "can": [
+    [
+      "break bad news gently and clearly",
+      "dar uma má notícia com cuidado e clareza"
+    ],
+    [
+      "offer comfort without empty phrases",
+      "consolar sem frases vazias"
+    ],
+    [
+      "slow and soften your voice when it matters",
+      "desacelerar e suavizar a voz quando importa"
+    ]
+  ],
+  "words": [
+    [
+      "pass away",
+      "falecer",
+      "Her grandfather passed away peacefully in his sleep.",
+      "die (a gentle way to say it)"
+    ],
+    [
+      "in poor health",
+      "com a saúde frágil, debilitado",
+      "He's been in poor health since the winter.",
+      "often sick or weak"
+    ],
+    [
+      "take a turn for the worse",
+      "piorar de repente",
+      "Her mother took a turn for the worse on Sunday.",
+      "suddenly become more ill"
+    ],
+    [
+      "frail",
+      "frágil, debilitado",
+      "My aunt is ninety and too frail to climb stairs.",
+      "weak and easily hurt"
+    ],
+    [
+      "pull through",
+      "escapar, se recuperar",
+      "She's tough. I'm sure she'll pull through.",
+      "survive a serious illness"
+    ],
+    [
+      "on the mend",
+      "melhorando",
+      "The fever's gone and she's on the mend.",
+      "getting better"
+    ],
+    [
+      "condolences",
+      "pêsames",
+      "We sent a card with our condolences to the whole family.",
+      "words of sympathy after a death"
+    ],
+    [
+      "candid",
+      "franco, sincero",
+      "The nurse was candid: the next two days mattered.",
+      "honest and direct"
+    ],
+    [
+      "composure",
+      "compostura, calma",
+      "She kept her composure until she reached the car.",
+      "calm control of your feelings"
+    ],
+    [
+      "solace",
+      "consolo",
+      "He found solace in his garden after the loss.",
+      "comfort in a sad time"
+    ],
+    [
+      "at a loss for words",
+      "sem palavras, sem saber o que dizer",
+      "When he told me, I was at a loss for words.",
+      "unable to think what to say"
+    ],
+    [
+      "words fail me",
+      "me faltam palavras, (estou) sem palavras",
+      "You did all this for us? Words fail me.",
+      "I can't express what I feel"
+    ],
+    [
+      "gut-wrenching",
+      "de partir o coração",
+      "It was gut-wrenching to say goodbye at the gate.",
+      "causing very strong pain or sadness"
+    ],
+    [
+      "resilient",
+      "resiliente, forte",
+      "Children are often more resilient than we think.",
+      "able to recover after hard times"
+    ],
+    [
+      "stoic",
+      "estoico, que aguenta calado",
+      "My father stayed stoic and never complained.",
+      "showing no complaint or emotion"
+    ],
+    [
+      "put on a brave face",
+      "se fazer de forte",
+      "He put on a brave face for the children.",
+      "act calm while feeling bad"
+    ],
+    [
+      "under the weather",
+      "meio adoentado",
+      "I'm a bit under the weather, so I'll stay home.",
+      "slightly ill"
+    ],
+    [
+      "ease someone's mind",
+      "tranquilizar alguém",
+      "A quick message would ease your mother's mind.",
+      "make someone worry less"
+    ],
+    [
+      "brace yourself",
+      "se preparar (para o pior)",
+      "Brace yourself. The bill has arrived.",
+      "get ready for something unpleasant"
+    ],
+    [
+      "recover",
+      "se recuperar",
+      "It took him a month to recover from the operation.",
+      "get well again"
+    ]
+  ],
+  "chunks": [
+    [
+      "I'm afraid there's been some news.",
+      "Infelizmente, tenho uma notícia."
+    ],
+    [
+      "Are you somewhere you can sit?",
+      "Você está num lugar onde possa sentar?"
+    ],
+    [
+      "It doesn't look good, I'm afraid.",
+      "Infelizmente, o quadro não é bom."
+    ],
+    [
+      "I'm so sorry to tell you this.",
+      "Sinto muito ter que te contar isso."
+    ],
+    [
+      "He's in good hands.",
+      "Ele está em boas mãos."
+    ],
+    [
+      "Is there anything you'd like to know?",
+      "Tem alguma coisa que você queira saber?"
+    ],
+    [
+      "I'm here. Take all the time you need.",
+      "Estou aqui. Leve o tempo que precisar."
+    ],
+    [
+      "I'll let you know the moment I hear.",
+      "Te aviso assim que eu souber."
+    ]
+  ],
+  "scene": {
+    "place": "The café, early evening. Arthur has been in the hospital since noon. Nina has Clara's number on the screen and hasn't pressed it.",
+    "placePt": "O café, no começo da noite. O Arthur está no hospital desde o meio-dia. A Nina está com o número da Clara na tela e ainda não apertou.",
+    "lines": [
+      [
+        "Nina",
+        "I can't start with \"hospital.\" She'll hear that word and nothing else.",
+        ""
+      ],
+      [
+        "Grace",
+        "Brace yourself for tears, hers and yours. Start with where she is, then a small warning, then the fact.",
+        ""
+      ],
+      [
+        "Nina",
+        "\"I'm afraid Arthur's taken a turn for the worse.\"",
+        ""
+      ],
+      [
+        "Grace",
+        "Has he? The nurse was candid. Pneumonia, comfortable, and complaining. That's no turn for the worse.",
+        ""
+      ],
+      [
+        "Nina",
+        "\"He's in a bit of a situation.\"",
+        ""
+      ],
+      [
+        "Grace",
+        "She'll think he's been arrested. You're meant to ease her mind, not invent crimes.",
+        ""
+      ],
+      [
+        "Nina",
+        "\"I'm afraid there's been some news. Arthur's a bit under the weather.\"",
+        ""
+      ],
+      [
+        "Grace",
+        "Under the weather is a cold, love. Say he isn't well, and press the button.",
+        ""
+      ],
+      [
+        "Clara",
+        "Nina? Why are you speaking so slowly?",
+        ""
+      ],
+      [
+        "Nina",
+        "Clara, are you somewhere you can sit down? I'm afraid there's been some news.",
+        ""
+      ],
+      [
+        "Clara",
+        "Is he dead?",
+        ""
+      ],
+      [
+        "Nina",
+        "No! No. He's in the hospital with pneumonia. He isn't doing as well as we'd hoped.",
+        ""
+      ],
+      [
+        "Clara",
+        "Then say that, querida. At my age a slow voice means a funeral.",
+        ""
+      ],
+      [
+        "Nina",
+        "Sorry. He's frail, but the doctors think he'll pull through and recover.",
+        ""
+      ],
+      [
+        "Clara",
+        "Is he complaining?",
+        ""
+      ],
+      [
+        "Nina",
+        "About the soup, the pillow and a nurse named Kevin.",
+        ""
+      ],
+      [
+        "Clara",
+        "Good. A man who complains is staying. If he goes quiet, call me at any hour.",
+        ""
+      ],
+      [
+        "Nina",
+        "Clara, are you putting on a brave face?",
+        ""
+      ],
+      [
+        "Clara",
+        "Of course I am. I'm also changing my flight. Don't tell him. If I'm early, he gets no time to shave.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "What is Grace's advice for the call?",
+        [
+          "Check where she is, warn her, then give the fact",
+          "Begin with the word hospital",
+          "Wait until tomorrow"
+        ],
+        ""
+      ],
+      [
+        "Why is Clara relieved that Arthur is complaining?",
+        [
+          "To her it shows he still has strength.",
+          "She dislikes the nurse too.",
+          "It means he has gone home."
+        ],
+        ""
+      ],
+      [
+        "What does Clara decide to do?",
+        [
+          "Come earlier without telling him",
+          "Wait until he recovers",
+          "Phone Arthur at the hospital"
+        ],
+        ""
+      ]
+    ]
+  },
+  "pattern": {
+    "name": "Softening bad news",
+    "en": "Give a small warning first: I'm afraid there's been an accident. Then tell the fact clearly. Softer forms help: He isn't doing as well as we'd hoped really means things aren't good. Never be so soft that the listener doesn't understand.",
+    "pt": "Para dar uma má notícia, avise antes e depois diga o fato com clareza. I'm afraid aqui não é \"tenho medo\", é \"infelizmente\". As we'd hoped (we had hoped) compara com a esperança e amacia o golpe. There's been já prepara o ouvido. Mas não enrole tanto a ponto de a pessoa não entender o que aconteceu.",
+    "table": [
+      [
+        "I'm afraid there's been an accident.",
+        "Infelizmente houve um acidente."
+      ],
+      [
+        "He isn't doing as well as we'd hoped.",
+        "Ele não está tão bem quanto esperávamos."
+      ],
+      [
+        "It's not the news we were hoping for.",
+        "Não é a notícia que a gente queria."
+      ],
+      [
+        "I'm afraid it didn't go as planned.",
+        "Infelizmente não saiu como planejado."
+      ],
+      [
+        "There's something I need to tell you.",
+        "Preciso te contar uma coisa."
+      ],
+      [
+        "This may be hard to hear.",
+        "Talvez isto seja difícil de ouvir."
+      ]
+    ],
+    "traps": [
+      [
+        "I'm with afraid there was a problem.",
+        "I'm afraid there's been a problem.",
+        "Afraid é adjetivo, vem direto depois do be. E, para uma notícia que acabou de chegar, there's been é o mais natural."
+      ],
+      [
+        "My feelings for your loss.",
+        "I'm so sorry for your loss.",
+        "\"Meus sentimentos\" não se traduz ao pé da letra. O normal é I'm so sorry for your loss, ou my condolences."
+      ],
+      [
+        "My uncle is in a bad health.",
+        "My uncle is in poor health.",
+        "Health é incontável e não leva a. A combinação natural é in poor health."
+      ]
+    ],
+    "drills": [
+      [
+        "I'm ___ there's been a mistake with your booking.",
+        [
+          "afraid",
+          "fear",
+          "scared of"
+        ]
+      ],
+      [
+        "I'm afraid there ___ been a fire at the school.",
+        [
+          "has",
+          "have",
+          "is"
+        ]
+      ],
+      [
+        "The old dog isn't eating as well as we had ___.",
+        [
+          "hoped",
+          "hope",
+          "hoping"
+        ]
+      ],
+      [
+        "The insurance company's answer wasn't the one we'd hoped ___.",
+        [
+          "for",
+          "of",
+          "to"
+        ]
+      ],
+      [
+        "Thank you ___ calling. I know it wasn't an easy thing to do.",
+        [
+          "for",
+          "with",
+          "to"
+        ]
+      ],
+      [
+        "Before you go in, I need ___ you something.",
+        [
+          "to tell",
+          "telling",
+          "told"
+        ]
+      ],
+      [
+        "It's never easy ___ someone news like this.",
+        [
+          "to tell",
+          "tells",
+          "told"
+        ]
+      ],
+      [
+        "A: How's your dad? B: He's ___ the mend, thanks.",
+        [
+          "on",
+          "in",
+          "at"
+        ]
+      ],
+      [
+        "The treatment hasn't worked as ___ as we'd wished.",
+        [
+          "well",
+          "good",
+          "better"
+        ]
+      ],
+      [
+        "The patient in room six has ___ a turn for the worse overnight.",
+        [
+          "taken",
+          "took",
+          "take"
+        ]
+      ]
+    ]
+  },
+  "sound": {
+    "name": "A soft voice",
+    "en": "For serious news, speak slower and lower, in short groups. Leave a small space before the hardest words. Let your voice fall at the end of each group. Keep it clear: soft is not the same as mumbled.",
+    "pt": "Numa notícia difícil, baixe um pouco o tom, fale mais devagar e quebre a frase em pedaços curtos. Faça uma pausa pequena antes da parte pesada. Deixe a voz cair no fim, porque terminar subindo soa como dúvida ou pressa. Não sussurre: a pessoa precisa entender de primeira, ainda mais pelo telefone.",
+    "pairs": [
+      [
+        "I'm so sorry.",
+        "I'm so sorry."
+      ],
+      [
+        "I have some bad news.",
+        "I have some bad news."
+      ],
+      [
+        "He's very ill.",
+        "He's very ill."
+      ],
+      [
+        "She's in the hospital.",
+        "She's in the hospital."
+      ],
+      [
+        "Are you sitting down?",
+        "Are you sitting down?"
+      ],
+      [
+        "It happened last night.",
+        "It happened last night."
+      ]
+    ],
+    "say": [
+      "I'm so sorry.",
+      "I'm here. Take your time.",
+      "I wish I had better news for you.",
+      "She's very weak tonight, but she's in good hands.",
+      "Are you somewhere you can sit down? Something's happened, and I'll stay on the line as long as you need me."
+    ],
+    "styles": [
+      "soft",
+      "rushed"
+    ],
+    "labels": [
+      "Gentle",
+      "Rushed"
+    ]
+  },
+  "story": {
+    "title": "Bruno and the winter",
+    "text": [
+      [
+        "This week's story comes from Elif, a vet in Izmir, in Turkey. She has given bad news to owners of dogs, cats, two goats and a very old parrot. She says there's no good way, only clear ones. Sit down. Warn them. Say the word. Then stop talking.",
+        ""
+      ],
+      [
+        "One morning in November, when half the city was under the weather and the waiting room smelled of wet dog, a boy of nine came in with his father, carrying a shoebox. In it was Bruno, a tortoise, who hadn't moved or eaten for six days. The boy had put on a brave face for the bus ride. His father whispered that they'd already had the talk about heaven, just in case.",
+        ""
+      ],
+      [
+        "Elif took the box. Bruno was cold and his eyes were shut. She'd started to choose her words, \"I'm afraid,\" \"he was very old,\" when she thought she saw one back foot twitch. She put him under a lamp and asked everyone to wait. She says it was the longest quarter of an hour of her week.",
+        ""
+      ],
+      [
+        "At last Bruno opened one eye, looked at the father, and shut it again with obvious disgust. He wasn't in poor health at all. He was trying to hibernate, and people kept picking him up. All he needed was a cool, quiet box, a little straw and a family that could leave him alone until spring.",
+        ""
+      ],
+      [
+        "The boy didn't cheer. He was quiet for a while, and then he asked whether they should tell Bruno that he'd had a funeral planned. Elif advised against it. She said he'd had enough news for one winter. In March the father sent her a photo of Bruno eating a strawberry, looking as though nothing had ever happened.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "What is Elif's method for bad news?",
+        [
+          "Warn, say it clearly, then stop",
+          "Avoid the difficult word",
+          "Tell the children first"
+        ],
+        ""
+      ],
+      [
+        "What did the family fear?",
+        [
+          "That the tortoise had died or was dying",
+          "That the tortoise had bitten the boy",
+          "That the tortoise was lost"
+        ],
+        ""
+      ],
+      [
+        "What was really happening?",
+        [
+          "Bruno was trying to hibernate.",
+          "Bruno had a serious infection.",
+          "Bruno was too old to eat."
+        ],
+        ""
+      ],
+      [
+        "Why does Elif advise against telling Bruno?",
+        [
+          "It's a joke: he's had enough disturbance.",
+          "Tortoises get ill when they're sad.",
+          "The father asked her to keep it secret."
+        ],
+        ""
+      ]
+    ]
+  },
+  "speak": {
+    "teen": {
+      "task": "Your friend is away, and their pet has had an accident. You have to phone and tell them gently.",
+      "pt": "Seu amigo está viajando e o bichinho dele sofreu um acidente. Você precisa ligar e contar com cuidado.",
+      "ask": [
+        "Hey! Why are you calling? Is something wrong?",
+        "Is Biscuit going to be okay?",
+        "Was it my fault for leaving?"
+      ],
+      "model": "Hi, are you somewhere you can sit for a minute? I'm afraid there's been an accident with Biscuit. He's alive. He fell from the balcony wall, and my mom took him straight to the vet. I'll be candid: his back leg is broken and he isn't doing as well as we'd hoped this morning. The vet thinks he'll pull through, though. He's young and pretty resilient. No, it wasn't your fault. You left him with food, water and three of us. I know it's gut-wrenching to be far away. I'll send you a photo tonight to ease your mind, and I'll call the moment I hear anything. Do you want to tell your parents, or should I?"
+    },
+    "adult": {
+      "task": "You have to tell a coworker who is traveling that a colleague they're close to is in the hospital.",
+      "pt": "Você precisa contar a um colega que está viajando que um amigo do trabalho está internado.",
+      "ask": [
+        "Hi! You sound serious. What's happened?",
+        "How bad is it? Be honest with me.",
+        "Should I fly back tonight?"
+      ],
+      "model": "Are you free to talk for a few minutes? I'm afraid there's been some news about Paulo. He was taken to the hospital this morning with chest pain. He's awake, and he's in good hands. I'll be candid, because you'd want me to: it was his heart, and the doctors say the next two days matter. He isn't out of danger, but they expect him to recover. His wife is with him. As for flying back, I wouldn't decide tonight. He's frail and they're only letting family in. I know you're putting on a brave face. I'm a bit at a loss for words myself. Let me call you at eight with whatever she tells me."
+    },
+    "role": [
+      "someone with difficult news",
+      "a friend who is far away",
+      "tell the news clearly and kindly, then offer help"
+    ]
+  },
+  "write": [
+    "Write a short message to a friend whose grandmother has passed away.",
+    "Escreva uma mensagem curta para um amigo cuja avó faleceu.",
+    "Dear Sam, I heard this morning that your grandmother has passed away, and I'm so sorry. Words fail me a little, so I'll tell you what I remember. She gave me soup when I was under the weather and then told me my haircut was a mistake. She was right about both. I know you've been holding it all together for your mother. You don't need to do that with me. I won't ask how you are every five minutes. I'll come by on Thursday with food in a dish I don't need back, and I can walk the dog, sit quietly or talk about nothing. Please give your family my condolences. With love, Ana."
+  ]
+}

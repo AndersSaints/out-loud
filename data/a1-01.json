@@ -1,0 +1,119 @@
+{
+"id":"a1-01",
+"can":[["say hello and goodbye","dizer oi e tchau"],["say your name and where you are from","dizer seu nome e de onde você é"],["say please, thanks and sorry","dizer por favor, obrigado e desculpa"]],
+"words":[
+["hi","oi","Hi! I'm Leo.","Oi! Eu sou o Leo."],
+["hello","olá, oi","Hello, Nina. Good morning!","Olá, Nina. Bom dia!"],
+["I","eu","I am from Recife.","Eu sou de Recife."],
+["you","você, vocês","Hi, Leo! Are you okay?","Oi, Leo! Você está bem?"],
+["am / is / are","sou, é, são; estou, está, estão","I am Nina and you are Leo.","Eu sou a Nina e você é o Leo."],
+["my","meu, minha","Oh, no! My coffee!","Ah, não! Meu café!"],
+["your","seu, sua","Sorry, what is your name?","Desculpa, qual é o seu nome?"],
+["name","nome","Nina is a nice name.","Nina é um nome bonito."],
+["it","ele, ela (para coisas)","Is it good? Oh, yes!","Está bom? Ah, sim!"],
+["this","este, esta, isto","Hi, Leo. This is my mom.","Oi, Leo. Esta é a minha mãe."],
+["yes","sim","Yes, please! Thank you.","Sim, por favor! Obrigado."],
+["no","não","No, thank you. I'm fine.","Não, obrigado. Estou bem."],
+["not","não (dentro da frase)","This is not my door, Leo.","Esta não é a minha porta, Leo."],
+["and","e","Nina and Leo are friends.","A Nina e o Leo são amigos."],
+["from","de (origem)","Hello from London, Nina!","Oi de Londres, Nina!"],
+["here","aqui","Leo? Are you here?","Leo? Você está aqui?"],
+["nice","legal, simpático","Leo is very nice.","O Leo é muito simpático."],
+["meet","conhecer, encontrar","Hey, Mom! Meet Nina.","Ei, mãe! Esta é a Nina."],
+["good","bom, boa","This pizza is good!","Esta pizza é boa!"],
+["morning","manhã","Good morning! Coffee?","Bom dia! Café?"],
+["please","por favor","Your name, please.","Seu nome, por favor."],
+["sorry","desculpa","Sorry, Mom! I'm okay.","Desculpa, mãe! Estou bem."],
+["okay","tudo bem","No pizza? Okay. Bye!","Não tem pizza? Tá bom. Tchau!"],
+["bye","tchau","Bye, Leo! Good night!","Tchau, Leo! Boa noite!"],
+["thanks / thank you","obrigado, obrigada","Nice! Thanks, neighbor!","Legal! Obrigada, vizinho!"],
+["hey","ei, oi","Hey, Nina! I'm here!","Ei, Nina! Estou aqui!"],
+["yeah","é, sim (informal)","Yeah, it's okay.","É, tudo bem."],
+["oh","ah, nossa","Oh! It's you!","Nossa! É você!"],
+["fine","bem, tudo bem","My mom is fine, thanks.","A minha mãe está bem, obrigada."]
+],
+"chunks":[
+["Good morning!","Bom dia!"],
+["What's your name?","Qual é o seu nome?"],
+["Nice to meet you.","Prazer em conhecer você."],
+["Nice to meet you too.","O prazer é meu."],
+["How are you?","Como você está?"],
+["I'm good, thanks. And you?","Estou bem, obrigado. E você?"],
+["It's okay. No problem.","Tudo bem. Sem problema."],
+["See you!","Até mais!"]
+],
+"scene":{
+"place":"The front door of a building on Harbor Street. It is morning. Nina has a very big suitcase.",
+"placePt":"A porta de entrada de um prédio na Harbor Street. É de manhã. A Nina está com uma mala enorme.",
+"lines":[
+["Leo","Hey! Good morning!","Ei! Bom dia!"],
+["Nina","Oh! Hi! Good morning!","Ah! Oi! Bom dia!"],
+["Leo","Are you okay?","Você está bem?"],
+["Nina","Yeah, I'm fine. Sorry!","Sim, estou bem. Desculpa!"],
+["Leo","No problem. I'm Leo.","Sem problema. Eu sou o Leo."],
+["Nina","Hi, Leo. My name is Nina.","Oi, Leo. Meu nome é Nina."],
+["Leo","Nice to meet you, Lina.","Prazer em conhecer você, Lina."],
+["Nina","No, it's not Lina. It's Nina.","Não, não é Lina. É Nina."],
+["Leo","Oh, sorry! Nina. Are you from here?","Ah, desculpa! Nina. Você é daqui?"],
+["Nina","No, I'm from Brazil. I'm from Recife.","Não, eu sou do Brasil. Sou de Recife."],
+["Leo","Nice! So, this is your door.","Legal! Então, esta é a sua porta."],
+["Nina","And this is your door?","E esta é a sua porta?"],
+["Leo","Yes, it is! Hello, neighbor!","É, sim! Olá, vizinha!"],
+["Nina","Thank you, Leo. You're very nice.","Obrigada, Leo. Você é muito simpático."],
+["Leo","Bye, Lina! Oh, no. Sorry! Nina!","Tchau, Lina! Ah, não. Desculpa! Nina!"]
+],
+"quiz":[
+["What is her name?",["Nina","Lina","Leo"],"Qual é o nome dela?"],
+["Where is Nina from?",["Brazil","London","Canada"],"De onde a Nina é?"],
+["Is Leo nice?",["Yes, he is very nice.","No, he is not here.","No, he is not nice."],"O Leo é simpático?"]
+]},
+"pattern":{
+"name":"I'm, you're, it's",
+"en":"Use am with I, are with you, and is with it, he and she. Two or more people also take are. When people speak, they almost always use the short form: I'm, you're, it's.",
+"pt":"O verbo be é ser e estar ao mesmo tempo. Use am com I, are com you e is com it, he e she. Para duas ou mais pessoas, também é are. Na fala, quase todo mundo usa a forma curta: I'm, you're, it's. Para dizer não, coloque not depois: I'm not, it's not.",
+"table":[["I'm Nina.","Eu sou a Nina."],["I'm from Brazil.","Eu sou do Brasil."],["You're very nice.","Você é muito simpático."],["It's okay.","Tudo bem."],["I'm not Leo.","Eu não sou o Leo."],["It's not my name.","Não é o meu nome."]],
+"traps":[
+["Is good!","It's good!","Em português a gente diz só \"É bom!\". Em inglês a frase precisa de alguém antes do verbo. Quando não tem ninguém, use it."],
+["I no am from London.","I'm not from London.","O not vem depois de am, is ou are, nunca antes."],
+["My name Davi.","My name is Davi.","O is quase some na fala, mas ele está lá: my name's Davi."]
+],
+"drills":[
+["I ___ okay, Mom!",["am","is","are"]],
+["You ___ my friend.",["are","am","is"]],
+["My name ___ Leo.",["is","are","am"]],
+["Mmm! Thank you, Mom. ___ very good.",["It's","I","You"]],
+["___ Leo's mom. Hello!",["I'm","It","My"]],
+["Sorry, I'm ___ Lina. I'm Nina.",["not","no","are"]],
+["This is Davi. He's from ___.",["Brazil","fine","morning"]],
+["A: Are you Leo? B: Yes, I ___.",["am","is","are"]],
+["Nina and I ___ here.",["are","is","am"]],
+["This ___ my door.",["is","are","am"]]
+]},
+"sound":{
+"name":"Stop at the last sound",
+"en":"When a word ends in a consonant sound, stop there. Do not add an extra vowel.",
+"pt":"Em português quase toda palavra termina em vogal, então a gente coloca um \"i\" no final sem perceber: \"naici\", \"gudi\". Em inglês, pare na última consoante. Pare ali mesmo: feche a boca (p, m), encoste a língua (t, d) ou corte o chiado (s), sem soltar vogal nenhuma depois. Cuidado: esse \"i\" pode transformar uma palavra em outra. Part é parte, party é festa.",
+"pairs":[["part","party"],["cook","cookie"],["eight","eighty"],["luck","lucky"],["hand","handy"],["need","needy"]],
+"say":["Good.","Good luck, Nina!","Not bad, Leo.","Yeah, Mom, I'm okay. Good night!","Oh, good! Mom's pizza is here."]
+},
+"story":{
+"title":"A message for Davi",
+"text":[
+["Hi, Davi! It's me, Nina. Good morning!","Oi, Davi! Sou eu, a Nina. Bom dia!"],
+["I'm here! This is my new home. It's not big, but it's nice.","Cheguei! Esta é a minha casa nova. Não é grande, mas é legal."],
+["My neighbor is Leo. He's very nice. He's from here, and this is his door. Hello, Leo! Yes, it's me. Sorry!","Meu vizinho é o Leo. Ele é muito simpático. Ele é daqui, e esta é a porta dele. Oi, Leo! Sim, sou eu. Desculpa!"],
+["But my name is a problem. \"Hello, Lina! Good morning, Lina!\" No, Leo. It's Nina! Okay, bye, Davi!","Mas o meu nome é um problema. \"Olá, Lina! Bom dia, Lina!\" Não, Leo. É Nina! Tá bom, tchau, Davi!"]
+],
+"quiz":[
+["The message is for…",["Davi","Leo","Lina"],"A mensagem é para…"],
+["Nina's new home is…",["nice","in Brazil","very big"],"A casa nova da Nina é…"],
+["Where is Leo from?",["He's from here.","He's from Brazil.","He's from London."],"De onde o Leo é?"],
+["What is the problem?",["Her name","Her door","Her home"],"Qual é o problema?"]
+]},
+"speak":{
+"teen":{"task":"It's your first day at a new school. Say hello to a student.","pt":"É seu primeiro dia numa escola nova. Diga oi para um aluno.","ask":["Hey! What's your name?","Nice to meet you! Where are you from?","How are you today?"],"model":"Hi! Good morning! I'm Ana. Nice to meet you! I'm from Brazil, from São Paulo. I'm good, thanks. This is my first day here. And you? What's your name?","askPt":["Oi! Qual é o seu nome?","Prazer! De onde você é?","Como você está hoje?"],"modelPt":"Oi! Bom dia! Eu sou a Ana. Prazer! Sou do Brasil, de São Paulo. Estou bem, obrigada. Este é o meu primeiro dia aqui. E você? Qual é o seu nome?"},
+"adult":{"task":"You are at work. Say hello to a new person.","pt":"Você está no trabalho. Diga oi para alguém que acabou de chegar.","ask":["Good morning! What's your name?","Nice to meet you. Are you from here?","And how are you today?"],"model":"Good morning! My name is Paulo. Nice to meet you! No, I'm not from here. I'm from Brazil, from Curitiba. I'm fine, thank you. And you? How are you?","askPt":["Bom dia! Qual é o seu nome?","Prazer. Você é daqui?","E como você está hoje?"],"modelPt":"Bom dia! Meu nome é Paulo. Prazer! Não, não sou daqui. Sou do Brasil, de Curitiba. Estou bem, obrigado. E você? Como está?"},
+"role":["a new neighbor","a friendly person who lives in the same building","say hello, give your name, say where you are from, and say goodbye"]
+},
+"write":["Write a short message to your new neighbor.","Escreva uma mensagem curta para o seu novo vizinho.","Hi! My name is Ana. I'm from Brazil. This is my new home. Nice to meet you! See you!","Oi! Meu nome é Ana. Sou do Brasil. Esta é a minha casa nova. Prazer! Até mais!"]
+}

@@ -1,0 +1,117 @@
+{
+"id":"b2-01",
+"can":[["say what you or others should have done","dizer o que você ou outros deveriam ter feito"],["own up to a mistake without making a drama","assumir um erro sem fazer drama"],["talk about blame and consequences","falar sobre culpa e consequências"]],
+"words":[
+["fault","culpa","Whose fault is it that the milk was left out?","the responsibility for something bad"],
+["blame","culpar; culpa","Don't blame the dog. You left the cake on the floor.","to say somebody caused a problem"],
+["guilty","culpado; com peso na consciência","I feel guilty because I forgot her birthday.","feeling bad because you did something wrong"],
+["innocent","inocente","He looked innocent, but he had chocolate on his chin.","not responsible for anything wrong"],
+["responsibility","responsabilidade","Feeding the cat is your responsibility, not mine.","a duty that you have to take care of"],
+["mess up","estragar, fazer besteira","I practiced for weeks, so I hope I don't mess up the song.","to do something badly or wrong"],
+["ruin","arruinar, estragar","The rain is going to ruin our picnic.","to spoil something completely"],
+["fail","reprovar, não passar; fracassar","If you don't study, you'll fail the test.","to not succeed"],
+["failure","fracasso, falha","The first cake was a total failure, so we bought one.","something that did not work"],
+["ignore","ignorar","Please don't ignore my messages. Just answer.","to act as if you don't notice something"],
+["assume","presumir, achar sem conferir","I assume you've eaten, so I only made coffee.","to think something is true without checking"],
+["turn out","acabar sendo, no fim das contas","The quiet new student turned out to be a great dancer.","to be discovered in the end"],
+["obviously","obviamente","You're soaking wet, so obviously it's raining.","in a way that is easy to see"],
+["careless","descuidado","Leaving your phone on the train was really careless.","not paying enough attention"],
+["in hindsight","olhando para trás","In hindsight, we should have left earlier.","thinking about it now, after it happened"],
+["make up for","compensar","I missed lunch with Mom, so I'll make up for it with dinner.","to do something good after something bad"],
+["own up to","assumir, admitir","Someone broke the lamp, and nobody wants to own up to it.","to admit that you did something"],
+["get away with","sair impune","My little brother gets away with everything because he's cute.","to do something wrong and not be punished"],
+["let someone down","decepcionar alguém","Dad is counting on me, so I can't let him down.","to disappoint a person who trusts you"],
+["permit","licença, alvará","You need a permit to sell food in the park.","an official paper that allows something"],
+["apply for","solicitar, se candidatar a","You have to apply for your passport two months before the trip.","to ask officially for something"],
+["learn the hard way","aprender na marra","I learned the hard way to save my work every ten minutes.","to learn from a bad experience"],
+["unfair","injusto","It's unfair that he gets a longer break than me.","not equal or not right"],
+["consequence","consequência","He slept late, and the consequence was a missed flight.","a result of something you did"]
+],
+"chunks":[
+["It's not your fault.","Não é culpa sua."],
+["My bad. I should've checked.","Foi mal. Eu devia ter conferido."],
+["You could've told me!","Você podia ter me avisado!"],
+["It could've been worse.","Podia ter sido pior."],
+["How was I supposed to know?","Como é que eu ia saber?"],
+["I'll make it up to you.","Eu vou te compensar."],
+["There's no point blaming anyone.","Não adianta culpar ninguém."],
+["Lesson learned.","Aprendi a lição."]
+],
+"scene":{
+"place":"The Blue Door Café after closing. A letter from the city lies on the table next to a very large box of festival posters.",
+"placePt":"O Blue Door Café depois de fechar. Uma carta da prefeitura está na mesa ao lado de uma caixa enorme de cartazes do festival.",
+"lines":[
+["Grace","Right. The city says no. No festival, because nobody applied for the permit in time.",""],
+["Leo","Nobody? That's unfair! We've printed three hundred posters.",""],
+["Nina","Three hundred? Leo, you should've waited for the permit.",""],
+["Leo","Don't blame me. I assumed Grace had it. She has a folder for everything.",""],
+["Grace","I do. It's labeled \"Things Leo promised to do.\"",""],
+["Leo","Okay, but Nina could've reminded me.",""],
+["Nina","I did! I sent you two messages. You ignored both of them.",""],
+["Leo","I thought they were about your brother's birthday.",""],
+["Grace","They had the word PERMIT in capital letters.",""],
+["Leo","Fine. It's my fault. I messed up, and I'll own up to it. I feel terrible.",""],
+["Nina","Actually, I should have checked too. I didn't want to nag.",""],
+["Grace","And, in hindsight, I might have mentioned that the office closes at noon on Fridays.",""],
+["Leo","So you're guilty as well! Brilliant, as you'd say.",""],
+["Grace","Slightly guilty. Now, how do we make up for it?",""],
+["Nina","It says we can't use the street. It doesn't say anything about the parking lot behind the café.",""],
+["Leo","Who owns the parking lot?",""],
+["Grace","The new owner of the building. Which means somebody has to ring Ms. Reed. Leo?",""]
+],
+"quiz":[
+["Why did the city say no?",["Nobody asked for the permit in time.","The posters had a mistake.","Ms. Reed complained about the noise."],""],
+["What did Leo do with Nina's messages?",["He ignored them.","He answered them late.","He showed them to Grace."],""],
+["What is Nina's new idea?",["Use the space behind the café","Print new posters","Move the festival to Friday"],""]
+]},
+"pattern":{
+"name":"should have, could have, might have",
+"en":"Use should have + past participle for the right thing that didn't happen. Could have often means it was possible, but it didn't happen. Might have means maybe, or a soft complaint. In speech they sound like shoulda, coulda, mighta.",
+"pt":"Essas formas olham para trás. Should have é o nosso \"devia ter\", could have é \"podia ter\" e might have é \"talvez tenha\" ou um \"podia ter\" mais suave. Depois do have vem sempre o particípio: gone, seen, called. Nunca use of no lugar do have na escrita, mesmo que o som pareça. Para dizer não, o not vem depois do primeiro verbo: shouldn't have.",
+"table":[["I should have called.","Eu devia ter ligado."],["You shouldn't have said that.","Você não devia ter falado isso."],["We could have asked for help.","A gente podia ter pedido ajuda."],["It could have been a disaster.","Podia ter sido um desastre."],["She might have missed the bus.","Talvez ela tenha perdido o ônibus."],["You might have told me!","Você bem que podia ter me avisado!"]],
+"traps":[
+["I should had studied.","I should have studied.","Depois de should, could e might o verbo fica sem mudar: é sempre have, nunca had ou has."],
+["You should of called.","You should have called.","O som de \"should've\" parece \"should of\", mas na escrita é sempre have."],
+["I had to have gone, but I slept.","I should have gone, but I slept.","O \"eu tinha que ter ido\" de quem se arrepende é should have. Had to have não serve para arrependimento."]
+],
+"drills":[
+["I'm so tired. I ___ to bed earlier last night.",["should have gone","should go","should have went"]],
+["You ___ me yesterday. I waited for two hours.",["should have called","should call","should had called"]],
+["A: I walked home alone at midnight. B: You ___ asked me for a ride!",["could have","can have","could had"]],
+["We ___ that last piece of cake. Now I feel sick.",["shouldn't have eaten","shouldn't eat","shouldn't have ate"]],
+["A: Where's Ana? B: I don't know. She ___ her train.",["might have missed","might miss had","might have miss"]],
+["Lucky you! You ___ your leg.",["could have broken","could have break","could had broken"]],
+["He ___ for the permit last month, but he forgot.",["should have applied","should apply","should have apply"]],
+["A: I failed the test. B: Well, you ___ studied.",["should have","should had","should has"]],
+["I didn't see your message. I ___ deleted it by mistake, I'm not sure.",["might have","might has","should"]],
+["It was a surprise party! You ___ her about it.",["shouldn't have told","shouldn't have tell","don't should have told"]]
+]},
+"sound":{
+"name":"shoulda, coulda, mighta",
+"en":"In fast speech should have becomes should've or shoulda. The have is very short and weak.",
+"pt":"Não fale o have inteiro. Junte-o ao verbo anterior como um \"a\" bem fraquinho: \"xúda\", \"cúda\", \"máira\". O l de should, could e would é mudo. A diferença entre \"You should call\" e \"You should've called\" está nesse sonzinho e no final do verbo, então não engula nenhum dos dois.",
+"pairs":[["You should've called.","You should call."],["I could've won.","I could win."],["They might've left.","They might leave."],["We should've asked.","We should ask."],["She would've paid.","She would pay."],["He could've driven.","He could drive."]],
+"say":["I should've known.","You could've warned me.","It might've been the dog.","We shouldn't have waited so long.","I would've come if you'd asked, but you should've asked sooner."]
+},
+"story":{
+"title":"Send",
+"text":[
+["This week's story comes from Amara, a dentist's assistant in Accra, Ghana. Last March, her boss changed the schedule for the third time in one week. Amara was tired and angry, so she wrote a long message to her best friend. She said the boss was careless, unfair, and obviously unable to read a calendar.",""],
+["Then she pressed send. A second later, she saw the name at the top of the screen. She had sent it to her boss.",""],
+["She could have said her phone was stolen. She could have blamed her little cousin, who was completely innocent and four years old. Instead, she walked into his office and owned up to it. \"I wrote that,\" she said. \"I shouldn't have sent it to you. I should have told you to your face.\"",""],
+["He read the message again, very slowly. Amara assumed she was going to lose her job. \"You're right about the calendar,\" he said. \"I can't read it. I've never been able to.\"",""],
+["It turned out he needed glasses and had been too proud to get them. Now Amara makes the schedule. She also got a raise. And her best friend still says she has no idea what happened, because the message never arrived.",""]
+],
+"quiz":[
+["Why was Amara angry?",["Her boss kept changing the schedule.","Her friend didn't answer.","Her cousin took her phone."],""],
+["What did she do after sending the message?",["She admitted it to her boss.","She blamed a child.","She quit."],""],
+["Why did the boss have trouble with the calendar?",["He needed glasses.","He was too busy.","He used an old phone."],""],
+["How did it end for Amara?",["She got more money and a new task.","She lost her job.","Her friend sent the message again."],""]
+]},
+"speak":{
+"teen":{"task":"Your group got a bad grade because the project was handed in late. Talk about what went wrong without a fight.","pt":"Seu grupo tirou nota baixa porque o trabalho foi entregue atrasado. Converse sobre o que deu errado sem brigar.","ask":["What happened with the project?","Was it anybody's fault?","What should you have done differently?"],"model":"We handed it in two days late, so we lost a lot of points. I don't want to blame anyone. Obviously, Pedro should have sent his part earlier, but I assumed he was working on it and I never asked. That was careless. I could have checked on Monday. In hindsight, we should have made a plan with dates. I feel a bit guilty, to be honest. Next time I won't let the group down, and I'll ask the teacher for help before it's too late."},
+"adult":{"task":"You missed an important deadline at work. Explain it to your manager and suggest how to fix it.","pt":"Você perdeu um prazo importante no trabalho. Explique ao seu gestor e sugira como resolver.","ask":["Can you tell me why the report wasn't ready?","Could you have done anything to avoid it?","How are you going to make up for it?"],"model":"I want to own up to this: it was my fault. I assumed the numbers from the sales team would arrive on Friday, and they didn't. I should have warned you that same day, but I ignored the problem and hoped it would go away. In hindsight, that was a mistake. To make up for it, I'll finish the report today and send it to you before five. From now on, I'll check everything two days early. I've learned the hard way, and I won't let you down again."},
+"role":["someone who forgot to book the place for a friend's party","the friend whose party it is, very disappointed","explain what happened, own up to it, say what you should have done and offer a way to make up for it"]
+},
+"write":["Write a message apologizing for a mistake you made. Say what you should have done.","Escreva uma mensagem pedindo desculpas por um erro que você cometeu. Diga o que você deveria ter feito.","Hi Julia, I'm so sorry about Saturday. It was completely my fault. I assumed the show started at nine and I didn't check the tickets. I should have looked, and I could have called you when I saw the time. You waited outside in the cold, and you had every right to be angry. I don't want to blame the traffic or anything else. I'd love to make up for it. Can I take you out for dinner this week? I promise I'll check the tickets next time."]
+}

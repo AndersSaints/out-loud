@@ -1,0 +1,571 @@
+{
+  "id": "c2-05",
+  "can": [
+    [
+      "follow fast gossip where words go missing",
+      "acompanhar uma fofoca rápida em que palavras somem"
+    ],
+    [
+      "drop words the way friends do, and know when not to",
+      "omitir palavras como amigos fazem, e saber quando não fazer"
+    ],
+    [
+      "use today's casual expressions naturally",
+      "usar expressões informais atuais com naturalidade"
+    ]
+  ],
+  "words": [
+    [
+      "spill the beans",
+      "contar o segredo",
+      "Come on, spill the beans! Who's she dating?",
+      "tell a secret"
+    ],
+    [
+      "vent",
+      "desabafar",
+      "Sorry, I just need to vent about my boss.",
+      "let out your anger by talking"
+    ],
+    [
+      "chill",
+      "relaxar; ficar de boa",
+      "We're just gonna chill at home tonight.",
+      "relax and do nothing much"
+    ],
+    [
+      "ghost someone",
+      "sumir sem dar resposta",
+      "We had two dates, then he ghosted me.",
+      "suddenly stop answering a person"
+    ],
+    [
+      "no big deal",
+      "nada de mais",
+      "You're ten minutes late. No big deal.",
+      "not a problem"
+    ],
+    [
+      "my bad",
+      "foi mal",
+      "Oh, that's your chair? My bad.",
+      "sorry, that was my mistake"
+    ],
+    [
+      "hit me up",
+      "me dá um toque",
+      "If you're in town, hit me up.",
+      "send me a message or call me"
+    ],
+    [
+      "I'm down",
+      "tô dentro",
+      "Tacos on Friday? I'm down.",
+      "I want to join"
+    ],
+    [
+      "sketchy",
+      "suspeito, estranho",
+      "That website looks sketchy. Don't pay there.",
+      "not safe or not honest"
+    ],
+    [
+      "bail",
+      "dar o cano, pular fora",
+      "Don't bail on me again. I bought the tickets.",
+      "leave or cancel, often suddenly"
+    ],
+    [
+      "wing it",
+      "improvisar",
+      "I didn't prepare, so I'll just wing it.",
+      "do something without a plan"
+    ],
+    [
+      "be over it",
+      "já ter superado, estar de saco cheio",
+      "She was angry last week, but she's over it now.",
+      "no longer care, or be tired of something"
+    ],
+    [
+      "cringe",
+      "morrer de vergonha",
+      "My old videos make me cringe.",
+      "feel embarrassed just watching or hearing"
+    ],
+    [
+      "nail it",
+      "mandar muito bem",
+      "You practiced a lot. You're gonna nail it.",
+      "do something perfectly"
+    ],
+    [
+      "off the record",
+      "cá entre nós",
+      "Off the record, I didn't like the movie either.",
+      "not to be repeated to anyone"
+    ],
+    [
+      "juicy",
+      "cabeludo, quente (fofoca)",
+      "Sit down. I've got some juicy news.",
+      "very interesting and a bit secret"
+    ],
+    [
+      "catch you later",
+      "até mais",
+      "Gotta run. Catch you later!",
+      "a casual way to say goodbye"
+    ],
+    [
+      "tell me about it",
+      "nem me fale",
+      "\"Mondays are so long.\" \"Tell me about it.\"",
+      "I know exactly what you mean"
+    ],
+    [
+      "you do you",
+      "faça como quiser",
+      "Pineapple on rice? Hey, you do you.",
+      "do what you like, I won't judge"
+    ],
+    [
+      "for real",
+      "sério mesmo",
+      "For real? You met him in person?",
+      "truly, seriously"
+    ]
+  ],
+  "chunks": [
+    [
+      "You in?",
+      "Topa?"
+    ],
+    [
+      "Been there.",
+      "Já passei por isso."
+    ],
+    [
+      "Works for me.",
+      "Por mim, fechado."
+    ],
+    [
+      "Wanna hear something?",
+      "Quer ouvir uma coisa?"
+    ],
+    [
+      "Lemme guess.",
+      "Deixa eu adivinhar."
+    ],
+    [
+      "You didn't hear it from me.",
+      "Não fui eu que te contei."
+    ],
+    [
+      "Could be worse.",
+      "Podia ser pior."
+    ],
+    [
+      "Gotta go.",
+      "Tenho que ir."
+    ]
+  ],
+  "scene": {
+    "place": "The café after closing. The chairs are up, and there are three takeaway cups on the only free table.",
+    "placePt": "O café depois de fechar. As cadeiras estão em cima das mesas, e há três copos para viagem na única mesa livre.",
+    "lines": [
+      [
+        "Leo",
+        "You guys wanna hear something juicy?",
+        ""
+      ],
+      [
+        "Nina",
+        "Always. Spill.",
+        ""
+      ],
+      [
+        "Leo",
+        "Ms. Reed. Baker's. Six a.m. Three days running.",
+        ""
+      ],
+      [
+        "Grace",
+        "So? Woman likes bread.",
+        ""
+      ],
+      [
+        "Leo",
+        "Went in the back door.",
+        ""
+      ],
+      [
+        "Grace",
+        "Sit down. Tell me everything.",
+        ""
+      ],
+      [
+        "Nina",
+        "Sketchy. You think they're doing some deal? About the building?",
+        ""
+      ],
+      [
+        "Leo",
+        "Could be. Or they're dating.",
+        ""
+      ],
+      [
+        "Grace",
+        "Him? He ghosted the flour man.",
+        ""
+      ],
+      [
+        "Nina",
+        "Wait. Saw her yesterday. Flour all over her blazer.",
+        ""
+      ],
+      [
+        "Leo",
+        "No way. For real?",
+        ""
+      ],
+      [
+        "Grace",
+        "Right, off the record. He told me Monday. She's taking lessons.",
+        ""
+      ],
+      [
+        "Nina",
+        "Lessons? Bread lessons?",
+        ""
+      ],
+      [
+        "Grace",
+        "Keeps burning it. Wants to bail every morning, never does.",
+        ""
+      ],
+      [
+        "Leo",
+        "You knew? Whole time? And you let me do the back door thing?",
+        ""
+      ],
+      [
+        "Grace",
+        "You were having such a nice time.",
+        ""
+      ],
+      [
+        "Nina",
+        "Honestly? Kinda cute. Ms. Reed, winging a baguette.",
+        ""
+      ],
+      [
+        "Leo",
+        "She any good?",
+        ""
+      ],
+      [
+        "Grace",
+        "Gave me one. Still haven't got through it.",
+        ""
+      ],
+      [
+        "Nina",
+        "Tell me about it. Think that's what's holding our back door open.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "Why has Ms. Reed been going to the baker's so early?",
+        [
+          "She's learning to make bread.",
+          "She's buying the bakery.",
+          "She works there now."
+        ],
+        ""
+      ],
+      [
+        "Who already knew the truth?",
+        [
+          "Grace",
+          "Leo",
+          "Nina"
+        ],
+        ""
+      ],
+      [
+        "What does Nina's last line tell us about the bread?",
+        [
+          "It's extremely hard.",
+          "It's delicious.",
+          "It's still warm."
+        ],
+        ""
+      ]
+    ]
+  },
+  "pattern": {
+    "name": "Words that disappear in casual speech",
+    "en": "In relaxed talk, people drop the first words when the meaning is obvious: You coming? (Are you coming?) Been there. (I've been there.) Sounds good. (That sounds good.) Use it with friends, not in a job interview or a formal email.",
+    "pt": "Na conversa solta, o começo da frase some: o verbo auxiliar, o I, o it, o that. You coming? é Are you coming? e Been there é I've been there. A gente faz parecido em português com \"tá vindo?\". Repare no que some e no que fica: o verbo principal continua na forma certa, como been ou coming. Guarde para amigos, porque num e-mail de trabalho soa descuidado.",
+    "table": [
+      [
+        "You coming?",
+        "Você vem?"
+      ],
+      [
+        "Been waiting long?",
+        "Tá esperando há muito tempo?"
+      ],
+      [
+        "Sounds good.",
+        "Parece ótimo."
+      ],
+      [
+        "Never heard of him.",
+        "Nunca ouvi falar dele."
+      ],
+      [
+        "Got a minute?",
+        "Tem um minutinho?"
+      ],
+      [
+        "Want some?",
+        "Quer um pouco?"
+      ]
+    ],
+    "traps": [
+      [
+        "Is perfect!",
+        "Sounds perfect!",
+        "O nosso \"é perfeito\" não vira Is perfect, porque em inglês o is não fica no começo sozinho. Ao combinar algo, o natural é Sounds perfect ou That's perfect. Is perfect sozinho soa como erro de iniciante."
+      ],
+      [
+        "Is raining. You has umbrella?",
+        "Raining. You got an umbrella?",
+        "Na fala informal, o it e o is somem juntos. Deixar só o is soa errado. E com you o verbo nunca é has."
+      ],
+      [
+        "Dear Mr. Lee, got your email. Sounds good.",
+        "Dear Mr. Lee, I received your email. That sounds good.",
+        "Cortar palavras é coisa de conversa e mensagem entre amigos. Em e-mail formal, escreva a frase inteira."
+      ]
+    ],
+    "drills": [
+      [
+        "___ busy all week. Sorry I didn't call.",
+        [
+          "Been",
+          "Being",
+          "Be"
+        ]
+      ],
+      [
+        "A: Movie at eight? B: ___ fun.",
+        [
+          "Sounds",
+          "Sound",
+          "Sounding"
+        ]
+      ],
+      [
+        "___ seen my keys? I left them right here.",
+        [
+          "You",
+          "Are you",
+          "Do you"
+        ]
+      ],
+      [
+        "You ___ tonight, or are you bailing?",
+        [
+          "coming",
+          "come to",
+          "comes"
+        ]
+      ],
+      [
+        "___ seen that guy before. Who is he?",
+        [
+          "Never",
+          "No",
+          "Not never"
+        ]
+      ],
+      [
+        "A: How's the new job? B: Can't ___.",
+        [
+          "complain",
+          "complaining",
+          "to complain"
+        ]
+      ],
+      [
+        "___ any gum? I just had garlic bread.",
+        [
+          "Got",
+          "Getting",
+          "Gets"
+        ]
+      ],
+      [
+        "___ you tomorrow, yeah?",
+        [
+          "Catch",
+          "Catching",
+          "Caught"
+        ]
+      ],
+      [
+        "Long day. ___ to chill for a bit?",
+        [
+          "Want",
+          "Wanna",
+          "Likes"
+        ]
+      ],
+      [
+        "A: He ghosted me. B: ___ there. It gets better.",
+        [
+          "Been",
+          "Being",
+          "Have"
+        ]
+      ]
+    ]
+  },
+  "sound": {
+    "name": "whaddaya, gotcha, lemme, I'mma",
+    "en": "Common words melt together: what do you becomes whaddaya, got you becomes gotcha, let me becomes lemme, I'm going to becomes I'mma. You need to hear them more than you need to say them. Never write them in formal messages.",
+    "pt": "Essas formas são como o nosso \"cê\" e \"peraí\". No som, o t vira um toque rápido, some ou, junto do you, vira \"tch\", e as palavras pequenas perdem a vogal forte. Lemme é let me, gotcha é got you, whaddaya é what do you. Treine para entender séries e amigos. Se usar, deixe sair naturalmente, sem forçar sotaque.",
+    "pairs": [
+      [
+        "Let me see.",
+        "Let me be."
+      ],
+      [
+        "Got you.",
+        "Got two."
+      ],
+      [
+        "What do you say?",
+        "What did you say?"
+      ],
+      [
+        "I'm going to go.",
+        "I'm going to grow."
+      ],
+      [
+        "Want to eat?",
+        "Want to meet?"
+      ],
+      [
+        "Give me that.",
+        "Give me a hat."
+      ]
+    ],
+    "say": [
+      "Gotcha.",
+      "Lemme think.",
+      "Whaddaya want for dinner?",
+      "I'mma head out. Gimme a call tonight.",
+      "Lemme guess, you gotta go and you're gonna call me later."
+    ]
+  },
+  "story": {
+    "title": "What's said in the chair",
+    "text": [
+      [
+        "This week's story comes from Delroy, 45, who has cut hair in Kingston, Jamaica, for twenty years. He has one rule, painted above the mirror: what's said in the chair stays in the chair. People vent about their bosses. They spill the beans about engagements. A man once practiced quitting his job three times while Delroy did the back of his neck.",
+        ""
+      ],
+      [
+        "Delroy never repeats a word. So he figured he was owed a secret of his own, and last year he got one. On Monday nights, after closing, he took salsa lessons across town. He told his customers he was doing inventory. He told his mother he was doing inventory. A barber has about forty things to count, and he'd now been counting them for eight months.",
+        ""
+      ],
+      [
+        "In December the dance school announced a show. He thought about bailing. Then he thought, no big deal, nobody I know goes to that part of town, and he put on a shirt with sleeves like two sails.",
+        ""
+      ],
+      [
+        "The lights came up. In the first three rows sat his mother, his nephew, the man who practiced quitting, and most of his Saturday customers. They'd known since April. A customer's wife taught at the school, and she'd mentioned it in the chair of another barber, who had no sign on his wall.",
+        ""
+      ],
+      [
+        "Delroy says he nailed about half of it. His mother says it was lovely and that he should count things more often. The man who practiced quitting filmed the whole performance. He says it's off the record, but he plays it to anyone who asks.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "What is Delroy's rule?",
+        [
+          "Nothing said in the chair gets repeated",
+          "Nobody talks while he cuts",
+          "Customers can't film in the shop"
+        ],
+        ""
+      ],
+      [
+        "Where did people think he was on Monday nights?",
+        [
+          "In the shop, counting stock",
+          "At his mother's house",
+          "At another barber's"
+        ],
+        ""
+      ],
+      [
+        "How did his customers find out?",
+        [
+          "Through gossip from a different barbershop",
+          "Delroy told them in the chair",
+          "They saw a poster with his face"
+        ],
+        ""
+      ],
+      [
+        "What happened at the show?",
+        [
+          "Many people he knew were watching.",
+          "He bailed before it started.",
+          "His mother was upset with him."
+        ],
+        ""
+      ]
+    ]
+  },
+  "speak": {
+    "teen": {
+      "task": "You've got some harmless, juicy news about a school event. Tell your best friend in a very casual way.",
+      "pt": "Você tem uma fofoca leve e quente sobre um evento da escola. Conte para seu melhor amigo de um jeito bem informal.",
+      "ask": [
+        "Okay, what's the big news?",
+        "For real? How do you know?",
+        "So you going or what?"
+      ],
+      "model": "Okay, sit down, this is juicy. You know the talent show? Mr. Ortiz is in it. For real. Heard him practicing in the music room, singing his heart out, and it wasn't even cringe. He kinda nailed it. How do I know? Went back for my jacket, door was open. He saw me and froze, and I was like, my bad, never saw a thing. So this is off the record, okay? Don't spill the beans or he'll bail. Me, going? Obviously. I'm down to sit in the front row. You coming? Could be the best night of the year. Could be a disaster. Either way, I'm not missing it. Gotta run, catch you later, and not a word, for real."
+    },
+    "adult": {
+      "task": "After work, a close coworker wants to vent about a messy week. Chat with them casually.",
+      "pt": "Depois do trabalho, um colega próximo quer desabafar sobre uma semana caótica. Converse de forma informal.",
+      "ask": [
+        "Got a minute? Can I vent?",
+        "Can you believe he just didn't show up?",
+        "Wanna grab something to eat and chill?"
+      ],
+      "model": "Yeah, sure. Lemme grab my bag. Vent away. Sounds like a rough one. He bailed again? Third time this month, right? Been there. Had a guy like that at my old job, ghosted a whole client meeting and then sent a thumbs up. Honestly, I was over it in a week, but the client wasn't. Off the record, I'd write down the dates. Doesn't have to be a big deal, just so you've got it. And hey, you nailed that presentation on Wednesday, even winging the last part. Wanna hear about my week? No? Smart. Food? I'm down. Tacos? Sounds good. Hit me up if he calls, though. Actually, no. Don't answer. Chill."
+    },
+    "role": [
+      "a friend who is dying to share some news",
+      "a friend who wants every detail",
+      "gossip kindly, using short casual sentences"
+    ]
+  },
+  "write": [
+    "Write the casual messages you'd send a friend to plan the weekend and vent a little.",
+    "Escreva mensagens informais para um amigo combinando o fim de semana e desabafando um pouco.",
+    "Hey! You free Saturday? Thinking beach, then food, then zero effort. Been a week. Boss moved the deadline twice, then asked why I looked tired. Sorry, needed to vent. Anyway, Marco says he's down, but you know Marco. Might bail. Might show up with a cousin and a kite. No big deal either way. Saw that new place by the pier, looks a bit sketchy, smells amazing. Wanna try it? Never heard a thing about it, good or bad. Your call, you do you. Bring the speaker if it still works. Last time it died halfway through your favorite song, which, honestly, wasn't a loss. Kidding! Kinda. Hit me up when you're up. Gotta sleep. Catch you later."
+  ]
+}

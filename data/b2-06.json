@@ -1,0 +1,117 @@
+{
+"id":"b2-06",
+"can":[["say what you wish were different","dizer o que você queria que fosse diferente"],["talk about homesickness and feelings","falar sobre saudade de casa e sentimentos"],["comfort somebody who misses home","consolar alguém que sente falta de casa"]],
+"words":[
+["homesick","com saudade de casa","I was so homesick that I called my mom twice a day.","sad because you are far from home"],
+["miss out on","perder, ficar de fora de","Come on Saturday, or you'll miss out on the fun.","to not get something good others get"],
+["comfort","conforto; consolar","My dog always comes to comfort me when I cry.","a feeling of ease, or to make someone feel better"],
+["lonely","solitário, sozinho","The first week in a new town can be lonely.","sad because you are alone"],
+["adjust","se adaptar","It took me a month to adjust to the night shift.","to get used to a new situation"],
+["belong","pertencer, se sentir parte","After joining the team, I finally feel that I belong.","to be in the right place or group"],
+["tradition","tradição","It's a family tradition to have fish on Sundays.","something people have done for a long time"],
+["childhood","infância","I spent my childhood climbing my neighbor's mango tree.","the time when you are a child"],
+["nostalgia","nostalgia","That old cartoon fills me with nostalgia.","a sweet, sad feeling about the past"],
+["cheer up","animar, se animar","I brought you ice cream to cheer you up.","to make somebody feel happier"],
+["open up","se abrir","He doesn't open up about his problems, even to friends.","to talk about your feelings"],
+["be there for","estar ao lado de","Good friends will be there for you when things go wrong.","to support somebody when they need it"],
+["bottle up","guardar (sentimentos)","If you bottle up your anger, it comes out later.","to hide feelings and not express them"],
+["cope with","lidar com, aguentar","Running helps me cope with stress.","to manage something difficult"],
+["overwhelmed","sobrecarregado","With three tests in one day, I felt overwhelmed.","feeling that it is too much to handle"],
+["relief","alívio","What a relief! I found my passport.","a happy feeling when a worry ends"],
+["appreciate","valorizar, agradecer","I really appreciate your help with the boxes.","to be thankful or see the value of something"],
+["take for granted","não dar o devido valor","We take clean water for granted until it stops.","to not value what you always have"],
+["hit home","cair a ficha, tocar fundo","The news didn't hit home until I saw the empty chair.","to make you really feel something"],
+["burst into tears","cair no choro","She read the letter and burst into tears.","to suddenly start crying"],
+["hang in there","aguentar firme","The exams end on Friday. Hang in there!","don't give up"],
+["bond","vínculo, ligação","There's a special bond between the twins.","a strong connection between people"],
+["upbringing","criação (que se recebeu)","His upbringing on a farm taught him to get up early.","the way your family raised you"],
+["long-distance","à distância","A long-distance friendship needs effort from both sides.","between places or people far apart"]
+],
+"chunks":[
+["I wish I were there.","Queria estar aí."],
+["If only I could.","Quem me dera poder."],
+["I miss you so much.","Estou morrendo de saudade."],
+["It's not the same from here.","Daqui não é a mesma coisa."],
+["Do you want to talk about it?","Você quer conversar sobre isso?"],
+["I'm here if you need me.","Estou aqui se precisar."],
+["That must be really hard.","Deve ser muito difícil."],
+["It gets easier.","Vai ficando mais fácil."]
+],
+"scene":{
+"place":"Nina's apartment at night. It is Davi's birthday in Recife. Her phone is still showing a photo of a cake.",
+"placePt":"O apartamento da Nina, à noite. É aniversário do Davi em Recife. O celular dela ainda mostra a foto de um bolo.",
+"lines":[
+["Leo","You've been looking at that cake for ten minutes. Is it doing something?",""],
+["Nina","It's Davi's birthday. He's fourteen today. I wish I were there.",""],
+["Leo","Did you call him?",""],
+["Nina","Yes. He showed me the cake, said hi and ran off to play. Twenty seconds.",""],
+["Leo","At fourteen, that's a long speech.",""],
+["Nina","My mom made brigadeiro. It's a tradition. If only I could smell it.",""],
+["Leo","So you're homesick. We have a word for that.",""],
+["Nina","It's not just homesickness. It's saudade.",""],
+["Leo","Sow-dah-gee. Is that like nostalgia?",""],
+["Nina","Kind of. It's missing someone, and being glad you have that bond. I took it for granted.",""],
+["Leo","So it hurts, but you want it. Like a really spicy taco.",""],
+["Nina","Leo.",""],
+["Leo","Sorry. I'm trying to cheer you up. It's my upbringing. We comforted people with food.",""],
+["Nina","It's a relief to talk, actually. I wish I didn't bottle things up.",""],
+["Leo","You're opening up right now. That counts.",""],
+["Nina","I just don't want to miss out on his childhood.",""],
+["Leo","Hang in there. We're making that chocolate thing. What goes in it?",""],
+["Nina","Condensed milk, cocoa and butter. And I wish you'd stop calling it a thing.",""]
+],
+"quiz":[
+["How long was Nina's call with Davi?",["Very short","Ten minutes","The whole evening"],""],
+["How does Nina explain saudade?",["Missing someone and being glad to have them","A kind of food from home","Being angry about living far away"],""],
+["What does Leo decide to do?",["Make the sweet with her","Buy a ticket to Recife","Call Davi himself"],""]
+]},
+"pattern":{
+"name":"I wish, If only",
+"en":"To wish something were different now, use the past: I wish I lived closer. For regrets about the past, use had done. For things you want others to change, use would.",
+"pt":"I wish é o nosso \"queria que\" ou \"quem me dera\". O verbo volta um tempo: para falar de agora, use o passado (I wish I had a car). Para se arrepender do passado, use had mais particípio. Would serve para reclamar de um comportamento dos outros. If only é a mesma ideia, mais forte.",
+"table":[["I wish I were taller.","Queria ser mais alto."],["I wish I lived closer.","Queria morar mais perto."],["I wish I could go.","Quem me dera poder ir."],["I wish I had called.","Queria ter ligado."],["I wish you'd listen.","Queria que você escutasse."],["If only it weren't so far.","Se ao menos não fosse tão longe."]],
+"traps":[
+["I wish I am with you.","I wish I were with you.","Depois de wish o presente vai para o passado, mesmo falando de agora."],
+["I wish that you come.","I wish you could come.","\"Queria que você viesse\" não usa o presente. Use could ou would."],
+["I wish I didn't say that yesterday.","I wish I hadn't said that yesterday.","Para o passado, use had mais particípio."]
+],
+"drills":[
+["I can't swim. I wish I ___.",["could","can","will"]],
+["My apartment is tiny. I wish it ___ bigger.",["were","is","will be"]],
+["I forgot Mom's birthday. I wish I ___ it.",["had remembered","remember","have remembered"]],
+["My neighbor plays drums at night. I wish he ___ stop.",["would","will","does"]],
+["A: You're leaving tomorrow? B: Yes. I wish I ___ stay longer.",["could","can","may"]],
+["If only I ___ his number! I'd call him now.",["had","have","will have"]],
+["She didn't come to the party. She wishes she ___.",["had","has","will"]],
+["I wish I ___ so much last night. My stomach hurts.",["hadn't eaten","don't eat","haven't eaten"]],
+["We live far away. I wish we ___ near my parents.",["lived","live","will live"]],
+["I ___ I had more time to talk.",["wish","hope that if","want"]]
+]},
+"sound":{
+"name":"wouldja, dontcha",
+"en":"When d or t meets you, they blend: would you sounds like wouldja and don't you like dontcha.",
+"pt":"Quando d encontra you, sai um som de \"dj\": \"uúdja\". Quando t encontra you, sai um \"tch\": \"dôuntcha\". Não faça pausa entre as palavras. Cuidado: parece o nosso \"tchi\", mas em inglês não vale para todo ti. Aqui o som nasce quando a palavra seguinte começa com o som da letra y, como em you ou your.",
+"pairs":[["Would you like it?","Would they like it?"],["Don't you know?","Don't we know?"],["Did you go?","Did he go?"],["Can't you stay?","Can't he stay?"],["Could you help?","Could we help?"],["Won't you come?","Won't he come?"]],
+"say":["Would you?","Don't you miss it?","Could you call me back?","Did you tell your mom what you wished for?","Why don't you come over? Would you like that?"]
+},
+"story":{
+"title":"Two wishes",
+"text":[
+["This week's story is from Joy, a nurse from the Philippines who works night shifts in Norway. She had been there for two winters. The pay was good and the people were kind, but she felt lonely. She told nobody. She sent home photos of snow and wrote, \"So beautiful!\"",""],
+["One night in December she finished work, sat on a bench at the bus stop and called her mother. It was lunchtime at home. She could hear plates, a radio and three cousins arguing. It hit home how much she was missing. \"I wish I were there,\" she said, and burst into tears.",""],
+["Her mother was quiet for a long time. Then she said, \"I wish I were where you are.\" Joy thought she was joking. Her mother had raised four children and had never seen snow. At nineteen she had been offered a job abroad, and she had turned it down because her own mother was sick.",""],
+["Joy had never known. She had spent years thinking she was the one who missed out. In April her mother is flying to Norway for the first time. She has asked Joy to order some snow.",""]
+],
+"quiz":[
+["What did Joy write under her photos?",["That it was beautiful","That she was lonely","That she wanted to leave"],""],
+["When did she start crying?",["During a call home","At work with a patient","On the plane"],""],
+["What surprised Joy?",["Her mother had once wanted to go abroad.","Her mother had seen snow before.","Her cousins were moving to Norway."],""],
+["What will happen in April?",["Her mother will visit her.","Joy will move home.","Joy will change jobs."],""]
+]},
+"speak":{
+"teen":{"task":"A new exchange student looks sad. Talk to him or her and share a time you missed something.","pt":"Um intercambista novo parece triste. Converse e conte uma vez em que você sentiu falta de algo.","ask":["What do you wish you could do right now?","What do you miss from when you were little?","What cheers you up when you feel lonely?"],"model":"Right now I wish I could be back on my old street. I miss my childhood there, with all the neighbors sitting outside. It was a tradition every Sunday. When I was a kid, I took it for granted. When I feel lonely, music cheers me up, and calling my best friend helps too. I try not to bottle things up, because that only makes it worse. It takes time to adjust, but it gets easier. Hang in there, and I'll be there for you if you want to talk."},
+"adult":{"task":"Tell a friend about somebody or somewhere you miss.","pt":"Conte a um amigo sobre alguém ou algum lugar de que você sente saudade.","ask":["Do you ever feel homesick?","What do you wish were different?","How do you cope with being far from people you love?"],"model":"Yes, especially on holidays. I moved for work four years ago, and at first I felt overwhelmed. I wish I lived closer to my parents, and if only the tickets weren't so expensive! I used to take their Sunday lunches for granted. Now I appreciate them much more. To cope with it, I call every evening, even for five minutes. We have a strong bond, so the long-distance thing works, even when we're tired. It's still a relief when I finally get on the plane home."},
+"role":["someone who has just moved to another country and is homesick","a new friend who wants to help but says the wrong things","open up about what you miss, say what you wish and accept or refuse some comfort"]
+},
+"write":["Write a message to someone far away for their birthday.","Escreva uma mensagem de aniversário para alguém que está longe.","Happy birthday, Grandma! I wish I were there to give you a huge hug and eat your cake. It's the first time I've missed out on the party, and it really hit home this morning. I've been a bit homesick, but please don't worry, I'm adjusting. I keep remembering my childhood in your kitchen. I never thought I'd feel so much nostalgia for a wooden spoon. I appreciate everything you did for me. If only you could see the view from my window. I'll call you tonight."]
+}

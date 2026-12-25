@@ -1,0 +1,121 @@
+{
+"id":"a2-07",
+"can":[["offer to help","se oferecer para ajudar"],["make a promise","fazer uma promessa"],["decide something fast and say it","decidir uma coisa na hora e falar"]],
+"words":[
+["will","vai, vou (futuro)","I think it will rain tomorrow.","Acho que vai chover amanhã."],
+["promise","prometer; promessa","He made a promise to call his mom every week.","Ele fez a promessa de ligar para a mãe toda semana."],
+["message","mensagem, recado","She isn't here. Do you want to leave a message?","Ela não está. Quer deixar recado?"],
+["job","emprego, trabalho","My sister has a new job at a bank.","Minha irmã está com um emprego novo num banco."],
+["customer","cliente","The customer wants to pay by card.","O cliente quer pagar com cartão."],
+["boss","chefe","My boss gave me Friday off.","Meu chefe me deu folga na sexta."],
+["office","escritório","I work in an office on the second floor.","Trabalho num escritório no segundo andar."],
+["hurry","ter pressa; pressa","Hurry up! The train is leaving.","Anda logo! O trem está saindo."],
+["relax","relaxar","Sit down and relax. I'll make the coffee.","Senta e relaxa. Eu faço o café."],
+["trust","confiar","She's my best friend. I trust her.","Ela é minha melhor amiga. Eu confio nela."],
+["mistake","erro","I made a mistake. The price is wrong.","Cometi um erro. O preço está errado."],
+["deal","acordo, combinado","You cook and I'll wash. Deal?","Você cozinha e eu lavo. Combinado?"],
+["matter","importar; problema","Does it matter if I'm a little late?","Tem problema se eu me atrasar um pouco?"],
+["take care of","cuidar de","Can you take care of my dog this weekend?","Você pode cuidar do meu cachorro neste fim de semana?"],
+["follow","seguir","Follow that car! My bag is in it.","Siga aquele carro! Minha bolsa está nele."],
+["push","empurrar","Push the door. Don't pull it.","Empurre a porta. Não puxe."],
+["pull","puxar","Pull the chair out and sit down.","Puxe a cadeira e sente."],
+["drop","deixar cair","Hold the bottle with two hands. Don't drop it!","Segure a garrafa com as duas mãos. Não deixe cair!"],
+["wash","lavar","Wash your hands before you eat.","Lave as mãos antes de comer."],
+["touch","tocar, encostar","Please don't touch the pictures.","Por favor, não toque nos quadros."],
+["myself","eu mesmo, sozinho","I made this cake myself.","Fui eu mesmo que fiz este bolo."],
+["yourself","você mesmo","Did you hurt yourself?","Você se machucou?"],
+["while","enquanto","Watch my bag while I pay, please.","Olhe minha bolsa enquanto eu pago, por favor."],
+["until","até","The store is open until nine.","A loja fica aberta até as nove."],
+["without","sem","I can't work without my glasses.","Não consigo trabalhar sem meus óculos."],
+["trouble","encrenca, problema","My brother is in trouble because he broke the window.","Meu irmão está encrencado porque quebrou a janela."],
+["be able to","conseguir, poder","He won't be able to fix it today.","Ele não vai conseguir consertar isso hoje."],
+["expect","esperar (achar que vai acontecer)","We expect ten guests, maybe more.","Esperamos dez convidados, talvez mais."]
+],
+"chunks":[
+["I'll take care of it.","Eu cuido disso."],
+["Leave it to me.","Deixa comigo."],
+["I promise.","Eu prometo."],
+["Trust me.","Confie em mim."],
+["It doesn't matter.","Não importa."],
+["I'll be right back.","Já volto."],
+["Deal!","Combinado!"],
+["We're in trouble.","A gente está encrencado."]
+],
+"scene":{
+"place":"The Blue Door Café on Wednesday. Grace is away for one day. There is a note on the coffee machine.",
+"placePt":"O Blue Door Café na quarta. A Grace vai passar o dia fora. Tem um bilhete na máquina de café.",
+"lines":[
+["Nina","Listen. She says, \"Don't touch the old coffee machine.\"","Escuta. Ela diz: \"Não encostem na máquina de café velha.\""],
+["Leo","Relax. I'm the boss today. I'll take care of everything.","Relaxa. Hoje o chefe sou eu. Deixa tudo comigo."],
+["Nina","Promise me you won't touch it.","Promete que não vai encostar."],
+["Leo","I promise. I'll only push this little button.","Prometo. Só vou apertar este botãozinho."],
+["Nina","Leo! There's coffee on the wall!","Leo! Tem café na parede!"],
+["Leo","It doesn't matter. The wall looked tired.","Não importa. A parede estava com cara de cansada."],
+["Nina","A customer is waiting. She wants an egg sandwich.","Tem uma cliente esperando. Ela quer um sanduíche de ovo."],
+["Leo","I'll make it. Oh. I dropped the egg.","Eu faço. Ih. Deixei o ovo cair."],
+["Nina","We don't have another one. What will you give her?","Não tem outro. O que você vai dar para ela?"],
+["Leo","Hot bread with banana and chocolate. She'll love it. Trust me.","Pão quente com banana e chocolate. Ela vai amar. Confia em mim."],
+["Nina","She loves it. Now five people want the same thing.","Ela amou. Agora cinco pessoas querem a mesma coisa."],
+["Leo","I'll cook, you take the money, and we won't tell Grace.","Eu cozinho, você cobra, e a gente não conta para a Grace."],
+["Nina","Deal. But you'll wash the wall yourself.","Combinado. Mas a parede é você mesmo que vai lavar."],
+["Leo","I'll do it before six. She won't be here until six.","Lavo antes das seis. Ela só chega às seis."],
+["Nina","Leo, what time do you expect her?","Leo, que horas você espera que ela chegue?"],
+["Leo","Six. Why are you pulling my shirt? Oh. Hi, boss.","Às seis. Por que você está puxando minha camisa? Ah. Oi, chefe."]
+],
+"quiz":[
+["What did Grace tell them not to touch?",["The old coffee machine","The money","The wall"],"No que a Grace pediu para não encostarem?"],
+["What did Leo drop?",["An egg","A cup","A sandwich"],"O que o Leo deixou cair?"],
+["Who arrives at the end?",["Grace","A new customer","The police"],"Quem chega no final?"]
+]},
+"pattern":{
+"name":"will and 'll: offers and promises",
+"en":"Use will when you decide something now, offer help or make a promise. People usually say I'll, you'll, she'll. The negative is won't. The verb after will never changes.",
+"pt":"Use will quando decidir na hora, oferecer ajuda ou prometer: I'll do it, \"deixa que eu faço\". Em português a gente usa o presente, \"eu faço\", mas em inglês precisa do 'll. A negativa é won't. Depois de will vem o verbo puro, sem to e sem s. Para um plano que você já tinha, continue com going to.",
+"table":[["I'll do it.","Deixa que eu faço."],["I'll call you later.","Depois eu te ligo."],["She'll love it.","Ela vai amar."],["I won't tell Grace.","Não vou contar para a Grace."],["Will you help me?","Você me ajuda?"],["We won't be able to open.","Não vamos conseguir abrir."]],
+"traps":[
+["Don't get up, I open the window.","Don't get up, I'll open the window.","Em português \"eu abro a janela\" está no presente. Quando você se oferece para fazer algo em inglês, use I'll."],
+["I will to send it.","I will send it.","Depois de will não vai to."],
+["I will can go.","I will be able to go.","Can não vem depois de will. Use be able to."]
+],
+"drills":[
+["A: The phone! B: I ___ get it.",["will","am","will to"]],
+["I promise I ___ late tomorrow.",["won't be","don't be","won't to be"]],
+["Don't worry, the driver ___ wait for us.",["will","wills","will to"]],
+["A: This box is very big. B: Wait, ___ help you.",["I'll","I","I'm"]],
+["___ you help me with the door, please?",["Will","Are","Have"]],
+["She won't be ___ to come tonight.",["able","can","ability"]],
+["I won't ___ anything. I promise.",["touch","to touch","touching"]],
+["He'll ___ here at six.",["be","is","to be"]],
+["A: Coffee or tea? B: I ___ have tea, please.",["will","am","was"]],
+["I'll wash the cups while you ___ the floor.",["clean","will to clean","cleaning"]]
+]},
+"sound":{
+"name":"The L at the end",
+"en":"For the L in I'll, the tip of the tongue touches behind the top teeth and stays there. The lips do not become round.",
+"pt":"No Brasil o l no final da palavra vira \"u\": \"Brasiu\". Em inglês não. Encoste a ponta da língua atrás dos dentes de cima e deixe ela lá, sem fazer bico. É essa diferença que separa I de I'll, ou seja, \"eu\" de \"eu vou\". Treine na frente do espelho: os lábios não podem arredondar.",
+"pairs":[["I","I'll"],["you","you'll"],["we","we'll"],["code","cold"],["go","goal"],["toe","toll"]],
+"say":["I'll call.","We'll pay the bill.","You'll feel cold.","She'll tell Paul the whole deal.","I'll fill the bottle while you pull the table to the wall."]
+},
+"story":{
+"title":"The parrot",
+"text":[
+["Santiago is twelve and lives in Mexico. His neighbor, Mrs. Flores, went to visit her son for a week.","O Santiago tem doze anos e mora no México. A vizinha dele, a senhora Flores, foi passar uma semana com o filho."],
+["\"I'll take care of your parrot,\" Santiago said. \"I promise. You can trust me.\"","\"Eu cuido do seu papagaio\", disse o Santiago. \"Prometo. A senhora pode confiar em mim.\""],
+["The job was easy: food, water and a clean floor. The parrot was very quiet.","O trabalho era fácil: comida, água e chão limpo. O papagaio era bem quietinho."],
+["So Santiago took it home. His mother was happy to have a guest.","Aí o Santiago levou o bicho para casa. A mãe dele ficou feliz com o visitante."],
+["On Sunday Mrs. Flores came back. \"Hello, my love!\" she said to the parrot.","No domingo a senhora Flores voltou. \"Olá, meu amor!\", ela disse ao papagaio."],
+["The parrot looked at her and shouted, \"Santiago! Clean your room!\" Now Santiago will never be able to say his mother didn't tell him.","O papagaio olhou para ela e gritou: \"Santiago! Arruma o seu quarto!\" Agora o Santiago nunca vai poder dizer que a mãe não mandou."]
+],
+"quiz":[
+["Why did Mrs. Flores go away?",["To visit her son","To buy a parrot","To start a new job"],"Por que a senhora Flores viajou?"],
+["What did Santiago promise?",["To take care of the parrot","To clean her house","To visit her son"],"O que o Santiago prometeu?"],
+["Where did he take the parrot?",["To his home","To school","To the park"],"Para onde ele levou o papagaio?"],
+["What did the parrot learn?",["To tell Santiago to clean his room","To say hello to Mrs. Flores","To sing a song"],"O que o papagaio aprendeu?"]
+]},
+"speak":{
+"teen":{"task":"Your parents are going out. Promise to take care of the house.","pt":"Seus pais vão sair. Prometa que vai cuidar da casa.","ask":["We're going out. Who'll take care of your little sister?","What will you make for dinner?","Who will wash the dirty plates?"],"model":"Don't worry, I'll take care of her. I'll make some pasta and I'll wash the plates myself. I won't watch videos until she's in bed. You can trust me. If there's any trouble, I'll send you a message. Relax and have fun!","askPt":["Nós vamos sair. Quem vai cuidar da sua irmãzinha?","O que você vai fazer para o jantar?","Quem vai lavar os pratos sujos?"],"modelPt":"Não se preocupem, eu cuido dela. Vou fazer um macarrão e eu mesma vou lavar os pratos. Não vou ver vídeos até ela estar na cama. Podem confiar em mim. Se acontecer algum problema, mando uma mensagem. Relaxem e divirtam-se!"},
+"adult":{"task":"Your boss is in a hurry. Offer to help with the work.","pt":"Seu chefe está com pressa. Ofereça ajuda com o trabalho.","ask":["I have to leave now. Will you be able to finish the job today?","A customer is going to call. What will you tell her?","Can I expect your message tonight?"],"model":"Yes, don't worry. I'll finish the job before five. When the customer calls, I'll say you're out and take a message. I'll follow your list and I won't make any mistakes. I'll send you everything tonight, I promise. Hurry, or you'll miss your train!","askPt":["Tenho que sair agora. Você vai conseguir terminar o trabalho hoje?","Uma cliente vai ligar. O que você vai dizer a ela?","Posso esperar a sua mensagem hoje à noite?"],"modelPt":"Sim, não se preocupe. Vou terminar o trabalho antes das cinco. Quando a cliente ligar, vou dizer que você saiu e anotar o recado. Vou seguir a sua lista e não vou cometer nenhum erro. Vou mandar tudo hoje à noite, prometo. Corra, ou você vai perder o trem!"},
+"role":["a new worker","a nervous boss who is leaving for the day","offer to do things, make two promises and say goodbye"]
+},
+"write":["Your friend is away. Write and promise to take care of something.","Seu amigo está viajando. Escreva prometendo cuidar de alguma coisa.","Hi! Your flowers will be fine. I'll give them some water every morning, and I won't forget the little one in the bathroom! If a letter comes, I'll keep it for you. If it rains, I'll close your windows. When will you be back? I'll wait for you at the station!","Oi! Suas flores vão ficar bem. Vou dar água para elas toda manhã e não vou esquecer a pequenininha do banheiro! Se chegar uma carta, eu guardo para você. Se chover, eu fecho as suas janelas. Quando você volta? Vou te esperar na estação!"]
+}

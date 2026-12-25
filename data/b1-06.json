@@ -1,0 +1,120 @@
+{
+"id":"b1-06",
+"can":[["understand and share bad news","entender e contar uma má notícia"],["say what is done without saying who does it","dizer o que é feito sem dizer quem faz"],["talk about your neighborhood and your rights","falar do seu bairro e dos seus direitos"]],
+"words":[
+["news","notícia, notícias","I have some good news: I passed the test!","Tenho uma boa notícia: passei na prova!"],
+["owner","dono","The owner of the shop lives upstairs.","O dono da loja mora no andar de cima."],
+["own","possuir; próprio","My parents own their house, so they don't pay rent.","Meus pais são donos da casa, então não pagam aluguel."],
+["rent","aluguel; alugar","The rent is due on the first day of the month.","O aluguel vence no primeiro dia do mês."],
+["law","lei","It's against the law to park here.","É contra a lei estacionar aqui."],
+["lawyer","advogado","The lawyer explained our rights to us.","A advogada explicou os nossos direitos."],
+["government","governo","The government built a new hospital.","O governo construiu um hospital novo."],
+["public","público","This is a public park, so anyone can come in.","Este é um parque público, então qualquer um pode entrar."],
+["contract","contrato","Read the contract before you sign it.","Leia o contrato antes de assinar."],
+["build","construir","They're going to build a school on that corner.","Vão construir uma escola naquela esquina."],
+["destroy","destruir","The fire destroyed the old theater.","O fogo destruiu o velho teatro."],
+["damage","estragar; dano","The rain damaged the roof of our house.","A chuva estragou o telhado da nossa casa."],
+["community","comunidade","The whole community helped to clean the beach.","A comunidade inteira ajudou a limpar a praia."],
+["local","local, da região","I buy bread at a local bakery, two minutes from here.","Compro pão numa padaria do bairro, a dois minutos daqui."],
+["area","área, região","There aren't many buses in this area.","Não tem muito ônibus nesta região."],
+["property","propriedade, imóvel","You can't walk there. It's private property.","Não pode passar ali. É propriedade particular."],
+["business","negócio, empresa","My aunt has a small business that sells soap.","Minha tia tem um pequeno negócio que vende sabonete."],
+["force","obrigar; força","You can't force me to eat fish.","Você não pode me obrigar a comer peixe."],
+["allow","permitir","My parents don't allow phones at the dinner table.","Meus pais não permitem celular na mesa do jantar."],
+["refuse","recusar","I asked him to leave, but he refused.","Pedi para ele sair, mas ele se recusou."],
+["protect","proteger","A helmet protects your head.","O capacete protege a sua cabeça."],
+["save","salvar; economizar","The doctors saved his life.","Os médicos salvaram a vida dele."],
+["situation","situação","We're in a difficult situation: no money and no time.","Estamos numa situação difícil: sem dinheiro e sem tempo."],
+["court","tribunal, justiça","The neighbors took the company to court.","Os vizinhos levaram a empresa à justiça."],
+["rule","regra","There's one rule in our office: the last person out turns off the lights.","Tem uma regra no nosso escritório: quem sai por último apaga a luz."],
+["control","controlar; controle","He couldn't control the car on the wet road.","Ele não conseguiu controlar o carro na pista molhada."]
+],
+"chunks":[
+["Have you heard the news?","Você ficou sabendo?"],
+["I've got some bad news.","Tenho uma má notícia."],
+["They can't do that!","Eles não podem fazer isso!"],
+["Calm down and read it again.","Calma, lê de novo."],
+["Is that even allowed?","Isso pode, por acaso?"],
+["We're not giving up.","A gente não vai desistir."],
+["There's nothing we can do.","Não há nada que a gente possa fazer."],
+["It's none of your business.","Não é da sua conta."]
+],
+"scene":{
+"place":"The front of the Blue Door Café. An official letter is pinned to the blue door. Grace is reading it and Leo arrives on his bike.",
+"placePt":"A frente do café Blue Door. Uma carta oficial está presa na porta azul. A Grace está lendo e o Leo chega de bicicleta.",
+"lines":[
+["Leo","Morning! Is that a love letter on your door?","Bom dia! Isso na sua porta é carta de amor?"],
+["Grace","Not quite. Bad news. The building has been sold.","Não exatamente. Má notícia. O prédio foi vendido."],
+["Leo","Sold? Who was it sold to?","Vendido? Para quem?"],
+["Grace","A business I've never heard of. And the café will be closed in six months.","Uma empresa de que nunca ouvi falar. E o café vai ser fechado em seis meses."],
+["Leo","What? They can't do that! Is that even allowed?","O quê? Eles não podem fazer isso! Isso pode, por acaso?"],
+["Grace","It's their property, Leo. My contract ends in June.","O imóvel é deles, Leo. Meu contrato termina em junho."],
+["Leo","I refuse. I'll chain myself to the coffee machine.","Eu me recuso. Vou me acorrentar na máquina de café."],
+["Grace","You'll be forced to make coffee all day.","Você vai ser obrigado a fazer café o dia inteiro."],
+["Leo","Then we need a lawyer. A really angry one. We'll go to court!","Então a gente precisa de um advogado. Um bem bravo. Vamos à justiça!"],
+["Grace","Lawyers are paid by the hour. I'm paid by the cup.","Advogados são pagos por hora. Eu sou paga por xícara."],
+["Leo","This café is loved by the whole community. It has to be protected. It has to be saved!","Este café é amado pela comunidade inteira. Tem que ser protegido. Tem que ser salvo!"],
+["Grace","Half the local community owes me for breakfast.","Metade da comunidade aqui me deve café da manhã."],
+["Leo","How can you be so calm?","Como você consegue ficar tão calma?"],
+["Grace","I'm not. I've read it eleven times, and Priya's wedding is in July.","Não estou. Li isso onze vezes, e o casamento da Priya é em julho."],
+["Grace","And there's a second page. The old door will be removed.","E tem uma segunda página. A porta antiga vai ser retirada."],
+["Leo","Not the blue door. Okay, now it's war.","A porta azul não. Tá, agora é guerra."]
+],
+"quiz":[
+["What does the letter say?",["The building has been sold.","The rent will be lower.","The café has won a prize."],"O que a carta diz?"],
+["When does Grace's contract end?",["In June","In a year","Next week"],"Quando termina o contrato da Grace?"],
+["What will happen to the old door?",["It will be removed.","It will be painted red.","It will be given to Leo."],"O que vai acontecer com a porta antiga?"]
+]},
+"pattern":{
+"name":"The passive: is made, was sold, will be closed",
+"en":"Use be + past participle when what happens is more important than who does it. The tense goes in the verb be: is sold, was sold, will be sold.",
+"pt":"É a nossa voz passiva: o prédio foi vendido. O verbo be mostra o tempo (is, was, will be) e o outro verbo fica no particípio. Para dizer quem fez, use by. Em português a gente também fala \"venderam o prédio\" ou \"vende-se\"; em inglês, em avisos e notícias, a passiva é o caminho mais comum.",
+"table":[["The tickets have been sold.","Os ingressos foram vendidos."],["The road will be closed.","A estrada vai ser fechada."],["The door was painted by hand.","A porta foi pintada à mão."],["Dogs aren't allowed here.","Não é permitido cachorro aqui."],["The bread is made every morning.","O pão é feito toda manhã."],["When was this house built?","Quando esta casa foi construída?"]],
+"traps":[
+["Sells this house.","This house is for sale.","\"Vende-se\" não vira um verbo sozinho. Em inglês a placa diz For sale."],
+["The house was build in 1920.","The house was built in 1920.","Depois de was vem o particípio: built, e não build."],
+["My phone stole yesterday.","My phone was stolen yesterday.","O celular não roubou nada. Precisa de was antes do particípio."]
+],
+"drills":[
+["The building ___ sold last week.",["was","is","has"]],
+["The street will ___ closed on Saturday.",["be","been","being"]],
+["The letter ___ on the door this morning.",["was put","put","was putting"]],
+["English ___ in many countries.",["is spoken","speaks","is speak"]],
+["The old theater has ___ destroyed.",["been","be","was"]],
+["This song was written ___ a local band.",["by","of","from"]],
+["A: When was that bridge ___? B: In 1960.",["built","build","building"]],
+["Smoking is not ___ in this area.",["allowed","allow","allowing"]],
+["These shoes ___ made in Italy.",["are","is","do"]],
+["The rules ___ changed next year.",["will be","will","are being been"]]
+]},
+"sound":{
+"name":"Stress moves in long words",
+"en":"In word families, the strong syllable can move: PHOtograph, but phoTOGraphy.",
+"pt":"Não leve a força de uma palavra para a outra. PHO-to-graph tem a força no começo; pho-TOG-ra-phy tem no meio, e as vogais vizinhas ficam fracas, quase um \"â\". Fale a sílaba forte mais alta e mais longa e passe rápido pelas outras.",
+"pairs":[["photograph","photography"],["economy","economic"],["politics","political"],["product","production"],["compete","competition"],["person","personality"]],
+"say":["A photograph.","She loves photography.","The local economy is bad.","It's a political competition.","The production of this product is important for the economy."]
+},
+"story":{
+"title":"Story of the week: the bakery on the corner",
+"text":[
+["Today's story was sent by Camila, from a town in Colombia.","A história de hoje foi enviada pela Camila, de uma cidade da Colômbia."],
+["Her grandmother, Rosa, had a small bakery for thirty years. It wasn't a big business, but it was known in the whole area. The bread was made at four in the morning, and children with no money were never sent away.","A avó dela, Rosa, teve uma padaria pequena por trinta anos. Não era um grande negócio, mas era conhecida em toda a região. O pão era feito às quatro da manhã, e criança sem dinheiro nunca era mandada embora."],
+["Last year, bad news arrived. The property had been sold. Rosa was told to pay double the rent or leave in two months. She didn't own the walls, and she couldn't afford a lawyer.","No ano passado chegou uma má notícia. O imóvel tinha sido vendido. Disseram à Rosa que pagasse o dobro de aluguel ou saísse em dois meses. As paredes não eram dela, e ela não tinha dinheiro para um advogado."],
+["The community was furious. Letters were written to the local government, and a protest was organized. Signs were put in every window. Nothing changed.","A comunidade ficou furiosa. Cartas foram escritas ao governo local, e um protesto foi organizado. Cartazes foram colocados em todas as janelas. Nada mudou."],
+["Then the new owner arrived, a young man in an expensive suit. Rosa refused to offer him coffee.","Então chegou o novo dono, um rapaz de terno caro. A Rosa se recusou a oferecer café."],
+["He asked for a sweet roll, and said, \"I still owe you about five hundred of these.\"","Ele pediu um pão doce e disse: \"Ainda devo à senhora uns quinhentos desses.\""],
+["The contract was changed that afternoon.","O contrato foi mudado naquela tarde."]
+],
+"quiz":[
+["What did Rosa have for thirty years?",["A bakery","A bookshop","A hotel"],"O que a Rosa teve por trinta anos?"],
+["What bad news did she get?",["The property had been sold.","The bakery had been damaged by fire.","Her bread was not allowed."],"Que má notícia ela recebeu?"],
+["What did the community do?",["They wrote letters and protested.","They bought the building.","They did nothing at all."],"O que a comunidade fez?"],
+["Who was the new owner?",["A man who got free bread as a child","A man from the government","Rosa's son"],"Quem era o novo dono?"]
+]},
+"speak":{
+"teen":{"task":"A park or sports court near your school is going to be closed. Tell a friend the news.","pt":"Uma praça ou quadra perto da sua escola vai ser fechada. Conte a notícia para um amigo.","ask":["Have you heard the news about the park?","Why is it being closed?","What can we do to save it?"],"model":"I've got some bad news. The sports court near our school will be closed in March. The property was sold, and the new owner is going to build a parking lot there. They say it was damaged by the rain, but it can be repaired. We're not giving up! Letters can be sent to the local government, and the whole community can help. We have to protect our area."},
+"adult":{"task":"You've received a letter: your rent is going up a lot. Explain the situation to a friend.","pt":"Você recebeu uma carta: seu aluguel vai subir muito. Explique a situação a um amigo.","ask":["You look worried. What's happened?","Is that allowed by your contract?","So what's your plan now?"],"model":"I've had some bad news. My building was sold, and the new owner has sent a letter. The rent will be raised next month, and dogs won't be allowed. I don't think that's legal. My contract was signed in May, and it says the rent can't be changed for a year. I refuse to pay more. I'm going to talk to a lawyer, and if I'm forced to, I'll go to court."},
+"role":["a tenant who has just received a letter","a neighbor who gets very angry","explain what the letter says, what will happen and what can be done"]
+},
+"write":["Write a short news item about a change in your neighborhood.","Escreva uma notícia curta sobre uma mudança no seu bairro.","The old cinema on Flower Street has been sold. It was built in 1952, and many people here saw their first film there. The new owner is a supermarket company. The cinema will be closed in August, and the building may be destroyed. A meeting was organized by local people last Sunday. They want the building to be protected, and two thousand names have already been collected."]
+}

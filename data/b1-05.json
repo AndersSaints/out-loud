@@ -1,0 +1,122 @@
+{
+"id":"b1-05",
+"can":[["say how sure you are about something","dizer o quanto você tem certeza de uma coisa"],["use clues to guess what happened","usar pistas para adivinhar o que aconteceu"],["report a mystery from your own life","contar um mistério da sua própria vida"]],
+"words":[
+["might","pode ser que","Take a jacket. It might get cold later.","Leve uma jaqueta. Pode ser que esfrie mais tarde."],
+["may","pode ser que; pode","The museum may be closed on Mondays.","Pode ser que o museu feche às segundas."],
+["clue","pista","The wet shoes are a clue: he was outside.","Os sapatos molhados são uma pista: ele estava lá fora."],
+["evidence","evidências, prova","The police have no evidence against him.","A polícia não tem provas contra ele."],
+["proof","prova","This ticket is proof that I paid.","Este bilhete é a prova de que eu paguei."],
+["suppose","supor, imaginar","I suppose she's still at work. Her car isn't here.","Imagino que ela ainda esteja no trabalho. O carro dela não está aqui."],
+["imagine","imaginar","Close your eyes and imagine a quiet beach.","Feche os olhos e imagine uma praia tranquila."],
+["realize","perceber, se dar conta","I didn't realize it was so late!","Não percebi que já era tão tarde!"],
+["notice","notar, perceber","Did you notice her new haircut?","Você notou o corte de cabelo novo dela?"],
+["recognize","reconhecer","I didn't recognize you with glasses.","Não reconheci você de óculos."],
+["wonder","se perguntar","I wonder where my old friends live now.","Fico me perguntando onde meus velhos amigos moram hoje."],
+["sense","sentido","Read it again slowly. Now it makes sense.","Leia de novo devagar. Agora faz sentido."],
+["reason","motivo, razão","What's the reason for the delay?","Qual é o motivo do atraso?"],
+["fact","fato","It's a fact that water freezes at zero.","É um fato que a água congela a zero grau."],
+["detail","detalhe","Tell me everything. Don't leave out any detail.","Me conta tudo. Não deixe de fora nenhum detalhe."],
+["certain","certo, seguro","Are you certain that you locked the door?","Você tem certeza de que trancou a porta?"],
+["clear","claro","The instructions aren't clear. I don't understand them.","As instruções não são claras. Não entendo."],
+["obvious","óbvio","It's obvious that he likes you. He smiles all the time.","É óbvio que ele gosta de você. Ele sorri o tempo todo."],
+["definitely","com certeza","I'm definitely coming. I've already bought my ticket.","Com certeza eu vou. Já comprei a passagem."],
+["perhaps","talvez","Perhaps the shop is open tomorrow.","Talvez a loja abra amanhã."],
+["possibly","possivelmente, talvez","Can you possibly help me? I can't do it alone.","Será que você poderia me ajudar? Não consigo sozinho."],
+["exactly","exatamente","The train arrived at exactly six o'clock.","O trem chegou exatamente às seis."],
+["mystery","mistério","Where my socks go is a complete mystery.","Para onde vão as minhas meias é um mistério total."],
+["missing","desaparecido; que falta","One page is missing from this book.","Está faltando uma página neste livro."],
+["search","procurar; busca","We searched the whole house for the keys.","Procuramos as chaves pela casa toda."],
+["appear","aparecer","Stars appear in the sky at night.","As estrelas aparecem no céu à noite."],
+["disappear","desaparecer","Why do my socks always disappear?","Por que as minhas meias sempre desaparecem?"],
+["case","caso","The police closed the case last week.","A polícia encerrou o caso na semana passada."],
+["detective","detetive","The detective looked at the floor and found a clue.","O detetive olhou o chão e achou uma pista."]
+],
+"chunks":[
+["It must be a mistake.","Deve ser um engano."],
+["That can't be right.","Não pode ser."],
+["You might be right.","Pode ser que você tenha razão."],
+["That makes sense.","Faz sentido."],
+["Your guess is as good as mine.","Sei tanto quanto você."],
+["What makes you think that?","Por que você acha isso?"],
+["Now that you mention it…","Agora que você falou…"],
+["I wonder why.","Queria saber por quê."]
+],
+"scene":{
+"place":"Nina's apartment, after the radio show. Leo has a magnifying glass and a hat that is too small.",
+"placePt":"O apartamento da Nina, depois do programa de rádio. O Leo está com uma lupa e um chapéu pequeno demais.",
+"lines":[
+["Nina","Somebody called the station! An old lady, Mrs. Bell.","Ligaram para a rádio! Uma senhora, a Sra. Bell."],
+["Leo","It must be Clara! Case closed. I'm a great detective.","Só pode ser a Clara! Caso encerrado. Sou um grande detetive."],
+["Nina","It can't be Clara. Mrs. Bell is from here, and she's ninety.","Não pode ser a Clara. A Sra. Bell é daqui e tem noventa anos."],
+["Leo","Okay, case open. What did she say?","Tá, caso reaberto. O que ela disse?"],
+["Nina","She remembers a young woman called Clara, from Recife, who worked at the café in 1987.","Ela se lembra de uma moça chamada Clara, de Recife, que trabalhou no café em 1987."],
+["Leo","Recife! Are you certain?","Recife! Você tem certeza?"],
+["Nina","Yes. So the woman in the photo must be Clara. C., 1987.","Tenho. Então a mulher da foto deve ser a Clara. C., 1987."],
+["Leo","And Clara had a cup, and the tape was in your apartment. So she might be… you!","E a Clara tinha uma xícara, e a fita estava no seu apartamento. Então ela pode ser… você!"],
+["Nina","Leo, I was born eighteen years later.","Leo, eu nasci dezoito anos depois."],
+["Leo","That's a detail. A good detective needs proof, not details.","Isso é um detalhe. Um bom detetive precisa de provas, não de detalhes."],
+["Nina","But she must have lived here. Why else was the box under my bed?","Mas ela só pode ter morado aqui. Por que mais a caixa estaria embaixo da minha cama?"],
+["Leo","That makes sense. It's our first real clue. She could still be alive, you know.","Faz sentido. É a nossa primeira pista de verdade. Ela pode ainda estar viva, sabia?"],
+["Nina","She'd be about seventy. She might be in Brazil, or she might be anywhere.","Ela teria uns setenta. Pode estar no Brasil ou em qualquer lugar."],
+["Leo","I wonder why she left the tape behind. It's a weird thing to forget.","Fico pensando por que ela deixou a fita para trás. É uma coisa estranha de esquecer."],
+["Nina","Perhaps she didn't forget it. Perhaps she never heard it. That's the real mystery.","Talvez ela não tenha esquecido. Talvez nunca tenha escutado. Esse é o verdadeiro mistério."]
+],
+"quiz":[
+["Who called the radio station?",["An old lady who remembers Clara","Clara herself","Arthur Hale"],"Quem ligou para a rádio?"],
+["Why can't the old lady be Clara?",["She is from the harbor city and she is ninety.","She has never been to the café.","She sounds like a young girl."],"Por que a senhora não pode ser a Clara?"],
+["What does Nina think at the end?",["Maybe Clara never heard the tape.","Clara is certainly in Recife.","Leo is a great detective."],"O que a Nina pensa no final?"]
+]},
+"pattern":{
+"name":"must, might, could, can't",
+"en":"Use must when you're almost sure it's true, and can't when you're almost sure it's not. Use might, may or could when it's only possible.",
+"pt":"É o nosso \"deve ser\", \"pode ser\" e \"não pode ser\". Must é quase certeza: She must be tired. Might, may e could são uma possibilidade. Para dizer que algo é impossível use can't, e não mustn't, que quer dizer \"é proibido\". Depois desses verbos, o outro vem sem to.",
+"table":[["It must be her.","Deve ser ela."],["It can't be her.","Não pode ser ela."],["She might be asleep.","Pode ser que ela esteja dormindo."],["He could be at home.","Ele pode estar em casa."],["You must be hungry.","Você deve estar com fome."],["They may not know.","Pode ser que eles não saibam."]],
+"traps":[
+["She must to be at work.","She must be at work.","Depois de must, might, may, could e can't o verbo vem sem to."],
+["He mustn't be twenty. He has grandchildren!","He can't be twenty. He has grandchildren!","\"Não pode ser\" é can't. Mustn't quer dizer que é proibido."],
+["Can be that she is sick.","She might be sick.","\"Pode ser que\" não se traduz palavra por palavra. Use might antes do verbo."]
+],
+"drills":[
+["You've worked for twelve hours. You ___ be tired.",["must","can't","mustn't"]],
+["He's just had two big pizzas. He ___ be hungry.",["can't","must","has to"]],
+["I'm not sure where Ana is. She ___ be at the library.",["might","can't","mustn't"]],
+["That ___ be Tom. He's in Japan this week.",["can't","must","has to"]],
+["A: Whose bag is this? B: It ___ be Sara's. Her name is on it.",["must","can't","mustn't"]],
+["It might ___ tonight, so take an umbrella.",["rain","to rain","rains"]],
+["She ___ know the answer, or she might not. Ask her.",["may","must","can't"]],
+["The keys could ___ in the car, but I haven't checked.",["be","to be","is"]],
+["They have five houses and a boat. They ___ be poor.",["can't","must","don't"]],
+["The lights are on, so somebody ___ be in there.",["must","can't","isn't"]]
+]},
+"sound":{
+"name":"T and D disappear",
+"en":"A t or d between two consonants often disappears: must be sounds like mus' be, last night like las' night.",
+"pt":"Entre duas consoantes, o t e o d quase somem. Não tente pronunciar os dois sons e muito menos colocar um \"i\" no meio (\"másti bi\"). Diga o s e passe direto para o b: mus-be, las-night. Na fala de todo dia é assim, e é por isso que parece que falta um pedaço.",
+"pairs":[["It must be blue.","It may be blue."],["He must be late.","He may be late."],["It's next door.","It's near the door."],["I can't go.","I can go."],["He left me.","He let me."],["She missed me.","She misses me."]],
+"say":["Last night.","It must be cold.","I can't believe it.","The first day must be the hardest.","My best friend must be the last person to know."]
+},
+"story":{
+"title":"Story of the week: the night thief",
+"text":[
+["This week, Ravi, who sells fruit in a small town in India, tells us about a mystery.","Nesta semana, o Ravi, que vende frutas numa cidadezinha da Índia, conta um mistério para a gente."],
+["Every morning, one banana was missing from his shop. The door was locked, nothing was broken, and all the money was still there.","Toda manhã, faltava uma banana na loja dele. A porta estava trancada, nada estava quebrado e o dinheiro continuava todo lá."],
+["\"It must be my son,\" he thought. But his son can't stand bananas. His wife then suggested a hungry ghost, but Ravi wanted evidence.","\"Deve ser o meu filho\", ele pensou. Mas o filho dele não suporta banana. A mulher dele então sugeriu um fantasma com fome, mas o Ravi queria provas."],
+["He searched for clues. He noticed a small open window, and something green on the floor. It might be a leaf. It could be paper.","Ele procurou pistas. Notou uma janelinha aberta e uma coisa verde no chão. Podia ser uma folha. Podia ser papel."],
+["One night he slept in the shop. At exactly four o'clock, a voice said, \"Good morning, Ravi!\" He nearly fell off his chair.","Uma noite ele dormiu na loja. Às quatro em ponto, uma voz disse: \"Bom dia, Ravi!\" Ele quase caiu da cadeira."],
+["It was a parrot. A green one. It ate its banana, said thank you, and left.","Era um papagaio. Verde. Ele comeu a banana dele, agradeceu e foi embora."],
+["Ravi recognized the voice immediately. It was his neighbor's bird. Now the neighbor pays for seven bananas every Friday.","O Ravi reconheceu a voz na hora. Era o pássaro do vizinho. Agora o vizinho paga sete bananas toda sexta."]
+],
+"quiz":[
+["What was missing every morning?",["A banana","A leaf","Some money"],"O que sumia toda manhã?"],
+["Why couldn't it be Ravi's son?",["He can't stand bananas.","He was in another country.","He had no key."],"Por que não podia ser o filho do Ravi?"],
+["What did the voice say?",["Good morning, Ravi!","Where is the banana?","Close the window!"],"O que a voz disse?"],
+["Who was the thief?",["The neighbor's parrot","The neighbor","Ravi's son"],"Quem era o ladrão?"]
+]},
+"speak":{
+"teen":{"task":"Your backpack has disappeared after class. Think with a friend about what happened.","pt":"Sua mochila sumiu depois da aula. Pense com um amigo no que aconteceu.","ask":["Your backpack is missing! Where could it be?","Could somebody else have the same one?","Why do you think so?"],"model":"I have no idea, but it must be in the school. I definitely had it at lunch. It might be in the library, or perhaps I left it in the gym. It can't be on the bus, because I haven't taken the bus yet. Now that you mention it, Pedro has a similar one, so he may have mine. I notice details: mine has a red key ring, and his doesn't. Let's search the gym first."},
+"adult":{"task":"A coworker hasn't come to the morning meeting, and nobody knows why. Guess the reason with your team.","pt":"Um colega não apareceu na reunião da manhã e ninguém sabe por quê. Adivinhe o motivo com a equipe.","ask":["Marcos isn't here. Where do you think he is?","Could he be at home sick?","So what should we do?"],"model":"I'm not certain, but he must be on his way. His car isn't here, and he's definitely not on vacation, because I saw the schedule. He might be stuck in traffic. He can't be sick: he sent me a funny video an hour ago. Perhaps he didn't realize the meeting was so early. That makes sense, because we changed the time. Let's call him before we start."},
+"role":["a detective who looks for clues","a friend who has lost something","ask about details and say what must, might and can't be true"]
+},
+"write":["Something has disappeared at home. Write about what may have caused it.","Alguma coisa sumiu na sua casa. Escreva sobre o que pode ter causado isso.","There's a mystery in my house: the cookies disappear every night. It can't be my mother, because she's on a diet. It might be my father, but he always falls asleep early. The evidence is clear: there are crumbs on the sofa and a glass of milk in the sink. My brother drinks milk at night and nobody else does. It must be him. I only need proof."]
+}

@@ -1,0 +1,571 @@
+{
+  "id": "c2-06",
+  "can": [
+    [
+      "choose between words that almost mean the same",
+      "escolher entre palavras quase sinônimas"
+    ],
+    [
+      "praise or criticize through your choice of word",
+      "elogiar ou criticar pela escolha da palavra"
+    ],
+    [
+      "say exactly how someone looked, walked or behaved",
+      "dizer exatamente como alguém olhou, andou ou se comportou"
+    ]
+  ],
+  "words": [
+    [
+      "historic",
+      "histórico (marcante)",
+      "The day they signed was historic. Everyone remembers it.",
+      "important in history"
+    ],
+    [
+      "historical",
+      "histórico (do passado)",
+      "She reads historical novels about old Rome.",
+      "connected with the past or its study"
+    ],
+    [
+      "economical",
+      "econômico (que gasta pouco)",
+      "This little car is very economical on long trips.",
+      "using little money or fuel"
+    ],
+    [
+      "sensible",
+      "sensato",
+      "Wear sensible shoes. We'll walk all day.",
+      "practical and reasonable"
+    ],
+    [
+      "slim",
+      "esbelto, magro",
+      "She looks slim and healthy after a year of swimming.",
+      "thin in an attractive way"
+    ],
+    [
+      "skinny",
+      "magricela, magro",
+      "The poor cat was so skinny you could see its ribs.",
+      "very thin, often too thin"
+    ],
+    [
+      "childish",
+      "infantil (imaturo)",
+      "Stop sulking. It's childish.",
+      "silly and immature, in a bad way"
+    ],
+    [
+      "childlike",
+      "de criança (puro)",
+      "He has a childlike joy when he sees snow.",
+      "like a child, in a good way"
+    ],
+    [
+      "nosy",
+      "enxerido",
+      "Our nosy neighbor counts our visitors.",
+      "too interested in other people's business"
+    ],
+    [
+      "thrifty",
+      "poupador, econômico",
+      "My thrifty aunt washes and reuses gift paper.",
+      "careful and clever with money"
+    ],
+    [
+      "pushy",
+      "insistente",
+      "The pushy salesman wouldn't let us leave.",
+      "trying too hard to make people do things"
+    ],
+    [
+      "stroll",
+      "passear sem pressa",
+      "We like to stroll along the pier after dinner.",
+      "walk slowly for pleasure"
+    ],
+    [
+      "wander",
+      "perambular",
+      "I love to wander around a new city with no map.",
+      "walk with no fixed direction"
+    ],
+    [
+      "glance",
+      "olhar de relance",
+      "He glanced at his watch and kept talking.",
+      "look very quickly"
+    ],
+    [
+      "stare",
+      "encarar",
+      "It's rude to stare at people on the bus.",
+      "look for a long time without moving your eyes"
+    ],
+    [
+      "giggle",
+      "dar risadinha",
+      "The two girls began to giggle during the speech.",
+      "laugh in small, silly bursts"
+    ],
+    [
+      "subtle",
+      "sutil",
+      "There's a subtle taste of orange in this cake.",
+      "not obvious, easy to miss"
+    ],
+    [
+      "blatant",
+      "descarado",
+      "That was a blatant lie. I saw you do it.",
+      "very obvious and shameless"
+    ],
+    [
+      "meticulous",
+      "meticuloso",
+      "He's meticulous and checks every number three times.",
+      "extremely careful with details"
+    ],
+    [
+      "picky",
+      "chato para escolher",
+      "My son is picky and won't touch green food.",
+      "hard to please"
+    ]
+  ],
+  "chunks": [
+    [
+      "That's not quite the word.",
+      "Não é bem essa a palavra."
+    ],
+    [
+      "It sounds a bit negative.",
+      "Soa meio negativo."
+    ],
+    [
+      "I wouldn't go that far.",
+      "Eu não chegaria a tanto."
+    ],
+    [
+      "There's a subtle difference.",
+      "Tem uma diferença sutil."
+    ],
+    [
+      "Depends what you mean.",
+      "Depende do que você quer dizer."
+    ],
+    [
+      "Call it what it is.",
+      "Chame as coisas pelo nome."
+    ],
+    [
+      "Now you're just being picky.",
+      "Agora você está só sendo chato."
+    ],
+    [
+      "That's the word I was after.",
+      "Era essa a palavra que eu queria."
+    ]
+  ],
+  "scene": {
+    "place": "A café table covered in crossed-out cards. The new sign beside the blue door has room for twelve words.",
+    "placePt": "Uma mesa do café coberta de cartões riscados. Na nova placa ao lado da porta azul cabem doze palavras.",
+    "lines": [
+      [
+        "Grace",
+        "Twelve words. The sign maker charges for thirteen.",
+        ""
+      ],
+      [
+        "Leo",
+        "\"Historic café. Blue door. Very old. Very good. Coffee.\" Done.",
+        ""
+      ],
+      [
+        "Nina",
+        "Historic? Did a king sleep here?",
+        ""
+      ],
+      [
+        "Grace",
+        "Your building's historical. A treaty signed in the loo would make it historic.",
+        ""
+      ],
+      [
+        "Leo",
+        "Fine. \"Tiny historical café.\"",
+        ""
+      ],
+      [
+        "Grace",
+        "Tiny! I beg your pardon.",
+        ""
+      ],
+      [
+        "Nina",
+        "Cozy. Tiny is a problem, cozy is why you stay.",
+        ""
+      ],
+      [
+        "Leo",
+        "So cozy is tiny with a lawyer.",
+        ""
+      ],
+      [
+        "Nina",
+        "What about \"opened by Arthur Hale, who waited\"?",
+        ""
+      ],
+      [
+        "Grace",
+        "It's subtle. I like it. But then comes every nosy person's favorite question: waited for what?",
+        ""
+      ],
+      [
+        "Leo",
+        "Good. Let 'em wander in and ask.",
+        ""
+      ],
+      [
+        "Grace",
+        "And stare at my customers? No.",
+        ""
+      ],
+      [
+        "Leo",
+        "\"Economical coffee.\"",
+        ""
+      ],
+      [
+        "Nina",
+        "That sounds like we count the beans.",
+        ""
+      ],
+      [
+        "Leo",
+        "Grace does count the beans.",
+        ""
+      ],
+      [
+        "Grace",
+        "I'm thrifty. And meticulous. There's a difference.",
+        ""
+      ],
+      [
+        "Leo",
+        "Yeah. About thirty beans a day.",
+        ""
+      ],
+      [
+        "Nina",
+        "Okay, don't giggle. \"A door painted blue for someone. Come in. She just might.\"",
+        ""
+      ],
+      [
+        "Grace",
+        "...That's eleven.",
+        ""
+      ],
+      [
+        "Leo",
+        "So we got one left. \"Skinny.\"",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "Why doesn't the word historic fit the café, according to Grace?",
+        [
+          "Nothing of great importance to history happened there.",
+          "The building isn't old.",
+          "The sign maker can't spell it."
+        ],
+        ""
+      ],
+      [
+        "Why does Nina prefer cozy to tiny?",
+        [
+          "Cozy makes the small size sound pleasant.",
+          "Cozy is a shorter word.",
+          "The café is actually large."
+        ],
+        ""
+      ],
+      [
+        "What does Leo suggest for the twelfth word, in his usual way?",
+        [
+          "Something that ruins the mood",
+          "The date the café opened",
+          "Grace's name"
+        ],
+        ""
+      ]
+    ]
+  },
+  "pattern": {
+    "name": "Near-synonyms: slim or skinny, curious or nosy",
+    "en": "Two words can describe the same fact with a different opinion. Slim is praise, skinny often isn't. Curious is fine, nosy is a complaint. Ask yourself: is the word kind, neutral or critical?",
+    "pt": "Palavras quase iguais carregam opiniões diferentes. Em português é como \"econômico\" e \"pão-duro\": o fato é o mesmo, o julgamento muda. Thrifty é elogio, stingy é crítica. Antes de usar uma palavra, pergunte se ela é gentil, neutra ou negativa. Cuidado também com sensible, que quer dizer sensato, e não sensível.",
+    "table": [
+      [
+        "She's curious. / She's nosy.",
+        "Ela é curiosa. / Ela é enxerida."
+      ],
+      [
+        "He's slim. / He's skinny.",
+        "Ele é esbelto. / Ele é magricela."
+      ],
+      [
+        "How childlike! / How childish!",
+        "Que pureza de criança! / Que infantilidade!"
+      ],
+      [
+        "I'm thrifty. / You're stingy.",
+        "Eu sou econômico. / Você é pão-duro."
+      ],
+      [
+        "She's confident. / She's pushy.",
+        "Ela é segura. / Ela é insistente."
+      ],
+      [
+        "A historic win. / A historical film.",
+        "Uma vitória histórica. / Um filme de época."
+      ]
+    ],
+    "traps": [
+      [
+        "She's very sensible. She cried at the movie.",
+        "She's very sensitive. She cried at the movie.",
+        "Sensible é sensato, pé no chão. Quem se emociona fácil é sensitive."
+      ],
+      [
+        "That washing machine isn't very economic with water.",
+        "That washing machine isn't very economical with water.",
+        "Economic é sobre a economia de um país. O que gasta pouco é economical."
+      ],
+      [
+        "He's such a nosy child. He keeps asking how stars are made.",
+        "He's such a curious child. He keeps asking how stars are made.",
+        "Nosy é enxerido, quem se mete na vida dos outros. Quem quer entender o mundo é curious, e isso é elogio."
+      ]
+    ],
+    "drills": [
+      [
+        "Stop reading over my shoulder. You're so ___!",
+        [
+          "nosy",
+          "thrifty",
+          "slim"
+        ]
+      ],
+      [
+        "Throwing your food because you lost? That's so ___.",
+        [
+          "childish",
+          "childlike",
+          "childhood"
+        ]
+      ],
+      [
+        "Saving a little before you travel is the ___ thing to do.",
+        [
+          "sensible",
+          "sensitive",
+          "sensational"
+        ]
+      ],
+      [
+        "A hybrid bus is more ___ to run. It uses half the fuel.",
+        [
+          "economical",
+          "economic",
+          "economics"
+        ]
+      ],
+      [
+        "The moon landing was a ___ moment.",
+        [
+          "historic",
+          "historian",
+          "history"
+        ]
+      ],
+      [
+        "He ___ at me for a full minute without saying a word.",
+        [
+          "stared",
+          "glanced",
+          "glimpsed"
+        ]
+      ],
+      [
+        "I only ___ at the headline on my way out. I didn't read it.",
+        [
+          "glanced",
+          "wandered",
+          "strolled"
+        ]
+      ],
+      [
+        "We had no plans, so we ___ around the old town all afternoon.",
+        [
+          "wandered",
+          "wondered",
+          "wounded"
+        ]
+      ],
+      [
+        "She copied my essay word for word, name and all. That's ___ cheating.",
+        [
+          "blatant",
+          "subtle",
+          "discreet"
+        ]
+      ],
+      [
+        "My sister's so ___ she sends back soup if it has one leaf in it.",
+        [
+          "picky",
+          "thrifty",
+          "childlike"
+        ]
+      ]
+    ]
+  },
+  "sound": {
+    "name": "Close words",
+    "en": "Some pairs differ by one small part at the end or one vowel. Say the ending fully and put the stress in the right place: hisTORic, hisTORical, ecoNOMic, ecoNOMical.",
+    "pt": "Essas palavras se parecem tanto que o ouvinte decide pelo final. Pronuncie o al de historical e economical bem curtinho, um \"âl\" fraco, com a ponta da língua subindo para o céu da boca, sem virar \"au\". Em sensible e sensitive, mude o fim: \"sen-sâ-bâl\" e \"sen-sâ-tiv\", sem soltar um \"i\" depois do v. Já stationary (parado) e stationery (artigos de papelaria) soam iguais, e aí quem salva é o contexto.",
+    "pairs": [
+      [
+        "historic",
+        "historical"
+      ],
+      [
+        "sensible",
+        "sensitive"
+      ],
+      [
+        "economic",
+        "economical"
+      ],
+      [
+        "classic",
+        "classical"
+      ],
+      [
+        "continual",
+        "continuous"
+      ],
+      [
+        "childish",
+        "childlike"
+      ]
+    ],
+    "say": [
+      "It's a classic.",
+      "She likes classical music.",
+      "A sensible person can also be sensitive.",
+      "The economic news made us more economical.",
+      "It was a historic day for a small historical society with very sensitive microphones."
+    ]
+  },
+  "story": {
+    "title": "Full of character",
+    "text": [
+      [
+        "Our story of the week is from Wanjiru, 37, a real estate agent in Nairobi. For twelve years her job was to find the kind word. A tiny apartment was cozy. A noisy one was lively. A house falling down was full of character, and a kitchen you could cross without moving your feet was economical.",
+        ""
+      ],
+      [
+        "She was very good at it. Then her own mother's house had to be sold, the yellow one with the lemon tree, and Wanjiru sat down to write the ad. She typed \"charming.\" She deleted it. She had used charming the week before for a bathroom with no window.",
+        ""
+      ],
+      [
+        "So she tried something she'd never done at work. She wrote what was true. The roof is sound but old. The third step complains. The neighbor, Mrs. Otieno, is nosy, and she will also notice if you don't come home. The garden is small, and a child can get lost in it for a whole afternoon.",
+        ""
+      ],
+      [
+        "Her manager called it blatant sabotage. Who advertises a nosy neighbor? He told her to make it subtle, or better, to make it disappear. She posted it anyway, on her own page.",
+        ""
+      ],
+      [
+        "Within a week she had thirty calls, more than for any house that year. One couple came twice. They barely glanced at the roof. They asked to meet Mrs. Otieno, who had, naturally, been watching from behind the curtain the whole time. She came out, stared at them for quite a while, and asked if they ate lemons.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "What was Wanjiru's skill at work?",
+        [
+          "Making weak points sound attractive",
+          "Repairing old houses",
+          "Finding quiet neighborhoods"
+        ],
+        ""
+      ],
+      [
+        "Why did she delete \"charming\"?",
+        [
+          "She had used it for something with no charm.",
+          "Her mother disliked the word.",
+          "Her manager had banned it."
+        ],
+        ""
+      ],
+      [
+        "What did her manager think of the honest ad?",
+        [
+          "That it would ruin the sale",
+          "That it was her best work",
+          "That it was too short"
+        ],
+        ""
+      ],
+      [
+        "What happened after she posted it?",
+        [
+          "Many people called, and one couple wanted to meet the neighbor.",
+          "Nobody called for a month.",
+          "The neighbor bought the house."
+        ],
+        ""
+      ]
+    ]
+  },
+  "speak": {
+    "teen": {
+      "task": "Describe two classmates or characters who are similar but different, choosing words carefully.",
+      "pt": "Descreva dois colegas ou personagens parecidos mas diferentes, escolhendo bem as palavras.",
+      "ask": [
+        "What are they like?",
+        "Isn't one of them just nosy?",
+        "Which one would you trust with a secret, and why?"
+      ],
+      "model": "My two examples are from a series I love, Dani and Theo. Both ask a lot of questions, but Dani's curious and Theo's nosy. Dani asks because she wants to help. Theo reads your phone. Theo's also a bit childish: he giggles when the teacher drops something. Dani has a childlike side, which is different. She'll stare at a snail for ten minutes because it's amazing. Theo only glances at things unless there's gossip in them. I'd trust Dani with a secret. She's sensible, and her reactions are subtle. With Theo, it would be on the wall by lunch, in huge capital letters. I wouldn't go as far as calling him bad, just very busy with other people."
+    },
+    "adult": {
+      "task": "Give a fair but honest reference about a coworker who has strengths and faults.",
+      "pt": "Dê uma referência justa e honesta sobre um colega que tem qualidades e defeitos.",
+      "ask": [
+        "How would you describe him?",
+        "Some people say he's pushy. Is that fair?",
+        "Is he good with money and details?"
+      ],
+      "model": "I'd call him meticulous. He checks a contract the way my mother checks fish. Pushy isn't quite the word, though I see where it comes from. He's persistent, but on a bad day the difference is so subtle you'd miss it. With money he's thrifty, not stingy: he'll argue about the price of pens and then pay for everyone's lunch. He can be picky about reports, and he once sent one back because of the font. But he's sensible in a crisis. When our system failed, others stared at the screen and he made a list. Would I hire him again? Yes. He isn't childish about criticism either, which matters. Tell him once, clearly, and he fixes it. I'd just hide the fonts."
+    },
+    "role": [
+      "someone writing a short, honest description of a person or place",
+      "a friend who questions every adjective",
+      "find words that are exact and fair"
+    ]
+  },
+  "write": [
+    "Write an honest but attractive ad for your own room or home.",
+    "Escreva um anúncio honesto mas atraente do seu quarto ou da sua casa.",
+    "Room available in a cozy apartment on the fourth floor. There's no elevator, so you'll soon be slim, though your knees may not think it was a sensible choice. The building is nothing special, but the stove belongs in a museum. The room is small and bright, with a subtle smell of coffee from the bakery below, which becomes blatant at five in the morning. The current tenant, me, is thrifty with the heating and picky about dishes. I'm told I'm also curious. My friends use another word. From the window you can watch people stroll to the market, and you're welcome to stare, as I do. Looking for a grown-up, though a childlike love of board games would help. No pushy salespeople, please. One of us is enough."
+  ]
+}

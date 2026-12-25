@@ -1,0 +1,118 @@
+{
+"id":"a1-08",
+"can":[["ask where a place is","perguntar onde fica um lugar"],["follow simple directions","entender uma explicação simples de caminho"],["say what there is near you","dizer o que há perto de você"]],
+"words":[
+["there","lá; there is = há","There is a park near my house.","Tem um parque perto da minha casa."],
+["street","rua","My friend lives on this street.","Meu amigo mora nesta rua."],
+["store","loja","The store is open today.","A loja está aberta hoje."],
+["school","escola","My kids walk to school.","Meus filhos vão a pé para a escola."],
+["park","parque","The kids play in the park.","As crianças brincam no parque."],
+["bank","banco (de dinheiro)","I need money. Where is the bank?","Preciso de dinheiro. Onde fica o banco?"],
+["hospital","hospital","My mom works at the hospital.","Minha mãe trabalha no hospital."],
+["hotel","hotel","Our hotel is next to the station.","Nosso hotel fica ao lado da estação."],
+["bus","ônibus","Wait! This is my bus!","Espera! Este é o meu ônibus!"],
+["car","carro","His car is very old.","O carro dele é muito velho."],
+["train","trem","The train leaves at nine.","O trem sai às nove."],
+["station","estação","Is the train station far?","A estação de trem é longe?"],
+["left","esquerda","Turn left at the bank.","Vire à esquerda no banco."],
+["right","direita; certo","The bathroom is on your right.","O banheiro fica à sua direita."],
+["straight","reto, em frente","Go straight for two blocks.","Siga reto por dois quarteirões."],
+["near","perto","Leo and Nina live near Grace.","O Leo e a Nina moram perto da Grace."],
+["far","longe","It's not far. We can walk.","Não é longe. A gente pode ir a pé."],
+["behind","atrás de","The cat is behind the door.","O gato está atrás da porta."],
+["between","entre","The café is between two stores.","A cafeteria fica entre duas lojas."],
+["on","em, em cima de","Your phone is on the table.","Seu celular está em cima da mesa."],
+["at","em, no, às","Meet me at the station at six.","Me encontra na estação às seis."],
+["go","ir","I want to go to the park.","Quero ir ao parque."],
+["walk","andar, ir a pé","We walk in the park every day.","A gente anda no parque todo dia."],
+["turn","virar","Now turn right, please.","Agora vire à direita, por favor."],
+["stop","parar; ponto","Stop! A car is coming!","Pare! Vem vindo um carro!"],
+["around","ao redor, em volta","There are many people around us.","Tem muita gente em volta de nós."],
+["corner","esquina, canto","There's a café on the corner.","Tem uma cafeteria na esquina."],
+["way","caminho, jeito","Excuse me, is this the way to the hotel?","Com licença, este é o caminho para o hotel?"],
+["which","qual","Which street is your house on?","Em qual rua fica a sua casa?"]
+],
+"chunks":[
+["Excuse me, where is the station?","Com licença, onde fica a estação?"],
+["Is there a bank near here?","Tem um banco aqui perto?"],
+["Go straight and turn left.","Siga reto e vire à esquerda."],
+["It's around the corner.","É logo ali na esquina."],
+["It's on your right.","Fica à sua direita."],
+["You can't miss it.","Não tem erro."],
+["How far is it?","Fica a que distância?"],
+["Which way?","Para que lado?"]
+],
+"scene":{
+"place":"The café, four thirty in the afternoon. Nina needs a cassette player. Grace has a pencil and a napkin.",
+"placePt":"A cafeteria, quatro e meia da tarde. A Nina precisa de um toca-fitas. A Grace está com um lápis e um guardanapo.",
+"lines":[
+["Nina","Is there a store with old things near here?","Tem alguma loja de coisas antigas aqui perto?"],
+["Grace","Yes, there is. It's just around the corner.","Tem, sim. É logo ali na esquina."],
+["Nina","Great! Which corner?","Ótimo! Qual esquina?"],
+["Grace","Go straight on this street. Turn left at the bank.","Siga reto nesta rua. Vire à esquerda no banco."],
+["Grace","Walk past the school. Then turn right.","Passe pela escola. Depois vire à direita."],
+["Nina","Is that the corner?","É essa a esquina?"],
+["Grace","No. Then there's a park and a hospital.","Não. Aí tem um parque e um hospital."],
+["Nina","Grace, is it far?","Grace, é longe?"],
+["Grace","Far? No! Only twenty minutes by bus.","Longe? Não! Só vinte minutos de ônibus."],
+["Nina","That's not around the corner!","Isso não é logo ali!"],
+["Grace","There are many corners. The store is behind one.","Tem muitas esquinas. A loja fica atrás de uma."],
+["Nina","And the way back?","E o caminho de volta?"],
+["Grace","Easy. It's the same, but right is left.","Fácil. É o mesmo caminho, mas direita vira esquerda."],
+["Grace","It's four thirty. The store closes at five.","São quatro e meia. A loja fecha às cinco."],
+["Nina","Five? Which way is the bus stop?","Às cinco? Para que lado é o ponto de ônibus?"]
+],
+"quiz":[
+["What does Nina need to find?",["A store with old things","A bank","A hospital"],"O que a Nina precisa achar?"],
+["Where does she turn left?",["At the bank","At the school","At the park"],"Onde ela vira à esquerda?"],
+["What time does the store close?",["At five","At four thirty","At six"],"A que horas a loja fecha?"]
+]},
+"pattern":{
+"name":"There is, there are; next to, behind, between",
+"en":"Use there is for one thing and there are for two or more. To ask, say Is there...? or Are there...? Then say where: next to, behind, between, on the corner.",
+"pt":"Para dizer \"tem\" ou \"há\", o inglês usa there is (um) e there are (mais de um). Na fala, there is vira there's. Na pergunta, inverta: Is there a bank? Não use have para isso. Next to é ao lado, behind é atrás e between é entre duas coisas.",
+"table":[["There is a park.","Tem um parque."],["There are two banks.","Tem dois bancos."],["Is there a store near your house?","Tem alguma loja perto da sua casa?"],["It's next to the school.","Fica ao lado da escola."],["It's behind the store.","Fica atrás da loja."],["It's between the bank and the park.","Fica entre o banco e o parque."]],
+"traps":[
+["Have a hotel on my street.","There is a hotel on my street.","O \"tem um hotel\" do português não é have. Para dizer que existe, use there is."],
+["The store is in the corner of this street.","The store is on the corner of this street.","Na esquina da rua é on the corner. In the corner é no canto de uma sala."],
+["The bathroom is next the kitchen.","The bathroom is next to the kitchen.","Next vem junto com to: next to."]
+],
+"drills":[
+["___ a store on this street.",["There's","There are","Have"]],
+["___ two hotels near the station.",["There are","There is","It is"]],
+["___ there a bus stop behind the hotel?",["Is","Are","Do"]],
+["The café is ___ the bank and the school.",["between","next","straight"]],
+["The bank is next ___ the school.",["to","of","from"]],
+["The bus stop is ___ the corner.",["on","to","of"]],
+["A: Is there a hospital here? B: Yes, ___.",["there is","it has","there are"]],
+["Don't turn here. Walk ___ to the station.",["straight","between","behind"]],
+["___ there many people in the park?",["Are","Is","Have"]],
+["My dog is ___ the door. I can't see him.",["behind","straight","way"]]
+]},
+"sound":{
+"name":"Start with S: street, stop",
+"en":"Start straight on the s, like a snake: ssstreet. No vowel before it.",
+"pt":"Em português, palavra com S mais consoante ganha um \"i\" na frente: \"istop\", \"istreet\". Em inglês isso pode virar outra palavra. Comece direto no S. Treine soltando um \"sssss\" comprido e só depois junte o resto, sem parar e sem usar a voz no começo.",
+"pairs":[["state","estate"],["sleep","asleep"],["steam","esteem"],["He's at school.", "He's at a school."],["specially","especially"],["I need space.", "I need a space."]],
+"say":["Stop.","The street.","Stop at the school.","Sam's store is on State Street.","Seven students from Spain stop at the station to sleep."]
+},
+"story":{
+"title":"Where is the bank?",
+"text":[
+["Carlos is a tourist in Lisbon. He needs a bank, but he doesn't speak Portuguese very well. He is from Mexico.","O Carlos é um turista em Lisboa. Ele precisa de um banco, mas não fala português muito bem. Ele é do México."],
+["A man says, \"Go straight, turn left and turn left again.\" He walks. A woman says, \"Turn left.\" He walks. A girl says, \"Turn left.\"","Um homem diz: \"Siga reto, vire à esquerda e à esquerda de novo.\" Ele anda. Uma mulher diz: \"Vire à esquerda.\" Ele anda. Uma menina diz: \"Vire à esquerda.\""],
+["One hour and four corners later, there is the man again. And where is the bank? It's right behind him.","Uma hora e quatro esquinas depois, lá está o mesmo homem. E cadê o banco? Bem atrás dele."]
+],
+"quiz":[
+["What does Carlos need?",["A bank","A hotel","A bus"],"Do que o Carlos precisa?"],
+["Where is he from?",["Mexico","Portugal","Brazil"],"De onde ele é?"],
+["Which way do people tell him to go?",["Left","Right","Straight to a train"],"Para que lado as pessoas mandam ele ir?"],
+["Where does Carlos find the bank?",["Behind the first man","Next to a school","Very far away"],"Onde o Carlos encontra o banco?"]
+]},
+"speak":{
+"teen":{"task":"A new student asks the way to places near your school.","pt":"Um aluno novo pergunta o caminho para lugares perto da sua escola.","ask":["Excuse me, is there a park near the school?","Where is the bus stop?","Is it far?"],"model":"Yes, there is. Go straight and turn right at the corner. The park is next to the bank. It's not far. You can walk there.","askPt":["Com licença, tem um parque perto da escola?","Onde fica o ponto de ônibus?","É longe?"],"modelPt":"Tem, sim. Siga reto e vire à direita na esquina. O parque fica ao lado do banco. Não é longe. Dá para ir a pé."},
+"adult":{"task":"A tourist stops you on your street and asks for help.","pt":"Um turista te para na sua rua e pede ajuda.","ask":["Excuse me, is there a bank near here?","How do I get to the station?","Which bus do I need?"],"model":"Sure. There is a bank on the next corner, between a store and a hotel. For the station, turn left and go straight. You don't need a bus.","askPt":["Com licença, tem um banco aqui perto?","Como eu chego à estação?","Qual ônibus eu preciso pegar?"],"modelPt":"Claro. Tem um banco na próxima esquina, entre uma loja e um hotel. Para a estação, vire à esquerda e siga reto. Você não precisa de ônibus."},
+"role":["a person who is lost","a person who knows the street well","ask where a place is and repeat the directions"]
+},
+"write":["Tell a friend the way from the bus stop to your house.","Explique a um amigo o caminho do ponto de ônibus até a sua casa.","Walk straight and turn left at the school. There is a little park. My house is behind the park, next to a big store.","Ande reto e vire à esquerda na escola. Tem um parque pequeno. Minha casa fica atrás do parque, ao lado de uma loja grande."]
+}

@@ -1,0 +1,114 @@
+{
+"id":"c1-02",
+"can":[["clear up a misunderstanding without making it worse","desfazer um mal-entendido sem piorar a situação"],["say exactly what you meant in another way","dizer de outro jeito exatamente o que você quis dizer"],["point to the person or thing that matters in a sentence","destacar a pessoa ou a coisa que importa na frase"]],
+"words":[
+["clarify","esclarecer","Could you clarify what time you need the report?","to make something easier to understand"],
+["rephrase","reformular, dizer de outro jeito","Nobody understood the question, so she had to rephrase it.","to say it again with different words"],
+["misinterpret","interpretar mal","It's easy to misinterpret a short text message.","to understand something the wrong way"],
+["get across","conseguir transmitir, se fazer entender","I talked for an hour but couldn't get my idea across.","to make people understand"],
+["come across as","passar a impressão de","On the phone he can come across as rude, but he's shy.","to seem a certain kind of person"],
+["take it the wrong way","levar a mal","It's only a suggestion, so please don't take it the wrong way.","to feel offended when no offense was meant"],
+["set the record straight","esclarecer (os fatos), desmentir","She called the newspaper to set the record straight.","to correct a false story"],
+["on the same page","alinhados, falando a mesma língua","Let's meet on Monday so we're all on the same page.","agreeing about what is happening"],
+["miss the point","não entender o essencial","If you think it's about money, you miss the point.","to not understand what matters"],
+["in other words","em outras palavras","The flight is delayed. In other words, we'll sleep here.","used before saying it more simply"],
+["to put it simply","para simplificar","To put it simply, we're spending more than we earn.","used before a very simple explanation"],
+["don't get me wrong","não me entenda mal","Don't get me wrong, I love dogs, just not on my bed.","used so people won't be offended"],
+["what I'm getting at","aonde eu quero chegar","You work till midnight. What I'm getting at is that you need help.","the real idea I am trying to say"],
+["make yourself clear","se fazer entender","Speak slowly if you want to make yourself clear.","to explain so nobody is confused"],
+["sort out","resolver","We had a fight, but we managed to sort it out.","to solve a problem"],
+["clear the air","limpar o clima","They had an honest talk to clear the air.","to end bad feelings by talking"],
+["defensive","na defensiva","He gets defensive when you mention his driving.","quick to protect yourself from criticism"],
+["assumption","suposição","Don't make the assumption that everyone has a car.","something you believe without checking"],
+["nuance","nuance, sutileza","A translation app often loses the nuance of a joke.","a small difference in meaning or tone"],
+["cross purposes","mal-entendido em que cada um fala de uma coisa","We were talking at cross purposes: she meant Friday this week.","each person meaning a different thing"],
+["spell out","explicar tim-tim por tim-tim","Do I have to spell it out? We can't afford it.","to explain in very clear detail"],
+["jump to conclusions","tirar conclusões precipitadas","Wait for her answer before you jump to conclusions.","to decide something without enough facts"]
+],
+"chunks":[
+["Don't take this the wrong way.","Não leve a mal."],
+["What I mean is, it was a joke.","O que eu quero dizer é que era brincadeira."],
+["That's not what I meant.","Não foi isso que eu quis dizer."],
+["I was only asking.","Eu só estava perguntando."],
+["Let me rephrase that.","Deixa eu dizer de outro jeito."],
+["Are we on the same page?","Estamos alinhados?"],
+["You're missing the point.","Você não está entendendo o principal."],
+["Can we clear the air?","Podemos conversar e acabar com esse clima?"]
+],
+"scene":{
+"place":"The stairs outside Nina's door. Since the live special ended, Leo has answered every message with one word: \"Sure.\"",
+"placePt":"A escada na frente da porta da Nina. Desde o fim do programa especial, o Leo responde toda mensagem com uma palavra só: \"Sure.\"",
+"lines":[
+["Nina","Okay, \"sure\" five times in a row. What did I do?",""],
+["Leo","Nothing. Some of us are just busy hiding our faces from the public.",""],
+["Nina","Your... oh. Is this about what I said after the show?",""],
+["Leo","\"Leo? He's got a face for radio.\" In front of the whole station.",""],
+["Nina","Yes! Because you were so good! All I said was that radio suits you.",""],
+["Leo","Let me spell it out. It means I'm ugly. It's the face you keep where nobody can see it.",""],
+["Nina","No, you've totally misinterpreted it! What I meant was, your face does things. It moves when you talk.",""],
+["Leo","You're not helping. In other words, it's ugly and it moves.",""],
+["Nina","Don't get me wrong, I like your face! It's a perfectly... available face.",""],
+["Leo","Available. Wow. Keep going, you're on a roll.",""],
+["Nina","Okay, let me rephrase. What I'm getting at is that you should be on the radio. It's your voice that I like.",""],
+["Leo","So the voice can stay, and the face is just something that comes with it.",""],
+["Nina","Now you're being defensive. Are we on the same page or not?",""],
+["Leo","Almost. It was the producer who laughed the loudest, by the way.",""],
+["Nina","She laughed because I blushed. Ask her. I'll set the record straight on Monday, live, if you want.",""],
+["Leo","Please don't. Fine, the air is clear. But just so we're clear, you've got a voice for television.",""],
+["Nina","Aw, thank you! Wait. Is that bad?",""]
+],
+"quiz":[
+["Why is Leo upset?",["He understood a compliment as an insult.","Nina didn't invite him to the show.","The producer criticized his voice."],""],
+["What did Nina really want to say?",["That Leo would be good on the radio","That Leo should not be seen in public","That Leo talks too much at work"],""],
+["Why does Nina worry at the end?",["Leo's compliment may be an insult too.","Leo wants to go on television.","The producer is still laughing."],""]
+]},
+"pattern":{
+"name":"What I mean is..., It was Leo who..., All I said was...",
+"en":"Split a sentence to put a spotlight on one part. What I mean is..., It was Leo who called, All I did was ask. The important information comes at the end or right after it's or it was.",
+"pt":"Para destacar uma parte, o inglês quebra a frase em duas. What I mean is... é o nosso \"o que eu quero dizer é\". It was Leo who... é \"foi o Leo que\", e precisa do it no começo. All I did was... significa \"eu só\": depois de was, o verbo vem sem to ou com to, mas nunca no passado. Use muito para corrigir, explicar e se defender.",
+"table":[["What I mean is, you're good.","O que eu quero dizer é que você é bom."],["It was Leo who broke it.","Foi o Leo que quebrou."],["It's your voice that I like.","É da sua voz que eu gosto."],["All I said was hello.","Eu só disse oi."],["All I did was ask.","Eu só perguntei."],["What I need is more time.","O que eu preciso é de mais tempo."]],
+"traps":[
+["Was Leo who called.","It was Leo who called.","Em português \"Foi o Leo que ligou\" não tem sujeito. Em inglês o it é obrigatório."],
+["The that I mean is this.","What I mean is this.","\"O que eu quero dizer\" é what I mean, nunca the that."],
+["All I did was told him.","All I did was tell him.","Depois de all I did was, o verbo fica na forma base: o passado já está em did."]
+],
+"drills":[
+["___ I mean is, the bus was late.",["What","That","Which"]],
+["___ wasn't me who ate the last slice.",["It","He","Him"]],
+["___ I said was \"nice shirt\"!",["All","Only","Just"]],
+["All I did was ___ the window.",["open","opened","opening"]],
+["It was your sister ___ told me.",["who","what","where"]],
+["What we need ___ a quiet place to talk.",["is","are","be"]],
+["It's the noise ___ I can't stand.",["that","what","who"]],
+["A: Did you shout at him? B: No! All I did was ___ his name.",["say","said","saying"]],
+["What he ___ is that he's sorry.",["means","meaning","mean"]],
+["It ___ the cat that woke us up last night.",["was","were","did"]]
+]},
+"sound":{
+"name":"Small words melt together",
+"en":"In fast speech, what I'm sounds like \"wuddime\", that's what like \"thatswut\" and all I like \"ah-lie\". Say them as one piece and save your energy for the important word.",
+"pt":"No inglês falado, as palavrinhas grudam umas nas outras. What I'm vira quase \"uódaim\", com o t virando um r fraquinho como o de \"caro\". All I vira \"ólai\". Não separe cada palavra nem solte um \"i\" no fim de what e that. Diga o grupo de uma vez e dê força só à palavra importante.",
+"pairs":[["What I'm saying.","What I was saying."],["All I did.","All he did."],["That's what I meant.","That's what he meant."],["What I want is this.","What I want is these."],["It was him.","It was them."],["All I ask.","All I asked."]],
+"say":["That's what I said.","All I did was wave.","What I mean is, I'm sorry.","That's not what I'm getting at.","What I'm trying to say is that it was all a joke."]
+},
+"story":{
+"title":"Story of the week: Bring a plate",
+"text":[
+["When Ingrid Solberg moved from Norway to Brisbane, in Australia, her English was excellent. She had studied it for twelve years and read novels in it for fun. So when a colleague invited her to a Friday barbecue and added, \"Bring a plate,\" she didn't ask anyone to clarify.",""],
+["It seemed a reasonable request. Perhaps the hosts were short of plates. To be helpful, she bought a new one, a large white one, and arrived holding it in front of her like a steering wheel. Everyone else was carrying salads, pies and enormous chocolate cakes. In other words, they had brought food.",""],
+["Ingrid could have laughed it off. Instead, she jumped to conclusions. When the woman next to her said, \"Oh, you've brought a plate!\" and smiled, Ingrid was sure she was being mocked. She said she had a headache and left before the sausages were ready. For two weeks she ate lunch alone, and her new colleagues assumed that Norwegians simply liked it that way.",""],
+["It was the woman with the smile, Priya, who finally sat down beside her to clear the air. She didn't explain the phrase right away. First she opened her bag and took out a small blue plate. \"I came from India nine years ago,\" she said. \"I've kept this at my desk ever since. It was empty when I took it to my first barbecue, and everyone stared at it too.\"",""]
+],
+"quiz":[
+["What did \"Bring a plate\" really mean?",["Bring some food to share","Bring something to eat from","Bring a present for the hosts"],""],
+["Why did Ingrid leave early?",["She thought people were making fun of her.","She had a terrible headache.","There was nothing she could eat."],""],
+["What did her colleagues believe during the two weeks?",["That she preferred to be alone","That she was angry about the food","That she didn't speak much English"],""],
+["Why had Priya kept the blue plate?",["She had once made the same mistake.","Ingrid had left it at the barbecue.","She used it for lunch with visitors."],""]
+]},
+"speak":{
+"teen":{"task":"A friend thinks your message about their haircut was an insult. Clear the air.","pt":"Um amigo achou que sua mensagem sobre o corte de cabelo dele foi um insulto. Resolva o mal-entendido.","ask":["You wrote that my haircut is \"brave.\" What's that supposed to mean?","So why did you add that laughing face?","Okay, so what do you really think of it?"],"model":"Oh no, don't take it the wrong way! What I meant was that you tried something new, and I'd never have the courage. All I said was \"brave.\" I didn't say bad. The laughing face wasn't about you. It was my brother who was making noises behind me while I typed. I know, it looks terrible on the screen. A short message can come across as rude when you can't hear the voice. So let me rephrase: it suits you. It took me a minute to get used to it, that's all. Are we on the same page now? I don't want you to jump to conclusions and ignore me all week, because what I really need is my math partner."},
+"adult":{"task":"A coworker thinks you criticized their work in a meeting. Set the record straight.","pt":"Um colega acha que você criticou o trabalho dele numa reunião. Esclareça as coisas.","ask":["Can I ask you something? Why did you say my report needed work?","It sounded like you thought I hadn't made any effort.","What exactly would you like me to change, then?"],"model":"I'm glad you asked, because I think we've been talking at cross purposes. What I meant was that the report needed one more day, and that's my fault, not yours. It was me who moved the deadline. Don't get me wrong, the research is excellent. All I was trying to get across is that our client won't read thirty pages. To put it simply, the best part is hidden on page nineteen. I can see why it came across as criticism, especially in front of the others, and I should have made myself clear. So what I'd suggest is moving your results to the first page and keeping the rest as it is. We can sort it out together after lunch, if you like."},
+"role":["a person whose words were misunderstood","a friend who feels offended","explain what you really meant and clear the air"]
+},
+"write":["Write a message to someone who misunderstood your last message.","Escreva uma mensagem para alguém que entendeu mal a sua última mensagem.","Hi Sam, I've just reread what I sent you yesterday and I can see how you took it the wrong way. I wrote \"Don't bother coming early.\" What I meant was that you've done so much this week that you deserve to sleep in. All I was trying to do was give you a break. It was a terrible choice of words, and I should have added a \"please\" or at least a smiley. Don't get me wrong, I really do want you there. To put it simply, the party wouldn't be the same without you. Come whenever you like. If you're still annoyed, can we clear the air over a coffee? My treat."]
+}

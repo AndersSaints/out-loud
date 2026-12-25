@@ -1,0 +1,118 @@
+{
+"id":"a1-12",
+"can":[["talk about your plans","falar dos seus planos"],["say what you hear and what you understand","dizer o que você ouve e o que entende"],["say what you hope to do","dizer o que você espera fazer"]],
+"words":[
+["plan","plano; planejar","What's the plan for Saturday?","Qual é o plano para sábado?"],
+["hope","esperar, torcer; esperança","I hope you can come.","Espero que você possa vir."],
+["hear","ouvir","Sorry, I can't hear you.","Desculpa, não estou te ouvindo."],
+["voice","voz","She has a beautiful voice.","Ela tem uma voz linda."],
+["word","palavra","What does this word mean?","O que quer dizer esta palavra?"],
+["letter","carta; letra","My mom sent me a letter.","Minha mãe me mandou uma carta."],
+["story","história","Tell me a story before bed.","Me conta uma história antes de dormir."],
+["person","pessoa","He is a very nice person.","Ele é uma pessoa muito legal."],
+["someone","alguém","There is someone at the door.","Tem alguém na porta."],
+["nobody","ninguém","I called, but nobody answered.","Eu liguei, mas ninguém atendeu."],
+["nothing","nada","The box is empty. There's nothing in it.","A caixa está vazia. Não tem nada."],
+["soon","logo, em breve","The bus is going to arrive soon.","O ônibus vai chegar em breve."],
+["later","mais tarde, depois","I can't talk now. Call me later.","Não posso falar agora. Me liga mais tarde."],
+["next","próximo, que vem","See you next Saturday!","Até sábado que vem!"],
+["why","por que","Why are you still here?","Por que você ainda está aqui?"],
+["month","mês","My birthday is next month.","Meu aniversário é no mês que vem."],
+["year","ano","I want to speak English this year.","Quero falar inglês este ano."],
+["back","de volta","I'm going to be back at six.","Vou estar de volta às seis."],
+["away","longe, fora","My parents live two hours away.","Meus pais moram a duas horas daqui."],
+["up","para cima","Stand up, please.","Fique de pé, por favor."],
+["down","para baixo","Sit down and listen.","Senta e escuta."],
+["out","fora, para fora","Let's go out tonight.","Vamos sair hoje à noite."],
+["about","sobre, a respeito de","The movie is about a lost dog.","O filme é sobre um cachorro perdido."],
+["of","de","I have a picture of Recife.","Tenho uma foto de Recife."],
+["only","só, apenas","I have only two dollars.","Só tenho dois dólares."],
+["let","deixar","Let me see that picture.","Deixa eu ver essa foto."],
+["over","acabado; por cima","The party is over. Go home!","A festa acabou. Vão para casa!"],
+["end","fim; terminar","I don't like the end of the story.","Não gosto do fim da história."],
+["write","escrever","Please write your name here.","Escreva seu nome aqui, por favor."]
+],
+"chunks":[
+["What are you going to do?","O que você vai fazer?"],
+["I'm gonna stay home.","Vou ficar em casa."],
+["Let's find out.","Vamos descobrir."],
+["Play it again.","Toca de novo."],
+["I didn't catch that.","Não entendi essa."],
+["What's it about?","É sobre o quê?"],
+["I hope so.","Tomara."],
+["See you soon.","Até breve."]
+],
+"scene":{
+"place":"The café at night. The door is locked and the chairs are up on the tables. The cassette player is ready.",
+"placePt":"A cafeteria à noite. A porta está trancada e as cadeiras estão em cima das mesas. O toca-fitas está pronto.",
+"lines":[
+["Grace","Sit down. I'm going to close the curtains.","Sentem. Vou fechar as cortinas."],
+["Leo","Wait. I'm gonna get some chips.","Espera. Vou pegar umas batatinhas."],
+["Nina","Leo, nobody is going to eat chips.","Leo, ninguém vai comer batatinha."],
+["Leo","Okay, I'm only going to eat them quietly.","Tá, eu só vou comer bem quietinho."],
+["Grace","No. You're going to listen.","Não. Você vai escutar."],
+["Nina","Ready? I'm going to play it.","Prontos? Vou tocar."],
+["Grace","Someone is talking. It's a man.","Tem alguém falando. É um homem."],
+["Leo","Why is he talking so fast? Is he running?","Por que ele fala tão rápido? Está correndo?"],
+["Nina","I can only hear some words. \"Blue door.\"","Só consigo pegar algumas palavras. \"Blue door.\""],
+["Grace","Blue door? That's my door.","Blue door? É a minha porta."],
+["Nina","\"Cup.\" \"Coffee.\" And then, \"Bye.\"","\"Cup.\" \"Coffee.\" E depois, \"Bye.\""],
+["Leo","So it's about a cup of coffee?","Então é sobre uma xícara de café?"],
+["Nina","No. Listen to his voice. He's very sad.","Não. Ouve a voz dele. Ele está muito triste."],
+["Grace","Who is Clara? And where is she now?","Quem é Clara? E onde ela está agora?"],
+["Nina","I don't know. But I'm going to find out.","Não sei. Mas eu vou descobrir."]
+],
+"quiz":[
+["What does Leo want to do?",["Eat chips","Sing a song","Go to bed"],"O que o Leo quer fazer?"],
+["Which words does Nina hear?",["Blue door, cup, coffee, bye","Red car, bank, hello","Dog, cat, baby, mom"],"Quais palavras a Nina ouve?"],
+["What is Nina going to do?",["Find out who Clara is","Open a new café","Go back to Recife"],"O que a Nina vai fazer?"]
+]},
+"pattern":{
+"name":"going to: plans",
+"en":"Use am, is or are plus going to plus a verb for plans. When people speak fast, going to before a verb often sounds like gonna. Do not write gonna in formal messages.",
+"pt":"Para planos, use be + going to + verbo, como o nosso \"vou fazer\": I'm going to study. O be muda com a pessoa: she's going to, they're going to. Na fala, going to antes de um verbo vira gonna, e want to vira wanna. Entenda os dois, mas na escrita do trabalho ou da escola use a forma inteira.",
+"table":[["I'm going to study.","Eu vou estudar."],["She's going to make dinner.","Ela vai fazer o jantar."],["We're going to travel.","A gente vai viajar."],["I'm not going to cry.","Eu não vou chorar."],["Are you going to come?","Você vai vir?"],["What are we going to eat?","O que a gente vai comer?"]],
+"traps":[
+["I going to buy a car.","I'm going to buy a car.","Falta o am. O going to sempre vem com am, is ou are."],
+["I will go to travel next month.","I'm going to travel next month.","\"Vou viajar\" não é will go to. Para plano, use be + going to + o verbo."],
+["He's going to brings food.","He's going to bring food.","Depois de going to, o verbo fica puro, sem s."]
+],
+"drills":[
+["I ___ going to stay home tonight.",["am","is","do"]],
+["They're going to ___ Grace.",["visit","visits","visiting"]],
+["___ you going to write to me?",["Are","Do","Is"]],
+["She's ___ call you later.",["going to","going","go to"]],
+["We're not ___ to leave.",["going","go","gonna"]],
+["It's raining, so ___ going to read.",["I'm","I","I do"]],
+["___ Leo going to cook?",["Is","Are","Does"]],
+["My parents ___ going to travel next year.",["are","is","do"]],
+["He isn't going to ___.",["sleep","sleeps","sleeping"]],
+["What ___ she going to say?",["is","does","are"]]
+]},
+"sound":{
+"name":"The lazy vowel and \"gonna\"",
+"en":"Small words like a, the, to and of have a weak, relaxed vowel. So does the first part of about. Keep your mouth almost closed and say them fast. The strong words stay clear.",
+"pt":"Existe um som curtinho e mole, parecido com o último a de \"cama\". Ele aparece em a, the, to, of e no começo de about. O brasileiro tende a pronunciar cada palavrinha inteira e a frase fica dura. Deixe a boca relaxada, passe rápido pelas pequenas e capriche nas importantes. Assim nascem gonna e wanna.",
+"pairs":[["I'm gonna go.","I wanna go."],["I'm gonna see it.","I wanna see it."],["We're gonna stay.","We wanna stay."],["A cup of tea.","A cup for tea."],["Look at a map.","Look at the map."],["I have to fish.","I have two fish."]],
+"say":["About.","A cup of tea.","I'm gonna call you.","What are you gonna do about it?","I'm gonna go to the store for a box of chocolates."]
+},
+"story":{
+"title":"The list",
+"text":[
+["Hi, Davi, it's me. It's very late here. Don't tell Mom, but I'm not going to sleep tonight.","Oi, Davi, sou eu. Está muito tarde aqui. Não conta para a mamãe, mas não vou dormir esta noite."],
+["I have a plan for this year. I'm going to speak English very well, I'm going to find a job and I'm going to visit you.","Eu tenho um plano para este ano. Vou falar inglês muito bem, vou arrumar um emprego e vou te visitar."],
+["And there's one more thing. It's about an old letter... no, an old voice. I can't tell you the story now. Why? Because I don't know the end.","E tem mais uma coisa. É sobre uma carta antiga... não, uma voz antiga. Não posso te contar a história agora. Por quê? Porque eu não sei o final."]
+],
+"quiz":[
+["Who is Nina talking to?",["Davi","Leo","Her mom"],"Com quem a Nina está falando?"],
+["What is one of her plans?",["Find a job","Buy a car","Cook every day"],"Qual é um dos planos dela?"],
+["What is the one more thing about?",["An old voice","A new movie","A video game"],"Essa outra coisa é sobre o quê?"],
+["Why can't she tell the story?",["She doesn't know the end.","She is too hungry.","Davi is asleep."],"Por que ela não pode contar a história?"]
+]},
+"speak":{
+"teen":{"task":"School vacation is next month. Tell a friend your plans.","pt":"As férias são no mês que vem. Conte seus planos a um amigo.","ask":["What are you going to do on vacation?","Are you going to travel?","Who are you going to see?"],"model":"I'm going to visit my family next month. We're going to the beach. I'm not going to study. I'm going to swim and read all day. I hope it's sunny!","askPt":["O que você vai fazer nas férias?","Você vai viajar?","Quem você vai ver?"],"modelPt":"Vou visitar a minha família no mês que vem. Vamos à praia. Não vou estudar. Vou nadar e ler o dia todo. Espero que faça sol!"},
+"adult":{"task":"A new friend asks about your plans for this year.","pt":"Um novo amigo pergunta sobre seus planos para este ano.","ask":["What are your plans for this year?","Why are you learning English?","What are you going to do next weekend?"],"model":"This year I'm going to study English a lot, because I hope to work in a new country. Later I'm going to travel. Next weekend? Nothing. I'm only going to sleep.","askPt":["Quais são os seus planos para este ano?","Por que você está aprendendo inglês?","O que você vai fazer no próximo fim de semana?"],"modelPt":"Este ano vou estudar muito inglês, porque espero trabalhar num país novo. Mais tarde vou viajar. No próximo fim de semana? Nada. Só vou dormir."},
+"role":["a person with big plans","a friend who asks a lot of questions","talk about plans for tonight, next week and next year"]
+},
+"write":["Write about three plans.","Escreva sobre três planos seus.","Next month I'm going to start a new class. This year I'm going to write a story. Soon I'm going to visit my friend in Salvador.","No mês que vem vou começar um curso novo. Este ano vou escrever uma história. Em breve vou visitar meu amigo em Salvador."]
+}

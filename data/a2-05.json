@@ -1,0 +1,120 @@
+{
+"id":"a2-05",
+"can":[["plan a party with a friend","planejar uma festa com um amigo"],["ask how much and how many","perguntar quanto e quantos"],["invite people and offer food","convidar pessoas e oferecer comida"]],
+"words":[
+["birthday","aniversário","Happy birthday! How old are you today?","Feliz aniversário! Quantos anos você faz hoje?"],
+["cake","bolo","There are fifteen candles on the cake.","Tem quinze velas no bolo."],
+["gift","presente","I bought a gift for my dad's birthday.","Comprei um presente para o aniversário do meu pai."],
+["guest","convidado","We have a guest, so I need another plate.","Temos um convidado, então preciso de mais um prato."],
+["invite","convidar","I want to invite you to my party.","Quero te convidar para a minha festa."],
+["surprise","surpresa","Don't tell Mom. The party is a surprise.","Não conta para a mamãe. A festa é surpresa."],
+["secret","segredo","My sister can't keep a secret.","Minha irmã não sabe guardar segredo."],
+["list","lista","I wrote milk and eggs on the shopping list.","Escrevi leite e ovos na lista de compras."],
+["bottle","garrafa","Take a bottle of water with you.","Leve uma garrafa de água."],
+["piece","pedaço","Can I have a piece of pizza?","Posso pegar um pedaço de pizza?"],
+["a lot","muito, muitos, um monte","I drink a lot of water, two bottles a day.","Eu bebo muita água, duas garrafas por dia."],
+["many","muitos, muitas","How many brothers do you have?","Quantos irmãos você tem?"],
+["any","algum, nenhum","Is there any bread? I'm hungry.","Tem algum pão? Estou com fome."],
+["a few","alguns, umas poucas","I only have a few dollars, not much.","Só tenho uns poucos dólares, não muito."],
+["enough","suficiente, bastante","Ten chairs for eight people is enough.","Dez cadeiras para oito pessoas é suficiente."],
+["another","outro, mais um","This glass is broken. Can I have another one?","Este copo está quebrado. Pode me dar outro?"],
+["each","cada um","There are two kids, and each one gets a gift.","São duas crianças, e cada uma ganha um presente."],
+["every","todo, cada","I call my grandma every Sunday.","Eu ligo para a minha avó todo domingo."],
+["other","outro","One shoe is here. Where's the other one?","Um sapato está aqui. Cadê o outro?"],
+["almost","quase","It's almost nine. We're late!","São quase nove. Estamos atrasados!"],
+["cut","cortar","Can you cut the bread, please?","Pode cortar o pão, por favor?"],
+["clean","limpar; limpo","We need to clean the kitchen after dinner.","Precisamos limpar a cozinha depois do jantar."],
+["carry","carregar","This box is heavy. Can you carry it?","Esta caixa está pesada. Você pode carregar?"],
+["share","dividir","I don't want a whole pizza. Let's share.","Não quero uma pizza inteira. Vamos dividir."],
+["dance","dançar","I love this music. Come and dance!","Adoro essa música. Vem dançar!"],
+["sing","cantar","We always sing for her on her birthday.","A gente sempre canta para ela no aniversário."],
+["Christmas","Natal","We eat turkey with my family at Christmas.","No Natal a gente come peru com a família."],
+["stuff","coisas, tralha","My bag is full of stuff.","Minha mochila está cheia de coisas."]
+],
+"chunks":[
+["It's a secret.","É segredo."],
+["Don't tell anyone.","Não conta para ninguém."],
+["How many people are coming?","Quantas pessoas vêm?"],
+["How much do we need?","De quanto a gente precisa?"],
+["That's not enough.","Isso não é suficiente."],
+["Do you want another piece?","Quer mais um pedaço?"],
+["Happy birthday to you!","Parabéns para você!"],
+["You shouldn't have!","Não precisava!"]
+],
+"scene":{
+"place":"Leo's kitchen. Nina and Leo speak very quietly. Grace's café is right under them.",
+"placePt":"A cozinha do Leo. A Nina e o Leo falam bem baixinho. O café da Grace fica logo embaixo.",
+"lines":[
+["Leo","Friday is Grace's birthday. She hates surprises, so this is a secret.","Sexta é o aniversário da Grace. Ela odeia surpresa, então é segredo."],
+["Nina","She hates surprises? Then why are we planning one?","Ela odeia surpresa? Então por que a gente está planejando uma?"],
+["Leo","Because I love them. How many chairs do we have?","Porque eu amo. Quantas cadeiras a gente tem?"],
+["Nina","A few. Five. How many guests did you invite?","Poucas. Cinco. Quantas pessoas você convidou?"],
+["Leo","Not many. Almost forty.","Não muitas. Quase quarenta."],
+["Nina","Forty! We don't have enough plates, or any glasses!","Quarenta! Não temos pratos suficientes, e nenhum copo!"],
+["Leo","They can share. And I can carry stuff up from the bike shop.","Eles podem dividir. E eu posso trazer umas coisas da loja de bicicletas."],
+["Nina","What about the cake? How much money do we have?","E o bolo? Quanto dinheiro a gente tem?"],
+["Leo","Some. Twelve dollars.","Um pouco. Doze dólares."],
+["Nina","Okay, I'm going to make it. Any gift ideas?","Tá, eu vou fazer. Alguma ideia de presente?"],
+["Leo","Her birthday is near Christmas, so people usually give one gift for both.","O aniversário dela é perto do Natal, então costumam dar um presente só pelos dois."],
+["Nina","That's sad. She's going to get two. One from each of us.","Que triste. Ela vai ganhar dois. Um de cada um."],
+["Leo","Perfect. Now let's practice. Happy birthday to yooou!","Perfeito. Agora vamos ensaiar. Parabéns pra vocêêê!"],
+["Grace","Lovely. I can hear every word down here. Every single one.","Que beleza. Daqui de baixo eu escuto cada palavra. Todas."],
+["Grace","Make a lemon cake. And invite that bus driver. I have questions for him.","Façam um bolo de limão. E convidem o motorista do ônibus. Tenho umas perguntas para ele."]
+],
+"quiz":[
+["What are Nina and Leo planning?",["A birthday party","A Christmas dinner","A trip"],"O que a Nina e o Leo estão planejando?"],
+["How many guests did Leo invite?",["Almost forty","Only five","Twelve"],"Quantas pessoas o Leo convidou?"],
+["What is the problem with the secret?",["Grace hears everything.","Leo tells the bus driver.","Nina forgets the date."],"Qual é o problema com o segredo?"]
+]},
+"pattern":{
+"name":"some, any, much, many, a few, a lot of",
+"en":"Use many and a few with things you can count: chairs, guests. Use much with things you can't count, mostly in questions and with not: milk, money. Use a lot of and some with both. Use any in most questions and after don't or isn't.",
+"pt":"Em inglês importa se dá para contar a coisa. Cadeiras e convidados a gente conta: use many e a few. Leite, dinheiro e ajuda não se contam um por um: use much, principalmente em perguntas e com not (na afirmativa, o natural é a lot of). A lot of e some servem para os dois. Any aparece em perguntas e com not: Do you have any plates? We don't have any milk.",
+"table":[["How many chairs do we have?","Quantas cadeiras a gente tem?"],["How much money do you need?","De quanto dinheiro você precisa?"],["We have a few glasses.","Temos alguns copos."],["There's a lot of food.","Tem muita comida."],["I want some cake.","Quero um pouco de bolo."],["We don't have any milk.","Não temos leite."]],
+"traps":[
+["How much sandwiches did you make?","How many sandwiches did you make?","Sanduíche dá para contar, então é many, não much."],
+["I need an information.","I need some information.","Information não se conta em inglês: não leva a, an nem plural."],
+["She doesn't have no money.","She doesn't have any money.","Em português duas negativas são normais. Em inglês use só uma: doesn't com any."]
+],
+"drills":[
+["How ___ eggs do we need for the cake?",["many","much","any"]],
+["How ___ time do we have?",["much","many","a few"]],
+["There aren't ___ gifts under the table.",["any","much","a"]],
+["There are only ___ chairs. Three, I think.",["a few","a little","much"]],
+["We need ___ of ice for forty people.",["a lot","many","much"]],
+["Can you give me ___ help?",["some","a","many"]],
+["A: Do we have ___ plates? B: Yes, we do.",["any","much","a"]],
+["I finished my cake. Can I have ___ piece?",["another","other","others"]],
+["There isn't ___ sugar in the kitchen.",["much","many","a few"]],
+["There are ten guests, and ___ guest gets a piece.",["each","all","many"]]
+]},
+"sound":{
+"name":"S or Z at the end",
+"en":"In price, the last sound is a clear S. In prize, your voice stays on and it sounds like Z. The vowel before Z is longer.",
+"pt":"Para o s, só ar: \"sss\". Para o z, ligue a voz e sinta a garganta vibrar: \"zzz\". Antes do z a vogal fica mais comprida. No Brasil a gente costuma trocar um pelo outro conforme a palavra seguinte. Em inglês, segure o som certo até o fim: price é preço, prize é prêmio.",
+"pairs":[["price","prize"],["ice","eyes"],["place","plays"],["rice","rise"],["race","raise"],["peace","peas"]],
+"say":["Nice price!","Close your eyes.","He plays at my place.","I'd like some rice and peas, please.","She has blue eyes, and she always wins a prize at the race."]
+},
+"story":{
+"title":"Eight cakes",
+"text":[
+["Ivana lives in Croatia. Last week she planned a party for her friend Marko.","A Ivana mora na Croácia. Semana passada ela organizou uma festa para o amigo Marko."],
+["She invited twelve people. \"Bring something,\" she wrote. She didn't make a list.","Ela convidou doze pessoas. \"Tragam alguma coisa\", escreveu. Ela não fez uma lista."],
+["Every guest thought, \"Somebody else is going to bring the drinks. I'm going to bring a cake.\"","Cada convidado pensou: \"Outra pessoa vai levar as bebidas. Eu vou levar um bolo.\""],
+["At seven, eight guests arrived with eight cakes. There were no plates, no glasses and not one bottle of water.","Às sete chegaram oito convidados com oito bolos. Não havia pratos, nem copos, nem uma garrafa de água."],
+["They ate with their hands and shared one coffee cup.","Eles comeram com as mãos e dividiram uma xícara de café."],
+["Marko says it was the best party of his life. He still has a lot of cake at home, so please visit him.","O Marko diz que foi a melhor festa da vida dele. Ele ainda tem muito bolo em casa, então, por favor, vá visitá-lo."]
+],
+"quiz":[
+["How many people did Ivana invite?",["Twelve","Eight","Seven"],"Quantas pessoas a Ivana convidou?"],
+["What didn't Ivana make?",["A list","A party","A call"],"O que a Ivana não fez?"],
+["What did the guests bring?",["Eight cakes","Twelve bottles","A lot of plates"],"O que os convidados levaram?"],
+["What did Marko think of the party?",["It was the best of his life.","It was terrible.","There wasn't enough cake."],"O que o Marko achou da festa?"]
+]},
+"speak":{
+"teen":{"task":"Plan a surprise party for a friend from school.","pt":"Planeje uma festa surpresa para um amigo da escola.","ask":["It's Ben's birthday on Friday. How many people can we invite?","What food do we need?","Do you have any ideas for a gift?"],"model":"Let's invite a few friends, maybe ten. It's a secret, so don't tell anyone! We need a chocolate cake, some pizza and a lot of juice. I don't have much money, but we can share the cost of a gift. He likes games, so let's buy one.","askPt":["O aniversário do Ben é na sexta. Quantas pessoas podemos convidar?","De que comida a gente precisa?","Você tem alguma ideia de presente?"],"modelPt":"Vamos convidar alguns amigos, talvez dez. É segredo, então não conte para ninguém! Precisamos de um bolo de chocolate, pizza e muito suco. Não tenho muito dinheiro, mas podemos dividir o preço de um presente. Ele gosta de jogos, então vamos comprar um."},
+"adult":{"task":"Plan a small party at work for a coworker.","pt":"Planeje uma festinha no trabalho para um colega.","ask":["It's Sara's birthday tomorrow. What do we need?","How much money can each person give?","Who's going to clean up after the party?"],"model":"We need a cake, a few bottles of juice and enough plates for every guest. Each person can give five dollars. That's not much, but it's enough for a cake and a gift. I can carry the stuff to the office. Can we all clean up together? It's faster.","askPt":["O aniversário da Sara é amanhã. Do que a gente precisa?","Quanto dinheiro cada pessoa pode dar?","Quem vai limpar depois da festa?"],"modelPt":"Precisamos de um bolo, algumas garrafas de suco e pratos suficientes para todos os convidados. Cada pessoa pode dar cinco dólares. Não é muito, mas dá para um bolo e um presente. Eu posso levar as coisas para o escritório. Podemos limpar todos juntos? É mais rápido."},
+"role":["a friend who is planning a party","another friend who worries about money","decide the guests, the food, the price and a gift"]
+},
+"write":["Write an invitation to a birthday party.","Escreva um convite para uma festa de aniversário.","Hi! I want to invite you to my birthday party on Saturday at six. There's going to be a lot of food and a big chocolate cake. You don't need to bring a gift. Just bring your music, because we're going to dance. How many people are coming with you?","Oi! Quero convidar você para a minha festa de aniversário no sábado às seis. Vai ter muita comida e um bolo de chocolate bem grande. Não precisa trazer presente. Só traga as suas músicas, porque a gente vai dançar. Quantas pessoas vêm com você?"]
+}

@@ -1,0 +1,118 @@
+{
+"id":"a1-05",
+"can":[["ask and tell the time","perguntar e dizer as horas"],["say the days of the week","dizer os dias da semana"],["talk about your week and your work","falar da sua semana e do seu trabalho"]],
+"words":[
+["one","um, uma","I want one coffee, not two.","Eu quero um café, não dois."],
+["two","dois, duas","She has two new friends.","Ela tem dois amigos novos."],
+["three","três","Coffee at three? Yes, please!","Café às três? Sim, por favor!"],
+["four","quatro","A table for four, please.","Uma mesa para quatro, por favor."],
+["five","cinco","It's five dollars, not nine.","São cinco dólares, não nove."],
+["six","seis","I'm in bed at six in the morning.","Às seis da manhã eu estou na cama."],
+["seven","sete","A week has seven days.","Uma semana tem sete dias."],
+["eight","oito","I start work at eight.","Eu começo a trabalhar às oito."],
+["nine","nove","The café is open at nine.","A cafeteria está aberta às nove."],
+["ten","dez","Ten minutes, please. I'm in the bathroom!","Dez minutos, por favor. Estou no banheiro!"],
+["Monday","segunda-feira","Oh no, it's Monday. I have work.","Ah, não, é segunda. Tenho trabalho."],
+["Tuesday","terça-feira","I work on Monday and on Tuesday.","Eu trabalho na segunda e na terça."],
+["Wednesday","quarta-feira","Wednesday is a very big day for me.","Quarta é um dia muito importante para mim."],
+["Thursday","quinta-feira","Today is Thursday, not Friday.","Hoje é quinta, não é sexta."],
+["Friday","sexta-feira","It's Friday! Pizza night!","É sexta! Noite de pizza!"],
+["Saturday","sábado","On Saturday I don't work.","No sábado eu não trabalho."],
+["Sunday","domingo","On Sunday we eat with my family.","No domingo a gente come com a minha família."],
+["time","hora, tempo","It's time for breakfast!","Está na hora do café da manhã!"],
+["hour","hora (60 minutos)","We have one hour for pizza.","A gente tem uma hora para a pizza."],
+["minute","minuto","One minute, please. I'm on the phone.","Um minuto, por favor. Estou no telefone."],
+["day","dia","Today is a very hot day.","Hoje é um dia muito quente."],
+["week","semana","I work five days a week.","Eu trabalho cinco dias por semana."],
+["today","hoje","Today is Monday. Tomorrow is Tuesday.","Hoje é segunda. Amanhã é terça."],
+["tomorrow","amanhã","Good night! I have work tomorrow.","Boa noite! Amanhã eu tenho trabalho."],
+["night","noite","It's night, and I'm in my room.","É de noite, e estou no meu quarto."],
+["now","agora","I can't now. I'm at work.","Agora não posso. Estou no trabalho."],
+["work","trabalhar; trabalho","She works in a hospital.","Ela trabalha num hospital."],
+["start","começar","We start at seven.","A gente começa às sete."],
+["half","metade, meia","It starts in half an hour.","Começa daqui a meia hora."],
+["long","longo, comprido","It's a very long week.","É uma semana muito longa."]
+],
+"chunks":[
+["What time is it?","Que horas são?"],
+["It's eleven o'clock.","São onze horas."],
+["It's twelve twenty.","É meio-dia e vinte."],
+["It's eleven thirty.","São onze e meia."],
+["What day is it today?","Que dia é hoje?"],
+["Are you free on Friday?","Você está livre na sexta?"],
+["See you tomorrow!","Até amanhã!"],
+["Wait a minute.","Espera um minuto."]
+],
+"scene":{
+"place":"The café, Monday morning. Nina has the tape in her hand. Leo has toast in his mouth.",
+"placePt":"A cafeteria, segunda de manhã. A Nina está com a fita na mão. O Leo está com uma torrada na boca.",
+"lines":[
+["Nina","Leo, are you free today? The tape!","Leo, você está livre hoje? A fita!"],
+["Leo","Today? No. I work from ten to seven.","Hoje? Não. Trabalho das dez às sete."],
+["Nina","Tomorrow?","Amanhã?"],
+["Leo","Tuesday, I work. Wednesday and Thursday, guitar.","Terça eu trabalho. Quarta e quinta, violão."],
+["Nina","Leo! It's one tape. It's not a long tape.","Leo! É uma fita. Não é uma fita longa."],
+["Leo","Friday! Eight at night. Grace doesn't work then.","Sexta! Oito da noite. A Grace não trabalha nessa hora."],
+["Nina","Great! Friday at eight. Do you have a cassette player?","Ótimo! Sexta às oito. Você tem um toca-fitas?"],
+["Leo","A what? No. I have a phone.","Um o quê? Não. Eu tenho um celular."],
+["Nina","Does Grace have one?","A Grace tem um?"],
+["Leo","No. Grace has five coffee cups.","Não. A Grace tem cinco xícaras de café."],
+["Nina","We have a day, a time and a tape...","A gente tem o dia, a hora e a fita..."],
+["Leo","And no player. What time is it now?","E nenhum toca-fitas. Que horas são agora?"],
+["Nina","It's ten thirty.","São dez e meia."],
+["Leo","Ten thirty? I start work at ten!","Dez e meia? Eu começo a trabalhar às dez!"]
+],
+"quiz":[
+["When is Leo free?",["Friday night","Tuesday night","Today at ten"],"Quando o Leo está livre?"],
+["What don't they have?",["A cassette player","A tape","A phone"],"O que eles não têm?"],
+["What is Leo's problem at the end?",["He is late for work.","He is very hungry.","It is Friday."],"Qual é o problema do Leo no final?"]
+]},
+"pattern":{
+"name":"I work, she works, he doesn't work",
+"en":"Use the present simple for things that happen every day or every week. With he, she and it, add s to the verb (sometimes es: goes). To say no, use don't or doesn't and the plain verb.",
+"pt":"Esse tempo é para rotina, coisas que se repetem. Com I, you, we e they, o verbo não muda: I work. Com he, she e it, ele ganha um s (às vezes es, como em goes): she works. Para negar, use don't, ou doesn't com he, she e it, e o verbo volta ao normal: he doesn't work. Note que have vira has.",
+"table":[["I work on Monday.","Eu trabalho na segunda."],["She works at night.","Ela trabalha à noite."],["He doesn't work on Sunday.","Ele não trabalha no domingo."],["We start at eight.","A gente começa às oito."],["I don't have time.","Eu não tenho tempo."],["She has two jobs.","Ela tem dois empregos."]],
+"traps":[
+["She work on Friday.","She works on Friday.","Com he, she e it o verbo ganha s. É o s mais esquecido pelos brasileiros."],
+["He doesn't works.","He doesn't work.","O doesn't já carrega o s. O verbo fica sem nada."],
+["I no work today.","I don't work today.","Para negar um verbo, use don't. No sozinho não funciona aqui."]
+],
+"drills":[
+["Leo ___ at ten.",["starts","start","starting"]],
+["I ___ in a big hotel.",["work","works","working"]],
+["Grace ___ drink milk in the morning.",["doesn't","don't","not"]],
+["We ___ have a cassette player.",["don't","doesn't","no"]],
+["She doesn't ___ at night.",["work","works","working"]],
+["My sister ___ two dogs.",["has","have","haves"]],
+["The class ___ at seven.",["starts","start","to start"]],
+["A: Do you have a phone? B: No, I ___.",["don't","doesn't","not"]],
+["They ___ a new house.",["have","has","having"]],
+["Good night! ___ nine o'clock.",["It's","It has","He's"]]
+]},
+"sound":{
+"name":"The strong TH: three, think",
+"en":"Tip of the tongue between your teeth. Blow only air, with no voice. It is quiet and long, like a small leak.",
+"pt":"Aqui o brasileiro troca por T, F ou S: \"tri\", \"fri\", \"sri\". Coloque a ponta da língua entre os dentes e sopre, sem usar a voz. O ar passa o tempo todo. Se a língua encostar e soltar de repente, vira T. Se o lábio encostar no dente, vira F.",
+"pairs":[["three","tree"],["thin","tin"],["thank","tank"],["think","sink"],["mouth","mouse"],["thought","taught"]],
+"say":["Three.","Thank you.","I think it's Thursday.","Three things for Thursday, thank you.","I think my birthday is on the third Thursday this month."]
+},
+"story":{
+"title":"The baker at three",
+"text":[
+["Amara is a woman from Kenya. She starts work at three in the morning, and she makes bread. A man on her street is new here.","A Amara é uma mulher do Quênia. Ela começa a trabalhar às três da manhã e faz pão. Um homem da rua dela é novo aqui."],
+["On Monday and Tuesday, he looks at her from his window. She has a very big bag. \"Is she a thief?\"","Na segunda e na terça, ele olha para ela da janela. Ela tem uma sacola bem grande. \"Será que ela é uma ladra?\""],
+["On Wednesday, the police are at her door. \"What's in the bag?\" \"Bread!\" Now the police have a very good breakfast.","Na quarta, a polícia bate na porta dela. \"O que tem na sacola?\" \"Pão!\" Agora os policiais têm um café da manhã muito bom."]
+],
+"quiz":[
+["What time does Amara start work?",["At three in the morning","At three in the afternoon","At ten"],"A que horas a Amara começa a trabalhar?"],
+["What does she make?",["Bread","Bags","Windows"],"O que ela faz?"],
+["What does the neighbor think?",["She is a thief.","She is a police officer.","She is hungry."],"O que o vizinho acha?"],
+["When are the police at her door?",["On Wednesday","On Monday","On Sunday"],"Quando a polícia bate na porta dela?"]
+]},
+"speak":{
+"teen":{"task":"A friend wants to play online with you. Talk about your week and find a time.","pt":"Um amigo quer jogar online com você. Fale da sua semana e combine um horário.","ask":["What time does school start?","Are you free on Friday?","What time is good for you?"],"model":"School starts at seven. On Monday and Wednesday I have English. Friday is good! I'm free at eight at night. See you on Friday!","askPt":["Que horas a escola começa?","Você está livre na sexta?","Que horas é bom para você?"],"modelPt":"A escola começa às sete. Na segunda e na quarta eu tenho inglês. Sexta é ótimo! Estou livre às oito da noite. Até sexta!"},
+"adult":{"task":"A new friend wants to have coffee with you. Find a day and a time.","pt":"Um novo amigo quer tomar um café com você. Combine um dia e um horário.","ask":["Do you work on Saturday?","What time do you start work?","When are you free?"],"model":"I don't work on Saturday. From Monday to Friday, I start at eight, and it's a long day. Saturday at ten is good. Coffee? See you then!","askPt":["Você trabalha no sábado?","Que horas você começa a trabalhar?","Quando você está livre?"],"modelPt":"Não trabalho no sábado. De segunda a sexta, começo às oito e o dia é longo. Sábado às dez é bom. Um café? Até lá!"},
+"role":["a busy person","a friend who wants to meet","talk about your week and agree on a day and a time"]
+},
+"write":["Write about your week: two or three days and times.","Escreva sobre a sua semana: dois ou três dias e horários.","On Monday I start at nine. On Tuesday and Thursday I work from two to ten. On Sunday I have a long breakfast with my family.","Na segunda começo às nove. Na terça e na quinta trabalho das duas às dez. No domingo tomo um café da manhã demorado com a minha família."]
+}

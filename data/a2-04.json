@@ -1,0 +1,120 @@
+{
+"id":"a2-04",
+"can":[["order a meal in a restaurant","pedir uma refeição num restaurante"],["say what is the best and the worst","dizer o que é o melhor e o pior"],["complain politely and ask for the bill","reclamar com educação e pedir a conta"]],
+"words":[
+["restaurant","restaurante","There's a new restaurant near my house.","Tem um restaurante novo perto da minha casa."],
+["menu","cardápio","Look at the menu. What do you want to eat?","Olhe o cardápio. O que você quer comer?"],
+["order","pedido; pedir","I'm hungry. Let's order a pizza.","Estou com fome. Vamos pedir uma pizza."],
+["bill","conta","After dinner, my dad paid the bill.","Depois do jantar, meu pai pagou a conta."],
+["meat","carne","I don't eat meat. Only fish and vegetables.","Eu não como carne. Só peixe e legumes."],
+["fish","peixe","The fish is fresh. It's from this morning.","O peixe é fresco. É de hoje de manhã."],
+["vegetable","legume, verdura","Tomatoes and carrots are my favorite vegetables.","Tomate e cenoura são meus legumes preferidos."],
+["fruit","fruta","An apple is a good fruit for school.","Maçã é uma boa fruta para levar à escola."],
+["rice","arroz","In Brazil we eat rice and beans.","No Brasil a gente come arroz e feijão."],
+["dessert","sobremesa","Ice cream is my favorite dessert.","Sorvete é minha sobremesa preferida."],
+["glass","copo","Can I have a glass of water?","Pode me trazer um copo de água?"],
+["plate","prato","My plate is empty. It was very good!","Meu prato está vazio. Estava muito bom!"],
+["taste","gosto; ter gosto","Try it. It tastes like chicken.","Experimenta. Tem gosto de frango."],
+["best","o melhor","My mom makes the best cake.","Minha mãe faz o melhor bolo."],
+["worst","o pior","Monday is the worst day of the week.","Segunda é o pior dia da semana."],
+["most","o mais; a maioria","This is the most expensive car in the store.","Este é o carro mais caro da loja."],
+["world","mundo","I want to travel around the world.","Quero viajar pelo mundo."],
+["town","cidade pequena, cidade","This is the only hotel in town.","Este é o único hotel da cidade."],
+["special","especial; prato do dia","Today's special is chicken with rice.","O prato do dia é frango com arroz."],
+["perfect","perfeito","The weather is perfect for the park.","O tempo está perfeito para ir ao parque."],
+["terrible","horrível","I slept two hours. I feel terrible.","Dormi duas horas. Estou me sentindo péssimo."],
+["amazing","incrível","The view from here is amazing!","A vista daqui é incrível!"],
+["fresh","fresco","I buy fresh bread every morning.","Compro pão fresco toda manhã."],
+["sweet","doce","This coffee is too sweet. Less sugar, please.","Este café está doce demais. Menos açúcar, por favor."],
+["ready","pronto","Dinner is ready! Come and sit down.","O jantar está pronto! Venham sentar."],
+["full","cheio, satisfeito","No dessert for me, thanks. I'm full.","Sem sobremesa para mim, obrigado. Estou cheio."],
+["line","fila","There's a long line at the bank.","Tem uma fila grande no banco."]
+],
+"chunks":[
+["A table for two, please.","Mesa para dois, por favor."],
+["Are you ready to order?","Já querem pedir?"],
+["What's the special today?","Qual é o prato do dia?"],
+["Can I have the menu?","Pode me trazer o cardápio?"],
+["This isn't what I ordered.","Não foi isso que eu pedi."],
+["It tastes amazing.","O gosto é incrível."],
+["I'm so full.","Estou muito cheio."],
+["Can we have the check, please?","Pode trazer a conta, por favor? (Nos EUA se diz check, mas bill também vale.)"]
+],
+"scene":{
+"place":"A very small pizza restaurant on the other side of town. There is a long line at the door.",
+"placePt":"Uma pizzaria bem pequena do outro lado da cidade. Tem uma fila enorme na porta.",
+"lines":[
+["Leo","This is it. The best pizza in the world.","É aqui. A melhor pizza do mundo."],
+["Nina","It also has the longest line in the world.","Também tem a maior fila do mundo."],
+["Leo","Good food takes time. Trust me.","Comida boa leva tempo. Confie em mim."],
+["Nina","We waited an hour, Leo. I'm the hungriest person in town.","A gente esperou uma hora, Leo. Sou a pessoa com mais fome da cidade."],
+["Leo","Sit down. I ordered the special: meat and cheese. It's perfect.","Senta aí. Eu pedi o especial: carne e queijo. É perfeito."],
+["Nina","Here it is. Why is there fish on it?","Chegou. Por que tem peixe em cima?"],
+["Leo","Fish? And fruit! This isn't our order.","Peixe? E fruta! Esse não é o nosso pedido."],
+["Nina","Fish and fruit. That's a very strange pizza.","Peixe e fruta. Que pizza esquisita."],
+["Leo","It's terrible. It's the worst day of my life.","É horrível. É o pior dia da minha vida."],
+["Nina","Wait. Taste it first.","Espera. Prova primeiro."],
+["Leo","No. You taste it.","Não. Prova você."],
+["Nina","Oh! Leo! It's amazing. It's sweet and fresh and perfect.","Nossa! Leo! É incrível. É doce, fresca e perfeita."],
+["Leo","So it is the best pizza in the world?","Então é a melhor pizza do mundo?"],
+["Nina","Yes. But it isn't yours. It's the other table's.","É. Mas não é a sua. É a da outra mesa."],
+["Leo","Don't look now. They have our plate, and they're not happy.","Não olha agora. Eles estão com o nosso prato e não estão felizes."],
+["Nina","Order dessert, quickly. And the bill!","Pede a sobremesa, rápido. E a conta!"]
+],
+"quiz":[
+["How long did they wait?",["An hour","A minute","A week"],"Quanto tempo eles esperaram?"],
+["What is strange about the pizza?",["It has fish and fruit.","It has no cheese.","It is very small."],"O que a pizza tem de estranho?"],
+["Who likes the pizza?",["Nina","Leo","Nobody"],"Quem gosta da pizza?"]
+]},
+"pattern":{
+"name":"The best, the worst, the most",
+"en":"Use the superlative to say that one is number one in a group. Use the and add -est to most short words: the biggest, the cheapest. Use the most with long words. Good becomes the best and bad becomes the worst.",
+"pt":"Quando um ganha de todos os outros, use the antes. A maioria das palavras curtas ganha -est no final: the biggest, the cheapest. Palavras longas usam the most: the most expensive. Good vira the best e bad vira the worst. Cuidado: depois, para lugares, use in, e não of: the best pizza in town.",
+"table":[["It's the best pizza in town.","É a melhor pizza da cidade."],["This is the longest line.","Esta é a fila mais comprida."],["I'm the hungriest person here.","Sou a pessoa com mais fome daqui."],["It's the most expensive thing on the menu.","É a coisa mais cara do cardápio."],["Monday is the worst day.","Segunda é o pior dia."],["What's your favorite? The sweetest one.","Qual é o seu preferido? O mais doce."]],
+"traps":[
+["It's the best pizza of the world.","It's the best pizza in the world.","Em português é \"do mundo\", mas em inglês, com lugares, use in."],
+["She is the more nice person.","She is the nicest person.","Para dizer \"a mais legal\", palavra curta usa the com -est: the nicest. More é de palavra longa."],
+["It's the most good.","It's the best.","Good não aceita most. A forma certa é the best."]
+],
+"drills":[
+["This is ___ pizza in town.",["the best","the most good","best than"]],
+["January is ___ month here.",["the coldest","the most cold","colder than"]],
+["It's the ___ restaurant on the street.",["most expensive","expensivest","expensive than"]],
+["Leo had ___ day of his life.",["the worst","worse","the most bad"]],
+["She's the nicest person ___ the building.",["in","of","than"]],
+["A: Which box is ___? B: The red one.",["the biggest","the most big","biggest than"]],
+["My dessert is ___ than yours.",["sweeter","the sweetest","sweetest of"]],
+["It's the most ___ city in the world.",["beautiful","beautifullest","beautifuler"]],
+["What's the ___ thing on the menu?",["cheapest","cheaper than","most cheap"]],
+["You make ___ rice in the world!",["the best","the most good","the goodest"]]
+]},
+"sound":{
+"name":"Cup and cap",
+"en":"Cup has a short, relaxed sound in the middle of the mouth. Cap needs a wide mouth, with the tongue low and in front.",
+"pt":"Em cup, deixe a boca meio aberta e relaxada e solte um som curto, parecido com o \"â\" de \"cama\". Em cap, abra a boca de lado, como num sorriso grande, e fale um som entre o \"a\" e o \"é\", mais comprido. O brasileiro costuma falar cap com o \"é\" de \"pé\" ou com o \"a\" de \"casa\". O som certo fica no meio dos dois.",
+"pairs":[["cup","cap"],["cut","cat"],["fun","fan"],["much","match"],["but","bat"],["luck","lack"]],
+"say":["A cup, please.","That was fun.","Don't cut the cat's hair.","How much is that black cap?","My mother's brother had a sandwich and a cup of apple juice for lunch."]
+},
+"story":{
+"title":"No menu",
+"text":[
+["In a small town in Vietnam, Hoa has a restaurant with four tables and no menu.","Numa cidadezinha do Vietnã, a Hoa tem um restaurante com quatro mesas e nenhum cardápio."],
+["You sit down. She looks at you for a long time. Then she goes to the kitchen and chooses your food.","Você se senta. Ela fica um tempão olhando para você. Depois vai para a cozinha e escolhe a sua comida."],
+["Are you tired? You get the hottest soup. Are you sad? You get something sweet.","Está cansado? Ganha a sopa mais quente. Está triste? Ganha uma coisa doce."],
+["One day a very important man came with a driver. \"I want the most expensive food you have,\" he said.","Um dia chegou um homem muito importante, com motorista. \"Quero a comida mais cara que você tiver\", ele disse."],
+["Hoa looked at him. Then she gave him rice, an egg and vegetables. The man was angry, but he ate it.","A Hoa olhou para ele. Depois serviu arroz, um ovo e legumes. O homem ficou bravo, mas comeu."],
+["He cried a little. It tasted like his mother's food. Now he comes every Sunday and waits in line.","Ele chorou um pouco. Tinha o gosto da comida da mãe. Agora ele vem todo domingo e espera na fila."]
+],
+"quiz":[
+["What doesn't the restaurant have?",["A menu","A kitchen","Tables"],"O que o restaurante não tem?"],
+["Who chooses the food?",["Hoa","The customer","The driver"],"Quem escolhe a comida?"],
+["What did the important man ask for?",["The most expensive food","The hottest soup","Something sweet"],"O que o homem importante pediu?"],
+["Why did he cry?",["The food tasted like his mother's.","The food was terrible.","The bill was too expensive."],"Por que ele chorou?"]
+]},
+"speak":{
+"teen":{"task":"Order lunch for you and a friend at a restaurant near your school.","pt":"Peça o almoço para você e um amigo num restaurante perto da escola.","ask":["Hi there! Are you ready to order?","And what would you like to drink?","What's your favorite food in the world?"],"model":"Hi! Can we see the menu, please? What's the best thing here? Okay, one chicken with rice and one pizza with vegetables. And two glasses of orange juice, please. The pizza is for my friend. He says it's the best in town. Thank you!","askPt":["Olá! Já querem fazer o pedido?","E o que gostariam de beber?","Qual é a sua comida preferida no mundo todo?"],"modelPt":"Oi! Podemos ver o cardápio, por favor? O que é melhor aqui? Certo, um frango com arroz e uma pizza de legumes. E dois copos de suco de laranja, por favor. A pizza é para o meu amigo. Ele diz que é a melhor da cidade. Obrigada!"},
+"adult":{"task":"Your food is wrong and you are in a hurry. Talk to the waiter.","pt":"Seu prato veio errado e você está com pressa. Fale com o garçom.","ask":["Here's your soup. Is everything okay?","I'm very sorry. What did you order?","Would you like a free dessert?"],"model":"Excuse me, this isn't what I ordered. I asked for the chicken with rice, and this is soup. I waited a long time, so I'm very hungry. Can you bring it quickly? No dessert, thank you. I don't have much time. Can I also have the bill, please?","askPt":["Aqui está a sua sopa. Está tudo certo?","Sinto muito. O que você pediu?","Gostaria de uma sobremesa de graça?"],"modelPt":"Com licença, não foi isto que eu pedi. Pedi o frango com arroz, e isto é sopa. Esperei muito tempo, então estou com muita fome. Pode trazer rápido? Sobremesa não, obrigado. Não tenho muito tempo. Pode trazer a conta também, por favor?"},
+"role":["a hungry customer","a waiter at a busy restaurant","ask about the menu, order, say something is wrong and ask for the bill"]
+},
+"write":["Write about the best restaurant you know.","Escreva sobre o melhor restaurante que você conhece.","The best restaurant in my town is very small. It isn't the most beautiful, but the food is amazing. The fish is always fresh, and the desserts are perfect. There is usually a long line on Sunday, so go early. It's not expensive, and you leave full.","O melhor restaurante da minha cidade é bem pequeno. Não é o mais bonito, mas a comida é incrível. O peixe é sempre fresco, e as sobremesas são perfeitas. Normalmente tem uma fila grande no domingo, então vá cedo. Não é caro, e você sai de barriga cheia."]
+}

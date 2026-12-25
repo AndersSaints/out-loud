@@ -1,0 +1,119 @@
+{
+"id":"a2-02",
+"can":[["ask questions about the past","fazer perguntas sobre o passado"],["talk about your night and your morning","falar sobre a sua noite e a sua manhã"],["describe a noise and guess what it was","descrever um barulho e arriscar o que era"]],
+"words":[
+["noise","barulho","What's that noise? Is it the TV?","Que barulho é esse? É a TV?"],
+["upstairs","no andar de cima","My room is upstairs, above the kitchen.","Meu quarto fica no andar de cima, em cima da cozinha."],
+["downstairs","no andar de baixo","Mom is downstairs in the kitchen.","A mamãe está lá embaixo, na cozinha."],
+["floor","chão; andar","My phone fell on the floor.","Meu celular caiu no chão."],
+["wall","parede","I put a picture on the wall.","Coloquei uma foto na parede."],
+["light","luz","Please turn on the light. I can't see.","Acenda a luz, por favor. Não estou enxergando."],
+["dark","escuro","It's very dark here at night.","Aqui fica muito escuro à noite."],
+["neighbor","vizinho","My neighbor has a big dog.","Meu vizinho tem um cachorro grande."],
+["building","prédio","There are ten apartments in my building.","Tem dez apartamentos no meu prédio."],
+["quiet","silencioso, quieto","Please be quiet. The baby is sleeping.","Fique quieto, por favor. O bebê está dormindo."],
+["loud","alto (som)","The music is too loud. I can't hear you.","A música está alta demais. Não estou te ouvindo."],
+["strange","estranho","There's a strange smell in the kitchen.","Tem um cheiro estranho na cozinha."],
+["empty","vazio","The box is empty. There's nothing inside.","A caixa está vazia. Não tem nada dentro."],
+["early","cedo","I get up early, at six.","Eu levanto cedo, às seis."],
+["late","tarde, atrasado","It's late. I'm going to bed.","Já está tarde. Vou para a cama."],
+["well","bem","I didn't sleep well. I'm tired.","Não dormi bem. Estou cansado."],
+["alone","sozinho","I don't want to stay home alone.","Não quero ficar em casa sozinho."],
+["wake up","acordar","I wake up at seven every day.","Eu acordo às sete todo dia."],
+["dream","sonho; sonhar","I had a funny dream last night.","Tive um sonho engraçado ontem à noite."],
+["knock","bater (na porta)","Please knock before you come in.","Por favor, bata antes de entrar."],
+["check","conferir, dar uma olhada","Can you check the door? Is it closed?","Você pode conferir a porta? Está fechada?"],
+["guess","adivinhar, chutar","I don't know her age. I can only guess.","Não sei a idade dela. Só posso chutar."],
+["turn on","ligar, acender","Turn on the TV, please. The game is starting.","Ligue a TV, por favor. O jogo vai começar."],
+["turn off","desligar, apagar","Turn off your phone and go to bed.","Desligue o celular e vá para a cama."],
+["probably","provavelmente","It's Sunday, so he's probably at home.","É domingo, então ele provavelmente está em casa."],
+["shower","banho de chuveiro","I take a shower every morning.","Eu tomo banho toda manhã."],
+["somewhere","em algum lugar","My glasses are somewhere in the house.","Meus óculos estão em algum lugar da casa."]
+],
+"chunks":[
+["How did you sleep?","Como você dormiu?"],
+["Not really.","Não muito."],
+["What was that?","O que foi isso?"],
+["Did you hear that?","Você ouviu isso?"],
+["It was probably a cat.","Provavelmente foi um gato."],
+["Let's go and check.","Vamos lá dar uma olhada."],
+["Who's there?","Quem está aí?"],
+["You go first.","Você primeiro."]
+],
+"scene":{
+"place":"Harbor Street. It is early in the morning. Nina knocks on Leo's door.",
+"placePt":"Harbor Street, de manhã bem cedo. A Nina bate na porta do Leo.",
+"lines":[
+["Leo","Nina? It's seven. Did the building fall down?","Nina? São sete horas. O prédio caiu?"],
+["Nina","No. Did you sleep well?","Não. Você dormiu bem?"],
+["Leo","I did, until somebody knocked on my door.","Dormi, até alguém bater na minha porta."],
+["Nina","Did you hear a noise last night? Upstairs?","Você ouviu um barulho ontem à noite? No andar de cima?"],
+["Leo","No. But the apartment upstairs is empty.","Não. Mas o apartamento de cima está vazio."],
+["Nina","I know! So who walked up there at two?","Eu sei! Então quem andou lá em cima às duas?"],
+["Leo","Probably a dream. What did you eat last night?","Provavelmente foi um sonho. O que você comeu ontem?"],
+["Nina","Leo! It was loud. Let's go and check.","Leo! Foi alto. Vamos lá dar uma olhada."],
+["Leo","Okay. It's dark up here. You go first.","Tá. Está escuro aqui em cima. Você primeiro."],
+["Nina","Me? Turn on the light!","Eu? Acende a luz!"],
+["Leo","Look, the window is open. That's your noise.","Olha, a janela está aberta. Aí está o seu barulho."],
+["Nina","And who opened it? A neighbor? A cat?","E quem abriu? Um vizinho? Um gato?"],
+["Leo","Yes, a cat! It has blue feet. Look, old paint!","Sim, um gato! Ele está com as patas azuis. Olha, tinta velha!"],
+["Nina","Blue paint. Leo, what color is the café door?","Tinta azul. Leo, qual é a cor da porta do café?"],
+["Leo","Blue. Okay, now it's strange.","Azul. Tá, agora ficou estranho."]
+],
+"quiz":[
+["Where was the noise?",["Upstairs","Downstairs","In the café"],"Onde foi o barulho?"],
+["What did they find?",["An open window and a cat","A broken chair","A new neighbor"],"O que eles encontraram?"],
+["What color was the paint?",["Blue","Red","Black"],"De que cor era a tinta?"]
+]},
+"pattern":{
+"name":"Did you…? What did…? Who called?",
+"en":"For past questions, put did before the person and use the normal verb: Did you sleep? What did you hear? When who is the person doing the action, don't use did: Who called? With was or were, don't use did: Were you at home?",
+"pt":"Para perguntar sobre o passado, coloque did antes da pessoa e deixe o verbo na forma normal: Did you sleep well? Com what, where e when, a ordem é a mesma: What did you hear? Em português basta mudar a entonação, mas em inglês a pergunta no passado normalmente precisa do did (menos com was e were: Were you at home?). Quando who é quem fez a ação, não use did: Who opened the window? Na resposta curta, diga Yes, I did ou No, I didn't.",
+"table":[["Did you call your mom?","Você ligou para a sua mãe?"],["Yes, I did.","Liguei, sim."],["What did you hear?","O que você ouviu?"],["Where did he go?","Aonde ele foi?"],["Who opened the window?","Quem abriu a janela?"],["What happened last night?","O que aconteceu ontem à noite?"]],
+"traps":[
+["What you watched on TV?","What did you watch on TV?","Em português dá para dizer \"O que você viu na TV?\" sem nada a mais. Em inglês, o did vem antes de you e o verbo fica na forma normal."],
+["What did you saw?","What did you see?","O did já está no passado. O verbo depois dele fica na forma normal."],
+["Who did took my chocolate?","Who took my chocolate?","Quando who é a pessoa que fez a ação, não use did. O passado fica no próprio verbo: took."]
+],
+"drills":[
+["Did you ___ at home last night?",["sleep","slept","sleeping"]],
+["___ you hear the dog last night?",["Did","Was","Were"]],
+["A: Did you turn off the light? B: Yes, I ___.",["did","was","turned"]],
+["What ___ you have for dinner yesterday?",["did","was","were"]],
+["Where did she ___ yesterday?",["go","went","goes"]],
+["Who ___ on my door at two?",["knocked","did knocked","knocking"]],
+["A: ___ did you wake up? B: At seven.",["What time","Who","How much"]],
+["A: Did he knock? B: No, he ___.",["didn't","wasn't","doesn't knocked"]],
+["When did you ___ home?",["get","got","getting"]],
+["A: What ___ you see upstairs? B: An open window.",["did","was","were"]]
+]},
+"sound":{
+"name":"Did you sounds like didja",
+"en":"In fast speech, did you sounds like didja. Listen for it to know the question is about the past.",
+"pt":"Quando o d de did encontra o y de you, os dois viram um som só, parecido com o \"dj\" de \"Djalma\": \"didja\". Na fala rápida, não separe as duas palavras. Compare com do you, que também pode virar um som bem curto, \"djâ\". O did you tem um pedaço a mais na frente, \"di-djâ\". É esse pedaço que mostra que a pergunta é sobre o passado.",
+"pairs":[["Do you like it?","Did you like it?"],["Do you live here?","Did you live here?"],["Do you know him?","Did you know him?"],["What do you want?","What did you want?"],["Where do you sleep?","Where did you sleep?"],["Do you need help?","Did you need help?"]],
+"say":["Did you go?","Did you wake up early?","What did you say to Dad?","Where did you go last night?","Did you hear that noise upstairs, or did you sleep?"]
+},
+"story":{
+"title":"A knock at night",
+"text":[
+["Camila lives alone in a small house in Chile.","A Camila mora sozinha numa casinha no Chile."],
+["One night she woke up at three. Somebody knocked on the back door. Knock. Then nothing. Then knock again.","Uma noite ela acordou às três. Alguém bateu na porta dos fundos. Toc. Depois, nada. Depois, toc de novo."],
+["\"Who's there?\" she asked. No answer. She turned on every light and called her neighbor.","\"Quem está aí?\", ela perguntou. Ninguém respondeu. Ela acendeu todas as luzes e ligou para o vizinho."],
+["The neighbor arrived with no shoes and a very big pan in his hand. He opened the back door slowly.","O vizinho chegou descalço e com uma panela enorme na mão. Ele abriu a porta dos fundos devagar."],
+["It was a turtle. It belongs to a little girl on the next street, and it likes to hit doors with its head.","Era uma tartaruga. Ela é de uma menina da rua do lado e gosta de bater a cabeça nas portas."],
+["Now it visits Camila every Friday. She leaves some fruit outside and sleeps well.","Agora ela visita a Camila toda sexta. A Camila deixa umas frutas do lado de fora e dorme bem."]
+],
+"quiz":[
+["When did Camila wake up?",["At three","At seven","On Friday morning"],"Quando a Camila acordou?"],
+["Who did she call?",["Her neighbor","The police","A little girl"],"Para quem ela ligou?"],
+["What knocked on the door?",["A turtle","A neighbor","A cat"],"O que estava batendo na porta?"],
+["What does Camila do on Fridays now?",["She leaves fruit outside.","She sleeps at her neighbor's house.","She turns on every light."],"O que a Camila faz às sextas agora?"]
+]},
+"speak":{
+"teen":{"task":"You are tired at school. A friend asks about your night.","pt":"Você está cansado na escola. Um amigo pergunta como foi a sua noite.","ask":["You look tired. Did you sleep well?","What time did you go to bed?","What did you do before that?"],"model":"No, not really. I went to bed late, probably at one. I played a game and watched videos in my room. Then my mom knocked on the door and turned off the light. I had a strange dream and woke up early. How about you?","askPt":["Você parece cansado. Dormiu bem?","Que horas você foi dormir?","O que você fez antes disso?"],"modelPt":"Não muito. Fui dormir tarde, provavelmente à uma. Joguei um pouco e vi vídeos no meu quarto. Aí minha mãe bateu na porta e apagou a luz. Tive um sonho estranho e acordei cedo. E você?"},
+"adult":{"task":"There was a loud noise in your building last night. Talk to a neighbor about it.","pt":"Teve um barulho alto no seu prédio ontem à noite. Converse com um vizinho sobre isso.","ask":["Good morning. Did you hear that noise last night?","What time did you hear it?","What did you do then?"],"model":"Yes, I did! It was very loud, and it woke me up. I think it was about two o'clock. I turned on the light and checked the windows. I was alone, so I was a little afraid. It came from upstairs. Did the neighbor on your floor hear it too?","askPt":["Bom dia. Você ouviu aquele barulho ontem à noite?","Que horas você ouviu?","E o que você fez?"],"modelPt":"Ouvi, sim! Foi muito alto e me acordou. Acho que eram umas duas horas. Acendi a luz e conferi as janelas. Eu estava sozinho, então fiquei com um pouco de medo. Veio do andar de cima. O vizinho do seu andar também ouviu?"},
+"role":["a person who didn't sleep well","a curious neighbor","ask about the noise, say what you heard and guess what it was"]
+},
+"write":["Write a message to a neighbor about a noise last night.","Escreva uma mensagem para um vizinho sobre um barulho de ontem à noite.","Good morning! Did your dog hear something last night? Mine did! There was a noise downstairs, by the front door. I think it was somebody with a lot of keys. I went down, but I didn't see anybody. Did you get home late?","Bom dia! O seu cachorro ouviu alguma coisa ontem à noite? O meu ouviu! Teve um barulho no andar de baixo, perto da porta da frente. Acho que era alguém com muitas chaves. Desci, mas não vi ninguém. Você chegou tarde em casa?"]
+}

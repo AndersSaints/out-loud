@@ -1,0 +1,585 @@
+{
+  "id": "b2-12",
+  "can": [
+    [
+      "describe things and people with short -ing and -ed phrases",
+      "descrever coisas e pessoas com frases curtas em -ing e -ed"
+    ],
+    [
+      "tell how you tracked something or someone down",
+      "contar como você localizou algo ou alguém"
+    ],
+    [
+      "write a warm letter to someone you've never met",
+      "escrever uma carta carinhosa a alguém que você não conhece"
+    ]
+  ],
+  "words": [
+    [
+      "envelope",
+      "envelope",
+      "Write your address on the back of the envelope.",
+      "the paper cover you put a letter in"
+    ],
+    [
+      "stamp",
+      "selo; carimbo",
+      "You need a stamp to mail this postcard.",
+      "a small paper you stick on mail to pay for it"
+    ],
+    [
+      "handwriting",
+      "letra (à mão)",
+      "My handwriting is so bad that I can't read my own notes.",
+      "the way you write with a pen"
+    ],
+    [
+      "neighborhood",
+      "bairro, vizinhança",
+      "There are three bakeries in my neighborhood.",
+      "the area around your home"
+    ],
+    [
+      "trace",
+      "rastrear; vestígio",
+      "The police couldn't trace the call.",
+      "to find where something came from"
+    ],
+    [
+      "track down",
+      "localizar, achar",
+      "It took weeks to track down my old teacher.",
+      "to find somebody after a long search"
+    ],
+    [
+      "look into",
+      "investigar, verificar",
+      "The manager promised to look into the problem.",
+      "to try to find out about something"
+    ],
+    [
+      "belong to",
+      "pertencer a",
+      "Does this jacket belong to you?",
+      "to be owned by somebody"
+    ],
+    [
+      "faded",
+      "desbotado, apagado",
+      "He wears the same faded jeans every weekend.",
+      "having lost its color"
+    ],
+    [
+      "torn",
+      "rasgado",
+      "I can't use this map. It's torn in half.",
+      "pulled apart or damaged, like paper"
+    ],
+    [
+      "reunite",
+      "reunir, reencontrar",
+      "The website helps reunite lost dogs with their owners.",
+      "to bring people together again"
+    ],
+    [
+      "long-lost",
+      "perdido há muito tempo",
+      "She met her long-lost cousin at a wedding.",
+      "not seen or found for many years"
+    ],
+    [
+      "turn up",
+      "aparecer, surgir",
+      "Don't worry, your keys will turn up.",
+      "to be found or to arrive unexpectedly"
+    ],
+    [
+      "get in touch",
+      "entrar em contato",
+      "I'd like to get in touch with my old classmates.",
+      "to contact somebody"
+    ],
+    [
+      "lose touch",
+      "perder contato",
+      "If you move away and never call, you'll lose touch.",
+      "to stop having contact"
+    ],
+    [
+      "piece together",
+      "juntar as peças",
+      "The family tried to piece together what happened that night.",
+      "to understand by joining small facts"
+    ],
+    [
+      "against all odds",
+      "contra todas as expectativas",
+      "Against all odds, the smallest team won the cup.",
+      "even though it seemed impossible"
+    ],
+    [
+      "sooner or later",
+      "mais cedo ou mais tarde",
+      "Sooner or later you'll have to tell her.",
+      "at some time, certainly"
+    ],
+    [
+      "keep your fingers crossed",
+      "ficar na torcida",
+      "The results come out today, so keep your fingers crossed.",
+      "to hope for good luck"
+    ],
+    [
+      "have no clue",
+      "não fazer ideia",
+      "I have no clue where I parked the car.",
+      "to not know at all"
+    ],
+    [
+      "ring a bell",
+      "soar familiar",
+      "Does the name Silva ring a bell?",
+      "to sound familiar"
+    ],
+    [
+      "at last",
+      "até que enfim",
+      "After three hours in line, we got in at last.",
+      "finally, after a long wait"
+    ],
+    [
+      "archive",
+      "arquivo (histórico)",
+      "The library keeps old newspapers in its archive.",
+      "a place where old records are kept"
+    ],
+    [
+      "original",
+      "original",
+      "Send a copy and keep the original document.",
+      "the first one, not a copy"
+    ]
+  ],
+  "chunks": [
+    [
+      "Does this ring a bell?",
+      "Isso te diz alguma coisa?"
+    ],
+    [
+      "I have no clue.",
+      "Não faço a menor ideia."
+    ],
+    [
+      "Fingers crossed!",
+      "Tô na torcida!"
+    ],
+    [
+      "We've got nothing to lose.",
+      "A gente não tem nada a perder."
+    ],
+    [
+      "You don't know me, but…",
+      "Você não me conhece, mas…"
+    ],
+    [
+      "I hope this letter finds you well.",
+      "Espero que esta carta encontre você bem."
+    ],
+    [
+      "Please get in touch.",
+      "Por favor, entre em contato."
+    ],
+    [
+      "There's no rush.",
+      "Não tem pressa."
+    ]
+  ],
+  "scene": {
+    "place": "The café table, covered in cups. In the middle lies an old envelope sent by a listener. Nobody is allowed to put a cup near it.",
+    "placePt": "A mesa do café, coberta de xícaras. No meio está um envelope antigo enviado por um ouvinte. Ninguém pode pôr uma xícara perto dele.",
+    "lines": [
+      [
+        "Nina",
+        "It's from the bus driver's sister. Their mom used to deliver the café's mail.",
+        ""
+      ],
+      [
+        "Leo",
+        "So she kept somebody's letter? Isn't that a crime?",
+        ""
+      ],
+      [
+        "Nina",
+        "There's no letter. It's an envelope left by Clara in 1987, so her mail could be sent on to her.",
+        ""
+      ],
+      [
+        "Grace",
+        "And there's an address written on it?",
+        ""
+      ],
+      [
+        "Nina",
+        "Her address back home. A bit faded, and torn at one corner. Rua something, number 214.",
+        ""
+      ],
+      [
+        "Leo",
+        "Rua Something. Great. That narrows it down.",
+        ""
+      ],
+      [
+        "Nina",
+        "It's Rua da Aurora. I know it! Anyone living there can see the river.",
+        ""
+      ],
+      [
+        "Grace",
+        "It's Clara's handwriting?",
+        ""
+      ],
+      [
+        "Nina",
+        "It matches the name on the box. But I have no clue if she still lives there.",
+        ""
+      ],
+      [
+        "Leo",
+        "After all that time? That'd be against all odds.",
+        ""
+      ],
+      [
+        "Grace",
+        "Arthur's changed his mind. Sooner or later somebody has to knock. Write to her.",
+        ""
+      ],
+      [
+        "Nina",
+        "Okay. \"Dear Clara. You don't know me, but I'm the girl sleeping in your old room.\"",
+        ""
+      ],
+      [
+        "Leo",
+        "Scary. That's a horror movie.",
+        ""
+      ],
+      [
+        "Grace",
+        "Try \"the woman living in your old flat.\"",
+        ""
+      ],
+      [
+        "Leo",
+        "And say there's a man called Arthur waiting by the sea, not getting any younger.",
+        ""
+      ],
+      [
+        "Nina",
+        "No. That's his news to give. I'll say we found something belonging to her.",
+        ""
+      ],
+      [
+        "Grace",
+        "Good. Keep your fingers crossed, and use a proper stamp.",
+        ""
+      ],
+      [
+        "Leo",
+        "I licked it already. It's on the sugar bag.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "Who sent them the envelope?",
+        [
+          "The daughter of a mail carrier",
+          "Arthur",
+          "A woman in Recife"
+        ],
+        ""
+      ],
+      [
+        "What can they read on the old envelope?",
+        [
+          "An address",
+          "A recipe",
+          "A phone number"
+        ],
+        ""
+      ],
+      [
+        "Why doesn't Nina mention Arthur's feelings?",
+        [
+          "It's for Arthur to tell.",
+          "She has forgotten him.",
+          "Grace dislikes him."
+        ],
+        ""
+      ]
+    ]
+  },
+  "pattern": {
+    "name": "a letter written in 1987, people living nearby",
+    "en": "You can shorten who and which clauses. Use -ing for something active: the man waiting outside. Use the past participle for something passive: a letter written in 1987.",
+    "pt": "Em vez de \"a letter which was written\", pode dizer só a letter written. Com sentido passivo (escrita, enviada, feita), use o particípio. Com sentido ativo (quem está fazendo), use -ing: the woman living upstairs. É como o nosso \"a carta escrita\". Já \"as pessoas que moram aqui\" pode virar people living here. A frase curta vem depois do substantivo.",
+    "table": [
+      [
+        "a letter written in 1987",
+        "uma carta escrita em 1987"
+      ],
+      [
+        "people living nearby",
+        "pessoas que moram perto"
+      ],
+      [
+        "the man sitting by the door",
+        "o homem sentado perto da porta"
+      ],
+      [
+        "a photo taken in Recife",
+        "uma foto tirada em Recife"
+      ],
+      [
+        "the bag left on the bus",
+        "a bolsa deixada no ônibus"
+      ],
+      [
+        "Anyone wanting a copy can ask.",
+        "Quem quiser uma cópia pode pedir."
+      ]
+    ],
+    "traps": [
+      [
+        "the man sit at the table",
+        "the man sitting at the table",
+        "Em português dizemos \"o homem sentado\", mas em inglês a posição atual vai com -ing: sitting."
+      ],
+      [
+        "a house building in 1920",
+        "a house built in 1920",
+        "A casa foi construída, não construiu nada. Use o particípio."
+      ],
+      [
+        "the written by him letter",
+        "the letter written by him",
+        "A frase com o particípio vem depois do substantivo quando tem complemento."
+      ]
+    ],
+    "drills": [
+      [
+        "We found a photo ___ in 1987.",
+        [
+          "taken",
+          "taking",
+          "took"
+        ]
+      ],
+      [
+        "The woman ___ next door is a doctor.",
+        [
+          "living",
+          "lived",
+          "lives"
+        ]
+      ],
+      [
+        "I have a watch ___ in Switzerland.",
+        [
+          "made",
+          "making",
+          "make"
+        ]
+      ],
+      [
+        "Who is the boy ___ on the steps?",
+        [
+          "sitting",
+          "sits",
+          "sat by"
+        ]
+      ],
+      [
+        "The money ___ from the café has never been found.",
+        [
+          "stolen",
+          "stealing",
+          "stole"
+        ]
+      ],
+      [
+        "A: Which one is your aunt? B: The lady ___ a red hat.",
+        [
+          "wearing",
+          "worn",
+          "wears"
+        ]
+      ],
+      [
+        "Anyone ___ to join should sign here.",
+        [
+          "wishing",
+          "wished",
+          "wishes"
+        ]
+      ],
+      [
+        "This is a song ___ by my grandfather.",
+        [
+          "written",
+          "writing",
+          "wrote"
+        ]
+      ],
+      [
+        "The people ___ to the party didn't know each other.",
+        [
+          "invited",
+          "inviting",
+          "invite"
+        ]
+      ],
+      [
+        "The road ___ to the beach is closed.",
+        [
+          "leading",
+          "led it",
+          "leads"
+        ]
+      ]
+    ]
+  },
+  "sound": {
+    "name": "Link the vowels",
+    "en": "When one word ends in a vowel sound like oh, oo or ee and the next starts with a vowel sound, link them with a little w or y: go‿out, see‿it.",
+    "pt": "Não faça uma parada entre as vogais. Depois de o ou u, deixe aparecer um w leve: go‿out soa \"gôu-wáut\". Depois de i, um y leve: see‿it soa \"sii-yit\". A ligação é suave, e as duas palavras continuam duas sílabas.",
+    "pairs": [
+      [
+        "go on",
+        "gone"
+      ],
+      [
+        "see it",
+        "seat"
+      ],
+      [
+        "go at",
+        "goat"
+      ],
+      [
+        "try it",
+        "tried"
+      ],
+      [
+        "be at",
+        "beat"
+      ],
+      [
+        "lay it",
+        "late"
+      ]
+    ],
+    "say": [
+      "Go out.",
+      "I see it.",
+      "Do you want to try it?",
+      "We'll be at the archive at two o'clock.",
+      "So I asked her to go away and see if she could try again."
+    ]
+  },
+  "story": {
+    "title": "The mailman's last round",
+    "text": [
+      [
+        "Our story comes from Rosa, a teacher living in Arequipa, Peru. Last year an old mailman came to her door. He was retiring that Friday, and he was holding an envelope torn at one end.",
+        ""
+      ],
+      [
+        "It was addressed to Miss Rosa Quispe, aged eight. The stamp was faded. It had been mailed twenty-two years earlier and had slipped behind a shelf at the post office. It only turned up when workers moved the furniture. He didn't want to leave the job with one letter still waiting, so he had decided to track her down himself, although she had moved twice.",
+        ""
+      ],
+      [
+        "The handwriting was her grandfather's. He had been working in a mine far from home. Inside was a single page with a secret. Before leaving, he wrote, he had hidden a present for her under the third stone by the lemon tree.",
+        ""
+      ],
+      [
+        "Rosa remembered the tree. The house belonged to strangers now, but they let her in, and one of them fetched a spoon. Under the stone there was a tin box holding a silver whistle.",
+        ""
+      ],
+      [
+        "Rosa dried her eyes and blew it in the garden. A very old dog, lying asleep by the wall, got up and left.",
+        ""
+      ]
+    ],
+    "quiz": [
+      [
+        "Why was the letter so late?",
+        [
+          "It had fallen behind a shelf.",
+          "Her grandfather forgot to send it.",
+          "The mailman was on vacation."
+        ],
+        ""
+      ],
+      [
+        "Who had written the letter?",
+        [
+          "Her grandfather",
+          "The mailman",
+          "A former teacher"
+        ],
+        ""
+      ],
+      [
+        "Where was the present?",
+        [
+          "Under a stone near a tree",
+          "At the post office",
+          "In a mine"
+        ],
+        ""
+      ],
+      [
+        "What happened when she used the whistle?",
+        [
+          "A dog walked away.",
+          "A neighbor called the police.",
+          "It made no sound."
+        ],
+        ""
+      ]
+    ]
+  },
+  "speak": {
+    "teen": {
+      "task": "Tell a friend how you tried to find something or someone that was lost.",
+      "pt": "Conte a um amigo como você tentou achar algo ou alguém perdido.",
+      "ask": [
+        "Have you ever lost something that was important to you?",
+        "How did you try to track it down?",
+        "Did it turn up in the end?"
+      ],
+      "model": "Yes, a watch given to me by my grandpa. It's the only thing I have of his. One Saturday it wasn't on my wrist, and I had no clue where it was. I tried to piece together my day. I asked people living on my street and I checked the lost and found at school, where a teacher promised to look into it. Sooner or later, I thought, it'll turn up. My mom said to keep my fingers crossed. Then, two weeks later, against all odds, I found it in the pocket of some faded jeans."
+    },
+    "adult": {
+      "task": "Talk about a person you lost touch with and how you might find them.",
+      "pt": "Fale sobre uma pessoa com quem você perdeu contato e como poderia encontrá-la.",
+      "ask": [
+        "Is there anyone you've lost touch with?",
+        "How would you track that person down?",
+        "What would you say first?"
+      ],
+      "model": "There's a friend called Márcia, the girl sitting next to me in all my old class photos. Her family moved, and we lost touch. I'd start by looking into old school groups online. There may be a list kept in the school archive, and some people living in our old neighborhood might still know her family. If I managed to get in touch, I'd ask whether my name rings a bell. Then I'd say that I still have a drawing made by her, a bit faded now."
+    },
+    "role": [
+      "someone looking for a long-lost neighbor",
+      "a person who now lives at the old address",
+      "explain who you are and what you found, and ask for help to get in touch"
+    ]
+  },
+  "write": [
+    "Write a letter to someone you've never met about an object you found.",
+    "Escreva uma carta a alguém que você nunca conheceu sobre um objeto que você achou.",
+    "Dear Mr. Alves, I hope this letter finds you well. We've never met, but I moved into your old apartment last month. While painting the closet, I found a small album filled with photos taken at the beach. Your name is written on the first page, and I think it belongs to you. A man working at the bakery helped me track down your address. If you'd like to have it back, please get in touch. There's no rush. Warm wishes, Camila"
+  ]
+}

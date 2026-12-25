@@ -1,0 +1,115 @@
+{
+"id":"a1-09",
+"can":[["say what you are doing right now","dizer o que você está fazendo agora"],["talk on the phone","conversar ao telefone"],["talk about the weather and how you feel","falar do tempo e de como você se sente"]],
+"words":[
+["call","ligar, chamar","Call me at eight, please.","Me liga às oito, por favor."],
+["come","vir","Come here! Look at this.","Vem cá! Olha isto."],
+["see","ver","I can see the park from my window.","Dá para ver o parque da minha janela."],
+["wait","esperar","Wait for me at the bus stop.","Me espera no ponto de ônibus."],
+["sit","sentar","Please sit here, next to me.","Sente-se aqui, do meu lado."],
+["stand","ficar em pé","There are no chairs, so we stand.","Não tem cadeira, então a gente fica em pé."],
+["run","correr","I run in the park every morning.","Eu corro no parque toda manhã."],
+["cook","cozinhar","My dad likes to cook on Sunday.","Meu pai gosta de cozinhar no domingo."],
+["sleep","dormir","The baby is sleeping now.","O bebê está dormindo agora."],
+["wear","usar, vestir","She always wears a black shirt.","Ela sempre usa uma camisa preta."],
+["rain","chuva; chover","Take the bus. Look at that rain!","Vai de ônibus. Olha essa chuva!"],
+["sun","sol","The sun is very hot today.","O sol está muito quente hoje."],
+["weather","tempo (clima)","How is the weather in Recife?","Como está o tempo em Recife?"],
+["outside","lá fora","The kids are playing outside.","As crianças estão brincando lá fora."],
+["shoe","sapato","Where is my left shoe?","Cadê o meu sapato do pé esquerdo?"],
+["shirt","camisa, camiseta","He is wearing a new shirt.","Ele está usando uma camisa nova."],
+["hand","mão","The key is in my hand.","A chave está na minha mão."],
+["head","cabeça","It's raining on my head!","Está chovendo na minha cabeça!"],
+["eye","olho","The baby has her mom's eyes.","O bebê tem os olhos da mãe."],
+["just","só, apenas; agora mesmo","Just a minute! I'm coming.","Só um minuto! Já estou indo."],
+["still","ainda","It's ten and he is still in bed.","São dez horas e ele ainda está na cama."],
+["again","de novo","Can you say that again, please?","Pode repetir, por favor?"],
+["busy","ocupado","I can't talk. I'm very busy.","Não posso falar. Estou muito ocupado."],
+["tired","cansado","I'm tired. I need my bed.","Estou cansado. Preciso da minha cama."],
+["happy","feliz","My mom is happy because I'm home.","Minha mãe está feliz porque estou em casa."],
+["sad","triste","Why are you sad? Talk to me.","Por que você está triste? Fala comigo."]
+],
+"chunks":[
+["What are you doing?","O que você está fazendo?"],
+["I'm on my way.","Estou a caminho."],
+["Hold on a second.","Espera um segundo."],
+["Can you hear me?","Está me ouvindo?"],
+["It's raining again.","Está chovendo de novo."],
+["I'm just looking.","Estou só olhando."],
+["Are you busy?","Você está ocupado?"],
+["Call me later.","Me liga mais tarde."]
+],
+"scene":{
+"place":"A phone call. Nina is outside the old store in the rain. Leo is in his kitchen with a lot of smoke.",
+"placePt":"Um telefonema. A Nina está na chuva, do lado de fora da loja antiga. O Leo está na cozinha, cheia de fumaça.",
+"lines":[
+["Leo","Hello? Nina? I'm busy. I'm cooking.","Alô? Nina? Estou ocupado. Estou cozinhando."],
+["Nina","I'm standing outside the store. It's closed.","Estou parada na frente da loja. Está fechada."],
+["Leo","Come home!","Volta para casa!"],
+["Nina","I can't. It's raining, and I'm waiting.","Não posso. Está chovendo, e estou esperando."],
+["Leo","Waiting for who?","Esperando quem?"],
+["Nina","There's a man inside. He's sitting in a chair.","Tem um homem lá dentro. Ele está sentado numa cadeira."],
+["Leo","Is he looking at you?","Ele está olhando para você?"],
+["Nina","No. He's sleeping.","Não. Ele está dormindo."],
+["Leo","Are you wearing a coat?","Você está usando um casaco?"],
+["Nina","A shirt, a bag on my head and one shoe.","Uma camiseta, uma sacola na cabeça e um sapato."],
+["Leo","One shoe? Why?","Um sapato? Por quê?"],
+["Nina","The other shoe is in the water. What's that sound?","O outro sapato está na água. Que barulho é esse?"],
+["Leo","That's my chicken. It's not happy.","É o meu frango. Ele não está feliz."],
+["Nina","Wait! I see it! Behind the man, a cassette player!","Espera! Estou vendo! Atrás do homem, um toca-fitas!"],
+["Leo","Don't move. I'm coming with the chicken.","Não sai daí. Estou indo com o frango."]
+],
+"quiz":[
+["Where is Nina?",["Outside the store","In Leo's kitchen","In the hospital"],"Onde a Nina está?"],
+["What is the man in the store doing?",["He is sleeping.","He is cooking.","He is running."],"O que o homem da loja está fazendo?"],
+["What does Nina see?",["A cassette player","A chicken","A red shoe"],"O que a Nina vê?"]
+]},
+"pattern":{
+"name":"I'm waiting, she's cooking",
+"en":"For something happening right now, use am, is or are plus the verb with -ing. To ask, put am, is or are first: Are you sleeping?",
+"pt":"É o nosso \"estou fazendo\": be + verbo com ing. Vale para o que acontece agora. Não esqueça o am, is ou are: I waiting não existe. Na escrita, run dobra o n (running) e come perde o e (coming). Para rotina, continue usando o presente simples: I cook on Sunday.",
+"table":[["I'm waiting.","Estou esperando."],["She's cooking.","Ela está cozinhando."],["It's raining.","Está chovendo."],["They're playing outside.","Eles estão brincando lá fora."],["Are you sleeping?","Você está dormindo?"],["He isn't working now.","Ele não está trabalhando agora."]],
+"traps":[
+["I waiting for you.","I'm waiting for you.","Falta o am. Em inglês, o ing sozinho não faz a frase."],
+["She is cook now.","She is cooking now.","Depois de is, o verbo que está acontecendo precisa de ing."],
+["Is raining a lot.","It's raining a lot.","\"Está chovendo\" não tem sujeito em português, mas em inglês precisa de it."]
+],
+"drills":[
+["I ___ waiting for the bus.",["am","is","do"]],
+["Leo is ___ chicken.",["cooking","cook","cooks"]],
+["___ you listening to me?",["Are","Do","Is"]],
+["My friends ___ playing video games.",["are","is","does"]],
+["Not now, Leo. ___ reading.",["I'm","I","My"]],
+["No park today. ___ raining.",["It's","Is","It"]],
+["She ___ working today. She's at home.",["isn't","doesn't","don't"]],
+["He is ___ in the park now.",["running","run","runs"]],
+["A: Is Nina waiting? B: Yes, she ___.",["is","does","waiting"]],
+["I ___ coffee every morning.",["drink","am drink","drinking"]]
+]},
+"sound":{
+"name":"The -ING ending",
+"en":"For -ing, lift the back of your tongue and let the sound go through your nose. Do not add a hard g or an i after it.",
+"pt":"Brasileiro costuma dizer \"singui\", ou trocar o final por um \"m\" ou um \"n\" comum. No -ing, a parte de trás da língua encosta no céu da boca, o som sai pelo nariz e para ali. A ponta da língua fica embaixo, sem tocar em nada. Não solte o G.",
+"pairs":[["thing","thin"],["sing","sin"],["wing","win"],["king","kin"],["bang","ban"],["sung","sun"]],
+"say":["Sing.","She's running.","I'm waiting and looking.","The king is singing in the morning.","We're sitting, eating and talking about everything."]
+},
+"story":{
+"title":"Sunday video call",
+"text":[
+["It's Sunday, and Mei is calling her mom in China. Mei lives in London now.","É domingo, e a Mei está ligando para a mãe na China. A Mei mora em Londres agora."],
+["\"What are you doing, Mom?\" \"I'm just sitting here. I'm not busy.\" But there is music, and a dog is running behind her.","\"O que você está fazendo, mãe?\" \"Só estou aqui sentada. Não estou ocupada.\" Mas tem música, e um cachorro está correndo atrás dela."],
+["Then Mei sees it. Dad is cooking, her aunts are dancing and her brother is wearing a party hat. \"Mom! Is this a party?\" \"Yes. We're having your birthday party. You're not here, but the cake is very good.\"","Aí a Mei percebe. O pai está cozinhando, as tias estão dançando e o irmão está com um chapéu de festa. \"Mãe! Isso é uma festa?\" \"É. É a sua festa de aniversário. Você não está aqui, mas o bolo está muito bom.\""]
+],
+"quiz":[
+["Who is Mei calling?",["Her mom","Her brother","Her dad"],"Para quem a Mei está ligando?"],
+["Where does Mei live now?",["In London","In China","In Lisbon"],"Onde a Mei mora agora?"],
+["What is her dad doing?",["Cooking","Sleeping","Running"],"O que o pai dela está fazendo?"],
+["What is the party for?",["Mei's birthday","Her mom's new job","The new dog"],"A festa é para quê?"]
+]},
+"speak":{
+"teen":{"task":"A friend calls you. Say what you're doing now.","pt":"Um amigo te liga. Diga o que você está fazendo agora.","ask":["Hey! What are you doing?","How is the weather there?","Are you wearing your school shirt?"],"model":"Hi! I'm sitting in my room. I'm just listening to music. It's raining outside, so I'm not going to the park. I'm wearing an old shirt. And you?","askPt":["Ei! O que você está fazendo?","Como está o tempo aí?","Você está com a camisa da escola?"],"modelPt":"Oi! Estou sentada no meu quarto. Só estou ouvindo música. Está chovendo lá fora, então não vou ao parque. Estou com uma camisa velha. E você?"},
+"adult":{"task":"Someone from work calls you on your day off.","pt":"Alguém do trabalho te liga no seu dia de folga.","ask":["Hi! Are you busy now?","Are you having a good day?","Can I call you again later?"],"model":"Hi! I'm a little busy. I'm cooking lunch, and my kids are playing outside. I'm tired, but I'm happy. Can you call me again at three?","askPt":["Oi! Você está ocupado agora?","Você está tendo um bom dia?","Posso ligar de novo mais tarde?"],"modelPt":"Oi! Estou um pouco ocupado. Estou fazendo o almoço, e meus filhos estão brincando lá fora. Estou cansado, mas feliz. Pode me ligar de novo às três?"},
+"role":["a person waiting in the rain","a friend who is at home","say where you are, what you are doing and what you see"]
+},
+"write":["Write a message: where are you and what is happening now?","Escreva uma mensagem: onde você está e o que está acontecendo agora?","Hi! I'm on the bus now. It's a beautiful day, and I'm eating some bread. I'm tired, but I'm coming home.","Oi! Estou no ônibus agora. O dia está lindo, e estou comendo pão. Estou cansado, mas estou indo para casa."]
+}

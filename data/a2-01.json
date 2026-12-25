@@ -1,0 +1,119 @@
+{
+"id":"a2-01",
+"can":[["tell someone what happened","contar para alguém o que aconteceu"],["say you lost or found something","dizer que você perdeu ou achou alguma coisa"],["ask for help when you lose your things","pedir ajuda quando perder suas coisas"]],
+"words":[
+["lose","perder","Don't lose your key. You only have one.","Não perca sua chave. Você só tem uma."],
+["forget","esquecer","Don't forget your phone. It's on the table.","Não esqueça seu celular. Está em cima da mesa."],
+["feel","sentir, sentir-se","I feel bad today. I want to sleep.","Estou me sentindo mal hoje. Quero dormir."],
+["fall","cair","The floor is wet. Don't fall!","O chão está molhado. Não vá cair!"],
+["break","quebrar","Don't break that cup. It's very old.","Não quebre essa xícara. Ela é muito antiga."],
+["catch","pegar (no ar, o ônibus)","Run! We can catch the bus.","Corre! A gente consegue pegar o ônibus."],
+["drive","dirigir","I can't drive. I don't have a car.","Eu não sei dirigir. Não tenho carro."],
+["send","mandar, enviar","Please send me a message tonight.","Por favor, me mande uma mensagem hoje à noite."],
+["keep","guardar, ficar com","You can keep the book. I don't need it.","Pode ficar com o livro. Não preciso dele."],
+["hold","segurar","Can you hold my bag, please?","Você pode segurar minha bolsa, por favor?"],
+["police","polícia","My car isn't here! Call the police!","Meu carro não está aqui! Chame a polícia!"],
+["driver","motorista","The bus driver is very nice. He always says hello.","O motorista do ônibus é muito simpático. Ele sempre diz oi."],
+["seat","assento, lugar","Is this seat free? Can I sit here?","Este lugar está livre? Posso sentar aqui?"],
+["card","cartão","I don't have money. Can I pay by card?","Não tenho dinheiro. Posso pagar com cartão?"],
+["address","endereço","My address is forty-two Park Street.","Meu endereço é Park Street, número quarenta e dois."],
+["lucky","sortudo, com sorte","You found ten dollars? You're lucky!","Você achou dez dólares? Que sorte a sua!"],
+["afraid","com medo","My little brother is afraid of dogs.","Meu irmãozinho tem medo de cachorro."],
+["worried","preocupado","Mom is worried because you didn't call.","A mamãe está preocupada porque você não ligou."],
+["careful","cuidadoso, com cuidado","Be careful! The coffee is very hot.","Cuidado! O café está muito quente."],
+["suddenly","de repente","We were in the park. Suddenly, it started to rain.","A gente estava no parque. De repente, começou a chover."],
+["finally","finalmente","I waited an hour, and finally the bus arrived.","Esperei uma hora e finalmente o ônibus chegou."],
+["inside","dentro","It's cold. Let's go inside the house.","Está frio. Vamos entrar em casa."],
+["everything","tudo","I lost my bag with everything in it.","Perdi minha bolsa com tudo dentro."],
+["anything","nada, alguma coisa","I can't see anything. Turn on your phone.","Não estou vendo nada. Ligue o celular."],
+["else","mais, outro","A coffee. Do you want anything else?","Um café. Você quer mais alguma coisa?"],
+["by","perto de, ao lado de; por","Wait for me by the door.","Me espere perto da porta."],
+["dead","morto; sem bateria","I forgot to water my plant, and now it's dead.","Esqueci de regar a minha planta, e agora ela morreu."]
+],
+"chunks":[
+["What happened?","O que aconteceu?"],
+["I think I lost it.","Acho que perdi."],
+["I left it on the bus.","Deixei no ônibus."],
+["Are you sure?","Você tem certeza?"],
+["My phone is dead.","Meu celular está sem bateria."],
+["Don't worry.","Não se preocupe."],
+["You're so lucky!","Que sorte a sua!"],
+["Anything else?","Mais alguma coisa?"]
+],
+"scene":{
+"place":"The Blue Door Café, in the afternoon. Nina runs inside. She doesn't have her red backpack.",
+"placePt":"O Blue Door Café, à tarde. A Nina entra correndo. Ela está sem a mochila vermelha.",
+"lines":[
+["Nina","Grace! I lost everything! My bag, my card, my keys!","Grace! Perdi tudo! Minha mochila, meu cartão, minhas chaves!"],
+["Grace","Sit down. Hold this cup. What happened?","Senta. Segura esta xícara. O que aconteceu?"],
+["Nina","I left my red bag on the bus. On the seat!","Deixei minha mochila vermelha no ônibus. No banco!"],
+["Grace","Okay. Was there anything else inside?","Tá. Tinha mais alguma coisa dentro?"],
+["Nina","The tape, Grace. The tape was inside.","A fita, Grace. A fita estava lá dentro."],
+["Grace","Oh. Now I'm worried too.","Ah. Agora eu também fiquei preocupada."],
+["Nina","I ran after the bus, but I didn't catch it.","Corri atrás do ônibus, mas não consegui pegar."],
+["Grace","Did you call the police?","Você ligou para a polícia?"],
+["Nina","No. My phone was in my hand, but it's dead.","Não. O celular estava na minha mão, mas está sem bateria."],
+["Grace","Wait. The café phone. Hello? Yes? Really?","Espera. O telefone do café. Alô? Sim? Sério?"],
+["Grace","The bus driver found your bag. He read your address.","O motorista do ônibus achou sua mochila. Ele leu o seu endereço."],
+["Nina","Finally! Did he find everything? The tape? The keys?","Finalmente! Ele achou tudo? A fita? As chaves?"],
+["Grace","Everything. But he didn't find your chocolate. He says it was very good.","Tudo. Menos o seu chocolate. Ele disse que estava muito bom."],
+["Nina","He can keep it! What else did he say?","Pode ficar com ele! O que mais ele disse?"],
+["Grace","He asked, \"Who's Clara? I think my mother knew a Clara.\"","Ele perguntou: \"Quem é Clara? Acho que minha mãe conhecia uma Clara.\""]
+],
+"quiz":[
+["Where did Nina leave her bag?",["On the bus","In the café","At home"],"Onde a Nina deixou a mochila?"],
+["Who found the bag?",["The bus driver","The police","Grace"],"Quem achou a mochila?"],
+["What didn't the driver find?",["The chocolate","The tape","The keys"],"O que o motorista não achou?"]
+]},
+"pattern":{
+"name":"Past: lost, found, left",
+"en":"Use the past form to say what happened before now. Many common verbs change: lose, lost; find, found; leave, left. The form is the same for I, you, he, she, we and they (be is different: was, were). After did and didn't, use the normal verb: Did you find it?",
+"pt":"Para contar o que já aconteceu, use a forma do passado. Muitos verbos do dia a dia mudam de um jeito próprio e é preciso decorar: lose vira lost, find vira found, tell vira told, think vira thought. A forma é igual para todas as pessoas (só o be muda: was e were). Na pergunta com did e na negativa com didn't, o did já mostra o passado, então o verbo volta ao normal: Did you find it? I didn't find it.",
+"table":[["I lost my bag.","Perdi minha bolsa."],["He found it on the seat.","Ele a achou no banco."],["She left her phone at home.","Ela deixou o celular em casa."],["I told the driver.","Eu contei para o motorista."],["We thought it was lost.","A gente achou que estava perdido."],["I didn't find my keys.","Não achei minhas chaves."]],
+"traps":[
+["I didn't found it.","I didn't find it.","O didn't já está no passado. Depois dele o verbo fica na forma normal."],
+["Happened a problem.","A problem happened.","Em português dá para dizer \"Aconteceu um problema\". Em inglês, quem aconteceu vem antes do verbo."],
+["She told to me everything.","She told me everything.","Em português a gente diz \"contou para mim\". Em inglês, depois de tell, a pessoa vem direto, sem to."]
+],
+"drills":[
+["Yesterday I ___ my keys in the park.",["lost","lose","losing"]],
+["The driver ___ my bag an hour ago.",["found","find","finding"]],
+["Nina ___ her bag on the bus yesterday.",["left","leave","leaves"]],
+["I looked, but I didn't ___ the address.",["find","found","finds"]],
+["A: Did you ___ the police? B: Yes, I did.",["call","called","calls"]],
+["At lunch he ___ me his name.",["told","tell","telling"]],
+["A: Where was your phone? B: I ___ it was lost, but it was in my hand!",["thought","think","thinking"]],
+["I'm sorry, I ___ your birthday yesterday.",["forgot","forget","forgetting"]],
+["The cup ___ and broke last night.",["fell","fall","falling"]],
+["A: What ___? B: My bag fell in the water!",["happened","happen","happening"]]
+]},
+"sound":{
+"name":"AW and OH",
+"en":"For AW, open your mouth and keep your lips still. For OH, start open and close your lips into a circle.",
+"pt":"Em saw e bought, abra bem a boca, como no \"ó\" de \"pó\", mas mais solto e comprido, e não mexa os lábios. Em so e boat, o som se move: começa em \"ô\" e termina fechando os lábios, \"ôu\". O brasileiro costuma falar os dois iguais. O gh de bought e caught não tem som nenhum.",
+"pairs":[["bought","boat"],["saw","so"],["caught","coat"],["law","low"],["walk","woke"],["called","cold"]],
+"say":["I saw it.","So I called.","I woke up and took a walk.","She bought a coat for the boat.","I thought the phone was lost, so I called home."]
+},
+"story":{
+"title":"The ring in the bread",
+"text":[
+["Amara lives in Kenya, and she makes bread for a small store.","A Amara mora no Quênia e faz pão para uma lojinha."],
+["One Monday she lost her ring. It was her mother's ring, so she felt terrible.","Numa segunda-feira ela perdeu o anel. Era o anel da mãe dela, então ela ficou muito mal."],
+["She looked in the kitchen, under the table and inside every bag. She didn't find anything.","Ela procurou na cozinha, embaixo da mesa e dentro de todos os sacos. Não achou nada."],
+["On Friday a man came to the store. He had some bread in his hand and a big smile.","Na sexta-feira, um homem apareceu na loja. Ele estava com um pão na mão e um sorrisão."],
+["\"I almost broke a tooth,\" he said. \"Is this yours?\"","\"Quase quebrei um dente\", ele disse. \"Isso é seu?\""],
+["Amara was very happy. She gave him free bread for a month. Now he eats it very slowly. He wants to find something else!","A Amara ficou muito feliz. Deu pão de graça para ele por um mês. Agora ele come bem devagar. Ele quer achar mais alguma coisa!"]
+],
+"quiz":[
+["What did Amara lose?",["A ring","A tooth","A bag"],"O que a Amara perdeu?"],
+["Why did she feel terrible?",["It was her mother's ring.","The bread was bad.","The man was angry."],"Por que ela ficou tão mal?"],
+["Where was the ring?",["In the bread","Under the table","In the kitchen"],"Onde estava o anel?"],
+["What did the man get?",["Free bread","A new ring","A job"],"O que o homem ganhou?"]
+]},
+"speak":{
+"teen":{"task":"You lost your backpack at school. Tell your teacher what happened.","pt":"Você perdeu a mochila na escola. Conte para o professor o que aconteceu.","ask":["You look worried. What happened?","Where did you leave it?","What was inside the bag?"],"model":"I lost my backpack. I think I left it by the door after lunch. I looked everywhere, but I didn't find it. My keys, my phone and my books were inside. I'm really worried, because my mom gave me that bag. Did anyone find it?","askPt":["Você parece preocupado. O que aconteceu?","Onde você deixou?","O que tinha dentro da mochila?"],"modelPt":"Perdi a minha mochila. Acho que deixei perto da porta depois do almoço. Procurei em todo lugar, mas não achei. Minhas chaves, meu celular e meus livros estavam dentro. Estou muito preocupada, porque foi a minha mãe que me deu aquela mochila. Alguém achou?"},
+"adult":{"task":"You left your phone in a taxi. Call the taxi company.","pt":"Você esqueceu o celular num táxi. Ligue para a empresa de táxi.","ask":["City Taxi, good evening. How can I help you?","Where did you sit, and where did you go?","What's your address? We can send it."],"model":"Good evening. I left my phone in your taxi an hour ago. I sat in the back seat, and the driver took me to the train station. The phone is black, and it has a red case. I'm very worried. Can you call the driver, please?","askPt":["City Taxi, boa noite. Como posso ajudar?","Onde você se sentou, e para onde você foi?","Qual é o seu endereço? Podemos mandar para você."],"modelPt":"Boa noite. Deixei meu celular no táxi de vocês há uma hora. Eu me sentei no banco de trás, e o motorista me levou à estação de trem. O celular é preto e tem uma capa vermelha. Estou muito preocupado. Pode ligar para o motorista, por favor?"},
+"role":["a person who lost a bag","a bus company worker","say what you lost, where you left it and what was inside"]
+},
+"write":["Write a message to a friend about something you lost.","Escreva uma mensagem para um amigo sobre uma coisa que você perdeu.","Hey! You can't call me today. I left my phone at a store this morning. I felt terrible! But I was lucky. A woman found it and called my mom. Everything is okay. I'm going to get it tonight. Don't send me anything before eight!","Ei! Hoje você não pode me ligar. Deixei meu celular numa loja de manhã. Fiquei muito mal! Mas tive sorte. Uma mulher achou e ligou para a minha mãe. Está tudo bem. Vou buscar hoje à noite. Não me mande nada antes das oito!"]
+}

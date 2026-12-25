@@ -1,0 +1,120 @@
+{
+"id":"a2-08",
+"can":[["ask if someone has ever done something","perguntar se alguém já fez alguma coisa"],["talk about trips and places","falar sobre viagens e lugares"],["say what you haven't done yet","dizer o que você ainda não fez"]],
+"words":[
+["ever","já, alguma vez","Have you ever eaten Japanese food?","Você já comeu comida japonesa?"],
+["yet","ainda, já","I haven't had lunch yet. I'm hungry.","Ainda não almocei. Estou com fome."],
+["already","já","No coffee, thanks. I've already had two.","Sem café, obrigado. Já tomei dois."],
+["once","uma vez","We went to that beach only once.","Fomos àquela praia só uma vez."],
+["twice","duas vezes","I call my mother twice a week.","Ligo para a minha mãe duas vezes por semana."],
+["trip","viagem","How was your trip to the beach?","Como foi sua viagem para a praia?"],
+["travel","viajar","I travel by bus because it's cheap.","Eu viajo de ônibus porque é barato."],
+["place","lugar","This is my favorite place to read.","Este é meu lugar preferido para ler."],
+["beach","praia","We swim at the beach every summer.","A gente nada na praia todo verão."],
+["sea","mar","My house is near the sea. I can see the boats.","Minha casa fica perto do mar. Dá para ver os barcos."],
+["mountain","montanha","There's snow on top of the mountain.","Tem neve no alto da montanha."],
+["island","ilha","You can only go to the island by boat.","Só dá para ir à ilha de barco."],
+["river","rio","There's a bridge over the river.","Tem uma ponte sobre o rio."],
+["plane","avião","The plane leaves New York at ten.","O avião sai de Nova York às dez."],
+["airport","aeroporto","Take a taxi to the airport. Your flight is soon.","Pegue um táxi para o aeroporto. Seu voo é daqui a pouco."],
+["ticket","passagem, ingresso","I bought a bus ticket to the city.","Comprei uma passagem de ônibus para a cidade."],
+["passport","passaporte","You need a passport to go to another country.","Você precisa de passaporte para ir a outro país."],
+["boat","barco","My dad catches fish from his boat.","Meu pai pesca do barco dele."],
+["fly","voar, ir de avião","Birds fly, and so do planes.","Os pássaros voam, e os aviões também."],
+["ride","andar de (bicicleta, cavalo)","I ride my bike to school.","Vou de bicicleta para a escola."],
+["swim","nadar","I can't swim, so I don't go in the river.","Não sei nadar, então não entro no rio."],
+["photo","foto","Can you take a photo of us?","Você pode tirar uma foto da gente?"],
+["camera","câmera","This old camera still takes good photos.","Esta câmera velha ainda tira fotos boas."],
+["language","língua, idioma","Portuguese is my first language.","O português é a minha primeira língua."],
+["interesting","interessante","This book is very interesting. I can't stop.","Este livro é muito interessante. Não consigo parar."],
+["exciting","emocionante, empolgante","My first trip by plane! It's so exciting!","Minha primeira viagem de avião! Que emoção!"],
+["boring","chato","The movie was boring, so I slept.","O filme era chato, então dormi."],
+["high","alto","That shelf is too high. I can't get the box.","Aquela prateleira é alta demais. Não alcanço a caixa."]
+],
+"chunks":[
+["Have you ever been there?","Você já foi lá?"],
+["No, never.","Não, nunca."],
+["Not yet.","Ainda não."],
+["Yes, once.","Sim, uma vez."],
+["What was it like?","Como foi?"],
+["I've always wanted to go.","Sempre quis ir."],
+["Me too.","Eu também."],
+["Have you seen this?","Você já viu isso?"]
+],
+"scene":{
+"place":"A quiet afternoon at the café. There are no customers. Nina and Grace are cleaning the cups.",
+"placePt":"Uma tarde tranquila no café. Não tem nenhum cliente. A Nina e a Grace estão limpando as xícaras.",
+"lines":[
+["Nina","Grace, have you ever been to Brazil?","Grace, você já foi ao Brasil?"],
+["Grace","Once. I flew to Salvador eight years ago.","Uma vez. Fui de avião para Salvador oito anos atrás."],
+["Nina","No way! What was it like? Did you love it?","Mentira! Como foi? Você amou?"],
+["Grace","The beach was beautiful. I turned red in one hour.","A praia era linda. Fiquei vermelha em uma hora."],
+["Nina","Have you been to Recife?","Você já foi a Recife?"],
+["Grace","Not yet. Have you ever been to London?","Ainda não. Você já foi a Londres?"],
+["Nina","No. I've only flown twice: once to come here, and once to cry.","Não. Só andei de avião duas vezes: uma para vir para cá e outra para chorar."],
+["Grace","To cry?","Para chorar?"],
+["Nina","I was five. I cried all the way to São Paulo.","Eu tinha cinco anos. Chorei o caminho todo até São Paulo."],
+["Grace","Exciting. Pass me the cups at the back, please. The ones up high.","Emocionante. Me passa as xícaras do fundo, por favor. As do alto."],
+["Nina","This one is interesting. It has a little flower. Have you seen it?","Esta é interessante. Tem uma florzinha. Você já viu?"],
+["Grace","Never. I've only washed the cups at the front.","Nunca. Só lavei as xícaras da frente."],
+["Nina","There's a name on the bottom. Grace, it says Clara.","Tem um nome no fundo. Grace, está escrito Clara."],
+["Grace","Clara. Like on your tape?","Clara. Como na sua fita?"],
+["Nina","The man on the tape said \"cup\". Grace, I've already heard about this cup!","O homem da fita disse \"cup\", xícara. Grace, eu já ouvi falar dessa xícara!"]
+],
+"quiz":[
+["How many times has Grace been to Brazil?",["Once","Twice","Never"],"Quantas vezes a Grace foi ao Brasil?"],
+["What happened to Grace at the beach?",["She turned red.","She lost her passport.","She swam to an island."],"O que aconteceu com a Grace na praia?"],
+["What is on the bottom of the cup?",["The name Clara","A little flower","A price"],"O que está no fundo da xícara?"]
+]},
+"pattern":{
+"name":"Have you ever…?",
+"en":"Use have or has plus the third form of the verb (been, seen, flown) to talk about experiences in your life, without saying when. Ever is mostly for questions, and never means not one time. If you say when, use the simple past.",
+"pt":"Para falar do que você já fez na vida, sem dizer quando, use have ou has com a terceira forma do verbo: I've been, she's seen. Ever é o nosso \"já\" nas perguntas e never é \"nunca\". Yet aparece em perguntas e negativas, no fim da frase. Se você disser quando foi, volte para o passado simples: I went last year.",
+"table":[["Have you ever been to Japan?","Você já foi ao Japão?"],["I've been there once.","Já fui lá uma vez."],["I've never flown.","Nunca andei de avião."],["She's already seen it.","Ela já viu."],["I haven't eaten yet.","Ainda não comi."],["I went there last year.","Fui lá no ano passado."]],
+"traps":[
+["I already went there never.","I've never been there.","Para \"nunca fui\", use I've never been. Não junte already com never."],
+["I have been to London last year.","I went to London last year.","Com um tempo definido, como last year, use o passado simples."],
+["This is the first time I fly.","This is the first time I've flown.","Em português é \"a primeira vez que eu viajo\", no presente. Em inglês, depois de the first time, use have com a terceira forma."]
+],
+"drills":[
+["Have you ever ___ to the island?",["been","was","be"]],
+["I've never ___ a horse.",["ridden","rode","ride"]],
+["My brother ___ visited the beach twice.",["has","have","is"]],
+["She hasn't arrived at the airport ___.",["yet","already","ever"]],
+["Don't buy the ticket. I've ___ bought it.",["already","yet","ever"]],
+["___ you seen my passport?",["Have","Has","Did"]],
+["A: Have you ever swum in a river? B: Yes, I ___.",["have","did","am"]],
+["We ___ to the mountains last year.",["went","have been","have gone"]],
+["Has she ever ___ a plane?",["taken","took","take"]],
+["I've ___ seen snow. It doesn't snow in my city.",["never","ever","yet"]]
+]},
+"sound":{
+"name":"The ER sound: word, work, world",
+"en":"Keep your mouth almost closed and relaxed, pull your tongue back a little and make one long sound. There is no O, I or E in it.",
+"pt":"Word, work, bird, first e heard têm a mesma vogal, mesmo escritas de jeitos diferentes. Deixe a boca quase fechada e relaxada, puxe a língua um pouco para trás, sem encostar em nada, e solte um \"âââr\", como o r do interior de São Paulo em \"porta\", mas sem a vogal antes. Não fale \"uórk\": o o de work não soa como o.",
+"pairs":[["work","walk"],["bird","beard"],["first","fast"],["word","ward"],["heard","hard"],["turn","torn"]],
+"say":["Her first word.","I heard a bird.","I walk to work early.","Have you ever heard the word \"world\"?","The girl was the first person in the world to see that bird."]
+},
+"story":{
+"title":"The man at the airport",
+"text":[
+["Mr. Bello has worked at the airport in Lagos, in Nigeria, for thirty years.","O senhor Bello trabalha no aeroporto de Lagos, na Nigéria, há trinta anos."],
+["He has carried more than a million bags. He has seen planes from all over the world. But he has never flown.","Ele já carregou mais de um milhão de malas. Já viu aviões do mundo inteiro. Mas nunca voou."],
+["\"It's boring up there,\" he always said. His children didn't believe him.","\"Lá em cima é chato\", ele sempre dizia. Os filhos não acreditavam."],
+["For his birthday they gave him a ticket to Ghana. It's only one hour by plane.","De aniversário, deram a ele uma passagem para Gana. É só uma hora de avião."],
+["He sat by the window and held his wife's hand. He didn't say a word until they were high above the sea.","Ele se sentou na janela e segurou a mão da esposa. Não disse uma palavra até estarem bem alto, sobre o mar."],
+["Then he asked, \"Who's carrying our bags? I hope he's careful.\" He has already asked for another trip.","Aí ele perguntou: \"Quem está carregando as nossas malas? Espero que tenha cuidado.\" Ele já pediu outra viagem."]
+],
+"quiz":[
+["Where does Mr. Bello work?",["At an airport","On a boat","In a hotel"],"Onde o senhor Bello trabalha?"],
+["What has he never done?",["Flown","Carried a bag","Seen a plane"],"O que ele nunca fez?"],
+["What did his children give him?",["A ticket to Ghana","A new bag","A camera"],"O que os filhos deram a ele?"],
+["What did he ask on the plane?",["Who was carrying the bags","When they would arrive","Where the passport was"],"O que ele perguntou no avião?"]
+]},
+"speak":{
+"teen":{"task":"Talk with a new friend about places you have visited.","pt":"Converse com um amigo novo sobre lugares que você já visitou.","ask":["Have you ever been to the mountains?","What's the most exciting place you've ever visited?","Is there a place you haven't seen yet?"],"model":"No, I've never been to the mountains. I've been to the beach a lot of times. The most exciting place was an island. We went there by boat last summer and I swam in the sea. I took many photos. I haven't been on a plane yet, but I want to.","askPt":["Você já foi às montanhas?","Qual é o lugar mais emocionante que você já visitou?","Tem algum lugar que você ainda não viu?"],"modelPt":"Não, nunca fui às montanhas. Já fui à praia muitas vezes. O lugar mais emocionante foi uma ilha. Fomos de barco no verão passado, e eu nadei no mar. Tirei muitas fotos. Ainda não andei de avião, mas quero andar."},
+"adult":{"task":"At a dinner, someone asks about your trips.","pt":"Num jantar, alguém pergunta sobre as suas viagens.","ask":["Have you ever traveled to another country?","What was your best trip?","Have you ever had a problem at an airport?"],"model":"Yes, I've been to another country twice. My best trip was to Argentina three years ago. It was very interesting, and the people were great. I've had one problem: I left my passport in the taxi on the way to the airport. The driver came back. I was lucky!","askPt":["Você já viajou para outro país?","Qual foi a sua melhor viagem?","Você já teve algum problema num aeroporto?"],"modelPt":"Sim, já fui a outro país duas vezes. Minha melhor viagem foi para a Argentina, há três anos. Foi muito interessante, e as pessoas eram ótimas. Tive um problema: deixei o passaporte no táxi, a caminho do aeroporto. O motorista voltou. Tive sorte!"},
+"role":["a person who loves to travel","someone who has never left their city","ask three Have you ever questions and tell about one trip"]
+},
+"write":["Write about one place you have visited and one you want to visit.","Escreva sobre um lugar que você já visitou e um que quer visitar.","I've been to Ouro Preto once. The streets go up and down, and the old houses are beautiful. I went there with my school last year, and I ate too much cheese bread. I haven't seen the Amazon River yet, but I want to. My uncle has been there twice, and he talks about it every Sunday!","Já fui a Ouro Preto uma vez. As ruas sobem e descem, e as casas antigas são lindas. Fui com a minha escola no ano passado e comi pão de queijo demais. Ainda não vi o rio Amazonas, mas quero ver. Meu tio já foi lá duas vezes e fala disso todo domingo!"]
+}

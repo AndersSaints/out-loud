@@ -1,0 +1,118 @@
+{
+"id":"b2-04",
+"can":[["ask for repairs and services","pedir consertos e serviços"],["say that somebody else does a job for you","dizer que outra pessoa faz um serviço para você"],["decide what to do yourself and what to pay for","decidir o que fazer você mesmo e o que pagar para fazer"]],
+"words":[
+["repair","consertar; conserto","The man says he can repair the washing machine today.","to fix something broken"],
+["renovate","reformar","We're going to renovate the old bathroom this summer.","to make an old building like new"],
+["install","instalar","It took two hours to install the new shower.","to put equipment in place so it works"],
+["replace","substituir, trocar","The screen is cracked, so they'll replace it.","to put a new thing instead of the old one"],
+["deliver","entregar","The store will deliver the fridge on Monday morning.","to bring something to your address"],
+["measure","medir","Measure the wall before you buy the shelves.","to find the size of something"],
+["leak","vazamento; vazar","There's a leak under the sink and the floor is wet.","a hole where water gets out"],
+["ceiling","teto","The room has a high ceiling, so it feels huge.","the inside top part of a room"],
+["roof","telhado","The cat is sitting on the roof of our house.","the outside top part of a building"],
+["pipe","cano","A pipe broke and there was water everywhere.","a tube that carries water or gas"],
+["electricity","eletricidade, energia","We had no electricity, so we couldn't charge our phones.","the power for lights and machines"],
+["messy","bagunçado, que faz sujeira","Painting with a three-year-old is very messy.","not clean or organized"],
+["quality","qualidade","These shoes are good quality. They'll last for years.","how good something is"],
+["standard","padrão","The work isn't up to standard. Please do it again.","the level that is expected or normal"],
+["rough","áspero; bruto","My hands feel rough after working in the garden.","not flat or soft when you touch it"],
+["smooth","liso, suave","Rub the wood until it feels smooth.","flat and soft, with no bumps"],
+["tight","apertado","This lid is so tight that I can't open it.","closed or fixed very firmly; too small"],
+["loose","frouxo, solto","One leg of the chair is loose. Don't sit on it.","not firmly fixed"],
+["wrap up","encerrar, finalizar","Let's wrap up the meeting. It's almost six.","to finish something"],
+["run into","dar de cara com (um problema); encontrar por acaso","We ran into a problem when we opened the wall.","to meet something or someone without expecting it"],
+["cut corners","fazer as coisas nas coxas","Don't cut corners with the brakes. Pay for good ones.","to do something badly to save time or money"],
+["from scratch","do zero","The website was so old that we built it from scratch.","from the very beginning"],
+["in good shape","em bom estado","The car is old, but it's still in good shape.","in good condition"],
+["estimate","orçamento, estimativa","Ask for an estimate before they start the work.","a guess of what something will cost"]
+],
+"chunks":[
+["Can you take a look at it?","Você pode dar uma olhada?"],
+["How much is it going to cost?","Quanto vai custar?"],
+["I need to get it fixed.","Preciso mandar consertar."],
+["We can do that ourselves.","A gente mesmo pode fazer isso."],
+["It's not as bad as it looks.","Não é tão ruim quanto parece."],
+["It'll have to be replaced.","Vai ter que ser trocado."],
+["When can you start?","Quando você pode começar?"],
+["Let's call it a day.","Vamos encerrar por hoje."]
+],
+"scene":{
+"place":"The café on Sunday. A bucket stands in the middle of the floor. Water drips into it from the ceiling.",
+"placePt":"O café num domingo. Há um balde no meio do chão. Pinga água do teto dentro dele.",
+"lines":[
+["Grace","Right. Leaking ceiling, rough walls, and a chair with a loose leg. Where do we start?",""],
+["Leo","We do it all ourselves. From scratch. I've watched a lot of videos.",""],
+["Grace","Watched. Have you ever actually repaired a roof?",""],
+["Leo","I repaired a bike roof rack once.",""],
+["Grace","Lovely. We're having the roof done by a professional.",""],
+["Leo","Fine. But we can paint. Paint is easy. It's just messy.",""],
+["Grace","Agreed. We paint. We don't touch the pipes, and we don't touch the electricity.",""],
+["Leo","What about the new light over the counter? I could install that.",""],
+["Grace","Last time you changed a bulb, the whole street went dark.",""],
+["Leo","That was a coincidence. Okay, we get the light installed. How much is all this?",""],
+["Grace","I had a man round for an estimate. He measured everything twice and then he sat down.",""],
+["Leo","Is that bad?",""],
+["Grace","He had to have a coffee. The roof isn't in good shape. He also says we should have the pipe replaced.",""],
+["Leo","My boss knows a guy who does it for half. He cuts corners, but small ones.",""],
+["Grace","No. If we're paying, I want quality.",""],
+["Leo","Okay. You get the roof done, I'll sand the walls until they're smooth. Deal?",""],
+["Grace","Deal. Why is the bucket full of paintbrushes?",""],
+["Leo","I needed somewhere to put them. We should probably get that emptied.",""]
+],
+"quiz":[
+["What will a professional do?",["Fix the roof","Paint the walls","Sand the walls"],""],
+["Why doesn't Grace want Leo to install the light?",["He caused a problem last time.","He is too busy at the shop.","The light is too expensive."],""],
+["What is Leo's job in the deal?",["To make the walls smooth","To replace the pipe","To get another estimate"],""]
+]},
+"pattern":{
+"name":"have it done, get it fixed",
+"en":"Use have or get + thing + past participle when somebody else does the job for you: I had my hair cut. I need to get my phone fixed. Get is a little more informal.",
+"pt":"Em português a gente diz \"cortei o cabelo\" mesmo quando foi o cabeleireiro. Em inglês isso pode dar a entender que você mesmo cortou. Quando outra pessoa faz o serviço, use have ou get, depois a coisa, depois o particípio: I had my car washed. A ordem é importante: a coisa vem antes do particípio.",
+"table":[["I had my hair cut.","Cortei o cabelo (no salão)."],["We're having the roof repaired.","Vão consertar o nosso telhado."],["We got the heater fixed in one afternoon.","Consertaram o nosso aquecedor em uma tarde."],["She got her nails done.","Ela fez as unhas (no salão)."],["Have you had the car checked?","Você mandou revisar o carro?"],["We painted the walls ourselves.","A gente mesmo pintou as paredes."]],
+"traps":[
+["I cut my hair with a new hairdresser yesterday.","I had my hair cut by a new hairdresser yesterday.","Quem cortou foi o cabeleireiro. Use had, a coisa e o particípio. \"I cut my hair with\" soa como se vocês dois tivessem cortado juntos."],
+["I had repaired my bike by a mechanic.","I had my bike repaired by a mechanic.","A coisa vem antes do particípio: had my bike repaired. Na outra ordem, quem consertou foi você, e o by a mechanic não encaixa."],
+["She needs to make her dress shortened.","She needs to get her dress shortened.","Em \"mandar encurtar\", o mandar não vira make. Use get ou have."]
+],
+"drills":[
+["The zipper on my backpack broke. I'm getting it ___ on Saturday.",["fixed","fix","fixing"]],
+["We had a new dishwasher ___ last week.",["installed","install","installing"]],
+["She goes to the dentist every June to have her teeth ___.",["cleaned","clean","cleaning"]],
+["I can't see well. I should ___.",["get my eyes tested","get tested my eyes","get my eyes test"]],
+["A: Nice haircut! B: Thanks, I ___ yesterday.",["had it cut","had cut it by","had it to cut"]],
+["They're ___ their house painted this month.",["having","making","doing"]],
+["Where did you ___ your watch repaired?",["get","make","do"]],
+["He had ___ at a shop downtown.",["his suit cleaned","cleaned by his suit","his suit clean up it"]],
+["The wall is ugly, so we're going to paint it ___.",["ourselves","us","our"]],
+["We need to have the windows ___ before winter.",["replaced","replace","replacing"]]
+]},
+"sound":{
+"name":"Two sounds, one long sound",
+"en":"When one word ends with the sound that starts the next, say it once and hold it a little: bus stop, hot tea.",
+"pt":"Em \"hot tea\" não diga \"róti tí\". Encoste a língua para o t, segure um instante e solte só uma vez. O mesmo com s, m e f: alongue o som. E não coloque um \"i\" entre as duas palavras.",
+"pairs":[["great time","gray time"],["white tie","why tie"],["some mother","some other"],["bus stop","bus top"],["six sticks","six ticks"],["big gate","big eight"]],
+"say":["Hot tea.","It's a great day.","Wait at the bus stop.","I want to get the roof fixed tomorrow.","My black cat sat down by the big gate to take a nap."]
+},
+"story":{
+"title":"The bathroom upstairs",
+"text":[
+["Our listener this week is Valentina, from Rosario, Argentina. Last spring she and her husband, Diego, decided to renovate their bathroom. They got an estimate from a company, saw the number and nearly fainted.",""],
+["\"We can do that from scratch,\" said Diego, who sells insurance. They took out the old bathtub. They measured the floor. They installed new tiles that were almost straight, and a faucet that turned the wrong way. It took five weekends, and they were very proud.",""],
+["On the sixth weekend, their downstairs neighbor, Señora Ortiz, rang the bell. Water was coming through her ceiling. She is eighty-two, and she did not shout. She just showed them a photo of her wet cat.",""],
+["They had to have the pipe replaced, her ceiling repaired and their own floor taken up again. The plumber looked at Diego's work for a long time. Then he asked who had sold them the idea.",""],
+["Then came the surprise. When the workers opened Señora Ortiz's ceiling, they found a box of old gold coins that her late father had hidden there. She has since had her whole apartment painted. She still sends Diego cookies, with a note asking when he'll do the kitchen.",""]
+],
+"quiz":[
+["Why did they do the job themselves?",["The estimate was too high.","No company was free.","Diego is a plumber."],""],
+["How did they discover the problem?",["A neighbor had water in her home.","The tap broke off.","The insurance company called."],""],
+["What did the workers find?",["Gold coins","A second leak","A lost cat"],""],
+["What does the neighbor think of Diego now?",["She is happy with him.","She wants him to pay more.","She won't open the door."],""]
+]},
+"speak":{
+"teen":{"task":"You and a friend want to renovate your bedroom or a club room. Decide what you can do and what needs a professional.","pt":"Você e um amigo querem reformar seu quarto ou uma sala do clube. Decidam o que dá para fazer e o que precisa de um profissional.","ask":["What needs to be done in the room?","What can we do ourselves?","What should we get somebody else to do?"],"model":"The room isn't in good shape. The door sticks, the old carpet smells and the window doesn't close. I think we can take out the carpet ourselves and put up some shelves. We just have to measure the walls first so we buy the right ones. The new lamp isn't a job for us, so I'll get my uncle to install it. And we should have the window repaired by a professional. Even if we don't cut corners, we can easily wrap everything up in two weekends. It'll look great."},
+"adult":{"task":"Call a company about a problem at home. Explain it and ask for an estimate.","pt":"Ligue para uma empresa sobre um problema em casa. Explique e peça um orçamento.","ask":["Good morning, how can I help you?","Where exactly is the water coming from?","When would you like us to come?"],"model":"Good morning. I need to get a leak fixed in my apartment. There's water under the kitchen sink, and it's getting worse. I think it comes from a pipe behind the wall. The last owner said he'd had it replaced, but I doubt the quality of the work. Could you send somebody to look at it and repair it? I'd like an estimate before you start. If possible, tomorrow morning would be great, because the floor is already a mess and I don't want the water to reach the electricity."},
+"role":["a person whose roof is leaking","a repair worker who is very busy and likes to add extra jobs","explain the problem, ask for an estimate and agree on what will be done and when"]
+},
+"write":["Write an email to a company asking for a repair.","Escreva um e-mail para uma empresa pedindo um conserto.","Hello, my name is Carla Souza and I live at 45 Lime Street. There is a leak in our roof, and water is coming through the bedroom ceiling. We need to have it repaired as soon as possible. Some tiles also look loose. Could you come and take a look this week? Please send us an estimate before you start. We would also like to know if the damaged part of the ceiling can be replaced by your team. Thank you, and I look forward to your reply."]
+}

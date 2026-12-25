@@ -1,0 +1,116 @@
+{
+"id":"a1-06",
+"can":[["talk about your family","falar da sua família"],["show photos and say who people are","mostrar fotos e dizer quem são as pessoas"],["say what people and pets have","dizer o que as pessoas e os bichos têm"]],
+"words":[
+["family","família","My family is very big.","Minha família é muito grande."],
+["mother","mãe","My mother is a nurse. She works at night.","Minha mãe é enfermeira. Ela trabalha à noite."],
+["father","pai","His father has a little store.","O pai dele tem uma lojinha."],
+["mom","mamãe, mãe","Mom, I'm home! I'm hungry!","Mãe, cheguei! Estou com fome!"],
+["dad","papai, pai","Dad, can I have some money, please?","Pai, pode me dar um dinheiro, por favor?"],
+["parents","pais (pai e mãe)","My parents are in Recife.","Meus pais estão em Recife."],
+["brother","irmão","My little brother is thirteen.","Meu irmão mais novo tem treze anos."],
+["sister","irmã","I have one sister and no brothers.","Tenho uma irmã e nenhum irmão."],
+["son","filho","They have a son and two daughters.","Eles têm um filho e duas filhas."],
+["daughter","filha","Her daughter is at school now.","A filha dela está na escola agora."],
+["child","criança, filho","He is an only child: no brothers or sisters.","Ele é filho único: não tem irmãos."],
+["kid","criança","That kid is really funny.","Aquela criança é muito engraçada."],
+["baby","bebê","Don't talk! The baby is asleep.","Não fale! O bebê está dormindo."],
+["husband","marido","This is Ana, and that's her husband.","Esta é a Ana, e aquele é o marido dela."],
+["wife","esposa","My brother and his wife live here.","Meu irmão e a esposa dele moram aqui."],
+["his","dele","Leo is in his apartment.","O Leo está no apartamento dele."],
+["her","dela","This is Nina, and that is her bag.","Esta é a Nina, e aquela é a bolsa dela."],
+["our","nosso, nossa","This is our house. Come in!","Esta é a nossa casa. Entra!"],
+["their","deles, delas","The kids are in their room.","As crianças estão no quarto delas."],
+["him","ele (depois do verbo)","Davi is great. I love him.","O Davi é ótimo. Eu amo ele."],
+["us","nós, a gente (depois do verbo)","Come and eat with us!","Vem comer com a gente!"],
+["them","eles, elas (depois do verbo)","My parents? I call them on Sunday.","Meus pais? Eu ligo para eles no domingo."],
+["dog","cachorro","Our dog eats a lot of food.","Nosso cachorro come muita comida."],
+["cat","gato","The cat is under the bed again.","O gato está embaixo da cama de novo."],
+["picture","foto, desenho","Look at this picture of my dad.","Olha esta foto do meu pai."],
+["beautiful","bonito, lindo","Your house is beautiful!","Sua casa é linda!"],
+["young","jovem, novo","My mom is young. She's thirty.","Minha mãe é jovem. Ela tem trinta anos."]
+],
+"chunks":[
+["This is my family.","Esta é a minha família."],
+["Do you have any brothers or sisters?","Você tem irmãos ou irmãs?"],
+["I have one brother.","Tenho um irmão."],
+["How old is he?","Quantos anos ele tem?"],
+["He's thirteen.","Ele tem treze anos."],
+["She looks like you.","Ela se parece com você."],
+["What a beautiful picture!","Que foto linda!"],
+["Say hi to your mom.","Manda um oi para a sua mãe."]
+],
+"scene":{
+"place":"A quiet table at the café. Nina has her phone, and Grace has a big cup of tea.",
+"placePt":"Uma mesa tranquila na cafeteria. A Nina está com o celular, e a Grace com uma xícara grande de chá.",
+"lines":[
+["Nina","Look, this is my family.","Olha, esta é a minha família."],
+["Grace","What a beautiful picture. Is that your sister?","Que foto linda. Aquela é a sua irmã?"],
+["Nina","That's my mother!","Aquela é a minha mãe!"],
+["Grace","Your mom? She's very young.","Sua mãe? Ela é muito jovem."],
+["Nina","Don't tell her. And that's my dad.","Não conta para ela. E aquele é o meu pai."],
+["Grace","And the kid with the big hair?","E o menino do cabelão?"],
+["Nina","That's Davi, my little brother. He's thirteen.","É o Davi, meu irmão mais novo. Ele tem treze anos."],
+["Grace","My sister has a husband and a baby.","A minha irmã tem um marido e um bebê."],
+["Nina","Oh! Do you have a picture?","Ah! Você tem uma foto?"],
+["Grace","Sure. This is her husband, and this is their baby.","Claro. Este é o marido dela, e este é o bebê deles."],
+["Nina","Grace... that's a dog.","Grace... isso é um cachorro."],
+["Grace","His name is Biscuit. He has his own bed.","O nome dele é Biscuit. Ele tem a própria cama."],
+["Nina","Wait, it's my mom. Hi, Mom!","Espera, é a minha mãe. Oi, mãe!"],
+["Nina","She says, \"Who's that man in your picture?\"","Ela diz: \"Quem é aquele homem na sua foto?\""],
+["Grace","Leo? Tell her he's our dog.","O Leo? Diz para ela que é o nosso cachorro."]
+],
+"quiz":[
+["Who is Davi?",["Nina's little brother","Grace's son","Nina's dad"],"Quem é o Davi?"],
+["Who is Biscuit?",["A dog","A baby","A husband"],"Quem é Biscuit?"],
+["Who has a question about the man in the picture?",["Nina's mom","Nina's dad","Grace's sister"],"Quem tem uma pergunta sobre o homem na foto?"]
+]},
+"pattern":{
+"name":"have and has; my, his, her, our, their; Nina's",
+"en":"Use have with I, you, we and they, and has with he, she and it. His is for a man, her is for a woman. Add 's to a name to show who owns something: Nina's dad.",
+"pt":"Ter é have, e vira has com he, she e it. Cuidado: his e her combinam com o dono, não com a coisa. \"A mãe dele\" é his mother, mesmo sendo mãe. \"O pai dela\" é her father. No lugar de \"de fulano\", coloque 's no nome: Nina's phone é o celular da Nina.",
+"table":[["I have a sister.","Eu tenho uma irmã."],["She has two children.","Ela tem dois filhos."],["His parents are from Canada.","Os pais dele são do Canadá."],["Her father is young.","O pai dela é jovem."],["This is our dog.","Este é o nosso cachorro."],["That is Leo's guitar.","Aquele é o violão do Leo."]],
+"traps":[
+["Leo is a boy. Her mother is here.","Leo is a boy. His mother is here.","Em português \"a mãe dele\" puxa o feminino. Em inglês, quem manda é o dono: Leo é homem, então his."],
+["The dog of Nina.","Nina's dog.","Com o nome de uma pessoa, o inglês põe o dono primeiro, com 's."],
+["I have thirteen years.","I'm thirteen.","Idade em inglês usa o verbo be. Ninguém \"tem\" anos."]
+],
+"drills":[
+["She ___ a little dog.",["has","have","having"]],
+["We ___ a big family.",["have","has","is"]],
+["Davi is a boy. ___ sister is Nina.",["His","Her","Their"]],
+["Grace is a woman. ___ café is great.",["Her","His","Their"]],
+["My parents are here. This is ___ car.",["their","them","they"]],
+["This is ___ mom.",["Nina's","the Nina","Nina is"]],
+["My sister and I have a cat. It's ___ cat.",["our","us","we"]],
+["He's my brother. I love ___.",["him","his","he"]],
+["A: Does Leo have a sister? B: No, he ___.",["doesn't","don't","isn't have"]],
+["A: How old is your sister? B: She ___ ten.",["is","has","have"]]
+]},
+"sound":{
+"name":"Bad and bed",
+"en":"For the a in bad, open your mouth a lot, drop your jaw and stretch your lips. For the e in bed, open it only half way.",
+"pt":"Para o brasileiro, bad e bed soam iguais, como \"béd\". O de bed é o nosso \"é\". O de bad não existe em português: abra a boca como para dizer \"a\" e tente falar \"é\". O queixo desce e o som fica mais comprido. Sem esse cuidado, o seu pai, dad, pode virar morto, dead.",
+"pairs":[["bad","bed"],["man","men"],["dad","dead"],["sad","said"],["sat","set"],["pan","pen"]],
+"say":["Dad.","A bad bed.","My dad has a black cat.","Ten men and one man sat in a van.","My sad dad said the bad cat is on the bed."]
+},
+"story":{
+"title":"The cat with two homes",
+"text":[
+["The Rossi family lives in Italy. They have a cat, Luna. She is beautiful and very fat.","A família Rossi mora na Itália. Eles têm uma gata, a Luna. Ela é linda e bem gorda."],
+["In the morning, Luna eats with them. At night, she isn't home. Where is she? Their son follows her down the street.","De manhã, a Luna come com eles. À noite, ela não está em casa. Onde ela está? O filho deles vai atrás dela pela rua."],
+["She is in the house of an old woman. \"This is my girl,\" the woman says. \"Her name is Stella.\" Luna has two names, two moms and two dinners.","Ela está na casa de uma senhora. \"Esta é a minha menina\", diz a mulher. \"O nome dela é Stella.\" A Luna tem dois nomes, duas mães e dois jantares."]
+],
+"quiz":[
+["Where does the Rossi family live?",["In Italy","In Brazil","In England"],"Onde a família Rossi mora?"],
+["What is Luna?",["A cat","A dog","A baby"],"O que é a Luna?"],
+["Who follows Luna?",["The son","The mother","The old woman"],"Quem vai atrás da Luna?"],
+["What does Luna have at night?",["A second home","A new husband","A big dog"],"O que a Luna tem à noite?"]
+]},
+"speak":{
+"teen":{"task":"Show a family photo to a new friend from school.","pt":"Mostre uma foto da sua família para um novo amigo da escola.","ask":["Who's that in the picture?","How big is your family?","Do you have a dog or a cat?"],"model":"That's my mom, and that's my dad. I have one sister. Her name is Bia, and she is ten. We have a cat. His name is Tom.","askPt":["Quem é aquela pessoa na foto?","Qual é o tamanho da sua família?","Você tem cachorro ou gato?"],"modelPt":"Aquela é a minha mãe, e aquele é o meu pai. Tenho uma irmã. O nome dela é Bia, e ela tem dez anos. Temos um gato. O nome dele é Tom."},
+"adult":{"task":"At lunch, a person from work asks about your family.","pt":"No almoço, alguém do trabalho pergunta sobre sua família.","ask":["Are you married? Do you have kids?","Where do your parents live?","Who's in that picture?"],"model":"This is my family. My wife is Carla, and we have a daughter and a son. Their names are Lia and Caio. My parents live in Natal.","askPt":["Você é casado? Tem filhos?","Onde os seus pais moram?","Quem está naquela foto?"],"modelPt":"Esta é a minha família. Minha esposa é a Carla, e temos uma filha e um filho. Os nomes deles são Lia e Caio. Meus pais moram em Natal."},
+"role":["a person with photos on the phone","a curious new friend","show your family and answer questions about them"]
+},
+"write":["Write about your family or a family you know.","Escreva sobre a sua família ou uma família que você conhece.","I have a small family. My mother is Rosa, and my father is Paulo. My brother has a dog. His dog is very funny and beautiful.","Tenho uma família pequena. Minha mãe é a Rosa, e meu pai é o Paulo. Meu irmão tem um cachorro. O cachorro dele é muito engraçado e bonito."]
+}

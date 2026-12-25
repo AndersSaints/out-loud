@@ -1,0 +1,114 @@
+{
+"id":"c1-03",
+"can":[["give honest feedback without hurting anyone","dar uma opinião sincera sem magoar"],["sound less direct when you disagree or criticize","soar menos direto ao discordar ou criticar"],["say that something is approximate or not certain","dizer que algo é aproximado ou incerto"]],
+"words":[
+["kind of","meio que, um pouco","I'm kind of tired, so I'll stay home.","a little, in some way"],
+["sort of","tipo, mais ou menos, meio que","It's a sort of soup, but you eat it cold.","something like, in a way"],
+["somewhat","um tanto, um pouco","The second test was somewhat easier than the first.","to some degree"],
+["fairly","razoavelmente","The hotel was fairly clean, but not perfect.","more than a little, less than very"],
+["slightly","ligeiramente, um pouco","Can you move slightly to the left?","just a little"],
+["roughly","aproximadamente, mais ou menos","The trip takes roughly two hours.","about, not exactly"],
+["more or less","mais ou menos","The work is more or less finished.","almost, or about"],
+["or something","ou coisa assim","Let's get a sandwich or something.","or a similar thing"],
+["and so on","e assim por diante","Bring your documents: passport, tickets and so on.","and other similar things"],
+["tend to","ter a tendência de","I tend to talk too fast when I'm nervous.","to usually do something"],
+["as far as I know","até onde eu sei","The store is still open, as far as I know.","I think so, but I'm not certain"],
+["arguably","pode-se dizer que","She's arguably the best player on the team.","many people could defend this idea"],
+["presumably","presumivelmente, imagino que","His car is gone, so presumably he left.","probably, judging by what we know"],
+["constructive","construtivo","My teacher's comments were constructive, so I knew what to fix.","helpful for making something better"],
+["feedback","retorno, opinião","Can I have some feedback on my presentation?","comments on how good something is"],
+["tone down","suavizar, pegar mais leve","You should tone down that email before you send it.","to make something less strong"],
+["sugarcoat","dourar a pílula","I can take it, so please don't sugarcoat the bad news.","to make bad news sound nicer"],
+["spare someone's feelings","poupar os sentimentos de alguém","I said I liked the gift to spare her feelings.","to avoid hurting someone"],
+["give or take","com uma margem pra mais ou pra menos","He's forty, give or take a year.","approximately"],
+["it could use","ficaria melhor com","The bike still works, but it could use new tires.","it would be better with"],
+["room for improvement","espaço para melhorar","Your writing is clear, but there's still room for improvement.","it can get better"],
+["fair enough","justo, tá certo","You want to leave early? Fair enough.","I accept that reason"]
+],
+"chunks":[
+["It's kind of nice.","É até legal."],
+["It could use a bit more work.","Precisa de mais um pouco de trabalho."],
+["I'm not exactly sure.","Não tenho bem certeza."],
+["As far as I know, yes.","Até onde eu sei, sim."],
+["There's some room for improvement.","Dá para melhorar um pouco."],
+["Don't sugarcoat it.","Não precisa dourar a pílula."],
+["I see what you mean.","Entendo o que você quer dizer."],
+["Something like that, more or less.","Algo assim, mais ou menos."]
+],
+"scene":{
+"place":"The Blue Door Café, after closing. Leo has tuned his guitar for ten minutes and announced a new song called \"Toaster of My Heart.\"",
+"placePt":"O Blue Door Café, depois de fechar. O Leo afinou o violão por dez minutos e anunciou uma música nova chamada \"Toaster of My Heart\".",
+"lines":[
+["Leo","So that's it. Eight minutes, give or take. Be honest. Don't sugarcoat it.",""],
+["Nina","Wow. It's... kind of long?",""],
+["Grace","Arguably the longest thing that's happened to me all week.",""],
+["Leo","But the good kind of long, right?",""],
+["Nina","It's sort of brave. I don't think I've ever heard anyone rhyme \"toaster\" three times.",""],
+["Leo","Four. You missed \"roller coaster.\"",""],
+["Grace","The tune is fairly pleasant. I tend to prefer it when you're not singing over it.",""],
+["Leo","Ouch. Okay. Anything else? Should I play it faster, or something?",""],
+["Nina","The middle part could use... how do I say it... an ending.",""],
+["Grace","And the real ending could use a somewhat earlier arrival.",""],
+["Leo","Presumably you liked the part where the toaster speaks.",""],
+["Nina","That was you? I thought the coffee machine was broken.",""],
+["Leo","So there's room for improvement.",""],
+["Grace","There's a whole house for improvement, love. But the first minute is good. Properly good.",""],
+["Leo","Fair enough. I'll cut it down to the first minute and, like, a tiny toaster.",""],
+["Nina","Or no toaster.",""],
+["Leo","No. The toaster stays. It's my grandmother's, and as far as I know, she's listening on my phone.",""]
+],
+"quiz":[
+["How do Nina and Grace feel about the song?",["It isn't very good, but they try to be kind.","It's excellent and ready to perform.","It's too short to judge."],""],
+["Which part does Grace really like?",["The first minute","The part where the toaster speaks","The ending"],""],
+["Who may have heard everything they said?",["Leo's grandmother","A neighbor at the door","The man who fixes the coffee machine"],""]
+]},
+"pattern":{
+"name":"a bit, kind of, not exactly, it could use...",
+"en":"Small words make criticism softer: it's a bit long, it's not exactly easy, it could use some salt. Native speakers do this all the time. A very direct sentence can sound rude even when your grammar is perfect.",
+"pt":"Para suavizar, coloque a bit, kind of, slightly ou somewhat antes do adjetivo: It's a bit long. Outra saída é negar o oposto: not exactly cheap quer dizer caro. It could use + substantivo ou verbo com -ing significa \"ficaria melhor com\". Em português a gente suaviza com diminutivo (\"tá compridinho\"); em inglês quem faz esse papel são essas palavrinhas.",
+"table":[["It's a bit long.","Está um pouco comprido."],["It's kind of strange.","É meio estranho."],["It's not exactly cheap.","Não é bem barato."],["It could use some salt.","Ficaria melhor com um pouco de sal."],["I'm not sure it works.","Não sei se funciona."],["You might want to check it.","Talvez seja bom você conferir."]],
+"traps":[
+["It's a little bit of strange.","It's a little strange.","Antes de adjetivo não vai of: a little strange, a bit strange."],
+["The text could use of a title.","The text could use a title.","Depois de could use vem direto o substantivo, sem of."],
+["I kind like it.","I kind of like it.","O of não pode sumir na escrita. Na fala ele vira kinda."]
+],
+"drills":[
+["The movie was a ___ long.",["bit","few","many"]],
+["I'm ___ of worried about him.",["kind","like","type of kind"]],
+["This room could use ___ more light.",["some","of","a"]],
+["It's not ___ a masterpiece, is it?",["exactly","exact","exactness"]],
+["I ___ to agree with you, but not completely.",["tend","trend","attend"]],
+["As ___ as I know, she still works there.",["far","long","much"]],
+["The kitchen could use ___.",["painting","to paint","painted"]],
+["It's ___ expensive, but we can manage.",["slightly","slight","a few"]],
+["A: Be honest. B: Well, there's ___ for improvement.",["room","place","a space"]],
+["You might ___ to check the spelling.",["want","wanting","wanted"]]
+]},
+"sound":{
+"name":"kinda, sorta, outta, dunno, gimme",
+"en":"In relaxed speech, kind of becomes kinda, sort of becomes sorta, out of becomes outta, don't know becomes dunno and give me becomes gimme. Understand them first. Use them when speaking, but don't write them in formal texts.",
+"pt":"Essas formas aparecem o tempo todo em séries e conversas. Kinda soa \"káinda\" e sorta soa \"sór-da\", com o t fraquinho como o r de \"caro\". Em gimme, o v some e os dois m viram um só. Não leia o of como \"ófi\": em kinda, sorta e outta ele vira um \"a\" bem curto e apagado. Em textos de trabalho, escreva a forma completa.",
+"pairs":[["It's kinda old.","It's sorta old."],["Gimme a pen.","Get me a pen."],["I dunno why.","I know why."],["Get outta my chair.","Get off my chair."],["He's sorta tall.","He's so tall."],["I kinda like it.","I don't like it."]],
+"say":["I dunno.","Gimme a second.","It's kinda cool.","Let's get outta here before it rains.","I sorta like it, but I dunno if she will."]
+},
+"story":{
+"title":"Story of the week: An honest loaf",
+"text":[
+["Emre Yilmaz opened a small bakery in Izmir, on the coast of Turkey, after fifteen years as an accountant. He was proud of his sourdough and, like most proud people, he asked for feedback constantly. Friends told him it was \"really interesting.\" His mother said it was \"fairly filling.\" His wife, who tends to be kind before breakfast, said it could use a little something.",""],
+["Then a new customer appeared, an elderly man who came every Friday. One morning Emre asked him for his honest opinion and begged him not to sugarcoat it. The man didn't. The crust, he said, was arguably a weapon. The inside was somewhat wet, the salt was roughly double what it should be, and so on, for about five minutes.",""],
+["Emre was hurt, but he couldn't call any of it unfair. Each point was constructive: less water, a hotter oven, a longer night for the dough. He followed the advice, more or less. The next Friday the man took one bite, nodded and said there was still room for improvement. This went on for a year. The line outside grew, and by spring people were waiting around the corner.",""],
+["One Friday the man didn't come, or the Friday after. Emre found out from a neighbor that he was in bed with a broken leg, so he took a warm loaf to his door. The old man tasted it and finally said, \"Fair enough.\" Then he admitted that he had never baked anything in his life. For thirty years he had judged cheese.",""]
+],
+"quiz":[
+["What did Emre's friends and family tend to do?",["Soften what they really thought","Tell him to go back to accounting","Refuse to taste the bread"],""],
+["What was special about the customer's feedback?",["It was harsh but useful.","It was kind but vague.","It was mostly about the price."],""],
+["What happened during that year?",["The bakery became much more popular.","The man stopped eating bread.","Emre's wife took over the baking."],""],
+["What is surprising about the old man?",["He was never a baker.","He didn't really like cheese.","He owned another bakery."],""]
+]},
+"speak":{
+"teen":{"task":"Your friend shows you a video they made. It's not great. Give kind, honest feedback.","pt":"Seu amigo te mostra um vídeo que fez. Não está muito bom. Dê uma opinião sincera e gentil.","ask":["Okay, so what did you think of my video?","Be honest, was any part of it boring?","If you were me, what would you change first?"],"model":"I kind of loved the beginning, with your dog looking straight into the camera. That was really funny. The middle is somewhat slow, though. It's roughly two minutes of you walking, and I tend to lose interest when nothing happens. Don't take it the wrong way, it's not exactly boring, it just could use a cut or something. The music is slightly loud too, so I couldn't hear your jokes. If I were you, I'd tone down the music and start with the dog. As far as I know, you can do all of that on your phone. There's some room for improvement, but the idea is fairly original, and I'd watch part two."},
+"adult":{"task":"A colleague asks what you think of a presentation that needs a lot of work. Answer tactfully.","pt":"Um colega pergunta o que você achou de uma apresentação que precisa melhorar muito. Responda com tato.","ask":["So, how did you find my presentation?","Did you feel it was too long?","What's one thing I should fix before Friday?"],"model":"Thanks for asking me. I think the idea is strong, arguably the best one we've had this year. The slides, on the other hand, are kind of crowded. I tend to stop listening when I'm trying to read, and I presume other people do too. As for the length, it was slightly long, yes. It ran about thirty minutes, give or take, and the client only has twenty. Before Friday it could use a shorter opening: the history of the company, the old logo and so on could all go. I won't sugarcoat this, because it matters: the price appears much too late. Move it up and you'll be more or less there. I can help you with that tomorrow, if you like."},
+"role":["a friend asked for an opinion","someone who is very proud of their work","give useful criticism without hurting their feelings"]
+},
+"write":["Write feedback on a friend's short story that needs some work.","Escreva um retorno sobre um conto de um amigo que precisa de ajustes.","Hi Bea, I've read your story twice, and I really like it. The grandmother is a fairly memorable character, and the scene in the kitchen is arguably the best thing you've written. You asked me not to sugarcoat it, so here goes. The beginning drags a bit: it takes three pages or so for anything to happen. The dialogue could use some trimming, because your characters tend to explain how they feel. The ending surprised me, maybe slightly too much, since as far as I can tell there's no dog until the last line. None of this is serious. There's room for improvement, as there always is, but the hard part is already done. Want to talk it over on Sunday?"]
+}

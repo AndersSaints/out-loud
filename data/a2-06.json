@@ -1,0 +1,119 @@
+{
+"id":"a2-06",
+"can":[["say where it hurts","dizer onde está doendo"],["give advice with should","dar conselhos com should"],["make an appointment with a doctor","marcar uma consulta médica"]],
+"words":[
+["doctor","médico","The doctor says I have to stay in bed.","O médico diz que eu tenho que ficar de cama."],
+["nurse","enfermeiro, enfermeira","The nurse at the hospital took my blood.","A enfermeira do hospital tirou meu sangue."],
+["medicine","remédio","Take this medicine after dinner.","Tome este remédio depois do jantar."],
+["appointment","consulta, hora marcada","I have an appointment with the doctor at three.","Tenho uma consulta com o médico às três."],
+["sick","doente","My son is sick, so he's staying home.","Meu filho está doente, então vai ficar em casa."],
+["hurt","doer; machucar","My back hurts when I carry boxes.","Minhas costas doem quando carrego caixas."],
+["pain","dor","I have a bad pain in my arm.","Estou com uma dor forte no braço."],
+["headache","dor de cabeça","The loud music gave me a headache.","A música alta me deu dor de cabeça."],
+["stomach","estômago, barriga","My stomach is full after that big lunch.","Estou com o estômago cheio depois daquele almoço enorme."],
+["body","corpo","Your body needs water every day.","Seu corpo precisa de água todos os dias."],
+["arm","braço","He broke his arm and can't write.","Ele quebrou o braço e não consegue escrever."],
+["leg","perna","A dog has four legs.","O cachorro tem quatro pernas."],
+["foot","pé","These shoes are small. My left foot hurts.","Estes sapatos estão pequenos. Meu pé esquerdo dói."],
+["face","rosto","Wash your face. There's chocolate on it.","Lave o rosto. Está sujo de chocolate."],
+["mouth","boca","Open your mouth and say ah.","Abra a boca e diga ah."],
+["ear","orelha, ouvido","I can't hear well with this ear.","Não escuto bem deste ouvido."],
+["nose","nariz","My nose is red because it's cold.","Meu nariz está vermelho porque está frio."],
+["heart","coração","Running is good for your heart.","Correr faz bem para o coração."],
+["blood","sangue","There's blood on your finger. Did you cut it?","Tem sangue no seu dedo. Você se cortou?"],
+["should","deveria, devia","You should sleep more. You look tired.","Você devia dormir mais. Está com cara de cansado."],
+["have to","ter que","I have to work on Saturday.","Tenho que trabalhar no sábado."],
+["must","dever, ter que (obrigação forte)","You must not run near the pool.","Não pode correr perto da piscina."],
+["rest","descansar; descanso","Sit down and rest for a few minutes.","Sente e descanse uns minutos."],
+["better","melhor","I slept well and now I feel better.","Dormi bem e agora estou me sentindo melhor."],
+["worry","preocupar-se","Don't worry. It's not a big problem.","Não se preocupe. Não é um problema grande."],
+["strong","forte","She's very strong. She can carry two chairs.","Ela é muito forte. Consegue carregar duas cadeiras."],
+["breathe","respirar","It's very hot in here. I can't breathe!","Está muito quente aqui dentro. Não consigo respirar!"]
+],
+"chunks":[
+["You look terrible.","Você está com uma cara péssima."],
+["What's wrong?","O que foi?"],
+["I have a headache.","Estou com dor de cabeça."],
+["My stomach hurts.","Minha barriga está doendo."],
+["You should see a doctor.","Você devia ir ao médico."],
+["I'd like to make an appointment.","Gostaria de marcar uma consulta."],
+["You don't have to do that.","Você não precisa fazer isso."],
+["I hope you feel better.","Melhoras."]
+],
+"scene":{
+"place":"The café. Leo comes in with a red nose, three scarves and almost no voice.",
+"placePt":"No café. O Leo chega com o nariz vermelho, três cachecóis e quase sem voz.",
+"lines":[
+["Grace","You look terrible. What's wrong?","Você está com uma cara péssima. O que foi?"],
+["Leo","Nothing. I'm fine. I'm perfect, really.","Nada. Estou bem. Estou ótimo, de verdade."],
+["Grace","Your face is red and you can't breathe.","Seu rosto está vermelho e você não consegue respirar."],
+["Leo","I can breathe. Just not through my nose.","Consigo, sim. Só não pelo nariz."],
+["Grace","Does anything hurt?","Está doendo alguma coisa?"],
+["Leo","Only my head. And my ears, my arms, my legs and my stomach.","Só a cabeça. E os ouvidos, os braços, as pernas e a barriga."],
+["Grace","You should see a doctor.","Você devia ir ao médico."],
+["Leo","I don't have to. My body is strong. It's a great machine.","Não preciso. Meu corpo é forte. É uma ótima máquina."],
+["Grace","Your great machine just put salt in its coffee.","A sua ótima máquina acabou de colocar sal no café."],
+["Leo","I'm not sick. I checked online. Maybe it's a jungle disease.","Não estou doente. Pesquisei na internet. Talvez seja uma doença da selva."],
+["Grace","You've got a cold. Here's the phone. Make an appointment.","Você está é resfriado. Toma o telefone. Marca uma consulta."],
+["Leo","Hello? Hi. I'm calling because I'm fine.","Alô? Oi. Estou ligando porque estou ótimo."],
+["Grace","Give me that. Hello, nurse? He isn't fine. Four o'clock? Perfect.","Me dá isso. Alô, enfermeira? Ele não está ótimo. Às quatro? Perfeito."],
+["Leo","Do I have to take medicine? Does it taste bad?","Vou ter que tomar remédio? É ruim?"],
+["Grace","You must rest. I'm going away on Wednesday, and I need you alive.","Você tem que descansar. Vou viajar na quarta e preciso de você vivo."]
+],
+"quiz":[
+["What does Leo say about his body?",["It's strong, like a machine.","It's very old.","It needs a lot of coffee."],"O que o Leo diz sobre o corpo dele?"],
+["What did Leo put in his coffee?",["Salt","Medicine","Milk"],"O que o Leo colocou no café?"],
+["When is the appointment?",["At four o'clock","On Friday","At five o'clock"],"Quando é a consulta?"]
+]},
+"pattern":{
+"name":"should, have to, don't have to, must",
+"en":"Should is advice. Have to is something necessary (he has to). Don't have to means it isn't necessary. Must is very strong and you see it in rules. After should and must, there is no to.",
+"pt":"Should é conselho, o nosso \"você devia\". Have to é obrigação, \"ter que\" (com he e she, has to). Don't have to quer dizer \"não precisa\", e não \"não pode\". Para proibir, use must not ou can't. Should e must vêm direto antes do verbo, sem to, e não mudam com he e she: she should go.",
+"table":[["You should rest.","Você devia descansar."],["You shouldn't go to work.","Você não devia ir trabalhar."],["I have to take this medicine.","Tenho que tomar este remédio."],["She has to see a doctor.","Ela tem que ir ao médico."],["You don't have to worry.","Não precisa se preocupar."],["You must not drive today.","Você não pode dirigir hoje."]],
+"traps":[
+["You should to drink water.","You should drink water.","Depois de should vem o verbo direto, sem to."],
+["I have cold.","I have a cold.","Resfriado leva a em inglês: a cold."],
+["My head is hurting me a lot of pain.","My head hurts a lot.","Use a parte do corpo seguida de hurts. Não precisa do me nem da palavra pain."]
+],
+"drills":[
+["Your face is very red. You ___ go home.",["should","should to","shoulds"]],
+["He ___ take this medicine twice a day.",["has to","have to","must to"]],
+["It's Sunday. I ___ get up early.",["don't have to","don't must","not have to"]],
+["You have a broken leg. You ___ run.",["shouldn't","shouldn't to","don't should"]],
+["A: ___ I call the nurse? B: Yes, good idea.",["Should","Am","Have"]],
+["She ___ to work today. It's her day off.",["doesn't have","don't have","mustn't"]],
+["Do you ___ to go now?",["have","has","must"]],
+["He should ___ at home today.",["stay","to stay","stays"]],
+["Nurses ___ wash their hands. It's the rule.",["have to","has to","should to"]],
+["A: My arm ___. B: You shouldn't carry that box.",["hurts","hurting","is hurt me"]]
+]},
+"sound":{
+"name":"SH and CH",
+"en":"SH is a long, soft sound that you can continue. CH starts with your tongue closing, like a T, and then opens into SH.",
+"pt":"O sh é o nosso \"x\" de \"xícara\": dá para esticar, \"xxx\". O ch em inglês é \"tch\", como o \"t\" de \"tia\" na fala carioca: a língua encosta no céu da boca e solta. Não dá para esticar. Cuidado porque o ch em português soa como sh: chair é \"tchér\", e share é \"xér\".",
+"pairs":[["share","chair"],["shoes","choose"],["wash","watch"],["sheep","cheap"],["cash","catch"],["shop","chop"]],
+"say":["Sit in the chair.","Choose your shoes.","Wash your watch? No!","She eats chicken and fish for lunch.","The chef chose a cheap fish at the shop and washed it in the kitchen."]
+},
+"story":{
+"title":"Ice cream at the clinic",
+"text":[
+["Pavel is seventy-two and lives in Prague. He never goes to the doctor.","O Pavel tem setenta e dois anos e mora em Praga. Ele nunca vai ao médico."],
+["\"Doctors are for sick people,\" he says, but his leg hurts every morning.","\"Médico é para gente doente\", ele diz, mas a perna dele dói toda manhã."],
+["His granddaughter Tereza had a plan. \"Let's get ice cream, Grandpa,\" she said.","A neta dele, Tereza, tinha um plano. \"Vamos tomar sorvete, vovô\", ela disse."],
+["She drove him to the clinic. There is an ice cream machine there, so it wasn't a lie.","Ela o levou de carro até a clínica. Lá tem uma máquina de sorvete, então não era mentira."],
+["Pavel was angry. Then he saw the doctor. It was Jan, his best friend from school!","O Pavel ficou bravo. Aí ele viu o médico. Era o Jan, o melhor amigo dele da escola!"],
+["Now his leg is better. He visits the clinic every week, even when he doesn't have to. Jan says they have to talk about that.","Agora a perna dele está melhor. Ele vai à clínica toda semana, mesmo sem precisar. O Jan diz que eles têm que conversar sobre isso."]
+],
+"quiz":[
+["What hurts every morning?",["His leg","His head","His stomach"],"O que dói toda manhã?"],
+["How did Tereza take him to the clinic?",["She drove him there.","They walked there.","They went by train."],"Como a Tereza o levou à clínica?"],
+["Who was the doctor?",["His old friend from school","His granddaughter","A neighbor"],"Quem era o médico?"],
+["What does Pavel do now?",["He visits every week.","He never goes back.","He sells ice cream."],"O que o Pavel faz agora?"]
+]},
+"speak":{
+"teen":{"task":"You feel sick at school. Talk to the school nurse.","pt":"Você está passando mal na escola. Fale com a enfermeira.","ask":["Come in and sit down. What's wrong?","When did it start? Did you eat anything strange?","Do you want to go home or rest here?"],"model":"I don't feel well. I have a headache and my stomach hurts. It started after lunch. I ate a hot dog and a lot of candy. I think I should go home and rest. Can you call my mom, please? She doesn't have to drive. We live near here.","askPt":["Entre e sente-se. O que foi?","Quando começou? Você comeu alguma coisa estranha?","Você quer ir para casa ou descansar aqui?"],"modelPt":"Não estou me sentindo bem. Estou com dor de cabeça e meu estômago está doendo. Começou depois do almoço. Comi um cachorro-quente e muito doce. Acho que eu devia ir para casa descansar. Pode ligar para a minha mãe, por favor? Ela não precisa vir de carro. A gente mora aqui perto."},
+"adult":{"task":"Call a clinic and make an appointment.","pt":"Ligue para uma clínica e marque uma consulta.","ask":["Green Street Clinic, good morning. How can I help you?","I'm sorry to hear that. Where does it hurt?","We have nine o'clock or four o'clock. Which one is better?"],"model":"Good morning. I'd like to make an appointment with a doctor. I've got a bad pain in my leg and a headache. It hurts when I walk. Four o'clock is better, because I have to work in the morning. Should I take any medicine before that?","askPt":["Clínica Green Street, bom dia. Como posso ajudar?","Sinto muito. Onde dói?","Temos às nove ou às quatro. Qual é melhor?"],"modelPt":"Bom dia. Eu gostaria de marcar uma consulta com um médico. Estou com uma dor forte na perna e com dor de cabeça. Dói quando eu ando. Às quatro é melhor, porque preciso trabalhar de manhã. Devo tomar algum remédio antes disso?"},
+"role":["a person who feels sick","a friend who gives advice","say what hurts, listen to the advice and agree or say no"]
+},
+"write":["Your friend is sick. Write a message with some advice.","Seu amigo está doente. Escreva uma mensagem com alguns conselhos.","Hi! I heard you're sick. I'm sorry! You should rest and drink a lot of water. You shouldn't go to work tomorrow. Do you have any medicine? I can bring some soup tonight. You don't have to clean the house for me. I hope you feel better!","Oi! Fiquei sabendo que você está doente. Que pena! Você devia descansar e beber muita água. Não devia ir trabalhar amanhã. Você tem algum remédio? Posso levar uma sopa hoje à noite. Não precisa limpar a casa para mim. Melhoras!"]
+}

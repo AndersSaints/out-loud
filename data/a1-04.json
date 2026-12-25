@@ -1,0 +1,116 @@
+{
+"id":"a1-04",
+"can":[["order food and drinks","pedir comida e bebida"],["ask how much something is","perguntar quanto custa"],["say what you want and don't want","dizer o que você quer e o que não quer"]],
+"words":[
+["coffee","café (bebida)","A hot coffee for me, please.","Um café quente para mim, por favor."],
+["tea","chá","She is from England. She drinks tea.","Ela é da Inglaterra. Ela toma chá."],
+["water","água","It's very hot. Some water, please!","Está muito calor. Um pouco de água, por favor!"],
+["milk","leite","Do you want milk in your tea?","Você quer leite no chá?"],
+["bread","pão","Can I have bread and butter?","Pode me ver pão com manteiga?"],
+["egg","ovo","One egg for breakfast, please.","Um ovo no café da manhã, por favor."],
+["cheese","queijo","This cheese bread is from Minas.","Este pão de queijo é de Minas."],
+["chicken","frango, galinha","I'd like rice and chicken for lunch.","Quero arroz e frango no almoço."],
+["breakfast","café da manhã","Breakfast is eggs and bread.","O café da manhã é ovo e pão."],
+["food","comida","The food here is really great.","A comida daqui é ótima."],
+["cup","xícara, copo","Can I have a cup of tea?","Pode me ver uma xícara de chá?"],
+["sugar","açúcar","No sugar in my coffee, thanks.","Sem açúcar no meu café, obrigado."],
+["eat","comer","I'm hungry. Let's eat!","Estou com fome. Vamos comer!"],
+["drink","beber; bebida","It's hot. Drink some water.","Está calor. Beba um pouco de água."],
+["want","querer","I want a big pizza.","Eu quero uma pizza grande."],
+["can","poder","Can I have the menu, please?","Pode me ver o cardápio, por favor?"],
+["for","para, por","This chicken is for Davi.","Este frango é para o Davi."],
+["with","com","Eggs with cheese, please.","Ovos com queijo, por favor."],
+["or","ou","Coffee or tea? What do you want?","Café ou chá? O que você quer?"],
+["some","um pouco de, alguns","Some bread and some cheese, please.","Um pouco de pão e de queijo, por favor."],
+["hot","quente","Be careful! The soup is very hot.","Cuidado! A sopa está muito quente."],
+["cold","frio, gelado","This water is very cold!","Esta água está muito gelada!"],
+["hungry","com fome","Are you hungry? We have cheese bread.","Está com fome? Temos pão de queijo."],
+["money","dinheiro","My money is in my bag.","Meu dinheiro está na minha bolsa."],
+["pay","pagar","I have money. I can pay.","Eu tenho dinheiro. Posso pagar."],
+["dollar","dólar","A coffee here is three dollars.","Um café aqui custa três dólares."],
+["much","muito (quantidade)","How much is this cup?","Quanto custa esta xícara?"]
+],
+"chunks":[
+["Can I have a coffee, please?","Pode me ver um café, por favor?"],
+["I'd like some water.","Eu queria um pouco de água."],
+["How much is it?","Quanto é?"],
+["Anything to drink?","Alguma coisa para beber?"],
+["For here or to go?","Para comer aqui ou para viagem?"],
+["Here you are.","Aqui está."],
+["That's all, thanks.","Só isso, obrigado."],
+["It's on me.","É por minha conta."]
+],
+"scene":{
+"place":"The Blue Door Café, early in the morning. Nina has not eaten since the airplane.",
+"placePt":"O Blue Door Café, de manhã cedo. A Nina não come desde o avião.",
+"lines":[
+["Grace","Good morning. You look hungry.","Bom dia. Você está com cara de fome."],
+["Nina","I'm very hungry. Can I have some breakfast?","Estou morrendo de fome. Pode me ver um café da manhã?"],
+["Grace","Sure. Eggs, bread, cheese or chicken?","Claro. Ovos, pão, queijo ou frango?"],
+["Nina","Yes, please.","Sim, por favor."],
+["Grace","Yes? All that food? For one girl?","Sim? Essa comida toda? Para uma moça só?"],
+["Nina","And a coffee with milk. I'd like a big cup.","E um café com leite. Quero uma xícara grande."],
+["Grace","Sugar?","Açúcar?"],
+["Nina","Yes, please. A lot of sugar.","Sim, por favor. Muito açúcar."],
+["Grace","And some coffee with your sugar?","E um pouco de café com o seu açúcar?"],
+["Nina","Very funny. How much is it?","Muito engraçado. Quanto é?"],
+["Grace","Twelve dollars.","Doze dólares."],
+["Nina","Here you are.","Aqui está."],
+["Grace","That's Brazilian money. Look, a fish!","Isso é dinheiro brasileiro. Olha, um peixe!"],
+["Nina","Oh, no! Can I pay with a book?","Ah, não! Posso pagar com um livro?"],
+["Grace","No. Leo can pay for you. Surprise, Leo!","Não. O Leo pode pagar para você. Surpresa, Leo!"]
+],
+"quiz":[
+["What does Nina want to drink?",["Coffee with milk","Tea","Water"],"O que a Nina quer beber?"],
+["How much is the breakfast?",["Twelve dollars","Two dollars","Four dollars"],"Quanto custa o café da manhã?"],
+["Who can pay?",["Leo","Davi","Clara"],"Quem pode pagar?"]
+]},
+"pattern":{
+"name":"Can I have…?, I'd like…, How much is it?",
+"en":"To order, say Can I have... or I'd like... They are polite. To ask the price, say How much is it? for one thing and How much are they? for two or more.",
+"pt":"No balcão, \"I want\" soa seco, como um \"eu quero\" sem por favor. Prefira Can I have...? (pode me ver...?) ou I'd like... (eu queria...). I'd é I would, mas quase ninguém fala separado. Para o preço: How much is it? para uma coisa, How much are they? para mais de uma.",
+"table":[["Can I have a hot chocolate, please?","Pode me ver um chocolate quente, por favor?"],["I'd like some bread.","Eu queria um pouco de pão."],["I'd like a coffee with milk.","Eu queria um café com leite."],["How much is the coffee?","Quanto custa o café?"],["How much are the eggs?","Quanto custam os ovos?"],["Can I pay here?","Posso pagar aqui?"]],
+"traps":[
+["I like a coffee, please.","I'd like a coffee, please.","I like quer dizer \"eu gosto\". Para pedir, é I'd like, com o d, mesmo que ele quase não se ouça."],
+["How much costs the milk?","How much is the milk?","Não traduza \"quanto custa?\" palavra por palavra. Em inglês a pergunta usa o verbo be: is."],
+["Can I to pay?","Can I pay?","Depois de can vem o verbo puro, sem to."]
+],
+"drills":[
+["Can I ___ some water, please?",["have","to have","having"]],
+["___ like a cup of tea.",["I'd","I'm","My"]],
+["A: How ___? B: Five dollars.",["much","many","money"]],
+["How much ___ those bags?",["are","is","am"]],
+["A: One egg ___ two? B: Two, please.",["or","for","with"]],
+["I'd like bread ___ cheese.",["with","to","at"]],
+["Can I ___ with my phone?",["pay","to pay","paying"]],
+["This breakfast is ___ you.",["for","of","or"]],
+["I'd like ___ milk, please.",["some","an","these"]],
+["The milk? ___ three dollars.",["It's","I'm","They"]]
+]},
+"sound":{
+"name":"Sit and seat",
+"en":"For ee in seat, smile and keep the sound long. For i in sit, relax your mouth and keep it short, a little like a Portuguese ê.",
+"pt":"Português só tem um \"i\", inglês tem dois. O de seat é o nosso i, mas mais comprido e com sorriso. O de sit é curto e relaxado, a boca fica mole, quase um \"ê\" rapidinho. Se você misturar os dois, chip vira cheap e a batata vira coisa barata.",
+"pairs":[["sit","seat"],["it","eat"],["live","leave"],["fill","feel"],["ship","sheep"],["chip","cheap"]],
+"say":["It is.","Eat it.","Please sit in this seat.","Is the chicken cheap?","I live here, and we eat fish and chips."]
+},
+"story":{
+"title":"Same breakfast, please",
+"text":[
+["Mr. Ito is an old man from Japan. His breakfast is one egg, some bread and a cup of tea. Every morning!","O senhor Ito é um homem idoso do Japão. O café da manhã dele é um ovo, um pouco de pão e uma xícara de chá. Toda manhã!"],
+["But look! No eggs today. The girl at the café has a big smile. \"Chicken? The chicken is the egg's mom!\" Mr. Ito is not okay with that.","Mas olha! Hoje não tem ovos. A moça do café dá um sorrisão. \"Frango? A galinha é a mãe do ovo!\" O senhor Ito não gosta nada disso."],
+["The girl is nice. She has an egg in her house, and here it is, very hot. \"How much is it?\" \"It's on me.\"","A moça é legal. Ela tem um ovo na casa dela, e aqui está ele, bem quente. \"Quanto é?\" \"É por minha conta.\""]
+],
+"quiz":[
+["Where is Mr. Ito from?",["Japan","Brazil","England"],"De onde é o senhor Ito?"],
+["What is the problem today?",["No eggs","No tea","No bread"],"Qual é o problema hoje?"],
+["Where is this egg from?",["The girl's house","Japan","Mr. Ito's bag"],"De onde vem esse ovo?"],
+["How much is the egg for Mr. Ito?",["Zero dollars","Two dollars","Ten dollars"],"Quanto custa o ovo para o senhor Ito?"]
+]},
+"speak":{
+"teen":{"task":"Order a snack and a drink at the school snack bar.","pt":"Peça um lanche e uma bebida na cantina da escola.","ask":["Hi! What can I get you?","Anything to drink with that?","For here or to go?"],"model":"Hi! Can I have some cheese bread, please? And I'd like some cold water. For here, please. How much is it? Here you are. Thanks!","askPt":["Oi! O que você vai querer?","Alguma coisa para beber?","Para comer aqui ou para levar?"],"modelPt":"Oi! Pode me dar um pão de queijo, por favor? E eu queria uma água gelada. Para comer aqui, por favor. Quanto é? Aqui está. Obrigada!"},
+"adult":{"task":"Order breakfast at a café near your hotel.","pt":"Peça o café da manhã num café perto do seu hotel.","ask":["Good morning! What would you like?","Coffee or tea?","Sugar and milk with that?"],"model":"Good morning! I'd like some eggs and bread, please. Coffee, please, with milk. No sugar, thanks. That's all. Can I pay with my phone?","askPt":["Bom dia! O que você gostaria?","Café ou chá?","Com açúcar e leite?"],"modelPt":"Bom dia! Eu queria ovos e pão, por favor. Café, por favor, com leite. Sem açúcar, obrigado. Só isso. Posso pagar com o celular?"},
+"role":["a hungry customer","the person behind the counter","order breakfast, ask the price and pay"]
+},
+"write":["Write your order for a café.","Escreva seu pedido para um café.","Good morning! Can I have some chicken and a cup of tea, please? No sugar, no milk. And I'd like some bread for my dog. How much is it?","Bom dia! Pode me dar um pouco de frango e uma xícara de chá, por favor? Sem açúcar, sem leite. E eu queria um pouco de pão para o meu cachorro. Quanto é?"]
+}

@@ -1,0 +1,122 @@
+{
+"id":"b2-05",
+"can":[["talk about the news and where it comes from","falar sobre notícias e de onde elas vêm"],["report what people say without promising it is true","contar o que dizem sem garantir que é verdade"],["question a story and correct wrong facts","questionar uma história e corrigir fatos errados"]],
+"words":[
+["headline","manchete","I only read the headline, not the whole article.","the title of a news story, in big letters"],
+["source","fonte","A good reporter always checks the source.","the person or place information comes from"],
+["reporter","repórter","A reporter asked the mayor a difficult question.","a person who finds and tells the news"],
+["viral","viral","The video of the dancing grandpa went viral.","shared by huge numbers of people very fast"],
+["post","postagem; postar","Think twice before you post that photo.","to put something online for others to see"],
+["claim","afirmar; alegação","The ad claims the cream makes you look younger.","to say something is true, maybe without proof"],
+["reveal","revelar","The chef refused to reveal her secret ingredient.","to make something known that was secret"],
+["witness","testemunha","The only witness said the car was blue.","a person who saw what happened"],
+["investigate","investigar","The police will investigate how the fire started.","to look for the facts about something"],
+["victim","vítima","The bank returned the money to the victim.","a person who was hurt or cheated"],
+["suspect","suspeito; desconfiar","The main suspect says he was at the movies.","a person who may have done something wrong"],
+["reliable","confiável","My old car isn't very reliable. It stops when it rains.","that you can trust"],
+["fake","falso","That ticket is fake. The real ones have a number.","not real"],
+["bias","viés, parcialidade","The article shows a clear bias against young drivers.","an unfair preference for one side"],
+["privacy","privacidade","I closed the curtains because I want some privacy.","your right to keep things to yourself"],
+["spread","espalhar; se espalhar","Bad news can spread through a school in minutes.","to reach more and more people"],
+["reaction","reação","Her reaction to the gift was a huge smile.","what you do or say when something happens"],
+["take it with a grain of salt","não levar ao pé da letra, desconfiar","Grandpa says he once met a king, but take it with a grain of salt.","don't believe it completely"],
+["make headlines","virar notícia","The tiny town made headlines when a whale swam up the river.","to be an important story in the news"],
+["according to","segundo, de acordo com","According to the forecast, it will snow tonight.","as somebody or something says"],
+["rumor","boato","There's a rumor that the teacher is leaving.","a story people repeat that may not be true"],
+["arrest","prender; prisão","The police arrested a man for stealing bikes.","to take somebody to the police station by law"],
+["crime","crime","Stealing a phone is a crime.","something that is against the law"],
+["jail","cadeia","The thief spent two years in jail.","the place where people are locked up"],
+["attack","ataque; atacar","The goalkeeper stopped every attack.","an attempt to hurt or beat someone"],
+["war","guerra","My great-grandfather was a cook during the war.","fighting between countries or groups"],
+["president","presidente","The president of our club is only sixteen.","the leader of a country or organization"],
+["security","segurança","Airport security took my scissors.","protection against danger or crime"]
+],
+"chunks":[
+["Did you see the news?","Você viu a notícia?"],
+["Where did you read that?","Onde você leu isso?"],
+["That's not what happened.","Não foi isso que aconteceu."],
+["Don't believe everything you read.","Não acredite em tudo que você lê."],
+["It's all over the internet.","Está em todo lugar na internet."],
+["Supposedly, yes.","Dizem que sim."],
+["Have you checked it?","Você conferiu?"],
+["Let's set the record straight.","Vamos esclarecer as coisas."]
+],
+"scene":{
+"place":"The café in the morning. Two reporters are waiting outside the window. Leo reads from his phone in a serious voice.",
+"placePt":"O café de manhã. Dois repórteres esperam do lado de fora da janela. O Leo lê no celular com voz séria.",
+"lines":[
+["Leo","Headline number one. \"Secret love tape found in harbor café.\"",""],
+["Nina","It was found under my bed. In a box. With a lot of dust.",""],
+["Leo","Number two. \"Old man is said to be a millionaire.\"",""],
+["Nina","Arthur? He mends his own socks. Who's the source?",""],
+["Leo","\"A close friend of the family.\"",""],
+["Nina","He doesn't have a family here. That's fake.",""],
+["Leo","It gets better. \"The woman, Clara, is believed to be a famous singer.\"",""],
+["Nina","According to who?",""],
+["Leo","According to a post with four hundred thousand likes.",""],
+["Nina","Leo, we can't let this spread. She doesn't even know. What about her privacy?",""],
+["Leo","Number four. \"Young Brazilian reporter reveals all.\"",""],
+["Nina","I didn't reveal anything! I asked listeners for help.",""],
+["Leo","Number five is my favorite. \"Neighbor, a well-known guitarist, was the only witness.\"",""],
+["Nina","Well-known? Did you talk to them?",""],
+["Leo","A reporter asked me one question. I may have added some details.",""],
+["Nina","Then the suspect is you. Did you tell them about the millionaire?",""],
+["Leo","I said Arthur's voice was worth a million. It's called poetry.",""],
+["Nina","It's called a headline now. Come on. We're going on the radio to correct it.",""]
+],
+"quiz":[
+["Where was the tape really found?",["Under Nina's bed","In the café kitchen","In Arthur's house"],""],
+["Why is Nina worried about Clara?",["Clara doesn't know about the story.","Clara is a famous singer.","Clara posted the headlines."],""],
+["How did the word million get into the news?",["Leo said something that a reporter changed.","Arthur showed his bank account.","Nina said it on the radio."],""]
+]},
+"pattern":{
+"name":"It is said that…, He is believed to…",
+"en":"News uses these when nobody wants to say who is talking: It is said that the man is rich. Or start with the person: The man is said to be rich. Use to have + past participle for the past.",
+"pt":"É o nosso \"dizem que\" ou \"acredita-se que\", muito comum em notícias. Há duas formas: It is said that he... ou He is said to... Na segunda, depois do to vem o verbo simples, ou to have mais particípio se o fato é passado. Serve para contar algo sem garantir que é verdade.",
+"table":[["It is said that the house is empty.","Dizem que a casa está vazia."],["He is said to be very rich.","Dizem que ele é muito rico."],["She is believed to live in Brazil.","Acredita-se que ela mora no Brasil."],["They are thought to have left.","Acredita-se que eles foram embora."],["It was reported that nobody was hurt.","Informaram que ninguém se feriu."],["The thief is known to be dangerous.","Sabe-se que o ladrão é perigoso."]],
+"traps":[
+["Is said that he's rich.","It is said that he's rich.","A frase precisa de um sujeito. Aqui é o it."],
+["He is said that he lives alone.","He is said to live alone.","Se começa com a pessoa, continue com to e o verbo, sem that."],
+["They say that she is believed live here.","She is believed to live here.","Falta o to depois de believed, e um \"dizem\" já basta."]
+],
+"drills":[
+["It is ___ that the singer will retire.",["said","say","saying"]],
+["The actor is said ___ three houses.",["to have","have","that he has"]],
+["___ believed that the fire started in the kitchen.",["It is","There","It has"]],
+["The thief is thought to ___ the country last night.",["have left","has left","left"]],
+["The painting is believed ___ very old.",["to be","being","that is"]],
+["A: Is the mayor ill? B: Well, he ___ to be in the hospital.",["is said","is saying","says"]],
+["It was ___ that two people saw the accident.",["reported","report","reporting"]],
+["Sharks are known ___ for a very long time.",["to live","living","that they live"]],
+["The missing dogs are believed ___ together.",["to be","be","that they are"]],
+["It ___ that this café is over forty years old.",["is said","is saying","said to"]]
+]},
+"sound":{
+"name":"Words in -ATE",
+"en":"In verbs, -ate sounds like the word eight. In most nouns and adjectives it sounds weak, like it.",
+"pt":"No verbo, diga o final inteiro, como \"êit\": to sépar-êit. Na maioria dos substantivos e adjetivos, o final encolhe para um \"at\" ou \"it\" bem rápido: sép-rit. Termine no t, sem acrescentar \"i\", e não diga \"ati\" como em português.",
+"pairs":[["to estimate","an estimate"],["to separate","separate rooms"],["to graduate","a graduate"],["to duplicate","a duplicate"],["to associate","an associate"],["to moderate","a moderate price"]],
+"say":["I can't estimate it.","We have separate rooms.","She's going to graduate in June.","Don't duplicate the post, separate the facts.","The graduate estimates that she'll need two separate desks."]
+},
+"story":{
+"title":"The lion behind the bakery",
+"text":[
+["Gabor, a school bus driver from a village in Hungary, sent us this week's story. One foggy morning, a woman claimed she had seen a lion in the field behind the bakery. She posted a blurry photo.",""],
+["By noon the rumor had spread to the next town. By two o'clock the lion was said to be very large. By four it was believed to have escaped from a circus, although no circus had visited since 1998. A witness reported hearing a roar. Gabor admits that the witness was him, and that the roar might have been his stomach.",""],
+["The village made headlines. Schools closed their windows. A reporter arrived from the capital and interviewed a goose farmer about security. Men walked around with brooms.",""],
+["On the third day the suspect walked into the bakery. It was Bruno, a very large orange dog, who belongs to the dentist. He had recently had a haircut that left hair only around his head.",""],
+["The dentist says she did it because of the heat. The village did not take this well. Bruno, however, enjoyed the reaction so much that he now waits for the reporters every spring.",""]
+],
+"quiz":[
+["How did the story start?",["A woman posted an unclear photo.","A circus lost an animal.","A farmer called the police."],""],
+["What was the roar, probably?",["The driver's stomach","The dentist's dog","A goose"],""],
+["Why did the dog look like a lion?",["Because of its haircut","Because he was covered in mud","Because it wore a costume"],""],
+["How does Bruno feel about it now?",["He loves the attention.","He hides from people.","He stays away from the bakery."],""]
+]},
+"speak":{
+"teen":{"task":"A rumor about your school is going around. Tell a friend what people are saying and whether you believe it.","pt":"Está rolando um boato na sua escola. Conte a um amigo o que dizem e se você acredita.","ask":["Have you heard the news about the school?","Where did you get that from?","Do you think it's true?"],"model":"Yes! It's said that the school is going to start at ten next year. According to a post in our group, the president of the parents' association wants it. But I'd take it with a grain of salt. The source is Lucas, and he isn't very reliable. Last month he claimed we had no exams. I asked a teacher about it and she didn't reveal anything. I don't want to spread a rumor, so let's wait for something official. If it's true, it'll make headlines anyway."},
+"adult":{"task":"Talk about a news story that turned out to be wrong or doubtful.","pt":"Fale sobre uma notícia que se mostrou errada ou duvidosa.","ask":["What's in the news these days?","How do you know if a source is reliable?","Have you ever believed a fake story?"],"model":"Last month there was a story that went viral about a famous bakery near my house. The headline claimed that customers had become ill. Everyone shared it, including me. Then a reporter investigated and found no witness and no victim. It was a fake post by a rival. Now I check the source first. If only one page is reporting it, I take it with a grain of salt. I also look for bias, because some sites attack anyone they don't like. These days I react more slowly."},
+"role":["a person who read a wild headline about their own street","a reporter who has a few wrong facts","correct the facts, ask about sources and protect somebody's privacy"]
+},
+"write":["Write a short post correcting a rumor.","Escreva uma postagem curta corrigindo um boato.","Hi everyone. You may have seen a post claiming that our neighborhood market is closing forever. It's also said that the owner has been arrested. Neither story is true. According to the owner herself, the market is closed for two weeks because the roof is being repaired. Nobody has committed any crime. Please don't share the first post, because rumors like this spread fast and hurt real people. Check the source before you post. The market reopens on the 14th."]
+}

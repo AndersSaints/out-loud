@@ -1,0 +1,118 @@
+{
+"id":"a1-10",
+"can":[["ask for help","pedir ajuda"],["say what you can and can't do","dizer o que você consegue e não consegue fazer"],["give and follow simple instructions","dar e seguir instruções simples"]],
+"words":[
+["help","ajudar; ajuda","Can you help me with this bag?","Você pode me ajudar com esta bolsa?"],
+["give","dar","Give me your hand. I can help.","Me dá a mão. Eu posso ajudar."],
+["take","pegar, levar","Take an umbrella. It's raining.","Leve um guarda-chuva. Está chovendo."],
+["get","pegar, conseguir","I need to get some bread.","Preciso pegar um pouco de pão."],
+["make","fazer","I can make a great breakfast.","Eu sei fazer um café da manhã ótimo."],
+["use","usar","Can I use your phone, please?","Posso usar o seu celular, por favor?"],
+["put","colocar","Put the milk on the table.","Coloque o leite na mesa."],
+["bring","trazer","Bring your guitar to the party.","Traga o seu violão para a festa."],
+["try","tentar, experimentar","It's good cheese. Try some!","É um queijo bom. Experimente!"],
+["find","achar, encontrar","I can't find my shoes.","Não consigo achar meus sapatos."],
+["show","mostrar","Show me the picture, please.","Me mostra a foto, por favor."],
+["tell","contar, dizer","Tell me your name again.","Me diz o seu nome de novo."],
+["ask","perguntar, pedir","I don't know. Ask your dad.","Não sei. Pergunte ao seu pai."],
+["say","dizer","Say it in English, please.","Diga em inglês, por favor."],
+["fix","consertar","My dad can fix old cars.","Meu pai sabe consertar carros antigos."],
+["understand","entender","Sorry, I don't understand. Again, please.","Desculpa, não entendi. De novo, por favor."],
+["remember","lembrar","I can't remember his name.","Não consigo lembrar o nome dele."],
+["question","pergunta","Can I ask you a question?","Posso te fazer uma pergunta?"],
+["answer","resposta; responder","I know the answer. It's five.","Eu sei a resposta. É cinco."],
+["problem","problema","No problem. I can fix that.","Sem problema. Eu consigo consertar."],
+["idea","ideia","Pizza at home? That's a good idea.","Pizza em casa? É uma boa ideia."],
+["easy","fácil","This game is easy. My baby sister can play it.","Este jogo é fácil. Até minha irmãzinha joga."],
+["hard","difícil; duro","English is not so hard.","Inglês não é tão difícil."],
+["sure","claro, certeza","Are you sure this is your key?","Você tem certeza de que esta é a sua chave?"],
+["maybe","talvez","Maybe it's under the bed.","Talvez esteja embaixo da cama."],
+["of course","claro, com certeza","Can you come too? Of course!","Você pode vir também? Claro!"],
+["wrong","errado","Sorry, you have the wrong number.","Desculpa, você ligou para o número errado."],
+["mine","meu, minha (sozinho)","That bag is not yours. It's mine.","Essa bolsa não é sua. É minha."],
+["yours","seu, sua (sozinho)","This coffee is mine. Where's yours?","Este café é meu. Cadê o seu?"]
+],
+"chunks":[
+["Can you help me?","Você pode me ajudar?"],
+["Let me try.","Deixa eu tentar."],
+["Give me a hand.","Me dá uma mãozinha."],
+["I can't find it.","Não consigo achar."],
+["What's wrong?","O que houve?"],
+["I have an idea.","Tive uma ideia."],
+["How do you say this?","Como se diz isto?"],
+["Can you say that again?","Pode repetir?"]
+],
+"scene":{
+"place":"Night, still raining. Nina is at her door with a ring of three old keys. None of them works.",
+"placePt":"É noite e ainda chove. A Nina está na porta com um chaveiro de três chaves antigas. Nenhuma funciona.",
+"lines":[
+["Nina","Leo! Can you help me?","Leo! Você pode me ajudar?"],
+["Leo","Sure. What's wrong?","Claro. O que houve?"],
+["Nina","I can't open my door.","Não consigo abrir a minha porta."],
+["Leo","Easy. Give me the key. I can fix anything.","Fácil. Me dá a chave. Eu conserto qualquer coisa."],
+["Nina","Can you fix your dinner?","Você consegue consertar o seu jantar?"],
+["Leo","Don't ask me that question. Let me try.","Não me faça essa pergunta. Deixa eu tentar."],
+["Nina","Turn it left. Now right. Now try again.","Vire para a esquerda. Agora para a direita. Tente de novo."],
+["Leo","Wow. This is a hard one. I have an idea.","Nossa. Essa é difícil. Tive uma ideia."],
+["Nina","Is it a good idea?","É uma boa ideia?"],
+["Leo","Of course! Take my bike bag and hold this.","Claro! Pegue minha bolsa da bicicleta e segure isto."],
+["Nina","Leo, you can't open a door with a fork!","Leo, não dá para abrir uma porta com um garfo!"],
+["Leo","Show me the key. Are you sure it's yours?","Me mostra a chave. Tem certeza de que é a sua?"],
+["Nina","It's mine. Maybe. I don't remember.","É minha. Talvez. Não lembro."],
+["Leo","Nina, this says \"Blue Door.\" It's for the café.","Nina, aqui diz \"Blue Door\". É da cafeteria."],
+["Nina","Oh! This is Grace's key. So she has mine!","Ah! Essa é a chave da Grace. Então a minha está com ela!"]
+],
+"quiz":[
+["What is Nina's problem?",["She can't open her door.","She can't find Leo.","She can't cook."],"Qual é o problema da Nina?"],
+["What does Leo use on the door?",["A fork","A shoe","A phone"],"O que o Leo usa na porta?"],
+["What is the key for?",["The café","Leo's door","A car"],"De onde é a chave?"]
+]},
+"pattern":{
+"name":"can and can't; help me, tell him, show them",
+"en":"Use can for things you know how to do or are able to do, and to ask for help. The verb after can has no to and no s. When the action goes to a person or thing, use me, you, him, her, it, us or them: help me, tell him.",
+"pt":"Can é \"posso, consigo, sei\". Ele não muda: she can, nunca she cans. Depois dele, o verbo vem sem to. O negativo é can't. Para pedir ajuda: Can you...? Quando a ação do verbo vai para alguém ou alguma coisa, use me, him, her, it, us, them depois dele: help me, tell him, show them.",
+"table":[["I can swim.","Eu sei nadar."],["She can't drive.","Ela não sabe dirigir."],["Can you help us?","Você pode nos ajudar?"],["Tell him the answer.","Diga a resposta para ele."],["Show them the picture.","Mostre a foto para eles."],["Can I use this?","Posso usar isto?"]],
+"traps":[
+["I can to cook.","I can cook.","Depois de can, o verbo vem direto, sem to."],
+["He can fixes it.","He can fix it.","Depois de can o verbo nunca ganha s, nem com he ou she."],
+["Say me the time.","Tell me the time.","\"Me diga\" é tell me. Com say, a pessoa vem depois de to: say it to me."]
+],
+"drills":[
+["I can ___ English.",["speak","to speak","speaking"]],
+["She ___ open the door. It's stuck.",["can't","doesn't can","not can"]],
+["___ you open this box, please?",["Can","Do can","Are"]],
+["My dad can ___ anything.",["fix","fixes","to fix"]],
+["This is my brother. Tell ___ your name.",["him","he","his"]],
+["My parents don't understand. Show ___.",["them","they","their"]],
+["___ me your phone number, please.",["Tell","Say","Speak"]],
+["A: Is this bag ___? B: Yes, it's mine.",["yours","your","you"]],
+["That is my key. It's ___.",["mine","my","me"]],
+["A: Can he cook? B: No, he ___.",["can't","doesn't","isn't"]]
+]},
+"sound":{
+"name":"Can and can't",
+"en":"Before a verb, can is short and weak, almost \"kn\", and the verb is strong. Can't is long and strong, with an open vowel.",
+"pt":"O brasileiro costuma tentar ouvir o t de can't, mas ele quase some. A pista está na vogal. Antes de um verbo, can é rapidinho, quase \"kên\" engolido, e a força vai para o verbo. Can't é comprido e forte, com a boca bem aberta. Se você falar can muito forte, podem entender can't.",
+"pairs":[["I can do it.","I can't do it."],["She can cook.","She can't cook."],["We can come.","We can't come."],["You can sit here.","You can't sit here."],["He can drive.","He can't drive."],["They can see us.","They can't see us."]],
+"say":["I can.","I can't.","We can wait for you.","We can't see the car.","I can cook eggs, but I can't make bread."]
+},
+"story":{
+"title":"Ask the right question",
+"text":[
+["Piotr is from Poland. He is eighty, and his new phone can talk. He can't understand it, and it can't understand him.","O Piotr é da Polônia. Ele tem oitenta anos, e o celular novo dele fala. Ele não entende o celular, e o celular não entende o Piotr."],
+["\"Call Marta,\" he says. The phone plays music. \"Stop!\" The phone shows him the weather.","\"Ligue para a Marta\", ele diz. O celular toca música. \"Pare!\" O celular mostra o tempo."],
+["His granddaughter, who is six, takes the phone. \"Grandpa, you can't say it like that. You need to say please.\" \"Please, call Marta,\" says Piotr. And the phone calls Marta.","A neta dele, de seis anos, pega o celular. \"Vô, não pode falar assim. Precisa dizer por favor.\" \"Por favor, ligue para a Marta\", diz o Piotr. E o celular liga para a Marta."]
+],
+"quiz":[
+["What is Piotr's problem?",["He can't use his new phone.","He can't find Marta's house.","He can't eat."],"Qual é o problema do Piotr?"],
+["Who helps him?",["His granddaughter","Marta","His phone"],"Quem ajuda ele?"],
+["What does the phone show him?",["The weather","A movie","A picture"],"O que o celular mostra?"],
+["What is the right word?",["Please","Sorry","Stop"],"Qual é a palavra certa?"]
+]},
+"speak":{
+"teen":{"task":"A new student needs help with the school computer.","pt":"Um aluno novo precisa de ajuda com o computador da escola.","ask":["Can you help me, please?","What can you do on this computer?","Can you show me again?"],"model":"Of course! I can help you. Put your name here and your student number there. You can't remember it? Ask the teacher. Try it. It's easy!","askPt":["Você pode me ajudar, por favor?","O que você consegue fazer neste computador?","Pode me mostrar de novo?"],"modelPt":"Claro! Posso ajudar você. Coloque o seu nome aqui e o seu número de aluno ali. Não consegue lembrar? Pergunte ao professor. Tente. É fácil!"},
+"adult":{"task":"A neighbor can't open a door. Offer help.","pt":"Um vizinho não consegue abrir uma porta. Ofereça ajuda.","ask":["Excuse me, can you help me?","Can you fix this door?","Do you have an idea?"],"model":"Sure. What's wrong? Let me try. Give me your key. Oh, I can't open it. Maybe it's the wrong key. Ask your wife.","askPt":["Com licença, pode me ajudar?","Você consegue consertar esta porta?","Você tem alguma ideia?"],"modelPt":"Claro. Qual é o problema? Deixe eu tentar. Me dê a sua chave. Ah, não consigo abrir. Talvez seja a chave errada. Pergunte à sua esposa."},
+"role":["a person with a problem at the door","a neighbor who wants to help","explain the problem, ask for help and try ideas"]
+},
+"write":["Write a note to ask a neighbor for help.","Escreva um bilhete pedindo ajuda a um vizinho.","Hi! I have a problem. I can't fix my bike. Can you help me, please? Come at seven. I can make you a coffee.","Oi! Estou com um problema. Não consigo consertar a minha bicicleta. Você pode me ajudar, por favor? Venha às sete. Posso fazer um café para você."]
+}

@@ -1,0 +1,610 @@
+{
+  "id": "a2-11",
+  "can": [
+    [
+      "say what will happen if something else happens",
+      "dizer o que vai acontecer se outra coisa acontecer"
+    ],
+    [
+      "find your way and catch a train",
+      "achar o caminho e pegar um trem"
+    ],
+    [
+      "make a quick decision with another person",
+      "tomar uma decisão rápida com outra pessoa"
+    ]
+  ],
+  "words": [
+    [
+      "if",
+      "se",
+      "Ask me if you need help.",
+      "Me pergunte se precisar de ajuda."
+    ],
+    [
+      "miss",
+      "perder (o trem); sentir falta",
+      "Hurry up or we'll miss the bus.",
+      "Anda logo ou a gente vai perder o ônibus."
+    ],
+    [
+      "map",
+      "mapa",
+      "Look at the map. Where are we?",
+      "Olhe o mapa. Onde a gente está?"
+    ],
+    [
+      "road",
+      "estrada, rua",
+      "This road goes to the beach.",
+      "Esta estrada vai para a praia."
+    ],
+    [
+      "bridge",
+      "ponte",
+      "Cross the bridge and you'll see the park.",
+      "Atravesse a ponte e você vai ver o parque."
+    ],
+    [
+      "traffic",
+      "trânsito",
+      "I'm late because the traffic is terrible.",
+      "Estou atrasado porque o trânsito está horrível."
+    ],
+    [
+      "change",
+      "mudar, trocar",
+      "You have to change trains at the next station.",
+      "Você tem que trocar de trem na próxima estação."
+    ],
+    [
+      "cross",
+      "atravessar",
+      "Look left and right before you cross the street.",
+      "Olhe para os dois lados antes de atravessar a rua."
+    ],
+    [
+      "reach",
+      "chegar a, alcançar",
+      "We'll reach the city before dark.",
+      "A gente vai chegar à cidade antes de escurecer."
+    ],
+    [
+      "fast",
+      "rápido",
+      "That car is going too fast.",
+      "Aquele carro está indo rápido demais."
+    ],
+    [
+      "slow",
+      "lento, devagar",
+      "The internet is very slow today.",
+      "A internet está muito lenta hoje."
+    ],
+    [
+      "quickly",
+      "rapidamente, depressa, rápido",
+      "Eat quickly. The movie starts in five minutes.",
+      "Come depressa. O filme começa em cinco minutos."
+    ],
+    [
+      "possible",
+      "possível",
+      "Is it possible to pay by card?",
+      "É possível pagar com cartão?"
+    ],
+    [
+      "impossible",
+      "impossível",
+      "I can't open this bottle. It's impossible!",
+      "Não consigo abrir esta garrafa. É impossível!"
+    ],
+    [
+      "important",
+      "importante",
+      "Don't forget your passport. It's very important.",
+      "Não esqueça o passaporte. É muito importante."
+    ],
+    [
+      "chance",
+      "chance, oportunidade",
+      "This job is a great chance for me.",
+      "Este emprego é uma ótima chance para mim."
+    ],
+    [
+      "choice",
+      "escolha, opção",
+      "We have no choice. The bus is gone, so we walk.",
+      "Não temos escolha. O ônibus já foi, então vamos a pé."
+    ],
+    [
+      "decide",
+      "decidir",
+      "I can't decide. Pizza or chicken?",
+      "Não consigo decidir. Pizza ou frango?"
+    ],
+    [
+      "agree",
+      "concordar",
+      "I agree with you. That's a good idea.",
+      "Concordo com você. É uma boa ideia."
+    ],
+    [
+      "believe",
+      "acreditar",
+      "I don't believe it. Is it really you?",
+      "Não acredito. É você mesmo?"
+    ],
+    [
+      "instead",
+      "em vez disso",
+      "Don't take the car. Take the train instead.",
+      "Não vá de carro. Vá de trem em vez disso."
+    ],
+    [
+      "as soon as",
+      "assim que",
+      "Call me as soon as you arrive.",
+      "Me ligue assim que você chegar."
+    ],
+    [
+      "along",
+      "ao longo de, por",
+      "We walked along the river.",
+      "A gente caminhou ao longo do rio."
+    ],
+    [
+      "battery",
+      "bateria",
+      "My phone battery is almost dead.",
+      "A bateria do meu celular está quase acabando."
+    ],
+    [
+      "charge",
+      "carregar (bateria)",
+      "Can I charge my phone here?",
+      "Posso carregar meu celular aqui?"
+    ],
+    [
+      "text",
+      "mandar mensagem; mensagem de texto",
+      "Don't call me in class. Just text me.",
+      "Não me ligue na aula. Só me mande mensagem."
+    ],
+    [
+      "step",
+      "passo; degrau",
+      "Careful! There's a step by the door.",
+      "Cuidado! Tem um degrau perto da porta."
+    ]
+  ],
+  "chunks": [
+    [
+      "We're going to miss it!",
+      "A gente vai perder!"
+    ],
+    [
+      "What if we're late?",
+      "E se a gente se atrasar?"
+    ],
+    [
+      "My battery is dying.",
+      "Minha bateria está acabando."
+    ],
+    [
+      "Text me when you get there.",
+      "Me manda mensagem quando chegar."
+    ],
+    [
+      "Which platform is it?",
+      "Qual é a plataforma?"
+    ],
+    [
+      "Let's take a taxi instead.",
+      "Vamos de táxi em vez disso."
+    ],
+    [
+      "It's your choice.",
+      "Você que sabe."
+    ],
+    [
+      "We made it!",
+      "Conseguimos!"
+    ]
+  ],
+  "scene": {
+    "place": "Harbor Street, in the morning. Nina has the photo. There is a photo shop stamp on the back, from another town.",
+    "placePt": "Harbor Street, de manhã. A Nina está com a foto. No verso tem o carimbo de uma loja de fotos de outra cidade.",
+    "lines": [
+      [
+        "Nina",
+        "The train leaves at ten. If we run, we'll catch it.",
+        "O trem sai às dez. Se a gente correr, pega."
+      ],
+      [
+        "Leo",
+        "Relax. I've got a map. I know a fast way.",
+        "Calma. Tenho um mapa. Sei um caminho rápido."
+      ],
+      [
+        "Nina",
+        "Leo, this map is older than me.",
+        "Leo, esse mapa é mais velho do que eu."
+      ],
+      [
+        "Leo",
+        "Old roads are good roads. We'll cross the bridge.",
+        "Estrada velha é estrada boa. Vamos atravessar a ponte."
+      ],
+      [
+        "Nina",
+        "The bridge is closed!",
+        "A ponte está fechada!"
+      ],
+      [
+        "Leo",
+        "Okay, a small change of plan. We'll go along the river.",
+        "Tá, uma pequena mudança de plano. Vamos pela beira do rio."
+      ],
+      [
+        "Nina",
+        "That way is impossible. We'll miss it. Let's take a taxi instead.",
+        "Por aí é impossível. A gente vai perder o trem. Vamos de táxi."
+      ],
+      [
+        "Leo",
+        "In this traffic? A taxi is slower than my grandmother.",
+        "Nesse trânsito? Táxi é mais lento que a minha avó."
+      ],
+      [
+        "Nina",
+        "Then run. Quickly! Watch the step!",
+        "Então corre. Depressa! Olha o degrau!"
+      ],
+      [
+        "Leo",
+        "If I fall down, tell Grace she can't have my guitar.",
+        "Se eu cair, avisa a Grace que ela não fica com o meu violão."
+      ],
+      [
+        "Nina",
+        "There it is! Get on!",
+        "Olha ele ali! Sobe!"
+      ],
+      [
+        "Leo",
+        "We made it. I don't believe it. Is this the right train?",
+        "Conseguimos. Não acredito. Esse é o trem certo?"
+      ],
+      [
+        "Nina",
+        "It is. As soon as we arrive, we'll find the shop.",
+        "É, sim. Assim que a gente chegar, procura a loja."
+      ],
+      [
+        "Leo",
+        "Grace just texted. The shop closes at twelve.",
+        "A Grace acabou de mandar mensagem. A loja fecha ao meio-dia."
+      ],
+      [
+        "Nina",
+        "When does this train get there?",
+        "Que horas esse trem chega lá?"
+      ],
+      [
+        "Leo",
+        "Five to twelve. If it isn't late.",
+        "Cinco para o meio-dia. Se não atrasar."
+      ]
+    ],
+    "quiz": [
+      [
+        "Why are Nina and Leo running?",
+        [
+          "To catch a train",
+          "To catch a bus",
+          "To go home"
+        ],
+        "Por que a Nina e o Leo estão correndo?"
+      ],
+      [
+        "What is the problem with the bridge?",
+        [
+          "It's closed.",
+          "It's very old.",
+          "It's full of taxis."
+        ],
+        "Qual é o problema com a ponte?"
+      ],
+      [
+        "What time does the shop close?",
+        [
+          "At twelve",
+          "At ten",
+          "At five"
+        ],
+        "Que horas a loja fecha?"
+      ]
+    ]
+  },
+  "pattern": {
+    "name": "If + present, will",
+    "en": "To talk about a possible future, use the present after if and will in the other part. Do the same after when and as soon as. Never put will right after if in these sentences.",
+    "pt": "Em português a gente diz \"se chover\" e \"quando eu chegar\". Em inglês, depois de if, when e as soon as, o verbo fica no presente: if it rains, when I arrive. O will vai na outra parte da frase. As duas partes podem trocar de lugar: I'll call you if I'm late. Não esqueça o s do he, she e it: if she leaves now.",
+    "table": [
+      [
+        "If we run, we'll catch it.",
+        "Se a gente correr, pega."
+      ],
+      [
+        "If it rains, I'll take a taxi.",
+        "Se chover, vou pegar um táxi."
+      ],
+      [
+        "I'll text you when I arrive.",
+        "Te mando mensagem quando chegar."
+      ],
+      [
+        "As soon as she gets home, she'll call.",
+        "Assim que chegar em casa, ela liga."
+      ],
+      [
+        "If you don't hurry, you'll miss it.",
+        "Se não se apressar, você vai perder."
+      ],
+      [
+        "What will you do if it's closed?",
+        "O que você vai fazer se estiver fechada?"
+      ]
+    ],
+    "traps": [
+      [
+        "If it will rain, I'll stay home.",
+        "If it rains, I'll stay home.",
+        "Depois de if, use o presente. O will fica só na outra parte."
+      ],
+      [
+        "When I will arrive, I'll call.",
+        "When I arrive, I'll call.",
+        "\"Quando eu chegar\" é when I arrive, sem will."
+      ],
+      [
+        "I lost the bus.",
+        "I missed the bus.",
+        "Para \"perdi o ônibus\", use miss. Lose é perder um objeto ou um jogo."
+      ]
+    ],
+    "drills": [
+      [
+        "If we ___ the train, we'll take the next one.",
+        [
+          "miss",
+          "will miss",
+          "missing"
+        ]
+      ],
+      [
+        "If the movie is boring, we ___ home.",
+        [
+          "will go",
+          "went",
+          "going"
+        ]
+      ],
+      [
+        "I'll text you as soon as I ___.",
+        [
+          "arrive",
+          "will arrive",
+          "arrived"
+        ]
+      ],
+      [
+        "If she ___ now, she'll reach the station on time.",
+        [
+          "leaves",
+          "will leave",
+          "leaving"
+        ]
+      ],
+      [
+        "We'll be late if we ___ hurry.",
+        [
+          "don't",
+          "doesn't",
+          "aren't"
+        ]
+      ],
+      [
+        "What will you do if your battery ___?",
+        [
+          "dies",
+          "will die",
+          "die"
+        ]
+      ],
+      [
+        "When I get home, I ___ my phone.",
+        [
+          "will charge",
+          "charged",
+          "charging"
+        ]
+      ],
+      [
+        "If you ___ left here, you'll see the bridge.",
+        [
+          "turn",
+          "turns",
+          "will turn"
+        ]
+      ],
+      [
+        "___ soon as we arrive, we'll call Grace.",
+        [
+          "As",
+          "When",
+          "If"
+        ]
+      ],
+      [
+        "If you don't eat now, you ___ hungry later.",
+        [
+          "will be",
+          "were",
+          "being"
+        ]
+      ]
+    ]
+  },
+  "sound": {
+    "name": "Join your words: an‿hour, pick‿it‿up",
+    "en": "People join the last sound of one word to the next word. Two different groups of words can sound almost the same, so listen to the situation.",
+    "pt": "Quem fala inglês não para entre as palavras. A consoante do final pula para a palavra seguinte: an hour sai como \"a-náuer\", pick it up como \"pikirâp\", com o r fraco de \"caro\". Por isso a nice bucket e an ice bucket soam quase iguais. Fale o grupo inteiro como se fosse uma palavra só e não coloque \"i\" entre elas.",
+    "pairs": [
+      [
+        "pick it up",
+        "pick up"
+      ],
+      [
+        "turn it off",
+        "turn off"
+      ],
+      [
+        "an hour",
+        "our"
+      ],
+      [
+        "an old coat",
+        "old coats"
+      ],
+      [
+        "Is it open?",
+        "It's open."
+      ],
+      [
+        "a cup of ice",
+        "a cup of rice"
+      ]
+    ],
+    "say": [
+      "An hour.",
+      "Pick it up.",
+      "Come on in and sit down.",
+      "If it isn't open, we'll ask an old neighbor.",
+      "Get on it as soon as it arrives, and don't put it off."
+    ]
+  },
+  "story": {
+    "title": "The man with the rings",
+    "text": [
+      [
+        "Jonas is from Germany. Last June his best friend got married in a small town.",
+        "O Jonas é da Alemanha. Em junho passado, o melhor amigo dele se casou numa cidadezinha."
+      ],
+      [
+        "Jonas had one important job: the rings. But he missed the train.",
+        "O Jonas tinha uma tarefa importante: as alianças. Mas ele perdeu o trem."
+      ],
+      [
+        "The next one was in two hours, and his phone battery was dead. A farmer stopped his truck near the station.",
+        "O próximo só passava em duas horas, e o celular estava sem bateria. Um fazendeiro parou a caminhonete perto da estação."
+      ],
+      [
+        "\"If you don't mind the chickens, I'll take you,\" the man said. Jonas had no choice.",
+        "\"Se você não se importar com as galinhas, eu te levo\", disse o homem. O Jonas não tinha escolha."
+      ],
+      [
+        "The truck was slow and the smell was terrible. But Jonas was the first guest to arrive!",
+        "A caminhonete era lenta e o cheiro era horrível. Mas o Jonas foi o primeiro convidado a chegar!"
+      ],
+      [
+        "The other guests were on the next train, and it stopped on a bridge for three hours. Everyone says Jonas is very smart. He doesn't say anything.",
+        "Os outros convidados estavam no trem seguinte, e ele ficou três horas parado numa ponte. Todo mundo diz que o Jonas é muito esperto. Ele não diz nada."
+      ]
+    ],
+    "quiz": [
+      [
+        "What was Jonas's job?",
+        [
+          "To bring the rings",
+          "To drive the guests",
+          "To make the cake"
+        ],
+        "Qual era a tarefa do Jonas?"
+      ],
+      [
+        "What was wrong with his phone?",
+        [
+          "The battery was dead.",
+          "It fell into a river.",
+          "He left it on the train."
+        ],
+        "Qual era o problema com o celular dele?"
+      ],
+      [
+        "How did he get to the town?",
+        [
+          "In a truck with chickens",
+          "On the next train",
+          "In a taxi"
+        ],
+        "Como ele chegou à cidade?"
+      ],
+      [
+        "What happened to the other guests?",
+        [
+          "Their train stopped on a bridge.",
+          "They got there before Jonas.",
+          "They went with the farmer."
+        ],
+        "O que aconteceu com os outros convidados?"
+      ]
+    ]
+  },
+  "speak": {
+    "teen": {
+      "task": "You and a friend are late for a movie. Decide what to do.",
+      "pt": "Você e um amigo estão atrasados para o cinema. Decidam o que fazer.",
+      "ask": [
+        "Oh no, look at the time! What will we do if we miss the bus?",
+        "My battery is almost dead. What if your mom calls?",
+        "What will you do if there are no tickets?"
+      ],
+      "model": "If we miss the bus, we'll walk along the river. It's not far, and we can get there in fifteen minutes if we walk fast. I'll text my mom as soon as we arrive. If there are no tickets, we'll eat ice cream instead. Do you agree?",
+      "askPt": [
+        "Ai, não, olha a hora! O que a gente vai fazer se perder o ônibus?",
+        "Minha bateria está quase acabando. E se a sua mãe ligar?",
+        "O que você vai fazer se não tiver ingresso?"
+      ],
+      "modelPt": "Se a gente perder o ônibus, vai andando pela beira do rio. Não é longe, e dá para chegar lá em quinze minutos se a gente andar rápido. Vou mandar uma mensagem para a minha mãe assim que a gente chegar. Se não tiver ingresso, a gente toma sorvete em vez disso. Concorda?"
+    },
+    "adult": {
+      "task": "You are going to miss your train to an important meeting. Call a coworker.",
+      "pt": "Você vai perder o trem para uma reunião importante. Ligue para um colega.",
+      "ask": [
+        "Where are you? The meeting is important!",
+        "What will you do if you miss the train?",
+        "When will you get here?"
+      ],
+      "model": "I'm so sorry. My car didn't start, and the bus was late. If I miss this train, I'll call my brother, and he'll drive me instead. I don't have much choice. My battery is low, but I'll text you as soon as I reach the station. If I'm late, please start without me.",
+      "askPt": [
+        "Onde você está? A reunião é importante!",
+        "O que você vai fazer se perder o trem?",
+        "Quando você vai chegar aqui?"
+      ],
+      "modelPt": "Mil desculpas. Meu carro não pegou e o ônibus atrasou. Se eu perder este trem, ligo para o meu irmão e ele me leva. Não tenho muita escolha. Minha bateria está fraca, mas mando uma mensagem assim que chegar à estação. Se eu me atrasar, por favor, comecem sem mim."
+    },
+    "role": [
+      "a traveler in a hurry",
+      "a calm friend who knows the town",
+      "choose the way, say what will happen if and agree on a plan"
+    ]
+  },
+  "write": [
+    "Write a message to a friend who is waiting for you.",
+    "Escreva uma mensagem para um amigo que está esperando você.",
+    "Hi! I'm on the wrong bus! It's going to the beach, not to your house. If the driver stops soon, I'll get off and run. If he doesn't, I'll go for a swim before dinner! Don't worry if I'm late. And if there's pizza, please don't eat it all!",
+    "Oi! Peguei o ônibus errado! Ele está indo para a praia, e não para a sua casa. Se o motorista parar logo, eu desço e vou correndo. Se ele não parar, vou nadar um pouco antes do jantar! Não se preocupe se eu me atrasar. E, se tiver pizza, por favor, não coma tudo!"
+  ]
+}

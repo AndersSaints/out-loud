@@ -1,0 +1,117 @@
+{
+"id":"a1-07",
+"can":[["say what you like and love","dizer do que você gosta e o que você adora"],["ask and answer with Do you…?","perguntar e responder com Do you…?"],["say what you want or need to do","dizer o que você quer ou precisa fazer"]],
+"words":[
+["like","gostar","I like coffee with milk.","Eu gosto de café com leite."],
+["love","amar, adorar","I love my little brother.","Eu amo meu irmãozinho."],
+["need","precisar","I need a new phone.","Preciso de um celular novo."],
+["to","para; marca o infinitivo","I want to eat something.","Quero comer alguma coisa."],
+["know","saber, conhecer","I know that music. It's great!","Eu conheço essa música. É ótima!"],
+["think","achar, pensar","I think she is from England.","Acho que ela é da Inglaterra."],
+["play","jogar, tocar, brincar","My brothers play soccer on Saturday.","Meus irmãos jogam futebol no sábado."],
+["music","música","She likes music in the morning.","Ela gosta de ouvir música de manhã."],
+["movie","filme","Can we watch a movie today?","A gente pode ver um filme hoje?"],
+["game","jogo","This video game is really great.","Este videogame é muito bom."],
+["watch","assistir, ver","We watch TV in the morning.","A gente vê TV de manhã."],
+["read","ler","I read in bed every night.","Eu leio na cama toda noite."],
+["listen","escutar","Listen! Is that our phone?","Escuta! É o nosso celular?"],
+["learn","aprender","I want to learn a new game.","Quero aprender um jogo novo."],
+["English","inglês","We have English on Monday.","A gente tem inglês na segunda."],
+["speak","falar (um idioma)","I speak English with them.","Eu falo inglês com eles."],
+["talk","conversar, falar","Can I talk to your mom?","Posso falar com a sua mãe?"],
+["sometimes","às vezes","Sometimes I work on Sunday.","Às vezes eu trabalho no domingo."],
+["always","sempre","He always has coffee at seven.","Ele sempre toma café às sete."],
+["never","nunca","My dad never drinks tea.","Meu pai nunca toma chá."],
+["fun","divertido; diversão","This movie is really fun!","Este filme é muito divertido!"],
+["favorite","favorito, preferido","Pizza is my favorite food.","Pizza é minha comida favorita."],
+["because","porque","I'm happy because it's Friday.","Estou feliz porque é sexta."],
+["but","mas","It's little, but I like it.","É pequeno, mas eu gosto."],
+["so","então, por isso","I'm hungry, so I want to eat.","Estou com fome, por isso quero comer."],
+["also","também","She plays guitar, and she also reads a lot.","Ela toca violão e também lê muito."],
+["do","fazer","What do you do on Sunday?","O que você faz no domingo?"],
+["study","estudar","I study English at night.","Eu estudo inglês à noite."],
+["sport","esporte","Soccer is my favorite sport.","Futebol é meu esporte favorito."]
+],
+"chunks":[
+["I like it a lot.","Gosto muito."],
+["Do you like it here?","Você está gostando daqui?"],
+["What do you like to do?","O que você gosta de fazer?"],
+["I don't know.","Não sei."],
+["I think so.","Acho que sim."],
+["Me neither.","Nem eu."],
+["That sounds fun!","Parece divertido!"],
+["What's your favorite song?","Qual é a sua música favorita?"]
+],
+"scene":{
+"place":"Eleven at night. Music comes through Nina's wall. She knocks on door three.",
+"placePt":"Onze da noite. Vem música pela parede da Nina. Ela bate na porta três.",
+"lines":[
+["Leo","Nina! Do you like it? It's my new music.","Nina! Você gosta? É a minha música nova."],
+["Nina","I like it. But it's eleven at night. I like my bed.","Gosto. Mas são onze da noite. Eu gosto da minha cama."],
+["Leo","Sorry! I need to play it on Friday.","Desculpa! Preciso tocar na sexta."],
+["Nina","Do you always play at night?","Você sempre toca de noite?"],
+["Leo","Sometimes. What do you like to do at night?","Às vezes. O que você gosta de fazer à noite?"],
+["Nina","I read, and I study English.","Eu leio e estudo inglês."],
+["Leo","Study? But you speak English!","Estudar? Mas você fala inglês!"],
+["Nina","I want to talk like you. But not always.","Quero falar como você. Mas nem sempre."],
+["Leo","Do you like Brazilian music? I love tango!","Você gosta de música brasileira? Eu amo tango!"],
+["Nina","That's not from Brazil, Leo.","Isso não é do Brasil, Leo."],
+["Leo","Oh. So I need to learn too.","Ah. Então eu também preciso aprender."],
+["Nina","Yes. Listen to my favorite music tomorrow.","Sim. Ouça a minha música favorita amanhã."],
+["Leo","Great! And you play with me on Friday.","Ótimo! E você toca comigo na sexta."],
+["Nina","Me? Never!","Eu? Nunca!"]
+],
+"quiz":[
+["Why is Leo playing?",["He needs to play on Friday.","He can't study.","He wants Nina to play now."],"Por que o Leo está tocando?"],
+["What does Leo think about tango?",["He thinks it's from Brazil.","He thinks it's bad.","He thinks it's from England."],"O que o Leo acha do tango?"],
+["Does Nina want to play on Friday?",["No, never!","Yes, she loves to.","Sometimes."],"A Nina quer tocar na sexta?"]
+]},
+"pattern":{
+"name":"like, want and need + to; Do you…?",
+"en":"After like, want and need, use to plus a verb: I like to read, I need to study. To ask, start with Do you, or Does he and Does she. Answer: Yes, I do. No, I don't.",
+"pt":"Depois de want, need e like, o segundo verbo vem com to: I want to learn, I need to work. Com like, você também vai ouvir o verbo com -ing: I like reading. Para perguntar, o inglês pede um ajudante no começo, do (ou does para he e she). Ele não se traduz. A resposta curta usa o mesmo ajudante: Yes, I do. No, I don't.",
+"table":[["I like to read.","Eu gosto de ler."],["I need to study.","Eu preciso estudar."],["She wants to play.","Ela quer tocar."],["Do you like soccer?","Você gosta de futebol?"],["Yes, I do. No, I don't.","Sim, gosto. Não, não gosto."],["Does he speak English?","Ele fala inglês?"]],
+"traps":[
+["I like of music.","I like music.","Gostar de não vira like of. Depois de like vem direto a coisa."],
+["Do you like tea? Yes, I like.","Do you like tea? Yes, I do.","A resposta curta repete o do, não o verbo. Para usar like na resposta, diga também a coisa: Yes, I like it."],
+["I need read this.","I need to read this.","Entre need e o outro verbo vai o to."]
+],
+"drills":[
+["I want ___ learn English.",["to","for","of"]],
+["___ you like movies?",["Do","Does","Are"]],
+["___ she play the guitar?",["Does","Do","Is"]],
+["A: Do you speak English? B: Yes, I ___.",["do","am","speak do"]],
+["A: Does Leo cook? B: No, he ___.",["doesn't","don't","isn't"]],
+["He ___ to study tonight.",["needs","need","needing"]],
+["She likes ___ music.",["to listen to","to listen of","listens"]],
+["It's Friday, ___ I want to watch a movie.",["so","of","to"]],
+["I like this game ___ it's fun.",["because","of","to"]],
+["I ___ eat fish. I don't like it.",["never","always","also"]]
+]},
+"sound":{
+"name":"T and D before ee",
+"en":"Touch just behind your top teeth with the tongue tip, then let go cleanly. No sh sound after it: tea, deep.",
+"pt":"Em muitos sotaques do Brasil, \"ti\" e \"di\" viram \"tchi\" e \"dji\". Em inglês isso muda a palavra: tip vira chip. Encoste só a ponta da língua atrás dos dentes de cima, solte de uma vez e vá direto para a vogal, sem chiado. Sorria um pouco, ajuda.",
+"pairs":[["tease","cheese"],["tip","chip"],["tin","chin"],["deep","jeep"],["dean","jean"],["ticks","chicks"]],
+"say":["Tea.","It's deep.","Tina needs tea.","Do you need a ticket to the city?","Dean needs to drink his tea in the tidy kitchen."]
+},
+"story":{
+"title":"Grandpa studies English",
+"text":[
+["Mr. Rojas is an old man in Peru. His grandson, Teo, is in Canada. Teo speaks English, but not much Spanish.","O senhor Rojas é um homem idoso do Peru. O neto dele, o Teo, está no Canadá. O Teo fala inglês, mas não muito espanhol."],
+["So the old man studies. At night he listens to music and watches movies. \"I need to talk to him,\" he thinks.","Então o senhor estuda. À noite ele escuta música e assiste a filmes. \"Preciso conversar com ele\", ele pensa."],
+["Today, Teo is on the phone. The old man says, \"Hello! I love you. Do you like soccer?\" Teo is very happy. \"Grandpa, I don't like soccer. I love video games!\" Now Mr. Rojas needs to learn that too.","Hoje, o Teo está no telefone. O senhor diz: \"Alô! Eu te amo. Você gosta de futebol?\" O Teo fica muito feliz. \"Vô, eu não gosto de futebol. Adoro videogame!\" Agora o senhor Rojas precisa aprender isso também."]
+],
+"quiz":[
+["Where does Teo live?",["In Canada","In Peru","In Brazil"],"Onde o Teo mora?"],
+["Why does Mr. Rojas study?",["To talk to Teo","To find a new job","To play soccer"],"Por que o senhor Rojas estuda?"],
+["What does he do at night?",["He listens to songs and watches movies.","He plays video games.","He talks to his mom."],"O que ele faz à noite?"],
+["What does Teo love?",["Video games","Soccer","Movies"],"O que o Teo adora?"]
+]},
+"speak":{
+"teen":{"task":"Make a new friend at school. Talk about what you like.","pt":"Faça um amigo novo na escola. Falem do que vocês gostam.","ask":["What do you like to do after school?","Do you play video games?","What's your favorite music?"],"model":"I like to play soccer, and I love music. Sometimes I watch movies with my sister. My favorite game is chess. What about you?","askPt":["O que você gosta de fazer depois da escola?","Você joga videogame?","Qual é a sua música preferida?"],"modelPt":"Gosto de jogar futebol e adoro música. Às vezes vejo filmes com a minha irmã. Meu jogo preferido é xadrez. E você?"},
+"adult":{"task":"At a party, talk about your free time.","pt":"Numa festa, fale do seu tempo livre.","ask":["What do you do on the weekend?","Do you like sports?","Why do you want to learn English?"],"model":"On Saturday I like to cook, and on Sunday I watch movies. I don't play sports, but I love music. I study English because I need it for work.","askPt":["O que você faz no fim de semana?","Você gosta de esportes?","Por que você quer aprender inglês?"],"modelPt":"No sábado gosto de cozinhar, e no domingo vejo filmes. Não pratico esportes, mas adoro música. Estudo inglês porque preciso dele no trabalho."},
+"role":["a neighbor who hears music at night","a neighbor who plays guitar","say what you like and need, and invite each other"]
+},
+"write":["Write about three things you like and one you need to do.","Escreva sobre três coisas de que você gosta e uma que precisa fazer.","I like to read in bed, I love my dog, and I like to talk with my friends. But today I need to study.","Gosto de ler na cama, amo meu cachorro e gosto de conversar com os meus amigos. Mas hoje preciso estudar."]
+}

@@ -1,0 +1,114 @@
+{
+"id":"c1-06",
+"can":[["grant part of an argument and still disagree","reconhecer parte de um argumento e ainda assim discordar"],["weigh the pros and cons of a public question","pesar os prós e contras de uma questão pública"],["argue the other side to test an idea","defender o lado oposto para testar uma ideia"]],
+"words":[
+["having said that","dito isso","The food is slow. Having said that, it's delicious.","even so, after what I just said"],
+["granted","é verdade que, tudo bem que","Granted, the apartment is small, but look at the view.","I accept that this is true"],
+["admittedly","é preciso admitir, é verdade que","Admittedly, I haven't read the whole report.","used to accept something you'd rather not"],
+["nevertheless","mesmo assim","It was raining. Nevertheless, thousands of people came.","in spite of that"],
+["on the contrary","pelo contrário","The exam wasn't easy. On the contrary, it was awful.","the opposite is true"],
+["controversial","polêmico","Closing the street to cars was very controversial.","causing strong disagreement"],
+["preserve","preservar","We should preserve these old photos for our children.","to keep something from being lost"],
+["heritage","patrimônio, herança cultural","The old station is part of the town's heritage.","history and buildings passed down to us"],
+["displace","desalojar, deslocar","The new dam will displace hundreds of families.","to force people to leave their place"],
+["infrastructure","infraestrutura","The city needs better infrastructure: roads, water and buses.","the basic systems a place needs"],
+["sustainable","sustentável","Working fourteen hours a day isn't sustainable.","able to continue without causing damage"],
+["trade-off","troca, perde e ganha","A bigger house means a longer commute. That's the trade-off.","giving up one thing to get another"],
+["weigh up","pesar, avaliar","Weigh up the costs before you choose a university.","to compare the good and bad points"],
+["play devil's advocate","fazer o advogado do diabo","She loves to play devil's advocate in meetings.","to argue the other side on purpose"],
+["see eye to eye","concordar, pensar igual","My dad and I don't see eye to eye about money.","to agree with each other"],
+["agree to disagree","aceitar que cada um pensa de um jeito","We won't change our minds, so let's agree to disagree.","to stop arguing and accept the difference"],
+["valid point","bom argumento","You've made a valid point about the price.","an idea that deserves to be considered"],
+["flawed","falho","The study is flawed: they only asked ten people.","having a mistake or weakness"],
+["counterargument","contra-argumento","Before the debate, prepare a counterargument for each objection.","a reason against another reason"],
+["common ground","pontos em comum","We argued for hours before we found some common ground.","things that both sides agree on"],
+["one-sided","parcial, de um lado só","The article is one-sided; it never quotes the tenants.","showing only one opinion"],
+["thought-provoking","que faz pensar","The documentary was thought-provoking and we talked all night.","making you think seriously"]
+],
+"chunks":[
+["Having said that, you have a point.","Dito isso, você tem razão nesse ponto."],
+["Granted, but that's not the whole story.","Tá, mas não é só isso."],
+["Let me play devil's advocate.","Deixa eu fazer o advogado do diabo."],
+["On the contrary, it helps.","Pelo contrário, ajuda."],
+["That's a valid point.","É um bom argumento."],
+["It's a trade-off.","Ganha de um lado, perde do outro."],
+["I see it differently.","Eu vejo de outro jeito."],
+["Knowing what we know now, no.","Sabendo o que a gente sabe agora, não."]
+],
+"scene":{
+"place":"A bench by the old harbor. The city wants to turn the empty warehouses into apartments. Leo has made a sign that says NO.",
+"placePt":"Um banco perto do porto antigo. A cidade quer transformar os galpões vazios em apartamentos. O Leo fez um cartaz escrito NO.",
+"lines":[
+["Leo","It's simple. These buildings are our heritage. You don't knock down heritage to build boxes with balconies.",""],
+["Grace","Let me play devil's advocate. Your heritage has no roof and about four hundred pigeons.",""],
+["Leo","Granted. But the pigeons have been here for generations.",""],
+["Grace","So have people looking for somewhere to live. The city's short of flats, and rents are mad.",""],
+["Leo","Admittedly, that's a valid point. Nevertheless, rich people will move in and displace everyone else.",""],
+["Grace","Unless a third of the flats are cheap ones. Which, on page six, they are.",""],
+["Leo","You read it? All of it?",""],
+["Grace","I get up at five. I have to read something.",""],
+["Leo","Okay, cheap homes would help. Having said that, what about infrastructure? One bus, and it comes when it feels like it.",""],
+["Grace","Now that's the best thing you've said. Nine hundred new people and no new bus? That plan is badly flawed.",""],
+["Leo","So you agree with me!",""],
+["Grace","On the contrary. I want the flats and the bus. It's called common ground. You stand on it.",""],
+["Leo","I can't. I've been against this for three weeks. I made a sign.",""],
+["Grace","Turn it over and weigh it up. Where do you sleep, by the way, when your lease ends in May?",""],
+["Leo","...That's a very one-sided question.",""],
+["Grace","Is that why there's an application form for flat 3B sticking out of your pocket?",""]
+],
+"quiz":[
+["What is Grace doing in this conversation?",["Testing Leo's position by arguing the other side","Trying to sell Leo an apartment","Defending the pigeons"],""],
+["What problem do they both take seriously?",["The poor bus service","The color of the balconies","The number of pigeons"],""],
+["What does Grace discover at the end?",["Leo has been thinking of applying for an apartment.","Leo never made a real sign.","Leo has already moved out."],""]
+]},
+"pattern":{
+"name":"Having said that..., Knowing what we know..., Granted...",
+"en":"Strong speakers give something before they take. Granted accepts a point. Having said that turns around and adds the other side. Knowing what we know now opens a second look at an old decision.",
+"pt":"Granted quer dizer \"tudo bem, isso é verdade\" e vem antes do mas. Having said that é o \"dito isso\" e serve para virar o argumento sem parecer briga. Knowing what we know now é \"sabendo o que a gente sabe hoje\" e costuma vir com would. Repare que a forma é Having said, com o particípio. Essas expressões aparecem em reuniões, debates e textos de opinião.",
+"table":[["Granted, it's expensive, but it lasts.","Tudo bem que é caro, mas dura."],["Having said that, I'd still go.","Dito isso, eu iria mesmo assim."],["Knowing what we know, we'd wait.","Sabendo o que sabemos, a gente esperaria."],["That being said, it isn't perfect.","Dito isso, não é perfeito."],["Admittedly, I was wrong about the bus.","Admito que errei sobre o ônibus."],["Even so, I'm not convinced.","Mesmo assim, não estou convencido."]],
+"traps":[
+["Said that, I agree.","Having said that, I agree.","\"Dito isso\" não vira Said that. A expressão é Having said that."],
+["Despite of the high rent, she took the apartment.","Despite the high rent, she took the apartment.","Despite não leva of. Com of, só in spite of."],
+["I don't agree. In the contrary, it's worse.","I don't agree. On the contrary, it's worse.","A preposição certa é on, mesmo que em português a gente diga \"pelo contrário\"."]
+],
+"drills":[
+["Having ___ that, I still like the idea.",["said","say","saying"]],
+["___, the course is hard, but the teacher is great.",["Granted","Grant","Granting"]],
+["___ what I know now, I wouldn't sign it.",["Knowing","Know","Known to"]],
+["That being ___, the bus is a problem.",["said","told","spoke"]],
+["___ being tired, she stayed to help.",["Despite","In spite","However"]],
+["Even ___ I disagree, I see your point.",["though","so","but"]],
+["He had a broken arm. ___, he finished the race.",["Nevertheless","Despite","In spite"]],
+["Knowing what we know, I ___ that house.",["wouldn't buy","didn't bought","won't to buy"]],
+["A: It's a dull town. B: On ___ contrary, I love it.",["the","a","this"]],
+["I agree with you. I'm just playing devil's ___.",["advocate","lawyer","defender"]]
+]},
+"sound":{
+"name":"The stress moves in the family",
+"en":"Words from the same family often stress different syllables. You say AN-a-lyze but a-NAL-y-sis, and de-MOC-ra-cy but DEM-o-crat. When the stress moves, the other vowels get weak. Some families, like argue and argument, keep it in place.",
+"pt":"Em inglês a sílaba forte pode mudar de lugar quando a palavra ganha um sufixo, e as vogais fracas viram um som curtinho e apagado. Ouça: É-na-laiz, mas a-NÉ-la-sis; di-MÁ-kra-si, mas DÉ-ma-krét. Algumas famílias, como argue e argument, não mudam. Não aplique a sílaba forte do português: \"democrata\" e \"original\" enganam. Bata na mesa na sílaba forte enquanto repete.",
+"pairs":[["politics","political"],["analyze","analysis"],["democrat","democracy"],["origin","original"],["influence","influential"],["benefit","beneficial"]],
+"say":["That's my argument.","It's a beneficial change.","The original plan was influential.","A careful analysis helps a democracy.","You can argue, but analyze the original argument first."]
+},
+"story":{
+"title":"Story of the week: The last row",
+"text":[
+["When their father died, Camila and Rodrigo Fuentes inherited a cinema in Valparaíso, in Chile. It had two hundred seats, a leaking roof and, on a good night, eleven customers. A supermarket chain offered to buy it.",""],
+["Camila, an accountant, wanted to sell. The building was losing money every month, and that wasn't sustainable. Rodrigo, who teaches music, wanted to preserve it. It was part of the city's heritage, he said, and their father's life. Camila answered that their father's life had mostly been spent worrying about the roof.",""],
+["Admittedly, they had never seen eye to eye. She called his plan sentimental. He called hers one-sided. For five months they spoke only through a cousin, who eventually resigned. Then they agreed to weigh up both options properly, on one condition: each had to present the other's case.",""],
+["Rodrigo spoke first and defended selling so well that he frightened himself. Camila stood up to argue for keeping the cinema. Her numbers were careful and her points were dry, until she came to the last row, seat fourteen. That, she said, was where their father had let her do her homework while the movies played. She had to stop for a moment. Then she sat down and said the argument was, of course, completely flawed.",""],
+["They didn't sell. Nor did they save the cinema as it was. It's now a music school with a screen, and on Fridays Camila does the accounts from seat fourteen.",""]
+],
+"quiz":[
+["What did the two disagree about?",["Whether to sell the cinema","Which movies to show","Who should fix the roof"],""],
+["What was the unusual condition?",["Each had to argue for the other side.","Their cousin had to decide.","They had to stop talking for five months."],""],
+["What changed the mood during Camila's turn?",["A personal memory of her father","A new offer from the supermarket","A mistake in her numbers"],""],
+["What happened to the building?",["It got a new use and they kept it.","It became a supermarket.","It stayed exactly as before."],""]
+]},
+"speak":{
+"teen":{"task":"Your school wants to ban phones all day. Give your opinion, granting the other side something.","pt":"Sua escola quer proibir o celular o dia inteiro. Dê sua opinião, reconhecendo algo do outro lado.","ask":["Are you for or against the ban?","Surely you agree that phones distract people in class?","Is there any common ground between students and teachers?"],"model":"I'm mostly against it. Granted, phones are a problem in class. I've watched a whole row miss the point of a lesson because of one video. Admittedly, I've been in that row. Having said that, a total ban seems flawed to me. Some students need to call home, and we use phones for photos of the board. I can see it's a trade-off. Teachers get attention and we lose some freedom. Let me play devil's advocate against myself: if we had phones at lunch, would we talk to each other? Probably less. So here's some common ground. No phones in class, period, but allowed at lunch on three days. And knowing what we know now, we should help to write the new rule ourselves."},
+"adult":{"task":"Your town wants to close the main street to cars. Argue your view at a neighbors' meeting.","pt":"Sua cidade quer fechar a rua principal para carros. Defenda sua opinião numa reunião de vizinhos.","ask":["Where do you stand on closing the street?","But won't the shop owners lose their customers?","What compromise could both sides accept?"],"model":"I'm in favor, though I didn't start there. Admittedly, I drive, and I like parking outside the bakery. Having said that, the street is noisy and dangerous, and children can't cross it alone. As for the shops, it's a valid point and we shouldn't ignore it. Some may suffer in the first months. Nevertheless, in many places people stay longer when they can walk, so the argument that trade always falls seems one-sided. Granted, we'd need the infrastructure first: a bus stop at each end and somewhere for deliveries. My suggestion is to close it only on weekends for six months and then weigh up the results together. If it doesn't work, we open it again, and nobody has lost much."},
+"role":["a resident with a clear opinion","a neighbor who argues the opposite","defend your view and find some common ground"]
+},
+"write":["Write an opinion post about a change planned in your city.","Escreva um texto de opinião sobre uma mudança planejada na sua cidade.","The council wants to replace our old market hall with a parking garage, and I think that would be a mistake. Granted, parking downtown is terrible. I've circled the same block for twenty minutes, and nobody enjoys that. Admittedly, the hall is also in bad shape: the roof leaks and half the stalls are empty. Having said that, it is the one place where farmers, students and retired people still meet. Knowing what we know about other towns, once a market goes, it rarely comes back. There is common ground here. We could repair the hall and build the garage behind the bus station. It costs more, and that's the trade-off. I believe it's worth it."]
+}

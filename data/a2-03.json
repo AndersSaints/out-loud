@@ -1,0 +1,122 @@
+{
+"id":"a2-03",
+"can":[["compare two things","comparar duas coisas"],["shop for clothes and ask for your size","comprar roupa e pedir o seu tamanho"],["say and understand prices up to ninety","dizer e entender preços até noventa"]],
+"words":[
+["clothes","roupas","I need new clothes for work.","Preciso de roupas novas para o trabalho."],
+["coat","casaco","Take your coat. It's cold outside.","Leve o casaco. Está frio lá fora."],
+["dress","vestido","She wore a long dress to the party.","Ela usou um vestido longo na festa."],
+["pants","calça","These pants are too long for me.","Esta calça está comprida demais para mim."],
+["hat","chapéu, gorro","She wears a big hat on sunny days.","Ela usa um chapéu grande nos dias de sol."],
+["size","tamanho","This shirt isn't my size. It's very big.","Esta camisa não é do meu tamanho. É muito grande."],
+["price","preço","The price is on the tag: thirty dollars.","O preço está na etiqueta: trinta dólares."],
+["cost","custar","New shoes cost a lot of money.","Sapatos novos custam muito dinheiro."],
+["cheap","barato","The bus is cheap. It's only two dollars.","O ônibus é barato. São só dois dólares."],
+["expensive","caro","That hotel is very expensive. I can't pay it.","Aquele hotel é muito caro. Não posso pagar."],
+["spend","gastar","Don't spend all your money on movies.","Não gaste todo o seu dinheiro com filmes."],
+["sell","vender","They sell old books at that store.","Eles vendem livros antigos naquela loja."],
+["try on","experimentar (roupa)","Can I try on these pants?","Posso experimentar esta calça?"],
+["choose","escolher","There are ten colors. I can't choose!","São dez cores. Não consigo escolher!"],
+["fit","servir (roupa)","These shoes don't fit me. They're too small.","Estes sapatos não me servem. São pequenos demais."],
+["color","cor","What's your favorite color?","Qual é a sua cor preferida?"],
+["black","preto","I drink black coffee, with no milk.","Eu tomo café preto, sem leite."],
+["white","branco","Her shirt is white, like milk.","A camisa dela é branca como leite."],
+["red","vermelho","Stop! The light is red.","Pare! O sinal está vermelho."],
+["blue","azul","Look at my new blue shirt.","Olha a minha camisa azul nova."],
+["green","verde","The park is beautiful. All the trees are green.","O parque está lindo. Todas as árvores estão verdes."],
+["more","mais","Can I have more coffee, please?","Pode me dar mais café, por favor?"],
+["less","menos","I want to spend less money this month.","Quero gastar menos dinheiro este mês."],
+["than","que, do que","My brother is older than me.","Meu irmão é mais velho do que eu."],
+["as","como, tão quanto","My bag is as big as yours.","Minha bolsa é tão grande quanto a sua."],
+["different","diferente","The two sisters are very different.","As duas irmãs são muito diferentes."],
+["same","mesmo, igual","We have the same phone. Look!","A gente tem o mesmo celular. Olha!"],
+["both","os dois, ambos","I like both colors, the red and the green.","Gosto das duas cores, a vermelha e a verde."],
+["even","até, ainda","It's cold here, even in the kitchen.","Está frio aqui, até na cozinha."]
+],
+"chunks":[
+["How much does it cost?","Quanto custa?"],
+["Can I try it on?","Posso experimentar?"],
+["What size are you?","Qual é o seu tamanho?"],
+["It's thirteen dollars.","São treze dólares."],
+["It's thirty dollars.","São trinta dólares."],
+["Fifty? That's too much!","Cinquenta? É caro demais!"],
+["It doesn't fit.","Não serve."],
+["I'll take it.","Vou levar."]
+],
+"scene":{
+"place":"A clothes store near Harbor Street. It is getting cold, and Nina only has a thin shirt.",
+"placePt":"Uma loja de roupas perto da Harbor Street. Está esfriando, e a Nina só está com uma camisa fininha.",
+"lines":[
+["Nina","Grace, I can't feel my hands. Is this winter?","Grace, não estou sentindo minhas mãos. Isso é o inverno?"],
+["Grace","This? This is nothing. Winter is worse.","Isso? Isso não é nada. O inverno é pior."],
+["Nina","Okay, I need a coat. A very big coat.","Tá, preciso de um casaco. Um casaco bem grande."],
+["Grace","Try on the black one. It's warmer than the green one.","Experimenta o preto. É mais quente que o verde."],
+["Nina","It's nice. How much does it cost?","É bonito. Quanto custa?"],
+["Grace","Ninety dollars.","Noventa dólares."],
+["Nina","Nineteen? That's so cheap! I'm going to take both colors!","Dezenove? Que barato! Vou levar as duas cores!"],
+["Grace","Not nineteen. Ninety. Nine, zero.","Não é dezenove. É noventa. Nove, zero."],
+["Nina","Oh. Then I don't like it as much.","Ah. Então já não gosto tanto."],
+["Grace","Here. This red coat is forty. It's less expensive.","Toma. Este casaco vermelho custa quarenta. É mais barato."],
+["Nina","It's better than the black one! And it fits.","É melhor que o preto! E serve."],
+["Grace","Good choice. Leo has one.","Boa escolha. O Leo tem um."],
+["Nina","The same coat?","O mesmo casaco?"],
+["Grace","The same color and the same size. He even wears it at home.","A mesma cor e o mesmo tamanho. Ele usa até em casa."],
+["Nina","He's going to think I want to be him. Don't tell him!","Ele vai achar que eu quero ser ele. Não conta para ele!"],
+["Grace","I don't need to. He's right there, at the window.","Nem preciso. Ele está bem ali, na janela."]
+],
+"quiz":[
+["Why does Nina need a coat?",["It's getting cold.","She has a party.","She lost her old coat on the bus."],"Por que a Nina precisa de um casaco?"],
+["How much is the black coat?",["Ninety dollars","Nineteen dollars","Forty dollars"],"Quanto custa o casaco preto?"],
+["Who has the same red coat?",["Leo","Grace","Nina's mom"],"Quem tem o mesmo casaco vermelho?"]
+]},
+"pattern":{
+"name":"Bigger, better, more expensive than",
+"en":"To compare, add -er to most short words: cheaper, bigger. Use more with long words: more expensive. Good becomes better and bad becomes worse. Then use than.",
+"pt":"Para comparar, a maioria das palavras curtas ganha -er no final: cheap vira cheaper, big vira bigger. Palavras longas levam more antes: more expensive. Nunca use os dois juntos. Algumas mudam totalmente: good vira better e bad vira worse. O nosso \"do que\" é than, e para dizer \"tão quanto\" use as... as.",
+"table":[["It's cheaper than that one.","É mais barato que aquele."],["This one is bigger.","Este é maior."],["It's more expensive.","É mais caro."],["Red is better than black.","Vermelho é melhor que preto."],["Winter is worse.","O inverno é pior."],["It's not as cold as yesterday.","Não está tão frio quanto ontem."]],
+"traps":[
+["This coat is more cheap.","This coat is cheaper.","Palavra curta usa -er, sem more."],
+["She's taller that me.","She's taller than me.","O \"que\" de comparação é than, não that."],
+["It's more better.","It's better.","Better já quer dizer \"mais bom\". Não precisa de more."]
+],
+"drills":[
+["This coat is ___ than that one.",["cheaper","cheap","more cheap"]],
+["The black coat is ___ than the red one.",["more expensive","expensiver","most expensive"]],
+["For me, tea is ___ than coffee.",["better","more good","gooder"]],
+["My apartment is small. Yours is ___.",["bigger","more big","biger than"]],
+["Leo is taller ___ Nina.",["than","that","as"]],
+["This hat is as nice ___ that one.",["as","than","that"]],
+["Today is ___ than yesterday. I need two coats!",["colder","cold","more cold"]],
+["A: Is the dress fifty dollars? B: No, it's ___ than that. It's forty.",["less","few","small"]],
+["My old phone was bad, but this one is even ___.",["worse","badder","more bad"]],
+["The two shirts are the ___ color.",["same","equal of","as"]]
+]},
+"sound":{
+"name":"Fifteen or fifty?",
+"en":"When you say fifteen alone, the last part is long and strong, and you hear the N. In fifty, the first part is strong and the end is short and soft.",
+"pt":"Treze e trinta, quinze e cinquenta: aqui um erro custa dinheiro. Nos números com -teen (13 a 19), force o final, \"fif-TIIN\", e encoste a língua no n. Nos números com -ty (20 a 90), a força vai no começo, \"FIF-ti\", e o final é curtinho. Em thirty, forty e eighty, o t costuma soar como o r de \"caro\". Antes de outra palavra (fifteen dollars), a força do -teen pode ir para o começo. Aí o que ajuda é o t bem claro e o n do final.",
+"pairs":[["thirteen","thirty"],["fourteen","forty"],["fifteen","fifty"],["sixteen","sixty"],["eighteen","eighty"],["nineteen","ninety"]],
+"say":["It's fifteen dollars.","No, not fifty. Fifteen.","The hat is thirteen and the shirt is thirty.","My mom is forty and my brother is fourteen.","I had ninety dollars, I spent nineteen, and now I have seventy-one."]
+},
+"story":{
+"title":"The pink coat",
+"text":[
+["Luis moved from Peru to a very cold city in Canada. He only had a small old coat.","O Luis se mudou do Peru para uma cidade muito fria no Canadá. Ele só tinha um casaquinho velho."],
+["The first day was colder than he expected. He ran to the nearest store.","O primeiro dia estava mais frio do que ele esperava. Ele correu até a loja mais próxima."],
+["The coats cost a hundred dollars or even more. Only one was cheaper: thirty dollars.","Os casacos custavam cem dólares ou até mais. Só um era mais barato: trinta dólares."],
+["It was long and warm, and so pink! Luis tried it on. It fit.","Era comprido e quente, e tão rosa! O Luis experimentou. Serviu."],
+["At work, everyone said, \"Nice color!\" Then winter got worse, and they stopped talking about it.","No trabalho, todo mundo dizia: \"Que cor bonita!\" Depois o inverno piorou, e pararam de falar nisso."],
+["Now winter is over. Luis has more money, but he doesn't want a different coat. Everyone knows him as the pink man, and he likes it.","Agora o inverno acabou. O Luis tem mais dinheiro, mas não quer outro casaco. Todo mundo o conhece como o homem de rosa, e ele gosta."]
+],
+"quiz":[
+["Where did Luis move to?",["Canada","Peru","London"],"Para onde o Luis se mudou?"],
+["How much was the pink coat?",["Thirty dollars","Thirteen dollars","A hundred dollars"],"Quanto custou o casaco rosa?"],
+["What happened when winter got worse?",["People stopped talking about the coat.","Luis went back to Peru.","He bought a black coat."],"O que aconteceu quando o inverno piorou?"],
+["Why doesn't Luis buy a new coat now?",["He likes being the pink man.","He doesn't have money.","The store is closed."],"Por que o Luis não compra um casaco novo agora?"]
+]},
+"speak":{
+"teen":{"task":"You are buying clothes for a school party. Talk to the person in the store.","pt":"Você está comprando roupa para uma festa da escola. Fale com o vendedor.","ask":["Hi! What are you looking for?","What size do you need?","This one is fifty dollars, and that one is thirty. Which one do you want?"],"model":"Hi! I need clothes for a school party. I'm looking for black pants and a green shirt. I'm a small. Can I try on the thirty-dollar one? It's cheaper than the other one, and I don't want to spend more than forty dollars. It fits!","askPt":["Oi! O que você está procurando?","De que tamanho você precisa?","Este custa cinquenta dólares, e aquele custa trinta. Qual você quer?"],"modelPt":"Oi! Preciso de roupa para uma festa da escola. Estou procurando uma calça preta e uma camisa verde. Meu tamanho é P. Posso provar a de trinta dólares? É mais barata que a outra, e não quero gastar mais de quarenta dólares. Serviu!"},
+"adult":{"task":"You need a new coat for a cold trip. Choose between two coats.","pt":"Você precisa de um casaco novo para uma viagem fria. Escolha entre dois casacos.","ask":["Good afternoon. Can I help you?","We have a black coat and a blue coat. Which one is better for you?","The blue one is ninety dollars. Is that okay?"],"model":"Yes, please. I need a warm coat for a trip. Can I try on both? The blue one is nice, but the black one fits better. Ninety dollars is more than I thought. Is there a cheaper one in the same size? I can spend seventy.","askPt":["Boa tarde. Posso ajudar?","Temos um casaco preto e um casaco azul. Qual é melhor para você?","O azul custa noventa dólares. Tudo bem?"],"modelPt":"Sim, por favor. Preciso de um casaco quente para uma viagem. Posso provar os dois? O azul é bonito, mas o preto veste melhor. Noventa dólares é mais do que eu pensava. Tem um mais barato do mesmo tamanho? Posso gastar setenta."},
+"role":["a customer who needs warm clothes","a salesperson in a clothes store","ask the price, try it on, compare two things and buy one"]
+},
+"write":["Compare two things you want to buy and say which one you choose.","Compare duas coisas que você quer comprar e diga qual você escolhe.","I want new shoes. The white shoes cost eighty dollars and the black shoes cost sixty. The white ones are nicer, but they are more expensive. The black ones fit better, so I'm going to buy those and spend less money.","Quero sapatos novos. Os brancos custam oitenta dólares e os pretos custam sessenta. Os brancos são mais bonitos, mas são mais caros. Os pretos servem melhor, então vou comprar esses e gastar menos dinheiro."]
+}

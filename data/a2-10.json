@@ -1,0 +1,120 @@
+{
+"id":"a2-10",
+"can":[["say what you were doing at a certain time","dizer o que você estava fazendo num certo momento"],["tell a short story with when and while","contar uma história curta com when e while"],["talk about a storm and stay safe","falar sobre uma tempestade e se proteger"]],
+"words":[
+["storm","tempestade","Stay home. There's a big storm tonight.","Fique em casa. Vai ter uma tempestade forte hoje à noite."],
+["snow","neve; nevar","The kids are playing in the snow.","As crianças estão brincando na neve."],
+["wind","vento","I can hear the wind in the trees.","Estou ouvindo o vento nas árvores."],
+["sky","céu","The sky is dark. It's going to rain.","O céu está escuro. Vai chover."],
+["fire","fogo, incêndio","Call for help! There's a fire in the kitchen!","Peça ajuda! Está pegando fogo na cozinha!"],
+["tree","árvore","My cat is up in the tree again.","Meu gato subiu na árvore de novo."],
+["ground","chão, solo","The leaves are all on the ground.","As folhas estão todas no chão."],
+["hit","bater, atingir","The ball hit the window.","A bola bateu na janela."],
+["burn","queimar","Don't touch the pan or you'll burn your hand.","Não encoste na panela ou você vai queimar a mão."],
+["hide","esconder","I always hide the chocolate from my brother.","Eu sempre escondo o chocolate do meu irmão."],
+["hang","pendurar","Hang your wet coat by the door.","Pendure o casaco molhado perto da porta."],
+["throw","jogar, arremessar","Throw me the ball!","Joga a bola para mim!"],
+["pick up","pegar (do chão), buscar","Can you pick up those papers from the floor?","Pode pegar esses papéis do chão?"],
+["shut","fechar","Shut the window. It's raining in here.","Feche a janela. Está chovendo aqui dentro."],
+["smell","cheiro; cheirar","I love the smell of fresh bread.","Adoro o cheiro de pão fresco."],
+["sound","som; parecer (ao ouvir)","What's that sound? Is it the wind?","Que som é esse? É o vento?"],
+["dangerous","perigoso","It's dangerous to drive in this storm.","É perigoso dirigir com essa tempestade."],
+["safe","seguro, a salvo","You're safe here. Come inside.","Você está seguro aqui. Entre."],
+["middle","meio","The phone rang in the middle of the night.","O telefone tocou no meio da noite."],
+["side","lado","The bank is on the other side of the street.","O banco fica do outro lado da rua."],
+["top","topo, parte de cima","Put the box on top of the table.","Coloque a caixa em cima da mesa."],
+["bottom","fundo, parte de baixo","My keys are at the bottom of my bag.","Minhas chaves estão no fundo da bolsa."],
+["front","frente","I'll wait for you in front of the school.","Vou te esperar em frente à escola."],
+["through","através, por dentro de","We walked through the park.","A gente atravessou o parque a pé."],
+["into","para dentro de","She ran into the house because of the rain.","Ela correu para dentro de casa por causa da chuva."],
+["power","energia, luz","The power is out, so the TV doesn't work.","Acabou a luz, então a TV não funciona."],
+["blow","soprar","Blow out the candles and make a wish.","Sopre as velas e faça um pedido."],
+["against","contra, encostado em","Put the bike against the wall.","Encoste a bicicleta na parede."]
+],
+"chunks":[
+["The power is out.","Acabou a luz."],
+["Where were you when it started?","Onde você estava quando começou?"],
+["I was in the middle of dinner.","Eu estava no meio do jantar."],
+["It sounds dangerous.","Parece perigoso."],
+["Something's burning!","Tem alguma coisa queimando!"],
+["Are you all right?","Está tudo bem com você?"],
+["Stay away from the window.","Fique longe da janela."],
+["We're safe here.","Aqui a gente está seguro."]
+],
+"scene":{
+"place":"The café at night, during a storm. There is no power. Grace is lighting candles.",
+"placePt":"O café à noite, durante uma tempestade. Acabou a luz. A Grace está acendendo velas.",
+"lines":[
+["Grace","There. Candles. We're safe, warm and very romantic.","Pronto. Velas. Estamos seguros, quentinhos e num clima bem romântico."],
+["Nina","I was talking to my mom when the lights went out.","Eu estava falando com a minha mãe quando a luz acabou."],
+["Grace","I was counting money. Now I have to start again.","Eu estava contando dinheiro. Agora vou ter que começar de novo."],
+["Leo","I was walking home. The wind was blowing and a tree hit the ground.","Eu estava voltando para casa. O vento soprava e uma árvore caiu no chão."],
+["Nina","Were you scared?","Você ficou com medo?"],
+["Leo","Me? Never. I ran into the café to protect you.","Eu? Nunca. Entrei correndo no café para proteger vocês."],
+["Grace","You ran into the café and hid under that table.","Você entrou correndo no café e se escondeu embaixo daquela mesa."],
+["Leo","I was checking the bottom of it. Do you smell something?","Eu estava conferindo a parte de baixo dela. Estão sentindo um cheiro?"],
+["Nina","Leo! Your scarf is burning!","Leo! Seu cachecol está pegando fogo!"],
+["Leo","Throw water on it! No, not the coffee!","Joga água! Não, o café não!"],
+["Grace","Shut the door, please. The wind is pushing everything.","Fecha a porta, por favor. O vento está empurrando tudo."],
+["Nina","Watch out! The mirror!","Cuidado! O espelho!"],
+["Grace","It was hanging there when I bought this place. Is it broken?","Ele já estava pendurado aí quando comprei o café. Quebrou?"],
+["Nina","No. There's a photo behind it: a woman and a blue door.","Não. Tem uma foto atrás: uma moça e uma porta azul."],
+["Leo","\"C., 1987.\" Nina, look at her hand. That's your flower cup.","\"C., 1987.\" Nina, olha a mão dela. É a sua xícara de florzinha."]
+],
+"quiz":[
+["What was Nina doing when the lights went out?",["Talking to her mom","Counting money","Walking home"],"O que a Nina estava fazendo quando a luz acabou?"],
+["What burned?",["Leo's scarf","A table","The photo"],"O que pegou fogo?"],
+["Where was the photo?",["Behind the mirror","Under the table","Inside a cup"],"Onde estava a foto?"]
+]},
+"pattern":{
+"name":"I was doing it when it happened",
+"en":"Use was or were plus -ing for something that was in progress. Use the simple past for the short action that happened in the middle. While goes with the long action, and when usually goes with the short one.",
+"pt":"É o nosso \"eu estava fazendo\". Use was com I, he, she e it, e were com you, we e they, mais o verbo com -ing. A ação curta, que interrompe, fica no passado simples: I was cooking when the lights went out. While quer dizer \"enquanto\". Para duas coisas longas ao mesmo tempo, use o -ing nas duas.",
+"table":[["I was talking to my mom.","Eu estava falando com a minha mãe."],["What were you doing?","O que você estava fazendo?"],["It was snowing when I left.","Estava nevando quando eu saí."],["The mirror fell while we were talking.","O espelho caiu enquanto a gente conversava."],["I wasn't sleeping.","Eu não estava dormindo."],["She was singing while he was cooking.","Ela cantava enquanto ele cozinhava."]],
+"traps":[
+["What you were doing at eight?","What were you doing at eight?","Em português a ordem não muda na pergunta. Em inglês, was ou were vem antes da pessoa."],
+["When I was arrive, it was raining.","When I arrived, it was raining.","Was não se junta com o verbo puro. Use arrived, ou was arriving."],
+["I was listen to music.","I was listening to music.","Depois de was ou were, o verbo precisa do -ing."]
+],
+"drills":[
+["I ___ dinner when the lights went out.",["was cooking","am cooking","were cooking"]],
+["They were sleeping when the storm ___.",["started","was start","starting"]],
+["What ___ your parents doing when you got home?",["were","was","did"]],
+["While I ___ home, it started to snow.",["was walking","am walking","walking"]],
+["She was reading ___ the phone rang.",["when","during","than"]],
+["___ Leo was playing, Grace was cleaning.",["While","During","Then"]],
+["My phone ___ into the water while I was taking a photo.",["fell","was fall","falls"]],
+["It ___ raining when we left the party.",["was","were","did"]],
+["A: Were you sleeping? B: No, we ___. We were playing cards.",["weren't","wasn't","didn't"]],
+["When I opened the door, the dog ___ on my bed.",["was sitting","is sitting","were sitting"]]
+]},
+"sound":{
+"name":"The American T: water, city",
+"en":"In words like water and city, the American T between two vowels, before a weak sound, is a quick, soft tap. It sounds close to the R in the Portuguese word caro.",
+"pt":"Em water, city, little e get it, o americano não solta um \"t\" forte. A ponta da língua só dá um toque rápido atrás dos dentes, como no r de \"caro\": \"uórer\", \"síri\". Não diga \"síti\" nem \"sítchi\". O mesmo acontece entre duas palavras, quando uma termina em vogal e t e a outra começa com vogal. Dentro de uma palavra, antes de uma sílaba forte, como em hotel, o t continua forte.",
+"pairs":[["He's getting it.","He's guessing it."],["Look at the water.","Look at the washer."],["Feel the letter.","Feel the leather."],["It's bitter.","It's bigger."],["He's sitting there.","He's singing there."],["Put it away.","Push it away."]],
+"say":["Get it.","A little water.","What a pretty city!","Put it on the bottom of the bottle.","My daughter got a better sweater at a little store in the city."]
+},
+"story":{
+"title":"Between two floors",
+"text":[
+["Martina lives in Argentina. One morning she was going to a job interview on the tenth floor.","A Martina mora na Argentina. Certa manhã ela estava indo para uma entrevista de emprego no décimo andar."],
+["The elevator was going up when the power went out. It stopped between two floors.","O elevador estava subindo quando a luz acabou. Parou entre dois andares."],
+["An old man was standing next to her. He was holding a bag of oranges.","Um senhor estava ao lado dela. Ele estava segurando um saco de laranjas."],
+["Martina was so nervous that she started to talk. While they were eating oranges on the floor, she told him everything: her plans, her mistakes, her fear of the boss.","A Martina estava tão nervosa que começou a falar. Enquanto comiam laranjas no chão, ela contou tudo: os planos, os erros, o medo do chefe."],
+["After an hour the door opened. Martina ran up the last floors and waited in the office.","Uma hora depois, a porta se abriu. A Martina subiu correndo os últimos andares e esperou no escritório."],
+["Then the boss walked in. He was still carrying two oranges.","Então o chefe entrou. Ele ainda estava carregando duas laranjas."]
+],
+"quiz":[
+["Where was Martina going?",["To a job interview","To a party","To the doctor"],"Aonde a Martina estava indo?"],
+["When did the elevator stop?",["When the power went out","When the man fell","When she arrived at the office"],"Quando o elevador parou?"],
+["What was the man holding?",["A bag of oranges","A birthday cake","A candle"],"O que o homem estava segurando?"],
+["Who was the man?",["The boss","A neighbor","Her grandfather"],"Quem era o homem?"]
+]},
+"speak":{
+"teen":{"task":"Tell a friend what happened when the power went out at your house.","pt":"Conte para um amigo o que aconteceu quando acabou a luz na sua casa.","ask":["What were you doing when the power went out?","Where was your family?","Were you scared? What did you do?"],"model":"I was playing a game when the power went out. My mom was cooking and my dad was taking a shower. He started to shout! I picked up my phone and used the light. We weren't scared. We sat in the middle of the room and told stories until the lights came back.","askPt":["O que você estava fazendo quando a luz acabou?","Onde estava a sua família?","Você ficou com medo? O que você fez?"],"modelPt":"Eu estava jogando quando a luz acabou. Minha mãe estava cozinhando e meu pai estava no banho. Ele começou a gritar! Peguei meu celular e usei a luz dele. Não ficamos com medo. A gente se sentou no meio da sala e contou histórias até a luz voltar."},
+"adult":{"task":"You arrived late because of a storm. Explain what happened.","pt":"Você chegou atrasado por causa de uma tempestade. Explique o que aconteceu.","ask":["You're late. What happened?","What was the weather like when you left?","Are you all right? What did you do then?"],"model":"I'm sorry. I was driving to work when the storm started. The wind was very strong and it was snowing. Suddenly, a tree fell into the street, right in front of my car. It didn't hit me, so I'm safe. I turned around and took the other road.","askPt":["Você está atrasado. O que aconteceu?","Como estava o tempo quando você saiu?","Você está bem? O que você fez depois?"],"modelPt":"Desculpe. Eu estava indo de carro para o trabalho quando a tempestade começou. O vento estava muito forte e estava nevando. De repente, uma árvore caiu na rua, bem na frente do meu carro. Não me atingiu, então estou bem. Dei meia-volta e peguei a outra rua."},
+"role":["a person who was out in the storm","a worried friend at home","tell what you were doing and what happened next"]
+},
+"write":["Write about something that happened while you were doing something else.","Escreva sobre algo que aconteceu enquanto você estava fazendo outra coisa.","Last week I was walking through the park when it started to rain. The wind was so strong that it took my hat. I was running after it when a kind man picked it up. We were both wet, and we laughed a lot.","Na semana passada eu estava andando pelo parque quando começou a chover. O vento estava tão forte que levou o meu chapéu. Eu estava correndo atrás dele quando um homem gentil o pegou. Nós dois estávamos molhados, e rimos muito."]
+}

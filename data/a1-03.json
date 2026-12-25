@@ -1,0 +1,116 @@
+{
+"id":"a1-03",
+"can":[["name the rooms and things in a home","dar nome aos cômodos e às coisas de uma casa"],["say what you have","dizer o que você tem"],["point to things near and far","apontar para coisas perto e longe"]],
+"words":[
+["apartment","apartamento","My apartment is small but very nice.","Meu apartamento é pequeno, mas muito legal."],
+["house","casa (o imóvel)","They have a big house with a red door.","Eles têm uma casa grande com porta vermelha."],
+["home","casa, lar","It is night. I'm at home.","É de noite. Estou em casa."],
+["room","quarto, cômodo","Your room is very big!","O seu quarto é muito grande!"],
+["kitchen","cozinha","The coffee is in the kitchen.","O café está na cozinha."],
+["bathroom","banheiro","The bathroom? It's that little door.","O banheiro? É aquela portinha."],
+["door","porta","Who's at the door?","Quem está na porta?"],
+["window","janela","It's hot here. Open the window.","Está quente aqui. Abre a janela."],
+["key","chave","I have a key for this door.","Eu tenho uma chave para esta porta."],
+["bed","cama","This bed is really great. Good night!","Esta cama é ótima. Boa noite!"],
+["table","mesa","The pizza is on the table.","A pizza está na mesa."],
+["chair","cadeira","Sit in this chair, please. Coffee?","Sente nesta cadeira, por favor. Café?"],
+["box","caixa","What is in that box? Books?","O que tem naquela caixa? Livros?"],
+["bag","bolsa, sacola, mochila","My phone is in my bag.","Meu celular está na minha bolsa."],
+["phone","celular, telefone","Hello? Who is this on my phone?","Alô? Quem é no meu celular?"],
+["book","livro","This book is very good. Read it!","Este livro é muito bom. Leia!"],
+["have","ter","I have two friends here.","Eu tenho dois amigos aqui."],
+["look","olhar","Look! That is a really big dog.","Olha! Aquele é um cachorro bem grande."],
+["open","abrir, aberto","The café is open in the morning.","O café fica aberto de manhã."],
+["close","fechar","Please close the window. It's cold.","Fecha a janela, por favor. Está frio."],
+["these","estes, estas","These books are very old.","Estes livros são muito velhos."],
+["those","aqueles, aquelas","Those people over there are my friends.","Aquelas pessoas ali são meus amigos."],
+["big","grande","It is a very big suitcase.","É uma mala muito grande."],
+["little","pequeno, pouco","The little boy is my brother.","O menininho é meu irmão."],
+["under","embaixo de","My bag is under the chair.","Minha bolsa está embaixo da cadeira."],
+["something","alguma coisa","I have something for you. Look!","Tenho uma coisa para você. Olha!"],
+["move","mover, mexer, mudar","Move your bag, please. It's on my chair.","Tire a sua bolsa daí, por favor. Está na minha cadeira."]
+],
+"chunks":[
+["Come in!","Entra!"],
+["Where is the bathroom?","Onde fica o banheiro?"],
+["What's in the box?","O que tem na caixa?"],
+["Look at this!","Olha isso!"],
+["I have no idea.","Não faço ideia."],
+["Open the door, please.","Abre a porta, por favor."],
+["Make yourself at home.","Fique à vontade."],
+["Be careful!","Cuidado!"]
+],
+"scene":{
+"place":"Nina's new apartment. There are bags and boxes everywhere. Leo has a very heavy box in his arms.",
+"placePt":"O apartamento novo da Nina. Há bolsas e caixas por todo lado. O Leo está com uma caixa muito pesada nos braços.",
+"lines":[
+["Leo","What's in this box? A piano?","O que tem nesta caixa? Um piano?"],
+["Nina","Books. These are my books.","Livros. Estes são os meus livros."],
+["Leo","And those? Those boxes over there?","E aquelas? Aquelas caixas ali?"],
+["Nina","Books too.","Livros também."],
+["Leo","You have a little apartment and big books.","Você tem um apartamento pequeno e livros grandes."],
+["Nina","Move the chair, please. And open the window.","Mude a cadeira de lugar, por favor. E abra a janela."],
+["Leo","That's not a window. It's a picture.","Isso não é uma janela. É um quadro."],
+["Nina","Very funny. Look! There's something under the bed.","Muito engraçado. Olha! Tem alguma coisa embaixo da cama."],
+["Leo","Is it a rat? I'm on the chair!","É um rato? Eu estou em cima da cadeira!"],
+["Nina","It's a box. A little old box.","É uma caixa. Uma caixinha velha."],
+["Leo","Open it!","Abre!"],
+["Nina","It's not my box.","A caixa não é minha."],
+["Leo","It's your bed. So it's your box.","A cama é sua. Então a caixa é sua."],
+["Nina","Okay... Look. It's a tape. \"Clara, 1987.\"","Tá bom... Olha. É uma fita. \"Clara, 1987.\""],
+["Leo","Who's Clara? And why is she under your bed?","Quem é Clara? E por que ela está embaixo da sua cama?"]
+],
+"quiz":[
+["What is in the big box?",["Books","A piano","A tape"],"O que tem na caixa grande?"],
+["Where is the little box?",["Under the bed","On the chair","In the bathroom"],"Onde está a caixinha?"],
+["What is in the little box?",["A tape","A rat","A key"],"O que tem na caixinha?"]
+]},
+"pattern":{
+"name":"a, an, the; this, that, these, those",
+"en":"Use a or an for one thing, any one. Use the when we know which one. This and these are near. That and those are far.",
+"pt":"A e an são \"um\" e \"uma\". An vem antes de som de vogal: an apartment, an old box. The serve para o, a, os, as. Perto de você, use this (um) e these (mais de um). Longe, use that e those. No inglês o plural muda a palavra: this box, these boxes.",
+"table":[["This is a box.","Esta é uma caixa."],["It's an old tape.","É uma fita antiga."],["The key is in the door.","A chave está na porta."],["That is my room.","Aquele é o meu quarto."],["These are my bags.","Estas são as minhas bolsas."],["Those chairs are old.","Aquelas cadeiras são velhas."]],
+"traps":[
+["He has apartment.","He has an apartment.","Em português dá para dizer \"ele tem apartamento\". Em inglês, uma coisa no singular pede a ou an."],
+["These is my keys.","These are my keys.","These é plural, então o verbo é are."],
+["The my room is little.","My room is little.","Não se usa the junto com my, your, his. Escolha um só."]
+],
+"drills":[
+["It's ___ old box.",["an","a","these"]],
+["I have ___ new phone.",["a","an","those"]],
+["___ are my new chairs, here in my room.",["These","This","That"]],
+["Look at ___ window over there.",["that","these","those"]],
+["___ is my key, here in my hand.",["This","These","Those"]],
+["Look! ___ windows over there are open.",["Those","That","This"]],
+["A: Is that your chair? B: No, ___ chair is new.",["my","the my","an"]],
+["This is ___ apartment, not a house.",["an","a","those"]],
+["These ___ very big boxes.",["are","is","am"]],
+["A: Where's the key? B: It's in ___ door.",["the","an","these"]]
+]},
+"sound":{
+"name":"The soft TH: this, that",
+"en":"Put the tip of your tongue between your teeth, or just behind the top teeth. Push air and use your voice. You feel a buzz.",
+"pt":"Esse som não existe em português, por isso a gente troca por D: \"dis\", \"dat\". Coloque a ponta da língua entre os dentes, sem morder, deixe o ar passar e use a voz. A língua vibra um pouco e faz cócega. No D a língua bate e corta o ar. No TH o ar continua saindo.",
+"pairs":[["they","day"],["then","den"],["those","doze"],["there","dare"],["though","dough"],["breathe","breed"]],
+"say":["This.","That is the door.","These are those books.","My mother is over there.","This is the other one, not that one there."]
+},
+"story":{
+"title":"A tour on the phone",
+"text":[
+["Davi, look! This is my apartment. It's little. This is the kitchen, and that is the bathroom. The bathroom is really near the kitchen. Too near!","Davi, olha! Este é o meu apartamento. É pequeno. Esta é a cozinha, e aquele é o banheiro. O banheiro fica bem perto da cozinha. Perto demais!"],
+["This is my room. I have a bed, a table and one chair. The chair has three legs. It's an old chair, so I'm on the bed.","Este é o meu quarto. Eu tenho uma cama, uma mesa e uma cadeira. A cadeira tem três pernas. É uma cadeira velha, então eu fico na cama."],
+["And this is the window. It's very big. Hello, people in that house! Oh, no. They have a phone too. Close, window, close!","E esta é a janela. É bem grande. Oi, pessoal daquela casa! Ah, não. Eles têm um celular também. Fecha, janela, fecha!"]
+],
+"quiz":[
+["The apartment is…",["little","very big","a house"],"O apartamento é…"],
+["How many chairs does Nina have?",["One","Three","Two"],"Quantas cadeiras a Nina tem?"],
+["What is the problem with the chair?",["It has three legs.","It's under the bed.","It's in the kitchen."],"Qual é o problema da cadeira?"],
+["Who is in that house?",["People with a phone","Davi","Leo"],"Quem está naquela casa?"]
+]},
+"speak":{
+"teen":{"task":"Show your room to an online friend.","pt":"Mostre seu quarto para um amigo online.","ask":["Is your room big or little?","What's on your table?","What's under your bed?"],"model":"My room is little, but it's very nice. My books are on the table. Under the bed? That's my bag, and that's my dog! He's old, but he's a good friend.","askPt":["O seu quarto é grande ou pequeno?","O que tem em cima da sua mesa?","O que tem embaixo da sua cama?"],"modelPt":"Meu quarto é pequeno, mas é muito legal. Meus livros estão na mesa. Embaixo da cama? Aquela é a minha mochila, e aquele é o meu cachorro! Ele é velho, mas é um bom amigo."},
+"adult":{"task":"A friend is going to stay at your place. Show your home.","pt":"Um amigo vai ficar na sua casa. Mostre a casa.","ask":["Do you have a house or an apartment?","Where's the bathroom?","What do you have in the kitchen?"],"model":"Come in! It's a small apartment, and it's very old. This is your room, and the bathroom is near that door. The coffee is on the kitchen table. These are your keys. Make yourself at home.","askPt":["Você tem casa ou apartamento?","Onde fica o banheiro?","O que você tem na cozinha?"],"modelPt":"Pode entrar! É um apartamento pequeno e bem velho. Este é o seu quarto, e o banheiro fica perto daquela porta. O café está na mesa da cozinha. Estas são as suas chaves. Fique à vontade."},
+"role":["a person in a new apartment","a neighbor who helps with the boxes","say what is in the boxes and where to put the things"]
+},
+"write":["Write about your home: what do you have in your room?","Escreva sobre a sua casa: o que você tem no quarto?","This is my home. It's an apartment in Santos. I have a big bed and a little table. Those are my books, under the window.","Esta é a minha casa. É um apartamento em Santos. Tenho uma cama grande e uma mesa pequena. Aqueles são os meus livros, embaixo da janela."]
+}

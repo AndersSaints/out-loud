@@ -1,0 +1,114 @@
+{
+"id":"c1-10",
+"can":[["talk about handling stress and tight deadlines","falar sobre lidar com estresse e prazos apertados"],["offer help and plans for when things go wrong","oferecer ajuda e planos para quando as coisas derem errado"],["use formal conditionals without if","usar condicionais formais sem if"]],
+"words":[
+["contingency","imprevisto, plano de contingência","We set aside some money for contingencies.","something that might happen and needs a plan"],
+["last-minute","de última hora","A last-minute change ruined our plans.","done at the latest possible time"],
+["crisis","crise","The manager stayed calm during the crisis.","a time of great difficulty or danger"],
+["keep your cool","manter a calma","If a customer shouts, try to keep your cool.","to stay calm"],
+["hectic","corrido, agitado","December is always hectic at the shop.","very busy, with lots of rushing"],
+["juggle","conciliar, fazer malabarismo","She has to juggle work, classes and two children.","to manage several things at once"],
+["prioritize","priorizar","When everything is urgent, you have to prioritize.","to decide what must be done first"],
+["cut it close","deixar em cima da hora","We got to the station one minute early. We really cut it close.","to leave almost no extra time"],
+["pull it off","conseguir, dar conta","Nobody thought we could do it, but we pulled it off.","to succeed at something difficult"],
+["at the eleventh hour","de última hora, aos 45 do segundo tempo","The deal was saved at the eleventh hour.","at the last possible moment"],
+["think straight","pensar direito","I'm so tired that I can't think straight.","to think clearly"],
+["drop the ball","pisar na bola","I was supposed to book the room, but I dropped the ball.","to fail at your responsibility"],
+["step up","assumir a bronca, tomar a frente","When our boss got sick, Ana had to step up.","to take responsibility when needed"],
+["on short notice","em cima da hora, de última hora","Thanks for coming on such short notice.","with very little warning"],
+["worst-case scenario","na pior das hipóteses","Worst-case scenario, we take a taxi home.","the worst thing that could happen"],
+["backup plan","plano B, plano de contingência","It may rain, so we need a backup plan.","what you do if the first plan fails"],
+["pull strings","mexer os pauzinhos","His uncle pulled strings to get him the job.","to use your contacts to get something"],
+["hold the fort","segurar as pontas","My sister held the fort while I was in the hospital.","to look after things while someone is away"],
+["swamped","atolado","I'd love to chat, but I'm swamped with emails.","having far too much to do"],
+["snowed under","soterrado de trabalho, atolado","The office is snowed under with applications.","having more work than you can handle"],
+["sigh of relief","suspiro de alívio","We all gave a sigh of relief when the results arrived.","a deep breath when a worry ends"],
+["resourceful","desembaraçado, que se vira","She's so resourceful that she fixed the tent with a hair clip.","good at finding solutions"]
+],
+"chunks":[
+["Stay calm, we've got this.","Calma, a gente dá conta."],
+["We're cutting it close.","A gente está em cima da hora."],
+["What's our backup plan?","Qual é o nosso plano B?"],
+["I'm completely swamped.","Estou atolado."],
+["Can you hold the fort?","Você segura as pontas?"],
+["Sorry, I dropped the ball.","Desculpa, pisei na bola."],
+["Should you need anything, just call.","Se precisar de alguma coisa, é só ligar."],
+["We pulled it off!","A gente conseguiu!"]
+],
+"scene":{
+"place":"The café, the day before the grand reopening. It's pouring, the oven is dead and Nina is walking in circles with a list.",
+"placePt":"O café, na véspera da grande reinauguração. Chove muito, o forno pifou e a Nina anda em círculos com uma lista.",
+"lines":[
+["Nina","Crisis. Full crisis. The oven's died, it's raining sideways, and we've got eighty people coming.",""],
+["Grace","Ninety. Do sit down.",""],
+["Nina","How can you keep your cool? Had we known about the oven, we'd have bought another one in September!",""],
+["Grace","We did know. It's been making that noise since July.",""],
+["Nina","And the band just canceled. On short notice! That's two disasters.",""],
+["Grace","Leo can play.",""],
+["Nina","Is that the backup plan or the worst-case scenario?",""],
+["Grace","The baker will lend us an oven. I pulled a few strings. Well, one string. I threatened to stop buying his bread.",""],
+["Nina","Okay. I can't think straight. What do we prioritize?",""],
+["Grace","Cakes, chairs, then your breathing.",""],
+["Nina","Should the rain get worse, we'll need somewhere for people to line up. Were it not for that stupid cloud...",""],
+["Grace","There's the awning. There are umbrellas. It's a harbor, people expect to get wet.",""],
+["Nina","You're amazing. Honestly. Nothing gets to you. I'll hold the fort, you have a tea.",""],
+["Grace","Lovely idea.",""],
+["Grace","Nina. The kettle isn't coming on.",""],
+["Nina","Oh. Well, it's only a kettle, so worst-case scenario...",""],
+["Grace","Cancel it. Cancel the whole thing. Ring the mayor. I can't work like this.",""]
+],
+"quiz":[
+["Which problem has Grace known about since July?",["The oven","The band","The kettle"],""],
+["How did Grace get the baker's help?",["She hinted she would stop buying from him.","She paid him for his oven.","She promised to invite the mayor."],""],
+["What is funny about the ending?",["Grace stays calm until the kettle breaks.","Nina breaks the kettle to get attention.","The mayor cancels the party."],""]
+]},
+"pattern":{
+"name":"Had we known..., Should you need..., Were it not for...",
+"en":"You can drop if and move had, should or were to the front. Had we known means if we had known. Should you need means if you need. Were it not for means if it weren't for. It sounds formal and careful.",
+"pt":"Essas são formas elegantes do \"se\": o if some e o auxiliar vai para o começo. Had + sujeito + particípio fala do que não aconteceu no passado. Should + sujeito + verbo base é um \"caso você precise\". Were it not for quer dizer \"se não fosse\". São comuns em e-mails de trabalho, discursos e avisos; com amigos, o normal é usar if.",
+"table":[["Had we known, we'd have waited.","Se soubéssemos, teríamos esperado."],["Should you need help, call me.","Caso precise de ajuda, me ligue."],["Were it not for you, I'd quit.","Se não fosse você, eu desistiria."],["Had it not rained, we'd have walked.","Se não tivesse chovido, teríamos ido a pé."],["Should anything change, I'll let you know.","Se algo mudar, eu aviso."],["Were I in your place, I'd rest.","Se eu estivesse no seu lugar, descansaria."]],
+"traps":[
+["If had we booked, we'd have gotten in.","Had we booked, we'd have gotten in.","Quando o had vai para o começo, o if desaparece. Os dois juntos não existem."],
+["Should you to change your mind, tell me.","Should you change your mind, tell me.","Depois de should o verbo vem direto, sem to."],
+["If I would have known, I'd have helped.","If I had known, I'd have helped.","Na parte do if não entra would. Use had + particípio, como o nosso \"se eu tivesse sabido\"."]
+],
+"drills":[
+["___ we known about the traffic, we'd have left at six.",["Had","Have","If"]],
+["___ you get lost, send me a message.",["Should","Would","Had"]],
+["___ it not for Leo, we'd have no music.",["Were","Is","Has"]],
+["Had it not ___ for you, we'd have failed.",["been","be","being"]],
+["Should the oven ___ again, use mine.",["fail","failed","failing"]],
+["Had I ___ earlier, I'd have helped.",["known","know","knew"]],
+["___ I you, I'd take the job.",["Were","Am","Be"]],
+["Had she called, I ___.",["would have come","will have came","am coming"]],
+["Should you ___ any questions, write to us.",["have","to have","having"]],
+["A: The band canceled. B: Had they told us sooner, we ___ another one.",["could have found","can found","will have find"]]
+]},
+"sound":{
+"name":"Sounds that disappear",
+"en":"When t or d sits between two other consonants, it often drops. Next day sounds like \"nex day\", old man like \"ol man\" and kept quiet like \"kep quiet\". Don't add a vowel to separate them.",
+"pt":"Quando um t ou um d fica espremido entre consoantes, o falante nativo quase não solta esse som. A língua até vai para o lugar, mas segue direto para o próximo. O hábito brasileiro é fazer o contrário e colocar um \"i\": \"néquisti dêi\". Diga \"néks dêi\" num bloco só, sem pausa e sem vogal nova.",
+"pairs":[["next day","next May"],["old man","old van"],["kept quiet","kept quitting"],["last night","last flight"],["best friend","best trend"],["cold drink","cold ink"]],
+"say":["Next day.","The old man kept quiet.","My best friend left last night.","I must say the first part was perfect.","We just can't ask the old band back next week."]
+},
+"story":{
+"title":"Story of the week: Two hundred plates",
+"text":[
+["Lucía Quispe runs a small catering business in Arequipa, in Peru. Last April she had the biggest order of her life: a wedding lunch for two hundred, at a farm an hour outside the city. She has a helper, a van and, as a rule, a backup plan.",""],
+["That Saturday she needed all of them. The helper phoned at seven with a fever. The van, which had never given her trouble, stopped halfway up a hill with the desserts inside. It was, as she put it, a hectic morning. Lucía did not waste time feeling sorry for herself. She called her brother, who stepped up and brought his taxi. She pulled strings with a neighbor to borrow gas burners. She prioritized: hot food first, decorations never.",""],
+["They reached the farm with minutes to spare. The gate was shut. She assumed the family was running late, so she talked a gardener into opening it, set up tables under the trees and cooked. By one o'clock everything was ready, and it was perfect. She sat down and gave a long sigh of relief.",""],
+["At half past one, still alone, she checked the order. The wedding was the following Saturday. Lucía thought about it for a moment, phoned everyone who had ever done her a favor, and invited them to lunch. Her brother says it was the best wedding he's been to, and nobody had to get married.",""]
+],
+"quiz":[
+["What went wrong on the way?",["Her van broke down.","The desserts fell out of a taxi.","Her brother got sick."],""],
+["How did she react to the problems?",["She stayed practical and found help.","She canceled the order at once.","She cried and waited for the family."],""],
+["Why was nobody at the farm?",["She had come a week early.","The wedding had been canceled.","She had gone to the wrong farm."],""],
+["What did she do with the food?",["Invited people who had helped her before","Saved all of it for a week","Sold it to the gardener"],""]
+]},
+"speak":{
+"teen":{"task":"Your team's event is tomorrow and two things have gone wrong. Take charge.","pt":"O evento do seu grupo é amanhã e duas coisas deram errado. Assuma o comando.","ask":["The speakers don't work and it's tomorrow. What now?","I've got an exam too. How are we going to manage?","What if something else goes wrong on the day?"],"model":"Okay, keep your cool. We're cutting it close, but we can still pull it off. First we prioritize. No music is annoying, no posters is fine, no permission is a real crisis, so let's check that first. My neighbor has a speaker, and I reckon she'll lend it to us even on short notice. About your exam, don't worry. I'm not too swamped this afternoon, so I can hold the fort until six, and you step up tomorrow morning. We can't juggle everything ourselves, so let's ask two more people. As for the day itself, should the speaker fail, we'll do the quiz without music. That's our backup plan. Had we started earlier, this would be easier, but we didn't."},
+"adult":{"task":"A client brings a deadline forward to Friday. Tell your team how you'll handle it.","pt":"Um cliente antecipa o prazo para sexta. Diga à sua equipe como vocês vão lidar.","ask":["The client wants it on Friday. Can we do it?","I'm already snowed under. What can I drop?","And what do we tell them if we can't finish?"],"model":"I think we can, but it'll be tight. Let's not panic over a last-minute change. Before anyone works late, I want to prioritize. The client really needs the summary and the numbers, and the design can wait until next week. So you can drop the weekly report, and I'll ask the manager to move your training. I know you're swamped, and I don't want anyone juggling four things and unable to think straight. I'll hold the fort on the phone so you get quiet mornings. As for the worst-case scenario, we tell them on Wednesday, not Friday, and we offer the first half on time. Should they refuse, I'll take it to our director. Had we asked about the date in March, we wouldn't be here, and that's my fault."},
+"role":["the person in charge of a plan that is falling apart","a teammate who is starting to panic","calm them down and agree on a backup plan"]
+},
+"write":["Write an email to your team before a busy day.","Escreva um e-mail para sua equipe antes de um dia cheio.","Hi all, tomorrow is going to be hectic, so here's the plan. Doors open at nine. Please prioritize the front desk and the coffee; everything else can wait. Rafa will hold the fort until I arrive. Should the delivery be late, use the boxes in the back room, which are our contingency supply. Were it not for your extra hours this week, we'd never have gotten this far. I know some of you are swamped, and I'm grateful you said yes on such short notice. Had I ordered the cups earlier, I'd have slept last night. Lunch is on me, and I fully expect a big sigh of relief at six. Thank you, Bia"]
+}

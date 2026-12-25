@@ -1,0 +1,114 @@
+{
+"id":"c1-05",
+"can":[["change the subject smoothly","mudar de assunto com naturalidade"],["get back to a story after being interrupted","voltar a uma história depois de ser interrompido"],["join a fast conversation without sounding rude","entrar numa conversa rápida sem parecer grosseiro"]],
+"words":[
+["speaking of which","falando nisso","I need a vacation. Speaking of which, how was yours?","used to move to a related subject"],
+["that reminds me","isso me lembra","That reminds me, I have to call the bank.","this makes me think of something else"],
+["as I was saying","como eu ia dizendo","So, as I was saying, the hotel had no water.","used to return to what you were telling"],
+["where was I","onde eu estava mesmo","Sorry, the phone rang. Where was I?","asking what you were talking about"],
+["change the subject","mudar de assunto","Every time I ask about money, he tries to change the subject.","to start talking about something else"],
+["before I forget","antes que eu esqueça","Before I forget, your sister called.","used to say something important right now"],
+["long story short","resumindo (a história)","Long story short, we slept at the airport.","only the main result, without details"],
+["in a nutshell","em poucas palavras, resumindo","In a nutshell, the plan is too expensive.","in very few words"],
+["cut in","interromper, se meter","Can I cut in? Your taxi is waiting.","to interrupt someone who is talking"],
+["digress","fugir do assunto","I love old maps, but I digress.","to move away from the main topic"],
+["tangent","desvio de assunto","The teacher went off on a tangent about his cat.","a sudden move to another subject"],
+["small talk","conversa de elevador, papo leve","At parties I'm bad at small talk about the weather.","light talk about unimportant things"],
+["anecdote","caso, historinha","My uncle has a funny anecdote for every occasion.","a short story about something that happened"],
+["banter","zoação leve, provocação divertida","I love the banter between the two radio hosts.","playful teasing talk"],
+["catch someone up","pôr alguém a par","Sit down and catch me up. What did I miss?","to tell someone the recent news"],
+["fill someone in","pôr alguém a par, contar o que houve","I missed the meeting, so Ana filled me in at lunch.","to give someone the details"],
+["bring up","levantar um assunto","Please don't bring up politics at dinner.","to start talking about a topic"],
+["drift off","se desligar, viajar","The speech was so long that I began to drift off.","to stop paying attention or fall asleep"],
+["chime in","entrar na conversa (para concordar ou completar)","Feel free to chime in if you have an idea.","to add your opinion to a conversation"],
+["hog the conversation","monopolizar a conversa","He tends to hog the conversation and nobody else speaks.","to talk so much that others can't"],
+["you had to be there","só estando lá pra entender","It sounds silly now. I guess you had to be there.","it was funny only if you saw it"],
+["lose my train of thought","perder o fio da meada","If you interrupt me, I lose my train of thought.","to forget what you were about to say"]
+],
+"chunks":[
+["Speaking of which, where's the dessert?","Falando nisso, cadê a sobremesa?"],
+["Sorry to cut in.","Desculpa interromper."],
+["Anyway, as I was saying...","Enfim, como eu ia dizendo..."],
+["So, where were we?","Então, onde a gente estava?"],
+["Long story short, we won.","Resumindo: a gente ganhou."],
+["Can you fill me in?","Pode me contar o que houve?"],
+["Going back to what you said...","Voltando ao que você disse..."],
+["I've lost my train of thought.","Perdi o fio da meada."]
+],
+"scene":{
+"place":"A long table in the café, late on Sunday. There are candles, many plates and one empty dish where the fish was supposed to be.",
+"placePt":"Uma mesa comprida no café, domingo à noite. Há velas, muitos pratos e uma travessa vazia onde o peixe deveria estar.",
+"lines":[
+["Leo","So I've got the fish in one hand, the pan in the other, and the smoke alarm goes...",""],
+["Grace","Speaking of alarms, did you see Arthur's shoes on Friday? One brown, one black.",""],
+["Nina","Yes! That reminds me, he says there's a reason. Back in 1983...",""],
+["Leo","Hello? Fish? Where was I?",""],
+["Grace","Smoke alarm. Carry on.",""],
+["Leo","Right. So I open the window, and the neighbor's cat...",""],
+["Nina","Sorry to cut in, but before I forget: what do you two think is the meaning of life?",""],
+["Grace","That's not a tangent, that's another planet.",""],
+["Nina","Arthur brought it up. He says it's mostly small talk with people you like.",""],
+["Leo","Beautiful. Deep. Speaking of people you like, the cat...",""],
+["Grace","My mother used to say it was a good pair of shoes.",""],
+["Nina","Then why is Arthur wearing two halves of two pairs?",""],
+["Grace","As I was saying, it's probably his eyes. He went into the bedroom in the dark and...",""],
+["Leo","In a nutshell: the cat took the fish, I gave chase, the cat won.",""],
+["Nina","Wait, what cat? Fill me in.",""],
+["Leo","I give up. Nobody at this table has ever heard the end of anything.",""],
+["Grace","Speaking of the end, why is there a tail under your chair?",""]
+],
+"quiz":[
+["What is Leo trying to do all evening?",["Finish his story about the fish","Explain the meaning of life","Get Arthur to buy new shoes"],""],
+["What did the cat do?",["It took the fish.","It set off the smoke alarm.","It hid one of Arthur's shoes."],""],
+["What does the last line suggest?",["The cat is now under Leo's chair.","Leo has hidden the fish in his shoe.","Arthur has finally arrived."],""]
+]},
+"pattern":{
+"name":"Speaking of which..., Anyway..., Going back to...",
+"en":"Good talkers use signals to steer. Speaking of which links a new idea to the last one. Anyway closes a side story. Going back to returns to an earlier point. Without them, a change of subject sounds sudden.",
+"pt":"Essas frases são as setas da conversa. Speaking of which é o \"falando nisso\"; se você disser o assunto, use speaking of sem which: speaking of cats. Anyway funciona como \"enfim\". Depois de going back to vem um substantivo ou verbo com -ing. Em inglês, interromper sem avisar soa mais brusco do que no Brasil, então diga sorry to cut in antes.",
+"table":[["Speaking of which, how's your mom?","Falando nisso, como vai sua mãe?"],["That reminds me of my old school.","Isso me lembra a minha antiga escola."],["Anyway, we got home at three.","Enfim, chegamos em casa às três."],["Going back to your question...","Voltando à sua pergunta..."],["By the way, you left your keys.","A propósito, você esqueceu suas chaves."],["Where was I? Oh, yes.","Onde eu estava? Ah, sim."]],
+"traps":[
+["Changing of subject, did you eat?","Changing the subject, did you eat?","Change the subject leva the e não leva of."],
+["This remembers me my childhood.","This reminds me of my childhood.","Remember é você lembrar. Remind someone of é uma coisa fazer alguém lembrar."],
+["What I was saying?","What was I saying?","Em pergunta, o verbo be vem antes do sujeito, mesmo que em português a ordem não mude."]
+],
+"drills":[
+["That reminds me ___ my aunt's wedding.",["of","from","with"]],
+["Speaking ___ which, have you eaten?",["of","on","at"]],
+["Going back ___ your fish, what happened next?",["to","at","of"]],
+["But as I ___ saying, the bus never came.",["was","did","have"]],
+["___ the way, your phone is ringing.",["By","On","In"]],
+["Before I ___, the cake is in the fridge.",["forget","forgot to","forgetting"]],
+["Can I just cut ___ for a second?",["in","on","at"]],
+["A dog barked, and there went my train of ___.",["thought","think","thinking of"]],
+["I was on vacation, so could you fill me ___ on the news?",["in","of","at"]],
+["To cut a long story ___, we walked home.",["short","little","small"]]
+]},
+"sound":{
+"name":"The words that shrink",
+"en":"Four very common words lose pieces in fast speech. Actually can sound like \"akshly\", basically like \"basicly\", probably like \"probly\" and literally like \"litrally\". The stress stays at the start of each word.",
+"pt":"Brasileiro costuma pronunciar todas as sílabas: \"ak-tu-a-li\". O falante nativo come algumas. Actually vira \"ékshli\", probably vira \"prábli\", basically vira \"bêisikli\" e literally vira \"lí-tra-li\". Force só a primeira sílaba e passe correndo pelo resto. E atenção: actually quer dizer \"na verdade\", não \"atualmente\".",
+"pairs":[["actually","exactly"],["probably","properly"],["basically","basics"],["literally","literary"],["usually","usual"],["totally","total"]],
+"say":["Probably not.","Actually, I'm fine.","It's basically finished.","I literally just got here.","I'd probably have to say that it's actually basically the same."]
+},
+"story":{
+"title":"Story of the week: The end of the goat story",
+"text":[
+["Every Sunday of his childhood, Callum Reid heard his grandmother begin the story of the goat. She grew up on a small island off the west coast of Scotland, and the goat had something to do with a minister, a boat and a hat. That is as far as anybody ever got.",""],
+["It wasn't her fault alone. Someone would ask for the salt, which reminded her of the man who sold salt fish, whose sister married a dentist. An uncle would chime in to correct the year. By the time she asked, \"Where was I?\", the pudding had arrived and the children had drifted off.",""],
+["When she turned ninety, Callum, by then a sound engineer in Glasgow, decided to catch the ending on tape. He sat her in a quiet room with tea and cookies. He banned relatives. He didn't bring up salt, fish or dentists. She talked for two hours and twenty minutes, hogged the conversation magnificently, though there was only one other person in it, and went off on fourteen tangents. He counted them.",""],
+["At last the goat got into the boat. The minister stood up. The wind took his hat. His grandmother leaned forward, smiled and said, \"Now, you'll never believe what that animal did.\" Then she closed her eyes and had a little nap. When she woke up, she asked him why the machine was on, and started a very good story about a pig.",""]
+],
+"quiz":[
+["Why did nobody ever hear the end at Sunday lunch?",["One subject kept leading to another.","The grandmother refused to tell it.","The children were never allowed to listen."],""],
+["What did Callum do to get the whole story?",["Recorded her alone in a quiet room","Asked his uncle to tell it","Took her back to the island"],""],
+["What did he notice during the recording?",["She still went off the subject many times.","She had completely forgotten the goat.","She didn't want any tea."],""],
+["Did he finally learn what the goat did?",["No, she fell asleep just before that part.","Yes, the goat ate the minister's hat.","Yes, but she changed it into a pig."],""]
+]},
+"speak":{
+"teen":{"task":"You're telling friends about your weekend and they keep interrupting. Get to the end.","pt":"Você está contando seu fim de semana e os amigos não param de interromper. Chegue ao final.","ask":["So what happened on Saturday? Start from the beginning.","Oh, that reminds me, did I show you my new dog? Sorry, go on.","Wait, I drifted off. Who won?"],"model":"Okay, so on Saturday I went to my cousin's game. Before I forget, she says hi. Anyway, it was raining, and the referee didn't show up. Where was I? Right, no referee. Your dog is very cute, by the way, but let me finish. So my uncle said he'd do it. Long story short, he doesn't know the rules. He kept stopping the game to check them on his phone. You had to be there. To catch you up: rain, no referee, my uncle. And as I was saying, in the last minute he blew the whistle because his mom was calling him. So basically, nobody won, and we all went for pizza."},
+"adult":{"task":"At a work dinner the conversation has gone far from the main point. Bring it back politely.","pt":"Num jantar de trabalho a conversa se perdeu do assunto. Traga de volta com educação.","ask":["Have you tried the bread? It reminds me of my vacation.","Sorry, what were we talking about before that?","Can you give me the short version of your idea?"],"model":"It's delicious, and speaking of vacations, I'd love to hear about yours later. Before I forget, though, we still haven't decided about the spring event. As I was saying before the bread arrived, the hall is free in May, but only if we book it this week. Sorry to cut in on the anecdotes. I'm enjoying them, honestly, and I started one of the tangents myself. In a nutshell, my idea is to make the event smaller: one day instead of two, local speakers and a long lunch, so people have time for small talk. And the best part is that it costs half as much. Feel free to chime in. If you agree, I'll fill the others in tomorrow, and then we can go back to your beach."},
+"role":["someone trying to finish a story","a friend who interrupts all the time","get to the end of the story without getting angry"]
+},
+"write":["Write a chatty message that catches a friend up on your news.","Escreva uma mensagem descontraída contando as novidades a um amigo.","Hi Jo! Let me catch you up, because a lot has happened. I've finally moved. Long story short, the old apartment had mice and the new one has a neighbor who plays the drums. Speaking of which, can I keep your headphones a bit longer? I might need them. Anyway, the job is going well. That reminds me, I met your old boss at the bus stop. We made small talk for ten minutes and she hogged every second of it. Where was I? Oh yes, before I forget, I'm having a few people over on the sixth. Come and fill me in on your trip. I want every anecdote, tangents included."]
+}

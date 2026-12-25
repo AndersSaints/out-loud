@@ -1,0 +1,121 @@
+{
+"id":"b1-01",
+"can":[["talk about your job or your school activities","falar do seu trabalho ou das suas atividades na escola"],["say what you have done so far","dizer o que você já fez até agora"],["say when something happened","dizer quando uma coisa aconteceu"]],
+"words":[
+["company","empresa","My dad works for a big company downtown.","Meu pai trabalha numa empresa grande no centro."],
+["team","equipe, time","There are five people on our team.","Tem cinco pessoas na nossa equipe."],
+["manager","gerente, chefe","Ask the manager if you want a day off.","Pergunte ao gerente se você quiser um dia de folga."],
+["coworker","colega de trabalho","My coworker sits next to me and helps me a lot.","Meu colega de trabalho senta do meu lado e me ajuda muito."],
+["meeting","reunião","The meeting starts at ten, so don't be late.","A reunião começa às dez, então não se atrase."],
+["project","projeto","Our science project is about clean water.","Nosso projeto de ciências é sobre água limpa."],
+["experience","experiência","I have no experience, but I learn fast.","Não tenho experiência, mas aprendo rápido."],
+["skill","habilidade","Cooking is a useful skill for everybody.","Cozinhar é uma habilidade útil para todo mundo."],
+["interview","entrevista","I have a job interview, so I'm a little nervous.","Tenho uma entrevista de emprego, então estou um pouco nervoso."],
+["hire","contratar","They want to hire two new drivers.","Eles querem contratar dois motoristas novos."],
+["join","entrar para (um grupo)","I want to join the school band.","Quero entrar para a banda da escola."],
+["quit","largar, pedir demissão","She quit her job and opened a bakery.","Ela pediu demissão e abriu uma padaria."],
+["schedule","horário, agenda","What's your schedule? Are you free on Friday?","Como está a sua agenda? Você está livre na sexta?"],
+["report","relatório; boletim","The weather report says it's going to rain.","A previsão do tempo diz que vai chover."],
+["email","e-mail","I sent you an email with the photos.","Mandei um e-mail para você com as fotos."],
+["computer","computador","My computer is very slow. I need a new one.","Meu computador está muito lento. Preciso de um novo."],
+["desk","mesa de trabalho, carteira","There's a lamp and a lot of paper on my desk.","Tem um abajur e um monte de papel na minha mesa."],
+["machine","máquina","The coffee machine is broken again.","A máquina de café quebrou de novo."],
+["explain","explicar","Let me explain how this game works.","Deixa eu explicar como este jogo funciona."],
+["improve","melhorar","I watch films to improve my English.","Vejo filmes para melhorar o meu inglês."],
+["responsible","responsável","I'm responsible for the dog, so I walk him every day.","Sou responsável pelo cachorro, então passeio com ele todo dia."],
+["professional","profissional","Wear a clean shirt. You need to look professional.","Use uma camisa limpa. Você precisa parecer profissional."],
+["so far","até agora","I've read two pages so far.","Li duas páginas até agora."],
+["position","cargo, vaga","He applied for the position of assistant.","Ele se candidatou à vaga de assistente."],
+["department","departamento, setor","She works in the sales department of a big store.","Ela trabalha no setor de vendas de uma loja grande."],
+["support","apoiar; apoio","My family always supports me when things are hard.","Minha família sempre me apoia quando as coisas estão difíceis."]
+],
+"chunks":[
+["How did it go?","E aí, como foi?"],
+["So far, so good.","Até agora, tudo certo."],
+["It could be worse.","Podia ser pior."],
+["I've never done this before.","Eu nunca fiz isso antes."],
+["What happened next?","E o que aconteceu depois?"],
+["Can you explain that again?","Pode explicar de novo?"],
+["I'm still learning.","Ainda estou aprendendo."],
+["Don't be so hard on yourself.","Não se cobre tanto."]
+],
+"scene":{
+"place":"Leo's kitchen. Evening. Nina has just come back from her first day at Harbor Radio.",
+"placePt":"A cozinha do Leo. Noite. A Nina acabou de voltar do primeiro dia dela na Harbor Radio.",
+"lines":[
+["Leo","So, how did it go? Have they made you the manager yet?","E aí, como foi? Já te promoveram a gerente?"],
+["Nina","Very funny. I've never been so tired in my life.","Muito engraçado. Nunca fiquei tão cansada na vida."],
+["Leo","Did you meet the team?","Você conheceu a equipe?"],
+["Nina","Yes, we had a meeting at nine. My coworkers are really nice.","Sim, tivemos uma reunião às nove. Meus colegas são muito legais."],
+["Leo","Cool. And what have you done so far?","Legal. E o que você já fez até agora?"],
+["Nina","I've answered emails, I've learned my schedule, and I've made two mistakes.","Respondi e-mails, aprendi o meu horário e cometi dois erros."],
+["Leo","Only two? On my first day at the bike shop, I broke a window.","Só dois? No meu primeiro dia na loja de bicicletas, eu quebrei uma janela."],
+["Nina","First, I played the weather report from last week on the big machine.","Primeiro, eu coloquei no ar a previsão do tempo da semana passada, na máquina grande."],
+["Leo","So that was you! I went out in shorts, and it rained all day.","Então foi você! Saí de bermuda e choveu o dia inteiro."],
+["Nina","Sorry! Second, I didn't know the microphone was on.","Desculpa! Segundo, eu não sabia que o microfone estava ligado."],
+["Leo","Oh, no. What did you say?","Ah, não. O que você disse?"],
+["Nina","I said, this coffee is terrible.","Eu disse: este café está horrível."],
+["Leo","Nina, where did you buy that coffee? Please explain.","Nina, onde você comprou esse café? Explique, por favor."],
+["Nina","At the Blue Door. And Grace always listens to Harbor Radio.","Na Blue Door. E a Grace sempre escuta a Harbor Radio."],
+["Leo","Has she called you?","Ela já te ligou?"],
+["Nina","No. But she's just sent me an email. It says, come to my desk downstairs.","Não. Mas acabou de me mandar um e-mail. Diz: desça aqui, na minha mesa."]
+],
+"quiz":[
+["What did Nina play by mistake?",["An old weather report","The wrong song","An interview with Grace"],"O que a Nina colocou no ar por engano?"],
+["What did Leo do on his first day at the bike shop?",["He broke a window.","He quit the job.","He lost a bike."],"O que o Leo fez no primeiro dia na loja de bicicletas?"],
+["Why is Nina worried about Grace?",["Grace probably heard what Nina said about the coffee.","Grace wants Nina to pay the rent.","Grace is the new manager of the radio."],"Por que a Nina está preocupada com a Grace?"]
+]},
+"pattern":{
+"name":"I've started / I started",
+"en":"Use have + past participle when the time is not finished or not important: I've made two mistakes. Use the past simple when you say or think of a finished time: I started yesterday.",
+"pt":"Em português, \"eu comecei\" serve para quase tudo. Em inglês você escolhe. Se a frase tem um tempo que já acabou (yesterday, at nine, last week), use o passado simples: I started. Se o que importa é o resultado até agora (so far, never, yet), use have ou has com o particípio: I've started. Cuidado: \"I have started yesterday\" está errado.",
+"table":[["I've made two mistakes so far.","Cometi dois erros até agora."],["I made a mistake this morning, at nine.","Cometi um erro hoje de manhã, às nove."],["She's joined the team.","Ela entrou para a equipe."],["She joined the team last month.","Ela entrou para a equipe no mês passado."],["Have you ever had an interview?","Você já fez uma entrevista alguma vez?"],["When did you have the interview?","Quando você fez a entrevista?"]],
+"traps":[
+["I have seen him yesterday.","I saw him yesterday.","Yesterday é um tempo terminado. Com tempo terminado, use o passado simples."],
+["I work here since Monday.","I've worked here since Monday.","Começou na segunda e continua até agora. Em inglês não se usa o presente aqui: use have + particípio."],
+["When have you started?","When did you start?","When pergunta por um momento no passado, então pede o passado simples."]
+],
+"drills":[
+["I ___ the report yesterday.",["sent","have sent","send"]],
+["So far, I ___ ten emails.",["have written","write","am writing"]],
+["She ___ the company last year.",["joined","has joined","joins"]],
+["___ you ever worked in a big company?",["Have","Did","Are"]],
+["A: When did you quit? B: I ___ in March.",["quit","have quit","am quit"]],
+["We ___ a lot of work last week.",["had","have had","have"]],
+["I've never ___ a machine like this.",["seen","saw","see"]],
+["The printer ___ been broken since Friday.",["has","is","did"]],
+["A: Have you finished the project? B: No, I haven't finished it ___.",["yet","already","ever"]],
+["What time ___ you start yesterday?",["did","have","do"]]
+]},
+"sound":{
+"name":"Hear the 've and the 's",
+"en":"The short forms 've and 's are tiny, but they change the meaning.",
+"pt":"O 've é quase só um toque: encoste os dentes de cima no lábio de baixo, bem rápido, e siga para a próxima palavra. Não coloque um \"i\" depois do v (\"aivi\"). O 's soa como \"z\" depois de vogal (she's) e como \"s\" depois de t (it's). Treine juntando tudo: I've-worked.",
+"pairs":[["I worked here.","I've worked here."],["She finished.","She's finished."],["We lived there.","We've lived there."],["They started early.","They've started early."],["You called me.","You've called me."],["He quit.","He's quit."]],
+"say":["I've finished.","It's been a busy week.","We've had a meeting.","She's found a new apartment.","He's quit his job, and they've hired me."]
+},
+"story":{
+"title":"Story of the week: the new cook",
+"text":[
+["This is Story of the Week on Harbor Radio. Today's story comes from Daniel, who is fifty-two and lives in Kenya.","Esta é a História da Semana na Harbor Radio. A história de hoje é do Daniel, que tem cinquenta e dois anos e mora no Quênia."],
+["Daniel worked in the accounts department of a big company for twenty years. He had a good position, a big desk and a very good salary.","O Daniel trabalhou no setor de contabilidade de uma grande empresa por vinte anos. Ele tinha um bom cargo, uma mesa grande e um salário muito bom."],
+["One day he quit. Everybody was surprised, because he had no plan. He only wanted to cook.","Um dia ele pediu demissão. Todo mundo ficou surpreso, porque ele não tinha nenhum plano. Ele só queria cozinhar."],
+["But he had no experience. He had seven interviews, and nobody wanted to hire him.","Mas ele não tinha experiência. Fez sete entrevistas, e ninguém quis contratar ele."],
+["Finally, a small restaurant gave him a chance. On his first day, he burned the rice and put salt in a cake.","Até que um restaurante pequeno deu uma chance a ele. No primeiro dia, ele queimou o arroz e colocou sal num bolo."],
+["His manager was a woman of twenty-four. She explained everything again, very slowly. \"You'll improve,\" she said.","A gerente era uma moça de vinte e quatro anos. Ela explicou tudo de novo, bem devagar. \"Você vai melhorar\", ela disse."],
+["\"I've been here two years,\" Daniel says. \"I've made a thousand meals. And I've never been happier.\"","\"Estou aqui há dois anos\", diz o Daniel. \"Já fiz mil refeições. E nunca fui tão feliz.\""],
+["His manager still supports him. She is also his daughter.","A gerente continua dando força para ele. Ela também é filha dele."]
+],
+"quiz":[
+["Where did Daniel work for twenty years?",["In the accounts department of a company","In a small restaurant","At a radio station"],"Onde o Daniel trabalhou por vinte anos?"],
+["Why was it hard to find a new job?",["He had no experience as a cook.","He didn't like interviews.","He wanted a very big desk."],"Por que foi difícil achar um emprego novo?"],
+["What did he do on his first day?",["He burned the rice.","He quit again.","He hired a new cook."],"O que ele fez no primeiro dia?"],
+["Who is his manager?",["His daughter","His wife","His old boss"],"Quem é a gerente dele?"]
+]},
+"speak":{
+"teen":{"task":"You have joined a school club or a team. A friend wants to know how it's going.","pt":"Você entrou num clube ou num time da escola. Um amigo quer saber como está indo.","ask":["Hey, you joined a new group! How's it going so far?","What have you learned there?","What did you do the last time you went?"],"model":"So far, so good! I joined the school radio team in March. The people are very nice and they always support me. I've learned a new skill: I can use the recording machine now. I've also made some mistakes. Last Friday we had a meeting, and I forgot my part of the project. My team laughed, but they explained everything again. I want to improve my voice, because I sound so nervous."},
+"adult":{"task":"You have just started a new job. Somebody at home asks about it.","pt":"Você acabou de começar num emprego novo. Alguém em casa pergunta como está.","ask":["So, how's the new job going so far?","What have you done this week?","How did you get the position?"],"model":"It's going well so far. I've met my team and my manager, and they're very professional. This week I've answered a lot of emails and I've written my first report. On Monday I broke the coffee machine, but it could be worse. I got the position in June. I had two interviews, and I explained my experience with customers. A week later they called me and said they wanted to hire me."},
+"role":["a new assistant after the first day at work","a curious friend who asks a lot of questions","say what you have done so far, tell one mistake and say when it happened"]
+},
+"write":["Write an email to a friend about your first week at a job, a course or a club.","Escreva um e-mail a um amigo sobre a sua primeira semana num emprego, curso ou clube.","Hi, Julia! I've started my new job at a travel company. I've already learned to use their computer system, and I've booked two trips. On Monday my manager explained my schedule, and on Tuesday I had my first meeting. I've made one mistake: I sent an email to the wrong department! My coworkers are great, and we have lunch together every day. Have you found a job yet? Write soon. Bia"]
+}

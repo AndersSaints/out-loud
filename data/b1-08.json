@@ -1,0 +1,122 @@
+{
+"id":"b1-08",
+"can":[["pass on what somebody said","repassar o que alguém disse"],["take and give a phone message","anotar e dar um recado por telefone"],["report questions and requests","contar perguntas e pedidos de outra pessoa"]],
+"words":[
+["mention","mencionar","Did he mention the price?","Ele mencionou o preço?"],
+["reply","responder; resposta","I sent her a message, but she didn't reply.","Mandei uma mensagem, mas ela não respondeu."],
+["complain","reclamar","The neighbors complain about the noise.","Os vizinhos reclamam do barulho."],
+["warn","avisar, alertar","I warned him that the soup was very hot.","Avisei que a sopa estava muito quente."],
+["remind","lembrar (alguém)","Please remind me to call the dentist.","Por favor, me lembre de ligar para o dentista."],
+["discuss","discutir, conversar sobre","We need to discuss our vacation plans.","A gente precisa conversar sobre os planos das férias."],
+["conversation","conversa","We had a long conversation about life.","Tivemos uma longa conversa sobre a vida."],
+["joke","piada; brincar","He told a joke, but nobody laughed.","Ele contou uma piada, mas ninguém riu."],
+["lie","mentir; mentira","Don't lie to me. Tell me the truth.","Não minta para mim. Fale a verdade."],
+["admit","admitir","I have to admit that you were right.","Tenho que admitir que você tinha razão."],
+["deny","negar","The boys deny that they broke the window.","Os meninos negam que quebraram a janela."],
+["swear","jurar","I swear I didn't eat your chocolate.","Juro que não comi o seu chocolate."],
+["interrupt","interromper","Sorry to interrupt, but dinner is ready.","Desculpe interromper, mas o jantar está pronto."],
+["repeat","repetir","I didn't hear you. Can you repeat that?","Não ouvi. Pode repetir?"],
+["whisper","sussurrar, cochichar","People whisper in a library.","As pessoas falam baixinho na biblioteca."],
+["call back","ligar de volta","I'm busy now. Can I call you back?","Estou ocupado agora. Posso te ligar de volta?"],
+["hang up","desligar (o telefone)","Don't hang up! I haven't finished.","Não desliga! Ainda não terminei."],
+["information","informação","For more information, visit our website.","Para mais informações, visite o nosso site."],
+["confused","confuso","I'm confused. Is the class today or tomorrow?","Estou confuso. A aula é hoje ou amanhã?"],
+["attention","atenção","Pay attention when you cross the street.","Preste atenção quando atravessar a rua."],
+["speech","discurso","The bride's father gave a short speech.","O pai da noiva fez um discurso curto."],
+["anyway","enfim; de qualquer jeito","It was raining, but we went out anyway.","Estava chovendo, mas a gente saiu mesmo assim."],
+["apparently","pelo visto","Apparently the shop is closed. The lights are off.","Pelo visto a loja está fechada. As luzes estão apagadas."],
+["contact","entrar em contato; contato","You can contact us by email or phone.","Você pode entrar em contato por e-mail ou telefone."],
+["announce","anunciar","They'll announce the winner tonight.","Vão anunciar o vencedor hoje à noite."],
+["in fact","na verdade","It's not cold today. In fact, it's quite warm.","Hoje não está frio. Na verdade, está bem quente."],
+["point","ponto, questão","That's a good point. I didn't think of it.","É um bom ponto. Não tinha pensado nisso."],
+["mad","bravo, com raiva","My mom was mad because I got home late.","Minha mãe ficou brava porque cheguei tarde."]
+],
+"chunks":[
+["Can I take a message?","Quer deixar recado?"],
+["She said she'd call back.","Ela disse que ia ligar de volta."],
+["What did she say exactly?","O que ela disse exatamente?"],
+["I swear that's what I heard.","Juro que foi isso que eu ouvi."],
+["Don't get mad.","Não fica bravo."],
+["Thanks for reminding me.","Obrigado por me lembrar."],
+["Anyway, where was I?","Enfim, onde eu estava?"],
+["Sorry, you're breaking up.","Desculpa, a ligação está cortando."]
+],
+"scene":{
+"place":"The café kitchen. Leo has a phone in one hand and a very dirty napkin with notes in the other.",
+"placePt":"A cozinha do café. O Leo está com o telefone numa mão e um guardanapo muito sujo com anotações na outra.",
+"lines":[
+["Leo","Grace! Ms. Reed called. I took a message. A perfect one.","Grace! A Sra. Reed ligou. Anotei o recado. Perfeito."],
+["Grace","Good. Repeat the whole conversation.","Ótimo. Repete a conversa inteira."],
+["Leo","She said she'd come on Friday, and she told me to bake a cake.","Ela disse que vinha na sexta e me mandou fazer um bolo."],
+["Grace","A cake? Ms. Reed asked you for a cake?","Um bolo? A Sra. Reed te pediu um bolo?"],
+["Leo","She said, don't forget the cake. I swear. It's here on the napkin.","Ela disse: não esqueça o bolo. Juro. Está aqui no guardanapo."],
+["Grace","Could she have said date, not cake? My contract has an end date.","Será que ela não disse \"date\", data, em vez de \"cake\", bolo? Meu contrato tem uma data final."],
+["Leo","Date. Cake. In fact, you have a point. I was using the coffee machine.","\"Date\", \"cake\"... Na verdade, nisso você tem razão. Eu estava usando a máquina de café."],
+["Grace","What else?","O que mais?"],
+["Leo","She asked if we wanted to dance on Monday.","Ela perguntou se a gente queria dançar na segunda."],
+["Grace","To discuss it on Monday, Leo?","Conversar sobre isso na segunda, Leo?"],
+["Leo","That makes more sense. Anyway, I said yes before she hung up.","Assim faz mais sentido. Enfim, eu disse que sim antes de ela desligar."],
+["Grace","Did she mention anything important? Pay attention.","Ela mencionou alguma coisa importante? Presta atenção."],
+["Leo","She asked if the old sound system still worked. She said she'd love to hear it at the festival.","Ela perguntou se o som antigo ainda funcionava. Disse que adoraria ouvir no festival."],
+["Grace","At the festival? Who told her about the festival?","No festival? Quem contou para ela do festival?"],
+["Leo","I admit I may have invited her. Very politely. Don't get mad.","Admito que talvez eu tenha convidado ela. Com muita educação. Não fica brava."],
+["Grace","And does the sound system work?","E o som funciona?"],
+["Leo","I told her it was perfect.","Eu disse a ela que estava perfeito."]
+],
+"quiz":[
+["What did Leo think Ms. Reed wanted?",["A cake","A new contract","A photo of the door"],"O que o Leo achou que a Sra. Reed queria?"],
+["What did she probably say instead of cake?",["Date","Coffee","Key"],"O que ela provavelmente disse no lugar de bolo?"],
+["What has Leo done without asking Grace?",["He has invited Ms. Reed to the festival.","He has sold the sound system.","He has signed a new contract."],"O que o Leo fez sem perguntar para a Grace?"]
+]},
+"pattern":{
+"name":"She said…, He told me…, They asked if…",
+"en":"When you report words, the verb usually goes one step into the past: \"I'll call\" becomes She said she'd call. Use told + person, said without a person, and asked if for yes or no questions.",
+"pt":"Para contar o que alguém falou, o verbo costuma dar um passo para o passado: is vira was, will vira would. Said vem sem a pessoa (she said), told pede a pessoa logo depois (she told me). Perguntas de sim ou não viram asked if, na ordem de uma afirmação. Para pedidos, use told ou asked + pessoa + to.",
+"table":[["She said she was busy.","Ela disse que estava ocupada."],["He told me he'd call.","Ele me disse que ia ligar."],["They asked if we were open.","Perguntaram se estávamos abertos."],["She asked where I lived.","Ela perguntou onde eu morava."],["He told me to wait.","Ele me mandou esperar."],["She told me not to worry.","Ela me disse para não me preocupar."]],
+"traps":[
+["He said me that he was tired.","He told me that he was tired.","Said não leva a pessoa logo depois. Com a pessoa, use told."],
+["He asked what did I want.","He asked what I wanted.","Na pergunta contada, a ordem volta ao normal: primeiro quem, depois o verbo."],
+["I asked to him if he was okay.","I asked him if he was okay.","Em português é \"perguntei para ele\", mas ask vai direto na pessoa, sem to."]
+],
+"drills":[
+["He said he ___ help us on Sunday.",["would","would to","woulds"]],
+["He ___ me the office was closed.",["told","said","spoke"]],
+["They ___ that the news was true.",["said","told","asked"]],
+["She asked ___ we could meet on Monday.",["if","what","do"]],
+["The doctor told me ___ so much coffee.",["not to drink","don't drink","to don't drink"]],
+["He asked me where ___.",["I worked","did I work","do I work"]],
+["\"I'm hungry.\" He said he ___ hungry.",["was","were","be"]],
+["Can you remind me ___ the cat tonight?",["to feed","feed","feeding to"]],
+["A: What did Ana say? B: She said she ___ the film already.",["had seen","has see","have saw"]],
+["My mom ___ to wear a jacket.",["told me","said me","told to me"]]
+]},
+"sound":{
+"name":"The H disappears",
+"en":"In the middle of a sentence, the h in him, her and his is often silent: tell him sounds like tellim.",
+"pt":"No meio da frase, o h de him, her e his quase some, e a consoante de antes gruda na vogal: tell him vira \"télim\", ask her vira \"ásker\". Não faça aquele h de \"rato\" com força. No começo da frase, o h continua lá.",
+"pairs":[["Tell him now.","Tell them now."],["Ask her.","Ask him."],["Call her back.","Call him back."],["I like her coat.","I like his coat."],["Give him time.","Give them time."],["Did he call?","Did she call?"]],
+"say":["Tell him.","Ask her now.","Did he call her back?","I told him what her mother said.","If you see her, tell her I gave him his phone."]
+},
+"story":{
+"title":"Story of the week: the little secretary",
+"text":[
+["Andrés from Chile says that one phone call almost ruined his life.","O Andrés, do Chile, conta que um telefonema quase estragou a vida dele."],
+["When he was nineteen, he liked a girl called Sofía. He invited her to the movies, and she said she would think about it and call him back.","Aos dezenove anos, ele gostava de uma moça chamada Sofía. Convidou ela para o cinema, e ela disse que ia pensar e ligar de volta."],
+["The next day, Sofía called while he was out. His sister, who was seven, answered the phone.","No dia seguinte, Sofía ligou quando ele não estava. A irmã dele, de sete anos, atendeu o telefone."],
+["\"She told me to tell you that she never wants to see that film,\" the girl announced. Andrés was too proud to call back. For three weeks, he didn't reply to Sofía's messages.","\"Ela mandou te dizer que nunca quer ver aquele filme\", a menina anunciou. O Andrés era orgulhoso demais para ligar de volta. Durante três semanas, não respondeu às mensagens da Sofía."],
+["Finally, she came to his house, very mad. She complained that he was rude, and he admitted that he was confused. Then she explained what she had really said: she never wanted to see that film without him.","Por fim, ela foi até a casa dele, muito brava. Reclamou que ele tinha sido grosso, e ele admitiu que estava confuso. Então ela explicou o que tinha dito de verdade: que não queria ver aquele filme sem ele."],
+["Sofía and Andrés have been married for twelve years. His sister gave a speech at the wedding. She denied everything.","A Sofía e o Andrés estão casados há doze anos. A irmã dele fez um discurso no casamento. Negou tudo."]
+],
+"quiz":[
+["Who answered the phone?",["Andrés's little sister","Andrés's mother","Sofía's brother"],"Quem atendeu o telefone?"],
+["What had Sofía really said?",["She didn't want to see the film without him.","She didn't like movies.","She never wanted to see him again."],"O que a Sofía tinha dito de verdade?"],
+["What did Andrés do after the message?",["He didn't reply for three weeks.","He called her back at once.","He went to her house."],"O que o Andrés fez depois do recado?"],
+["What did his sister do at the wedding?",["She gave a speech and denied everything.","She admitted her mistake.","She answered the phone."],"O que a irmã dele fez no casamento?"]
+]},
+"speak":{
+"teen":{"task":"Your friend missed class today. Tell him or her what the teacher said.","pt":"Seu amigo faltou à aula hoje. Conte o que o professor falou.","ask":["I missed class. What did the teacher say?","Did she mention the test?","Did she ask where I was?"],"model":"She said we would have a test on Friday, and she told us to study unit eight. She also warned us that it was difficult. She mentioned a school trip, but I was a bit confused, because two people were whispering. Yes, she asked if you were sick. I told her you had a cold. Don't get mad, but she said you had to send her an email today."},
+"adult":{"task":"You answered your coworker's phone. Give the message.","pt":"Você atendeu o telefone de um colega. Dê o recado.","ask":["Did anyone call while I was out?","Did she say what she wanted?","Did you tell her anything?"],"model":"Yes, Mrs. Lopes from the bank called. She said she needed some information about your contract, and she asked if you could contact her before five. Apparently something is missing. She reminded me that the office closed early on Fridays. She also complained that you didn't reply to her email. I told her you were in a meeting and that you'd call back this afternoon."},
+"role":["a person who took a phone message","the person the message was for, who asks for every detail","say who called, what the person said and what the person asked you to do"]
+},
+"write":["Write a note to somebody at home about a phone call.","Escreva um bilhete para alguém da sua casa sobre um telefonema.","Mom, Aunt Carla called at three. She said she'd arrive on Saturday, not on Sunday. She asked if she could sleep in my room, and I said yes. She told me to remind you about the old photos. She also mentioned that she was bringing her dog! I warned her that we have a cat, but she hung up. Can you call her back? Love, Pedro"]
+}

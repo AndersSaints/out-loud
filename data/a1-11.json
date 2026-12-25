@@ -1,0 +1,115 @@
+{
+"id":"a1-11",
+"can":[["talk about your weekend","falar do seu fim de semana"],["say where you were and what you did","dizer onde você esteve e o que fez"],["ask someone about the past","perguntar a alguém sobre o que já passou"]],
+"words":[
+["yesterday","ontem","Yesterday was Sunday, so I stayed in bed.","Ontem foi domingo, então fiquei na cama."],
+["last","passado; último","I went to the beach last Saturday.","Fui à praia sábado passado."],
+["weekend","fim de semana","Bye! Have a good weekend!","Tchau! Bom fim de semana!"],
+["ago","atrás (tempo)","I started this job two weeks ago.","Comecei neste emprego há duas semanas."],
+["party","festa","We had a great party on Friday.","A gente fez uma festa ótima na sexta."],
+["buy","comprar","I want to buy a new shirt.","Quero comprar uma camisa nova."],
+["leave","sair, ir embora; deixar","I leave home at seven every day.","Saio de casa às sete todo dia."],
+["stay","ficar","It's raining, so we can stay home.","Está chovendo, então a gente pode ficar em casa."],
+["visit","visitar","I visited my parents on Sunday.","Visitei meus pais no domingo."],
+["enjoy","curtir, aproveitar","Enjoy your food!","Bom apetite!"],
+["finish","terminar","I finished my work at six.","Terminei meu trabalho às seis."],
+["happen","acontecer","What happened to your car?","O que aconteceu com o seu carro?"],
+["arrive","chegar","The bus arrived at nine.","O ônibus chegou às nove."],
+["then","depois, então","I had breakfast, then I walked to school.","Tomei café, depois fui a pé para a escola."],
+["after","depois de","Let's talk after class.","Vamos conversar depois da aula."],
+["before","antes de","Call me before the movie starts.","Me liga antes de o filme começar."],
+["when","quando","When is your birthday?","Quando é o seu aniversário?"],
+["first","primeiro","First we eat, and then we play.","Primeiro a gente come, depois joga."],
+["evening","fim de tarde, noite","Good evening! A table for two?","Boa noite! Mesa para dois?"],
+["dinner","jantar","My mom made chicken for dinner.","Minha mãe fez frango no jantar."],
+["lunch","almoço","We have lunch at twelve thirty.","A gente almoça ao meio-dia e meia."],
+["together","juntos","My friends and I study together.","Meus amigos e eu estudamos juntos."],
+["all","tudo, todos","The kids ate all the cake.","As crianças comeram o bolo todo."],
+["everyone","todo mundo","Hi, everyone! Come in.","Oi, pessoal! Podem entrar."],
+["bad","ruim","The movie was very bad. Don't watch it!","O filme era muito ruim. Não assista!"],
+["tonight","hoje à noite","Are you free tonight?","Você está livre hoje à noite?"]
+],
+"chunks":[
+["How was your weekend?","Como foi seu fim de semana?"],
+["It was great, thanks.","Foi ótimo, obrigado."],
+["What did you do?","O que você fez?"],
+["Not much. I just stayed home.","Nada de mais. Só fiquei em casa."],
+["And then what happened?","E aí, o que aconteceu?"],
+["Did you have fun?","Você se divertiu?"],
+["Guess what!","Adivinha só!"],
+["Lucky you!","Que sorte a sua!"]
+],
+"scene":{
+"place":"The café, Monday morning. Nina puts something in a plastic bag on the counter.",
+"placePt":"A cafeteria, segunda de manhã. A Nina coloca uma coisa numa sacola plástica em cima do balcão.",
+"lines":[
+["Grace","Good morning. How was your weekend?","Bom dia. Como foi seu fim de semana?"],
+["Nina","It was great! On Saturday we went to a market.","Foi ótimo! No sábado a gente foi a uma feira."],
+["Grace","We? You and Leo? All day?","A gente? Você e o Leo? O dia todo?"],
+["Nina","All day. First we had lunch there.","O dia todo. Primeiro almoçamos lá."],
+["Grace","Was the food good?","A comida estava boa?"],
+["Nina","The food was bad. But Leo enjoyed it.","A comida estava ruim. Mas o Leo curtiu."],
+["Grace","Of course he did. Then what happened?","Claro que curtiu. E aí, o que aconteceu?"],
+["Nina","Then he bought a very big hat.","Aí ele comprou um chapéu enorme."],
+["Grace","Oh, no.","Ah, não."],
+["Nina","And I bought a cassette player. Five dollars!","E eu comprei um toca-fitas. Cinco dólares!"],
+["Grace","Five dollars? Does it work?","Cinco dólares? Funciona?"],
+["Nina","We tried it on the bus. Everyone looked at us.","Testamos no ônibus. Todo mundo olhou para nós."],
+["Grace","So it works! Did you play the tape?","Então funciona! Vocês tocaram a fita?"],
+["Nina","Not yet. We want you there. Tonight, after you close?","Ainda não. A gente quer você lá. Hoje à noite, depois de fechar?"],
+["Grace","Tonight. But Leo's hat stays outside.","Hoje à noite. Mas o chapéu do Leo fica lá fora."]
+],
+"quiz":[
+["Where did Nina and Leo go on Saturday?",["To a market","To a hospital","To a party"],"Aonde a Nina e o Leo foram no sábado?"],
+["What did Leo buy?",["A big hat","A cassette player","A shirt"],"O que o Leo comprou?"],
+["When do they want to play the tape?",["Tonight, after the café closes","On Saturday","Before lunch"],"Quando eles querem tocar a fita?"]
+]},
+"pattern":{
+"name":"Past: was, were; worked, played; went, had, got, bought",
+"en":"For finished time, use the past. Be becomes was or were. Many verbs add ed. Some change: go went, have had, get got, buy bought. To ask, use did and the plain verb. With be, don't use did: Were you there?",
+"pt":"O passado não muda com a pessoa: I went, she went. Be tem duas formas: was (I, he, she, it) e were (you, we, they). Muitos verbos ganham ed: worked, played. Outros mudam e precisam ser decorados: went, had, got, bought. Para perguntar ou negar, use did ou didn't e o verbo volta ao normal: Did you go? Com o verbo be, não use did: Were you there?",
+"table":[["I was tired.","Eu estava cansado."],["We were at home.","A gente estava em casa."],["She worked yesterday.","Ela trabalhou ontem."],["They went to a party.","Eles foram a uma festa."],["Did you buy it?","Você comprou?"],["I didn't have lunch.","Eu não almocei."]],
+"traps":[
+["I didn't went.","I didn't go.","O didn't já mostra o passado. O verbo fica na forma normal."],
+["We was there.","We were there.","We pede were, assim como you e they. Was é para I, he, she e it."],
+["I arrived has an hour.","I arrived an hour ago.","O \"há uma hora\" do português não vira has. Diga o tempo e depois ago: an hour ago."]
+],
+"drills":[
+["Yesterday I ___ very tired.",["was","were","am"]],
+["We ___ at the market last Saturday.",["were","was","are"]],
+["Leo ___ a hat last weekend.",["bought","buyed","buys"]],
+["She ___ to the park two days ago.",["went","goed","going"]],
+["Did you ___ the movie?",["enjoy","enjoyed","enjoys"]],
+["I didn't ___ any money yesterday.",["have","had","has"]],
+["They ___ at six yesterday.",["arrived","arrive did","arriving"]],
+["A: ___ you at home last night? B: Yes, I was.",["Were","Was","Did"]],
+["A: What ___ you do yesterday? B: I visited my mom.",["did","were","was"]],
+["I started here two years ___.",["ago","before of","last"]]
+]},
+"sound":{
+"name":"Three -ED endings",
+"en":"The ed is usually not a new syllable. Say t after p, k, f, s, sh and ch: worked. Say d after voiced sounds: played. Say id only after t and d: wanted.",
+"pt":"Não leia o ed como está escrito. Worked não é \"uôrkedi\", é uma sílaba só, com um t no fim. Played termina num d seco, sem \"i\". Só depois de t ou d o ed vira uma sílaba, id: wanted, needed. Esse final curtinho é o que mostra que foi no passado, então não engula.",
+"pairs":[["walk","walked"],["play","played"],["call","called"],["want","wanted"],["ask","asked"],["live","lived"]],
+"say":["Worked.","I played.","We walked home.","She called and asked about you.","I wanted to stay, so I waited and watched a movie."]
+},
+"story":{
+"title":"The best bad weekend",
+"text":[
+["Last weekend was very bad for Jack, a man from Canada. It was his birthday. \"Nobody called me,\" he said.","O último fim de semana foi muito ruim para o Jack, um homem do Canadá. Era aniversário dele. \"Ninguém me ligou\", ele disse."],
+["His car didn't start. Then it rained. He walked home and his shoes were full of water. At six he had no dinner and no money.","O carro dele não pegou. Depois choveu. Ele voltou para casa a pé, com os sapatos cheios de água. Às seis, estava sem jantar e sem dinheiro."],
+["When he opened his door, everyone was there: his friends, his sister and a big cake. \"We called you!\" they said. His phone was in the car.","Quando ele abriu a porta, todo mundo estava lá: os amigos, a irmã e um bolo grande. \"A gente te ligou!\", disseram. O celular estava no carro."]
+],
+"quiz":[
+["What day was it for Jack?",["His birthday","His first day at work","His sister's wedding"],"Que dia era para o Jack?"],
+["How did he get home?",["He walked.","He went by car.","He took a train."],"Como ele voltou para casa?"],
+["Who was in his house?",["His friends and his sister","Nobody","His parents and a dog"],"Quem estava na casa dele?"],
+["Where was his phone?",["In the car","In his shoe","On the table"],"Onde estava o celular dele?"]
+]},
+"speak":{
+"teen":{"task":"It's Monday at school. Tell a friend about your weekend.","pt":"É segunda na escola. Conte a um amigo sobre o seu fim de semana.","ask":["Hey! Did you have a good weekend?","What did you do on Saturday?","Who was with you?"],"model":"It was great! On Saturday I went to a party with my friends. We played games and had pizza. Yesterday I stayed home and watched a movie. Did you have fun?","askPt":["E aí! Seu fim de semana foi bom?","O que você fez no sábado?","Quem estava com você?"],"modelPt":"Foi ótimo! No sábado fui a uma festa com meus amigos. A gente jogou e comeu pizza. Ontem fiquei em casa e vi um filme. Você se divertiu?"},
+"adult":{"task":"At work, a person asks about your weekend.","pt":"No trabalho, alguém pergunta sobre o seu fim de semana.","ask":["Good morning! Did you have a nice weekend?","Where did you go?","Did you stay home on Sunday?"],"model":"It was very good, thanks. On Saturday I visited my parents, and we had lunch together. After that, I bought some shoes. On Sunday I just stayed home.","askPt":["Bom dia! Seu fim de semana foi bom?","Aonde você foi?","Você ficou em casa no domingo?"],"modelPt":"Foi muito bom, obrigado. No sábado visitei meus pais, e almoçamos juntos. Depois disso, comprei uns sapatos. No domingo só fiquei em casa."},
+"role":["a person back from the weekend","a curious friend at the café","tell what happened on Saturday and Sunday"]
+},
+"write":["Write about last weekend.","Escreva sobre o último fim de semana.","Last Saturday I got up at nine. Then I went to the park with my dog. In the evening I had dinner with my family. It was a great day.","No sábado passado me levantei às nove. Depois fui ao parque com o meu cachorro. À noite jantei com a minha família. Foi um dia ótimo."]
+}
