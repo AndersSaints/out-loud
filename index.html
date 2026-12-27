@@ -14,13 +14,47 @@
 <meta name="apple-mobile-web-app-title" content="Out Loud">
 <link rel="preload" href="fonts/AdwaitaSans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script src="js/address.js" defer></script>
+<template id="soon">
+<link rel="modulepreload" href="js/ui.js">
+<link rel="modulepreload" href="js/store.js">
+<link rel="modulepreload" href="js/speech.js">
+<link rel="modulepreload" href="js/course.js">
+<link rel="modulepreload" href="js/text.js">
+<link rel="modulepreload" href="js/pages.js">
+<link rel="modulepreload" href="js/lesson.js">
+<link rel="modulepreload" href="js/sounds.js">
+<link rel="modulepreload" href="js/exercises.js">
+<link rel="modulepreload" href="js/voice.js">
+<link rel="modulepreload" href="js/talk.js">
+<link rel="modulepreload" href="js/listen.js">
+<link rel="modulepreload" href="js/read.js">
+<link rel="modulepreload" href="js/converse.js">
+<link rel="modulepreload" href="js/compose.js">
+<link rel="modulepreload" href="js/hints.js">
+<link rel="modulepreload" href="js/screens.js">
+<link rel="modulepreload" href="js/clips.js">
+<link rel="modulepreload" href="js/skills.js">
+<link rel="modulepreload" href="js/more.js">
+<link rel="modulepreload" href="js/video.js">
+<link rel="modulepreload" href="js/final.js">
+</template>
+<script src="js/address.js"></script>
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header id="top"><a class="logo" href="#/" aria-label="Out Loud, today">Out Loud</a><nav id="nav" aria-label="Main"></nav><p id="days"></p><a class="chip" id="who" href="#/who"></a><a class="round" href="#/settings" aria-label="Settings"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></a></header>
-<main id="main" tabindex="-1"><p class="narrow page" id="wait">Opening the course…</p></main>
+<main id="main" tabindex="-1"><div id="wait"><p class="narrow page">Opening the course…</p>
+  <section class="welcome"><div>
+    <p class="logo">Out Loud</p>
+    <img class="cover" src="img/page/cast.webp" alt="" width="896" height="672" loading="lazy">
+    <h1>Speak English from day one</h1><p class="lead" lang="pt-BR">Comece falando inglês no primeiro dia. Quem vai aprender?</p>
+    <div class="who">
+      <button type="button" class="who-btn" data-age="kid"><span class="faces"><img class="face" src="img/face/max.webp" alt="" width="256" height="256" loading="lazy"><img class="face" src="img/face/tico.webp" alt="" width="256" height="256" loading="lazy"></span><span class="two"><span>Kids</span><span class="pt" lang="pt-BR">6 a 11 anos</span></span></button>
+      <button type="button" class="who-btn" data-age="teen"><span class="faces"><img class="face" src="img/face/nina.webp" alt="" width="256" height="256" loading="lazy"></span><span class="two"><span>Teens</span><span class="pt" lang="pt-BR">12 a 17 anos</span></span></button>
+      <button type="button" class="who-btn" data-age="adult"><span class="faces"><img class="face" src="img/face/grace.webp" alt="" width="256" height="256" loading="lazy"><img class="face" src="img/face/leo.webp" alt="" width="256" height="256" loading="lazy"></span><span class="two"><span>Adults</span><span class="pt" lang="pt-BR">18 anos ou mais</span></span></button>
+    </div>
+    <p class="again"><label class="link"><span class="two"><span>I already have a saved copy</span><span class="pt" lang="pt-BR">Já tenho uma cópia do meu progresso</span></span><input type="file" name="copy" accept="application/json,.json" class="sr"></label></p><p role="status"></p></div></section></div></main>
 <div id="live" class="sr" aria-live="polite"></div>
 <p id="no-sound" role="alert" hidden>The sound did not load. Check your connection and tap again. <span class="pt" lang="pt-BR">O som não carregou. Verifique a conexão e toque de novo.</span></p>
 <noscript><p class="narrow page">This course needs JavaScript. <span lang="pt-BR">Este curso precisa de JavaScript.</span></p></noscript>

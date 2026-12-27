@@ -41,8 +41,10 @@ export function play(src, rate = 1) {
 export const pause = () => { held = true; player.pause(); };
 export const resume = () => { held = false; return player.play().catch(() => stop()); };
 export const speed = rate => { player.playbackRate = rate; };
-// Loads a recording before it is needed, so that people in a conversation answer without a gap.
-export const fetchSound = src => { const a = new Audio(); a.preload = 'auto'; a.src = `audio/${src}.mp3`; };
+// Loads a recording before it is needed, so that it starts without a gap. Four players take turns, because phones allow a page only so many.
+const early = Array.from({ length: 4 }, () => new Audio());
+let turn = 0;
+export const fetchSound = src => { const a = early[turn++ % early.length]; a.preload = 'auto'; a.src = `audio/${src}.mp3`; };
 
 // Resolves false when something else is played or stopped during the wait.
 const wait = ms => new Promise(resolve => { finish = resolve; setTimeout(() => { if (finish === resolve) { finish = null; resolve(true); } }, ms); });

@@ -8,6 +8,7 @@ export const state = { ...empty, ...saved };
 export function save() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* see above */ }
 }
+if (globalThis.tapped) { state.age = globalThis.tapped; save(); }   // chosen before the app was here, see js/address.js
 
 // The course is open in another tab too: take what that tab saved, so that this one does not write old progress over it.
 globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue) Object.assign(state, JSON.parse(e.newValue)); });

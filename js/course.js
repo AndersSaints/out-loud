@@ -3,13 +3,16 @@ import { state, won, PASS } from './store.js';
 import { sameText } from './text.js';
 
 const cache = {};
-export function load(name) {
-  cache[name] ??= fetch(`data/${name}.json`).then(r => {
-    if (!r.ok) throw new Error(`${name}: ${r.status}`);
-    return r.json();
-  }).catch(e => { delete cache[name]; throw e; });
-  return cache[name];
-}
+const take = (name, asked) => (cache[name] = asked.then(r => {
+  if (!r.ok) throw new Error(`${name}: ${r.status}`);
+  return r.json();
+}).catch(e => { delete cache[name]; throw e; }));
+export const load = name => cache[name] ?? take(name, fetch(`data/${name}.json`));
+// js/address.js has asked for the course list already. If that went wrong, ask again.
+if (globalThis.early) take('course', globalThis.early.then(r => r || fetch('data/course.json'))).catch(() => {});
+
+// Before it is needed. If it fails now, the page that needs it asks again.
+export const ahead = name => { load(name).catch(() => {}); };
 
 export let course;
 export const openCourse = async () => (course = await load('course'));
