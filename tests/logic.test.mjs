@@ -98,6 +98,12 @@ test('the app has no pattern that stops older iPhones', () => {
   const css = fs.readFileSync('style.css', 'utf8').replace(/@supports[^{]*\{(?:[^{}]*\{[^{}]*\})*\s*\}/g, '');
   assert.doesNotMatch(css, /color-mix|underline wavy/, 'style.css: Safari before 16.2 shows nothing for color-mix(), so it needs a plain colour outside @supports');
 });
+test('index.html announces every part of the app, so that all of them load at the same time', () => {
+  const parts = new Set(), follow = f => { if (parts.has(f)) return; parts.add(f); for (const [, next] of fs.readFileSync(`js/${f}`, 'utf8').matchAll(/^(?:import|export)\b[^'"]*from '\.\/([\w-]+\.js)'/gm)) follow(next); };
+  follow('app.js');
+  const announced = [...fs.readFileSync('index.html', 'utf8').matchAll(/<link rel="modulepreload" href="js\/([\w-]+\.js)">/g)].map(m => m[1]);
+  assert.deepEqual(announced.sort(), [...parts].filter(f => f !== 'app.js').sort());
+});
 test('the music under the songs keeps the beat of make/sounds.py', () => {
   const read = f => fs.readFileSync(f, 'utf8'), [, beat, bars] = read('make/sounds.py').match(/^BEAT, BARS = ([\d.]+), (\d+)/m), [, half, loop] = read('js/sounds.js').match(/HALF_BAR = ([\d.]+), LOOP = ([\d.]+)/);
   assert.equal(+half, 2 * beat);

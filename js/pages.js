@@ -1,7 +1,7 @@
 // The pages around the lessons.
-import { html, node, both, icon, cover, square, face, wordPicture, homeScreen, GO_ON } from './ui.js';
+import { html, node, both, icon, cover, square, wordPicture, homeScreen, GO_ON } from './ui.js';
 import { state, save, loadCopy, dueWords, streak, today as day, answerWord, finishStep, PASS } from './store.js';
-import { course, isKid, levels, unitsOf, levelOf, unitById, stepsOf, finished, nextStep, stepOk, nextUnit, wordOf, own, speechKnown, load, rounds, lessonsOf, practised, testSteps, testName, testReady, SKILLS } from './course.js';
+import { course, isKid, levels, unitsOf, levelOf, unitById, stepsOf, finished, nextStep, stepOk, nextUnit, wordOf, own, speechKnown, load, ahead, rounds, lessonsOf, practised, testSteps, testName, testReady, SKILLS } from './course.js';
 import { player } from './lesson.js';
 import { meaning, spelling, dictation, tap } from './screens.js';
 import { screensFor } from './skills.js';
@@ -18,30 +18,30 @@ const sticker = (u, more = '') => html`<span class="sticker ${more}">${cover(u.i
 
 export const loadButton = (label, look = 'btn plain') => html`<label class="${look}">${label}<input type="file" name="copy" accept="application/json,.json" class="sr"></label>`;
 
+// The first screen is part of index.html, so that new students see it before the app has loaded.
+const first = document.querySelector('.welcome');
+if (homeScreen()) first?.firstElementChild.append(node(homeScreen()));   // a phone may keep an older index.html for some minutes
+
 export function welcome() {
-  const page = node(html`<section class="welcome"><div>
-    <p class="logo">Out Loud</p>
-    ${cover('page/cast')}
-    <h1>Speak English from day one</h1><p class="lead" lang="pt-BR">Comece falando inglês no primeiro dia. Quem vai aprender?</p>
-    <div class="who">
-      <button type="button" class="who-btn" data-age="kid"><span class="faces">${face('max')}${face('tico')}</span>${both('Kids', '6 a 11 anos')}</button>
-      <button type="button" class="who-btn" data-age="teen"><span class="faces">${face('nina')}</span>${both('Teens', '12 a 17 anos')}</button>
-      <button type="button" class="who-btn" data-age="adult"><span class="faces">${face('grace')}${face('leo')}</span>${both('Adults', '18 anos ou mais')}</button>
-    </div>
-    ${!state.age && html`<p class="again">${loadButton(both('I already have a saved copy', 'Já tenho uma cópia do meu progresso'), 'link')}</p><p role="status"></p>`}${homeScreen()}</div></section>`);
+  const news = first.querySelector('[role=status]'), copy = first.querySelector('[name=copy]');
+  first.querySelector('.again').hidden = news.hidden = !!state.age;
+  news.textContent = '';
   const go = to => { location.hash = to; dispatchEvent(new Event('hashchange')); }; // the address may be the right one already
-  page.onclick = e => {
+  first.onclick = e => {
     const b = e.target.closest('[data-age]');
     if (!b) return;
     state.age = b.dataset.age;
     save();
     go(state.age === 'kid' || state.level ? '#/' : '#/start');
   };
-  page.onchange = async e => {
-    if (await loadCopy(e.target.files[0]) && state.age) return go('#/');
-    page.querySelector('[role=status]').innerHTML = both('This file is not a copy of your progress.', 'Este arquivo não é uma cópia do seu progresso.');
+  first.onchange = async () => {
+    const [file] = copy.files;
+    copy.value = '';   // so that the same file can be chosen again
+    if (await loadCopy(file) && state.age) return go('#/');
+    news.innerHTML = both('This file is not a copy of your progress.', 'Este arquivo não é uma cópia do seu progresso.');
   };
-  return page;
+  if (copy.files.length) first.onchange();   // chosen before the app was here
+  return first;
 }
 
 export function start() {
@@ -84,7 +84,8 @@ function skills() {
 }
 
 export function home() {
-  const u = nextUnit(), s = nextStep(u), l = lessonNow(u, s), known = Object.keys(state.words).filter(own).length, days = streak(state.days), share = speechKnown(), begun = state.steps[u.id];
+  const u = nextUnit(); ahead(u.id);
+  const s = nextStep(u), l = lessonNow(u, s), known = Object.keys(state.words).filter(own).length, days = streak(state.days), share = speechKnown(), begun = state.steps[u.id];
   return node(html`<div>
     <section class="next" data-level="${levelOf(u.id).id}"><div class="wrap">
       ${sticker(u)}
@@ -114,6 +115,7 @@ export function album() {
 export function unit(id) {
   const u = unitById(id);
   if (!u) return album();
+  ahead(id);
   const next = nextStep(u), steps = list => html`<ol class="steps">${list.map(s => {
     const score = done(u, s);
     return row(`#/u/${id}/${s.id}`, stepOk(u, s), both(s.en, s.pt), score != null && s.id === 'check' ? `${score}%` : `${s.min} min`, s.id === next?.id && 'now', s.skill);

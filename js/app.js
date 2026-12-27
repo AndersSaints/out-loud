@@ -2,7 +2,7 @@
 import { html, node, both, icon } from './ui.js';
 import { state, streak } from './store.js';
 import { play, playAll, stop, release } from './speech.js';
-import { openCourse, isKid } from './course.js';
+import { openCourse, isKid, ahead } from './course.js';
 import * as pages from './pages.js';
 import * as more from './more.js';
 import { texts } from './compose.js';
@@ -42,9 +42,9 @@ async function go() {
   release();
   let page, title = 'Out Loud';
   try {
-    await openCourse();
     const found = routes.find(([r]) => r.test(path)) ?? routes[0];
     const open = state.age ? found[1] : pages.welcome;
+    if (open === pages.welcome) ahead('course'); else await openCourse();
     page = await open(...(path.match(found[0]) ?? []).slice(1));
     const h = page.querySelector('h1');
     title = `${(h?.querySelector('.two > span') ?? h)?.textContent ?? found[2]} | Out Loud`;
@@ -53,9 +53,11 @@ async function go() {
   frame();
   document.title = title;
   document.body.classList.toggle('in-lesson', page.matches('.player, .welcome'));
+  document.documentElement.classList.remove('new');
+  const there = page.isConnected, focus = there ? document.activeElement : page.querySelector('.screen') ?? main;   // the first screen is there before the app: it stays as the student has left it
   main.replaceChildren(page);
-  scrollTo(0, 0);
-  (page.querySelector('.screen') ?? main).focus({ preventScroll: true });
+  if (!there) scrollTo(0, 0);
+  focus.focus({ preventScroll: true });
 }
 
 const noSound = document.getElementById('no-sound');

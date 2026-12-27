@@ -1,12 +1,17 @@
 // The lesson player: shows one screen at a time, brings mistakes back, and adds up the score.
 import { html, node, both, icon, square, say, GO_ON } from './ui.js';
-import { stop, release } from './speech.js';
+import { stop, release, fetchSound } from './speech.js';
 import { load, sound } from './sounds.js';
 import { kinds } from './exercises.js';
 
 const RIGHT = both('Right!', 'Certo!'), NOT_YET = both('Not yet', 'Ainda não');
-// The pictures and faces of the next screen are loaded while the student works on this one.
-const ready = s => [...JSON.stringify(s ?? '').matchAll(/(img\/[\w/-]+\.webp)|"(?:who|exampleWho|cueWho|modelWho|me)":"(\w+)"/g)].forEach(([, src, who]) => { new Image().src = src ?? `img/face/${who}.webp`; });
+// The pictures, the faces and the first recording of the next screen are loaded while the student works on this one. More recordings would often be loaded for nothing.
+const ready = s => {
+  const all = JSON.stringify(s ?? '');
+  [...all.matchAll(/(img\/[\w/-]+\.webp)|"(?:who|exampleWho|cueWho|modelWho|me)":"(\w+)"/g)].forEach(([, src, who]) => { new Image().src = src ?? `img/face/${who}.webp`; });
+  const [, src] = all.match(/"(?:\w*[aA]udio|src)":"([\w-]+\/[\w-]+)"/) ?? [];
+  if (src) fetchSound(src);
+};
 
 // screens: [{ kind, ...what that kind needs }]. finish(score, results) returns the last page.
 export function player({ title, name = [title], back, level = '', screens, finish }) {
