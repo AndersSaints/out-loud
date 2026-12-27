@@ -15,7 +15,7 @@ globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue)
 
 // Is this file really a copy of somebody's progress?
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
-export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every(k => isMap(c[k])) && [...Object.values(c.steps), ...Object.values(c.days)].every(isMap) && Object.values(c.clips).every(Array.isArray)
+export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every(k => isMap(c[k])) && [...Object.values(c.steps), ...Object.values(c.days)].every(isMap) && Object.keys(c.days).every(d => /^-?\d{1,5}$/.test(d)) && Object.values(c.clips).every(Array.isArray)
   && (c.texts === undefined || (isMap(c.texts) && Object.values(c.texts).every(t => isMap(t) && typeof t.text === 'string' && Array.isArray(t.notes))))   // older copies have no texts
   && Object.values(c.words).every(w => Array.isArray(w) && w.length === 2 && w.every(Number.isFinite)) && [null, 'kid', 'teen', 'adult'].includes(c.age) && (c.level === null || /^[abc][12]$/.test(c.level));
 
@@ -46,11 +46,21 @@ export function answerWord(key, ok) {
   save();
 }
 
-export function streak(days, now = today()) {
-  let n = 0;
-  for (let d = days[now] ? now : now - 1; days[d]; d--) n++;
-  return n;
+// A day with only a video does not count: YouTube forbids rewards for watching its videos.
+const counts = day => !!day && Object.keys(day).join() !== 'video';
+
+// The days of practice: all of them, those of the streak now, whether an older streak was reached again, and the days since the last visit.
+// The streak forgives one missed day in any seven, and today is not missed before it is over.
+export function habit(days, now = today()) {
+  const all = Object.keys(days).map(Number).filter(d => d <= now).sort((a, b) => a - b);   // a day after today: the clock was wrong once
+  let total = 0, n = 0, recent = 0, best = 0, missed = -Infinity;   // recent: since the last missed day
+  for (let d = all[0]; d <= now; d++) {
+    if (counts(days[d])) { total++; recent++; best = Math.max(best, ++n); }
+    else if (d < now) { if (d - missed < 7) n = recent; missed = d; recent = 0; }
+  }
+  return { total, now: n, longest: n > 1 && n < total && n === best, away: all.length && now - all[all.length - 1] };
 }
+export const streak = (days, now) => habit(days, now).now;
 
 // kinds say what was practised today: step, lesson, review, video or talk.
 export function finishStep(unit, step, score, ...kinds) {

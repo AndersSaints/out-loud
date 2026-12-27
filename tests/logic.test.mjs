@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { nextReview, dueWords, streak, isCopy } from '../js/store.js';
+import { nextReview, dueWords, streak, habit, isCopy } from '../js/store.js';
 import { sameText, heardWords, hideWord, shuffle, typed, contains } from '../js/text.js';
 import { hints } from '../js/hints.js';
 import { clips } from '../js/clips.js';
@@ -20,6 +20,32 @@ test('the streak survives until the end of today', () => {
   assert.equal(streak({ 98: 1, 99: 2 }, 100), 2);
   assert.equal(streak({ 98: 1, 99: 2, 100: 1 }, 100), 3);
   assert.equal(streak({ 97: 1 }, 100), 0);
+});
+const on = (...list) => Object.fromEntries(list.map(d => [d, { step: 1 }]));
+test('the streak forgives one missed day in any seven', () => {
+  assert.equal(streak(on(95, 96, 98, 99, 100), 100), 5, 'the missed day itself does not count');
+  assert.equal(streak(on(97, 98), 100), 2, 'yesterday was missed, today is not over yet');
+  assert.equal(streak(on(96, 97), 100), 0, 'two missed days end it');
+  assert.equal(streak(on(90, 91, 93, 94, 95, 96, 97, 98, 100), 100), 9, 'missed 92 and 99');
+  assert.equal(streak(on(90, 91, 92, 94, 95, 96, 97, 98, 100), 100), 6, 'missed 93 and 99, both within seven days');
+  assert.equal(streak({}, 100), 0);
+});
+test('a day with only a video is not a day of practice', () => {
+  const video = { video: 2 };
+  assert.equal(streak({ ...on(99), 100: video }, 100), 1);
+  assert.equal(streak({ ...on(97, 99), 98: video }, 100), 2);
+  assert.equal(streak({ 99: { video: 1, review: 1 } }, 100), 1);
+  assert.equal(habit({ ...on(97, 99), 98: video }, 100).total, 2);
+});
+test('after a break all days still count, and the longest streak comes up only when it is reached again', () => {
+  const before = on(80, 81, 82);
+  assert.deepEqual(habit({}, 100), { total: 0, now: 0, longest: false, away: 0 });
+  assert.deepEqual(habit(before, 82), { total: 3, now: 3, longest: false, away: 0 }, 'no break yet');
+  assert.deepEqual(habit(before, 100), { total: 3, now: 0, longest: false, away: 18 });
+  assert.deepEqual(habit({ ...before, ...on(99, 100) }, 100), { total: 5, now: 2, longest: false, away: 0 });
+  assert.deepEqual(habit({ ...before, ...on(98, 99, 100) }, 100), { total: 6, now: 3, longest: true, away: 0 });
+  assert.deepEqual(habit({ ...before, ...on(500) }, 100), { total: 3, now: 0, longest: false, away: 18 }, 'the clock of the phone was wrong once');
+  assert.equal(habit(Object.fromEntries(Array.from({ length: 2e5 }, (_, d) => [d, { step: 1 }])), 100).total, 101, 'far too many days do not stop the course');
 });
 test('short forms, capitals and punctuation do not count as mistakes', () => {
   assert.ok(sameText("I'm fine, thanks!", 'i am fine thanks'));
@@ -47,7 +73,8 @@ test('only a real copy of the progress can be loaded', () => {
   const copy = { age: 'teen', help: true, level: 'a1', steps: { 'a1-01': { scene: 100 } }, words: { 'a1-01/0': [1, 20000] }, days: { 20000: { step: 1 } }, clips: { abc: [0, 2] } };
   assert.ok(isCopy(copy));
   assert.ok(isCopy({ ...copy, texts: { 'a1-01': { notes: ['a'], text: 'Hi' } } }));
-  for (const bad of [null, [], {}, { ...copy, level: 5 }, { ...copy, age: 'dog' }, { ...copy, steps: null }, { ...copy, words: { x: 'y' } }, { ...copy, words: { x: [1, null] } }, { ...copy, days: { 1: 1 } }, { ...copy, clips: { abc: 3 } }, { ...copy, texts: { x: 'y' } }]) assert.ok(!isCopy(bad), JSON.stringify(bad));
+  assert.ok(isCopy({ ...copy, days: { '-1': { step: 1 } } }), 'a phone in Brazil whose clock went back to 1970');
+  for (const bad of [null, [], {}, { ...copy, level: 5 }, { ...copy, age: 'dog' }, { ...copy, steps: null }, { ...copy, words: { x: 'y' } }, { ...copy, words: { x: [1, null] } }, { ...copy, days: { 1: 1 } }, { ...copy, days: { yesterday: { step: 1 } } }, { ...copy, days: { '-1e15': { step: 1 } } }, { ...copy, days: { 20000.5: { step: 1 } } }, { ...copy, clips: { abc: 3 } }, { ...copy, texts: { x: 'y' } }]) assert.ok(!isCopy(bad), JSON.stringify(bad));
 });
 test('a corrected sentence counts only when the mistake is gone', () => {
   const is = (input, answers, given, what) => assert.equal(typed(input, answers, given), what, `${input} << ${given}`);
