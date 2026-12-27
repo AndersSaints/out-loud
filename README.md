@@ -24,6 +24,8 @@ Each student's progress stays in their own browser. In Settings they can save a 
 
 On an iPhone or iPad, students should add the course to the Home Screen and always open it from that icon. In the browser, Safari [deletes what a site saved](https://webkit.org/tracking-prevention/) when a student does not use the course for 7 days. The first screen of the course tells them how.
 
+On an Android phone, students can install the course from Chrome. They open the link, tap the three dots, then "Install and create shortcut" ("Add to Home screen" in older versions) and "Install". The course gets its own icon and opens without the address bar. It uses the same saved progress as Chrome on that phone, and it still needs the internet.
+
 The videos play in YouTube's own player, which has links to the rest of YouTube and may show ads. Young children should watch them with an adult. The list of videos also loads its pictures from YouTube. Everything else comes from the course folder. The owner of a site for children [has to tell Google so](https://support.google.com/youtube/answer/171780) when it shows YouTube videos. For a website, that is done [in Google Search Console](https://support.google.com/webmasters/answer/3221080).
 
 The "Check my words" button sends what the student says to the company that makes the browser (Google, Microsoft or Apple), which turns it into text. The course asks for permission before the first time. Recordings that students make to compare themselves stay on their device.
