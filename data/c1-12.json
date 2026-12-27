@@ -1,29 +1,85 @@
 {
 "id":"c1-12",
-"can":[["follow a long personal story at natural speed","acompanhar um longo relato pessoal em velocidade natural"],["avoid repeating words the way native speakers do","evitar repetições como um falante nativo"],["talk about regret, forgiveness and second chances","falar sobre arrependimento, perdão e segundas chances"]],
+"voices":{"wa":"clara","fm":"clara"},
+"can":[
+["follow a long personal story at natural speed","acompanhar um longo relato pessoal em velocidade natural"],
+["avoid repeating words the way native speakers do","evitar repetições como um falante nativo"],
+["talk about regret, forgiveness and second chances","falar sobre arrependimento, perdão e segundas chances"]
+],
+"first":22,
 "words":[
-["perspective","perspectiva","Living abroad gave me a new perspective on home.","a way of seeing things"],
-["in retrospect","olhando pra trás","In retrospect, I should have taken the other job.","looking back at it now"],
-["stubborn","teimoso","My uncle is too stubborn to ask for directions.","refusing to change your mind"],
-["pride","orgulho","His pride wouldn't let him accept the money.","respect for yourself, sometimes too much of it"],
-["swallow your pride","engolir o orgulho","Sometimes you have to swallow your pride and apologize.","to do something even though it makes you feel small"],
-["hold a grudge","guardar rancor","She forgot my birthday, but I don't hold a grudge.","to stay angry about something old"],
-["bittersweet","agridoce","The last day of school was bittersweet.","happy and sad at once"],
-["unspoken","não dito","There was an unspoken agreement never to mention it.","understood but never said"],
-["longing","saudade, anseio","She looked at the old photos with longing.","a strong wish for something far or lost"],
-["cherish","guardar com carinho","I cherish the letters my grandmother sent me.","to love and protect something precious"],
-["dwell on","ficar remoendo","It was a mistake, but don't dwell on it.","to keep thinking about something bad"],
-["let go of","desapegar, deixar ir","He can't let go of that old car.","to stop holding something"],
-["turn the page","virar a página","After the divorce she decided to turn the page.","to start a new chapter in life"],
-["heal","curar, cicatrizar","Some wounds take years to heal.","to become healthy or whole again"],
-["time flies","o tempo voa","Your son is in college already? Time flies!","time passes very quickly"],
-["water under the bridge","águas passadas","We argued last year, but that's water under the bridge.","something past that no longer matters"],
-["come full circle","fechar um ciclo","I now teach at my old school, so I've come full circle.","to return to where you started"],
-["make amends","se redimir, reparar o erro","He brought flowers to make amends for being late.","to do something to repair a wrong"],
-["for better or worse","para o bem ou para o mal","For better or worse, the internet changed everything.","whether the result is good or bad"],
-["second chance","segunda chance","I failed the test, but they gave me a second chance.","another opportunity"],
-["bitter","amargo, amargurado","He's still bitter about losing his job.","angry and unhappy about the past"],
-["against my better judgment","contrariando o bom senso","Against my better judgment, I lent him the money.","although I knew it was a bad idea"]
+["perspective","perspectiva","Living abroad gave me a new perspective on home.","a way of seeing things","Morar no exterior me deu uma nova perspectiva sobre a minha terra."],
+["in retrospect","olhando pra trás","In retrospect, I should have taken the other job.","looking back at it now","Olhando pra trás, eu deveria ter aceitado o outro emprego."],
+["stubborn","teimoso","My uncle is too stubborn to ask for directions.","refusing to change your mind","Meu tio é teimoso demais para pedir informação sobre o caminho."],
+["pride","orgulho","His pride wouldn't let him accept the money.","respect for yourself, sometimes too much of it","O orgulho dele não deixou que ele aceitasse o dinheiro."],
+["swallow your pride","engolir o orgulho","Sometimes you have to swallow your pride and apologize.","to do something even though it makes you feel small","Às vezes você tem que engolir o orgulho e pedir desculpas."],
+["hold a grudge","guardar rancor","She forgot my birthday, but I don't hold a grudge.","to stay angry about something old","Ela esqueceu meu aniversário, mas eu não guardo rancor."],
+["bittersweet","agridoce","The last day of school was bittersweet.","happy and sad at once","O último dia de aula foi agridoce."],
+["unspoken","não dito","There was an unspoken agreement never to mention it.","understood but never said","Havia um acordo não dito de nunca tocar naquele assunto."],
+["longing","saudade, anseio","She looked at the old photos with longing.","a strong wish for something far or lost","Ela olhou as fotos antigas com saudade."],
+["cherish","guardar com carinho","I cherish the letters my grandmother sent me.","to love and protect something precious","Eu guardo com carinho as cartas que minha avó me mandou."],
+["dwell on","ficar remoendo","It was a mistake, but don't dwell on it.","to keep thinking about something bad","Foi um erro, mas não fique remoendo isso."],
+["let go of","desapegar, deixar ir","He can't let go of that old car.","to stop holding something","Ele não consegue desapegar daquele carro velho."],
+["turn the page","virar a página","After the divorce she decided to turn the page.","to start a new chapter in life","Depois do divórcio, ela decidiu virar a página."],
+["heal","curar, cicatrizar","Some wounds take years to heal.","to become healthy or whole again","Algumas feridas levam anos para cicatrizar."],
+["time flies","o tempo voa","Your son is in college already? Time flies!","time passes very quickly","Seu filho já está na faculdade? O tempo voa!"],
+["water under the bridge","águas passadas","We argued last year, but that's water under the bridge.","something past that no longer matters","A gente discutiu no ano passado, mas isso são águas passadas."],
+["come full circle","fechar um ciclo","I now teach at my old school, so I've come full circle.","to return to where you started","Agora eu dou aula na minha antiga escola, então fechei um ciclo."],
+["make amends","se redimir, reparar o erro","He brought flowers to make amends for being late.","to do something to repair a wrong","Ele trouxe flores para se redimir pelo atraso."],
+["for better or worse","para o bem ou para o mal","For better or worse, the internet changed everything.","whether the result is good or bad","Para o bem ou para o mal, a internet mudou tudo."],
+["second chance","segunda chance","I failed the test, but they gave me a second chance.","another opportunity","Eu não passei na prova, mas me deram uma segunda chance."],
+["bitter","amargo, amargurado","He's still bitter about losing his job.","angry and unhappy about the past","Ele ainda está amargurado por ter perdido o emprego."],
+["against my better judgment","contrariando o bom senso","Against my better judgment, I lent him the money.","although I knew it was a bad idea","Contrariando o bom senso, emprestei o dinheiro pra ele."],
+["looking back","olhando para trás","Looking back, cutting my own bangs before the wedding was a mistake.","thinking about the past now","Olhando para trás, cortar minha própria franja antes do casamento foi um erro."],
+["recall","recordar","I can't recall where I parked, but I remember my first bike perfectly.","remember","Não consigo recordar onde estacionei, mas lembro perfeitamente da minha primeira bicicleta."],
+["antique","antiguidade","Don't sit on it, that chair is an antique!","an old and valuable object","Não sente nela, essa cadeira é uma antiguidade!"],
+["galaxy","galáxia","Our galaxy has billions of stars, and you still couldn't find the kitchen light.","a huge group of stars","Nossa galáxia tem bilhões de estrelas, e você não achou a luz da cozinha."],
+["revenge","vingança","She got her revenge by showing my baby photos to the whole team.","hurting someone who hurt you","Ela se vingou mostrando minhas fotos de bebê para o time inteiro."],
+["scent","perfume (cheiro)","The scent of my grandmother's soap still takes me straight to her bathroom.","a pleasant smell","O perfume do sabonete da minha avó ainda me leva direto para o banheiro dela."],
+["the older I get","quanto mais velho fico","The older I get, the more I sound like my father.","as I grow older","Quanto mais velha fico, mais pareço meu pai falando."],
+["destiny","destino","Was it destiny, or did you just take the wrong bus that day?","a power that decides your future","Foi o destino, ou você só pegou o ônibus errado naquele dia?"],
+["biological","biológico","My biological clock says it's still four in the morning.","connected with living bodies","Meu relógio biológico diz que ainda são quatro da manhã."],
+["scar","cicatriz","This little scar is from the day I tried to fly off the sofa.","a mark left after a cut heals","Essa cicatrizinha é do dia em que tentei voar do sofá."],
+["monk","monge","The monk had not spoken in a year, and then his phone rang.","a man who lives a religious life apart","O monge não falava havia um ano, e aí o celular dele tocou."],
+["inherit","herdar","I was hoping to inherit the house, but I got the parrot.","receive something from someone who died","Eu esperava herdar a casa, mas fiquei com o papagaio."],
+["the good old days","os bons e velhos tempos","Ah, the good old days, when a phone stayed on the wall!","a past that seemed better","Ah, os bons e velhos tempos, quando o telefone ficava na parede!"],
+["conscience","consciência","My conscience won't let me throw out a drawing you made at five.","your inner sense of right and wrong","Minha consciência não me deixa jogar fora um desenho que você fez aos cinco anos."],
+["DNA","DNA","A DNA test showed that my \"Italian\" grandfather was from next door.","the chemical that carries family information","Um teste de DNA mostrou que o meu avô \"italiano\" era da casa ao lado."],
+["toss","jogar (fora ou para cima)","Don't toss those letters in the trash, read them first!","throw carelessly","Não vá jogar essas cartas no lixo, leia primeiro!"],
+["beg","implorar","I beg you, don't play that video of me singing at the party.","ask with great force","Te imploro, não passe aquele vídeo meu cantando na festa."],
+["goodness","bondade","She fed the whole street out of the goodness of her heart.","being good and kind","Ela alimentava a rua inteira pela bondade do seu coração."],
+["it slipped my mind","me fugiu da memória","Your birthday was yesterday? Sorry, it slipped my mind completely.","I forgot it","Seu aniversário foi ontem? Desculpa, me fugiu da memória completamente."],
+["abandon","abandonar","We had to abandon the old car where it died, next to the mango seller.","leave behind for good","Tivemos que abandonar o carro velho onde ele morreu, ao lado do vendedor de manga."],
+["exposure","exposição (ao sol, à luz)","After years of exposure to the sun, the photo shows nothing but a hat.","being left open to light or weather","Depois de anos de exposição ao sol, a foto não mostra nada além de um chapéu."],
+["ash","cinza","A flake of ash from the fire landed on the only copy of the poem.","the gray powder left after burning","Um floco de cinza da fogueira caiu na única cópia do poema."],
+["nerve","coragem (cara de pau)","You've got a lot of nerve asking for that sweater back after nine years!","boldness, often rude","Você tem muita cara de pau de pedir esse suéter de volta depois de nove anos!"],
+["envy","inveja","Your memory for names fills me with envy.","wishing you had what another person has","A sua memória para nomes me enche de inveja."],
+["clear as day","claro como a água","I can see it clear as day: Dad running down the street in one shoe.","very clearly","Vejo claro como a água: o papai correndo na rua com um sapato só."],
+["separation","separação","After a long separation, the two friends argued about the same old thing.","time spent apart","Depois de uma longa separação, os dois amigos discutiram a mesma coisa de sempre."],
+["expose","desmascarar","One photo could expose Uncle Paul's story about winning the race.","show the truth that was hidden","Uma única foto poderia desmascarar a história do tio Paul de que ganhou a corrida."],
+["execution","execução","The idea for the time capsule was great; the execution was a leaking shoebox.","the way a plan is carried out","A ideia da cápsula do tempo era ótima; a execução foi uma caixa de sapatos com goteira."],
+["circumstance","circunstância","Under no circumstance will I wear that yellow suit again.","a condition or situation","Em nenhuma circunstância vou usar aquele terno amarelo de novo."],
+["jet","jato","As a boy, he waved at every jet and was sure the pilot waved back.","a fast plane","Quando menino, ele acenava para todo jato e tinha certeza de que o piloto respondia."],
+["a blast from the past","uma viagem ao passado","That song is a blast from the past! Turn it up!","something that suddenly reminds you of old times","Essa música é uma viagem ao passado! Aumente o volume!"],
+["aside","à parte","Joking aside, I'd give anything to hear her laugh again.","not counting, leaving something out","Brincadeiras à parte, eu daria tudo para ouvir a risada dela de novo."],
+["honor","honra","It's a great honor to receive this cup for thirty years of parking badly.","great respect","É uma grande honra receber esta taça por trinta anos estacionando mal."],
+["engagement","noivado","They announced their engagement to the family, who had known for a year.","an agreement to get married","Eles anunciaram o noivado à família, que já sabia havia um ano."],
+["reckless","imprudente","At eighteen, I was reckless enough to ride a shopping cart downhill.","not caring about danger","Aos dezoito, eu era imprudente a ponto de descer a ladeira num carrinho de mercado."],
+["faithful","fiel","The old dog stayed faithful to the mail carrier who fed him.","loyal","O velho cachorro continuou fiel ao carteiro que lhe dava comida."],
+["take someone back","fazer alguém voltar no tempo","It's amazing how one smell of chalk can take someone back to first grade.","make someone remember the past","É incrível como um cheiro de giz pode fazer alguém voltar no tempo até a primeira série."],
+["lifetime","uma vida inteira","My grandmother saved a lifetime of receipts in cookie tins.","the whole time someone is alive","Minha avó guardou uma vida inteira de recibos em latas de biscoito."],
+["ego","ego","His ego was badly hurt when nobody remembered his famous goal.","your sense of your own importance","O ego dele ficou muito ferido quando ninguém lembrou do seu famoso gol."],
+["obsess","ficar obcecado","Why do you still obsess over a test you took in 2009?","think about something all the time","Por que você ainda fica obcecado com uma prova que fez em 2009?"],
+["stab","facada (pontada)","Seeing my old school turned into a parking lot felt like a stab in the chest.","a sudden sharp pain or wound with a blade","Ver minha antiga escola virar estacionamento foi como uma facada no peito."],
+["irresponsible","irresponsável","Leaving a ten-year-old in charge of the fireworks was completely irresponsible.","not thinking about the results","Deixar uma criança de dez anos cuidando dos fogos foi totalmente irresponsável."],
+["never too late","nunca é tarde","It's never too late to learn to swim; our neighbor started at eighty.","there is still time","Nunca é tarde para aprender a nadar; o nosso vizinho começou aos oitenta."],
+["truly","verdadeiramente","I've never truly forgiven him for eating my chocolate egg in 2012.","really and completely","Nunca o perdoei verdadeiramente por ter comido meu ovo de chocolate em 2012."],
+["undo","desfazer","If only I could undo that message I sent to the whole school!","cancel what has been done","Se ao menos eu pudesse desfazer aquela mensagem que mandei para a escola inteira!"],
+["ultimately","no fim das contas","We argued about the date for hours, but ultimately it didn't matter.","in the end","Discutimos a data por horas, mas no fim das contas não fazia diferença."],
+["precious","precioso","To me, that chipped cup is more precious than gold.","very valuable to someone","Para mim, aquela xícara lascada é mais preciosa que ouro."],
+["instinct","instinto","My first instinct was to hide the diary before my brother saw it.","a natural reaction without thinking","Meu primeiro instinto foi esconder o diário antes que meu irmão visse."],
+["clip","trecho de vídeo","There's a ten-second clip of me at four, biting a candle.","a short piece of film","Tem um trecho de vídeo de dez segundos em que eu, aos quatro anos, mordo uma vela."],
+["what might have been","o que poderia ter sido","She looked at her old ballet shoes and thought about what might have been.","the things that could have happened but did not","Ela olhou as velhas sapatilhas de balé e pensou no que poderia ter sido."]
 ],
 "chunks":[
 ["So did I.","Eu também (no passado)."],
@@ -62,12 +118,20 @@
 ["Why didn't Arthur write to Clara?",["She had asked him not to.","He had lost her address.","Paulo asked him to stop."],""],
 ["How does Clara describe her life?",["Happy, with something she never forgot","Lonely and spent waiting","Too busy to remember anything"],""],
 ["What does Clara's message make Grace think about?",["Someone she hasn't called in a long time","Painting the café door green","Closing the café for good"],""]
-]},
+]
+},
 "pattern":{
 "name":"I would if I could. So did I. I hope not.",
 "en":"English drops words you've already heard and keeps the helping verb: I'd like to (go). I didn't, but she did. To agree, use So did I or Neither can I. After hope and think, use so or not.",
 "pt":"Para não repetir, o inglês corta o verbo principal e deixa o auxiliar: Can you? I can't. She did, too. Para \"eu também\", use so + auxiliar + sujeito; na negativa, neither. O auxiliar tem que combinar com o tempo da frase anterior. Depois de want e would like, o to fica sozinho no fim. \"Espero que não\" é I hope not.",
-"table":[["I'd call if I could.","Eu ligaria se pudesse."],["She waited, and so did he.","Ela esperou, e ele também."],["I can't forget it. Neither can I.","Não consigo esquecer. Nem eu."],["Will she be upset? I hope not.","Ela vai ficar chateada? Espero que não."],["You can come if you want to.","Pode vir se quiser."],["I didn't write, but I should have.","Não escrevi, mas devia."]],
+"table":[
+["I'd call if I could.","Eu ligaria se pudesse."],
+["She waited, and so did he.","Ela esperou, e ele também."],
+["I can't forget it. Neither can I.","Não consigo esquecer. Nem eu."],
+["Will she be upset? I hope not.","Ela vai ficar chateada? Espero que não."],
+["You can come if you want to.","Pode vir se quiser."],
+["I didn't write, but I should have.","Não escrevi, mas devia."]
+],
 "traps":[
 ["I liked it. Me too did.","I liked it. So did I.","\"Eu também\" com auxiliar é So + auxiliar + I. Me too sozinho também serve."],
 ["I hope no.","I hope not.","Para negar uma ideia inteira, use not, nunca no."],
@@ -84,12 +148,150 @@
 ["He promised to write that summer, but he never ___.",["did","was","does"]],
 ["A: Who painted the door? B: Arthur ___.",["did","made","was"]],
 ["I didn't see her, but I wish I ___.",["had","have","am"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Having read the letter, she didn't know what to say",
+"en":"An -ing phrase can replace a whole clause: Walking home, I hummed the song. Having plus the past participle shows the first action was finished: Having read it, she cried. For a negative, put not first. The person doing both actions must be the same.",
+"pt":"É o nosso gerúndio de narrador: depois de ler a carta vira Having read the letter. Serve para texto escrito e história contada com capricho; na conversa, o normal é after I read it. A negativa vem antes de tudo: Not knowing what to say, Not having seen him. E a regra que derruba muita gente: quem faz a ação do -ing tem que ser o sujeito da frase seguinte. Reading the letter, the phone rang daria a entender que o telefone lia.",
+"table":[
+["Having read the letter, she didn't know what to say.","Depois de ler a carta, ela não soube o que dizer."],
+["Not knowing his address, I never wrote back.","Como não sabia o endereço dele, nunca respondi."],
+["Sitting on the old step, he remembered everything.","Sentado no velho degrau, ele se lembrou de tudo."],
+["Having lost the ticket, we watched from outside.","Como tínhamos perdido o ingresso, assistimos do lado de fora."],
+["Not having seen her for years, I almost walked past.","Sem vê-la havia anos, quase passei direto."],
+["Looking back, I was rather reckless.","Olhando para trás, eu era bem imprudente."],
+["Born in a tiny village, she had never seen a jet.","Nascida num vilarejo minúsculo, ela nunca tinha visto um jato."]
+],
+"traps":[
+["No knowing what to do, I waited.","Not knowing what to do, I waited.","A negativa do -ing é com not."],
+["Looking through the box, an old watch fell out.","Looking through the box, I found an old watch.","Quem está olhando precisa ser o sujeito: I. O relógio não olha nada."],
+["Having finish the story, he closed his eyes.","Having finished the story, he closed his eyes.","Depois de having vem o particípio."]
+],
+"drills":[
+["___ spent the whole afternoon in the attic, Nina was covered in dust.",["Having","Have","Had"]],
+["___ sure which key to use, I tried all of them.",["Not being","No being","Not be"]],
+["Having ___ his medal to a stranger, he regretted it for years.",["given","give","gave"]],
+["___ from the hill, the whole town looks like a toy.",["Seen","Seeing","Having see"]],
+["Opening the old tin, ___.",["Grandpa smelled tobacco","the smell of tobacco came out","there was a smell of tobacco"]],
+["___ in that house as a child, she knew every loose board.",["Having lived","Had lived","Have living"]],
+["A: Why didn't you phone him? B: ___ his number, I couldn't.",["Not having","Not had","Having no to"]],
+["Arthur sat by the window, ___ through old photographs.",["flipping","flipped","to flipping"]],
+["It's not uncommon ___ a smell to take you straight back.",["for","of","to"]],
+["No sooner had he thrown the letter away ___ he wanted it back.",["than","when","that"]],
+["The watch is said to ___ belonged to a ship's captain.",["have","has","having"]],
+["You needn't have ___ the old receipts, you know.",["saved","save","saving"]]
+],
+"change":[
+{
+"do":["Start with Having.","Comece com Having."],
+"items":[
+["After he had sold the house, he moved north.",["Having sold the house, he moved north."]],
+["Because she had seen the film before, she fell asleep.",["Having seen the film before, she fell asleep."]],
+["After we had packed everything, we sat on the floor.",["Having packed everything, we sat on the floor."]]
+]
+},
+{
+"do":["Start with Not knowing or Not wanting.","Comece com Not knowing ou Not wanting."],
+"items":[
+["I didn't know the words, so I hummed.",["Not knowing the words, I hummed."]],
+["He didn't want to wake her, so he left a note.",["Not wanting to wake her, he left a note."]],
+["We didn't know it was the last time, so we hardly said goodbye.",["Not knowing it was the last time, we hardly said goodbye.","Not knowing that it was the last time, we hardly said goodbye."]]
+]
+}
+],
+"oral":{
+"do":["Say it like a narrator: Having done that, she left.","Fale como um narrador: Having ..., she left."],
+"items":[
+["She locked the door. Then she left.","Having locked the door, she left.","Depois de trancar a porta, ela foi embora."],
+["She paid the bill. Then she left.","Having paid the bill, she left.","Depois de pagar a conta, ela foi embora."],
+["She said goodbye. Then she left.","Having said goodbye, she left.","Depois de se despedir, ela foi embora."],
+["She found her keys. Then she left.","Having found her keys, she left.","Depois de achar as chaves, ela foi embora."],
+["She finished her tea. Then she left.","Having finished her tea, she left.","Depois de terminar o chá, ela foi embora."],
+["She made her point. Then she left.","Having made her point, she left.","Depois de dar o recado, ela foi embora."],
+["She took one last photo. Then she left.","Having taken one last photo, she left.","Depois de tirar uma última foto, ela foi embora."],
+["She hid the box. Then she left.","Having hidden the box, she left.","Depois de esconder a caixa, ela foi embora."]
+]
+}
+},
+{
+"name":"Strange as it may seem, that very day I can't remember",
+"en":"Moving words to the front gives them weight: Strange as it may seem means although it may seem strange. That I can't explain puts the object first. Very before a noun means exactly that one: the very day. Whatsoever makes a negative total: no idea whatsoever.",
+"pt":"É o jeito de dar ênfase mudando a ordem, como o nosso por estranho que pareça ou aquele dia eu não esqueço. Em Strange as it may seem, o adjetivo vem primeiro, sem as antes dele. Dá para puxar o objeto para a frente: That I can't explain. The very day é o próprio dia, justo aquele, e não o mesmo dia de qualquer jeito. Whatsoever é nenhum mesmo, e aparece quase sempre em frase negativa (às vezes em pergunta), depois do substantivo: no doubt whatsoever.",
+"table":[
+["Strange as it may seem, I've never been back.","Por estranho que pareça, nunca voltei."],
+["Tired as he was, he told the whole story.","Cansado como estava, ele contou a história inteira."],
+["That I can't explain.","Isso eu não sei explicar."],
+["Her face I remember; her name has gone.","Do rosto eu me lembro; o nome sumiu."],
+["That very afternoon the letter arrived.","Justo naquela tarde a carta chegou."],
+["He had no regrets whatsoever.","Ele não tinha arrependimento nenhum."],
+["This is the very bench where we met.","Este é o próprio banco onde nos conhecemos."]
+],
+"traps":[
+["As strange it may seem, I miss that exam.","Strange as it may seem, I miss that exam.","A ordem é adjetivo, as, sujeito e verbo."],
+["I have any idea whatsoever.","I have no idea whatsoever.","Whatsoever não entra numa frase afirmativa como essa: ele reforça uma negação."],
+["He was born in the very year what the school opened.","He was born in the very year that the school opened.","Depois de the very year use that, ou nada."]
+],
+"drills":[
+["___ as it may seem, my happiest memory is a power cut.",["Silly","Sillily","Silliness"]],
+["Much ___ I loved that house, I couldn't keep it.",["as","that","like"]],
+["There was no sound ___ in the whole street.",["whatsoever","whichever","whoever"]],
+["This is the ___ chair your grandfather used to sleep in.",["very","much","same as"]],
+["A: Do you remember the address? B: ___ I've completely forgotten.",["That","What","Which"]],
+["Hard as I ___, the name won't come back to me.",["try","trying","to try"]],
+["I met her on the ___ day I decided to leave.",["very","even","own"]],
+["He has no memory of it ___, which is odd.",["whatsoever","whichever","however much"]],
+["Not only ___ remember the date, he remembered the weather.",["did he","he did","he has"]],
+["Having ___ the song, she was suddenly seven again.",["heard","hear","hearing"]],
+["Old ___ she is, Clara still walks faster than me.",["as","so","like"]],
+["It's ___ unlikely that we'll ever know the truth.",["highly","deeply","bitterly"]]
+],
+"change":[
+{
+"do":["Start with the adjective and as.","Comece com o adjetivo mais as."],
+"items":[
+["Although it sounds odd, I enjoyed the exam.",["Odd as it sounds, I enjoyed the exam.","Odd as it may sound, I enjoyed the exam.","Odd as it might sound, I enjoyed the exam.","Odd though it sounds, I enjoyed the exam.","Odd though it may sound, I enjoyed the exam."]],
+["Although he was young, he understood.",["Young as he was, he understood.","Young though he was, he understood."]],
+["Although it was painful, the visit helped.",["Painful as it was, the visit helped.","Painful as the visit was, it helped.","Painful though it was, the visit helped.","Painful though the visit was, it helped."]]
+]
+},
+{
+"do":["Make it total with whatsoever.","Reforce com whatsoever."],
+"items":[
+["I have no doubt.",["I have no doubt whatsoever.","I have no doubts whatsoever."]],
+["She showed no interest.",["She showed no interest whatsoever."]],
+["There's no reason to be ashamed.",["There's no reason whatsoever to be ashamed.","There's no reason to be ashamed whatsoever."]]
+]
+}
+],
+"oral":{
+"do":["Deny completely: No, ... no ... whatsoever.","Negue por completo, com no ... whatsoever."],
+"items":[
+["Do you have any regrets?","No, I have no regrets whatsoever.","Não, não me arrependo de nada."],
+["Is there any proof?","No, there's no proof whatsoever.","Não, não há prova nenhuma."],
+["Did you get any warning?","No, I got no warning whatsoever.","Não, não recebi aviso nenhum."],
+["Was there any damage?","No, there was no damage whatsoever.","Não, não houve estrago nenhum."],
+["Do you feel any envy?","No, I feel no envy whatsoever.","Não, não sinto inveja nenhuma."],
+["Is there any hurry?","No, there's no hurry whatsoever.","Não, não há pressa nenhuma."],
+["Have you had any news?","No, I've had no news whatsoever.","Não, não tive notícia nenhuma."],
+["Did he show any shame?","No, he showed no shame whatsoever.","Não, ele não mostrou vergonha nenhuma."]
+]
+}
+}
+],
 "sound":{
 "name":"Real speed",
 "en":"At natural speed, words link and weak words shrink. Did you sounds like \"didja\", would have like \"woulda\" and I don't know like \"I dunno\". Listen for the strong words and let the rest pass.",
 "pt":"Na velocidade real, o som de uma palavra gruda na outra e as palavras fracas encolhem. Não tente ouvir uma por uma: pegue as sílabas fortes, que carregam o sentido. Ao falar, ligue a consoante final com a vogal seguinte, como em \"tur-nin\" para turn in, sem colocar \"i\" no meio. Can't costuma ter a vogal cheia; can quase some.",
-"pairs":[["I can go.","I can't go."],["She'd have stayed.","She'd stayed."],["Did you like it?","Do you like it?"],["We were waiting.","We're waiting."],["I should've tried.","I should try."],["He let her go.","He let it go."]],
+"pairs":[
+["I can go.","I can't go."],
+["She'd have stayed.","She'd stayed."],
+["Did you like it?","Do you like it?"],
+["We were waiting.","We're waiting."],
+["I should've tried.","I should try."],
+["He let her go.","He let it go."]
+],
 "say":["So have I.","I would've if I'd known.","Did you ever think about it?","I should've called, but I couldn't have.","She said she wouldn't, but I kind of think she might've."]
 },
 "story":{
@@ -105,11 +307,486 @@
 ["What did Stavros discover?",["He had had the ladder all along.","Petros had sold the ladder.","His wife had hidden the ladder."],""],
 ["How did he try to make amends?",["He took the ladder to Petros's door.","He sent his wife with a letter.","He gave Petros a free haircut."],""],
 ["Why didn't Petros want the ladder?",["He was too old to climb.","He had already bought a new one.","He was still too angry."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"news",
+"title":"The day the sun went out",
+"intro":["Twenty years after a total eclipse, a reporter goes back to two people who were filmed on the day and plays them the tape. Find out how their memories compare with it.","Vinte anos depois de um eclipse total, uma repórter reencontra duas pessoas que foram filmadas naquele dia e mostra a gravação a elas. Descubra se a memória delas bate com o vídeo."],
+"people":{"News reader":"george","Reporter":"kate","Mr. Parker":"walter","Mrs. Diaz":"priya"},
+"before":[
+["eclipse","eclipse"],
+["anniversary","aniversário (de um acontecimento)"],
+["footage","imagens gravadas"],
+["stampede","estouro, correria de animais"],
+["recall","lembrar, recordar"]
+],
+"lines":[
+["News reader","It's twenty years to the day since the sky over this county turned black at a quarter past one in the afternoon.",""],
+["News reader","The eclipse lasted under three minutes. People have been talking about it ever since, and this week the town is marking the anniversary.",""],
+["News reader","Thousands gathered to watch. Our cameras were there too, and our reporter has been tracking down some of the faces in that footage. Kate?",""],
+["Reporter","Thanks. I'm standing in the same field on Miller's Farm, where about three hundred people spread out their blankets that day.",""],
+["Reporter","There's a stall selling special glasses, a school choir, and a man who'll sell you a shirt that says, I saw it.",""],
+["Reporter","Ask anybody local and they'll tell you exactly where they were. Mr. Parker, where were you?",""],
+["Mr. Parker","Right here, by this gate. I recall it as clear as day. Well, as clear as night, ha.",""],
+["Reporter","What happened when it went dark?",""],
+["Mr. Parker","Total silence. The birds stopped. And then this enormous black horse came out of nowhere, galloping straight at the crowd.",""],
+["Reporter","In the dark?",""],
+["Mr. Parker","Pitch dark. People screaming, running. My daughter was six. I grabbed that horse by the neck and turned it, just before it reached her.",""],
+["Reporter","That must have been terrifying.",""],
+["Mr. Parker","You don't think. Instinct takes over.",""],
+["Reporter","Did anybody get hurt?",""],
+["Mr. Parker","Thankfully, no. Could've been a stampede. They should've put my name in the paper, but I'm not one to complain.",""],
+["Reporter","Mrs. Diaz, you were here as well. Do you remember a horse?",""],
+["Mrs. Diaz","I remember the cold. It got cold so fast, and the street lights came on by themselves. And my husband held my hand, which he didn't go in for.",""],
+["Reporter","And the horse?",""],
+["Mrs. Diaz","He's told it so often at the post office that I've started to see it myself.",""],
+["Mr. Parker","You were lying flat on a blanket. You saw the sky and nothing else.",""],
+["Mrs. Diaz","Maybe so. It was a lovely sky.",""],
+["Reporter","Well, we have the tape. It hasn't been shown since the week it was recorded. Would you both like to see it?",""],
+["Mr. Parker","Please. My grandchildren think I make it up.",""],
+["Reporter","Here we go. That's one o'clock. There's the gate. Is that you, in the orange hat?",""],
+["Mr. Parker","That's me. Look at all that hair.",""],
+["Reporter","Your wife's handing you a sandwich and telling you not to look straight at the sun.",""],
+["Mr. Parker","She was always saying that. Well. Not always. Just that day, I suppose.",""],
+["Reporter","And now it's getting dim. Listen.",""],
+["Mr. Parker","That's strange. Are those birds now, or then?",""],
+["Reporter","On the tape. And that's your voice. You're saying, well, I thought it'd be darker than this.",""],
+["Mr. Parker","Did I?",""],
+["Reporter","And there's the horse.",""],
+["Mr. Parker","Ha! What did I tell you?",""],
+["Mrs. Diaz","That's not a horse, that's a pony.",""],
+["Mrs. Diaz","It's the little brown one from the farm. It's walking. It's eating somebody's sandwich.",""],
+["Reporter","Then a man in an orange hat takes a step back.",""],
+["Mr. Parker","Two steps.",""],
+["Reporter","Two steps back, and sits down in a picnic.",""],
+["Mr. Parker","Well. That must be another part of the day.",""],
+["Reporter","The tape runs for another twenty minutes, I'm afraid. No other animals.",""],
+["Mr. Parker","Could be there was a second horse. Behind the camera.",""],
+["Mrs. Diaz","Oh, give it up, Ed.",""],
+["Mr. Parker","Where's my daughter?",""],
+["Reporter","There. On your shoulders, at the end. Looking up.",""],
+["Mr. Parker","...Oh. Look at her. I'd forgotten I carried her. She was so light.",""],
+["Mrs. Diaz","And who's that, next to the red blanket?",""],
+["Reporter","I think that's you.",""],
+["Mrs. Diaz","That's Roberto holding my hand. So that did happen. I wasn't sure any more.",""],
+["Mr. Parker","Could I have a copy of that? Just the end. You can lose the pony.",""],
+["Reporter","They say a story grows a little every time you tell it. In this field, one has grown about two feet at the shoulder. Back to the studio.",""],
+["News reader","Thank you, Kate. I was there myself, and I distinctly remember it being a very large pony.",""]
+],
+"gist":[
+["What does the old tape show about Mr. Parker's story?",["It has grown far more dramatic than what really happened.","It's completely invented, since there was no animal.","It's accurate, and the others had forgotten it."],"O que a fita antiga mostra sobre a história do Sr. Parker?"],
+["How do the two feel after watching?",["Moved by small things they'd half forgotten","Angry that the tape was shown to them","Bored, because nothing happens on it"],"Como os dois se sentem depois de assistir?"]
+],
+"detail":[
+["Why is the reporter in the field today?",["It's the anniversary of a total eclipse.","A horse has escaped from a local farm.","The farm is about to be sold."],"Por que a repórter está no campo hoje?",0,5],
+["What does Mr. Parker say he did?",["Turned a running horse away from his child","Led the frightened crowd out of the field","Filmed a horse galloping in the dark"],"O que o Sr. Parker diz que fez?",6,12],
+["What does Mrs. Diaz mainly remember?",["The cold and her husband holding her hand","The silence and the birds coming back","The screams and people running"],"O que a Sra. Diaz mais lembra?",15,20],
+["What did Mr. Parker actually say as it got dim?",["That he'd expected it to be darker","That everyone should watch out","That he couldn't see his daughter"],"O que o Sr. Parker disse de verdade quando escureceu?",23,30],
+["What really happens with the animal?",["He steps away from a pony and falls into a picnic.","He holds a pony by the neck until it calms down.","A pony knocks his daughter off his shoulders."],"O que acontece de verdade com o animal?",31,38],
+["What had Mr. Parker forgotten?",["That he'd carried his daughter on his shoulders","That he'd had lunch before it got dark","That Mrs. Diaz had been sitting beside him"],"O que o Sr. Parker tinha esquecido?",42,48]
+],
+"catch":[
+[5,"they'll tell you"],
+[11,"must have been"],
+[18,"told it so often"],
+[22,"make it up"],
+[29,"thought it'd be"],
+[44,"I'd forgotten"]
+],
+"fast":[
+[8,"came out of nowhere","kei-mau-dov-nôu-uér","O m de came liga em out, e o t vira um d rápido antes de of."],
+[22,"make it up","mei-ki-dâp","O k passa para it e o t vira um d rápido antes de up."],
+[32,"What did I tell you","uó-di-dai-tel-iu","O t de what some dentro do d de did."]
+],
+"talk":[
+["Is there a family story that gets bigger every time it's told?","","My uncle's fish. The first time I heard it, he'd caught something about the size of his forearm on a trip with my grandfather. By last Christmas it was as long as the table and had nearly pulled the boat over. There's a photo somewhere, but nobody's in a hurry to find it. I think we'd all be a bit disappointed. The story is really about him missing his father.",""],
+["Would you like to see a video of a day you remember well? Why or why not?","","I'm not sure I would. I have a very warm memory of a beach holiday when I was seven, with long afternoons and everybody getting along. A video would probably show my parents arguing about the sunscreen and me crying over an ice cream. On the other hand, I'd love to hear my grandmother's voice again, and for that I'd put up with any amount of truth.",""]
+]
+},
+{
+"kind":"argument between friends",
+"title":"You were the one crying",
+"intro":["Leo and Nina are remembering the first concert they went to together, and their versions don't match at all. Find out what settles the argument.","O Leo e a Nina estão lembrando o primeiro show a que foram juntos, e as duas versões não batem de jeito nenhum. Descubra o que resolve a discussão."],
+"people":{"Leo":"leo","Nina":"nina"},
+"before":[
+["encore","bis"],
+["railing","grade de proteção"],
+["drummer","baterista"],
+["sidewalk","calçada"],
+["sold out","esgotado"]
+],
+"lines":[
+["Leo","This song. Listen. This takes me back. The Paper Lanterns, the night you cried.",""],
+["Nina","The night who cried?",""],
+["Leo","You. During this one. Big, silent tears.",""],
+["Nina","This one? I don't even like this one that much.",""],
+["Leo","You didn't have to like it. It got you.",""],
+["Nina","Leo, you were the one crying. I gave you my sleeve.",""],
+["Leo","I gave you my sleeve!",""],
+["Nina","Okay, stop. Start from the beginning. What do you think happened?",""],
+["Leo","What I know happened. It was November, it was at the old Regal, we had seats upstairs.",""],
+["Nina","Seats? We were standing. I was right at the front, holding the railing.",""],
+["Leo","There's no railing.",""],
+["Nina","There was a railing and I held it. My hands smelled of metal all night.",""],
+["Leo","That's very specific.",""],
+["Nina","Because it's true. And you were behind me, complaining about your feet.",""],
+["Leo","I complain about my feet at everything. That proves nothing.",""],
+["Nina","All right, what was I wearing?",""],
+["Leo","My scarf. Which I never got back, by the way.",""],
+["Nina","That part's true.",""],
+["Nina","And the singer had a red jacket.",""],
+["Leo","Green. He had a green shirt, and halfway through he broke a string and told that story about his dog.",""],
+["Nina","The dog story, yes! See, you remember the dog.",""],
+["Leo","A dog that could turn on the TV.",""],
+["Nina","And only for cooking shows. Everybody laughed, and the drummer fell off his chair.",""],
+["Leo","Of course I remember the dog. And for the encore they played this again, slowly, and that's when you went.",""],
+["Nina","I didn't go anywhere.",""],
+["Leo","Cried. Went. I looked over and your face was completely wet.",""],
+["Nina","It was hot in there!",""],
+["Leo","In November?",""],
+["Nina","A thousand people, jumping. The walls were sweating.",""],
+["Leo","People didn't jump. It's not that kind of band. They sort of sway.",""],
+["Nina","Maybe you weren't looking. Maybe your eyes were full of tears.",""],
+["Leo","My eyes were fine. I had a perfect view. I could see the whole stage, the lights, the back of your head.",""],
+["Nina","From a seat next to mine? How could you see the back of my head?",""],
+["Leo","I'm tall.",""],
+["Leo","Okay. Right, I've got an idea. I took a picture that night. I remember taking it.",""],
+["Nina","You never delete anything. Find it.",""],
+["Leo","Give me a second. Twenty-two thousand photos. Bike wheel, bike wheel, sandwich, bike wheel... Here. November twelfth.",""],
+["Nina","Show me.",""],
+["Leo","Wait. That can't be right.",""],
+["Nina","Give it here. That's us. That's definitely us.",""],
+["Leo","That's us on the sidewalk.",""],
+["Nina","Sitting on the sidewalk. Under one umbrella. Eating fries.",""],
+["Leo","My umbrella.",""],
+["Nina","The broken one. And I'm wearing your scarf, so you got one thing right.",""],
+["Leo","What time was this?",""],
+["Nina","Nine forty. And look behind us. The door of the Regal, and a big sign.",""],
+["Leo","Sold out.",""],
+["Nina","Leo. We didn't get in.",""],
+["Leo","Of course we got in. The dog story. The green shirt.",""],
+["Nina","I know. I can see the green shirt. I can hear him laughing. It's all in there, Leo, it's so clear.",""],
+["Nina","Is there a video of it? Online?",""],
+["Leo","There's a... a whole video of that show. I've watched it a few times.",""],
+["Nina","How many is a few?",""],
+["Leo","Enough to think I had a seat upstairs.",""],
+["Nina","And I watched it on your couch. Oh, no. There's your railing. The camera's right behind it.",""],
+["Leo","So what did we actually hear?",""],
+["Nina","The drummer, mostly. Through the wall. You put your ear against it.",""],
+["Leo","And the crying?",""],
+["Nina","Look at the picture. Somebody's eyes are red.",""],
+["Leo","Mine or yours?",""],
+["Nina","Both. It says on the bag. Extra hot sauce.",""],
+["Leo","I'm not telling anyone this.",""],
+["Nina","You've been telling people you saw them ever since. You told Grace it changed your life.",""],
+["Leo","Then I'm certainly not telling anyone this.",""],
+["Nina","It was a lovely night, though. Wasn't it?",""],
+["Leo","The bit we had? It was the best concert I never went to.",""]
+],
+"gist":[
+["What does the photo prove?",["Neither of them ever got into the concert.","Leo's version of the evening was the right one.","Nina went to the concert without Leo."],"O que a foto prova?"],
+["Where did their detailed memories probably come from?",["A recording of the show that they watched later","A concert they'd gone to the year before","Stories told by a friend who was inside"],"De onde provavelmente vieram as lembranças cheias de detalhes?"]
+],
+"detail":[
+["What do they disagree about first?",["Which of the two cried","Which song was playing","Who paid for the tickets"],"Sobre o que eles discordam primeiro?",0,7],
+["How does Nina describe where she was?",["Standing at the front, holding a railing","Sitting upstairs next to Leo","Leaning against the wall at the back"],"Como a Nina descreve o lugar onde estava?",8,13],
+["Which detail do they both remember?",["The singer's story about his dog","The color of the singer's clothes","The way the crowd was jumping"],"De que detalhe os dois se lembram?",18,25],
+["How does Leo suggest they settle it?",["By finding a photo he took that night","By asking someone else who was there","By checking the tickets he's kept"],"Como o Leo sugere resolver a questão?",34,38],
+["What does the sign behind them say?",["That there were no tickets left","That the show had been canceled","That food wasn't allowed inside"],"O que diz o cartaz atrás deles?",40,46],
+["What explains the red eyes?",["The sauce on what they were eating","The sad song at the end of the show","The cold rain under the umbrella"],"O que explica os olhos vermelhos?",55,60]
+],
+"catch":[
+[0,"takes me back"],
+[5,"were the one"],
+[23,"that's when"],
+[38,"can't be right"],
+[39,"Give it here"],
+[47,"didn't get in"]
+],
+"fast":[
+[0,"takes me back","teiks-mi-bék","As três palavras saem juntas, sem pausa, e me fica fraquinho."],
+[39,"Give it here","gui-vit-rir","O v de give passa para it."],
+[48,"got in","gó-din","O t entre vogais vira um som rápido, parecido com o nosso r de caro."]
+],
+"talk":[
+["Do you and a friend remember the same event differently?","","My best friend insists that we met at a swimming class when we were eight. I'm absolutely certain it was at her neighbor's birthday, because I remember a purple cake. We've been arguing about it for years, and neither of us has any evidence. Our mothers were consulted, and they came up with a third version involving a dentist. We've agreed to stop asking them.",""],
+["Do photos and videos help your memory or replace it?","","A bit of both, I think. A photo can bring back a whole afternoon that had completely slipped my mind, including things outside the frame, like a smell. But there are moments from my childhood that I'm fairly sure I only remember because there's a video of them. I even see myself from outside, which is impossible. So now, at a concert or a party, I try to take one picture and then put the phone away.",""]
+]
+}
+],
+"reading":{
+"kind":"literary short story",
+"title":"The marks on the wall",
+"voice":"grace",
+"text":[
+["The buyers wanted the house empty by Friday, and by Wednesday afternoon it nearly was. Helena walked through it with the keys in her hand, although every door stood open. Without furniture the rooms were smaller than she had promised the young couple, and much louder. Her sandals on the tiles sounded like two people.",""],
+["It was January in Olinda, and Carnival was still some weeks off, but somewhere down the hill a group had begun to practice. She could not hear the song. Only the big drums reached her, slow and regular, arriving a little after they had been struck.",""],
+["She began in the front room. At the top of the doorframe there was a dent, deep enough to take her thumb. Her father had made the giant figures that sway through the streets at Carnival, with their painted faces and long loose arms, and one year he had tried to bring a finished mayor out through this door standing up. The mayor lost his nose. The house kept the shape of it.",""],
+["Below, on the floor, four pale dots showed where the sewing machine had stood. Her mother had dressed those giants from that chair, thirty meters of cloth at a time, and had eaten her lunch there with the plate on her knees. Helena stepped around the dots. There was no longer anything to walk into.",""],
+["In the back bedroom a square of wall was paler than the rest. A saint had hung there, then a soccer team, then, for one long and terrible year when she was fifteen, a singer with wet hair. Her father had not said a word about the singer. He had merely come in one evening and stood looking at him, with real interest, for several minutes. The poster was gone by Sunday.",""],
+["The kitchen held the most. A black half moon on the counter, from the day she had set down the coffee pot while reading a letter from a university. A hook where a bird cage had been, although the bird, having worked out the latch, had not stayed long. A long scratch at dog height. The dog's name came to her at once, and the face of the boy next door did not, though she had once meant to marry him.",""],
+["She opened the drawer under the counter out of habit. It should have been empty. At the back she found a birthday candle in the shape of a number seven, burned halfway, and a key that fitted nothing she knew. She kept the candle. She stood turning the key over for some time, and then she put it back, because it might be theirs now.",""],
+["Her phone buzzed. It was her daughter, asking from São Paulo whether there was anything worth keeping. Helena looked around at the walls. \"Nothing you can carry,\" she wrote, and then deleted it, because it sounded like something from a soap opera, and wrote, \"The big pot.\"",""],
+["She had left the pantry to the end. Inside, on the frame, was the ladder of pencil lines that every visitor had been shown. Helena at two, at three, at five. The lines climbed in her mother's neat figures, with the year beside each one, until 2001, when Helena was taller than anybody cared to measure and it stopped being interesting.",""],
+["The other side of the frame had always been behind a shelf. The shelf had come down that morning.",""],
+["There were lines here too. The first was level with her chin and said 1987, the year the measuring began. Beside it, in the same neat figures, her mother had written \"me.\" The next said 2001, me, and was a finger lower. Then 2008. Then 2015, after the first fall, lower again, and drawn by someone who could no longer manage a straight stroke. The last was from the winter before she died. It came to Helena's mouth.",""],
+["So all the time that one side had been going up, the other had been quietly coming down, and her mother, who announced everything, who could not buy fish without telling the street, had stood in here alone with a book on her head and a pencil, and had not mentioned it once.",""],
+["She put her finger on 2015. She had spent a whole week in the house that winter. She remembered complaining that the top shelves were empty and everything was crowded down below, where you had to bend. Her mother had said she was reorganizing.",""],
+["The drums stopped. Someone down the hill shouted something, there was laughter, and they started again from the beginning.",""],
+["When the couple came for the keys, the young man asked whether she minded if they painted. Of course not, she said. It was their house. He was already talking about white, white everywhere, to make the rooms look bigger. She agreed that it would. She showed them the trick with the bathroom window and where to turn off the water.",""],
+["At the door she stopped. \"There's a place inside the pantry,\" she said. \"You could put the shelf back.\" The woman, who was expecting and stood with one hand on the small of her back, looked at her for a moment, and then at her husband. \"We could put the shelf back,\" she said.",""]
+],
+"before":[
+["doorframe","batente da porta"],
+["dent","amassado, marca funda"],
+["sewing machine","máquina de costura"],
+["latch","trinco"],
+["pantry","despensa"],
+["stroke","traço"]
+],
+"gist":[
+["What is Helena doing as she walks through the house?",["Reading her family's past in the marks left behind","Checking what must be repaired before the sale","Looking for an object that her daughter asked for"],"O que Helena faz ao andar pela casa?"],
+["What does she discover at the end of her tour?",["A sign that her mother had been getting smaller","A letter that her mother had never sent to her","A proof that her father had measured her secretly"],"O que ela descobre no fim do passeio?"]
+],
+"detail":[
+["How did the dent at the top of the door get there?",["A very large Carnival figure hit the frame.","A group of drummers came too close to it.","Her mother moved a heavy machine carelessly."],"Como surgiu a marca no alto da porta?",2],
+["Why did the poster of the singer disappear?",["Her father's silent attention made her feel awkward.","Her father ordered her angrily to take it down.","Her mother replaced it with a picture of a saint."],"Por que o pôster do cantor sumiu?",4],
+["What can we infer about the letter from the university?",["It was so important that she forgot what she was doing.","It said that she had not been accepted to study there.","It arrived on the same day that the bird escaped."],"O que se deduz sobre a carta da universidade?",5],
+["Why does Helena change her reply to her daughter?",["Her first answer seemed too dramatic.","Her first answer was not true at all.","Her daughter would not have understood it."],"Por que Helena muda a resposta para a filha?",7],
+["Why had Helena never seen the second set of lines?",["They had been hidden behind a piece of furniture.","They had been painted over by her mother.","They were too high for her to notice them."],"Por que Helena nunca tinha visto as outras marcas?",9],
+["What surprises her most about her mother's lines?",["That such an open woman kept this to herself","That her mother was able to write so neatly","That the lines had been started before her birth"],"O que mais a surpreende nas marcas da mãe?",11],
+["What does the woman's last sentence mean?",["They will protect the marks from the paint.","They need more space to keep their food.","They have decided not to buy the house."],"O que significa a última frase da mulher?",15]
+],
+"truth":[
+["Helena's father built large figures for Carnival.","","true","He had made the giant figures that sway through the streets."],
+["The boy next door knew that Helena wanted to marry him.","","not said","We only learn that she once meant to marry him, not whether he knew."],
+["The bird lived in the kitchen for many years.","","false","Having worked out the latch, it had not stayed long."],
+["Helena objects to the buyers painting the house.","","false","She says of course not, and that it is their house."],
+["The couple are going to have a child.","","true","The woman is expecting."]
+],
+"guess":[
+["sway",2,["move slowly from side to side","stand completely still","run very fast"]],
+["merely",4,["only","angrily","finally"]],
+["worked out",5,["understood how to use","become too big for","broken into pieces"]],
+["expecting",15,["going to have a baby","waiting for a visitor","hoping for a lower price"]]
+],
+"talk":[
+["Why do you think her mother never talked about the lines?","","Maybe she didn't want anyone to worry. She told the street about fish because fish didn't matter. Getting smaller is different, it's about getting old, and once you say it, people start treating you as fragile. But I also think she didn't really hide it. She wrote it on the same doorframe, one step away, as if she expected her daughter to move that shelf one day.",""],
+["Which mark in your home would tell a story to a stranger?","","There's a round burn on our kitchen table that my mother still blames on me. I was about nine, I wanted to surprise her with breakfast, and I put a hot pan straight on the wood. A stranger would just see damage. For us it's the day we ate cold eggs and she laughed and shouted at the same time. We could sand it off, but nobody has ever suggested it.",""]
+]
+},
+"writing":{
+"kind":"profile",
+"title":["A profile of an older person","Um perfil de uma pessoa mais velha"],
+"situation":["A former pupil writes about her swimming teacher for the neighborhood magazine.","Uma ex-aluna escreve sobre a professora de natação dela para a revista do bairro."],
+"model":[
+["Introduce the person with something one can see or hear.","Apresente a pessoa com algo que dê para ver ou ouvir.","Anyone who learned to swim in our neighborhood after 1985 did it with Mrs. Novak shouting \"Kick!\" from the side of the pool. At seventy-nine she still has the voice, and very little patience for being called an inspiration."],
+["Reveal a surprising fact from the past.","Revele um fato surpreendente do passado.","The surprise is that she could not swim herself until she was thirty-one. Having grown up far from the sea, she thought of water as something you drank."],
+["Tell the turning point.","Conte o momento de virada.","Then one afternoon her small son slipped into a neighbor's pool, and all she could do was scream until a stranger jumped in. \"I have never felt so useless,\" she says, and for once she is not smiling. She took lessons secretly, at night, and within five years she was giving them."],
+["Say what the person would do differently.","Diga o que a pessoa faria diferente.","Asked what she would do differently, she does not hesitate. She would be gentler with the frightened ones in her early years. One boy never came back, and she can still see the color of his towel."],
+["End with what the person would not change.","Termine com o que ela não mudaria.","What would she not change? The free Saturday class. She has no doubts whatsoever about that one. It has survived three mayors, two leaks and a winter without heating. Strange as it may seem for such a loud woman, her favorite moment is a silent one, when a child lets go of the edge and notices, too late to be afraid, that the water is holding him up."]
+],
+"modelPt":"",
+"phrases":[
+["Anyone who... in our neighborhood...","Qualquer pessoa que... no nosso bairro..."],
+["Having grown up..., she...","Por ter crescido..., ela..."],
+["The turning point came when...","O momento de virada foi quando..."],
+["Asked what he would do differently,...","Quando perguntam o que faria diferente, ..."],
+["Looking back,...","Olhando para trás, ..."],
+["He has no regrets whatsoever about...","Ele não se arrepende nem um pouco de..."],
+["What would she not change?","O que ela não mudaria?"],
+["Strange as it may seem,...","Por estranho que pareça, ..."]
+],
+"correct":[
+["She married with a sailor.",["She married a sailor.","She got married to a sailor.","She was married to a sailor."],"Casar com é marry somebody ou get married to."],
+["He started working when he had fourteen.",["He started working when he was fourteen.","He started working at fourteen.","He started working at the age of fourteen.","He started working when he was fourteen years old."],"Idade é com be, também no passado."],
+["Having grew up on a farm, she loves animals.",["Having grown up on a farm, she loves animals."],"Depois de having vem o particípio: grown."],
+["He still lives in the same house that he was born.",["He still lives in the same house that he was born in.","He still lives in the same house where he was born.","He still lives in the same house in which he was born.","He still lives in the same house he was born in."],"Falta o in de born in. Outra saída é usar where."],
+["If he was born today, he will be a scientist.",["If he was born today, he would be a scientist.","If he were born today, he would be a scientist."],"Situação imaginária: would, não will."],
+["He retired of the bank in 1993.",["He retired from the bank in 1993."],"Aposentar-se de um lugar é retire from."]
+],
+"change":[
+{
+"do":["Shorten the first part: start with Having or Not knowing.","Encurte a primeira parte: comece com Having ou Not knowing."],
+"items":[
+["She had lost her job, so she drove a van.",["Having lost her job, she drove a van."]],
+["He had left school early, so he read at night.",["Having left school early, he read at night."]],
+["She didn't know what to do, so she asked for help.",["Not knowing what to do, she asked for help."]]
+]
+},
+{
+"do":["Make it stronger: change the word order or use whatsoever. In the last one, start with That.","Deixe mais forte: mude a ordem das palavras ou use whatsoever. Na última, comece com That."],
+"items":[
+["It may seem strange, but she hates the beach.",["Strange as it may seem, she hates the beach.","Strange though it may seem, she hates the beach."]],
+["He has no regrets at all.",["He has no regrets whatsoever."]],
+["I can't explain that.",["That I can't explain."]]
+]
+}
+],
+"plan":[
+["Who is the person, and what does one notice first?","Quem é a pessoa, e o que se nota primeiro?"],
+["What was the turning point in that life?","Qual foi o momento de virada nessa vida?"],
+["What would the person do differently?","O que a pessoa faria diferente?"],
+["What would the person never change?","O que a pessoa nunca mudaria?"]
+],
+"task":["Write a profile of an older person you know: a turning point, something they would do differently and something they would not change.","Escreva o perfil de uma pessoa mais velha que você conhece: um momento de virada, algo que faria diferente e algo que não mudaria."],
+"length":[180,250],
+"use":["turning point","Having","would","whatsoever","still"],
+"check":[
+["Can the reader picture the person after the first paragraph?","Dá para imaginar a pessoa depois do primeiro parágrafo?"],
+["Do we hear the person's own words at least once?","A gente ouve as palavras da própria pessoa pelo menos uma vez?"],
+["Is the turning point a scene and not a summary?","O momento de virada é uma cena, e não um resumo?"],
+["Did you show what the person is like without calling them amazing?","Você mostrou como a pessoa é sem chamar de incrível?"],
+["After Having, is it really the same subject that follows?","Depois de Having, o sujeito da frase é quem fez aquela ação?"]
+],
+"sample":"My neighbor Mr. Adams is seventy-six, grows the ugliest and best tomatoes on our street and has kept every bus ticket since 1971. Until last month I thought that was all there was to know.\n\nHaving left school at fourteen, he spent twenty-two years behind a counter at a bank, counting other people's money and, as he puts it, his own days. The turning point came in 1993, when the branch closed. Not knowing what else to do, he took a temporary job driving a library van to villages with no bookstore. He stayed until he retired. \"That very first morning,\" he told me, \"a woman was waiting in the rain with a bag of books that were two years late.\" He let her off the fine and lent her three more.\n\nIf he could do one thing differently, he would go back to school while his wife was still alive to see it. He says this quickly and then offers you a tomato.\n\nWhat he would not change is the van. He has no regrets whatsoever about earning less for it. People still stop him at the market to tell him which book he chose for them, and, strange as it may seem, he usually remembers it before they do.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The box of old things","A caixa de coisas velhas"],
+"partner":"arthur",
+"name":"Arthur",
+"place":["At the café, Arthur is sorting a box of old objects and throwing most of them away.","No café, o Arthur está mexendo numa caixa de coisas antigas e jogando quase tudo fora."],
+"goal":["Ask about the objects, question his memory gently and persuade him to save one.","Pergunte sobre os objetos, questione a memória dele com jeito e convença-o a guardar um."],
+"swap":["Call a ticket, a pencil and a key garbage. Tell them not to be surprised.","Say old people need few things, and this bus ticket has no meaning.","Say you think it was the beach in 1970, rainy and horrible.","Admit your nose got burned, so maybe it was sunny. Still throw the ticket away.","Say it opened your first home, now knocked down, so it is useless.","Call that silly, and show a dirty recipe card with difficult handwriting.","Say your mother wrote it, a lemon cake, but forgot the baking time.","Agree to save just one object, and make them choose.","Agree to keep it, blame them, and say they must bravely taste the cake."],
+"turns":[
+["Rubbish, rubbish, rubbish. A bus ticket, a blunt pencil, a key to nothing. Don't look so shocked.","",["Ask why he's throwing it all away.",""],"Having seen you with that box all week, I didn't expect this. Why the sudden clear-out?",""],
+["At my age one travels light. Take this ticket. It means nothing whatsoever.","",["Ask where the ticket is from.",""],"Strange as it may seem, people don't usually keep meaningless tickets. Where did you go with it?",""],
+["The seaside, nineteen seventy. I think. It rained all day and I had a perfectly miserable time.","",["Gently remind him that he once mentioned a sunburn there.",""],"Are you sure it rained? Last week you told me about the sunburn you got at the seaside.",""],
+["Hmm. Come to think of it, I did come home with a red nose. Perhaps the sun came out. Well, the ticket still goes.","",["Ask about the key.",""],"Fair enough. What about that key? Don't you want to know what it opened before you throw it out?",""],
+["My first front door. The house was knocked down years ago. A key without a door is just metal.","",["Say why you think it's more than that.",""],"I'm not so sure. Holding it, you remembered the house at once. That very key takes you back.",""],
+["Sentimental nonsense. And this? A recipe card, stained, in a hand I can barely read.","",["Guess or ask whose writing it is.",""],"Looking at how carefully it's written, I'd say someone close to you wrote it. Whose writing is it?",""],
+["My mother's. Lemon cake. She never wrote down how long to bake it. Typical.","",["Persuade him to keep the card.",""],"That one you can't throw away. Once it's gone, there's no undoing it, and we could try baking it.",""],
+["Hmm. I'll keep one thing, to shut you up. But you choose. Which is it to be?","",["Choose one and explain why.",""],"Knowing you'd miss it, I'd save the recipe. A key just sits there, but a cake brings people around a table.",""]
+],
+"end":["Done. It stays, and I'll blame you for it. And whatever you picked, you're tasting that cake. Bring a strong stomach.",""]
+},
+{
+"title":["Streets that changed","Ruas que mudaram"],
+"partner":"clara",
+"name":"Clara",
+"place":["You're walking through old Recife with Clara, who shows you streets that aren't what they were.","Você caminha pelo Recife antigo com a Clara, que mostra ruas que já não são as mesmas."],
+"goal":["Imagine what will be left of today, and compare it with her youth.","Imagine o que vai sobrar de hoje e compare com a juventude dela."],
+"swap":["Point to a drugstore. Say it was a cinema where you saw your first film.","Say you forgot its name, but remember popcorn smell and painful shoes.","Agree. Say people once chatted outside at night, and ask if young people do.","Ask if they will miss these days when they are your age.","Ask which things around you will still exist half a century from now.","Ask what they hope to have done one day, not what sounds right.","Say you lost a friend waiting for a letter. Ask if they would have waited.","Ask if someone aged sixty-nine is too old to try things.","Say maybe you do, and invite them to an ice cream shop, hopefully unchanged."],
+"turns":[
+["See that pharmacy? It was a movie theater. I saw my first movie there, clear as day in my head.","",["React and ask what she saw there.",""],"Having walked past it so many times, I'd never have guessed. What was the first film you saw?",""],
+["I couldn't even tell you the title now. What I remember is the smell of popcorn and my shoes hurting.","",["Say what takes you back in a similar way.",""],"It's funny what stays. For me it's the smell of rain on hot streets. It takes me right back to childhood.",""],
+["I know what you mean. We didn't have much, but we talked on the doorstep until late. You young ones don't, do you?","",["Agree or disagree and compare.",""],"Not as much, I admit. We talk all day on our phones, though sitting outside together isn't the same.",""],
+["And when you're my age, what will you call the good old days? These ones?","",["Say what you might miss one day.",""],"Oddly enough, I probably will. I might even miss waiting for the bus with my friends.",""],
+["Look around you. In fifty years, what on this street will still be standing?","",["Speculate about what will survive.",""],"The church and those big old trees, I'd say. The phone shops will have disappeared altogether.",""],
+["And you? What will you have done, looking back? Not what you ought to say. What you hope.","",["Say what you hope you'll have done.",""],"I hope I'll have seen a bit of the world and kept my friends. Having lost touch with some already, I know it takes effort.",""],
+["Hold on to your friends. I let one go for a lifetime, waiting for a letter. Would you have waited?","",["Answer honestly and kindly.",""],"I don't think so. Not knowing would have driven me mad, so I'd have written first. But times were different.",""],
+["Different, yes. Is it too late to do things, do you think, at sixty-nine?","",["Encourage her.",""],"Not at all. It's never too late. The very fact that you're asking tells me you've got something in mind.",""]
+],
+"end":["Perhaps I have. Come along. There's an ice cream shop that hasn't changed at all. I hope.",""]
+}
+],
+"fluency":{
+"questions":[
+["Which song takes you straight back to a particular summer?","","A very silly one about a dancing crab. I hear two notes and I'm eight again, covered in sand.",""],
+["Is your memory good, or do you just sound sure?","","I just sound sure. My sister has photographs that prove I've been wrong for years.",""],
+["What would you tell the you of five years ago?","","Stop worrying about that exam, and cut your own hair less often. Neither piece of advice would be followed.",""],
+["What do you find impossible to throw away?","","Tickets, shells and cables for machines I no longer own. Never say you won't need one.",""],
+["Which scientific discovery would you like to witness in your lifetime?","","Finding life somewhere else in the galaxy, even if it's only something like mold. I'd still stay up all night.",""],
+["Have you ever had a strong instinct that turned out right?","","Once I turned back to check the stove, and it was on. The other fifty times it wasn't.",""],
+["What did you once want to be that now seems funny?","","A lighthouse keeper. Looking back, I think I mostly wanted a house where nobody could ask me to tidy up.",""],
+["Is there something you're glad you never gave up on?","","Swimming. I was hopeless for a whole year, and now it's the one time my head goes quiet.",""]
+],
+"talk":{
+"topic":["Something I would put in a box for fifty years","Algo que eu guardaria numa caixa por cinquenta anos"],
+"points":[
+["What you'd put in","O que você colocaria"],
+["The story behind it","A história por trás"],
+["Who might open the box","Quem poderia abrir a caixa"],
+["What you hope they'd understand","O que você espera que entendam"]
+],
+"useful":[
+["Strange as it may seem,...","Por mais estranho que pareça,..."],
+["Looking back,...","Olhando para trás,..."],
+["It's of no value whatsoever, except...","Não vale nada, a não ser..."],
+["Whoever opens it will probably...","Quem abrir provavelmente vai..."],
+["By then, I'll have...","Até lá, eu já terei..."]
+],
+"model":"I'm Helen, I'm seventy-three, and I've thought about this more than you'd expect. I wouldn't put in a photograph or a medal. I'd put in a shopping list. It's in my husband's handwriting, and it says eggs, soap, light bulbs, and at the bottom, 'something nice for H.' He wrote it on an ordinary Tuesday. Having found it in an old coat three years after he died, I sat on the stairs for an hour. I never did find out what the something nice was. Strange as it may seem, I rather like not knowing. Whoever opens the box in fifty years will think it got in by mistake. They'll see a scrap of paper with a coffee ring on it and they'll probably toss it. That's all right. But I'd add a note on the outside saying, please read to the very last line.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"You stopped talking to an old friend after a silly fight. Explain whether you'd try again.","pt":"Você parou de falar com um amigo depois de uma briga boba. Diga se tentaria de novo.","ask":["Do you ever miss your old friend?","Would you send the first message?","What if they don't answer?"],"model":"I do, sometimes. I pretend I don't, but I do. The fight was about a game, which is embarrassing, and in retrospect we were both stubborn. She was probably waiting for me to apologize, and I was waiting for her to. Would I send the first message? I'd like to. I'd have to swallow my pride, and I'm not great at that. But I don't want to dwell on it for another year, and time flies at school. I'd write something short, like, \"Water under the bridge?\" If she doesn't answer, I'll be a bit sad, but I won't be bitter. At least I'll have tried. Maybe she'll answer later. I hope so."},
-"adult":{"task":"Talk about a choice you see differently now and what you'd tell your younger self.","pt":"Fale de uma escolha que hoje você vê de outra forma e do que diria para si mesmo quando era mais jovem.","ask":["Is there a decision you see differently now?","Would you change it if you could?","What would you tell your younger self?"],"model":"There is. At twenty-four I turned down a job in another city because I didn't want to leave my friends. At the time it felt obvious. In retrospect, I was also scared, though I never said so. Would I change it? I don't think so. For better or worse, staying gave me my partner and my daughter, and I cherish that. Still, it's bittersweet. A friend took the job and now she lives by a lake, so sometimes I feel a little longing when she posts photos. I try not to dwell on it. What would I tell my younger self? That you can be happy with a choice and still wonder. And call your grandfather more often, because I didn't, and I should have."},
+"teen":{
+"task":"You stopped talking to an old friend after a silly fight. Explain whether you'd try again.",
+"pt":"Você parou de falar com um amigo depois de uma briga boba. Diga se tentaria de novo.",
+"ask":["Do you ever miss your old friend?","Would you send the first message?","What if they don't answer?"],
+"model":"I do, sometimes. I pretend I don't, but I do. The fight was about a game, which is embarrassing, and in retrospect we were both stubborn. She was probably waiting for me to apologize, and I was waiting for her to. Would I send the first message? I'd like to. I'd have to swallow my pride, and I'm not great at that. But I don't want to dwell on it for another year, and time flies at school. I'd write something short, like, \"Water under the bridge?\" If she doesn't answer, I'll be a bit sad, but I won't be bitter. At least I'll have tried. Maybe she'll answer later. I hope so."
+},
+"adult":{
+"task":"Talk about a choice you see differently now and what you'd tell your younger self.",
+"pt":"Fale de uma escolha que hoje você vê de outra forma e do que diria para si mesmo quando era mais jovem.",
+"ask":["Is there a decision you see differently now?","Would you change it if you could?","What would you tell your younger self?"],
+"model":"There is. At twenty-four I turned down a job in another city because I didn't want to leave my friends. At the time it felt obvious. In retrospect, I was also scared, though I never said so. Would I change it? I don't think so. For better or worse, staying gave me my partner and my daughter, and I cherish that. Still, it's bittersweet. A friend took the job and now she lives by a lake, so sometimes I feel a little longing when she posts photos. I try not to dwell on it. What would I tell my younger self? That you can be happy with a choice and still wonder. And call your grandfather more often, because I didn't, and I should have."
+},
 "role":["someone looking back on an old quarrel","a friend who thinks it's time to make peace","decide whether to give a second chance"]
 },
-"write":["Write a message to someone you lost touch with.","Escreva uma mensagem para alguém com quem você perdeu o contato.","Dear Joana, I know it's been seven years, and I'm not sure you'll read this. Time flies, although some of it dragged. Looking back, I was impossible about the wedding. You were too, if you don't mind me saying, but that's water under the bridge. I don't hold a grudge, and I hope you don't either. I've missed you more than I expected to. I still have the blue scarf you lent me, and against my better judgment I've been wearing it. If you'd like to meet, I'd love to. If you wouldn't, I'll understand, and I'll still cherish what we had. Carla"]
+"write":["Write a message to someone you lost touch with.","Escreva uma mensagem para alguém com quem você perdeu o contato.","Dear Joana, I know it's been seven years, and I'm not sure you'll read this. Time flies, although some of it dragged. Looking back, I was impossible about the wedding. You were too, if you don't mind me saying, but that's water under the bridge. I don't hold a grudge, and I hope you don't either. I've missed you more than I expected to. I still have the blue scarf you lent me, and against my better judgment I've been wearing it. If you'd like to meet, I'd love to. If you wouldn't, I'll understand, and I'll still cherish what we had. Carla"],
+"book":{
+"book":"The Understudy",
+"chapter":"The loan",
+"voice":"grace",
+"sofar":["At the Regent, Ruth played the captain her own way for the first time, and Conrad watched from the back. Now she has taken off the paper clip.","No Regent, a Ruth fez o capitão do jeito dela pela primeira vez, e o Conrad assistiu lá do fundo. Agora ela tirou o clipe de papel."],
+"text":[
+["Ruth, said the page. Three years, and I have very little.",""],
+["She never does anything of her own that I can watch. She fetches, she counts, she writes things down. She knows all our lines because lines are safe. Somebody else has already chosen them.",""],
+["She'll be good. Better than she expects, because she will copy me, and she is very exact.",""],
+["When I ask for it back, she'll give it to me. She will be relieved. She will thank me for the loan.",""],
+["That is why I can leave it with her. Benny would keep it.",""],
+["That was the whole of it. I turned the page over, in case there was more. I held it to the light bulbs. I was looking, I suppose, for a second thought, some little word at the bottom in another color, the sort he'd given Dot. There was none.",""],
+["I read it again, in case it had improved. Even Dot's was longer. Margo's went over onto the back. Even Gus, who says about forty words a day, had a full side and a drawing of the plant.",""],
+["For three years I'd had an idea that somebody had noticed. It wasn't a very clear idea and I'd never have admitted to it. Someone in this company has seen that she is the real thing, and is biding his time. Well, he had noticed. He'd noticed very thoroughly. He had chosen me out of six people for the one talent I did have, which was for putting things back.",""],
+["I cried for a bit, among Dad's flowers. Then I did something that I'm not proud of, and checked it for accuracy. Was it true that lines were safe? Yes. Had I copied him? Nine nights out of ten. Would I be relieved? I sat there with my own face repeated in the mirrors and asked myself honestly, and the honest answer was that some of me would. Some of me was looking forward to the little table in the wings and the lamp with the green shade.",""],
+["He didn't miss much. You have to give him that. I'd even gotten seven across at last: to be given back, four letters.",""],
+["There was one thing I couldn't find anywhere in it, and that was the Regent. She will copy me, he'd written, in the summer, and on the first of November he had stood by the exit and watched me fail to. I couldn't decide what he'd meant by leaving like that. I thought about it until the man at the stage door knocked to say that some people had homes.",""],
+["The rest happened as he'd arranged. In December the newspapers learned that Mr. Conrad Vail had been found, recovering from a serious operation, after a period of what Dot's statement called confusion. There was a photograph of him in Joan's kitchen looking brave. Mr. Adams of the Evening Star never got his story. Benny had spent their interview talking about himself. In January he got a part on television, as a lifeguard.",""],
+["The notebook stayed with me. Nobody asked for it.",""],
+["We didn't discuss it. Margo spent Christmas with her niece. Pilar sent me a card with a button glued on it. Dot telephoned on two occasions to say that the Regent had asked about next winter, and on both occasions she asked, carelessly, whether I had any plans.",""],
+["We met again on the first Monday in March, in a church hall that we rent by the hour, to rehearse for the spring tour. Gus was unloading the fog machine. Pilar had the coat over her knees. Margo had brought eggs. She had also, I noticed, brought a small beige hearing aid, and dared me with her eyes to say a single thing about it.",""],
+["The door banged at ten, and in came Conrad. He'd put on weight, and the scarf was back, a new one, the same gray. Everybody stood up. Dot kissed him. Gus shook his hand for so long that Conrad had to take it back.",""],
+["He had a basket of pastries, and he'd remembered who liked which. He'd brought Gus a special plant food for the basil. It was extremely well done, all of it, and I watched each of us soften in turn, knowing perfectly well what was happening, and softening.",""],
+["Then he came over to me. I had the coat on by then, for a fitting. \"Ruth,\" he said. It was the first time I'd heard his voice since October. It was thinner, with a scrape in it, but it was his, and it was warm, and I felt it in my knees. \"I hear you've been wonderful. Thank you for keeping it warm.\" He held out his hand, not quite to shake. \"I'll take it from here.\"",""],
+["My fingers were on the top button. I want to be clear about this. No decision had been made. They simply went there, and undid it, and moved down to the second, and there was the relief, exactly as described, sweet and enormous, coming up from my stomach. No more nine hundred people. No more hands. By the third button I was smiling.",""],
+["\"Thank you,\" I heard myself say, \"for the loan.\"",""],
+["He knew where it came from. I watched him know it. He gave a very small nod, the nod of a man whose train is on time, and waited for the coat.",""],
+["And there it might have ended. It would have been a tidy ending, and he likes those. The coat was three buttons from his hands. Somewhere behind me Gus dropped a lamp, muttered something at the lamp and apologized to it.",""],
+["I didn't pause. \"I'm keeping it,\" I said, and did the buttons up again, in the wrong holes.",""],
+["For a while there was only the sound of Margo peeling an egg. \"They book my name,\" said Conrad.",""],
+["\"They can have your name. Put it on the poster as tall as you like,\" I said. \"You can sell the tickets.\"",""],
+["\"Thank goodness,\" said Pilar, without looking up. \"I've always hated that part.\"",""],
+["\"It has one line,\" said Conrad.",""],
+["\"Two, if you count the price,\" said Pilar.",""],
+["He turned around. \"Dorothy.\" No one had called Dot that in living memory. \"It's her or me.\"",""],
+["Dot had the frog out. She looked extremely unhappy, and I really think she'd have chosen him. So I mentioned, in a friendly way, that the newspapers had never heard whose idea the scarf was. \"You wouldn't,\" said Conrad. I looked at his hands, and breathed out, and brought my eyes up again. \"I don't know,\" I said, and let my voice drop.",""],
+["It was a good reading. I've had practice. Dot pressed three buttons on the frog, considered the answer and said, \"Lovely.\"",""],
+["He took the tickets. I knew he would. A man like that will take anything that leaves him where people can see him. He sat in his scarf at the far end of the hall, sucking a lozenge, and watched me work all afternoon, and once, when I did something with the cap that I hadn't done before, he began to reach into his pocket for a pencil, and remembered, and stopped.",""],
+["I have a notebook of my own now. It's green. I started it the next morning, on the bus, and I started with him, because he's the one who needs watching. Says he'll hate selling tickets, I wrote. Was humming while he said it. Ask about his voice before you ask for anything else.",""],
+["Benny wasn't with us, being a lifeguard, but we have a new stowaway, a nice serious girl of twenty who has learned everybody's part. She came down the aisle, swaying, and asked what I was writing.",""],
+["\"A shopping list,\" I said, and saw that somehow I had got both hands around my cup.",""]
+],
+"words":[
+["biding his time","esperando a hora certa","waiting calmly for the right moment"],
+["accuracy","exatidão","the quality of being exactly right"],
+["relieved","aliviada","happy that something difficult is over"],
+["hearing aid","aparelho auditivo","a small thing you wear in your ear to hear better"],
+["fitting","prova de roupa","trying on clothes so that they can be changed to the right size"],
+["humming","cantarolando","singing with your mouth closed"]
+],
+"quiz":[
+["Why did Conrad choose Ruth?",["He was sure that she would give the part back","He thought she was the best actor of them all","He wanted to help her to become famous"],"Por que o Conrad escolheu a Ruth?",4],
+["What happens while Conrad is waiting for the coat?",["Ruth feels exactly the relief he had described","Ruth feels nothing at all except anger","Ruth has already decided what she will say"],"O que acontece enquanto o Conrad espera pelo casaco?",18],
+["Which part is Conrad offered?",["The one who sells the tickets","The boy who hides under the sacks","The captain, on alternate nights"],"Que papel é oferecido ao Conrad?",24],
+["How does Ruth make sure that Dot takes her side?",["By hinting that she could talk to the newspapers","By promising to work without any pay in the spring","By showing Dot what the notebook says about her"],"Como a Ruth garante que a Dot fique do lado dela?",29],
+["What does the last sentence suggest?",["Ruth is lying, and shows the same sign as Benny","Ruth is hungry and is planning what to buy","Ruth is afraid that the new girl will drop her cup"],"O que a última frase sugere?",34]
+],
+"next":["Is Ruth better off now? Would you want to be in her company?","A Ruth está melhor agora? Você ia querer estar na companhia dela?"]
+}
 }

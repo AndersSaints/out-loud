@@ -1,24 +1,15 @@
 {
 "id":"k-05",
-"words":[["dog","🐶","cachorro","Good dog! Sit!"],["cat","🐱","gato","My cat is black."],["bird","🐦","pássaro","The bird can fly."],["fish","🐟","peixe","The fish can swim."],["rabbit","🐰","coelho","The rabbit jumps high."],["horse","🐴","cavalo","The horse is big."],["cow","🐮","vaca","The cow gives us milk."],["duck","🦆","pato","The duck is yellow."],["lion","🦁","leão","The lion says roar!"],["monkey","🐵","macaco","A funny little monkey!"]],
+"voices":{"c0":"girl","c1":"girl","c3":"tico","x1":"girl"},
+"words":[["dog","cachorro","Good dog! Sit!"],["cat","gato","My cat is orange."],["bird","pássaro","The bird can fly."],["fish","peixe","The fish can swim."],["rabbit","coelho","The rabbit jumps high."],["horse","cavalo","The horse is big."],["cow","vaca","The cow gives us milk."],["duck","pato","The duck is yellow."],["lion","leão","The lion says roar!"],["monkey","macaco","A funny little monkey!"]],
 "phrases":[["Hello, little cat!","Oi, gatinho!"],["I like dogs.","Eu gosto de cachorros."],["What does it say?","Que som ele faz?"],["Don't be scared!","Não tenha medo!"]],
-"story":{"lines":[
-["Story","Max and Tico visit a farm.","O Max e o Tico visitam uma fazenda.","🤖🐦🚜"],
-["Max","Hello, dog!","Oi, cachorro!","🤖👋🐶"],
-["Story","The dog says: woof!","O cachorro diz: au!","🐶💬"],
-["Max","Hello, cat! Woof!","Oi, gato! Au!","🤖👋🐱"],
-["Tico","No, Max! Cats say meow.","Não, Max! Gato faz miau.","🐱💬"],
-["Max","Hello, duck! Meow!","Oi, pato! Miau!","🤖👋🦆"],
-["Tico","Ducks say quack!","Pato faz quá!","🦆💬"],
-["Max","Hello, big cow! Quack!","Oi, vacona! Quá!","🤖👋🐮"],
-["Story","The cow says: Moo! Max jumps.","A vaca diz: Muuu! O Max dá um pulo.","🐮📢😱"],
-["Max","Help! The cow is a lion!","Socorro! A vaca é um leão!","🤖🏃🦁"],
-["Tico","Silly Max. She says hello!","Max bobinho. Ela está dizendo oi!","🐦😂🐮"]
-],"quiz":[["Who says woof?","Quem faz au au?",["🐶","🐱","🐟"]],["Who says quack?","Quem faz quá?",["🦆","🐴","🐰"]],["Who scares Max?","Quem assusta o Max?",["🐮","🐵","🐶"]]]},
-"move":[["Walk like a duck!","Ande que nem um pato!","🦆"],["Jump like a rabbit!","Pule que nem um coelho!","🐰"],["Roar like a lion!","Ruja que nem um leão!","🦁"],["Swim like a fish!","Nade que nem um peixe!","🐟"],["Stomp like a horse!","Bata os pés que nem um cavalo!","🐴"]],
+"story":{"lines":[["Story","Max and Tico visit a farm.","O Max e o Tico visitam uma fazenda."],["Max","Hello, dog!","Oi, cachorro!"],["Story","The dog says: woof!","O cachorro diz: au!"],["Max","Hello, cat! Woof!","Oi, gato! Au!"],["Tico","No, Max! Cats say meow.","Não, Max! Gato faz miau."],["Max","Hello, duck! Meow!","Oi, pato! Miau!"],["Tico","Ducks say quack!","Pato faz quá!"],["Max","Hello, big cow! Quack!","Oi, vacona! Quá!"],["Story","The cow says: Moo! Max jumps.","A vaca diz: Muuu! O Max dá um pulo."],["Max","Help! The cow is a lion!","Socorro! A vaca é um leão!"],["Tico","Silly Max. She says hello!","Max bobinho. Ela está dizendo oi!"]],"quiz":[["Who says woof?","Quem faz au au?",["dog","cat","fish"]],["Who says quack?","Quem faz quá?",["duck","horse","rabbit"]],["Who scares Max?","Quem assusta o Max?",["cow","monkey","dog"]]]},
+"move":[["Walk like a duck!","Ande que nem um pato!"],["Jump like a rabbit!","Pule que nem um coelho!"],["Roar like a lion!","Ruja que nem um leão!"],["Swim like a fish!","Nade que nem um peixe!"],["Stomp like a horse!","Bata os pés que nem um cavalo!"]],
 "chant":["Big brown dog, sit on a log!","Little black cat, look at my hat!","Yellow duck, quack for luck!","Happy cow, say moo now!"],
 "chantPt":"Cachorrão marrom, sente no tronco! Gatinho preto, olhe o meu chapéu! Pato amarelo, faça quá para dar sorte! Vaca feliz, faça muu agora!",
-"sound":{"pt":"Termine a palavra seca: dog, cat, duck. Nada de \"dógui\", \"quéti\" ou \"dãqui\". Feche o som e pare, como estátua.","words":[["dog","🐶"],["cat","🐱"],["duck","🦆"],["frog","🐸"]],"say":"A duck, a dog, a cat!"},
+"sound":{"pt":"Termine a palavra seca: dog, cat, duck. Nada de \"dógui\", \"quéti\" ou \"dãqui\". Feche o som e pare, como estátua.","words":["dog","cat","duck","frog"],"say":"A duck, a dog, a cat!"},
 "talk":[["What animal do you like?","De que bicho você gosta?","I like monkeys."],["Do you have a dog?","Você tem cachorro?","No, I have a cat."],["What does the cow say?","Que som a vaca faz?","Moo!"]],
+"riddles":[["My dog is brown. He is my friend.","Meu cachorro é marrom. Ele é meu amigo.","dog"],["Listen! The cow says moo.","Escuta! A vaca faz mu.","cow"],["Look! A little red fish in the water.","Olha! Um peixinho vermelho na água.","fish"],["I am not a cat. I am a lion!","Eu não sou um gato. Eu sou um leão!","lion"],["The monkey has a yellow banana.","O macaco tem uma banana amarela.","monkey"],["One, two, three! The rabbit jumps.","Um, dois, três! O coelho pula.","rabbit"]],
+"read":{"title":["Bia's pets","Os bichos da Bia"],"voice":"girl","lines":[["This is my dog, Bob.","Este é o meu cachorro, o Bob."],["Bob is big and white.","O Bob é grande e branco."],["This is my bird, Lili.","Esta é a minha passarinha, a Lili."],["Lili is small and yellow.","A Lili é pequena e amarela."]],"quiz":[["Who is Bob?","Quem é o Bob?",["dog","bird","cat"]],["What color is the bird?","De que cor é a passarinha?",["yellow","white","blue"]],["Who is big?","Quem é grande?",["dog","bird","fish"]]]},
 "parents":"Brinquem de adivinhar: um faz o som do bicho e o outro diz o nome em inglês. Troquem de vez."
 }

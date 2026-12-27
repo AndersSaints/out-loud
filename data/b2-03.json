@@ -1,32 +1,87 @@
 {
 "id":"b2-03",
-"can":[["present a plan and defend it","apresentar um plano e defendê-lo"],["contrast two ideas with although, despite and whereas","contrastar duas ideias com although, despite e whereas"],["answer hard questions calmly","responder perguntas difíceis com calma"]],
+"voices":{"wa":"priya","fm":"leo"},
+"can":[
+["present a plan and defend it","apresentar um plano e defendê-lo"],
+["contrast two ideas with although, despite and whereas","contrastar duas ideias com although, despite e whereas"],
+["answer hard questions calmly","responder perguntas difíceis com calma"]
+],
+"first":25,
 "words":[
-["proposal","proposta","The committee read our proposal and said yes.","a plan you offer for people to decide on"],
-["benefit","benefício, vantagem","One benefit of cycling to work is that you save money.","something good that you get"],
-["investment","investimento","Buying a good chair was the best investment I've made.","money or time spent to get something later"],
-["budget","orçamento","We can't go to that hotel. It's over our budget.","the money you have for something"],
-["profit","lucro","We sold lemonade all day and made a small profit.","money left after paying the costs"],
-["convince","convencer","I tried to convince my dad that we needed a dog.","to make somebody believe or agree"],
-["persuade","persuadir, convencer","She persuaded me to join the gym with her.","to get somebody to do something by giving reasons"],
-["point out","apontar, chamar atenção para","The teacher pointed out two mistakes in my essay.","to tell people about something they didn't notice"],
-["attract","atrair","The new skate park will attract lots of teenagers.","to make people want to come"],
-["potential","potencial","This old garage has potential. It could be a great studio.","the chance to become something good"],
-["demand","procura, demanda; exigir","In summer there's a big demand for ice cream.","how much people want something"],
-["deadline","prazo","The deadline for the essay is Friday at noon.","the last time to finish something"],
-["feature","recurso, característica","My favorite feature of this phone is the camera.","a special part of something"],
-["advantage","vantagem","Speaking two languages gives you an advantage at job interviews.","something that puts you in a better position"],
-["drawback","desvantagem","The apartment is lovely. The only drawback is the noise.","a bad side of something"],
-["come up with","bolar, ter (uma ideia)","We need to come up with a name for our band.","to think of an idea"],
-["stand out","se destacar","Wear the yellow jacket if you want to stand out.","to be easy to notice, different from others"],
-["in the long run","a longo prazo","Good shoes cost more, but in the long run they're cheaper.","after a long time"],
-["make sense","fazer sentido","These instructions don't make sense. Where is part B?","to be logical or clear"],
-["bottom line","resumo da ópera, o que importa","The bottom line is that we can't afford it.","the most important point"],
-["whereas","ao passo que","I love mornings, whereas my sister sleeps until ten.","but, when comparing two things"],
-["despite","apesar de","We had a great time despite the rain.","without being stopped by something"],
-["guarantee","garantir; garantia","I can't guarantee that they'll say yes.","to promise that something will happen"],
-["launch","lançar","They're going to launch the app in March.","to start something new for the public"],
-["prepare","preparar","I need an hour to prepare for the meeting.","to get ready"]
+["proposal","proposta","The committee read our proposal and said yes.","a plan you offer for people to decide on","O comitê leu a nossa proposta e disse sim."],
+["benefit","benefício, vantagem","One benefit of cycling to work is that you save money.","something good that you get","Um benefício de ir de bicicleta para o trabalho é que você economiza dinheiro."],
+["investment","investimento","Buying a good chair was the best investment I've made.","money or time spent to get something later","Comprar uma cadeira boa foi o melhor investimento que eu já fiz."],
+["budget","orçamento","We can't go to that hotel. It's over our budget.","the money you have for something","A gente não pode ir para aquele hotel. Está acima do nosso orçamento."],
+["profit","lucro","We sold lemonade all day and made a small profit.","money left after paying the costs","A gente vendeu limonada o dia todo e teve um pequeno lucro."],
+["convince","convencer","I tried to convince my dad that we needed a dog.","to make somebody believe or agree","Tentei convencer meu pai de que a gente precisava de um cachorro."],
+["persuade","persuadir, convencer","She persuaded me to join the gym with her.","to get somebody to do something by giving reasons","Ela me persuadiu a entrar na academia com ela."],
+["point out","apontar, chamar atenção para","The teacher pointed out two mistakes in my essay.","to tell people about something they didn't notice","O professor apontou dois erros na minha redação."],
+["attract","atrair","The new skate park will attract lots of teenagers.","to make people want to come","A nova pista de skate vai atrair muitos adolescentes."],
+["potential","potencial","This old garage has potential. It could be a great studio.","the chance to become something good","Essa garagem velha tem potencial. Poderia ser um ótimo estúdio."],
+["demand","procura, demanda; exigir","In summer there's a big demand for ice cream.","how much people want something","No verão, há uma grande procura por sorvete."],
+["deadline","prazo","The deadline for the essay is Friday at noon.","the last time to finish something","O prazo para entregar a redação é sexta ao meio-dia."],
+["feature","recurso, característica","My favorite feature of this phone is the camera.","a special part of something","Meu recurso favorito desse celular é a câmera."],
+["advantage","vantagem","Speaking two languages gives you an advantage at job interviews.","something that puts you in a better position","Falar duas línguas te dá uma vantagem em entrevistas de emprego."],
+["drawback","desvantagem","The apartment is lovely. The only drawback is the noise.","a bad side of something","O apartamento é um amor. A única desvantagem é o barulho."],
+["come up with","bolar, ter (uma ideia)","We need to come up with a name for our band.","to think of an idea","A gente precisa bolar um nome para a nossa banda."],
+["stand out","se destacar","Wear the yellow jacket if you want to stand out.","to be easy to notice, different from others","Use a jaqueta amarela se quiser se destacar."],
+["in the long run","a longo prazo","Good shoes cost more, but in the long run they're cheaper.","after a long time","Sapatos bons custam mais, mas a longo prazo saem mais baratos."],
+["make sense","fazer sentido","These instructions don't make sense. Where is part B?","to be logical or clear","Essas instruções não fazem sentido. Onde está a peça B?"],
+["bottom line","resumo da ópera, o que importa","The bottom line is that we can't afford it.","the most important point","O resumo da ópera é que a gente não tem dinheiro para isso."],
+["whereas","ao passo que","I love mornings, whereas my sister sleeps until ten.","but, when comparing two things","Eu amo as manhãs, ao passo que a minha irmã dorme até as dez."],
+["despite","apesar de","We had a great time despite the rain.","without being stopped by something","A gente se divertiu muito apesar da chuva."],
+["guarantee","garantir; garantia","I can't guarantee that they'll say yes.","to promise that something will happen","Não posso garantir que eles vão dizer sim."],
+["launch","lançar","They're going to launch the app in March.","to start something new for the public","Eles vão lançar o aplicativo em março."],
+["prepare","preparar","I need an hour to prepare for the meeting.","to get ready","Preciso de uma hora para me preparar para a reunião."],
+["campaign","campanha","Our campaign for a longer lunch break already has one poster and a song.","planned actions to reach a goal","Nossa campanha por um intervalo de almoço maior já tem um cartaz e uma música."],
+["universe","universo","Somewhere in the universe there must be a planet with all my lost pens.","everything that exists, including all the stars","Em algum lugar do universo deve existir um planeta com todas as minhas canetas perdidas."],
+["device","aparelho, dispositivo","She invented a device that waters the plants when you snore.","a small machine made for one job","Ela inventou um aparelho que rega as plantas quando você ronca."],
+["species","espécie","Scientists found a new species of frog, and it's smaller than your thumbnail.","a kind of animal or plant","Cientistas descobriram uma nova espécie de sapo, e é menor que a unha do seu polegar."],
+["advance","avanço","Glasses that find themselves would be a great advance for my grandpa.","progress in science or technology","Óculos que se encontram sozinhos seriam um grande avanço para o meu avô."],
+["brief","breve","Please be brief: the battery on this microphone is dying.","short, using few words","Por favor, seja breve: a bateria deste microfone está acabando."],
+["supply","abastecimento, estoque","The town's water supply depends on one very old pipe.","the amount of something available to use","O abastecimento de água da cidade depende de um cano muito velho."],
+["satellite","satélite","The match froze because the satellite signal went out in the storm.","an object that goes around the Earth and sends signals","O jogo travou porque o sinal do satélite caiu na tempestade."],
+["mini","mini, bem pequeno","We've got a mini fridge that holds two yogurts and a lot of hope.","very small","Temos uma minigeladeira onde cabem dois iogurtes e muita esperança."],
+["extend","estender, prorrogar","Could you extend the deadline? My volcano model has just erupted early.","to make something longer in time or size","Você poderia estender o prazo? Minha maquete de vulcão acabou de entrar em erupção antes da hora."],
+["inform","informar","Please inform the judges that our robot has left the building.","to tell someone officially","Por favor, informe os jurados de que nosso robô saiu do prédio."],
+["factor","fator","Price was a big factor, but the pink color decided it.","one of the things that affect a result","O preço foi um fator importante, mas a cor rosa decidiu."],
+["cure","cura","There's still no cure for the common cold, not even Grandma's onion tea.","something that makes a disease go away","Ainda não existe cura para o resfriado comum, nem o chá de cebola da vovó."],
+["oxygen","oxigênio","Plants give us oxygen, so be nice to your cactus.","the gas we need to breathe","As plantas nos dão oxigênio, então trate bem o seu cacto."],
+["network","rede","Which network is yours? I can see one called Stop Stealing My Internet.","a system of connected computers or people","Qual rede é a sua? Estou vendo uma chamada Pare de Roubar Minha Internet."],
+["survival","sobrevivência","My survival on this camping trip depends on whoever brought the can opener.","the fact of staying alive","Minha sobrevivência neste acampamento depende de quem trouxe o abridor de latas."],
+["effective","eficaz","A wet sock on the face is a very effective alarm clock.","producing the result you want","Uma meia molhada no rosto é um despertador muito eficaz."],
+["analysis","análise","A quick analysis of the fridge shows that someone ate my cheese.","a careful study of something","Uma análise rápida da geladeira mostra que alguém comeu meu queijo."],
+["sample","amostra","Can I try a free sample before I buy the cricket cookies?","a small part that shows what the rest is like","Posso provar uma amostra grátis antes de comprar os biscoitos de grilo?"],
+["chemical","produto químico","Don't pour that chemical down the sink! It can poison the river.","a substance made or used in science","Não jogue esse produto químico na pia! Pode envenenar o rio."],
+["motor","motor","The boat's motor died, so Uncle Frank started rowing with a pan.","the part that makes a machine move","O motor do barco morreu, então o tio Frank começou a remar com uma panela."],
+["reserve","reserva (natural)","No barbecues here: this forest is a nature reserve.","a protected area, or something kept for later","Nada de churrasco aqui: esta floresta é uma reserva natural."],
+["concept","conceito","My dad still doesn't understand the concept of a group chat.","a basic idea","Meu pai ainda não entende o conceito de um grupo de mensagens."],
+["logical","lógico","It's only logical: if the cat is wet, look for the open aquarium.","following clear reasoning","É lógico: se o gato está molhado, procure o aquário aberto."],
+["tech","tecnologia, informática","I'm useless with tech, so my nine-year-old cousin set up my phone.","technology, especially computers","Sou um desastre com tecnologia, então meu primo de nove anos configurou meu celular."],
+["function","função","What's the function of this red button? Please don't say explosion.","the job that something does","Qual é a função deste botão vermelho? Por favor, não diga explosão."],
+["objective","objetivo","The objective of the game is to get rid of all your cards.","what you are trying to achieve","O objetivo do jogo é se livrar de todas as suas cartas."],
+["publicity","publicidade, divulgação","A seagull stole our poster on live TV. Great publicity!","public attention for something","Uma gaivota roubou nosso cartaz ao vivo na TV. Que ótima publicidade!"],
+["data","dados","The data shows that we sell more ice cream when it rains. Why?","facts and numbers collected for study","Os dados mostram que vendemos mais sorvete quando chove. Por quê?"],
+["specific","específico","You said bring food. Can you be more specific than that?","exact and clear about one thing","Você disse para trazer comida. Dá para ser mais específico que isso?"],
+["resource","recurso","Time is our scarcest resource, and you've just spent an hour choosing a font.","something useful that you can use","O tempo é nosso recurso mais escasso, e você acabou de gastar uma hora escolhendo uma fonte."],
+["strategy","estratégia","My strategy for chess is to look serious and hope.","a plan for reaching a goal","Minha estratégia no xadrez é fazer cara séria e torcer."],
+["fund","financiar","Who's going to fund a museum of bottle caps? Not me.","to give money for a project","Quem vai financiar um museu de tampinhas de garrafa? Eu não."],
+["operate","operar, manejar","You need a license to operate a drone over the stadium.","to make a machine work","É preciso uma licença para operar um drone em cima do estádio."],
+["nuclear","nuclear","A nuclear plant makes electricity without burning coal or oil.","using the energy inside atoms","Uma usina nuclear gera eletricidade sem queimar carvão nem petróleo."],
+["response","resposta, reação","We asked for volunteers, and the response was one hand and a sneeze.","what someone does or says back","Pedimos voluntários, e a resposta foi uma mão levantada e um espirro."],
+["highly","altamente","Careful, this glue is highly flammable, so no birthday candles near it.","very, to a great degree","Cuidado, esta cola é altamente inflamável, então nada de velas de aniversário perto dela."],
+["seed","semente","I planted one tomato seed, and now I check on it every ten minutes.","the small thing a new plant grows from","Plantei uma semente de tomate, e agora vou olhar de dez em dez minutos."],
+["pitch","apresentação de venda","You've got sixty seconds for your pitch, and the investor is eating.","a short talk to sell an idea","Você tem sessenta segundos para a sua apresentação de venda, e o investidor está comendo."],
+["reasonable","razoável","Five dollars is a reasonable price, but not for one grape.","fair and sensible","Cinco dólares é um preço razoável, mas não por uma uva."],
+["run a campaign","fazer uma campanha","Two sisters decided to run a campaign to save the old library cat.","to organize actions to reach a goal","Duas irmãs decidiram fazer uma campanha para salvar o velho gato da biblioteca."],
+["renewable energy","energia renovável","Our roof panels make renewable energy, except when the pigeons sit on them.","power from sources that don't run out","Nossos painéis no telhado geram energia renovável, menos quando os pombos sentam neles."],
+["single-use","descartável","No single-use cups at the party, so bring your own mug or a vase.","made to be used only once","Nada de copos descartáveis na festa, então traga sua caneca ou um vaso."],
+["game changer","divisor de águas","A dishwasher was a game changer in our house: nobody fights now.","something that changes everything","A lava-louças foi um divisor de águas lá em casa: ninguém briga mais."],
+["do the math","fazer as contas","Three pizzas for twenty people? Do the math!","to calculate, to see what's really true","Três pizzas para vinte pessoas? Faça as contas!"],
+["ahead of the curve","à frente do seu tempo","My grandma was recycling before it was cool. She's always been ahead of the curve.","more advanced than others","Minha avó reciclava antes de virar moda. Ela sempre esteve à frente do seu tempo."],
+["proof of concept","prova de conceito","This cardboard robot is our proof of concept. Please don't sneeze near it.","a test that shows an idea can work","Este robô de papelão é a nossa prova de conceito. Por favor, não espirre perto dele."],
+["cutting-edge","de última geração","The lab has cutting-edge microscopes and a coffee maker from 1987.","the most modern that exists","O laboratório tem microscópios de última geração e uma cafeteira de 1987."],
+["raise awareness","conscientizar","We dressed up as fish to raise awareness about plastic in the ocean.","to make more people know about a problem","Nos fantasiamos de peixes para conscientizar sobre o plástico no oceano."]
 ],
 "chunks":[
 ["Let me walk you through it.","Deixa eu te explicar passo a passo."],
@@ -64,12 +119,20 @@
 ["Who is Leo pretending to be?",["Ms. Reed","A waiter","A bank manager"],""],
 ["What can't Nina promise?",["That next year will make money","That people signed the list","That the rent is lower"],""],
 ["What new idea comes up during the practice?",["Live music on Thursdays","A second café","Free coffee for the company"],""]
-]},
+]
+},
 "pattern":{
 "name":"although, despite, however, whereas",
 "en":"Although goes before a full sentence: although it was late. Despite goes before a noun or -ing: despite the rain. However usually starts a new sentence, and whereas compares two facts.",
 "pt":"Although é \"embora\" e vem antes de uma frase com sujeito e verbo. Despite é \"apesar de\" e vem antes de um substantivo ou de um verbo com -ing, sem of. However é \"no entanto\": costuma começar uma frase nova e leva vírgula depois. Whereas é \"ao passo que\", para comparar duas coisas lado a lado.",
-"table":[["Although it was late, we stayed.","Embora fosse tarde, a gente ficou."],["Despite the rain, they came.","Apesar da chuva, eles vieram."],["Despite being tired, she finished.","Apesar de estar cansada, ela terminou."],["It's small. However, it's cozy.","É pequeno. No entanto, é aconchegante."],["I like tea, whereas he likes coffee.","Eu gosto de chá, ao passo que ele gosta de café."],["He came in spite of the cold.","Ele veio apesar do frio."]],
+"table":[
+["Although it was late, we stayed.","Embora fosse tarde, a gente ficou."],
+["Despite the rain, they came.","Apesar da chuva, eles vieram."],
+["Despite being tired, she finished.","Apesar de estar cansada, ela terminou."],
+["It's small. However, it's cozy.","É pequeno. No entanto, é aconchegante."],
+["I like tea, whereas he likes coffee.","Eu gosto de chá, ao passo que ele gosta de café."],
+["He came in spite of the cold.","Ele veio apesar do frio."]
+],
 "traps":[
 ["Despite of the price, I bought it.","Despite the price, I bought it.","Despite não leva of. Quem leva é in spite of."],
 ["Although it's cheap, but I don't like it.","Although it's cheap, I don't like it.","Em inglês você escolhe um só: although ou but. Os dois juntos sobram."],
@@ -86,12 +149,150 @@
 ["___ we had a small budget, the party was great.",["Although","Despite","In spite of"]],
 ["We enjoyed the walk despite ___.",["the cold","it was cold","of the cold"]],
 ["I get up early, ___ my roommate never wakes before eleven.",["whereas","despite","in spite"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"It's likely to work, but it's bound to cost more",
+"en":"Likely to means it will probably happen, and bound to means it's sure to happen. Due to means it's expected at a certain time, because there's a schedule or a plan. All three come after be and before the plain verb.",
+"pt":"O português começa a frase com é provável que. O inglês prefere pôr a coisa ou a pessoa como sujeito: é provável que chova vira it's likely to rain, e ela provavelmente vai ganhar vira she's likely to win. Bound to é o nosso com certeza vai. Due to é para o que está marcado: o ônibus deve chegar às nove, the bus is due to arrive at nine. O contrário de likely é unlikely.",
+"table":[
+["The new motor is likely to last longer.","É provável que o motor novo dure mais."],
+["Someone's bound to ask about the price.","Com certeza alguém vai perguntar o preço."],
+["The satellite is due to pass over at nine.","O satélite deve passar às nove."],
+["The campaign is unlikely to change his mind.","É improvável que a campanha mude a opinião dele."],
+["Are they likely to approve the budget?","É provável que aprovem o orçamento?"],
+["The first results are due next month.","Os primeiros resultados saem no mês que vem, pelo previsto."],
+["If you leave it in the sun, it's bound to melt.","Se você deixar no sol, vai derreter na certa."]
+],
+"traps":[
+["It's likely that will rain during the test.","It's likely to rain during the test.","Depois de likely that precisa vir um sujeito. O jeito simples é likely to e o verbo."],
+["This project has chance to work.","This project is likely to work.","Tem chance de dar certo não se traduz palavra por palavra: is likely to work."],
+["The report is due for arrive on Friday.","The report is due to arrive on Friday.","Due to mais o verbo, sem for."]
+],
+"drills":[
+["Those batteries are cheap, so they're ___ to die quickly.",["likely","probably","possible"]],
+["You've left the tap running over the sensor again. Something's ___ to go wrong!",["bound","sure that","certainly"]],
+["The new lab is ___ to open in March. It's on the official calendar.",["due","bounded","owed"]],
+["A: Do you think the mayor will read our letter? B: He's ___ to. He's never read one in his life.",["unlikely","bound","due"]],
+["Our pitch is likely ___ about five minutes.",["to take","taking","that take"]],
+["It's likely ___ the sample was damaged on the way.",["that","to","for"]],
+["Is the price of solar panels likely ___?",["to fall","falling","fall"]],
+["If you tell Grandma about your robot, she's ___ to ask whether it does dishes. She always does.",["bound","due","probably"]],
+["Tickets for the science fair are ___ to go on sale at ten sharp.",["due","liking","probable"]],
+["Nobody's updated that map in years. It ___ be wrong.",["is bound to","bounds to","is bound"]],
+["A: Why is the water sample green? B: Somebody ___ have left the lid off.",["must","is likely","due to"]],
+["The volunteers are likely to ___ tired after planting all day.",["be","being","are"]]
+],
+"change":[
+{
+"do":["Say it again with likely to.","Diga de novo com likely to."],
+"items":[
+["The machine will probably make noise.",["The machine is likely to make noise."]],
+["The seeds will probably survive.",["The seeds are likely to survive."]],
+["The school will probably say no.",["The school is likely to say no."]]
+]
+},
+{
+"do":["You're sure it will happen. Use bound to.","Você tem certeza de que vai acontecer. Use bound to."],
+"items":[
+["I'm sure the battery will run out.",["The battery is bound to run out."]],
+["I'm sure somebody will press the red button.",["Somebody is bound to press the red button.","Someone is bound to press the red button."]],
+["I'm sure the neighbors will complain.",["The neighbors are bound to complain."]]
+]
+}
+],
+"oral":{
+"do":["Answer with: Yes, it's likely to...","Responda com: Yes, it's likely to..."],
+"items":[
+["Will it rain this weekend?","Yes, it's likely to rain.","Sim, é provável que chova."],
+["Will the water get warmer?","Yes, it's likely to get warmer.","Sim, é provável que esquente."],
+["Will the price go up?","Yes, it's likely to go up.","Sim, é provável que suba."],
+["Will the test take all day?","Yes, it's likely to take all day.","Sim, é provável que leve o dia todo."],
+["Will the idea work?","Yes, it's likely to work.","Sim, é provável que funcione."],
+["Will the ice melt?","Yes, it's likely to melt.","Sim, é provável que derreta."],
+["Will the project need more money?","Yes, it's likely to need more money.","Sim, é provável que precise de mais dinheiro."],
+["Will the launch be delayed?","Yes, it's likely to be delayed.","Sim, é provável que o lançamento atrase."]
+]
+}
+},
+{
+"name":"It uses half as much water as the old one",
+"en":"To compare sizes and amounts, use twice, three times or half before as much as, as many as or as big as. The same as means identical, and unlike means different from. Use much for things you can't count and many for things you can.",
+"pt":"Duas vezes maior do que é twice as big as, com as dos dois lados. Metade da água é half as much water as. Much é para o que não se conta, como água e energia; many é para o que se conta, como árvores e painéis. O mesmo que é the same as, nunca the same of. E ao contrário de, diferente de, no começo da frase, é unlike.",
+"table":[
+["This panel is twice as big as that one.","Este painel é duas vezes maior que aquele."],
+["The new pump uses half as much energy.","A bomba nova gasta metade da energia."],
+["We planted three times as many seeds.","Plantamos três vezes mais sementes."],
+["The fake sample looks the same as the real one.","A amostra falsa parece igual à verdadeira."],
+["Unlike glass, this material doesn't break.","Diferente do vidro, este material não quebra."],
+["It isn't half as difficult as it sounds.","Não é nem de longe tão difícil quanto parece."],
+["My model costs as much as a used car.","Meu modelo custa tanto quanto um carro usado."]
+],
+"traps":[
+["The tank is two times more big than ours.","The tank is twice as big as ours.","Duas vezes maior: twice as big as. More big não existe."],
+["Your design is the same of mine.","Your design is the same as mine.","The same as, nunca the same of."],
+["This lamp uses half of the electricity than the old one.","This lamp uses half as much electricity as the old one.","Metade em comparação é half as much... as, sem than."]
+],
+"drills":[
+["The new filter cleans twice as much water ___ the first one.",["as","than","of"]],
+["This drone is half as heavy ___ a bag of rice.",["as","than","like"]],
+["We collected three times as ___ bottles as last year.",["many","much","more"]],
+["An electric bus makes far less noise, but it costs twice as ___ money.",["much","many","more"]],
+["Is your phone charger the same ___ mine?",["as","of","that"]],
+["___ most robots, this one can climb stairs. The others just fall down them.",["Unlike","Dislike","Unless"]],
+["The second experiment took ___ long as the first: two hours instead of one.",["twice as","two times more","double than"]],
+["Her results are the same as ___, so one of us copied.",["mine","myself","my"]],
+["A: How big is the new reserve? B: Almost ___ times as big as the old one.",["three","third","thrice of"]],
+["It's not nearly ___ expensive as I expected.",["as","more","most"]],
+["The second campaign was far ___ effective than the first.",["more","as","so"]],
+["Don't touch that wire! It's ___ to give you a shock.",["likely","likes","alike"]]
+],
+"change":[
+{
+"do":["Compare them with twice as ... as or half as ... as. Start with the first one.","Compare com twice as ... as ou half as ... as. Comece pelo primeiro."],
+"items":[
+["My box weighs ten kilos. Your box weighs five. So my box is heavy...",["My box is twice as heavy as yours.","My box is twice as heavy as your box.","My box is twice as heavy as yours is.","My box is twice as heavy as your box is."]],
+["The new pipe is one meter. The old one is two. So the new pipe is long...",["The new pipe is half as long as the old one.","The new pipe is half as long as the old pipe."]],
+["Our tower is eight meters. Their tower is four. So our tower is tall...",["Our tower is twice as tall as theirs.","Our tower is twice as tall as their tower."]]
+]
+},
+{
+"do":["Join the ideas. Start with Unlike.","Junte as ideias. Comece com Unlike."],
+"items":[
+["Plastic lasts for centuries. Paper doesn't.",["Unlike paper, plastic lasts for centuries.","Unlike plastic, paper doesn't last for centuries."]],
+["Lucas believes in the project. His boss doesn't.",["Unlike his boss, Lucas believes in the project.","Unlike Lucas, his boss doesn't believe in the project.","Unlike Lucas, his boss doesn't believe in it."]],
+["Solar lamps work during a power cut. Ordinary lamps don't.",["Unlike ordinary lamps, solar lamps work during a power cut.","Unlike solar lamps, ordinary lamps don't work during a power cut."]]
+]
+}
+],
+"oral":{
+"do":["Compare the first one with the second. Say: It's twice as... or It's half as...","Compare o primeiro com o segundo. Diga: It's twice as... ou It's half as..."],
+"items":[
+["My bag weighs ten pounds. Yours weighs five. How heavy is mine?","It's twice as heavy.","Tem o dobro do peso."],
+["My phone cost a hundred dollars. Yours cost two hundred. How expensive was mine?","It was half as expensive.","Custou a metade."],
+["Our room holds forty people. Theirs holds twenty. How big is ours?","It's twice as big.","É duas vezes maior."],
+["My movie lasts one hour. Yours lasts two. How long is mine?","It's half as long.","Tem metade da duração."],
+["This car goes a hundred miles an hour. That one goes fifty. How fast is this one?","It's twice as fast.","É duas vezes mais rápido."],
+["Our wall is three feet high. Theirs is six. How high is ours?","It's half as high.","Tem metade da altura."],
+["The new road is sixty feet wide. The old one was thirty. How wide is the new one?","It's twice as wide.","Tem o dobro da largura."],
+["My sister is twenty. My aunt is forty. How old is my sister?","She's half as old.","Ela tem metade da idade."]
+]
+}
+}
+],
 "sound":{
 "name":"REcord or reCORD?",
 "en":"Many two-syllable words are stressed on the first part as nouns and on the second part as verbs.",
 "pt":"Em muitas palavras de duas sílabas, como estas, o substantivo tem a força no começo: REcord, CONtract. O verbo tem a força no fim: reCORD, conTRACT. A sílaba fraca muitas vezes muda de vogal e fica quase apagada, como em \"r'CÓRD\". Não dê o mesmo peso às duas sílabas.",
-"pairs":[["a record","to record"],["an increase","to increase"],["a contract","to contract"],["a project","to project"],["a permit","to permit"],["an export","to export"]],
+"pairs":[
+["a record","to record"],
+["an increase","to increase"],
+["a contract","to contract"],
+["a project","to project"],
+["a permit","to permit"],
+["an export","to export"]
+],
 "say":["It's a new record.","We need to record it.","We got the permit for the project.","They won't permit an increase.","Coffee is a big export, and Brazil exports a lot."]
 },
 "story":{
@@ -108,11 +309,425 @@
 ["Why did she mention the smell?",["To sound honest","To stop her mother","To get more money"],""],
 ["What would the neighbor get?",["Cheese","Birthday money","Free grass cutting"],""],
 ["What did the goat eat on its second day?",["The page with the condition","The budget money","Her mother's plants"],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"public talk",
+"title":"The quietest room in the world",
+"intro":["At a city library, Priya gives a short evening talk about a seed bank inside a mountain, which she visited last summer. Find out: what went wrong there once?","Numa biblioteca da cidade, Priya dá uma pequena palestra à noite sobre um banco de sementes dentro de uma montanha, que ela visitou no verão passado. Descubra: o que deu errado lá uma vez?"],
+"people":{"Priya":"priya"},
+"before":[
+["seed","semente"],
+["tunnel","túnel"],
+["caretaker","zelador, responsável pelo local"],
+["frozen","congelado"],
+["harvest","colheita"]
+],
+"lines":[
+["Priya","Can you hear me at the back? Good. I'm a family doctor, so you may be wondering why I'm up here talking about beans.",""],
+["Priya","Last summer I visited a seed bank. You go up a mountain road, far north, and there's a concrete door sticking out of the snow.",""],
+["Priya","Behind it, a long tunnel. At the end, three rooms. And in those rooms, hundreds of millions of seeds.",""],
+["Priya","Rice, wheat, beans, peppers. Think of it as a spare copy of the world's vegetable garden.",""],
+["Priya","Why bother? Because crops disappear. A failed harvest, a war, a new disease, someone forgets to pay the electric bill.",""],
+["Priya","When the last field goes, that type of plant is gone. You can't invent it again in a laboratory.",""],
+["Priya","So countries send boxes. Inside the boxes are silver packets, and the seeds in them have been dried and sealed.",""],
+["Priya","Then they're kept at eighteen degrees below zero Celsius. Cold, dry, dark. A seed barely breathes.",""],
+["Priya","Some are likely to survive for hundreds of years. Others are bound to die much sooner, so every so often they have to be replaced.",""],
+["Priya","And the clever part. If the machines stop, the mountain itself is still frozen. It would stay cold for a very long time.",""],
+["Priya","That was the idea, anyway. Nature had read the plan and had some notes.",""],
+["Priya","One autumn it was unusually warm. It rained where it should have snowed, the frozen ground melted, and water got into the entrance.",""],
+["Priya","You can imagine the headlines. \"Seeds of the world under water.\" My own mother phoned me.",""],
+["Priya","In fact, the water came a short way down the tunnel, froze there, and never got near the seeds. Not one packet got wet.",""],
+["Priya","But the people who run it didn't say, well, that's fine then. They dug up the entrance, built a new waterproof tunnel and added drains.",""],
+["Priya","I like that. In medicine we'd call it treating the patient before he's really ill.",""],
+["Priya","Has anyone actually needed the seeds back? Yes. A research center lost access to its collection because of a war.",""],
+["Priya","They asked for their boxes, took them somewhere safe, grew the plants, and later sent new seeds back to the mountain.",""],
+["Priya","So it isn't a museum. It works more like a bank, where you're the only one who can take your money out.",""],
+["Priya","Now, what's it like inside? Honestly? Very, very quiet. It's due to open for new boxes only a few times this year.",""],
+["Priya","The rest of the time, nothing happens. I asked the caretaker, a young man, what the biggest danger was.",""],
+["Priya","He thought for a long time and said, \"Me falling asleep.\" I'm told polar bears are a factor too.",""],
+["Priya","I asked what he does all day. He showed me a little pot on his windowsill.",""],
+["Priya","He's trying to grow a tomato. He's been trying for two years. It's about half as tall as my thumb.",""],
+["Priya","Surrounded by the greatest supply of seeds on the planet, and he bought his at a supermarket.",""],
+["Priya","All right. Questions? No, sir, you can't send in your grandmother's chili peppers. But do save the seeds.",""]
+],
+"gist":[
+["What is the main message about the place?",["It is a safety copy that has already proved useful","It is an old museum that hardly anybody needs","It is a risky project that has already failed"],"Qual é a principal mensagem sobre o lugar?"],
+["How does Priya speak about the place?",["She admires it and finds it a bit funny","She doubts that it could ever be useful","She worries that it is badly looked after"],"Como a Priya fala do lugar?"]
+],
+"detail":[
+["Why does the world need a place like this?",["A lost type of plant can't be made again","Farmers are running out of land to use","Laboratories charge too much for seeds"],"Por que o mundo precisa de um lugar assim?",4,5],
+["What happens if the machines stop?",["The mountain keeps the rooms cold","The seeds are moved to another country","A second set of machines starts at once"],"O que acontece se as máquinas pararem?",7,10],
+["How far did the water get?",["Part of the way down the tunnel","Into one of the three rooms","Only as far as the outer door"],"Até onde a água chegou?",11,13],
+["What did the people in charge do afterwards?",["They improved the entrance","They moved the oldest boxes","They explained there was no problem"],"O que os responsáveis fizeram depois?",14,15],
+["Why does Priya compare it to a bank?",["Owners can get their own boxes back","Countries pay to keep their boxes there","The seeds grow in value as time passes"],"Por que a Priya compara o lugar a um banco?",16,18],
+["What is funny about the young man?",["He struggles to grow one bought seed","He sleeps next to the polar bears","He has never been inside the rooms"],"O que há de engraçado no rapaz?",20,24]
+],
+"catch":[
+[0,"may be wondering"],
+[9,"would stay"],
+[11,"should have snowed"],
+[14,"dug up"],
+[19,"It's due to"],
+[23,"He's been"]
+],
+"fast":[
+[11,"should have","chu-dav","Should have vira should've: o l não se pronuncia e have vira um av fraco."],
+[19,"due to","du-ta","Due se liga direto em to, e o to fica fraco, quase ta."],
+[3,"Think of it","thin-kâ-vit","O k de think gruda em of, e o v de of gruda em it."]
+],
+"talk":[
+["If you could save one plant in that mountain, which would you choose, and why?","","I'd save coffee. It's likely to suffer as the climate gets warmer, and there are far fewer kinds in the shops than there are in nature. Besides, millions of families depend on it. And honestly, I can't imagine my parents in the morning without it.",""],
+["Is it worth spending money on something that may never be needed? Why?","","I think so. It works like insurance: you hope you'll never use it, but you're bound to be sorry if you don't have it. A war or a disease can destroy a crop quickly, and it costs much less to store seeds than to lose them forever.",""]
+]
+},
+{
+"kind":"neighbors' meeting",
+"title":"A machine that eats leftovers",
+"intro":["Three neighbors, Grace, Leo and Sam, are thinking about buying a machine that turns food waste into soil, to share. Find out: what stops the plan?","Três vizinhos, Grace, Leo e Sam, estão pensando em comprar juntos uma máquina que transforma resto de comida em terra. Descubra: o que atrapalha o plano?"],
+"people":{"Grace":"grace","Leo":"leo","Sam":"sam"},
+"before":[
+["food waste","resto de comida"],
+["soil","terra, solo"],
+["worm","minhoca"],
+["deposit","sinal, depósito"],
+["smell","cheiro"]
+],
+"lines":[
+["Grace","Right. My café throws away a bucket of food waste every single day, and frankly I'm ashamed of it.",""],
+["Grace","Peel, coffee grounds, the ends of the bread. It all goes in a black bag, and the black bag smells.",""],
+["Leo","Which is why I'm telling you, this thing is a game changer. You put your leftovers in at night, and in the morning, soil.",""],
+["Sam","How much is it?",""],
+["Leo","Forget the price for a second. No smell, no flies, it's quiet, it's smart, it talks to your phone...",""],
+["Sam","Leo. How much?",""],
+["Leo","Nine hundred.",""],
+["Grace","Between three of us, that's three hundred each. That's not too bad, actually.",""],
+["Sam","Depends. How much can it take?",""],
+["Leo","Two kilos a day.",""],
+["Sam","A day? Or two kilos if it's in a good mood?",""],
+["Leo","A day. It says so on the box.",""],
+["Grace","Oh. My bucket's about four and a half.",""],
+["Leo","So it's half as much. It's still better than nothing!",""],
+["Sam","Okay, let me do the math. What does it run on?",""],
+["Leo","Electricity. Obviously.",""],
+["Sam","How much electricity?",""],
+["Leo","A little. Like a light bulb.",""],
+["Sam","I'm looking at the company's own data here. It heats the food for seven hours.",""],
+["Leo","Gently. It heats it gently.",""],
+["Sam","It's about as much as a second fridge, running all year.",""],
+["Grace","Hang on. I've already got one fridge that costs me a fortune.",""],
+["Leo","But it's renewable energy if the sun's shining.",""],
+["Sam","At night? You said we put the food in at night.",""],
+["Leo","Okay, that part I didn't think through.",""],
+["Sam","And there are filters. You're likely to need new ones every three months, and they're not cheap.",""],
+["Grace","So we'd be paying to save the planet and using up the planet to do it.",""],
+["Leo","You two are so negative. It's cutting-edge! We'd be ahead of the curve.",""],
+["Sam","So the first year it's nine hundred plus electricity plus filters. For half a bucket.",""],
+["Leo","When you say it like that, it sounds bad.",""],
+["Grace","Darling, my granny was ahead of the curve. She kept worms.",""],
+["Sam","Excuse me?",""],
+["Grace","In a box, in the garden. They eat the peel, you get soil. No plug, no filters, no app.",""],
+["Sam","What do they cost?",""],
+["Grace","Practically nothing. A friend of mine would give us a cupful to start. They multiply, slowly.",""],
+["Leo","Worms. In a box. Outside a place that sells food.",""],
+["Grace","Behind it, Leo. With a lid.",""],
+["Sam","I like her strategy. All in favor of worms?",""],
+["Grace","Me.",""],
+["Sam","Me too. Leo?",""],
+["Leo","There may be a small factor I haven't mentioned.",""],
+["Grace","Leo, what have you done?",""],
+["Leo","There was a discount. It ended on Sunday. I may have paid the deposit.",""],
+["Sam","How much?",""],
+["Leo","A hundred and fifty. And before you ask, they don't give it back.",""],
+["Grace","Well, then you're bound to love your new machine. In your flat.",""],
+["Leo","It's due to arrive on Friday. Can the worms at least come and visit?",""],
+["Sam","So the meeting was about something you'd already bought.",""],
+["Leo","Partly bought. I was excited!",""]
+],
+"gist":[
+["How does Leo feel about the machine at first?",["He is very enthusiastic about it","He is worried about how much it costs","He is not sure that it really works"],"Como o Leo se sente sobre a máquina no começo?"],
+["What does Leo's last news mean?",["He has spent money before they agreed","He has changed his mind about worms","He has already sold the machine to Grace"],"O que significa a última novidade do Leo?"]
+],
+"detail":[
+["What is the problem with the machine's size?",["It can't take all the café's waste","It won't fit through the café door","It takes too long to fill up each day"],"Qual é o problema com o tamanho da máquina?",8,13],
+["What surprises them about the electricity?",["It uses much more than Leo suggested","It only works while the sun is shining","It costs more than the machine itself"],"O que surpreende em relação à eletricidade?",14,21],
+["What other cost does Sam mention?",["New filters","A phone app","A yearly repair"],"Que outro custo o Sam menciona?",25,29],
+["What does Grace suggest instead?",["Keeping worms","Buying a smaller model","Giving the peel to a friend"],"O que a Grace sugere no lugar?",30,36],
+["What has Leo already done?",["Paid part of the price","Ordered a box of worms","Plugged the machine in"],"O que o Leo já fez?",40,44],
+["Where is the machine going to end up, according to Grace?",["At Leo's home","In the café","In the garden"],"Onde a máquina vai parar, segundo a Grace?",45,48]
+],
+"catch":[
+[7,"That's not too"],
+[13,"half as much"],
+[14,"let me do"],
+[24,"didn't think"],
+[26,"we'd be"],
+[42,"I may have"]
+],
+"fast":[
+[14,"let me","lé-mi","Na fala bem informal, o t de let quase não aparece, e let me vira lemme."],
+[25,"need new","ni-niu","O d de need não se solta antes do n de new."],
+[41,"what have you","uó-tav-iu","O t de what se liga em have, que fica fraco, sem h. A Grace é britânica, então o t sai claro."]
+],
+"talk":[
+["What gets wasted at your home, school or work? What could you do about it?","","At my school we go through a mountain of single-use cups. If everybody brought a bottle, we'd use less than half as many. I'd run a small campaign, with a prize for the best class, because people are more likely to change when it's a game.",""],
+["Have you ever been excited about a product and then found a hidden problem?","","Yes, wireless earphones. They were cutting-edge and really cheap, so I bought them on the same day. Then I found out the battery lasted about an hour. If I'd asked a few questions first, like Sam, I'd still have the money.",""]
+]
+}
+],
+"reading":{
+"kind":"science text",
+"title":"Can a seed clean dirty water?",
+"voice":"priya",
+"text":[
+["In the dry interior of Ceará, many families still collect rainwater or take water from small reservoirs. Near the end of the dry season, that water can be as brown as coffee with milk. Last year, a group of students from a public school asked a simple question: could something that grows in their own yards help to clean it?",""],
+["The question mattered to them. Several of the students drink from those reservoirs, and some are responsible for fetching the water. Clearing it usually means waiting a day or two, or buying a chemical that not every family can afford.",""],
+["What they had in mind was the moringa, a thin tree with long green pods. Its seeds, crushed into powder, have been studied by scientists for decades. They contain proteins that stick to tiny pieces of clay and dirt. The pieces join together, become heavy and sink. The idea is not new, but the students wanted to know how well it would work with the water their families actually use.",""],
+["Their equipment was hardly cutting-edge: twelve plastic bottles, a kitchen scale, a cloth filter and an instrument borrowed from a university that measures how cloudy water is. The higher the number, the less light gets through. A sample straight from the reservoir measured about 180. Drinking water should measure below five.",""],
+["The team added different amounts of seed powder to the bottles, shook them for two minutes and waited. They also left one bottle without any powder at all. This \"lazy bottle,\" as they called it, turned out to be important. After ninety minutes it had dropped from 180 to 110, simply because some of the dirt had settled by itself. Without it, the seeds would have received too much credit.",""],
+["The best bottle measured 11, roughly ten times clearer than the lazy one. Surprisingly, it was not the bottle with the most powder. When the students doubled the best amount, the water became cloudier again. Too much of a good thing left the extra material floating around with nothing to attach to. After passing through the cloth, the best sample went down to 7.",""],
+["It looked excellent. It was also not safe to drink, and the students are very clear about this. Tests showed that the number of bacteria had fallen by about ninety percent. That sounds impressive until you do the math: if a glass starts with a million of them, a hundred thousand are still there. The water must still be boiled or treated with chlorine.",""],
+["There was a second problem. The powder is food, and food attracts life. Water that was left in a closed bottle for two days began to smell, and its bacteria started to multiply again. For this reason, the treated water is only likely to be useful if a family prepares a small amount and uses it the same day.",""],
+["So what is the point? Boiling muddy water does not remove the mud, and chlorine works far less well when dirt gives germs a place to hide. A cheap first step that makes water clear is therefore worth having, as long as nobody mistakes it for the last step. Seeds cost nothing, while the chemical normally used for this job has to be bought in town.",""],
+["The group is now testing whether the powder can be dried and stored for several months. They are also working on an instruction card with pictures, since a filter that only works when a chemistry student is present is of limited use.",""],
+["They have also been honest about what they could not test. They had water from only one reservoir, collected in only one month, and water after heavy rain may behave quite differently. Nor could their equipment detect harmful chemicals, which seeds are not expected to remove. Before anyone recommends the method to a whole town, the work needs to be repeated.",""],
+["The first person to try the card was the grandmother of one team member, a woman of eighty-one. She followed all the steps, looked at the clear water and remarked that her own mother used to do something similar with a kind of cactus. She has since been asked to show them. The students have already labeled a thirteenth bottle.",""]
+],
+"before":[
+["reservoir","açude, reservatório"],
+["pods","vagens"],
+["crushed","moído, triturado"],
+["cloudy","turvo"],
+["settle","assentar, ir para o fundo"],
+["germs","germes"]
+],
+"gist":[
+["What did the students conclude about the seeds?",["They help to clear the water but do not make it safe.","They make reservoir water completely ready to drink.","They work no better than simply waiting for an hour."],"O que os estudantes concluíram sobre as sementes?"],
+["What is the writer's attitude to the project?",["Interested, and careful not to promise too much","Doubtful that students can do any real science","Convinced that the water problem has been solved"],"Qual é a atitude do autor em relação ao projeto?"]
+],
+"detail":[
+["How do the proteins in the seeds help?",["They make small bits of dirt stick together and sink.","They kill the germs that make the water brown.","They turn the dirt into a harmless kind of food."],"Como as proteínas das sementes ajudam?",2],
+["Why was the bottle without powder so useful?",["It showed how much would happen without the seeds.","It provided clean water for comparing the colors.","It proved that shaking the bottles was unnecessary."],"Por que a garrafa sem pó foi tão útil?",4],
+["What happened when the students used twice the best amount?",["The result got worse.","The result stayed the same.","The water cleared twice as fast."],"O que aconteceu quando usaram o dobro da melhor quantidade?",5],
+["Why does the writer give the example of a million bacteria?",["To show that a big drop can still leave a great many","To show that the reservoir contains more than anyone thought","To show that the seeds had no effect on germs"],"Por que o autor dá o exemplo de um milhão de bactérias?",6],
+["How should a family use water treated with the powder?",["Prepare only what they need for that day","Fill large bottles and close them tightly","Keep it for two days so that the dirt sinks"],"Como uma família deve usar a água tratada com o pó?",7],
+["Why does clear water matter if it still has to be disinfected?",["Germs can hide in dirt and escape the treatment.","Mud makes the water take much longer to boil.","Chlorine cannot be bought by people with muddy water."],"Por que vale a pena tirar a sujeira da água se ela ainda precisa ser desinfetada?",8],
+["In the last paragraph, what is the extra bottle probably for?",["Testing the grandmother's family method","Storing the powder for several months","Giving the grandmother clean water to take home"],"No último parágrafo, para que provavelmente serve a garrafa extra?",11]
+],
+"truth":[
+["The students were the first people to think of using these seeds.","","false","Scientists have studied the seeds for decades, and the idea is not new."],
+["The instrument for measuring the water did not belong to the school.","","true","It was borrowed from a university."],
+["The cloth filter made the best sample even clearer.","","true","It went from 11 down to 7."],
+["The students' project won a prize at a science fair.","","not said","The text does not mention any prize or fair."],
+["The seeds are more expensive than the usual chemical.","","false","Seeds cost nothing, while the usual chemical has to be bought."]
+],
+"guess":[
+["hardly cutting-edge",3,["not modern at all","very sharp and dangerous","too new to be trusted"]],
+["credit",4,["praise for a result","money lent by a bank","time to do a test"]],
+["multiply",7,["grow in number","slowly disappear","change their color"]],
+["remarked",11,["said","complained loudly","asked nervously"]]
+],
+"talk":[
+["Would you drink water that had been cleaned like this?","","Not just with the seeds, no way. Ninety percent sounds great, but I wouldn't take the risk with the other ten. If it was boiled afterwards, I'd try it. It's likely to taste a bit strange, though, and I'd probably ask somebody else to take the first sip.",""],
+["What environmental problem would you like your school to study?","","I'd like us to study the food we throw away at lunch. We could weigh it every day for a month and see which dishes people leave on their plates. It wouldn't be expensive, and I bet the results would surprise the people who plan the menu.",""]
+]
+},
+"writing":{
+"kind":"speech",
+"title":["One minute for an idea","Um minuto para uma ideia"],
+"situation":["Daniel works at a company with sixty people. At the monthly meeting he has one minute to ask the managers to pay for an environmental idea.","O Daniel trabalha numa empresa com sessenta pessoas. Na reunião mensal, ele tem um minuto para pedir que a chefia banque uma ideia ambiental."],
+"model":[
+["Start with something people can see.","Comece com algo que as pessoas conseguem ver.","Good morning. Please look at the cup in your hand. You'll probably use it for eight minutes, and then it's likely to stay on this planet longer than any of us."],
+["State the problem with numbers.","Apresente o problema com números.","In this building we throw away about one hundred and fifty single-use cups a day. Do the math: that's more than three thousand a month, and we pay for every one of them."],
+["Say what you want and what it costs.","Diga o que você quer e quanto custa.","My request is simple. Buy everyone a good steel mug and put a small dishwasher in the kitchen. The total is about $900, roughly what we spend on paper cups in half a year."],
+["Say what is likely to happen.","Diga o que provavelmente vai acontecer.","The money is bound to come back before December. There's also likely to be less trash, and the kitchen won't smell like old coffee every Friday."],
+["Answer a doubt and ask for a decision.","Responda a uma dúvida e peça uma decisão.","Will some people forget to wash their mugs? Of course. I'm one of them. That's why we need the machine. Give us a three-month trial, and I'll bring you the numbers. Thank you."]
+],
+"modelPt":"",
+"phrases":[
+["Please look at...","Olhem, por favor, para..."],
+["Do the math: that's...","Façam as contas: são..."],
+["My request is simple.","Meu pedido é simples."],
+["The total is about...","O total fica em torno de..."],
+["It's likely to...","É provável que..."],
+["It's bound to...","Com certeza vai..."],
+["Some of you may be wondering...","Alguns de vocês devem estar se perguntando..."],
+["Give us a trial of... months.","Deem para a gente um período de teste de... meses."]
+],
+"correct":[
+["It's likely that will save money.",["It's likely to save money.","It's likely that it will save money.","It will likely save money.","It's likely that we will save money.","It is likely that this will save money."],"Depois de it's likely that precisa de um sujeito. Ou use it's likely to."],
+["We spend the double of the school next door.",["We spend twice as much as the school next door.","We spend two times as much as the school next door.","We spend double what the school next door spends.","We spend double what the school next door does.","We spend twice what the school next door spends.","We spend double the amount of the school next door.","We spend twice the amount of the school next door.","We spend double the school next door."],"O dobro é twice as much as. A comparação usa as ... as."],
+["The new lamps use half of energy.",["The new lamps use half the energy.","The new lamps use half of the energy.","The new lamps use half as much energy."],"Metade de algo é half the energy ou half of the energy, nunca half of sem artigo."],
+["Many people throws away too much food.",["Many people throw away too much food."],"People é plural, então o verbo não leva s."],
+["The project will cost five hundreds dollars.",["The project will cost five hundred dollars."],"Depois de um número, hundred não vai para o plural."],
+["I would like to propose you a simple idea.",["I would like to propose a simple idea.","I would like to propose a simple idea to you."],"Propose não vem seguido direto da pessoa: propose something to someone."]
+],
+"change":[
+{
+"do":["Make it a prediction. Use is bound to.","Transforme em previsão. Use is bound to."],
+"items":[
+["I'm sure the price will go up.",["The price is bound to go up."]],
+["I'm sure the idea will work.",["The idea is bound to work."]],
+["I'm sure someone will complain.",["Someone is bound to complain."]]
+]
+},
+{
+"do":["Compare. Use as ... as and the words after Use.","Compare. Use as ... as e as palavras que vêm depois de Use."],
+"items":[
+["The old pump uses ten liters. The new one uses five. Use half.",["The new one uses half as much as the old one.","The new one uses half as much as the old pump.","The new one uses half as much water as the old one.","The new one uses half as much water as the old pump.","The new pump uses half as much as the old one.","The new pump uses half as much as the old pump.","The new pump uses half as much water as the old one.","The new pump uses half as much water as the old pump.","The new pump uses half as many liters as the old one.","The new pump uses half as many liters as the old pump.","The new one uses half as many liters as the old one.","The new one uses half as many liters as the old pump."]],
+["A paper cup costs ten cents. A mug costs ten dollars. Use a hundred times.",["A mug costs a hundred times as much as a paper cup.","A mug costs one hundred times as much as a paper cup.","The mug costs a hundred times as much as the paper cup.","The mug costs one hundred times as much as the paper cup."]],
+["Last year we had two bins. Now we have four. Use twice.",["Now we have twice as many bins as last year.","We now have twice as many bins as last year.","We have twice as many bins as last year.","We have twice as many bins as we had last year.","Now we have twice as many bins as we had last year.","We now have twice as many bins as we had last year."]]
+]
+}
+],
+"plan":[
+["What waste or problem can everybody see?","Que desperdício ou problema todo mundo consegue ver?"],
+["Which number makes it feel big?","Que número faz o problema parecer grande?"],
+["What should they pay for, and how much is it?","O que eles deveriam pagar, e quanto custa?"],
+["What objection will you hear, and what will you answer?","Que objeção você vai ouvir, e o que vai responder?"]
+],
+"task":["You have one minute to ask your school, your building or your club to pay for one environmental idea. Write the speech.","Você tem um minuto para pedir que a escola, o prédio ou o clube banque uma ideia ambiental. Escreva o discurso."],
+"length":[140,190],
+"use":["likely to","bound to","cost","My request","Thank you"],
+"check":[
+["Would the first sentence make people look up?","A primeira frase faria as pessoas levantarem os olhos?"],
+["Is there at least one number for the problem and one for the cost?","Há pelo menos um número para o problema e um para o custo?"],
+["Can the listeners tell exactly what they are being asked to do?","Quem ouve sabe exatamente o que estão pedindo?"],
+["Are the sentences short enough to say in one breath?","As frases são curtas o bastante para dizer num fôlego só?"],
+["Did you read it aloud and time it?","Você leu em voz alta e marcou o tempo?"]
+],
+"sample":"Hello, everyone.\n\nWho has tried to drink from the tap near the gym? Nothing comes out. The next one is upstairs, so most of us buy water. Last Friday I counted a week of empty bottles in our bins: eighty-six. In one school year, that's likely to be more than three thousand bottles, and students pay about a dollar for each.\n\nMy request is this: please put a water fountain with a bottle filler next to the gym. It would cost around $2,000, including the work. That sounds expensive, but families are spending more than that on plastic every year.\n\nWhat will happen? People are bound to use it, because it's free and cold. The bins are likely to be half empty. The vending machine may feel lonely. Some of you may ask who will clean it. Our environment club has already agreed to check it every week.\n\nGive water a chance. Better still, give it a pipe.\n\nThank you.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The judge in a hurry","O jurado com pressa"],
+"partner":"sam",
+"name":"Judge",
+"place":["You're at a science fair at school or at your company. A judge with very little time stops at your table.","Você está numa feira de ciências, na escola ou na empresa. Um jurado com pouquíssimo tempo para na sua mesa."],
+"goal":["Present a small invention and convince him it's worth it.","Apresente uma pequena invenção e convença o jurado de que vale a pena."],
+"swap":["Say you are a judge with three minutes, nine tables left. Ask about their invention.","Ask for a simple explanation of how it works, because you are hungry.","Say stores already sell similar things, and ask why theirs is better.","Doubt the claim, and ask if they tested it or only imagined it.","Ask how much money it takes to produce just one.","Ask what problem will surely happen with it.","Praise the honesty, and ask how they would use an extra two hundred dollars.","Ask for a final sentence you will remember after visiting table twelve.","Laugh, praise their work, and say you will remember it and note their name."],
+"turns":[
+["Hi, I'm one of the judges. I've got about three minutes and nine more tables. What have you made?","",["Say what your invention is and what problem it solves.",""],"It's a small device that tells you when your plants need water, so they don't die when you forget.",""],
+["Okay. How does it work? Keep it simple, I haven't had lunch.","",["Explain how it works in one or two sentences.",""],"There's a sensor that checks what's going on, and when something's wrong, a little light comes on.",""],
+["And there are things like this in stores already, aren't there? Why is yours better?","",["Compare yours with the usual way.",""],"Ours uses half as much energy, and it's much simpler than the ones you can buy.",""],
+["Big claim. Have you actually tested it, or is this still an idea?","",["Say honestly how far you've got.",""],"We've tested it for three weeks. It isn't perfect yet, but it's a good proof of concept.",""],
+["Let's do the math. What does one of these cost to make?","",["Give a price and say what's included.",""],"About twelve dollars, including the parts. It's likely to be cheaper if we make a lot of them.",""],
+["Hmm. What's bound to go wrong with it?","",["Admit one weak point.",""],"The battery is bound to run out, and if it gets wet, it may stop working.",""],
+["Honest answer. If you had two hundred dollars more, what would you spend it on?","",["Say how you'd use the money.",""],"I'd make it waterproof and test it with twenty people for a month.",""],
+["Last one. Give me one sentence I'll still remember after table twelve.","",["Make your best short pitch.",""],"It's a tiny thing that does the remembering for you, and it costs less than a pizza.",""]
+],
+"end":["Ha, that one I'll remember. Good work. I'm writing you down!",""]
+},
+{
+"title":["A street without cars","Uma rua sem carros"],
+"partner":"maya",
+"name":"Maya",
+"place":["You're on a live radio call-in. You have two minutes to argue for closing a school street to cars.","Você está ao vivo num programa de rádio. Você tem dois minutos para defender uma rua de escola sem carros."],
+"goal":["Make your case and answer the listeners' objections.","Defenda a sua ideia e responda às objeções dos ouvintes."],
+"swap":["Say they are on Harbor Radio now. Ask why the school street needs no cars.","Say listener Paul asks how parents will manage, because they must get to work.","Say listener Rosa fears the traffic will move to her street. Ask if she's right.","Ask if they have real evidence or only a pleasant idea.","Say Mike, who has a shop there, is sure he will lose business.","Ask who will block the cars there, since that is expensive.","Say about twenty seconds remain. Ask what listeners should do tonight.","Ask one last thing, whether they want a test period or a permanent closing.","Say listeners will decide, the phones are ringing already, and thank them."],
+"turns":[
+["You're live on Harbor Radio. I hear you want to close a school street to cars. Why?","",["Give your main reason.",""],"Because hundreds of kids walk there every morning, and the cars make it dangerous and noisy.",""],
+["A listener, Paul, says parents have to get to work. What are they supposed to do?","",["Answer Paul and suggest something.",""],"They can drop the kids two blocks away. A short walk is likely to do everyone good.",""],
+["Rosa says the cars will just move to her street. Isn't she right?","",["Admit what's true and answer her.",""],"She might be, for the first few weeks. But if more people walk, there'll be fewer cars everywhere.",""],
+["Do you have any facts, or is this just a nice idea?","",["Give a number or an example, or say how you'd get one.",""],"We counted a hundred and twenty cars in half an hour. That's twice as many as last year.",""],
+["Mike owns a shop on that street. He says he's bound to lose customers.","",["Reassure Mike with an argument.",""],"It's only closed for an hour in the morning, and people on foot are likely to stop and buy things.",""],
+["And who's going to stand there stopping cars? That costs money.","",["Say who could do it or how to pay for it.",""],"Parents could take turns, and a simple barrier is much cheaper than an accident.",""],
+["You've got about twenty seconds. What do you want people to do tonight?","",["Ask listeners to do one specific thing.",""],"Please sign our petition online, or come to the meeting at school on Thursday.",""],
+["Before you go: would you give it a trial run first, or do you want it forever?","",["Choose and explain briefly.",""],"A one-month trial is fine. I'm sure that once people see it, they won't want the cars back.",""]
+],
+"end":["We'll see what our listeners think. The phones are already ringing. Thanks for calling!",""]
+}
+],
+"fluency":{
+"questions":[
+["Which machine in your home would you miss the most?","","The washing machine. I tried washing sheets by hand once, and once was enough.",""],
+["Would you volunteer to live on a space station for a month?","","Only if there's a window. I'd spend the whole month looking for my house.",""],
+["Do you actually separate your recycling properly?","","Mostly. I stand in front of the bins with a pizza box, looking lost.",""],
+["What's one single-use thing you find hard to give up?","","Wet wipes. I know it's bad, but they're so handy with small kids.",""],
+["Which gadget did you buy and hardly ever use?","","A mini blender for smoothies. It made two and retired to the cupboard.",""],
+["If you could save one animal species, which one would it be?","","Sea turtles. They've been around so long that it'd be a shame to lose them on our watch.",""],
+["What's your best trick for saving water or energy?","","I turn the shower off while I wash my hair. In winter I'm less heroic.",""],
+["Are you excited or worried about the technology that's coming?","","Both. It's likely to cure diseases, and it's bound to invent new passwords.",""]
+],
+"talk":{
+"topic":["The invention the world is still missing","A invenção que ainda falta no mundo"],
+"points":[
+["The problem it would solve","O problema que ela resolveria"],
+["When you last had that problem","A última vez que você teve esse problema"],
+["How it would work","Como funcionaria"],
+["Why it may never exist","Por que talvez nunca exista"]
+],
+"useful":[
+["What the world really needs is...","O que o mundo precisa mesmo é..."],
+["It would be a game changer for...","Mudaria tudo para..."],
+["Unlike the usual..., it would...","Ao contrário do... de sempre, ele..."],
+["It's bound to be expensive at first.","No começo vai ser caro, com certeza."],
+["As far as I know, nobody has...","Até onde eu sei, ninguém..."]
+],
+"model":"What the world needs is a device that looks inside an avocado. I'm Pedro, I'm seventeen, and I help my mom make guacamole for her food stall in Curitiba. Think about it. We've got satellites that can see a car from space, but nobody can tell me if this avocado is brown in the middle. Last Saturday I bought fifteen, and six were as hard as stones. I had the idea of a little scanner, like the ones in supermarkets. Green light, eat today. Red light, come back on Friday. I explained it to Mr. Miller, who sells fruit next to us. He's seventy. He picked one up, pressed it gently near the top with his thumb and said, \"Tomorrow, after lunch.\" He was right. So the invention exists, but there's only one, and he wants to retire. I'm taking lessons before it's too late.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Convince your parents or your school to accept an idea of yours: a pet, a trip, a new club.","pt":"Convença seus pais ou sua escola a aceitar uma ideia sua: um animal, uma viagem, um clube novo.","ask":["So, what's your proposal?","What are the drawbacks?","Why should we say yes?"],"model":"My proposal is a film club on Friday afternoons. The main benefit is that students will have somewhere to go after class. Although we don't have a budget yet, we can use the projector in room five. One drawback is that somebody has to stay with us. However, two teachers have already said they're interested. There's a lot of demand: half my class wants to join. In the long run, it could attract students who don't like sports. It makes sense, doesn't it? I can come up with a plan and prepare everything."},
-"adult":{"task":"Present an improvement to your manager or your family and answer objections.","pt":"Apresente uma melhoria ao seu gestor ou à sua família e responda às objeções.","ask":["What exactly are you proposing?","Isn't it too expensive?","Can you guarantee that it'll work?"],"model":"I propose that we work from home two days a week. Despite the cost of new laptops, it's a good investment. We'd spend less on electricity, whereas now we pay for a full office every day. I can't guarantee that everyone will love it. However, we could launch a test for three months and then look at the numbers. The advantage is that people would waste less time on the bus. The bottom line is that happier workers usually do better work, and in the long run that means more profit."},
+"teen":{
+"task":"Convince your parents or your school to accept an idea of yours: a pet, a trip, a new club.",
+"pt":"Convença seus pais ou sua escola a aceitar uma ideia sua: um animal, uma viagem, um clube novo.",
+"ask":["So, what's your proposal?","What are the drawbacks?","Why should we say yes?"],
+"model":"My proposal is a film club on Friday afternoons. The main benefit is that students will have somewhere to go after class. Although we don't have a budget yet, we can use the projector in room five. One drawback is that somebody has to stay with us. However, two teachers have already said they're interested. There's a lot of demand: half my class wants to join. In the long run, it could attract students who don't like sports. It makes sense, doesn't it? I can come up with a plan and prepare everything."
+},
+"adult":{
+"task":"Present an improvement to your manager or your family and answer objections.",
+"pt":"Apresente uma melhoria ao seu gestor ou à sua família e responda às objeções.",
+"ask":["What exactly are you proposing?","Isn't it too expensive?","Can you guarantee that it'll work?"],
+"model":"I propose that we work from home two days a week. Despite the cost of new laptops, it's a good investment. We'd spend less on electricity, whereas now we pay for a full office every day. I can't guarantee that everyone will love it. However, we could launch a test for three months and then look at the numbers. The advantage is that people would waste less time on the bus. The bottom line is that happier workers usually do better work, and in the long run that means more profit."
+},
 "role":["someone presenting a plan for an empty room in the building","a difficult manager who only thinks about money","present the proposal, point out its benefits, admit one drawback and get a yes"]
 },
-"write":["Write a short proposal to improve something in your neighborhood.","Escreva uma proposta curta para melhorar algo no seu bairro.","Our proposal is to turn the empty lot on Palm Street into a community garden. Although the space is small, it has great potential. Neighbors could grow vegetables, and children would learn where food comes from. The budget is low, since two shops have offered tools. Watering in summer could be a problem. Despite that, fifteen families have offered to take turns. In the long run, the garden would make the street safer and more pleasant. We would like to launch it in September. We hope you'll support the idea."]
+"write":["Write a short proposal to improve something in your neighborhood.","Escreva uma proposta curta para melhorar algo no seu bairro.","Our proposal is to turn the empty lot on Palm Street into a community garden. Although the space is small, it has great potential. Neighbors could grow vegetables, and children would learn where food comes from. The budget is low, since two shops have offered tools. Watering in summer could be a problem. Despite that, fifteen families have offered to take turns. In the long run, the garden would make the street safer and more pleasant. We would like to launch it in September. We hope you'll support the idea."],
+"book":{
+"book":"The Weather Station",
+"chapter":"Birds in the background",
+"voice":"leo",
+"sofar":["Jack lost the key to the radio room. He stayed up to listen, and at two forty, on a night without wind, the power went off.","O Jack perdeu a chave da sala de rádio. Ele ficou acordado para escutar, e às duas e quarenta, numa noite sem vento, a energia caiu."],
+"text":[
+["I was out of my room before the hall light had stopped glowing. The radio room was locked, of course. I pressed my ear to the door with my phone in my hand, already recording, and I didn't have to wait long. Click. Hiss.",""],
+["\"Gannet Island, this is Adams.\" It was the same voice, and the same pauses. \"From today I am not able to read the instruments. Miller is in charge of the observations.\" So that was what I was in charge of. My heart was beating so loudly that I was afraid the phone would pick it up.",""],
+["\"He is ready,\" said the voice. I stopped breathing. Ready? Since April this woman had told me that my handwriting was a disgrace, that I held thermometers like sandwiches and that I talked to fill the silence. \"Please do not,\" she went on, and then I hit the door frame with my elbow.",""],
+["It was a very loud bang. Almost at once there was a cough from outside, then the deep noise of the generator, and the lights came back. The radio hissed and said nothing more. I ran to the kitchen window and saw a flashlight going around the corner of the generator shed.",""],
+["By the time I got my boots on, there was nobody there. The shed was warm and stank of diesel. All the doors in the house were closed. I knocked on Marco's, and after a long time he opened it, rubbing his eyes. \"What? Is it April?\"",""],
+["Back in bed, with my elbow still hurting, I said the word to myself a couple of times. Ready. It's a short word. I hadn't known how badly I wanted it until a machine gave it to me in the middle of the night.",""],
+["At breakfast I asked who had been outside. Marco said he'd slept like the dead. Dr. Adams said she had heard nothing of interest. I checked the log, which lay open in the hall. For three o'clock someone had written the temperature, the wind and two words: \"No interruptions.\"",""],
+["It was in Marco's round handwriting, which made sense. Since October he'd been taking all the three o'clock readings. \"I'm up anyway for the bread,\" he'd said, and I'd been so pleased to stay in bed that I hadn't asked any questions.",""],
+["I looked at those two words for a long time. You don't write \"no interruptions\" unless you're thinking about interruptions. Had Marco always written it? I turned back the pages. He had, every night since October, in the same round handwriting, like a boy copying a sentence after class.",""],
+["I needed someone on my side. The choice was between Anna and forty thousand birds, so I found her on the north slope, lying on her stomach with her arm down a hole in the ground up to the shoulder. \"If you've come to confess, hurry up,\" she said. \"I've got an eggshell.\"",""],
+["\"I've come with proof of something. I don't know what yet.\" I held the phone next to her ear and played the recording. She listened with a face like a locked box. At \"he is ready\" she raised one eyebrow at me. I turned red. At the end she said, \"Again.\"",""],
+["\"It's her, isn't it?\" I said. \"Be quiet,\" said Anna. \"Again.\" She sat up, pushed back her hood and pressed the phone hard against her ear. The third time, she wasn't frowning at the words. Her eyes were closed, and one finger was moving as if she were counting.",""],
+["\"Behind her,\" she said. \"Can't you hear that? Sort of a purr, and then a hiccup.\" I listened. There was the voice, there was the hiss, and underneath them something small and rough. I'd taken it for a bad connection. \"Those are petrels, Jack. They call at night from their holes.\"",""],
+["She took the muddy eggshell and put it in a little bag. \"And how many petrels have you heard this week?\" I thought about it. None. In the summer they'd kept me awake, and I'd put a pillow over my head.",""],
+["\"They left in September,\" said Anna. \"Every single one. I counted them out. They won't be back until May.\" She said it slowly, the way she'd explain something to a highly educated dog. \"So wherever that recording comes from, it wasn't made this month.\"",""],
+["She had a box of recordings from the whole summer, hundreds of hours of birds purring in holes. She made me listen to one, through her own earphones, which she never lent to anybody. It was the same noise. There was no doubt at all.",""],
+["\"So I couldn't have made it on the night of the storm!\" I said. \"You could have recorded her in the summer,\" said Anna. \"Cut her words up, glued them together.\" \"And made her say that I'm ready?\" Anna looked at me for a while. \"No,\" she said at last. \"That would be really sad. Even for you.\"",""],
+["It was probably the nicest thing she'd ever said to me. We sat on the wet grass while the big white gannets went over our heads. The wind was getting up again. Somewhere below us Marco was singing, badly, about a girl from somewhere with palm trees.",""],
+["\"In August,\" Anna said suddenly, \"I was out here with my microphones, very late, and I saw the chief go down to the boathouse.\" I said there was nothing in the boathouse. A broken boat, some cans of paint. \"Then what,\" said Anna, \"was she doing there at one in the morning?\"",""],
+["\"Checking something?\" I said. \"In the dark? She had a flashlight in her hand, Jack. She didn't turn it on once. She just held the rope and walked.\" Anna wiped her hands on her pants. \"I thought that was very brave. Now I'm not sure that's the word.\"",""]
+],
+"words":[
+["disgrace","vergonha, desastre","something so bad that you should be ashamed of it"],
+["generator","gerador","a machine that makes electricity"],
+["slope","encosta","ground that goes up or down"],
+["frowning","franzindo a testa","showing with your face that you are thinking hard or unhappy"],
+["purr","ronronar","the low sound that a happy cat makes"],
+["hiccup","soluço","a small sudden sound from the throat"]
+],
+"quiz":[
+["What stops the message the second time?",["The power comes back after Jack makes a noise","Jack's phone runs out of battery at the door","Dr. Adams comes out and switches off the radio"],"O que interrompe a mensagem na segunda vez?",3],
+["Why had Jack not noticed anything at night since October?",["Marco was doing the three o'clock readings","The chief had locked him in his bedroom","He was sleeping down in the boathouse"],"Por que o Jack não tinha percebido nada de madrugada?",7],
+["How does Anna know when the voice was recorded?",["She hears birds that are only there in summer","She recognizes the sound of a summer storm","The phone shows the date of the recording"],"Como a Anna sabe quando a voz foi gravada?",14],
+["Why does Anna stop believing that Jack made the message?",["She thinks he would not invent praise for himself","She saw him asleep when the message was playing","She knows he doesn't understand how to cut sound"],"Por que a Anna deixa de acreditar que foi o Jack?",16],
+["What was unusual about the chief in August?",["She walked in the dark without using her light","She took paint and a boat out of the boathouse","She was singing alone at one in the morning"],"O que havia de estranho na chefe em agosto?",19]
+],
+"next":["What do you think is in the boathouse?","O que você acha que há na casa de barcos?"]
+}
 }

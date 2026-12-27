@@ -1,29 +1,86 @@
 {
 "id":"c1-02",
-"can":[["clear up a misunderstanding without making it worse","desfazer um mal-entendido sem piorar a situação"],["say exactly what you meant in another way","dizer de outro jeito exatamente o que você quis dizer"],["point to the person or thing that matters in a sentence","destacar a pessoa ou a coisa que importa na frase"]],
+"voices":{"t1":"nina","wa":"kate","fm":"leo"},
+"can":[
+["clear up a misunderstanding without making it worse","desfazer um mal-entendido sem piorar a situação"],
+["say exactly what you meant in another way","dizer de outro jeito exatamente o que você quis dizer"],
+["point to the person or thing that matters in a sentence","destacar a pessoa ou a coisa que importa na frase"]
+],
+"first":22,
 "words":[
-["clarify","esclarecer","Could you clarify what time you need the report?","to make something easier to understand"],
-["rephrase","reformular, dizer de outro jeito","Nobody understood the question, so she had to rephrase it.","to say it again with different words"],
-["misinterpret","interpretar mal","It's easy to misinterpret a short text message.","to understand something the wrong way"],
-["get across","conseguir transmitir, se fazer entender","I talked for an hour but couldn't get my idea across.","to make people understand"],
-["come across as","passar a impressão de","On the phone he can come across as rude, but he's shy.","to seem a certain kind of person"],
-["take it the wrong way","levar a mal","It's only a suggestion, so please don't take it the wrong way.","to feel offended when no offense was meant"],
-["set the record straight","esclarecer (os fatos), desmentir","She called the newspaper to set the record straight.","to correct a false story"],
-["on the same page","alinhados, falando a mesma língua","Let's meet on Monday so we're all on the same page.","agreeing about what is happening"],
-["miss the point","não entender o essencial","If you think it's about money, you miss the point.","to not understand what matters"],
-["in other words","em outras palavras","The flight is delayed. In other words, we'll sleep here.","used before saying it more simply"],
-["to put it simply","para simplificar","To put it simply, we're spending more than we earn.","used before a very simple explanation"],
-["don't get me wrong","não me entenda mal","Don't get me wrong, I love dogs, just not on my bed.","used so people won't be offended"],
-["what I'm getting at","aonde eu quero chegar","You work till midnight. What I'm getting at is that you need help.","the real idea I am trying to say"],
-["make yourself clear","se fazer entender","Speak slowly if you want to make yourself clear.","to explain so nobody is confused"],
-["sort out","resolver","We had a fight, but we managed to sort it out.","to solve a problem"],
-["clear the air","limpar o clima","They had an honest talk to clear the air.","to end bad feelings by talking"],
-["defensive","na defensiva","He gets defensive when you mention his driving.","quick to protect yourself from criticism"],
-["assumption","suposição","Don't make the assumption that everyone has a car.","something you believe without checking"],
-["nuance","nuance, sutileza","A translation app often loses the nuance of a joke.","a small difference in meaning or tone"],
-["cross purposes","mal-entendido em que cada um fala de uma coisa","We were talking at cross purposes: she meant Friday this week.","each person meaning a different thing"],
-["spell out","explicar tim-tim por tim-tim","Do I have to spell it out? We can't afford it.","to explain in very clear detail"],
-["jump to conclusions","tirar conclusões precipitadas","Wait for her answer before you jump to conclusions.","to decide something without enough facts"]
+["clarify","esclarecer","Could you clarify what time you need the report?","to make something easier to understand","Você poderia esclarecer para que horas precisa do relatório?"],
+["rephrase","reformular, dizer de outro jeito","Nobody understood the question, so she had to rephrase it.","to say it again with different words","Ninguém entendeu a pergunta, então ela teve que reformular."],
+["misinterpret","interpretar mal","It's easy to misinterpret a short text message.","to understand something the wrong way","É fácil interpretar mal uma mensagem de texto curta."],
+["get across","conseguir transmitir, se fazer entender","I talked for an hour but couldn't get my idea across.","to make people understand","Falei por uma hora, mas não consegui transmitir minha ideia."],
+["come across as","passar a impressão de","On the phone he can come across as rude, but he's shy.","to seem a certain kind of person","No telefone ele pode passar a impressão de ser grosso, mas é tímido."],
+["take it the wrong way","levar a mal","It's only a suggestion, so please don't take it the wrong way.","to feel offended when no offense was meant","É só uma sugestão, então, por favor, não leve a mal."],
+["set the record straight","esclarecer (os fatos), desmentir","She called the newspaper to set the record straight.","to correct a false story","Ela ligou pro jornal para esclarecer os fatos."],
+["on the same page","alinhados, falando a mesma língua","Let's meet on Monday so we're all on the same page.","agreeing about what is happening","Vamos nos reunir na segunda pra ficarmos todos alinhados."],
+["miss the point","não entender o essencial","If you think it's about money, you miss the point.","to not understand what matters","Se você acha que é uma questão de dinheiro, não entendeu o essencial."],
+["in other words","em outras palavras","The flight is delayed. In other words, we'll sleep here.","used before saying it more simply","O voo está atrasado. Em outras palavras, vamos dormir aqui."],
+["to put it simply","para simplificar","To put it simply, we're spending more than we earn.","used before a very simple explanation","Para simplificar, estamos gastando mais do que ganhamos."],
+["don't get me wrong","não me entenda mal","Don't get me wrong, I love dogs, just not on my bed.","used so people won't be offended","Não me entenda mal, eu amo cachorros, só não na minha cama."],
+["what I'm getting at","aonde eu quero chegar","You work till midnight. What I'm getting at is that you need help.","the real idea I am trying to say","Você trabalha até meia-noite. Aonde eu quero chegar é que você precisa de ajuda."],
+["make yourself clear","se fazer entender","Speak slowly if you want to make yourself clear.","to explain so nobody is confused","Fale devagar se você quiser se fazer entender."],
+["sort out","resolver","We had a fight, but we managed to sort it out.","to solve a problem","A gente teve uma briga, mas conseguiu resolver."],
+["clear the air","limpar o clima","They had an honest talk to clear the air.","to end bad feelings by talking","Eles tiveram uma conversa sincera para limpar o clima."],
+["defensive","na defensiva","He gets defensive when you mention his driving.","quick to protect yourself from criticism","Ele fica na defensiva quando alguém fala do jeito que ele dirige."],
+["assumption","suposição","Don't make the assumption that everyone has a car.","something you believe without checking","Não parta da suposição de que todo mundo tem carro."],
+["nuance","nuance, sutileza","A translation app often loses the nuance of a joke.","a small difference in meaning or tone","Um aplicativo de tradução muitas vezes perde a nuance de uma piada."],
+["cross purposes","mal-entendido em que cada um fala de uma coisa","We were talking at cross purposes: she meant Friday this week.","each person meaning a different thing","A gente estava falando de coisas diferentes: ela queria dizer a sexta desta semana."],
+["spell out","explicar tim-tim por tim-tim","Do I have to spell it out? We can't afford it.","to explain in very clear detail","Vou ter que explicar tim-tim por tim-tim? A gente não tem dinheiro pra isso."],
+["jump to conclusions","tirar conclusões precipitadas","Wait for her answer before you jump to conclusions.","to decide something without enough facts","Espere a resposta dela antes de tirar conclusões precipitadas."],
+["it came out wrong","saiu do jeito errado","Sorry, it came out wrong! I meant your cake is unusual, not scary.","I did not say it the way I meant it","Desculpa, saiu do jeito errado! Eu quis dizer que o seu bolo é diferente, não assustador."],
+["overhear","ouvir sem querer","I didn't mean to overhear, but who exactly is throwing me a surprise party?","hear other people talking by accident","Eu não queria escutar a conversa, mas quem é que vai fazer uma festa surpresa para mim?"],
+["cranky","rabugento","Don't talk to Dad before breakfast, he gets cranky.","easily annoyed, often because tired or hungry","Não fale com o papai antes do café da manhã, ele fica rabugento."],
+["accusation","acusação","\"You ate my yogurt!\" \"That's a serious accusation. Where's your proof?\"","a statement that someone did something wrong","\"Você comeu o meu iogurte!\" \"Essa é uma acusação séria. Cadê a prova?\""],
+["bizarre","bizarro","I got a bizarre text from my dentist: \"Miss you, banana.\"","very strange","Recebi uma mensagem bizarra do meu dentista: \"Saudades, banana.\""],
+["snap","ser ríspido","I didn't mean to snap at you, I've been on hold for an hour.","speak suddenly and angrily","Eu não queria ser ríspido com você, faz uma hora que estou esperando na linha."],
+["talk something over","conversar sobre um assunto","Can we talk something over before you paint the whole kitchen purple?","discuss a matter before deciding","A gente pode conversar sobre um assunto antes de você pintar a cozinha inteira de roxo?"],
+["dismiss","descartar","Don't just dismiss my idea, at least look at the drawing!","refuse to take something seriously","Não vá logo descartar a minha ideia, pelo menos olhe o desenho!"],
+["tension","clima pesado","The tension at dinner was so thick that even the dog left the room.","a nervous, unfriendly feeling","O clima no jantar estava tão pesado que até o cachorro saiu da sala."],
+["needy","carente","Twenty messages in ten minutes? That's a bit needy, don't you think?","wanting too much attention","Vinte mensagens em dez minutos? Isso é meio carente, você não acha?"],
+["sane","ajuizado","No sane person would text their boss a heart at midnight.","having a healthy, reasonable mind","Ninguém em sã consciência mandaria um coração para o chefe à meia-noite."],
+["brag","se gabar","I don't want to brag, but my grandma replies to me first.","talk too proudly about yourself","Não quero me gabar, mas a minha avó responde primeiro a mim."],
+["overreact","exagerar na reação","It's one unanswered message. Don't overreact and move to another country.","react much more strongly than necessary","É só uma mensagem sem resposta. Não vá exagerar na reação e mudar de país."],
+["obnoxious","insuportável","That guy with the loud ringtone is so obnoxious that the librarian is shaking.","very annoying and rude","Aquele cara do toque alto é tão insuportável que a bibliotecária está tremendo."],
+["sweetheart","querido","Sweetheart, when I say \"five minutes\", pack a sandwich.","a loving way to address someone","Querido, quando eu disser \"cinco minutos\", leve um sanduíche."],
+["have a word with","ter uma conversinha com","Someone needs to have a word with the neighbor about his rooster.","speak privately about a problem","Alguém precisa ter uma conversinha com o vizinho sobre o galo dele."],
+["regardless","mesmo assim","She told me the joke was terrible, and I told it at the wedding regardless.","without caring about that","Ela me disse que a piada era péssima, e mesmo assim eu contei no casamento."],
+["mistaken","enganado","If you think I'm doing your dishes again, you're very much mistaken.","wrong about something","Se você acha que vou lavar a sua louça de novo, está muito enganado."],
+["get the wrong end of the stick","entender tudo errado","Don't get the wrong end of the stick: \"we need to talk\" is about the wifi.","misunderstand a situation completely","Não vá entender tudo errado: o \"precisamos conversar\" é sobre o wifi."],
+["confront","confrontar","I'm going to confront whoever keeps leaving an empty milk carton in the fridge.","face someone and speak about the problem","Vou confrontar quem anda deixando a caixa de leite vazia na geladeira."],
+["meaningless","sem significado","To my mom, a message without an emoji isn't meaningless: it means war.","having no sense or message","Para a minha mãe, uma mensagem sem emoji não é uma mensagem sem significado: é declaração de guerra."],
+["fool","bobo","I waved back at a stranger and felt like a complete fool.","a silly person","Acenei de volta para um desconhecido e me senti uma completa boba."],
+["impulse","impulso","On impulse, I replied \"Love you!\" to the pizza delivery guy.","a sudden wish to do something","Por impulso, respondi \"Te amo!\" para o entregador de pizza."],
+["consideration","consideração","Show some consideration and don't use the blender while I'm on a call.","care for other people's feelings and needs","Tenha um pouco de consideração e não ligue o liquidificador enquanto estou numa chamada."],
+["out of context","fora de contexto","\"I buried it in the garden\" sounds awful out of context. It was a time capsule!","without the words around it","\"Enterrei no jardim\" soa horrível fora de contexto. Era uma cápsula do tempo!"],
+["understandable","compreensível","It's understandable that you're upset; I'd be upset if someone recycled my diary.","easy to accept as normal","É compreensível que você esteja chateado; eu ficaria se alguém mandasse meu diário para a reciclagem."],
+["objection","objeção","Any objection to pineapple on the pizza? Speak now or eat it.","a reason for being against something","Alguma objeção a abacaxi na pizza? Fale agora ou coma."],
+["sentimental","sentimental","I'm not sentimental. I just keep my first bus ticket in a frame.","easily moved by memories and feelings","Eu não sou sentimental. Só guardo minha primeira passagem de ônibus num quadro."],
+["ex","ex","My ex still has my blue sweater, and I want it back before winter.","a former partner","Minha ex ainda está com meu suéter azul, e eu quero ele de volta antes do inverno."],
+["versus","versus","Tonight's big match in our house: my sister versus the printer.","against","O grande jogo de hoje lá em casa: minha irmã versus a impressora."],
+["let it slide","deixar pra lá","He called me Linda all evening, but it was his birthday, so I let it slide.","ignore a small mistake","Ele me chamou de Linda a noite toda, mas era aniversário dele, então resolvi deixar pra lá."],
+["unable","incapaz","My brother seems unable to close a door without slamming it.","not able to","Meu irmão parece incapaz de fechar uma porta sem bater."],
+["insult","insulto","Calling my lasagna \"interesting\" is an insult in this family!","a rude thing that hurts someone","Chamar minha lasanha de \"interessante\" é um insulto nesta família!"],
+["naive","ingênuo","You thought \"free puppies\" meant no costs? How naive!","too ready to believe things","Você achou que \"filhotes de graça\" queria dizer sem custo? Que ingênuo!"],
+["originally","originalmente","We were originally going for one night, and that was in March.","at the beginning","Originalmente a gente ia passar uma noite, e isso foi em março."],
+["ought","dever (moralmente)","You ought to call her, not send a picture of a sad turtle.","should","Você deveria ligar para ela, não mandar a foto de uma tartaruga triste."],
+["a sore point","um assunto delicado","Don't mention his driving test, it's a sore point. Five times!","a subject that upsets someone","Não fale do exame de direção dele, é um assunto delicado. Cinco vezes!"],
+["offense","ofensa","No offense, but your alarm clock hates the whole building.","hurt feelings","Sem ofensa, mas o seu despertador odeia o prédio inteiro."],
+["suspicion","suspeita","I have a sneaking suspicion that the cat knows how to open the fridge.","a feeling that something may be true","Tenho uma leve suspeita de que o gato sabe abrir a geladeira."],
+["trigger","desencadear","One wrong thumbs-up can trigger a week of silence in our group chat.","cause something to start","Um joinha errado pode desencadear uma semana de silêncio no grupo da família."],
+["acknowledge","reconhecer","At least acknowledge my message, even with a single dot!","show that you have received or noticed","Pelo menos reconheça que recebeu minha mensagem, nem que seja com um ponto!"],
+["alike","parecido","You and your mother sound so alike that I just told her my secret.","similar","Você e sua mãe são tão parecidas na voz que acabei de contar meu segredo para ela."],
+["read too much into it","ver coisa onde não tem","He sent \"ok\" with no period. Don't read too much into it.","find meanings that are not there","Ele mandou \"ok\" sem ponto. Não vá ver coisa onde não tem."],
+["pointless","inútil","It's pointless arguing with Grandpa about the route; he'll take the long one anyway.","with no purpose","É inútil discutir o caminho com o vovô; ele vai pelo mais longo de qualquer jeito."],
+["reconsider","repensar","You're wearing a cape to the job interview? Please reconsider.","think again about a decision","Você vai de capa à entrevista de emprego? Por favor, repense."],
+["tricky","complicado","It's tricky to tell your best friend that his new mustache isn't working without hurting him.","difficult to handle","É complicado dizer ao seu melhor amigo que o bigode novo dele não deu certo sem magoá-lo."],
+["relation","parentesco","He has my last name, but he's no relation, thank goodness.","a family connection, or a relative","Ele tem o meu sobrenome, mas não há nenhum parentesco, ainda bem."],
+["self","eu (próprio)","After a nap she was her usual cheerful self again.","your own personality","Depois de um cochilo ela voltou a ser o seu eu alegre de sempre."],
+["give someone the benefit of the doubt","dar o benefício da dúvida","Before you shout, give someone the benefit of the doubt: maybe the phone died.","believe they meant no harm","Antes de gritar, dê a alguém o benefício da dúvida: talvez o celular tenha descarregado."],
+["initiative","iniciativa","Since nobody else took the initiative, I muted my uncle myself.","acting before others do","Como ninguém mais tomou a iniciativa, eu mesma silenciei meu tio."],
+["leave it at that","parar por aí","You said sorry, she said fine, so leave it at that!","say or do nothing more","Você pediu desculpa, ela disse tudo bem, então pare por aí!"]
 ],
 "chunks":[
 ["Don't take this the wrong way.","Não leve a mal."],
@@ -61,12 +118,20 @@
 ["Why is Leo upset?",["He understood a compliment as an insult.","Nina didn't invite him to the show.","The producer criticized his voice."],""],
 ["What did Nina really want to say?",["That Leo would be good on the radio","That Leo should not be seen in public","That Leo talks too much at work"],""],
 ["Why does Nina worry at the end?",["Leo's compliment may be an insult too.","Leo wants to go on television.","The producer is still laughing."],""]
-]},
+]
+},
 "pattern":{
 "name":"What I mean is..., It was Leo who..., All I said was...",
 "en":"Split a sentence to put a spotlight on one part. What I mean is..., It was Leo who called, All I did was ask. The important information comes at the end or right after it's or it was.",
 "pt":"Para destacar uma parte, o inglês quebra a frase em duas. What I mean is... é o nosso \"o que eu quero dizer é\". It was Leo who... é \"foi o Leo que\", e precisa do it no começo. All I did was... significa \"eu só\": depois de was, o verbo vem sem to ou com to, mas nunca no passado. Use muito para corrigir, explicar e se defender.",
-"table":[["What I mean is, you're good.","O que eu quero dizer é que você é bom."],["It was Leo who broke it.","Foi o Leo que quebrou."],["It's your voice that I like.","É da sua voz que eu gosto."],["All I said was hello.","Eu só disse oi."],["All I did was ask.","Eu só perguntei."],["What I need is more time.","O que eu preciso é de mais tempo."]],
+"table":[
+["What I mean is, you're good.","O que eu quero dizer é que você é bom."],
+["It was Leo who broke it.","Foi o Leo que quebrou."],
+["It's your voice that I like.","É da sua voz que eu gosto."],
+["All I said was hello.","Eu só disse oi."],
+["All I did was ask.","Eu só perguntei."],
+["What I need is more time.","O que eu preciso é de mais tempo."]
+],
 "traps":[
 ["Was Leo who called.","It was Leo who called.","Em português \"Foi o Leo que ligou\" não tem sujeito. Em inglês o it é obrigatório."],
 ["The that I mean is this.","What I mean is this.","\"O que eu quero dizer\" é what I mean, nunca the that."],
@@ -83,12 +148,150 @@
 ["A: Did you shout at him? B: No! All I did was ___ his name.",["say","said","saying"]],
 ["What he ___ is that he's sorry.",["means","meaning","mean"]],
 ["It ___ the cat that woke us up last night.",["was","were","did"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The last thing I want is a fight",
+"en":"To put your key idea in the spotlight, start with The last thing, The one thing or The only thing, add who and what, and then use is. The last thing I want means I really don't want it. After All I did was, use a verb with or without to. Never add it before is.",
+"pt":"Quando o clima esquenta, a gente quer deixar claro o ponto principal: a última coisa que eu quero é brigar. Em inglês é The last thing I want is a fight, sem it antes do is, porque The last thing I want inteiro já é o sujeito. O that pode sumir quando depois dele vem quem faz a ação (the thing I meant), mas não quando vem direto o verbo (the thing that bothers me). Para a coisa que mais me incomoda, o certo é the thing that bothers me most, com most no fim. E depois de All I did was ou The only thing I did was, o verbo vem sem to ou com to: All I did was ask.",
+"table":[
+["The last thing I want is a fight.","A última coisa que eu quero é uma briga."],
+["The one thing that bothers me is the silence.","A única coisa que me incomoda é o silêncio."],
+["The only thing I meant was that you looked tired.","A única coisa que eu quis dizer é que você parecia cansado."],
+["What bothers me most is your tone.","O que mais me incomoda é o seu tom."],
+["All I did was ask a question.","Só fiz uma pergunta."],
+["The thing I can't stand is being dismissed.","O que eu não suporto é não ser levado a sério."],
+["The first thing you should do is talk it over.","A primeira coisa que você deve fazer é conversar sobre isso."]
+],
+"traps":[
+["The last thing I want it's to hurt you.","The last thing I want is to hurt you.","O sujeito já está ali: The last thing I want. Não entra it de novo."],
+["The thing that more bothers me is the accusation.","The thing that bothers me most is the accusation.","O que mais me incomoda é bothers me most. Most vai depois."],
+["The only thing what I said was goodbye.","The only thing I said was goodbye.","Depois de thing não se usa what. Deixe sem nada ou use that."]
+],
+"drills":[
+["The last thing I ___ is for you to feel left out.",["want","wanting","to want"]],
+["The one thing that ___ me is that you didn't ask.",["bothers","bother","bothering"]],
+["The only thing I meant ___ that the soup needed salt.",["was","it was","that"]],
+["A: You're angry. B: No. What I am is ___.",["tired","tiredly","to tire"]],
+["All I did was ___ who had eaten the cake, and now nobody's talking to me.",["ask","asking","asked"]],
+["The last thing Grandma needs ___ another family argument.",["is","it is","are"]],
+["What annoys Nina ___ is being overheard on the phone.",["most","the more","more than"]],
+["The ___ thing I want to do is offend your sweetheart, believe me.",["last","latest","least of"]],
+["Leo, the first thing you should do ___ apologize to your sister.",["is","it is","has"]],
+["Such ___ are easy to clear up if you simply talk.",["misunderstandings","misunderstanding","a misunderstanding"]],
+["The thing ___ worries me is that he hasn't snapped yet.",["that","what","who it"]],
+["The recently ___ photo started the whole argument.",["posted","posting","post"]]
+],
+"change":[
+{
+"do":["Put the key idea first. Start with The last thing I want.","Ponha a ideia principal na frente. Comece com The last thing I want."],
+"items":[
+["I really don't want to insult you.",["The last thing I want is to insult you.","The last thing I want to do is insult you.","The last thing I want to do is to insult you."]],
+["I really don't want an argument.",["The last thing I want is an argument.","The last thing I want is to have an argument.","The last thing I want to have is an argument."]],
+["I really don't want to sound needy.",["The last thing I want is to sound needy.","The last thing I want to do is sound needy.","The last thing I want to do is to sound needy."]]
+]
+},
+{
+"do":["Start with The only thing I did was.","Comece com The only thing I did was."],
+"items":[
+["I only corrected his spelling.",["The only thing I did was correct his spelling.","The only thing I did was to correct his spelling."]],
+["I only asked about the money.",["The only thing I did was ask about the money.","The only thing I did was to ask about the money."]],
+["I only forwarded your message.",["The only thing I did was forward your message.","The only thing I did was to forward your message."]]
+]
+}
+],
+"oral":{
+"do":["Deny it strongly: The last thing I want is to ...","Negue com força: The last thing I want is to ..."],
+"items":[
+["Are you trying to upset her?","The last thing I want is to upset her.","A última coisa que eu quero é chateá-la."],
+["Are you trying to blame him?","The last thing I want is to blame him.","A última coisa que eu quero é culpá-lo."],
+["Are you trying to start a fight?","The last thing I want is to start a fight.","A última coisa que eu quero é começar uma briga."],
+["Are you trying to embarrass me?","The last thing I want is to embarrass you.","A última coisa que eu quero é te envergonhar."],
+["Are you trying to ignore them?","The last thing I want is to ignore them.","A última coisa que eu quero é ignorá-los."],
+["Are you trying to control us?","The last thing I want is to control you.","A última coisa que eu quero é controlar vocês."],
+["Are you trying to spoil the party?","The last thing I want is to spoil the party.","A última coisa que eu quero é estragar a festa."],
+["Are you trying to hurt your dad?","The last thing I want is to hurt my dad.","A última coisa que eu quero é magoar meu pai."]
+]
+}
+},
+{
+"name":"How come you didn't call? Didn't you say you would?",
+"en":"How come means why, but shows surprise, and the sentence keeps normal word order: How come you're here? What's the point of plus -ing asks why anyone would bother. A negative question like Didn't you say? shows that you expected a yes. Answer the facts: Yes, I did or No, I didn't.",
+"pt":"How come é um por que de quem está surpreso, tipo como assim, e é informal. Depois dele a ordem é de afirmação: How come you know that?, sem did ou do antes do sujeito. What's the point of mais verbo com -ing é o nosso de que adianta. Perguntas como Didn't you say? mostram que você esperava o contrário. Cuidado na resposta: em português a gente diz É, não falei, mas em inglês o yes ou no acompanha o fato: se não falou, No, I didn't.",
+"table":[
+["How come you didn't call?","Como assim você não ligou?"],
+["How come she knows about it?","Como é que ela sabe disso?"],
+["What's the point of arguing?","De que adianta discutir?"],
+["Didn't you say you would?","Você não disse que ia?"],
+["Haven't you had a word with him yet?","Você ainda não falou com ele?"],
+["Aren't you supposed to be at work?","Você não deveria estar no trabalho?"],
+["No, I didn't. I said I might.","Não, não disse. Disse que talvez fosse."]
+],
+"traps":[
+["How come did you not answer?","How come you didn't answer?","Depois de How come, a ordem é a de uma afirmação."],
+["What's the point to apologize now?","What's the point of apologizing now?","É the point of mais o verbo com -ing."],
+["A: Didn't you see my message? B: Yes, I didn't.","A: Didn't you see my message? B: No, I didn't.","Em inglês o no acompanha a negativa: No, I didn't, mesmo que em português seja É, não vi."]
+],
+"drills":[
+["How come ___ so cranky this morning?",["you're","are you","do you"]],
+["What's the point of ___ him if he never reads anything?",["texting","text","to text"]],
+["___ you promise to pick up your cousin? She's still at the station.",["Didn't","Aren't","Haven't"]],
+["A: Didn't you invite your ex? B: ___. I wouldn't dream of it.",["No, I didn't","Yes, I didn't","No, I did"]],
+["How come Walter ___ the whole story already?",["knows","does know he","know"]],
+["___ you supposed to be asleep, sweetheart?",["Aren't","Don't","Haven't"]],
+["A: Haven't you eaten? B: ___, a huge bowl of soup an hour ago.",["Yes, I have","No, I have","Yes, I haven't"]],
+["How come nobody ___ me the party was canceled?",["told","did tell","telling"]],
+["What's the point ___ pretending that everything's fine?",["of","to","for to"]],
+["The one thing I don't get ___ why you left without a word.",["is","it is","are"]],
+["How come your sister ___ speaking to you since Friday?",["hasn't been","hasn't","isn't been"]],
+["Didn't you say you'd ___ it over with her?",["talk","to talk","talking"]]
+],
+"change":[
+{
+"do":["Ask again with How come.","Pergunte de novo com How come."],
+"items":[
+["Why aren't you speaking to Ben?",["How come you aren't speaking to Ben?","How come you're not speaking to Ben?"]],
+["Why does she have your keys?",["How come she has your keys?"]],
+["Why did they leave so early?",["How come they left so early?"]]
+]
+},
+{
+"do":["Ask with What's the point of.","Pergunte com What's the point of."],
+"items":[
+["Why bother complaining?",["What's the point of complaining?"]],
+["Why bother explaining it again?",["What's the point of explaining it again?"]],
+["Why bother sending another message?",["What's the point of sending another message?"]]
+]
+}
+],
+"oral":{
+"do":["Show surprise with How come.","Mostre surpresa com How come."],
+"items":[
+["I'm not going to the party.","How come you're not going to the party?","Como assim você não vai à festa?"],
+["I didn't answer her.","How come you didn't answer her?","Como assim você não respondeu a ela?"],
+["I'm angry with Leo.","How come you're angry with Leo?","Como assim você está com raiva do Leo?"],
+["I deleted the group.","How come you deleted the group?","Como assim você apagou o grupo?"],
+["I can't come on Sunday.","How come you can't come on Sunday?","Como assim você não pode vir no domingo?"],
+["I've moved out.","How come you've moved out?","Como assim você se mudou?"],
+["I never read her messages.","How come you never read her messages?","Como assim você nunca lê as mensagens dela?"],
+["I walked home.","How come you walked home?","Como assim você voltou a pé?"]
+]
+}
+}
+],
 "sound":{
 "name":"Small words melt together",
 "en":"In fast speech, what I'm sounds like \"wuddime\", that's what like \"thatswut\" and all I like \"ah-lie\". Say them as one piece and save your energy for the important word.",
 "pt":"No inglês falado, as palavrinhas grudam umas nas outras. What I'm vira quase \"uódaim\", com o t virando um r fraquinho como o de \"caro\". All I vira \"ólai\". Não separe cada palavra nem solte um \"i\" no fim de what e that. Diga o grupo de uma vez e dê força só à palavra importante.",
-"pairs":[["What I'm saying.","What I was saying."],["All I did.","All he did."],["That's what I meant.","That's what he meant."],["What I want is this.","What I want is these."],["It was him.","It was them."],["All I ask.","All I asked."]],
+"pairs":[
+["What I'm saying.","What I was saying."],
+["All I did.","All he did."],
+["That's what I meant.","That's what he meant."],
+["What I want is this.","What I want is these."],
+["It was him.","It was them."],
+["All I ask.","All I asked."]
+],
 "say":["That's what I said.","All I did was wave.","What I mean is, I'm sorry.","That's not what I'm getting at.","What I'm trying to say is that it was all a joke."]
 },
 "story":{
@@ -104,11 +307,480 @@
 ["Why did Ingrid leave early?",["She thought people were making fun of her.","She had a terrible headache.","There was nothing she could eat."],""],
 ["What did her colleagues believe during the two weeks?",["That she preferred to be alone","That she was angry about the food","That she didn't speak much English"],""],
 ["Why had Priya kept the blue plate?",["She had once made the same mistake.","Ingrid had left it at the barbecue.","She used it for lunch with visitors."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"video call",
+"title":"For good",
+"intro":["Nina, in the US, is on a video call with her mother and her uncle in Recife. The connection is bad. Find out what her mother thinks Nina said.","A Nina, nos Estados Unidos, está numa chamada de vídeo com a mãe e o tio, em Recife. A conexão está ruim. Descubra o que a mãe acha que a Nina disse."],
+"people":{"Nina":"nina","Mom":"priya","Uncle Marco":"walter"},
+"before":[
+["froze","travou (imagem, som)"],
+["for good","para sempre, de vez"],
+["for goodness' sake","pelo amor de Deus"],
+["spare room","quarto de sobra"],
+["block","quarteirão"]
+],
+"lines":[
+["Nina","Hi! Mom? Can you hear me? Wait, you're all blurry. Move away from the window.",""],
+["Mom","I can hear you. I don't want to see you right now, so blurry is fine.",""],
+["Nina","Wow. Okay. What did I do?",""],
+["Mom","What did you do. Listen to her, Marco. She calls on Sunday, she drops a bomb, she hangs up, and on Wednesday she asks what she did.",""],
+["Uncle Marco","Hi, sweetheart! Congratulations! Or condolences. Your mother and I haven't agreed yet.",""],
+["Nina","I didn't hang up on Sunday. The call dropped. And what bomb?",""],
+["Mom","That you're moving for good.",""],
+["Nina","That I'm what?",""],
+["Mom","Don't. I heard you. You said, \"Mom, I'm moving for good.\" Then your face froze with your mouth open, and that was the end.",""],
+["Nina","Oh. Oh, no. Mom, what was I talking about just before that?",""],
+["Mom","The sweater. I wanted to send you the blue sweater.",""],
+["Nina","Right. And I said I'm moving, for goodness' sake, so don't send it to the old address.",""],
+["Mom","...For goodness.",""],
+["Nina","For goodness' sake! Because you'd asked me three times, and I was trying to make dinner.",""],
+["Uncle Marco","Uh-oh.",""],
+["Mom","So you're not staying there forever.",""],
+["Nina","I'm moving two blocks! To an apartment with a window in the kitchen and a spare room. That's the whole story.",""],
+["Mom","Two blocks.",""],
+["Nina","Two. I could carry the bed.",""],
+["Uncle Marco","See, this is what I call a tricky situation.",""],
+["Nina","Why is it tricky? It's good news. Uncle Marco, why have you got that face?",""],
+["Uncle Marco","I may have mentioned it to one or two people.",""],
+["Mom","He told the whole street.",""],
+["Uncle Marco","I told the bakery. The bakery told the street. That's not the same thing. I can't be responsible for what people do with bread in their hands.",""],
+["Nina","Told them what, exactly?",""],
+["Uncle Marco","That our girl has made it. That she's a big radio star and she's never coming back. Okay, I might have added the star part. It sounded better.",""],
+["Nina","I make one little program a week! About the neighborhood! Last week it was about a lost cat.",""],
+["Uncle Marco","The last thing I wanted was to overreact. But Dona Rosa started crying, she's known you since you were two, so naturally I organized a party.",""],
+["Nina","A party? When?",""],
+["Uncle Marco","Saturday. There's a cake. It says \"Goodbye forever\" in pink letters.",""],
+["Nina","Can't you just tell them it was a misunderstanding? Before Saturday? Please?",""],
+["Uncle Marco","And there's also the small matter of your room.",""],
+["Nina","What small matter?",""],
+["Uncle Marco","Well, if you weren't coming back, it seemed pointless to leave it empty. My fishing things have moved in. The rods are on your bed. They're very comfortable.",""],
+["Nina","Uncle, it's been three days!",""],
+["Uncle Marco","I act on impulse. It's a gift.",""],
+["Mom","Marco, go and make some coffee.",""],
+["Uncle Marco","I've had coffee.",""],
+["Mom","Make it for me.",""],
+["Nina","Okay, he's gone. Mom? Are you still upset? How come you didn't just call me back and ask?",""],
+["Mom","Because I didn't want to hear you say it twice. The first time was enough to ruin my Sunday.",""],
+["Nina","Oh, Mom.",""],
+["Mom","And because on Monday I did something.",""],
+["Nina","Should I be worried?",""],
+["Mom","I signed up for English lessons. If my daughter is going to live there, I'm not going to sit at her table saying \"yes, yes\" like a fool.",""],
+["Nina","You did what? In English? Okay, say something.",""],
+["Mom","No.",""],
+["Nina","Please. One sentence.",""],
+["Mom","I am very offense with you.",""],
+["Nina","Offended. That was beautiful. Don't you dare give up those lessons. Come and visit, there's a spare room now. No fishing rods.",""],
+["Uncle Marco","I'm back! Quick question, everybody. Does anyone know how to take \"forever\" off a cake?",""]
+],
+"gist":[
+["What caused the problem?",["The call froze in the middle of an expression.","Nina's mother mixed up two different calls.","Her uncle invented a story to have a party."],"O que causou o problema?"],
+["What is really behind the mother's anger?",["She was afraid her daughter had left for good.","She thinks Nina's new apartment is too small.","She wanted Nina to take the blue sweater."],"O que está de fato por trás da raiva da mãe?"]
+],
+"detail":[
+["How does the mother behave at the start?",["She is cold, as if Nina knew what she had done.","She is cheerful, as if there was something to celebrate.","She is confused, because she can't hear her daughter."],"Como a mãe se comporta no começo?",0,5],
+["What had Nina been saying when the picture froze?",["Where not to send a piece of clothing.","When she was coming home for a visit.","Why she needed a second sweater."],"O que a Nina estava dizendo quando a imagem travou?",8,13],
+["What is Nina actually doing?",["Moving to a place two blocks away.","Moving to another city for a year.","Staying in her apartment with a new kitchen."],"O que a Nina vai fazer de verdade?",15,20],
+["What has the uncle added to the news?",["That Nina is a big star on the radio.","That Nina is getting married over there.","That Nina has a job at a bakery."],"O que o tio acrescentou à notícia?",21,27],
+["What has happened to Nina's old room?",["Her uncle is keeping his fishing gear in it.","Her mother has rented it to Dona Rosa.","Her uncle has painted it for the party."],"O que aconteceu com o antigo quarto da Nina?",31,36],
+["What did the mother do on Monday?",["She signed up to study English.","She bought a ticket to visit Nina.","She called the bakery about the cake."],"O que a mãe fez na segunda-feira?",39,46]
+],
+"catch":[
+[0,"Can you hear"],
+[6,"That you're moving"],
+[21,"may have mentioned"],
+[31,"there's also the"],
+[34,"It's been"],
+[39,"didn't just call"]
+],
+"fast":[
+[5,"hang up on","héng-â-pon","As três palavras saem como uma só: o som nasal de hang liga em up, sem um g forte, e o p gruda em on."],
+[11,"send it to","sén-dit-tâ","O d de send gruda em it, e to fica fraco, tâ."],
+[21,"may have mentioned","mei-âv-mén-shând","Depois de may, o have perde o h e vira um âv."]
+],
+"talk":[
+["Has a bad connection or a bad signal ever caused a misunderstanding for you?","","Once I was telling my friend that I couldn't go to her birthday before nine. The signal cut out, and all she heard was that I couldn't go to her birthday. She didn't call back because she was too proud. I only found out when I turned up with a present and she opened the door looking really offended. Since then, I've always put important things in writing.",""],
+["How would your family react if you said you were moving abroad for good?","","My mother would say it's a great opportunity, in a very small voice, and then she'd go and wash something that was already clean. My father would ask about the price of the ticket, because numbers are safer than feelings. My grandmother is the one who'd tell the whole neighborhood. There would probably be a party, and I'd have to leave just to avoid disappointing people.",""]
+]
+},
+{
+"kind":"voice message",
+"title":"About that note",
+"intro":["Kate is recording a voice message for Olivia, who shares her apartment. Olivia is upset about a note on the fridge. Find out who wrote it, and about whom.","A Kate grava uma mensagem de voz para a Olivia, que divide o apartamento com ela. A Olivia está chateada com um bilhete na geladeira. Descubra quem o escreveu, e sobre quem."],
+"people":{"Kate":"kate"},
+"before":[
+["flatmate","colega de apartamento"],
+["magnet","ímã"],
+["aimed at","direcionado a"],
+["carton","caixa (de leite)"],
+["handwriting","letra (de mão)"]
+],
+"lines":[
+["Kate","Hey, Liv. It's me. So, I got your text. \"Nice note. Message received.\" With a full stop. Two full stops, actually.",""],
+["Kate","And I've been on the beach all arvo trying to teach a man of fifty to stand up on a surfboard, and all I could think about was those full stops.",""],
+["Kate","So. The note. It wasn't aimed at you. I wrote it at seven and I was cranky and... no. That sounds like it was.",""],
+["Kate","Start again.",""],
+["Kate","Liv! Hi! Lovely flatmate! About the note. When I said \"Some people should hang up their wet things\", the person I had in mind was me.",""],
+["Kate","It was a note to myself. I do that. It's a system. It doesn't work, obviously, because the wetsuit's still on your chair.",""],
+["Kate","Oh. It's on your chair. Right. I can see how that reads.",""],
+["Kate","Okay, I'm taking it off the chair. There. It's in the bath. We're making progress.",""],
+["Kate","The one thing I don't want is for you to feel you're being watched in your own kitchen. You're the best person I've ever lived with, and I've lived with eleven.",""],
+["Kate","Don't ask about number seven.",""],
+["Kate","What I'm trying to say is, if something bothers me, I'll just tell you. I won't leave little messages all over the place like a coward.",""],
+["Kate","Except the wet things one. Which was for me.",""],
+["Kate","Hang on, I'm going to take it down while I'm talking, and then there's no note and we can all move on with our lives.",""],
+["Kate","Here we go. Pizza menu. Dentist. Postcard from your mum. My note, \"Some people should hang up their wet things.\" Gone. Done.",""],
+["Kate","Hang on.",""],
+["Kate","There's another one. Yellow paper, right in the middle, under the strawberry magnet.",""],
+["Kate","\"Whoever keeps finishing the milk and putting the empty carton back, we all know who you are.\"",""],
+["Kate","Oh. Oh, Liv. Is this the note? Is this what you've been upset about all day?",""],
+["Kate","Because I didn't write that. I'd never write \"whoever\". I don't even think I can spell it under pressure.",""],
+["Kate","And you don't drink milk! You've got that oat thing. So why... oh, you had some of mine on Tuesday, didn't you? And you felt guilty.",""],
+["Kate","See, you've read way too much into this. It's not even my handwriting. The letters all lean backwards.",""],
+["Kate","Who writes like that? Actually, I know who writes like that.",""],
+["Kate","Zoe. Zoe had your room before you. She moved out last year.",""],
+["Kate","Hold on, there's something on the back. It's a date. The third of May. Last May! Liv, this note's older than your whole life in this apartment.",""],
+["Kate","It must've slipped down behind the fridge, and when I cleaned on Sunday, I found it and stuck it back up. Without reading it.",""],
+["Kate","So I've been putting up insults without reading them! That's brilliant. I'm not laughing. I'm laughing a little bit.",""],
+["Kate","So there we are. It was never about you. You were not the milk person. You couldn't have been.",""],
+["Kate","Which raises the question of who Zoe was talking to, because at that time there were only two of us living here.",""],
+["Kate","Oh.",""],
+["Kate","Right.",""],
+["Kate","In my defense, it was a very hot summer, and cold milk is, you know. It's very tempting.",""],
+["Kate","Never noticed it, not even on Sunday. She stuck it right there, and I must've looked straight at it every time I took her milk.",""],
+["Kate","I feel awful. Should I text her? What would I even say? \"Sorry about the dairy, hope you're well\"?",""],
+["Kate","Anyway. You and me are good. I hope we're good. I'm getting ice cream on the way home. My shout.",""],
+["Kate","And if I ever finish your oat thing, just tell me. To my face. Apparently I don't read.",""]
+],
+"gist":[
+["Who was the old note really about?",["Kate herself, a year ago.","Olivia, the new flatmate.","A friend who visited once."],"De quem o bilhete antigo falava de verdade?"],
+["How does Kate's mood change?",["From defending herself to feeling guilty.","From feeling relaxed to losing her temper.","From being angry to not caring at all."],"Como o humor da Kate muda?"]
+],
+"detail":[
+["What upset Kate during the day?",["The punctuation in Olivia's short message.","A man who couldn't learn to surf.","Olivia's complaint about her wetsuit."],"O que incomodou a Kate durante o dia?",0,2],
+["Who does Kate say her own note was meant for?",["Herself, to remind her to tidy up.","Olivia, who leaves things around.","A former flatmate who never tidied."],"Para quem a Kate diz que era o bilhete dela?",3,7],
+["What does Kate promise?",["To complain directly if something bothers her.","To stop leaving her wetsuit in the bath.","To ask before she puts anything on the fridge."],"O que a Kate promete?",8,12],
+["What does Kate find while taking her note down?",["A second note, about someone drinking the milk.","A second note, about someone missing the dentist.","A postcard from a girl who used to live there."],"O que a Kate encontra ao tirar o bilhete dela?",13,18],
+["How did the yellow note get back on the fridge?",["Kate found it while cleaning and put it up.","Zoe came back on Sunday and stuck it there.","Olivia copied it out to make a point."],"Como o bilhete amarelo foi parar de volta na geladeira?",20,26],
+["How does Kate work out that it was about her?",["Only she and the writer lived there then.","The note has her name written on the back.","Olivia's text told her which day it was."],"Como a Kate conclui que o bilhete era sobre ela?",27,33]
+],
+"catch":[
+[1,"all I could"],
+[10,"What I'm trying"],
+[17,"what you've been"],
+[20,"read way too"],
+[24,"must've slipped"],
+[31,"must've looked"]
+],
+"fast":[
+[10,"What I'm trying","uó-raim-trai-in","What e I'm se juntam, e o t vira um r rápido."],
+[13,"Here we go","hir-ui-gou","We é fraco e rápido, encaixado entre here e go."],
+[20,"read way too much","réd-uei-tu-mâtch","Aqui read é passado e soa red. O d é curtinho e já vem o way."]
+],
+"talk":[
+["Do you prefer to complain face to face, by message or with a note? Why?","","Face to face, although it's the hardest. A message has no tone, so people read it in the worst possible voice. A note is even worse, because it stays there and everybody who visits can see it. If I say it to somebody, I can smile, I can notice that they're hurt, and I can explain. The one thing I avoid is complaining when I'm cranky.",""],
+["Tell me about a time you thought something was aimed at you and it wasn't.","","My cousin posted a sentence about people who only call when they need something. I hadn't spoken to her for months, and the week before I'd asked to borrow her suitcase. I spent two days writing an apology in my head. When I finally sent it, she had no idea what I was talking about. She meant her internet company. We laughed, but I still call her more.",""]
+]
+}
+],
+"reading":{
+"kind":"group chat",
+"title":"Fine.",
+"voice":"leo",
+"text":[
+["THE EVANS BUNCH. Family group, 9 members. Grandma Linda is turning eighty on Saturday.",""],
+["THURSDAY",""],
+["KAREN, 8:02. Morning all! For Mom's birthday I'm thinking I'll make her my mushroom lasagna. She had two helpings at Christmas. Nobody needs to lift a finger. Just turn up at one, and please don't bring those candles that won't blow out.",""],
+["ROSA, 8:05. Lasagna! Lovely. I'll bring the salad, unless somebody else has strong feelings about salad. I can't keep up with who has strong feelings about what.",""],
+["MIKE, 8:15. Hang on. I thought I was cooking? I've already bought a whole fish. It's taking up my entire freezer and it's looking at me every time I want ice.",""],
+["KAREN, 8:16. Fine.",""],
+["EMMA, 8:47. Uncle Mike. She used a period.",""],
+["MIKE, 8:49. It's punctuation. People use it at the end of things. I'm at work.",""],
+["EMMA, 8:50. My mom doesn't. She sends \"ok!!\" with two marks when the dentist cancels. A single period from her is basically a slammed door.",""],
+["MIKE, 9:30. Karen, are you upset? If so, say so. I'm not a mind reader.",""],
+["EMMA, 9:41. Great opening, Uncle Mike. Very soothing. Nothing calms a person down like being told to say so.",""],
+["KAREN, 12:05. I'm not upset. It's completely understandable that you'd want to make the decisions, as usual.",""],
+["MIKE, 12:06. As usual??",""],
+["LUCAS, 12:40. Dad is now walking around the kitchen saying \"as usual\" in different voices. Just so you're informed.",""],
+["SUSAN, 1:10. I think we're all reading too much into one tiny dot. Karen was probably in a hurry. Let's give her the benefit of the doubt and talk this over calmly tonight.",""],
+["KAREN, 1:12. Thank you, Susan. Although I don't need the benefit of any doubt, since I haven't done anything.",""],
+["SUSAN, 1:13. That came out wrong. I was on your side.",""],
+["KAREN, 1:13. There are sides now?",""],
+["ROSA, 1:30. Can I just say that when I mentioned salad, I didn't mean to start anything? I'm happy to bring bread. Or nothing. I can bring nothing.",""],
+["MIKE, 6:30. All right, let me just say something about the lasagna. Mom told me last year it was \"very filling.\" I'm just passing that on. No offense.",""],
+["KAREN, 6:31. Offense taken. Also, she told me your fish last Easter was \"brave.\"",""],
+["VICTOR, 6:40. I've been in meetings all day. Why has my phone buzzed sixty times? Is Grandma all right? Oh. It's lasagna. I'm muting this until Saturday.",""],
+["FRIDAY",""],
+["EMMA, 7:20. I've made a list so we can fix this like adults. Option one: lasagna. Option two: fish. Option three: both, and Grandma explodes. Option four: we order food and nobody gets to be a hero. Please vote.",""],
+["MIKE, 7:45. Ordering food for an eightieth birthday is pointless. We might as well mail her a sandwich.",""],
+["KAREN, 7:46. For once I agree with my brother.",""],
+["MIKE, 7:47. \"For once.\"",""],
+["SUSAN, 11:15. Please, both of you. You're two grown people with mortgages.",""],
+["SUSAN, 11:30. Rosa, don't get involved. It only adds to the tension. Last time you stepped in, nobody spoke until July.",""],
+["ROSA, 11:40. I've confronted worse things than this at parent-teacher nights, and my advice is the same. Somebody pick up a phone. You two live eight minutes apart.",""],
+["LUCAS, 4:05. Dad's defrosting the fish. He said it's too late to turn back, and then he said it again, to the fish.",""],
+["KAREN, 4:20. Fine. I've started the sauce. It takes six hours and I'm not stopping for anyone.",""],
+["EMMA, 4:21. THREE periods, Uncle Mike.",""],
+["MIKE, 9:50. Look. I may have snapped. Cooking for Mom is a sore point with me. You've done it every year since Dad got sick, and I wanted one turn before there aren't many turns left. I'm not good at saying that sort of thing before nine at night.",""],
+["KAREN, 10:05. Oh, Mikey. I didn't know. I thought you thought mine wasn't good enough.",""],
+["MIKE, 10:06. Yours is great. It's just very filling.",""],
+["KAREN, 10:07. Don't push it. Here's an idea: you do the fish, I do a small lasagna as a side, and we tell her it was planned this way all along.",""],
+["KAREN, 10:12. And Mikey, for the record, she is not going anywhere soon. Have you seen her carry a bag of potting soil? But yes. Take your turn. You should have had one years ago.",""],
+["SATURDAY",""],
+["GRANDMA LINDA, 9:00. Good morning, my darlings! I've only just found my glasses and read all this. Such a lot of feelings over one dot. Both dishes sound lovely and I'll look forward to them on Sunday, because at one o'clock today I'm going bowling with the ladies from my street. I did mention it in June. Susan knows how to get into my house. Please don't leave the fish in my freezer. Love, Mom. Period.",""]
+],
+"before":[
+["helping","porção"],
+["slam a door","bater a porta"],
+["filling","que enche, pesado"],
+["snap","perder a paciência"],
+["defrosting","descongelando"],
+["side","acompanhamento"]
+],
+"gist":[
+["What is really behind the argument about the food?",["Mike wants a chance to do something for his mother.","Karen dislikes the way her brother prepares fish.","Susan keeps taking one person's side against the other."],"O que está por trás da briga sobre a comida?"],
+["How does the story end for the two cooks?",["They agree on a plan, but the meal has to wait a day.","They refuse to speak and both stay away.","They give up cooking and order something in."],"Como a história termina para os dois cozinheiros?"]
+],
+"detail":[
+["Why does Emma react to a single period from her mother?",["Her mother normally writes with much more warmth.","Her mother never uses punctuation of any kind.","Her mother sends it when she cancels plans."],"Por que a Emma reage a um único ponto da mãe?",8],
+["What does Karen suggest when she says \"as usual\"?",["Her brother always has to be in charge.","Her brother always forgets family dates.","Her brother always arrives too late."],"O que Karen sugere ao dizer \"as usual\"?",11],
+["What happens when Susan tries to calm things down?",["She manages to annoy the person she was defending.","She persuades both cooks to meet that same evening.","She makes Mike admit that he was rude."],"O que acontece quando Susan tenta acalmar as coisas?",16],
+["What did Grandma probably mean by calling the fish \"brave\"?",["She didn't like it much but wanted to be kind.","She thought it was the best thing she had eaten.","She was surprised that Mike had caught it himself."],"O que a avó provavelmente quis dizer com \"brave\"?",20],
+["What does Emma mean by option four?",["No one would get the credit for the meal.","No one would have to eat anything heavy.","No one would be allowed to vote again."],"O que a Emma quer dizer com a opção quatro?",23],
+["Why does Mike care so much this year?",["He is aware that his mother is getting old.","He has just learned to cook a new dish.","He promised his father he would do it."],"Por que Mike se importa tanto este ano?",33],
+["What can we conclude about Grandma's birthday plans?",["She had told the family about them months before.","She made them after reading the argument.","She had forgotten to tell anyone about them."],"O que se conclui sobre os planos da avó?",39]
+],
+"truth":[
+["Karen first announces the menu without consulting her brother.","","true","She simply says she is thinking she will make her lasagna."],
+["Lucas reports what his father does at home.","","true","He describes his father walking around the kitchen and talking to the fish."],
+["Susan is married to Mike.","","not said","The chat never says how Susan is related to anyone."],
+["Lucas ends up helping his father cook the fish.","","not said","Lucas reports on the fish, but the chat never says whether he helps."],
+["Grandma expects to eat the food on Saturday.","","false","She will be bowling and looks forward to the dishes on Sunday."]
+],
+"guess":[
+["lift a finger",2,["do any work at all","pay for anything","ask any questions"]],
+["mind reader",9,["someone who knows your thoughts","someone who reads very quickly","someone who remembers everything"]],
+["mortgages",27,["long loans to buy a home","jobs with a lot of power","children who have left home"]],
+["turn back",30,["change your mind and stop","cook on the other side","return something to a shop"]]
+],
+"talk":[
+["Do punctuation and tone in messages matter as much as Emma thinks?","","I think they do, especially in a family where everyone knows each other's habits. If my best friend wrote a plain \"ok\" with a period, I'd wonder what I'd done. But the same message from my dad means nothing, because that's how he writes a shopping list. So the mistake is judging everybody by one rule. When in doubt, I'd rather call than spend two days guessing.",""],
+["Who do you think handled the situation best?","","I'd say Emma, funny as it is. She points out the problem early, she offers clear options and she never accuses anybody. Susan means well, but she tells people how they feel, which rarely works. Of course, the real turning point is Mike admitting why it matters to him. It's a pity he didn't write that on Thursday morning. They could have saved a fish and a lot of sauce.",""]
+]
+},
+"writing":{
+"kind":"summary",
+"title":["What you missed in the group chat","O que você perdeu no grupo"],
+"situation":["Bianca was on a night bus with no signal. Pedro sums up for her what happened in their study group's chat.","A Bianca estava num ônibus noturno sem sinal. O Pedro resume para ela o que aconteceu no grupo de estudos."],
+"model":[
+["Give the short version first, so the reader can relax.","Dê primeiro a versão curta, para a pessoa ficar tranquila.","Here's what you missed while you were on the bus. Short version: nobody has left the group, and the presentation is still on Monday."],
+["Say how it started, and what was meant and understood.","Diga como começou, o que a pessoa quis dizer e o que entenderam.","It started around seven, when Rita wrote \"I'm out tonight\" and nothing else. What she meant was that she wouldn't be at home to join the video call. Victor, however, understood that she was quitting the project, and replied, \"Great. Thanks for telling us now.\""],
+["Report the reactions without taking sides.","Relate as reações sem tomar partido.","Rita read this two hours later and, understandably, took offense. She said she had already done half the research, which is true, and that she didn't appreciate being dismissed. Victor answered that anyone would have read her message the way he did. Linda tried to calm things down with a picture of a sleeping panda, which both of them took personally."],
+["Explain how it was cleared up.","Explique como tudo se esclareceu.","Things became clear at about ten, when Rita explained that she was at her cousin's graduation. Victor acknowledged that he had overreacted and apologized. Rita accepted, although she admitted that one more sentence from her would have helped."],
+["Finish with what was agreed and what the reader has to do.","Termine com o que ficou combinado e o que a pessoa precisa fazer.","As for what was agreed, the call is now on Saturday at four, Rita will send her research tonight, Victor will put the slides together, and from now on nobody announces anything in fewer than five words. One more thing. You've been given the introduction, because you weren't there to object."]
+],
+"modelPt":"",
+"phrases":[
+["Here's what you missed while...","Olha o que você perdeu enquanto..."],
+["The short version is that...","Resumindo, ..."],
+["It started when...","Começou quando..."],
+["What she meant was that...","O que ela quis dizer foi que..."],
+["He understood that..., and replied...","Ele entendeu que... e respondeu..."],
+["Things became clear when...","Tudo se esclareceu quando..."],
+["As for what was agreed,...","Quanto ao que ficou combinado, ..."],
+["All you need to do is...","Você só precisa..."]
+],
+"correct":[
+["She explained me that she was at a party.",["She explained to me that she was at a party.","She explained that she was at a party.","She told me that she was at a party.","She told me she was at a party.","She explained to me she was at a party.","She explained she was at a party."],"Explain não aceita a pessoa direto: explain to me. Com tell, pode."],
+["Victor didn't understand what did she mean.",["Victor didn't understand what she meant."],"Dentro de outra frase, a pergunta volta à ordem normal: what she meant."],
+["Rita pretended to join the call, but her bus was late.",["Rita intended to join the call, but her bus was late.","Rita planned to join the call, but her bus was late.","Rita meant to join the call, but her bus was late.","Rita was going to join the call, but her bus was late.","Rita wanted to join the call, but her bus was late.","Rita was planning to join the call, but her bus was late.","Rita was hoping to join the call, but her bus was late."],"Pretend é fingir. Pretender é intend, plan ou mean."],
+["They discussed about the slides for an hour.",["They discussed the slides for an hour.","They argued about the slides for an hour.","They talked about the slides for an hour.","They had a discussion about the slides for an hour."],"Discuss não pede about."],
+["Resuming, nobody is leaving the group.",["To sum up, nobody is leaving the group.","In short, nobody is leaving the group.","To summarize, nobody is leaving the group.","Summing up, nobody is leaving the group.","In summary, nobody is leaving the group."],"Resume em inglês é retomar. Resumindo é to sum up ou in short."],
+["Victor apologized Rita the same night.",["Victor apologized to Rita the same night."],"Pedir desculpa a alguém é apologize to somebody."]
+],
+"change":[
+{
+"do":["Start with The last thing I wanted or The last thing we needed.","Comece com The last thing I wanted ou The last thing we needed."],
+"items":[
+["I really didn't want to start a fight.",["The last thing I wanted was to start a fight.","The last thing I wanted to do was start a fight.","The last thing I wanted to do was to start a fight."]],
+["I certainly didn't want to hurt her feelings.",["The last thing I wanted was to hurt her feelings.","The last thing I wanted to do was hurt her feelings.","The last thing I wanted to do was to hurt her feelings."]],
+["We really didn't need another argument.",["The last thing we needed was another argument.","The last thing we needed was to have another argument."]]
+]
+},
+{
+"do":["Ask for an explanation with How come.","Peça uma explicação com How come."],
+"items":[
+["Why didn't you reply?",["How come you didn't reply?"]],
+["Why isn't Linda in the chat?",["How come Linda isn't in the chat?","How come Linda's not in the chat?"]],
+["Why did she leave the group?",["How come she left the group?"]]
+]
+}
+],
+"plan":[
+["Who is your reader, and what do they most need to know?","Quem vai ler, e o que essa pessoa mais precisa saber?"],
+["Which message started it, and what did the writer mean?","Qual mensagem começou tudo, e o que a pessoa quis dizer?"],
+["How did the others take it?","Como os outros entenderam e reagiram?"],
+["What was agreed, and what is still open?","O que ficou combinado, e o que ainda está em aberto?"]
+],
+"task":["Your family, team or friends had a confusing group chat while somebody was away. Write that person a neutral summary: who meant what, what was misread and what was agreed.","Sua família, seu time ou seus amigos tiveram uma conversa confusa no grupo enquanto alguém estava fora. Escreva para essa pessoa um resumo neutro: quem quis dizer o quê, o que foi mal-entendido e o que ficou combinado."],
+"length":[180,250],
+"use":["meant","thought","explained","agreed","although"],
+"check":[
+["Could somebody who saw nothing follow every step?","Alguém que não viu nada consegue acompanhar cada passo?"],
+["Is it clear what each person meant and what the others understood?","Fica claro o que cada um quis dizer e o que os outros entenderam?"],
+["Did you avoid saying who was right?","Você evitou dizer quem tinha razão?"],
+["Did you quote only the words that really mattered?","Você citou só as palavras que realmente importavam?"],
+["Does the reader know what was decided and what to do now?","A pessoa fica sabendo o que foi decidido e o que fazer agora?"]
+],
+"sample":"Mom, since your phone was off all afternoon, here is what happened in the cousins' chat. Nobody is angry anymore, and Lucas is still in the band.\n\nThe trouble began when Sofia asked, \"Can we drop Lucas on Friday?\" She meant that somebody should take him home after rehearsal, because her dad's car won't start. Unfortunately, Lucas had just played the same wrong note eleven times, so Paul thought she wanted him out. He answered, \"Finally!\" and added three clapping hands. Lucas saw this, wrote \"OK, I get it,\" and left the chat. Sofia had no idea what there was to get. Paul, for his part, believed she was only acting surprised and accused her of changing her story.\n\nThe one thing that saved the situation was Sofia reading her own message again. She explained what she had meant, invited Lucas back and asked Paul to have a word with him. Paul did, although it took a long phone call and, apparently, a promise to carry the drums for a month.\n\nIt was agreed that Paul's dad will drive Lucas home on Friday, that rehearsal starts at six, and that the verb \"drop\" is banned. Could you still bring the snacks?",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Last stop, wrong idea","Ponto final, ideia errada"],
+"partner":"walter",
+"name":"Walter",
+"place":["You're on the night bus. You laughed, and the driver thinks you were laughing at him.","Você está no ônibus da noite. Você riu, e o motorista acha que foi dele."],
+"goal":["Explain what was really funny without sounding defensive, then chat.","Explique o que era engraçado de verdade sem ficar na defensiva e puxe conversa."],
+"swap":["Say you saw them laughing in your mirror as you sang. Ask why.","Say they laughed when you stopped singing, and nobody else is here.","Say you do not believe it, because they stared straight at your head.","Admit it hurts: your sister says you sing like a noisy old gate.","Say singing helps on the quiet last trip. Ask if nighttime feels odd to them.","Agree, and politely ask why they are traveling so late.","Say the final stop is next. Ask if you should continue singing.","Laugh, and ask if they need anything else before you let them off.","Say everything is fine, warn about the step, and ask to see the funny thing."],
+"turns":[
+["Something funny back there? I saw you in my mirror, laughing while I was singing.","",["Say politely that he has the wrong idea.",""],"Oh, no, I think you've got the wrong end of the stick. I wasn't laughing at you, honestly.",""],
+["No? Because I stopped, you laughed, and there's nobody else on this bus.","",["Say what you were really laughing at.",""],"What made me laugh was a video on my phone. A dog was trying to get a mop through a door.",""],
+["Hmm. A likely story. You looked right at the back of my head.","",["Stay calm and say why it looked that way.",""],"I can see why it looked like that. All I was doing was looking up to check where we were.",""],
+["Well, my sister says my singing sounds like a gate that needs oil. So it's a sore point.","",["Be kind about his singing without overdoing it.",""],"I'm sorry to hear that. The thing I noticed is that you sounded like you were having a really good time.",""],
+["Well, it passes the time. It gets awfully quiet on the last run. Don't you find the night strange?","",["Say how you feel about being out at night.",""],"Kind of. The one thing I like about it is that nobody's in a hurry. It's when I finally get to think.",""],
+["I hear you. So how come you're out this late, if you don't mind me asking?","",["Say why you're out, or politely keep it vague.",""],"I was at a friend's place, and we were talking something over. We completely lost track of time.",""],
+["Fair enough. Anyway, next one's the last stop. So, should I keep singing?","",["Give your honest, friendly opinion.",""],"Definitely. The last thing I want is a silent bus. Maybe just close the window first.",""],
+["Ha! I'll think about it. Right, anything else before I open the doors?","",["Thank him and make sure there are no hard feelings.",""],"Just thanks for the ride. And we're good, right? I'd hate to leave it at a misunderstanding.",""]
+],
+"end":["We're good. Watch the step. And next time, show me what was so funny.",""]
+},
+{
+"title":["Your class is pointless?","A sua aula é inútil?"],
+"partner":"priya",
+"name":"Ms. Nair",
+"place":["It's open night at your school. A teacher stops you in the hallway, clearly hurt.","É noite de portas abertas na escola. Uma professora para você no corredor, claramente magoada."],
+"goal":["Clear things up, admit what was true and suggest one change.","Esclareça a história, admita o que era verdade e sugira uma mudança."],
+"swap":["Say you are a teacher and you heard they find your lessons useless.","Ask what they really said. You want to hear their own version.","Ask why they told everyone in the hallway and not you.","Ask if some of the gossip is true. Tell them to be honest.","Say that hurts, because you use your weekends to plan your classes.","Ask what they would change if they were the teacher.","Ask why they believe the students would treat that idea seriously.","Agree to try it, and ask what they will change about their own behavior.","Accept, close the subject, and say the new plan begins on Monday."],
+"turns":[
+["Have you got a minute? I hear you think my class is pointless.","",["Say it came out wrong or was taken out of context.",""],"Oh, I'm so sorry. That's not what I meant at all. I think it's been taken out of context.",""],
+["Has it? Then what exactly did you say? I'd rather hear it from you.","",["Say what you really said.",""],"All I said was that I couldn't see the point of one exercise, the one where we copy the summaries.",""],
+["I see. And didn't it occur to you to tell me instead of the whole hallway?","",["Explain why you didn't, without blaming her.",""],"You're right, I should have. What happened is that I didn't want to sound rude, and it backfired.",""],
+["Well. Is there any part of the story that is true? Be honest with me.","",["Admit the part that was true.",""],"Honestly, yes. Sometimes I do get bored, especially when we spend the whole lesson writing in silence.",""],
+["That isn't easy to hear. I spend my weekends preparing those lessons, you know.","",["Acknowledge her effort and say something you value.",""],"I can tell you put a lot into them. It's your stories that make things stick, and I mean that.",""],
+["All right. So what would you do, if you were the one standing at the front?","",["Suggest one concrete change.",""],"What I'd try is ten minutes of talking in pairs before we write, so we've got something to say.",""],
+["Hmm. And what makes you so sure the class would take that seriously?","",["Answer her doubt.",""],"Not everyone will, at first. But if each pair has to report one idea, I think they'll get into it.",""],
+["I'm willing to give it a try. Is there anything you'll do differently?","",["Make a promise of your own.",""],"Yes. The next time something bothers me, I'll come and have a word with you first.",""]
+],
+"end":["Good. Then let's leave it at that. And we'll start on Monday.",""]
+}
+],
+"fluency":{
+"questions":[
+["Does a period at the end of a message ever worry you?","","From my mom, yes. 'Okay' is fine. 'Okay' with a period means I'd better call her right away.",""],
+["Are you the type who sends voice messages or the type who dreads them?","","I dread them. Three minutes to find out somebody's running late is more than I can take.",""],
+["Which word or phrase do people often misunderstand when you use it?","","'I'm fine.' I really do mean fine, but my friends always assume there's a tragedy behind it.",""],
+["Have you ever sent a message to the wrong person?","","Once I sent a complaint about my landlord to my landlord. It was supposed to go to my sister.",""],
+["How do you know when a friend is upset but not saying so?","","Their messages get polite. When someone who usually writes nonsense starts using complete sentences, something's up.",""],
+["Do you prefer to clear the air at once or to wait until everyone's calm?","","I like to sleep on it. If I talk straight away, things come out wrong and I make it worse.",""],
+["Who in your family is the easiest to offend?","","My grandfather, but only about his barbecue. You can criticize anything else and he'll just laugh.",""],
+["Can you usually tell when someone's joking online?","","Not always. Without a face or a voice, I often read too much into it and end up feeling silly.",""]
+],
+"talk":{
+"topic":["A misunderstanding that went on far too long","Um mal-entendido que durou tempo demais"],
+"points":[
+["How it started","Como começou"],
+["Why nobody cleared it up","Por que ninguém esclareceu"],
+["How it got worse","Como piorou"],
+["How it finally ended","Como finalmente acabou"]
+],
+"useful":[
+["It all started when...","Tudo começou quando..."],
+["I didn't have the heart to...","Não tive coragem de..."],
+["The longer I left it, the harder it got.","Quanto mais eu deixava, mais difícil ficava."],
+["How come nobody...?","Como é que ninguém...?"],
+["In the end it turned out that...","No fim descobrimos que..."]
+],
+"model":"For two years, in Toronto, I answered to the wrong name. I'm Pedro. When I moved into my building, the woman next door called me Peter. I let it slide. The last thing I wanted was to correct someone on my first day. But she kept doing it. She told the mailman. She told the other neighbors. Soon the whole floor was saying, 'Morning, Peter!' and I was answering with a big smile. This went on for two years. Then she organized a surprise party for my birthday, with an enormous cake. You can guess what it said. My mother, who was visiting, stared at it and asked, loudly, who Peter was. There was a horrible silence. All I could say was, 'It's a long story.' My neighbor was offended for about a week. How come I'd never said anything? I still don't have a good answer. She calls me Pedro now, very slowly, as if it were a trick.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"A friend thinks your message about their haircut was an insult. Clear the air.","pt":"Um amigo achou que sua mensagem sobre o corte de cabelo dele foi um insulto. Resolva o mal-entendido.","ask":["You wrote that my haircut is \"brave.\" What's that supposed to mean?","So why did you add that laughing face?","Okay, so what do you really think of it?"],"model":"Oh no, don't take it the wrong way! What I meant was that you tried something new, and I'd never have the courage. All I said was \"brave.\" I didn't say bad. The laughing face wasn't about you. It was my brother who was making noises behind me while I typed. I know, it looks terrible on the screen. A short message can come across as rude when you can't hear the voice. So let me rephrase: it suits you. It took me a minute to get used to it, that's all. Are we on the same page now? I don't want you to jump to conclusions and ignore me all week, because what I really need is my math partner."},
-"adult":{"task":"A coworker thinks you criticized their work in a meeting. Set the record straight.","pt":"Um colega acha que você criticou o trabalho dele numa reunião. Esclareça as coisas.","ask":["Can I ask you something? Why did you say my report needed work?","It sounded like you thought I hadn't made any effort.","What exactly would you like me to change, then?"],"model":"I'm glad you asked, because I think we've been talking at cross purposes. What I meant was that the report needed one more day, and that's my fault, not yours. It was me who moved the deadline. Don't get me wrong, the research is excellent. All I was trying to get across is that our client won't read thirty pages. To put it simply, the best part is hidden on page nineteen. I can see why it came across as criticism, especially in front of the others, and I should have made myself clear. So what I'd suggest is moving your results to the first page and keeping the rest as it is. We can sort it out together after lunch, if you like."},
+"teen":{
+"task":"A friend thinks your message about their haircut was an insult. Clear the air.",
+"pt":"Um amigo achou que sua mensagem sobre o corte de cabelo dele foi um insulto. Resolva o mal-entendido.",
+"ask":["You wrote that my haircut is \"brave.\" What's that supposed to mean?","So why did you add that laughing face?","Okay, so what do you really think of it?"],
+"model":"Oh no, don't take it the wrong way! What I meant was that you tried something new, and I'd never have the courage. All I said was \"brave.\" I didn't say bad. The laughing face wasn't about you. It was my brother who was making noises behind me while I typed. I know, it looks terrible on the screen. A short message can come across as rude when you can't hear the voice. So let me rephrase: it suits you. It took me a minute to get used to it, that's all. Are we on the same page now? I don't want you to jump to conclusions and ignore me all week, because what I really need is my math partner."
+},
+"adult":{
+"task":"A coworker thinks you criticized their work in a meeting. Set the record straight.",
+"pt":"Um colega acha que você criticou o trabalho dele numa reunião. Esclareça as coisas.",
+"ask":["Can I ask you something? Why did you say my report needed work?","It sounded like you thought I hadn't made any effort.","What exactly would you like me to change, then?"],
+"model":"I'm glad you asked, because I think we've been talking at cross purposes. What I meant was that the report needed one more day, and that's my fault, not yours. It was me who moved the deadline. Don't get me wrong, the research is excellent. All I was trying to get across is that our client won't read thirty pages. To put it simply, the best part is hidden on page nineteen. I can see why it came across as criticism, especially in front of the others, and I should have made myself clear. So what I'd suggest is moving your results to the first page and keeping the rest as it is. We can sort it out together after lunch, if you like."
+},
 "role":["a person whose words were misunderstood","a friend who feels offended","explain what you really meant and clear the air"]
 },
-"write":["Write a message to someone who misunderstood your last message.","Escreva uma mensagem para alguém que entendeu mal a sua última mensagem.","Hi Sam, I've just reread what I sent you yesterday and I can see how you took it the wrong way. I wrote \"Don't bother coming early.\" What I meant was that you've done so much this week that you deserve to sleep in. All I was trying to do was give you a break. It was a terrible choice of words, and I should have added a \"please\" or at least a smiley. Don't get me wrong, I really do want you there. To put it simply, the party wouldn't be the same without you. Come whenever you like. If you're still annoyed, can we clear the air over a coffee? My treat."]
+"write":["Write a message to someone who misunderstood your last message.","Escreva uma mensagem para alguém que entendeu mal a sua última mensagem.","Hi Sam, I've just reread what I sent you yesterday and I can see how you took it the wrong way. I wrote \"Don't bother coming early.\" What I meant was that you've done so much this week that you deserve to sleep in. All I was trying to do was give you a break. It was a terrible choice of words, and I should have added a \"please\" or at least a smiley. Don't get me wrong, I really do want you there. To put it simply, the party wouldn't be the same without you. Come whenever you like. If you're still annoyed, can we clear the air over a coffee? My treat."],
+"book":{
+"book":"The Understudy",
+"chapter":"Stand on the right",
+"voice":"grace",
+"sofar":["Conrad, the star of the company, has not come back from his walk. He has left Ruth a notebook with a page about each of them.","O Conrad, a estrela da companhia, não voltou da caminhada. Ele deixou para a Ruth um caderno com uma página sobre cada um."],
+"text":[
+["Dot's page was short. She says no to anything that sounds like a favor. She says yes to anything that sounds like saving money. Don't ask to go on. Tell her what it costs if you don't.",""],
+["I read it twice, standing behind a filing cabinet. I felt awful, the way you do when you overhear something about a friend. Then I worked out ninety-four tickets at twelve dollars each.",""],
+["Behind the filing cabinet was the only private place in the building, apart from the restroom, where Margo was doing her breathing. I could hear the audience through the wall: coats, folding chairs, somebody explaining loudly who Detective Sunday's sidekick had been, and getting it wrong.",""],
+["Dot was in the hall with her hand on the door. \"Ladies and gentlemen,\" she was practicing, under her breath. \"Owing to circumstances.\"",""],
+["\"That's eleven hundred and twenty-eight dollars,\" I said.",""],
+["\"What is?\"",""],
+["\"What you're about to give back. Plus we've already paid for the hall. Plus Gus has plugged everything in.\"",""],
+["Her hand stayed where it was. I watched the frog come out of her pocket. She tapped it, looked at the answer and tapped it again, in case it had changed its mind. \"And who do you suggest goes on?\"",""],
+["The last thing I wanted to say was \"me.\" It's a tiny word, and I hadn't had much practice with it. \"I know the part,\" I said.",""],
+["\"You know all the parts,\" said Dot.",""],
+["\"So it isn't a problem which one's missing.\"",""],
+["Dot looked at me for a long time. Frankly, I think she was trying to remember what I looked like. \"They've paid to see Detective Sunday,\" she said.",""],
+["\"They've paid already,\" I said, and that did it.",""],
+["Pilar had about twenty minutes to turn me into a sea captain. The coat came down to my ankles. She folded back the sleeves, pinned the shoulders and stuffed newspaper inside the cap. \"Stand still. You've got a small head.\"",""],
+["\"Is that bad?\"",""],
+["\"For hats it is.\"",""],
+["She did it with her mouth full of pins and without one question about Conrad. Pilar treats a disaster the way she treats a torn hem: how long is it, and when do you need it. \"Arms up,\" she said. I put them up. \"Now walk.\" I walked into a chair.",""],
+["The coat smelled of menthol and damp wool. It smelled so much of him that Margo, coming up behind me, said \"There you are, you old devil,\" and then saw my face and stopped. For a moment she looked deeply frightened. Then she said, \"Well. Don't mumble,\" and went to look for her other glove.",""],
+["I had four minutes. I opened the notebook at Margo. Deaf in the left ear since last winter. She doesn't know that I know. Stand on her right. If she misses a cue she'll say you gave it badly.",""],
+["There was more underneath, but Gus was already dimming the lights.",""],
+["Dot went out to make her announcement. She said that Mr. Vail was unable to appear and that the captain would be played by Ruth Ellery. There was a silence, and then a number of chairs scraped. Seven people left. I counted them through a gap in the curtain. One of them had brought a photograph to be signed.",""],
+["Gus came past with a coil of cable over his shoulder. He took in the coat, the cap and the newspaper sticking out of the cap. He thought about it. \"You're in the blue light a lot,\" he said at last. \"It's still not working. So stay a bit left of where he stands.\" \"His left or mine?\" I said. \"Depends who you are tonight,\" said Gus.",""],
+["And then I was standing in the fog. The fog is a machine that Gus bought secondhand, and it smells of burnt sugar. I could make out shapes: white hair, a baby, a man eating something out of a paper bag. No sooner had I opened my mouth than the man rustled the bag.",""],
+["My first line is, \"Nobody crosses tonight.\" It came out high, like a question. Somebody laughed. It is not a funny play, at least not on purpose.",""],
+["The lines came out in the right order, one after another, like cans off a belt. I could hear them being delivered. They sounded every bit as good as the telephone directory. In the third row a woman leaned over to her husband and whispered, at length, and he shook his head.",""],
+["I knew every word. That was never going to be the difficulty. The difficulty was my hands. In the wings my hands hold the script. Out there they just hung at the ends of the sleeves, and I put them in the pockets, took them out, and put them behind my back like a school principal.",""],
+["Margo came on as the widow, and I moved to her right. She noticed. I saw her notice, and I saw her relax, and from then on she played to me as though we'd done it for years. Benny, as the stowaway, was nowhere near as relaxed. He kept glancing at the wings, presumably for Conrad.",""],
+["Somewhere in the second act I stopped thinking about my hands. I can't tell you when. The captain has a daughter on the other side of the water, and he hasn't spoken to her for nine years, and I've heard that speech perhaps eighty times. That night I was the one who didn't know how it would end.",""],
+["Margo's widow has a basket with her, which contains, according to the script, her husband's best shoes. She usually keeps her eyes on the captain. That night she kept them on me, on my actual face, under the newspaper and the cap, and waited to see what I'd do. It's hard to lie to someone who is looking at you like that.",""],
+["At the very end the widow asks, \"Are you taking us or not, Captain?\" Conrad always waits. It's the highlight of the evening, the thing people talk about on the way to their cars. He waits for eleven seconds, he touches the brim of his cap, and he says, \"Cast off.\"",""],
+["I'd timed it often enough. I waited eleven seconds. I touched the brim. A piece of newspaper fell out. \"Cast off,\" I said, and Gus brought the lights down.",""],
+["The applause wasn't tremendous. There weren't enough people for that. But it went on, and a woman in the second row was wiping her eyes, and I stood there holding Margo's hand and wanting, very badly, to do it again.",""],
+["Offstage it was all over very fast. Benny asked if anyone had filmed it. Pilar took the coat off me before I'd stopped bowing, turned it inside out and frowned at a seam. Dot was counting on her fingers. No one said that I'd been good, and I found that I was standing about, waiting for somebody to say it.",""],
+["\"You gave me that cue beautifully,\" said Margo.",""],
+["In the meeting room a police officer was waiting, a tall, polite woman called Sergeant Moss. She had a plastic bag in one hand. \"Did the gentleman leave anything behind?\" she asked. \"A letter? A diary? Anything that might tell us what was on his mind?\"",""],
+["My prompt bag was on the chair right next to her. Dot looked at me. So did Margo, with cold cream all over her face. And Sergeant Moss took the cap off her pen and waited, for what I'm fairly sure was eleven seconds.",""]
+],
+"words":[
+["circumstances","circunstâncias","the facts that make a situation what it is"],
+["mumble","falar para dentro, murmurar","to speak quietly and not clearly"],
+["scraped","arrastaram","made a noise by rubbing against the floor"],
+["cue","deixa","the words or sign that tell an actor to speak"],
+["presumably","presumivelmente","probably, I suppose"],
+["brim","aba","the flat edge around the bottom of a hat"]
+],
+"quiz":[
+["How does Ruth get Dot to let her go on?",["By talking about the money Dot would lose","By saying that Conrad asked for it","By offering to work without being paid"],"Como a Ruth faz a Dot deixá-la entrar em cena?",6],
+["Why does Margo stop when she comes up behind Ruth?",["She had thought Ruth was Conrad","She had noticed the loose button","She had forgotten her first line"],"Por que a Margo para quando chega por trás da Ruth?",17],
+["What is Ruth's main difficulty on stage?",["Not knowing what to do with her hands","Not being able to remember the words","Not being able to see through the fog"],"Qual é a maior dificuldade da Ruth no palco?",25],
+["Why does Ruth stand on Margo's right?",["Margo cannot hear well on the other side","The light is better on that side","Conrad always stood on that side"],"Por que a Ruth fica do lado direito da Margo?",18],
+["What does Ruth feel at the end of the play?",["She badly wants to play it again","She is glad that it is finally over","She is ashamed of her mistakes"],"O que a Ruth sente no fim da peça?",31]
+],
+"next":["The notebook is right next to the police officer. What would you say?","O caderno está bem ao lado da policial. O que você diria?"]
+}
 }

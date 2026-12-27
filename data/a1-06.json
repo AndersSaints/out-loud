@@ -1,6 +1,12 @@
 {
 "id":"a1-06",
-"can":[["talk about your family","falar da sua família"],["show photos and say who people are","mostrar fotos e dizer quem são as pessoas"],["say what people and pets have","dizer o que as pessoas e os bichos têm"]],
+"voices":{"t5":"nina","x15":"nina","x16":"leo","x32":"leo","wa":"grace","fm":"nina"},
+"can":[
+["talk about your family","falar da sua família"],
+["show photos and say who people are","mostrar fotos e dizer quem são as pessoas"],
+["say what people and pets have","dizer o que as pessoas e os bichos têm"]
+],
+"first":27,
 "words":[
 ["family","família","My family is very big.","Minha família é muito grande."],
 ["mother","mãe","My mother is a nurse. She works at night.","Minha mãe é enfermeira. Ela trabalha à noite."],
@@ -28,7 +34,43 @@
 ["cat","gato","The cat is under the bed again.","O gato está embaixo da cama de novo."],
 ["picture","foto, desenho","Look at this picture of my dad.","Olha esta foto do meu pai."],
 ["beautiful","bonito, lindo","Your house is beautiful!","Sua casa é linda!"],
-["young","jovem, novo","My mom is young. She's thirty.","Minha mãe é jovem. Ela tem trinta anos."]
+["young","jovem, novo","My mom is young. She's thirty.","Minha mãe é jovem. Ela tem trinta anos."],
+["daddy","papai","Daddy, you're a great father!","Papai, você é um ótimo pai!"],
+["mommy","mamãe","I'm your mom, baby. Say \"mommy\"!","Sou sua mãe, bebê. Diga \"mamãe\"!"],
+["photograph","fotografia","Is this old photograph of your grandpa?","Esta fotografia antiga é do seu avô?"],
+["grandma","vovó","My grandma is my mom's mother.","Minha vovó é a mãe da minha mãe."],
+["grandpa","vovô","Your dad's father is your grandpa.","O pai do seu pai é o seu vovô."],
+["grandson","neto","I'm her grandson. She's my grandma.","Sou o neto dela. Ela é a minha avó."],
+["puppy","filhote de cachorro","Our dog has a new puppy. It's very small!","A nossa cachorra está com um filhote novo. É muito pequeno!"],
+["pet","animal de estimação","Do you have a pet? A cat, a dog?","Você tem um animal de estimação? Um gato, um cachorro?"],
+["horse","cavalo","Can you ride a horse? I can't!","Você sabe andar a cavalo? Eu não!"],
+["cow","vaca","This milk is from our cow.","Este leite é da nossa vaca."],
+["pig","porco","Not a horse, cow or duck. It's a pig!","Nem cavalo, nem vaca, nem pato. É um porco!"],
+["duck","pato","The duck says quack, quack!","O pato faz quack, quack!"],
+["bird","passarinho, ave","Look up! A little bird is flying.","Olhe para cima! Um passarinho está voando."],
+["monkey","macaco","Look! That monkey has hands just like mine!","Olha! Aquele macaco tem mãos como as minhas!"],
+["elephant","elefante","An elephant in the kitchen? No way, Dad!","Um elefante na cozinha? Não acredito, pai!"],
+["mouse","camundongo","A mouse eats our cheese at night!","Um camundongo come o nosso queijo à noite!"],
+["snake","cobra","A snake has no legs, but it's fast!","A cobra não tem pernas, mas é rápida!"],
+["lion","leão","The lion is a really big cat.","O leão é um gato muito grande."],
+["tiger","tigre","Your cat looks like a little tiger.","Seu gato parece um tigrinho."],
+["animal","animal","A dog is an animal. A chair isn't!","Um cachorro é um animal. Uma cadeira, não!"],
+["farm","fazenda","We have ten cows on our farm.","Temos dez vacas na nossa fazenda."],
+["small","pequeno (tamanho)","This house is too small for eight children!","Esta casa é pequena demais para oito filhos!"],
+["fat","gordo","Our cat is fat. He eats our food!","Nosso gato é gordo. Ele come a nossa comida!"],
+["clever","esperto","My dog can open the door. He's clever!","Meu cachorro consegue abrir a porta. Ele é esperto!"],
+["teenager","adolescente","I'm fifteen. I'm a teenager, not a child!","Tenho quinze anos. Sou adolescente, não criança!"],
+["friendly","simpático","Our neighbor is friendly. Come and meet him.","Nosso vizinho é simpático. Venha conhecê-lo."],
+["unhappy","infeliz, insatisfeito","A new house and you're unhappy? What's wrong?","Casa nova e você está infeliz? O que houve?"],
+["blonde","loira, loiro","My sister has very light hair. She's blonde.","Minha irmã tem cabelo bem claro. Ela é loira."],
+["intelligent","inteligente","She's five and she reads big books. So intelligent!","Ela tem cinco anos e lê livros grandes. Que inteligente!"],
+["mum","mãe (britânico)","Grace, is that your mum in the picture?","Grace, essa na foto é a sua mãe?"],
+["care","se importar, ligar","The dog is on my bed? I don't care.","O cachorro está na minha cama? Não ligo."],
+["grow","crescer","Eat your carrots and you can grow big!","Coma as cenouras e você vai crescer bastante!"],
+["baby brother","irmãozinho bebê","My baby brother is one. He can't walk.","Meu irmãozinho bebê tem um ano. Ele não anda."],
+["big sister","irmã mais velha","My big sister always has my phone!","Minha irmã mais velha sempre está com o meu celular!"],
+["just like me","igualzinho a mim","You want pizza for breakfast? Just like me!","Você quer pizza no café da manhã? Igualzinho a mim!"],
+["take care","se cuide","Bye, Grandma! Take care!","Tchau, vovó! Se cuida!"]
 ],
 "chunks":[
 ["This is my family.","Esta é a minha família."],
@@ -64,12 +106,20 @@
 ["Who is Davi?",["Nina's little brother","Grace's son","Nina's dad"],"Quem é o Davi?"],
 ["Who is Biscuit?",["A dog","A baby","A husband"],"Quem é Biscuit?"],
 ["Who has a question about the man in the picture?",["Nina's mom","Nina's dad","Grace's sister"],"Quem tem uma pergunta sobre o homem na foto?"]
-]},
+]
+},
 "pattern":{
 "name":"have and has; my, his, her, our, their; Nina's",
 "en":"Use have with I, you, we and they, and has with he, she and it. His is for a man, her is for a woman. Add 's to a name to show who owns something: Nina's dad.",
 "pt":"Ter é have, e vira has com he, she e it. Cuidado: his e her combinam com o dono, não com a coisa. \"A mãe dele\" é his mother, mesmo sendo mãe. \"O pai dela\" é her father. No lugar de \"de fulano\", coloque 's no nome: Nina's phone é o celular da Nina.",
-"table":[["I have a sister.","Eu tenho uma irmã."],["She has two children.","Ela tem dois filhos."],["His parents are from Canada.","Os pais dele são do Canadá."],["Her father is young.","O pai dela é jovem."],["This is our dog.","Este é o nosso cachorro."],["That is Leo's guitar.","Aquele é o violão do Leo."]],
+"table":[
+["I have a sister.","Eu tenho uma irmã."],
+["She has two children.","Ela tem dois filhos."],
+["His parents are from Canada.","Os pais dele são do Canadá."],
+["Her father is young.","O pai dela é jovem."],
+["This is our dog.","Este é o nosso cachorro."],
+["That is Leo's guitar.","Aquele é o violão do Leo."]
+],
 "traps":[
 ["Leo is a boy. Her mother is here.","Leo is a boy. His mother is here.","Em português \"a mãe dele\" puxa o feminino. Em inglês, quem manda é o dono: Leo é homem, então his."],
 ["The dog of Nina.","Nina's dog.","Com o nome de uma pessoa, o inglês põe o dono primeiro, com 's."],
@@ -86,12 +136,150 @@
 ["He's my brother. I love ___.",["him","his","he"]],
 ["A: Does Leo have a sister? B: No, he ___.",["doesn't","don't","isn't have"]],
 ["A: How old is your sister? B: She ___ ten.",["is","has","have"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"How old is he? He's three, and he's hungry.",
+"en":"English uses be for age, hunger, thirst, cold and heat: I'm twenty. She's hungry. To ask the age, say How old are you? You can say years old after the number.",
+"pt":"Em português a gente tem vinte anos, tem fome, tem sede e tem frio. Em inglês a pessoa é ou está: I'm twenty, I'm hungry, I'm thirsty, I'm cold. Se usar have, vai soar muito estranho. Para perguntar a idade, diga How old are you?, como quem pergunta quão velho. Depois do número, years old é opcional, mas years sozinho não serve.",
+"table":[
+["How old is your grandson?","Quantos anos tem o seu neto?"],
+["He's three years old.","Ele tem três anos."],
+["My grandma is eighty.","Minha avó tem oitenta anos."],
+["The puppy is hungry.","O filhote está com fome."],
+["Are you thirsty?","Você está com sede?"],
+["We aren't cold, we're fine.","Não estamos com frio, estamos bem."],
+["The baby is two days old.","O bebê tem dois dias."]
+],
+"traps":[
+["My sister has ten years.","My sister is ten.","Idade se diz com be, não com have."],
+["I have hunger.","I'm hungry.","Estar com fome é be hungry."],
+["How many years do you have?","How old are you?","Para perguntar a idade, a pergunta pronta é How old are you?"]
+],
+"drills":[
+["My little brother ___ five years old.",["is","has","have"]],
+["A: How ___ is your dog? B: He's two.",["old","many","much"]],
+["Can I have some water? I'm very ___.",["thirsty","thirst","a thirst"]],
+["The horse ___ hungry. Give him an apple.",["is","has","does"]],
+["My parents ___ very young. They're thirty.",["are","have","is"]],
+["A: ___ you cold? B: No, I'm okay.",["Are","Have","Do"]],
+["My grandpa is ninety ___.",["years old","years","old years"]],
+["How old ___ your children?",["are","have","do"]],
+["Grandma has a ___ cat.",["beautiful old","old cat beautiful","beautifuls old"]],
+["The ducks are in the water. ___ very happy.",["They're","Their","There"]],
+["A: Is that Walter's pig? B: Yes, it's ___.",["his","him","he"]],
+["I ___ have any pets.",["don't","no","am not"]]
+],
+"change":[
+{
+"do":["Ask the age with How old.","Pergunte a idade com How old."],
+"items":[
+["My mom is forty.",["How old is your mom?"]],
+["His puppy is one.",["How old is his puppy?"]],
+["Their children are six and nine.",["How old are their children?"]]
+]
+},
+{
+"do":["Start with I'm, He's or She's.","Comece com I'm, He's ou She's."],
+"items":[
+["My age: fifteen.",["I'm fifteen.","I'm fifteen years old."]],
+["Her age: seventeen.",["She's seventeen.","She's seventeen years old."]],
+["His problem: he wants food.",["He's hungry."]]
+]
+}
+],
+"oral":{
+"do":["Say the age in a full sentence.","Diga a idade em uma frase completa."],
+"items":[
+["How old is your father? Fifty.","He's fifty.","Ele tem cinquenta anos."],
+["How old is your mother? Forty.","She's forty.","Ela tem quarenta anos."],
+["How old are you? Twelve.","I'm twelve.","Eu tenho doze anos."],
+["How old is your brother? Ten.","He's ten.","Ele tem dez anos."],
+["How old is his sister? Twenty.","She's twenty.","Ela tem vinte anos."],
+["How old is her son? Six.","He's six.","Ele tem seis anos."],
+["How old are your parents? Sixty.","They're sixty.","Eles têm sessenta anos."],
+["How old is your grandma? Seventy.","She's seventy.","Ela tem setenta anos."]
+]
+}
+},
+{
+"name":"Does your brother have a pet? No, he doesn't.",
+"en":"For he, she and it, start the question with Does: Does she have a dog? After does, the verb has no s. Answer Yes, he does or No, he doesn't. In a yes sentence, say he has.",
+"pt":"Em português a pergunta só muda o tom de voz. Em inglês, com verbos como have, like e want, ela precisa de um ajudante. Para he, she e it, o ajudante é does: Does he have a pet? O verbo fica na forma simples, have, e não has. Na resposta curta, repita o ajudante: Yes, he does. No, he doesn't. Para negar, é She doesn't have, nunca she don't.",
+"table":[
+["Does your brother have a pet?","O seu irmão tem um animal de estimação?"],
+["Yes, he does.","Sim, tem."],
+["No, he doesn't.","Não, não tem."],
+["Does the baby want milk?","O bebê quer leite?"],
+["Does Grandma like the pig?","A vovó gosta do porco?"],
+["She has two cats.","Ela tem dois gatos."],
+["My dad doesn't like snakes.","Meu pai não gosta de cobras."]
+],
+"traps":[
+["Does she has a horse?","Does she have a horse?","Does já carrega o s. O verbo volta para have."],
+["She don't have a dog.","She doesn't have a dog.","Com he, she e it, a negativa é doesn't."],
+["Do your mom work?","Does your mom work?","Your mom é ela, então a pergunta começa com does."]
+],
+"drills":[
+["___ your sister have a cat?",["Does","Do","Is"]],
+["A: Does Tom like birds? B: Yes, he ___.",["does","likes","is"]],
+["My grandpa ___ a farm with cows.",["has","have","is have"]],
+["Does the puppy ___ in your bed?",["sleep","sleeps","sleeping"]],
+["Nina ___ have a car. She takes the bus.",["doesn't","don't","isn't"]],
+["A: Does your mom like mice? B: No, she ___!",["doesn't","isn't","don't"]],
+["Do your parents ___ a dog?",["have","has","having"]],
+["___ old is your lion? Sorry, your cat!",["How","What","Who"]],
+["My friend is only eleven. He ___ a teenager.",["isn't","doesn't","don't"]],
+["Does your dad ___ early?",["get up","gets up","getting up"]],
+["He ___ never late.",["is","does","has to"]],
+["Walter has a pet, but it ___ a dog.",["isn't","doesn't","don't"]]
+],
+"change":[
+{
+"do":["Make it a question.","Transforme em pergunta."],
+"items":[
+["She has a pet.",["Does she have a pet?"]],
+["Your dad likes tigers.",["Does your dad like tigers?"]],
+["He wants a puppy.",["Does he want a puppy?"]]
+]
+},
+{
+"do":["Say no.","Passe para a negativa."],
+"items":[
+["My mom has a bird.",["My mom doesn't have a bird.","My mom does not have a bird."]],
+["The baby sleeps at night.",["The baby doesn't sleep at night.","The baby does not sleep at night."]],
+["He likes snakes.",["He doesn't like snakes.","He does not like snakes."]]
+]
+}
+],
+"oral":{
+"do":["Give a short answer: Yes, he does or No, she doesn't.","Dê a resposta curta."],
+"items":[
+["Does your dad have a dog? Yes.","Yes, he does.","Sim, tem."],
+["Does your mom like cats? No.","No, she doesn't.","Não, não gosta."],
+["Does your grandpa have a farm? Yes.","Yes, he does.","Sim, tem."],
+["Does your sister want a snake? No.","No, she doesn't.","Não, não quer."],
+["Does your brother like monkeys? No.","No, he doesn't.","Não, não gosta."],
+["Does your grandma have a duck? Yes.","Yes, she does.","Sim, tem."],
+["Does your son like elephants? Yes.","Yes, he does.","Sim, gosta."],
+["Does his son have a horse? No.","No, he doesn't.","Não, não tem."]
+]
+}
+}
+],
 "sound":{
 "name":"Bad and bed",
 "en":"For the a in bad, open your mouth a lot, drop your jaw and stretch your lips. For the e in bed, open it only half way.",
 "pt":"Para o brasileiro, bad e bed soam iguais, como \"béd\". O de bed é o nosso \"é\". O de bad não existe em português: abra a boca como para dizer \"a\" e tente falar \"é\". O queixo desce e o som fica mais comprido. Sem esse cuidado, o seu pai, dad, pode virar morto, dead.",
-"pairs":[["bad","bed"],["man","men"],["dad","dead"],["sad","said"],["sat","set"],["pan","pen"]],
+"pairs":[
+["bad","bed"],
+["man","men"],
+["dad","dead"],
+["sad","said"],
+["sat","set"],
+["pan","pen"]
+],
 "say":["Dad.","A bad bed.","My dad has a black cat.","Ten men and one man sat in a van.","My sad dad said the bad cat is on the bed."]
 },
 "story":{
@@ -106,11 +294,373 @@
 ["What is Luna?",["A cat","A dog","A baby"],"O que é a Luna?"],
 ["Who follows Luna?",["The son","The mother","The old woman"],"Quem vai atrás da Luna?"],
 ["What does Luna have at night?",["A second home","A new husband","A big dog"],"O que a Luna tem à noite?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"story at a table",
+"title":"The new one at home",
+"intro":["Walter and Leo are having coffee. Walter has a story about his grandson's new pet. Find out what it is.","O Walter e o Leo estão tomando café. O Walter tem uma história sobre o novo bichinho do neto. Descubra qual é o bicho."],
+"people":{"Walter":"walter","Leo":"leo"},
+"before":[
+["grandson","neto"],
+["pig","porco"],
+["months","meses"],
+["sleep","dormir"],
+["a lot","muito"]
+],
+"lines":[
+["Walter","Leo, my grandson has a new pet.","Leo, o meu neto está com um bichinho novo."],
+["Leo","A puppy! How old is he?","Um filhote de cachorro! Quantos anos ele tem?"],
+["Walter","He's three months old.","Ele tem três meses."],
+["Leo","Oh, nice. Does your grandson love him?","Que legal. O seu neto ama ele?"],
+["Walter","A lot. He's friendly, and he's very clever.","Muito. Ele é carinhoso e muito esperto."],
+["Walter","He can open the door.","Ele sabe abrir a porta."],
+["Leo","Wow. Does he like the park?","Uau. Ele gosta do parque?"],
+["Walter","Yes, he does. But people look at him.","Gosta. Mas o pessoal fica olhando."],
+["Leo","Does he eat a lot?","Ele come muito?"],
+["Walter","Yes! He eats apples, bread, my homework.","Muito! Ele come maçã, pão, o meu dever."],
+["Leo","Puppies do that. Does he sleep in a box?","Filhote faz isso. Ele dorme numa caixa?"],
+["Walter","No, he doesn't. He sleeps in my bed.","Não dorme, não. Ele dorme na minha cama."],
+["Leo","In your bed! Is he small?","Na sua cama! Ele é pequeno?"],
+["Walter","Now he is. But he can grow very big.","Agora é. Mas ele pode ficar muito grande."],
+["Leo","Walter, what kind of dog is he?","Walter, que cachorro é esse?"],
+["Walter","Dog? He isn't a dog. He's a pig.","Cachorro? Ele não é cachorro. É um porco."],
+["Leo","A pig! In your bed!","Um porco! Na sua cama!"],
+["Walter","It's okay. I sleep on the sofa.","Tudo bem. Eu durmo no sofá."]
+],
+"gist":[
+["Is Walter angry about the pet in his bed?",["No, it's okay for him.","Yes, he's very angry.","Yes, and he's going to sell it."],"O Walter fica bravo com o bicho na cama dele?"],
+["What is Leo's mistake?",["He thinks the pet is a dog.","He thinks Walter is a grandson.","He thinks the pet is old."],"Qual é o engano do Leo?"]
+],
+"detail":[
+["How old is the pet?",["Three months","Three years","Three weeks"],"Qual é a idade do bichinho?",1,2],
+["What can the pet do?",["Open the door","Read the newspaper","Make bread"],"O que o bichinho sabe fazer?",3,5],
+["What does he eat?",["Apples, bread and homework","Meat, rice and a shoe","Only milk in a box"],"O que ele come?",8,9],
+["Where does the pet sleep?",["In Walter's bed","In a box","On the sofa"],"Onde o bichinho dorme?",10,12],
+["What is the pet?",["A pig","A dog","A horse"],"Que animal é o bichinho?",13,16],
+["Where does Walter sleep now?",["On the sofa","In the park","In his bed"],"Onde o Walter dorme agora?",16,17]
+],
+"catch":[
+[1,"How old is"],
+[3,"Does your"],
+[7,"look at him"],
+[8,"a lot"],
+[11,"he doesn't"],
+[15,"He isn't a"]
+],
+"fast":[
+[7,"look at him","lu-ka-dim","O k liga em at, o t fica rápido e o h de him some na fala normal."],
+[9,"my homework","mai-rroum-uârk","Em homework o e não se fala, e o r final é bem americano."],
+[15,"isn't a","i-zan-ta","O a fraco gruda no fim de isn't."]
+],
+"talk":[
+["Do you have a pet? What is it like?","Você tem um animal de estimação? Como ele é?","Yes, I have a cat. She's three, and she's very clever and fat.","Tenho uma gata. Ela tem três anos, é muito esperta e gorda."],
+["Can a pig be a good pet? Why?","Um porco pode ser um bom animal de estimação? Por quê?","I think so. A pig is friendly and clever, but it can grow a lot!","Acho que sim. Porco é carinhoso e esperto, mas pode crescer muito!"]
+]
+},
+{
+"kind":"guided tour",
+"title":"A family on the farm",
+"intro":["You are on a small family farm. Kate is your guide, and she shows you the animals. Find out which animal has a special job.","Você está em uma pequena fazenda familiar. A Kate é sua guia e mostra os animais. Descubra qual animal tem uma função especial."],
+"people":{"Guide":"kate"},
+"before":[
+["farm","fazenda"],
+["goose","ganso"],
+["guard","segurança"],
+["ticket","ingresso"],
+["pig","porco"]
+],
+"lines":[
+["Guide","Hello! This is our farm. Meet the family.","Olá! Esta é a nossa fazenda. Conheçam a família."],
+["Guide","This is Ruth. She's our grandma cow.","Esta é a Ruth. Ela é a nossa vaca vovó."],
+["Guide","She's twenty, and she's very, very old.","Ela tem vinte anos e é muito, muito velha."],
+["Guide","That's Victor, the horse. He's nine.","Aquele é o Victor, o cavalo. Ele tem nove anos."],
+["Guide","He wants carrots, and he wants my bag.","Ele quer cenoura, e quer a minha bolsa."],
+["Guide","The ducks are the teenagers.","Os patos são os adolescentes."],
+["Guide","They're up all night. They're not happy.","Eles passam a noite acordados. Não estão felizes."],
+["Guide","Here's Ella, the pig. She has eight babies.","Aqui está a Ella, a porca. Ela tem oito filhotes."],
+["Guide","Please don't take the babies.","Por favor, não peguem os filhotes."],
+["Guide","Mommy is friendly, but not that friendly.","A mamãe é boazinha, mas não tanto."],
+["Guide","And this is Frank. He's a goose.","E este é o Frank. Ele é um ganso."],
+["Guide","Frank is five. He says he's the guard.","O Frank tem cinco anos. Ele diz que é o segurança."],
+["Guide","Do you have a ticket? Give it to him.","Vocês têm ingresso? Entreguem para ele."],
+["Guide","No, Frank! Don't eat the ticket!","Não, Frank! Não come o ingresso!"],
+["Guide","Oh. Was that your sandwich? Sorry.","Ah. Esse sanduíche era seu? Desculpe."],
+["Guide","Okay, everyone. Come, come. Don't look back!","Certo, pessoal. Venham, venham. Não olhem para trás!"]
+],
+"gist":[
+["How does the guide talk about the animals?",["Like people in a family","Like things in a store","Like very bad animals"],"Como a guia fala dos animais?"],
+["Which animal is a problem?",["Frank, the goose","Ruth, the cow","Victor, the horse"],"Qual animal dá problema?"]
+],
+"detail":[
+["Who is Ruth?",["An old cow","A young horse","A mommy pig"],"Quem é a Ruth?",0,2],
+["What does Victor want?",["Carrots","Apples","Tickets"],"O que o Victor quer?",3,4],
+["Why are the ducks the teenagers?",["They're up all night.","They're thirteen.","They eat all day."],"Por que os patos são os adolescentes?",5,6],
+["How many babies does Ella have?",["Eight","Five","Nine"],"Quantos filhotes a Ella tem?",7,9],
+["What is Frank's job, in his head?",["Guard","Guide","Cook"],"Qual é a função do Frank, na cabeça dele?",10,11],
+["What does Frank want to eat?",["A ticket and a sandwich","A carrot and an apple","The guide's bag"],"O que o Frank quer comer?",12,14]
+],
+"catch":[
+[1,"She's our"],
+[4,"and he wants"],
+[8,"don't take"],
+[10,"He's a"],
+[12,"Give it to"],
+[13,"Don't eat the"]
+],
+"fast":[
+[1,"She's our","chi-zaur","O s de She's soa como z e gruda em our."],
+[12,"Give it","gui-vit","O v de give gruda em it."],
+[10,"He's a","rri-za","As duas palavras saem como uma, com som de z."]
+],
+"talk":[
+["What farm animal do you like? Why?","De qual animal de fazenda você gosta? Por quê?","I like horses. They're beautiful, big and very clever.","Gosto de cavalos. São bonitos, grandes e muito espertos."],
+["Who is the guard in your family?","Quem é o segurança na sua família?","My grandma! She's seventy, and she always asks who you are.","Minha avó! Ela tem setenta anos e sempre pergunta quem você é."]
+]
+}
+],
+"reading":{
+"kind":"post",
+"title":"Lost bird: he knows his address",
+"voice":"nina",
+"text":[
+["LOST BIRD! His name is Pico. He is small and green, and he is very clever. He is only three.","PASSARINHO PERDIDO! O nome dele é Pico. Ele é pequeno e verde e muito esperto. Tem só três anos."],
+["He can say our address: \"Twelve Park Street!\" And he says \"Good morning, beautiful!\" to everyone. My phone number is on our door. Julia.","Ele sabe dizer o nosso endereço: \"Park Street, doze!\" E diz \"Bom dia, linda!\" para todos. Meu número de telefone está na nossa porta. Julia."],
+["Mrs. Baker, number two: A small green bird is in my garden. He says \"Good morning, beautiful!\" to my cow. Oh, it isn't a cow. It's my husband's picture of a cow. Is it your bird?","Sra. Baker, número dois: Tem um passarinho verde no meu jardim. Ele diz \"Bom dia, linda!\" para a minha vaca. Ah, não é uma vaca. É um quadro de vaca do meu marido. É o seu passarinho?"],
+["Omar, at the bank: He is here! He is on my table, and he wants my sandwich. He says \"Twelve Park Street.\" I don't understand. Our bank is number forty.","Omar, no banco: Ele está aqui! Está na minha mesa e quer o meu sanduíche. Ele diz \"Park Street, doze\". Não entendo. O nosso banco é no número quarenta."],
+["Sofia, number nine: My cat is very interested in your bird. Please come now!","Sofia, número nove: Meu gato está muito interessado no seu passarinho. Venha agora, por favor!"],
+["Ben, Julia's brother: Julia, come home. Pico is in the kitchen. He's very clever, Julia. And you? Not very. Your window is open!","Ben, irmão da Julia: Julia, volte para casa. O Pico está na cozinha. Ele é muito esperto, Julia. E você? Nem tanto. A sua janela está aberta!"]
+],
+"before":[
+["lost","perdido"],
+["green","verde"],
+["address","endereço"],
+["say","dizer"],
+["understand","entender"],
+["bank","banco"]
+],
+"gist":[
+["Why does Julia write this?",["Her bird is not at home.","She wants a new pet.","She has a bird for Omar."],"Por que a Julia escreve isto?"],
+["Where is Pico at the end?",["At his home","At the bank","In a neighbor's garden"],"Onde o Pico está no final?"]
+],
+"detail":[
+["How old is Pico?",["Three","Two","Twelve"],"Quantos anos o Pico tem?",0],
+["What can Pico tell people?",["His street and number","His family's name","Julia's phone number"],"O que o Pico sabe dizer às pessoas?",1],
+["What does Pico see in Mrs. Baker's garden?",["A picture of an animal","A real cow","Her husband"],"O que o Pico vê no jardim da sra. Baker?",2],
+["What does Omar have that Pico likes?",["Food","Money","A window"],"O que o Omar tem que o Pico quer?",3],
+["Omar doesn't understand \"Twelve Park Street\". What is it?",["The bird's home","The bank's address","Mrs. Baker's house"],"O Omar não entende \"Twelve Park Street\". O que é isso?",3],
+["Why is Sofia in a hurry?",["Her cat is near the bird.","Her bird is very hungry.","Her house is closed."],"Por que a Sofia tem pressa?",4],
+["What is Julia's mistake, for Ben?",["Her window is open.","Her door is open.","Her cat is at home."],"Para o Ben, qual é o erro da Julia?",5]
+],
+"truth":[
+["Pico likes Sofia's cat.","O Pico gosta do gato da Sofia.","not said","O gato está interessado no Pico, mas o texto não diz o que o Pico acha do gato."],
+["Pico is very clever.","O Pico é muito esperto.","true","Julia escreve: he is very clever. E ele acha o caminho de casa."],
+["Mrs. Baker has a real cow in her garden.","A sra. Baker tem uma vaca de verdade no jardim.","false","É um quadro: my husband's picture of a cow."],
+["Omar works at the bank.","O Omar trabalha no banco.","true","Ele escreve: Omar, at the bank, e our bank."],
+["Ben is Julia's father.","O Ben é o pai da Julia.","false","Ele é o irmão: Julia's brother."]
+],
+"guess":[
+["garden",2,["jardim","cozinha","garagem"]],
+["everyone",1,["todas as pessoas","nenhuma pessoa","só a família"]],
+["interested",4,["interessado","cansado","com medo"]],
+["open",5,["aberta","quebrada","suja"]]
+],
+"talk":[
+["What is a good name for a dog? Why?","Qual é um bom nome para um cachorro? Por quê?","Coffee! It's a funny name for a small brown dog.","Café! É um nome engraçado para um cachorrinho marrom."],
+["What animal is a good pet for a small apartment?","Que animal é bom para um apartamento pequeno?","A cat is good, because it doesn't need a big garden.","Um gato é bom, porque não precisa de um jardim grande."]
+]
+},
+"writing":{
+"kind":"ad",
+"title":["A weekend home for a pet","Um lar de fim de semana para um bicho"],
+"situation":["Helen is away this weekend. She writes an ad to find a home for her mouse.","A Helen vai estar fora neste fim de semana. Ela escreve um anúncio para achar um lar para o camundongo dela."],
+"model":[
+["Say what you need.","Diga do que você precisa.","Weekend home for Max!"],
+["Say what the pet is and how old it is.","Diga que bicho é e quantos anos tem.","Max is our mouse. He's one year old, and he's very friendly."],
+["Say what it eats and what it likes.","Diga o que ele come e do que gosta.","He eats cheese and salad. He loves small places, so he likes your shoes."],
+["Say one difficult thing.","Conte uma coisa difícil.","He doesn't like cats, and he always wakes up at five."],
+["Say what to do.","Diga o que fazer.","Can you take care of him? Please call Helen."]
+],
+"modelPt":"Lar de fim de semana para o Max! O Max é o nosso camundongo. Ele tem um ano e é muito amigável. Come queijo e salada. Ele adora lugares pequenos, então vai gostar dos seus sapatos. Ele não gosta de gatos e sempre acorda às cinco. Você pode cuidar dele? Por favor, ligue para a Helen.",
+"phrases":[
+["Weekend home for...","Lar de fim de semana para..."],
+["He's ... years old.","Ele tem ... anos."],
+["He eats...","Ele come..."],
+["He loves..., so...","Ele adora..., então..."],
+["He doesn't like...","Ele não gosta de..."],
+["She always wakes up at...","Ela sempre acorda às..."],
+["Can you take care of...?","Você pode cuidar de...?"],
+["Please call...","Por favor, ligue para..."]
+],
+"correct":[
+["My cat has five years.",["My cat is five years old.","My cat is five.","My cat's five years old.","My cat's five."],"Idade em inglês se diz com be, não com have."],
+["She have a small house.",["She has a small house."],"Com she, o verbo é has."],
+["He don't eat meat.",["He doesn't eat meat.","He does not eat meat."],"Com he, a negativa é doesn't."],
+["The dog is with hungry.",["The dog is hungry.","The dog's hungry."],"Fome também se diz com be: be hungry."],
+["The sister of me likes horses.",["My sister likes horses."],"Minha irmã é my sister."],
+["Does your mouse eats cheese?",["Does your mouse eat cheese?"],"Depois de does, o verbo fica sem s."]
+],
+"change":[
+{
+"do":["Make it a question.","Faça a pergunta."],
+"items":[
+["He likes children.",["Does he like children?"]],
+["She drinks milk.",["Does she drink milk?"]],
+["It eats fish.",["Does it eat fish?"]]
+]
+},
+{
+"do":["Ask about the words in capital letters. Use How old or What.","Pergunte sobre as palavras em maiúsculas. Use How old ou What."],
+"items":[
+["Max is ONE.",["How old is Max?","How old is he?"]],
+["He eats CHEESE.",["What does he eat?"]],
+["She likes APPLES.",["What does she like?"]]
+]
+}
+],
+"plan":[
+["What is your pet? What is its name?","Que bicho é o seu? Qual é o nome?"],
+["How old is it?","Quantos anos tem?"],
+["What does it eat? What does it like?","O que come? Do que gosta?"],
+["What is one difficult thing about it?","Qual é a coisa difícil nele?"]
+],
+"task":["Your vacation is next week. Write an ad to find a home for your pet. Use a real pet or a funny one.","Você vai viajar de férias na semana que vem. Escreva um anúncio para achar um lar para o seu bicho. Pode ser um bicho de verdade ou um inventado."],
+"length":[30,50],
+"use":["years old","He eats","He likes","friendly","take care of"],
+"check":[
+["Do you say the age with be?","A idade está com be?"],
+["In yes sentences, do the verbs after he or she end in s?","Nas frases afirmativas, os verbos depois de he ou she terminam em s?"],
+["Do you say doesn't, not don't, with he and she?","É doesn't, e não don't, com he e she?"],
+["Does the reader know what the pet eats?","Quem lê sabe o que o bicho come?"],
+["Is there a way to call or answer you?","Dá para ligar ou responder para você?"]
+],
+"sample":"Home for Tico!\n\nTico is our old cat. He's fifteen years old. He eats chicken, and he likes beds and chairs. He doesn't like music. He's friendly, but not before breakfast.\n\nCan you take care of him? Call Paul, please.",
+"samplePt":"Um lar para o Tico!\n\nO Tico é o nosso gato velhinho. Ele tem quinze anos. Come frango e gosta de camas e cadeiras. Não gosta de música. É amigável, mas não antes do café da manhã.\n\nVocê pode cuidar dele? Ligue para o Paul, por favor."
+},
+"conversations":[
+{
+"title":["At the animal shelter","No abrigo de animais"],
+"partner":"kate",
+"name":"Kate",
+"place":["You are at an animal shelter. You want a pet for your home.","Você está num abrigo de animais. Você quer um bicho de estimação para casa."],
+"goal":["Talk about your home, ask about the animals and choose one.","Fale da sua casa, pergunte sobre os animais e escolha um."],
+"turns":[
+["Hi! Do you want a pet?","Olá! Você quer um bichinho?",["Say yes. Say who it is for.","Diga que sim. Diga para quem é."],"Yes, I do. It's for my family.","Quero, sim. É para a minha família."],
+["Great! Who's at home with you?","Que ótimo! Quem mora com você?",["Say who is at home.","Diga quem mora na sua casa."],"My mom, my dad and my little sister.","Minha mãe, meu pai e minha irmãzinha."],
+["Nice! And how old are they?","Legal! E quantos anos eles têm?",["Say their ages.","Diga as idades."],"Mom and Dad are forty. She's six.","Minha mãe e meu pai têm quarenta. Ela tem seis."],
+["We have a dog, Max, and a cat.","Temos um cachorro, o Max, e uma gata.",["Ask how old the dog is.","Pergunte quantos anos o cachorro tem."],"How old is Max?","Quantos anos o Max tem?"],
+["He's ten, and he's very hungry.","Ele tem dez anos e está com muita fome.",["Ask if the cat likes children.","Pergunte se a gata gosta de crianças."],"And does the cat like children?","E a gata gosta de crianças?"],
+["No, she doesn't. She likes me, not children!","Não. Ela gosta de mim, não de crianças!",["Ask if there is a small animal.","Pergunte se tem algum animal pequeno."],"Okay. Is there a small animal?","Tá. Tem algum animal pequeno?"],
+["Yes, a small pig! Her name is Princess.","Tem, uma porquinha! O nome dela é Princesa.",["Say wow. Ask if the pig is clever.","Diga uau. Pergunte se a porquinha é esperta."],"Wow, a pig! Is she clever?","Uau, uma porquinha! Ela é esperta?"],
+["Very! She can open doors! So, which one do you want?","Muito! Ela sabe abrir portas! E aí, qual você quer?",["Choose an animal. Say why.","Escolha um animal. Diga por quê."],"I want Max. He's friendly!","Quero o Max. Ele é bonzinho!"]
+],
+"end":["Great! First, ask your family. Then come back!","Ótimo! Primeiro pergunte à sua família. Depois volte aqui!"]
+},
+{
+"title":["Old photos on the bus","Fotos antigas no ônibus"],
+"partner":"walter",
+"name":"Walter",
+"place":["You are on a long bus trip. Walter is next to you with old photos.","Você está numa longa viagem de ônibus. O Walter está do seu lado com fotos antigas."],
+"goal":["Ask who is in the photos and talk about your family.","Pergunte quem está nas fotos e fale da sua família."],
+"turns":[
+["It's a long trip. Look, my old photos!","A viagem é longa. Olha as minhas fotos antigas!",["Ask who the man is.","Pergunte quem é o homem."],"Oh, nice! Who's this man?","Ah, que legal! Quem é este homem?"],
+["That's my dad with his horse.","Esse é o meu pai com o cavalo dele.",["Ask how old his dad is in the photo.","Pergunte quantos anos o pai dele tem na foto."],"How old is your dad here?","Quantos anos o seu pai tem aqui?"],
+["He's twenty. And look at this baby!","Ele tem vinte. E olha este bebê!",["Ask who the baby is.","Pergunte quem é o bebê."],"Who's the baby?","Quem é o bebê?"],
+["It's me! Small, hungry and very unhappy.","Sou eu! Pequeno, com fome e muito emburrado.",["Say something nice. Ask if he has a sister.","Diga algo gentil. Pergunte se ele tem irmã."],"So cute! Do you have a sister?","Que fofo! O senhor tem irmã?"],
+["Yes, a big sister. What about you?","Tenho, uma irmã mais velha. E você?",["Talk about your brothers or sisters.","Fale dos seus irmãos."],"I have a brother. He's very clever.","Tenho um irmão. Ele é muito esperto."],
+["Okay. And how old are you?","Certo. E quantos anos você tem?",["Say how old you are.","Diga a sua idade."],"I'm fifteen.","Tenho quinze anos."],
+["Are you more like your mom or dad?","Você parece mais com a sua mãe ou com o seu pai?",["Say who you are like, and how.","Diga com quem você parece, e em quê."],"I'm just like my mom. We're friendly.","Puxei à minha mãe. A gente é gente boa."],
+["Nice! Do you have a pet at home?","Que legal! Você tem um bicho em casa?",["Say yes or no. Say a bit about it.","Diga sim ou não. Fale um pouco disso."],"No, I don't, but I love dogs.","Não tenho, mas adoro cachorro."]
+],
+"end":["Oh, this is my stop. Take care!","Ah, é o meu ponto. Se cuida!"]
+}
+],
+"fluency":{
+"questions":[
+["How many people are in your family?","Quantas pessoas tem na sua família?","Five: my parents, two brothers and me.","Cinco: meus pais, dois irmãos e eu."],
+["How old is your best friend?","Quantos anos tem a sua melhor amiga?","She's twenty-two, just like me.","Ela tem vinte e dois, igual a mim."],
+["What's your mother like?","Como é a sua mãe?","She's small, clever and very friendly.","Ela é baixinha, esperta e muito simpática."],
+["Are you a cat person or a dog person?","Você é do time gato ou do time cachorro?","A dog person. Cats don't like me!","Cachorro. Os gatos não gostam de mim!"],
+["What animal is really intelligent?","Que animal é muito inteligente?","The elephant. It's big and very clever.","O elefante. É grande e muito esperto."],
+["Who's the baby in your family?","Quem é o bebê da sua família?","My brother. He's eighteen, but he's Mom's baby!","Meu irmão. Tem dezoito, mas é o bebê da mamãe!"],
+["Does your grandma have a pet?","A sua avó tem um bicho de estimação?","Yes, she does. A very old bird.","Tem, sim. Um passarinho bem velhinho."],
+["Do you have a big sister or a baby brother?","Você tem uma irmã mais velha ou um irmãozinho?","Yes, a baby brother. He's very fat!","Tenho um irmãozinho. Ele é bem gordinho!"]
+],
+"talk":{
+"topic":["A person or a pet at home","Uma pessoa ou um bicho da minha casa"],
+"points":[
+["Who it is and the age","Quem é e que idade tem"],
+["What this person or pet is like","Como essa pessoa ou bicho é"],
+["A rule or a habit at home","Uma regra ou um costume da casa"],
+["What happens now","O que acontece agora"]
+],
+"useful":[
+["I live with...","Eu moro com..."],
+["He's... years old.","Ele tem... anos."],
+["His rule is...","A regra dele é..."],
+["But now...","Mas agora..."],
+["Just like a baby!","Igualzinho a um bebê!"]
+],
+"model":"I'm Rita, I'm fourteen, and I live with my grandpa. He's seventy-five, very clever and funny. Now we have a puppy, Bolt. Grandpa's rule is: \"No dogs on the sofa! No dogs in my bed!\" So where's Bolt now? On the sofa, with Grandpa. They're best friends. At night, Bolt is in Grandpa's bed, too. Why? Grandpa's answer: \"The puppy is cold!\"",
+"modelPt":"Eu sou a Rita, tenho quatorze anos e moro com o meu avô. Ele tem setenta e cinco, é muito esperto e engraçado. Agora temos um filhote, o Bolt. A regra do vovô é: \"Nada de cachorro no sofá! Nada de cachorro na minha cama!\" E onde o Bolt está agora? No sofá, com o vovô. Os dois são melhores amigos. De noite, o Bolt está na cama do vovô também. Por quê? A resposta do vovô: \"O filhote está com frio!\""
+}
+},
 "speak":{
-"teen":{"task":"Show a family photo to a new friend from school.","pt":"Mostre uma foto da sua família para um novo amigo da escola.","ask":["Who's that in the picture?","How big is your family?","Do you have a dog or a cat?"],"model":"That's my mom, and that's my dad. I have one sister. Her name is Bia, and she is ten. We have a cat. His name is Tom.","askPt":["Quem é aquela pessoa na foto?","Qual é o tamanho da sua família?","Você tem cachorro ou gato?"],"modelPt":"Aquela é a minha mãe, e aquele é o meu pai. Tenho uma irmã. O nome dela é Bia, e ela tem dez anos. Temos um gato. O nome dele é Tom."},
-"adult":{"task":"At lunch, a person from work asks about your family.","pt":"No almoço, alguém do trabalho pergunta sobre sua família.","ask":["Are you married? Do you have kids?","Where do your parents live?","Who's in that picture?"],"model":"This is my family. My wife is Carla, and we have a daughter and a son. Their names are Lia and Caio. My parents live in Natal.","askPt":["Você é casado? Tem filhos?","Onde os seus pais moram?","Quem está naquela foto?"],"modelPt":"Esta é a minha família. Minha esposa é a Carla, e temos uma filha e um filho. Os nomes deles são Lia e Caio. Meus pais moram em Natal."},
+"teen":{
+"task":"Show a family photo to a new friend from school.",
+"pt":"Mostre uma foto da sua família para um novo amigo da escola.",
+"ask":["Who's that in the picture?","How big is your family?","Do you have a dog or a cat?"],
+"model":"That's my mom, and that's my dad. I have one sister. Her name is Bia, and she is ten. We have a cat. His name is Tom.",
+"askPt":["Quem é aquela pessoa na foto?","Qual é o tamanho da sua família?","Você tem cachorro ou gato?"],
+"modelPt":"Aquela é a minha mãe, e aquele é o meu pai. Tenho uma irmã. O nome dela é Bia, e ela tem dez anos. Temos um gato. O nome dele é Tom."
+},
+"adult":{
+"task":"At lunch, a person from work asks about your family.",
+"pt":"No almoço, alguém do trabalho pergunta sobre sua família.",
+"ask":["Are you married? Do you have kids?","Where do your parents live?","Who's in that picture?"],
+"model":"This is my family. My wife is Carla, and we have a daughter and a son. Their names are Lia and Caio. My parents live in Natal.",
+"askPt":["Você é casado? Tem filhos?","Onde os seus pais moram?","Quem está naquela foto?"],
+"modelPt":"Esta é a minha família. Minha esposa é a Carla, e temos uma filha e um filho. Os nomes deles são Lia e Caio. Meus pais moram em Natal."
+},
 "role":["a person with photos on the phone","a curious new friend","show your family and answer questions about them"]
 },
-"write":["Write about your family or a family you know.","Escreva sobre a sua família ou uma família que você conhece.","I have a small family. My mother is Rosa, and my father is Paulo. My brother has a dog. His dog is very funny and beautiful.","Tenho uma família pequena. Minha mãe é a Rosa, e meu pai é o Paulo. Meu irmão tem um cachorro. O cachorro dele é muito engraçado e bonito."]
+"write":["Write about your family or a family you know.","Escreva sobre a sua família ou uma família que você conhece.","I have a small family. My mother is Rosa, and my father is Paulo. My brother has a dog. His dog is very funny and beautiful.","Tenho uma família pequena. Minha mãe é a Rosa, e meu pai é o Paulo. Meu irmão tem um cachorro. O cachorro dele é muito engraçado e bonito."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Under the desk",
+"voice":"nina",
+"sofar":["Paul Garcia is an old man who comes to the lost-and-found office every day at five. But not this week.","Paul Garcia é um senhor que vai ao achados e perdidos todos os dias às cinco. Mas não nesta semana."],
+"text":[
+["Friday, three in the afternoon. Mrs. Stone is not here. Sofia does her math homework in my chair, with a cheese sandwich. My sandwich.","Sexta, três da tarde. A sra. Stone não está. A Sofia faz o dever de matemática na minha cadeira, com um sanduíche de queijo. O meu sanduíche."],
+["\"And your family? How old is your grandpa?\" I ask.","\"E a sua família? Quantos anos tem o seu avô?\" eu pergunto."],
+["\"Seventy-four. He has a small house with a garden. He doesn't have a wife now. He has a cat, two old radios and me.\"","\"Setenta e quatro. Ele tem uma casinha com jardim. Ele não tem mais esposa. Tem um gato, dois rádios velhos e eu.\""],
+["\"Is he happy?\"","\"Ele está feliz?\""],
+["\"This year, yes. Very. This week, no. But usually he sings in the bathroom. He has new sneakers. And his jacket smells of oranges.\"","\"Este ano, sim. Muito. Esta semana, não. Mas geralmente ele canta no banheiro. Tem tênis novos. E a jaqueta dele cheira a laranja.\""],
+["I look at Mrs. Stone's table. I see orange peels in her books, orange peels in her cup and one in her boot.","Olho para a mesa da sra. Stone. Vejo cascas de laranja nos livros dela, cascas de laranja na xícara dela e uma na bota."],
+["\"Does your grandpa like oranges?\"","\"Seu avô gosta de laranja?\""],
+["\"No, he doesn't. That's the problem.\"","\"Não gosta. Esse é o problema.\""],
+["\"And Rosa? Is she family?\"","\"E a Rosa? Ela é da família?\""],
+["\"Rosa? No! Her house is next to my grandpa's house. She has a problem: too much soup.\"","\"A Rosa? Não! A casa dela fica ao lado da casa do meu avô. Ela tem um problema: sopa demais.\""],
+["Now I see two coffees in the window. It's three, and Victor usually comes at four.","Agora vejo dois cafés na janela. São três, e o Victor costuma chegar às quatro."],
+["Sofia sees him too. Goodbye, sandwich. In one quick second she is under Mrs. Stone's desk, with her bag and her homework.","A Sofia também o vê. Adeus, sanduíche. Num segundo ela está debaixo da escrivaninha da sra. Stone, com a mochila e o dever."],
+["\"I'm not here,\" she says, very quietly. \"That's my dad.\"","\"Eu não estou aqui\", ela diz, bem baixinho. \"É o meu pai.\""]
+],
+"words":[
+["jacket","jaqueta","a short coat"],
+["smells of","cheira a","has the smell of something"],
+["oranges","laranjas","round, sweet fruit"],
+["peels","cascas","the outside of fruit"],
+["coffees","cafés","cups of a hot, dark drink"],
+["quietly","baixinho","with a very small voice"]
+],
+"quiz":[
+["How old is Sofia's grandpa?",["Seventy-four","Sixty-four","Forty-seven"],"Quantos anos tem o avô da Sofia?",2],
+["What does his jacket smell of?",["Oranges","Coffee","Soup"],"A jaqueta dele cheira a quê?",4],
+["Why is that strange?",["He doesn't like oranges","He doesn't have a jacket","He never eats at home"],"Por que isso é estranho?",7],
+["Who is Rosa?",["The woman next to his house","The sister of Sofia's mother","The wife of Sofia's grandpa"],"Quem é a Rosa?",9],
+["Who is Victor?",["Sofia's father","Sofia's teacher","Sofia's grandpa"],"Quem é o Victor?",12]
+],
+"next":["Why does Sofia not want her dad to see her?","Por que a Sofia não quer que o pai a veja?"]
+}
 }

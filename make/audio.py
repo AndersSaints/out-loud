@@ -1,24 +1,27 @@
 """python make/audio.py make/clips.json [lessons] : records every clip that is missing or whose text changed. `python make/audio.py make/clips.json a1-03` does one lesson.
-To get a new reading of a line that sounds wrong, delete its MP3 and start the script again. TAKES=40 in front of the command makes it try harder.
+To get a new reading of a line that sounds wrong, delete its MP3 and start the script again. TAKES=40 in front of the command makes it try harder. In a run of some hours, REST=.2 keeps the graphics card cooler.
 Ming (voices.py) reads each line several times. Every take is measured (listen.py): the sounds, the voice, the pauses, the tune. Whisper reads the best one back, and a line that is not clear is read again.
 It can be stopped and started again. Needs ffmpeg, the tools listed in README.md and an Nvidia graphics card with 13 GB free; with a smaller BATCH, less."""
 import collections, difflib, hashlib, json, os, re, subprocess, sys, time
 import numpy as np
-from speak import split, spellings, rises, groups, plain, written, STRESSED, LEAD
+from speak import split, spellings, rises, groups, plain, written, STRESSED, LEAD, UK
+from lines import moved
 
+REST = float(os.environ.get('REST', 0))      # REST=.2: the graphics card pauses for a fifth of the time it worked, so it stays cooler in a long run
 SR = 44100; ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = f'{ROOT}/audio'; LOG = f'{ROOT}/make/recorded.json'
 # Beginners hear slower speech. PACE: sounds a second. A take that is faster than that is slowed down a little, never below SLOWEST. The voices themselves say 12 to 13 sounds a second.
 PACE = {'k': 10.5, 'a1': 10.5, 'a2': 11.3, 'b1': 12.1, 'b2': 13.3, 'c1': 14, 'c2': 14}; SLOWEST = .88
-HOW = {'nina': 'slow slow slow+- slow+- -+slow -+fast -+fast', 'leo': '72+72slow 72+72slow 72+72slow 72+80 72+80 80+90 80+90', 'grace': 'slow slow slow slow slow+- -+slow -+slow'}   # the ways of speaking to try at each level
+HOW = {'nina': 'slow slow slow+- slow+- -+slow -+fast -+fast', 'leo': '72+72slow 72+72slow 72+72slow 72+80 72+80 80+90 80+90', 'grace': 'slow slow slow slow slow+- -+slow -+slow', 'george': 'slow slow slow slow slow+- -+slow -+slow',
+       'maya': '68+68slow 68+68slow 68+68slow 68+76 68+76 76+86 76+86', 'sam': '72+72slow 72+72slow 72+72slow 72+80 72+80 80+90 80+90', 'walter': '80+80slow 80+80slow 80+80slow 80+90 80+90 90+100 90+100', 'priya': '75+75slow 75+75slow 75+75slow 75+83 75+83 83+93 83+93', 'kate': '92+92slow 92+92slow 92+92slow 92+100 92+100 100+110 100+110'}   # the ways of speaking to try at each level (a number: percent of the speed of the sample)
 FEELING = {'melody': ['nina', 'nina surprised', 'nina calm'], '.': ['nina sad', 'nina calm', 'nina slow sad'], '!': ['nina happy', 'nina surprised', 'nina fast happy'], '?': ['nina surprised', 'nina happy'], 'soft': ['nina slow sad', 'nina sad'], 'rushed': ['nina fast'], 'deadpan': ['nina calm', 'nina sad'], 'pause': ['nina'], 'first': ['nina'], 'second': ['nina', 'nina happy', 'nina surprised', 'nina calm']}
 def level_of(name): return 'k' if name[:1] == 'k' else name[:2] if name[:2] in PACE else 'b1'
 def cast(name, text, who):
     """Who reads this line: (voices to try, change of speed or 0 = by the level, effect, number of takes)"""
     words = len(text.split()); level = level_of(name); man = name[-2:-1] in ('1', '3', '5'); many = 24 if text in STRESSED else 20 if re.search(r'/p\d[ab]$', name) else 10 if words < 3 else 6
     if who == 'word': return ['nina slow'], 1, '', many
-    if who in ('nina', 'leo', 'grace', 'max', 'maxword'): man = 'leo' if who[:3] == 'max' else who; how = HOW[man].split()[list(PACE).index(level)]; return [f"{man} {h.replace('slow', ' slow').strip() if h != '-' else ''}".strip() for h in how.split('+')], 1 if who == 'maxword' else 0, 'robot' if who[:3] == 'max' else '', many
+    if who in HOW or who in ('max', 'maxword'): man = 'leo' if who[:3] == 'max' else who; how = HOW[man].split()[list(PACE).index(level)]; return [f"{man} {h.replace('slow', ' slow').strip() if h != '-' else ''}".strip() for h in how.split('+')], 1 if who == 'maxword' else 0, 'robot' if who[:3] == 'max' else '', many
     if who in ('british', 'american'): return [{'british': ('grace slow', 'george slow'), 'american': ('nina slow', 'leo 72')}[who][man]], 1, '', 12
-    if who in ('arthur', 'clara', 'tico', 'tape'): return [{'arthur': 'arthur 72' if level == 'b1' else 'arthur 80', 'clara': 'clara 90', 'tico': 'tico', 'tape': 'arthur 80'}[who]], 1, 'tape' if who == 'tape' else '', 8
+    if who in ('arthur', 'clara', 'rosa', 'tico', 'girl', 'boy', 'tape'): return ['arthur-young 80' if who == 'tape' else who], 1, 'tape' if who == 'tape' else '', 10 if words < 3 else 8
     if who == 'mood': end = text.strip('"”')[-1:]; who = end if end in FEELING and not re.match(r'Fine\. |Oh, great\.', text) else '.'
     return FEELING[who], {'soft': .93, 'rushed': 1.1}.get(who, 1), '', 48 if who == 'second' else 24
 FIRST = {'a greenhouse': 'a *green* house', 'a blackboard': 'a *black* board', 'a darkroom': 'a *dark* room', 'a hotdog': 'a *hot* dog', 'the White House': 'the *White* House', 'a blackbird': 'a *black* bird'}
@@ -75,7 +78,8 @@ def pcm(cmd, x): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '
 TAPE = ['-f', 'lavfi', '-i', f'anoisesrc=color=pink:amplitude=0.012:sample_rate={SR}', '-filter_complex', '[0:a]rubberband=pitch=1.12:formant=shifted,highpass=f=220,lowpass=f=3800,vibrato=f=1.1:d=0.05,acompressor=threshold=0.12:ratio=3[a];[a][1:a]amix=inputs=2:duration=first:normalize=0']
 def fade(x, a=.008, b=.03): x = x.copy(); a, b = min(int(a * SR), len(x)), min(int(b * SR), len(x)); x[:a] *= np.linspace(0, 1, a); x[len(x) - b:] *= np.linspace(1, 0, b); return x
 def save(a):
-    """Cuts and joins the pieces, changes the speed or the voice, makes every recording equally loud and writes the MP3. Returns the seconds."""
+    """Cuts and joins the pieces, changes the speed or the voice, makes every recording equally loud and writes the MP3. Returns the seconds.
+    Longer lines are saved at 24 kHz: up to 8 kHz they sound the same, and all levels together stay under the 1 GB that GitHub Pages allows."""
     path, parts, effect = a; out = []
     for x, begin, end, breaks, after, speed in parts:
         t = max(0, begin - .04); piece = []
@@ -87,7 +91,7 @@ def save(a):
     if effect == 'robot': from robot import robot; x = robot(x, SR)
     if effect == 'tape': x = pcm(TAPE, np.r_[x, np.zeros(SR // 2, 'float32')])
     v = np.convolve(np.abs(x), np.ones(441) / 441, 'same') > .01; r = np.sqrt((x[v] ** 2).mean()) if v.any() else .05; x = fade(x * min(.09 / max(r, 1e-4), .95 / max(np.abs(x).max(), 1e-4)))
-    os.makedirs(os.path.dirname(path), exist_ok=True); subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '64k', '-f', 'mp3', path + '.part'], input=x.astype('<f4').tobytes(), check=True); os.replace(path + '.part', path); return round(len(x) / SR, 2)
+    os.makedirs(os.path.dirname(path), exist_ok=True); subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', *(['-ar', '24000', '-abr', '1', '-b:a', '36k'] if len(x) > 2.5 * SR else ['-b:a', '64k']), '-f', 'mp3', path + '.part'], input=x.astype('<f4').tobytes(), check=True); os.replace(path + '.part', path); return round(len(x) / SR, 2)
 def work(a): return (measure if a[0] == 'measure' else save)(a[1])
 
 QUIET = {',': .35, '...': .75}   # the silence at each stop in the lessons about pauses; .5 at the others
@@ -119,7 +123,7 @@ def record(clips, ming, ear, reader, P, rivals, again={}, partners=()):
             if led: say = led if t in LEAD or re.search(r'/p\d[ab]$', name) else [*dict.fromkeys(say + [s[0].upper() + s[1:] for s in say] + led)]      # a single word: "tell.", "Tell." and "The word is: tell."; which one is clearest differs from word to word
             if w == 'second': say += [re.sub(r' (\w+\.)$', r', \1', s) for s in say]             # "A green, house." makes the second word stronger
             if w == 'pause' and ', ' in t: say += [s.replace(', ', '... ') for s in say]       # a comma is often read without a pause
-            lines.append(dict(name=name, k=k, who=w, text=t, after=after, voices=voices, speed=speed, effect=effect, takes=takes, say=say, led=led, lead=segments(split('', lead, w)) if lead else [], own=segments(parts), sentences=re.findall(r'[^.!?]+[.!?]*', plain(t)) or [t], accent='en-gb' if w in ('grace', 'british') else 'en-us', tried=[], good=False if [name, text, who] in partners else None))
+            lines.append(dict(name=name, k=k, who=w, text=t, after=after, voices=voices, speed=speed, effect=effect, takes=takes, say=say, led=led, lead=segments(split('', lead, w)) if lead else [], own=segments(parts), sentences=re.findall(r'[^.!?]+[.!?]*', plain(t)) or [t], accent='en-gb' if w in UK else 'en-us', tried=[], good=False if [name, text, who] in partners else None))
     text = sorted({s[0] for l in lines for s in l['lead'] + l['own'] if not s[1]}); book = {a: dict(zip(text, ear.expect(text, a))) for a in {'en-us'} | {l['accent'] for l in lines}}; from listen import signs
     def words(segs, accent):
         out = []
@@ -146,7 +150,7 @@ def record(clips, ming, ear, reader, P, rivals, again={}, partners=()):
         jobs.sort(key=lambda j: len(j[2])); i = 0
         while i < len(jobs):
             part = jobs[i:i + size]; long = max(len(j[2].split()) for j in part); part = part[:max(16, 24 * size // max(24, long))]; i += len(part)
-            X = ming.say([j[1:] for j in part], limit=2 + .7 * long)
+            began = time.time(); X = ming.say([j[1:] for j in part], limit=2 + .7 * long); time.sleep(REST * (time.time() - began))
             ok = [(j, x) for j, x in zip(part, X) if x is not None and len(x) > SR // 5]; part, X = zip(*ok) if ok else ((), ())
             Y = [torchaudio.functional.resample(torch.from_numpy(x).cuda(), SR, 16000).cpu().numpy() for x in X]; ask, keep = [], []
             Ls = ear.hear(Y)
@@ -198,7 +202,7 @@ def read_back(ear, reader, now, n):
 UNREAD = re.compile(r"\d(?!(?:st|nd|rd|th)\b)[a-z]|\d[A-Z]{2}|[A-Za-z]\d|\d[-/]\d|(?<![\d:.,])0\d|[A-Z]\$|[£€]|\$0|\$[\d.,]+ (?:hundred|thousand|million|billion)|\$\d+\.\d\b|\$[\d,]{3,}\.(?!00)\d\d")      # the 80s, 5PM, A4, 555-0123, 007, R$10, $2.5 million, $100.50
 def trouble(clips):
     """Lines that cannot be read, would be read wrongly or would be saved under the name of another line"""
-    known = {'word', 'mood', 'max', 'maxword', 'british', 'american', 'arthur', 'clara', 'tico', 'tape', *HOW, *FEELING}; out = [f'{n}: two lines have this name. Do two lessons in data/ have the same "id"?' for n, k in collections.Counter(c[0] for c in clips).items() if k > 1]
+    known = {'word', 'mood', 'max', 'maxword', 'british', 'american', 'arthur', 'clara', 'rosa', 'tico', 'girl', 'boy', 'tape', *HOW, *FEELING}; out = [f'{n}: two lines have this name. Do two lessons in data/ have the same "id"?' for n, k in collections.Counter(c[0] for c in clips).items() if k > 1]
     for n, t, w in clips:
         if not t.strip(): out.append(f'{n}: the text is empty')
         elif w not in known: out.append(f'{n} "{t}": there is no voice called "{w}"')
@@ -211,19 +215,36 @@ def write(done):
     with open(LOG + '.part', 'w') as f: json.dump(done, f, ensure_ascii=False)
     os.replace(LOG + '.part', LOG)
 def main():
-    clips = json.load(open(sys.argv[1])); only = sys.argv[2:]; done = json.load(open(LOG)) if os.path.exists(LOG) else {}; names = {c[0] for c in clips}
+    clips = json.load(open(sys.argv[1])); only = sys.argv[2:]; done = json.load(open(LOG)) if os.path.exists(LOG) else {}; names = {c[0] for c in clips}; texts = {n: t for n, t, _ in clips}
     if wrong := set(only) - {n.split('/')[0] for n in names}: sys.exit(f"no such lesson: {', '.join(sorted(wrong))}")
     if len(set(done) - names) > len(done) / 2: sys.exit('Most recordings are not in this list, so they would be deleted. Is the list complete?')
-    if bad := trouble(clips): sys.exit('\n'.join(bad))
-    if gone := set(done) - names:
+    if bad := trouble(clips) + moved(texts): sys.exit('\n'.join(bad))
+    gone = {n for n in set(done) - names if not only or n.split('/')[0] in only}
+    def key(n, t, w): return hashlib.md5(repr([(q, p, cast(n, q, p)[:3], LEAD.get(q), spellings(split(n, q, p))) for p, q, _ in pieces(n, t, w)]).encode()).hexdigest()[:12]
+    def own(c): e = done.get(c[0], ['']); return e[0] == 'own' and e[2] == c[1]      # somebody recorded this sentence with their own voice
+    todo = [c for c in clips if (not only or c[0].split('/')[0] in only) and (not os.path.exists(f'{OUT}/{c[0]}.mp3') or done.get(c[0], [''])[0] != key(*c) and not own(c))]
+    again = {c[0]: (done[c[0]] + [0])[5] + 1 for c in todo if done.get(c[0], [''])[0] == key(*c)}      # the text is the same but the MP3 is gone: somebody did not like it
+    def share(clips):
+        """Copies what the same voice has read already in another lesson. Returns the lines that nobody has read"""
+        have = {e[0]: n for n, e in done.items() if e[0] != 'own' and os.path.exists(f'{OUT}/{n}.mp3')}; left, copies = [], []
+        place = lambda n: re.sub(r'\d+[ab]?$', '', n)      # lesson and list: a person's recording moves with its sentence
+        mine = {(place(n), e[2]): n for n, e in done.items() if e[0] == 'own' and texts.get(n) != e[2] and os.path.exists(f'{OUT}/{n}.mp3')}      # only when the sentence is not there any more
+        for c in clips:
+            n = mine.get((place(c[0]), c[1])) or (None if c[0] in again else have.get(key(*c)))
+            if not n: left.append(c); continue
+            with open(f'{OUT}/{n}.mp3', 'rb') as f: copies.append((c[0], f.read(), done[n][:5]))      # read all first: a copy may overwrite the source of a later one
+        for name, sound, entry in copies:
+            os.makedirs(os.path.dirname(f'{OUT}/{name}'), exist_ok=True); done[name] = entry
+            with open(f'{OUT}/{name}.mp3', 'wb') as f: f.write(sound)
+        write(done); return left
+    todo = share(todo)
+    if gone:      # only now: a recording of a line that moved up has been copied
         for n in gone: del done[n]; f = f'{OUT}/{n}.mp3'; os.path.exists(f) and os.remove(f)
         write(done)
-    def key(n, t, w): return hashlib.md5(repr([(q, p, cast(n, q, p)[:3], LEAD.get(q), spellings(split(n, q, p))) for p, q, _ in pieces(n, t, w)]).encode()).hexdigest()[:12]
-    todo = [c for c in clips if (not only or c[0].split('/')[0] in only) and (done.get(c[0], [''])[0] != key(*c) or not os.path.exists(f'{OUT}/{c[0]}.mp3'))]
+    first = {key(*c): c for c in reversed(todo)}; twins = [c for c in todo if first[key(*c)] is not c]; todo = [c for c in todo if first[key(*c)] is c]
     if not todo: return print('nothing new to record')
     from listen import Ear, Reader, pool; P = pool(int(os.environ.get('CPUS', 14))); from voices import Ming
     ming, ear, reader = Ming(), Ear(), Reader(); start = time.time(); order = {'k': 0, 'a': 1, 'b': 2, 'c': 3, 't': 4}; todo.sort(key=lambda c: (order[c[0][0]], c[0].split('/')[0])); rivals = {n: n[:-1] + 'ba'['ab'.index(n[-1])] for n in names if re.search(r'/p\d[ab]$', n)}
-    again = {c[0]: (done[c[0]] + [0])[5] + 1 for c in todo if done.get(c[0], [''])[0] == key(*c)}      # the text is the same but the MP3 is gone: somebody did not like it
     size = 800
     for i in range(0, len(todo), size):
         part = todo[i:i + size]; now = {c[0] for c in part}; out = record(part, ming, ear, reader, P, rivals, again, [c for c in clips if c[0] not in now and rivals.get(c[0]) in now]); good = [c for c in part if c[0] in out]
@@ -238,4 +259,5 @@ def main():
             if n not in out: print(f'NOT RECORDED: {n} "{t}". Change the text, or spell it in make/speak.py.')
             elif done[n][1] < .9: print(f'Listen to audio/{n}.mp3: "{t}" was heard as "{done[n][3]}"')
         n = i + len(part); print(f'{100 * n // len(todo)}%: {n} of {len(todo)} recordings, {(time.time() - start) / 60:.0f} minutes', flush=True)
+    for n, t, _ in share(twins): print(f'NOT RECORDED: {n} "{t}". Start this script again.')
 if __name__ == '__main__': main()

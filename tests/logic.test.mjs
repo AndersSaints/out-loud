@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { nextReview, dueWords, streak, isCopy } from '../js/store.js';
-import { sameText, heardWords, hideWord, shuffle } from '../js/text.js';
+import { sameText, heardWords, hideWord, shuffle, typed, contains } from '../js/text.js';
+import { hints } from '../js/hints.js';
 import { clips } from '../js/clips.js';
 import fs from 'node:fs';
 
@@ -45,7 +46,37 @@ test('numbers count the same in figures and in words', () => {
 test('only a real copy of the progress can be loaded', () => {
   const copy = { age: 'teen', help: true, level: 'a1', steps: { 'a1-01': { scene: 100 } }, words: { 'a1-01/0': [1, 20000] }, days: { 20000: { step: 1 } }, clips: { abc: [0, 2] } };
   assert.ok(isCopy(copy));
-  for (const bad of [null, [], {}, { ...copy, level: 5 }, { ...copy, age: 'dog' }, { ...copy, steps: null }, { ...copy, words: { x: 'y' } }, { ...copy, words: { x: [1, null] } }, { ...copy, days: { 1: 1 } }, { ...copy, clips: { abc: 3 } }]) assert.ok(!isCopy(bad), JSON.stringify(bad));
+  assert.ok(isCopy({ ...copy, texts: { 'a1-01': { notes: ['a'], text: 'Hi' } } }));
+  for (const bad of [null, [], {}, { ...copy, level: 5 }, { ...copy, age: 'dog' }, { ...copy, steps: null }, { ...copy, words: { x: 'y' } }, { ...copy, words: { x: [1, null] } }, { ...copy, days: { 1: 1 } }, { ...copy, clips: { abc: 3 } }, { ...copy, texts: { x: 'y' } }]) assert.ok(!isCopy(bad), JSON.stringify(bad));
+});
+test('a corrected sentence counts only when the mistake is gone', () => {
+  const is = (input, answers, given, what) => assert.equal(typed(input, answers, given), what, `${input} << ${given}`);
+  is('i am from recife', ["I'm from Recife."], 'I from Recife.', 'right');
+  is('Im from Recife', ["I'm from Recife."], 'I from Recife.', 'slip');
+  is('I from Recife.', ["I'm from Recife."], 'I from Recife.', null);
+  is('Its a dog.', ["It's a dog."], 'Its a dog.', null);         // the apostrophe was the point
+  is("it's a dog", ["It's a dog."], 'Its a dog.', 'right');
+  is('She is from brazil.', ['She is from Brazil.'], 'She is from brazil.', null);   // and here the capital letter
+  is('She has a problen with the kitchen.', ['She has a problem with the kitchen.'], 'She have a problem with the kitchen.', 'slip');
+  is('She haves a problem with the kitchen.', ['She has a problem with the kitchen.'], 'She have a problem with the kitchen.', null);
+});
+test('two spellings that sound the same are both right', () => {
+  for (const [input, answer] of [['I sent you an e-mail', 'I sent you an email.'], ['Are you all right?', 'Are you alright?'], ['Good-bye!', 'Goodbye!'], ["It doesn't fit any more", "It doesn't fit anymore."], ['Is there wi-fi here', 'Is there wifi here?']]) assert.equal(typed(input, [answer]), 'right', input);
+  assert.ok(heardWords('Goodbye, alright?', ['good bye all right']).every(Boolean));
+});
+test('British spelling and dates in numbers are right too', () => {
+  for (const [a, b] of [["My mum's neighbours apologised.", "My mom's neighbors apologized."], ['The organisers practised at the theatre.', 'The organizers practiced at the theater.'], ['She cancelled my favourite colour.', 'She canceled my favorite color.'], ['the 5th of August', 'the fifth of August'], ['May 21st', 'May twenty-first'], ['the 30th', 'the thirtieth']]) assert.ok(sameText(a, b), a);
+  for (const [a, b] of [['four', 'for'], ['our', 'or'], ['hour', 'our'], ['mum', 'man'], ['the 5th', 'the 15th'], ['calling', 'caling']]) assert.ok(!sameText(a, b), a);
+});
+test('phrases are found in a text, also with words in the gap', () => {
+  assert.ok(contains("I'd like to thank you.", 'I would like'));
+  assert.ok(contains('It was not only cold but also wet.', 'not only ... but also'));
+  assert.ok(!contains('I like tea.', 'I would like'));
+});
+test('typical mistakes are found, right sentences stay quiet', () => {
+  for (const bad of ['I have 25 years.', 'She like coffee.', 'I am agree with you.', 'Yesterday I go to the beach.', "I'm needing a rest."]) assert.ok(hints(bad).length, bad);
+  for (const good of ["I'm twenty-five years old. She likes coffee, and I agree with you. Yesterday I went to the beach.", 'I got up at 8 a.m. today.', 'We met Mr. and Mrs. Lima in the U.S. last year.', 'The way you do it is great.', 'Are you like your father?', "I don't live there any more."]) assert.deepEqual(hints(good), [], good);
+  for (const bad of ['I am here. then I left.', 'What do you are?', 'How old do you are?', 'Are you like pizza?', "I don't live there more."]) assert.ok(hints(bad).length, bad);
 });
 test('shuffle keeps every item', () => assert.deepEqual(shuffle([3, 1, 2]).sort(), [1, 2, 3]));
 test('every lesson gives each recording its own name', () => {
@@ -61,4 +92,16 @@ test('words that are also names inside JavaScript are treated like any other wor
   assert.ok(heardWords(t, [t]).every(Boolean));
   assert.ok(sameText('7 keys', 'seven keys'));
   assert.ok(sameText('a cliche in a cafe', 'a cliché in a café'));
+});
+test('the app has no pattern that stops older iPhones', () => {
+  for (const f of fs.readdirSync('js')) assert.doesNotMatch(fs.readFileSync(`js/${f}`, 'utf8'), /\(\?<[=!]/, `${f}: Safari before 16.4 cannot read (?<= and (?<!`);
+  const css = fs.readFileSync('style.css', 'utf8').replace(/@supports[^{]*\{(?:[^{}]*\{[^{}]*\})*\s*\}/g, '');
+  assert.doesNotMatch(css, /color-mix|underline wavy/, 'style.css: Safari before 16.2 shows nothing for color-mix(), so it needs a plain colour outside @supports');
+});
+test('the music under the songs keeps the beat of make/sounds.py', () => {
+  const read = f => fs.readFileSync(f, 'utf8'), [, beat, bars] = read('make/sounds.py').match(/^BEAT, BARS = ([\d.]+), (\d+)/m), [, half, loop] = read('js/sounds.js').match(/HALF_BAR = ([\d.]+), LOOP = ([\d.]+)/);
+  assert.equal(+half, 2 * beat);
+  assert.equal(+loop, +(4 * beat * bars).toFixed(3));
+  for (const name of ['right', 'again', 'done', 'sticker', 'song']) assert.ok(fs.statSync(`sounds/${name}.mp3`).size > 5000, name);
+  assert.ok(Math.abs(fs.statSync('sounds/song.mp3').size / 8000 - loop - .5) < .2, 'sounds/song.mp3 is older than make/sounds.py: run it again'); // 64 kbit/s
 });

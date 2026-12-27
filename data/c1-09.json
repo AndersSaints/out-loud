@@ -1,571 +1,779 @@
 {
-  "id": "c1-09",
-  "can": [
-    [
-      "recognize the main differences between British and American English",
-      "reconhecer as principais diferenças entre o inglês britânico e o americano"
-    ],
-    [
-      "talk about accents and identity",
-      "falar sobre sotaques e identidade"
-    ],
-    [
-      "decide how you want to sound and explain why",
-      "decidir como você quer soar e explicar por quê"
-    ]
-  ],
-  "words": [
-    [
-      "accent",
-      "sotaque",
-      "She has a lovely Irish accent.",
-      "the way people from a place pronounce words"
-    ],
-    [
-      "dialect",
-      "dialeto",
-      "In the village they speak a dialect with its own words.",
-      "a regional form of a language"
-    ],
-    [
-      "slang",
-      "gíria",
-      "Don't use slang in a job application.",
-      "very informal words used by a group"
-    ],
-    [
-      "native speaker",
-      "falante nativo",
-      "You don't have to sound like a native speaker to be understood.",
-      "someone who learned the language as a baby"
-    ],
-    [
-      "mother tongue",
-      "língua materna",
-      "Her mother tongue is Korean, but she dreams in two languages.",
-      "your first language"
-    ],
-    [
-      "fluent",
-      "fluente",
-      "After two years in Berlin, he was fluent in German.",
-      "able to speak easily and well"
-    ],
-    [
-      "thick accent",
-      "sotaque carregado",
-      "He has such a thick accent that I asked him to repeat.",
-      "a very strong accent"
-    ],
-    [
-      "flat",
-      "apartamento (no inglês britânico)",
-      "They rent a small flat above a shop in Leeds.",
-      "the British word for an apartment"
-    ],
-    [
-      "lift",
-      "elevador; carona",
-      "The lift is broken, so we'll take the stairs.",
-      "British for elevator; also a ride in a car"
-    ],
-    [
-      "queue",
-      "fila",
-      "There was a long queue outside the museum.",
-      "British for a line of people waiting"
-    ],
-    [
-      "holiday",
-      "férias, feriado",
-      "We're going on holiday to Spain in July.",
-      "British for vacation"
-    ],
-    [
-      "rubbish",
-      "lixo; porcaria",
-      "Could you take the rubbish out tonight?",
-      "British for garbage; also nonsense"
-    ],
-    [
-      "biscuit",
-      "biscoito",
-      "Would you like a biscuit with your tea?",
-      "British for a cookie or cracker"
-    ],
-    [
-      "petrol",
-      "gasolina",
-      "We need petrol before we get on the motorway.",
-      "British for gas for a car"
-    ],
-    [
-      "cheers",
-      "valeu; saúde (brinde)",
-      "Cheers for your help, I owe you one.",
-      "British for thanks; also said in a toast"
-    ],
-    [
-      "mate",
-      "parceiro, cara",
-      "I'm meeting a mate from work after lunch.",
-      "British and Australian for a friend"
-    ],
-    [
-      "reckon",
-      "achar, calcular",
-      "I reckon it'll rain before six.",
-      "to think or suppose"
-    ],
-    [
-      "gutted",
-      "arrasado, muito chateado",
-      "I was gutted when my team lost the final.",
-      "British slang for very disappointed"
-    ],
-    [
-      "intelligible",
-      "compreensível",
-      "The phone line was bad and his words were barely intelligible.",
-      "possible to understand"
-    ],
-    [
-      "identity",
-      "identidade",
-      "Food is an important part of our identity.",
-      "what makes you who you are"
-    ],
-    [
-      "give away",
-      "entregar, denunciar",
-      "He tried to act surprised, but his smile gave him away.",
-      "to show something that was hidden"
-    ]
-  ],
-  "chunks": [
-    [
-      "Where's that accent from?",
-      "De onde é esse sotaque?"
-    ],
-    [
-      "Have you got a minute?",
-      "Você tem um minutinho?"
-    ],
-    [
-      "Do you have the time?",
-      "Você sabe que horas são?"
-    ],
-    [
-      "Could you say that again?",
-      "Pode repetir?"
-    ],
-    [
-      "I reckon you're right.",
-      "Acho que você tem razão."
-    ],
-    [
-      "Cheers, mate.",
-      "Valeu, cara."
-    ],
-    [
-      "Your accent gave you away.",
-      "Seu sotaque te entregou."
-    ],
-    [
-      "I just want to be understood.",
-      "Eu só quero que me entendam."
-    ]
-  ],
-  "scene": {
-    "place": "Nina's desk at Harbor Radio. She is recording a piece about accents and has invited two experts, who are Grace and Leo.",
-    "placePt": "A mesa da Nina na Harbor Radio. Ela está gravando uma matéria sobre sotaques e convidou dois especialistas: a Grace e o Leo.",
-    "lines": [
-      [
-        "Nina",
-        "A piece on accent, dialect and slang, with two native speakers, free of charge. Name the clear liquid you drink.",
-        ""
-      ],
-      [
-        "Grace",
-        "Water.",
-        ""
-      ],
-      [
-        "Leo",
-        "Water. With a D, like a normal person.",
-        ""
-      ],
-      [
-        "Grace",
-        "It's got a T in it, mate. I reckon that's why they put it there.",
-        ""
-      ],
-      [
-        "Nina",
-        "Moving on. The paper with all the times on it?",
-        ""
-      ],
-      [
-        "Grace",
-        "Schedule. Shed, like the one in the garden.",
-        ""
-      ],
-      [
-        "Leo",
-        "Sked! Do you go to shool in a shool bus?",
-        ""
-      ],
-      [
-        "Nina",
-        "Do you have any idea how hard this is for me? I learn a word one way on Monday and another way on Tuesday.",
-        ""
-      ],
-      [
-        "Leo",
-        "Easy. Copy me. It isn't a dialect, it's just correct.",
-        ""
-      ],
-      [
-        "Grace",
-        "Says the man with the thickest accent in this room.",
-        ""
-      ],
-      [
-        "Nina",
-        "No, that's me. A listener wrote that I \"give myself away\" in three words.",
-        ""
-      ],
-      [
-        "Grace",
-        "Is that all? When I got here I asked for the lift and somebody offered me a ride.",
-        ""
-      ],
-      [
-        "Leo",
-        "And did your listener understand the other words?",
-        ""
-      ],
-      [
-        "Nina",
-        "All of them. He asked about the tape.",
-        ""
-      ],
-      [
-        "Grace",
-        "Then he's not complaining, love. He's noticing.",
-        ""
-      ],
-      [
-        "Nina",
-        "You know what? I want to be clear, and I want to sound like me. Recife stays.",
-        ""
-      ],
-      [
-        "Leo",
-        "Good. So how does Recife say tomato?",
-        ""
-      ],
-      [
-        "Nina",
-        "Tomate. And you're both wrong.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What do Grace and Leo disagree about?",
-        [
-          "The way certain words are pronounced",
-          "Whether Nina should work in radio",
-          "What a listener wrote"
-        ],
-        ""
-      ],
-      [
-        "What does Nina realize about the listener's message?",
-        [
-          "He understood everything she said.",
-          "He wanted her to leave the station.",
-          "He couldn't follow the story."
-        ],
-        ""
-      ],
-      [
-        "What does Nina decide?",
-        [
-          "To speak clearly and keep her own sound",
-          "To copy Grace's British accent",
-          "To copy Leo's American accent"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Have you got...? / Do you have...?",
-    "en": "Both ask about possession. British speakers often say Have you got...?; Americans usually say Do you have...?. Each has its own short answer: Yes, I have / Yes, I do. Pick one and don't mix the two halves.",
-    "pt": "As duas formas querem dizer \"você tem?\". Com got, o auxiliar é o próprio have: Have you got, I haven't got, she's got. Sem got, have é um verbo comum e usa do: Do you have, I don't have. O erro clássico é misturar as duas. No passado, quase todo mundo usa did you have, inclusive os britânicos.",
-    "table": [
-      [
-        "Have you got a pen?",
-        "Você tem uma caneta? (britânico)"
-      ],
-      [
-        "Do you have a pen?",
-        "Você tem uma caneta? (americano)"
-      ],
-      [
-        "I haven't got any petrol.",
-        "Estou sem gasolina. (britânico)"
-      ],
-      [
-        "I don't have any gas.",
-        "Estou sem gasolina. (americano)"
-      ],
-      [
-        "She's got a lovely flat.",
-        "Ela tem um belo apartamento."
-      ],
-      [
-        "Did you have a good holiday?",
-        "Suas férias foram boas?"
-      ]
-    ],
-    "traps": [
-      [
-        "Do you have got time?",
-        "Have you got time?",
-        "Não se misturam as formas: ou Do you have, ou Have you got."
-      ],
-      [
-        "We haven't got no milk.",
-        "We haven't got any milk.",
-        "Em inglês padrão não se usam duas negações: com haven't, vem any."
-      ],
-      [
-        "In my building has a lift.",
-        "My building has a lift.",
-        "O nosso \"no meu prédio tem\" vira \"meu prédio tem\", ou there is."
-      ]
-    ],
-    "drills": [
-      [
-        "Have you ___ my number?",
-        [
-          "got",
-          "get",
-          "have"
-        ]
-      ],
-      [
-        "Do you ___ a garage?",
-        [
-          "have",
-          "has",
-          "having"
-        ]
-      ],
-      [
-        "She ___ got a thick accent.",
-        [
-          "has",
-          "have",
-          "is"
-        ]
-      ],
-      [
-        "___ he got a car? I need a lift.",
-        [
-          "Has",
-          "Does",
-          "Is"
-        ]
-      ],
-      [
-        "A: Do you have a biscuit? B: No, sorry, I ___.",
-        [
-          "don't",
-          "doesn't",
-          "am not"
-        ]
-      ],
-      [
-        "A: Has she got a flat? B: Yes, she ___.",
-        [
-          "has",
-          "have",
-          "is"
-        ]
-      ],
-      [
-        "She hasn't ___ a single coin on her.",
-        [
-          "got",
-          "get",
-          "getting"
-        ]
-      ],
-      [
-        "Does your building ___ a lift?",
-        [
-          "have",
-          "has",
-          "having"
-        ]
-      ],
-      [
-        "Did you ___ a nice weekend?",
-        [
-          "have",
-          "had",
-          "has"
-        ]
-      ],
-      [
-        "My mate ___ have a car, so we walk.",
-        [
-          "doesn't",
-          "hasn't",
-          "isn't"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "British or American?",
-    "en": "Listen for a few signals: the T in water and tomato, the R after a vowel, the vowel in can't and the start of schedule. Neither accent is more correct. Choose what is clear for you and be fairly consistent.",
-    "pt": "No sotaque americano, o t entre vogais vira um som parecido com o r de \"caro\", e o r depois de vogal aparece bem. No britânico padrão, o t de water é um t mesmo, o r final quase some e can't tem um a comprido e aberto. Você não precisa imitar ninguém por inteiro. O que atrapalha de verdade é a vogal extra no fim das palavras e a sílaba forte no lugar errado.",
-    "pairs": [
-      [
-        "water",
-        "water"
-      ],
-      [
-        "can't",
-        "can't"
-      ],
-      [
-        "schedule",
-        "schedule"
-      ],
-      [
-        "tomato",
-        "tomato"
-      ],
-      [
-        "vitamin",
-        "vitamin"
-      ],
-      [
-        "garage",
-        "garage"
-      ]
-    ],
-    "say": [
-      "A glass of water, please.",
-      "I can't find my schedule.",
-      "There's a tomato in the garage.",
-      "Do you take a vitamin with your water?",
-      "I can't park in the garage, so my schedule's ruined."
-    ],
-    "styles": [
-      "british",
-      "american"
-    ],
-    "labels": [
-      "British",
-      "American"
-    ]
-  },
-  "story": {
-    "title": "Story of the week: The woman on line four",
-    "text": [
-      [
-        "Marisol Restrepo, from Medellín, in Colombia, worked for nine years on the help line of a company that sells washing machines in the United States. Her English was fluent. Her accent was not thick, but it was there, and a new manager reckoned it was bad for the brand. He sent her on a course.",
-        ""
-      ],
-      [
-        "For eight weeks she practiced flattening her vowels with a coach. She learned to say \"awesome\" the way a teenager in Ohio might. Her mother tongue, she was told, should not be allowed to give her away. She was good at it, too. By spring a stranger would have taken her for a native speaker.",
-        ""
-      ],
-      [
-        "Then the complaints began. Nobody said she was hard to understand. The regular callers, many of them elderly, wanted to know where the other woman had gone, the one who said their names slowly and pronounced every letter. One man rang four times about a machine that wasn't broken. When a colleague finally asked what the trouble really was, he said he didn't have anyone else who asked about his dog.",
-        ""
-      ],
-      [
-        "The manager canceled the course for the rest of the team. Marisol kept two things from it, a clearer \"th\" and a certificate, which now sits under a flower pot. Everything else she let go. The man with the healthy washing machine still calls on Fridays. She answers in her own voice, and the dog, she reports, is doing well.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why was Marisol sent on a course?",
-        [
-          "A manager thought her accent hurt the company.",
-          "Callers said they couldn't understand her.",
-          "She asked to improve her English."
-        ],
-        ""
-      ],
-      [
-        "What happened after the course?",
-        [
-          "Regular callers missed her old way of speaking.",
-          "She was promoted to manager.",
-          "Nobody noticed any change."
-        ],
-        ""
-      ],
-      [
-        "Why did one man keep calling?",
-        [
-          "He was lonely and liked talking to her.",
-          "His machine stopped working every week.",
-          "He wanted to sell her a dog."
-        ],
-        ""
-      ],
-      [
-        "What does she do with the certificate?",
-        [
-          "She keeps a flower pot on it.",
-          "She shows it to every caller.",
-          "She hangs it above her phone."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "A new online friend asks about your accent. Talk about how you want to sound.",
-      "pt": "Um amigo novo da internet pergunta sobre seu sotaque. Fale sobre como você quer soar.",
-      "ask": [
-        "I like how you talk. Where's that accent from?",
-        "Do you want to sound American or British?",
-        "Has your accent ever given you away?"
-      ],
-      "model": "Cheers! I'm from Belém, in the north of Brazil, so my mother tongue is Portuguese, and even in Portuguese people notice my accent. In English I reckon I'm a mix. I learned a lot of slang from games, so I say \"mate\" because of one British player, and then I say \"awesome\" like in the cartoons. I don't really want to sound like a native speaker from anywhere. I want to be intelligible and still sound like me, because it's part of my identity. And yes, it gives me away all the time, usually when I say a word ending in T and add a little extra sound. I'm working on that one."
-    },
-    "adult": {
-      "task": "At a work conference someone asks about your English. Say what matters to you about accents.",
-      "pt": "Num congresso alguém pergunta sobre seu inglês. Diga o que importa para você sobre sotaques.",
-      "ask": [
-        "You're very fluent. Where did you learn your English?",
-        "Would you like to lose your accent?",
-        "Do people ever judge you for the way you speak?"
-      ],
-      "model": "Thank you, that's kind. I learned at school first, but I became fluent much later, at work, on calls with people from everywhere. Very few of them were native speakers, and we all had to make ourselves intelligible. Would I like to lose my accent? I used to reckon I should. These days I'd rather keep it, because it's part of my identity and it often starts a nice conversation. What I do work on is stress and the ends of words. As for judging, it happens. Someone once assumed I was new in my job because of the way I said a word. I was a bit gutted, then I explained the whole project, slowly, and that was the end of it."
-    },
-    "role": [
-      "a person with an accent they like",
-      "a curious stranger who keeps guessing where it's from",
-      "explain your accent and how you want to sound"
-    ]
-  },
-  "write": [
-    "Write a comment about your accent for a language podcast.",
-    "Escreva um comentário sobre seu sotaque para um podcast de idiomas.",
-    "Hi, I loved the episode. My mother tongue is Portuguese and I've got what my cousin calls a thick accent. For years I tried to hide it. I copied actors, I learned their slang and I once said \"cheers, mate\" to a bus driver in Chicago, who looked worried. None of it made me more fluent. What helped was slowing down and putting the stress in the right place. Now people understand me the first time, and they often ask where I'm from. I reckon that's a good question to get. My accent gives me away, and these days I'm happy for it to."
-  ]
+"id":"c1-09",
+"voices":{"nb0b":"nina","wa":"maya","fm":"leo"},
+"can":[
+["recognize the main differences between British and American English","reconhecer as principais diferenças entre o inglês britânico e o americano"],
+["talk about accents and identity","falar sobre sotaques e identidade"],
+["decide how you want to sound and explain why","decidir como você quer soar e explicar por quê"]
+],
+"first":21,
+"words":[
+["accent","sotaque","She has a lovely Irish accent.","the way people from a place pronounce words","Ela tem um sotaque irlandês lindo."],
+["dialect","dialeto","In the village they speak a dialect with its own words.","a regional form of a language","No vilarejo, falam um dialeto com palavras próprias."],
+["slang","gíria","Don't use slang in a job application.","very informal words used by a group","Não use gíria numa candidatura de emprego."],
+["native speaker","falante nativo","You don't have to sound like a native speaker to be understood.","someone who learned the language as a baby","Você não precisa soar como um falante nativo para ser entendido."],
+["mother tongue","língua materna","Her mother tongue is Korean, but she dreams in two languages.","your first language","A língua materna dela é o coreano, mas ela sonha em dois idiomas."],
+["fluent","fluente","After two years in Berlin, he was fluent in German.","able to speak easily and well","Depois de dois anos em Berlim, ele estava fluente em alemão."],
+["thick accent","sotaque carregado","He has such a thick accent that I asked him to repeat.","a very strong accent","Ele tem um sotaque tão carregado que eu pedi pra ele repetir."],
+["flat","apartamento (no inglês britânico)","They rent a small flat above a shop in Leeds.","the British word for an apartment","Eles alugam um apartamento pequeno em cima de uma loja em Leeds."],
+["lift","elevador; carona","The lift is broken, so we'll take the stairs.","British for elevator; also a ride in a car","O elevador está quebrado, então vamos de escada."],
+["queue","fila","There was a long queue outside the museum.","British for a line of people waiting","Tinha uma fila comprida do lado de fora do museu."],
+["holiday","férias, feriado","We're going on holiday to Spain in July.","British for vacation","A gente vai passar as férias na Espanha em julho."],
+["rubbish","lixo; porcaria","Could you take the rubbish out tonight?","British for garbage; also nonsense","Você pode levar o lixo pra fora hoje à noite?"],
+["biscuit","biscoito","Would you like a biscuit with your tea?","British for a cookie or cracker","Quer um biscoito com o seu chá?"],
+["petrol","gasolina","We need petrol before we get on the motorway.","British for gas for a car","A gente precisa de gasolina antes de pegar a rodovia."],
+["cheers","valeu; saúde (brinde)","Cheers for your help, I owe you one.","British for thanks; also said in a toast","Valeu pela ajuda, te devo uma."],
+["mate","parceiro, cara","I'm meeting a mate from work after lunch.","British and Australian for a friend","Vou encontrar um colega do trabalho depois do almoço."],
+["reckon","achar, calcular","I reckon it'll rain before six.","to think or suppose","Acho que vai chover antes das seis."],
+["gutted","arrasado, muito chateado","I was gutted when my team lost the final.","British slang for very disappointed","Fiquei arrasada quando meu time perdeu a final."],
+["intelligible","compreensível","The phone line was bad and his words were barely intelligible.","possible to understand","A ligação estava ruim e as palavras dele mal eram compreensíveis."],
+["identity","identidade","Food is an important part of our identity.","what makes you who you are","A comida é uma parte importante da nossa identidade."],
+["give away","entregar, denunciar","He tried to act surprised, but his smile gave him away.","to show something that was hidden","Ele tentou fingir surpresa, mas o sorriso o entregou."],
+["get by in a language","se virar num idioma","You can get by in a language with twenty words and a friendly face.","manage with basic knowledge","Dá para se virar num idioma com vinte palavras e uma cara simpática."],
+["examination","exame","The oral examination lasts ten minutes and feels like ten years.","a formal test","O exame oral dura dez minutos e parece durar dez anos."],
+["bully","valentão","The school bully turned out to be terribly afraid of geese.","a person who hurts or frightens weaker people","O valentão da escola no fim tinha um medo terrível de gansos."],
+["passion","paixão","Old dictionaries are my grandpa's passion; he reads them in bed.","something you love very much","Dicionários velhos são a paixão do meu avô; ele lê na cama."],
+["tolerate","tolerar","I can tolerate any accent, but not people who chew near my microphone.","accept something you do not like","Consigo tolerar qualquer sotaque, mas não gente que mastiga perto do meu microfone."],
+["yearbook","anuário da escola","In the yearbook, under my photo, it says \"Most likely to lose his keys\".","a book with photos of a school year","No anuário da escola, embaixo da minha foto, está escrito \"Campeão em perder chaves\"."],
+["stuck for a word","sem achar a palavra","When I'm stuck for a word, I wave my hands until somebody guesses.","unable to remember the right word","Quando fico sem achar a palavra, mexo as mãos até alguém adivinhar."],
+["academic","acadêmico","His academic record is excellent; his cooking record is a disaster.","connected with school and study","O histórico acadêmico dele é excelente; o histórico na cozinha é um desastre."],
+["substitute","professor substituto","The substitute called me by my sister's name all morning.","a teacher who replaces another","O professor substituto me chamou pelo nome da minha irmã a manhã inteira."],
+["holy","sagrado","To my dad, Sunday lunch is holy, so switch off that phone.","very important in religion, or treated like that","Para o meu pai, o almoço de domingo é sagrado, então desligue esse celular."],
+["mature","maduro","Sticking your tongue out in a photo? Very mature, Uncle Victor.","grown-up and sensible","Mostrar a língua na foto? Muito maduro, tio Victor."],
+["dawn","amanhecer","Our baker gets up at dawn to practice her French on the bread.","the time when the sun comes up","A nossa padeira levanta ao amanhecer para praticar francês com os pães."],
+["feel out of place","se sentir deslocado","Wearing flip-flops to a fancy dinner will make anyone feel out of place.","feel that you do not belong","Usar chinelo num jantar chique faz qualquer um se sentir deslocado."],
+["tutor","professor particular","My tutor comes on Tuesdays and pretends not to see my empty notebook.","a private teacher","Meu professor particular vem às terças e finge não ver o meu caderno vazio."],
+["rank","ocupar uma posição","Where does Portuguese rank on a list of the most spoken languages?","have a position in a list","Que posição o português ocupa numa lista das línguas mais faladas?"],
+["prayer","oração","My aunt whispered a short prayer before opening the test results.","words spoken to God","Minha tia sussurrou uma oração curta antes de abrir o resultado da prova."],
+["betray","trair","My accent will betray me the moment I say \"Facebook\".","show a secret, or be disloyal","Meu sotaque vai me trair no momento em que eu disser \"Facebook\"."],
+["crush","paixonite","I learned a whole song in Italian because of a crush.","a short, strong romantic interest","Aprendi uma música inteira em italiano por causa de uma paixonite."],
+["second language","segunda língua","Spanish is her second language, and sarcasm is her third.","a language learned after your first","Espanhol é a segunda língua dela, e sarcasmo é a terceira."],
+["discipline","disciplina","It takes discipline to study verbs while your friends are at the beach.","the ability to make yourself work","É preciso disciplina para estudar verbos enquanto os amigos estão na praia."],
+["association","associação","The neighborhood association teaches free Japanese on Saturdays.","an organized group with a shared purpose","A associação do bairro ensina japonês de graça aos sábados."],
+["faith","fé","I have complete faith in you, so go and order in German.","strong trust or belief","Tenho total fé em você, então vá lá e faça o pedido em alemão."],
+["champ","campeão","Way to go, champ, you spelled \"Wednesday\" on the first try!","a friendly word for a winner","Mandou bem, campeão, você escreveu \"Wednesday\" certo de primeira!"],
+["disgust","nojo","The toddler looked at the spinach with total disgust.","a strong feeling of dislike","A criancinha olhou o espinafre com puro nojo."],
+["in my blood","no meu sangue","Talking to strangers is in my blood; my mother chats with mailboxes.","natural to me because of my family","Falar com desconhecidos está no meu sangue; minha mãe conversa com caixas de correio."],
+["manual","manual","The washing machine manual comes in nine languages, none of them clear.","a book of instructions","O manual da máquina de lavar vem em nove idiomas, nenhum deles claro."],
+["innocence","inocência","With the innocence of a five-year-old, she asked the teacher how old she was.","not knowing about bad or complicated things","Com a inocência de uma criança de cinco anos, ela perguntou a idade da professora."],
+["blessing","bênção","Not understanding what the seagull lady shouted was probably a blessing.","a good thing you are thankful for","Não entender o que a moça das gaivotas gritou provavelmente foi uma bênção."],
+["breed","raça","What breed is your dog? He only obeys in English.","a particular type of animal","De que raça é o seu cachorro? Ele só obedece em inglês."],
+["merely","meramente","I'm not arguing, I'm merely correcting everything you say.","only, just","Não estou discutindo, estou meramente corrigindo tudo o que você diz."],
+["proud of where I'm from","orgulho das minhas origens","I'm proud of where I'm from, even if nobody can find it on a map.","happy and pleased about my home","Tenho orgulho das minhas origens, mesmo que ninguém ache o lugar no mapa."],
+["phase","fase","Don't worry, speaking like a movie cowboy is just a phase.","a period that will pass","Não se preocupe, falar como caubói de filme é só uma fase."],
+["aggressive","agressivo","The goose got so aggressive that the whole class ran back inside.","ready to attack","O ganso ficou tão agressivo que a turma inteira correu para dentro."],
+["sin","pecado","In Recife, leaving a party without saying goodbye is almost a sin.","a very wrong act","Em Recife, sair de uma festa sem se despedir é quase um pecado."],
+["evil","maligno","The villain's evil laugh sounded much better in the original language.","very bad and cruel","A risada maligna do vilão soava muito melhor no idioma original."],
+["anti","contra","My family is half pro cilantro and half anti.","against something","Minha família é metade a favor do coentro e metade contra."],
+["sound like a local","soar como alguém daqui","To sound like a local, stop pronouncing every letter.","speak like people from the place","Para soar como alguém daqui, pare de pronunciar todas as letras."],
+["worship","venerar","My cousins worship that soccer player and even copy his haircut.","admire very much, as if holy","Meus primos veneram aquele jogador e até copiam o corte de cabelo dele."],
+["bless","abençoar","Before the trip, Grandpa always asks God to bless our old car.","ask God to protect someone or something","Antes da viagem, o vovô sempre pede a Deus para abençoar o nosso carro velho."],
+["master","dominar","It took me a year to master the English \"th\" without spraying anyone.","learn something completely","Levei um ano para dominar o \"th\" do inglês sem cuspir em ninguém."],
+["desperate","desesperado","I was so desperate for the bathroom that I forgot every English word.","needing something very badly","Meu desespero para ir ao banheiro era tanto que esqueci todas as palavras em inglês."],
+["command","ordem","The dog ignored my command until I repeated it in Portuguese.","an order","O cachorro ignorou a minha ordem até eu repetir em português."],
+["make myself understood","me fazer entender","With a drawing of a toothbrush, I managed to make myself understood.","communicate my meaning successfully","Com o desenho de uma escova de dentes, consegui me fazer entender."],
+["a melting pot","um caldeirão cultural","Our street is a melting pot: you can smell five kinds of dinner.","a place where many cultures mix","Nossa rua é um caldeirão cultural: dá para sentir o cheiro de cinco tipos de jantar."],
+["roots in","raízes em","My family has roots in Lebanon, hence the excellent hummus.","a family origin in a place","Minha família tem raízes no Líbano, daí o homus excelente."],
+["flatter","bajular","Don't flatter me, my French sounds like a broken radio.","praise too much to please someone","Não precisa me bajular, meu francês parece um rádio quebrado."],
+["nickel","moeda de cinco centavos","A nickel is bigger than a dime but worth less, which is silly.","an American five-cent coin","A moeda de cinco centavos é maior que a de dez, mas vale menos, o que é bobo."],
+["dime","moeda de dez centavos","Here's a dime, that's ten whole cents, so don't spend it all at once.","an American ten-cent coin","Toma uma moeda de dez centavos, são dez centavos inteirinhos, então não gaste tudo de uma vez."],
+["spiritual","espiritual","She calls singing in the shower a deeply spiritual experience.","connected with the soul","Ela chama cantar no chuveiro de uma experiência profundamente espiritual."],
+["primary","principal","Our primary goal is to order food without pointing at it.","most important","Nosso objetivo principal é pedir comida sem apontar."]
+],
+"chunks":[
+["Where's that accent from?","De onde é esse sotaque?"],
+["Have you got a minute?","Você tem um minutinho?"],
+["Do you have the time?","Você sabe que horas são?"],
+["Could you say that again?","Pode repetir?"],
+["I reckon you're right.","Acho que você tem razão."],
+["Cheers, mate.","Valeu, cara."],
+["Your accent gave you away.","Seu sotaque te entregou."],
+["I just want to be understood.","Eu só quero que me entendam."]
+],
+"scene":{
+"place":"Nina's desk at Harbor Radio. She is recording a piece about accents and has invited two experts, who are Grace and Leo.",
+"placePt":"A mesa da Nina na Harbor Radio. Ela está gravando uma matéria sobre sotaques e convidou dois especialistas: a Grace e o Leo.",
+"lines":[
+["Nina","A piece on accent, dialect and slang, with two native speakers, free of charge. Name the clear liquid you drink.",""],
+["Grace","Water.",""],
+["Leo","Water. With a D, like a normal person.",""],
+["Grace","It's got a T in it, mate. I reckon that's why they put it there.",""],
+["Nina","Moving on. The paper with all the times on it?",""],
+["Grace","Schedule. Shed, like the one in the garden.",""],
+["Leo","Sked! Do you go to shool in a shool bus?",""],
+["Nina","Do you have any idea how hard this is for me? I learn a word one way on Monday and another way on Tuesday.",""],
+["Leo","Easy. Copy me. It isn't a dialect, it's just correct.",""],
+["Grace","Says the man with the thickest accent in this room.",""],
+["Nina","No, that's me. A listener wrote that I \"give myself away\" in three words.",""],
+["Grace","Is that all? When I got here I asked for the lift and somebody offered me a ride.",""],
+["Leo","And did your listener understand the other words?",""],
+["Nina","All of them. He asked about the tape.",""],
+["Grace","Then he's not complaining, love. He's noticing.",""],
+["Nina","You know what? I want to be clear, and I want to sound like me. Recife stays.",""],
+["Leo","Good. So how does Recife say tomato?",""],
+["Nina","Tomate. And you're both wrong.",""]
+],
+"quiz":[
+["What do Grace and Leo disagree about?",["The way certain words are pronounced","Whether Nina should work in radio","What a listener wrote"],""],
+["What does Nina realize about the listener's message?",["He understood everything she said.","He wanted her to leave the station.","He couldn't follow the story."],""],
+["What does Nina decide?",["To speak clearly and keep her own sound","To copy Grace's British accent","To copy Leo's American accent"],""]
+]
+},
+"pattern":{
+"name":"Have you got...? / Do you have...?",
+"en":"Both ask about possession. British speakers often say Have you got...?; Americans usually say Do you have...?. Each has its own short answer: Yes, I have / Yes, I do. Pick one and don't mix the two halves.",
+"pt":"As duas formas querem dizer \"você tem?\". Com got, o auxiliar é o próprio have: Have you got, I haven't got, she's got. Sem got, have é um verbo comum e usa do: Do you have, I don't have. O erro clássico é misturar as duas. No passado, quase todo mundo usa did you have, inclusive os britânicos.",
+"table":[
+["Have you got a pen?","Você tem uma caneta? (britânico)"],
+["Do you have a pen?","Você tem uma caneta? (americano)"],
+["I haven't got any petrol.","Estou sem gasolina. (britânico)"],
+["I don't have any gas.","Estou sem gasolina. (americano)"],
+["She's got a lovely flat.","Ela tem um belo apartamento."],
+["Did you have a good holiday?","Suas férias foram boas?"]
+],
+"traps":[
+["Do you have got time?","Have you got time?","Não se misturam as formas: ou Do you have, ou Have you got."],
+["We haven't got no milk.","We haven't got any milk.","Em inglês padrão não se usam duas negações: com haven't, vem any."],
+["In my building has a lift.","My building has a lift.","O nosso \"no meu prédio tem\" vira \"meu prédio tem\", ou there is."]
+],
+"drills":[
+["Have you ___ my number?",["got","get","have"]],
+["Do you ___ a garage?",["have","has","having"]],
+["She ___ got a thick accent.",["has","have","is"]],
+["___ he got a car? I need a lift.",["Has","Does","Is"]],
+["A: Do you have a biscuit? B: No, sorry, I ___.",["don't","doesn't","am not"]],
+["A: Has she got a flat? B: Yes, she ___.",["has","have","is"]],
+["She hasn't ___ a single coin on her.",["got","get","getting"]],
+["Does your building ___ a lift?",["have","has","having"]],
+["Did you ___ a nice weekend?",["have","had","has"]],
+["My mate ___ have a car, so we walk.",["doesn't","hasn't","isn't"]]
+]
+},
+"grammar":[
+{
+"name":"a soft-spoken, well-meaning, ten-minute talk",
+"en":"Hyphens join words into one adjective before a noun. You can use an adjective plus a noun with -ed (open-minded), a word plus -ing (well-meaning), or a number plus a noun. In number adjectives the noun stays singular: a ten-minute talk, a two-hour exam.",
+"pt":"O hífen cola duas ou mais palavras num adjetivo só, que vem antes do substantivo. O que em português pede de ou com vira um bloco: uma pessoa de mente aberta é an open-minded person, uma fala de dez minutos é a ten-minute talk. Com número, o substantivo fica no singular e sem s, porque ali ele funciona como adjetivo. Depois do verbo, muitos se soltam: the talk lasted ten minutes. E well-known vem com hífen antes do substantivo, mas sem ele depois do verbo.",
+"table":[
+["She's a soft-spoken, well-meaning tutor.","Ela é uma tutora de fala mansa e cheia de boas intenções."],
+["He gave a ten-minute talk about his roots.","Ele fez uma fala de dez minutos sobre as raízes dele."],
+["We need more open-minded examiners.","Precisamos de examinadores de mente mais aberta."],
+["We got a last-minute substitute.","Arrumaram um substituto de última hora para a gente."],
+["My grandma makes mouth-watering bean stew.","Minha avó faz um feijão de dar água na boca."],
+["She's a self-taught, English-speaking guide.","Ela é uma guia autodidata que fala inglês."],
+["The school is well known for its choir.","A escola é conhecida pelo coral."]
+],
+"traps":[
+["We have a three-hours exam tomorrow.","We have a three-hour exam tomorrow.","Dentro do adjetivo com número, o substantivo não leva s."],
+["He's a person with open mind.","He's an open-minded person.","Uma pessoa de mente aberta é an open-minded person."],
+["Our teacher has a fifteen years old daughter.","Our teacher has a fifteen-year-old daughter.","Antes do substantivo é year-old, no singular e com hífen."]
+],
+"drills":[
+["It was only a ___ walk, but I practiced my English all the way.",["five-minute","five-minutes","five-minute's"]],
+["My tutor is very ___. She never raises her voice.",["soft-spoken","soft-speaking","softly-speak"]],
+["Grace is a ___ person, and she listens before she judges.",["broad-minded","broad-mind","broadly-minding"]],
+["We booked a ___ table so the whole family could practice together.",["ten-seat","ten-seats","seats-ten"]],
+["He's a ___ man, but his advice on accents is a disaster.",["well-meaning","well-mean","good-meaning"]],
+["A: Is that the principal's son? B: No, it's her ___ nephew.",["twelve-year-old","twelve-years-old","twelve-year-older"]],
+["They're looking for ___ students to welcome the visitors.",["English-speaking","English-spoken","speaking-English"]],
+["My aunt still tells the ___ story of my first day at school.",["well-known","well-knew","good-known"]],
+["He speaks three languages and is ___ in all of them.",["self-taught","self-teaching","self-teach"]],
+["The smell from the kitchen was ___.",["mouth-watering","mouth-watered","water-mouthing"]],
+["She keeps sending me these ___ emails about grammar.",["two-page","two-pages","pages-two"]],
+["Only when I heard my own recording ___ notice my accent.",["did I","I did","I have"]]
+],
+"change":[
+{
+"do":["Make one adjective with a hyphen and put it before the noun.","Forme um adjetivo com hífen antes do substantivo."],
+"items":[
+["It's a course that lasts six weeks.",["It's a six-week course."]],
+["She's a girl with green eyes.",["She's a green-eyed girl."]],
+["We made a decision at the last minute.",["We made a last-minute decision."]]
+]
+},
+{
+"do":["Say it after the verb, without the compound adjective.","Diga depois do verbo, sem o adjetivo composto."],
+"items":[
+["It was a ninety-minute exam.",["The exam lasted ninety minutes.","The exam was ninety minutes long.","It was ninety minutes long.","It lasted ninety minutes.","The exam was ninety minutes.","The exam took ninety minutes.","It took ninety minutes."]],
+["She has a nine-year-old brother.",["Her brother is nine years old.","Her brother is nine.","She has a brother who is nine years old.","She has a brother who is nine."]],
+["It's a twenty-page essay.",["The essay is twenty pages long.","It's twenty pages long.","The essay is twenty pages.","It's twenty pages.","The essay has twenty pages.","It has twenty pages."]]
+]
+}
+],
+"oral":{
+"do":["Turn it into a compound adjective: A ... one.","Transforme em adjetivo composto: A ... one."],
+"items":[
+["How long is the class? Fifty minutes.","A fifty-minute one.","Uma de cinquenta minutos."],
+["How long is the course? Two years.","A two-year one.","Um de dois anos."],
+["How long is the break? Ten minutes.","A ten-minute one.","Um de dez minutos."],
+["How long is the flight? Nine hours.","A nine-hour one.","Um de nove horas."],
+["How long is the walk? Three miles.","A three-mile one.","Uma de três milhas."],
+["How long is the book? Six hundred pages.","A six-hundred-page one.","Um de seiscentas páginas."],
+["How long is the trip? Four days.","A four-day one.","Uma de quatro dias."],
+["How long is the contract? Five months.","A five-month one.","Um de cinco meses."]
+]
+}
+},
+{
+"name":"Sooner or later you'll get there, safe and sound",
+"en":"Some pairs of words always come in the same order: safe and sound, sooner or later, give and take, ups and downs, by and large. Changing the order or one word sounds strange. They're friendly and spoken. One is nice; five in a row sounds like a speech.",
+"pt":"São pares que andam sempre na mesma ordem, como o nosso são e salvo, que ninguém diz salvo e são. Safe and sound é são e salvo, sooner or later é mais cedo ou mais tarde, give and take é o toma lá, dá cá, ups and downs são os altos e baixos, e by and large é de modo geral. Não traduza ditado brasileiro palavra por palavra, porque o gringo não vai entender. E use com moderação: um par dá cor, vários seguidos cansam.",
+"table":[
+["Sooner or later you'll think in English.","Mais cedo ou mais tarde você vai pensar em inglês."],
+["They got home safe and sound.","Eles chegaram em casa sãos e salvos."],
+["School has its ups and downs.","A escola tem seus altos e baixos."],
+["A family is all about give and take.","Família é um eterno ceder e receber."],
+["By and large, the teachers were fair.","De modo geral, os professores eram justos."],
+["I've heard that story over and over.","Já ouvi essa história mil vezes."],
+["Little by little, I stopped feeling out of place.","Pouco a pouco, deixei de me sentir um peixe fora d'água."]
+],
+"traps":[
+["The kids arrived sound and safe.","The kids arrived safe and sound.","A ordem é fixa: safe and sound."],
+["We've had our downs and ups.","We've had our ups and downs.","É sempre ups and downs, nessa ordem, como o nosso altos e baixos."],
+["Step to step, my English improved.","Step by step, my English improved.","Passo a passo é step by step."]
+],
+"drills":[
+["Don't worry. ___ or later he'll learn your name.",["Sooner","Faster","Earlier"]],
+["The hikers were found safe and ___.",["sound","sane","sounding"]],
+["Every language class has its ups and ___.",["downs","lows","falls"]],
+["Friendship needs a bit of give and ___.",["take","taking","took"]],
+["By and ___, my grandparents' advice was right.",["large","big","wide"]],
+["I've told you over and ___: the stress is on the second syllable.",["over","again over","more"]],
+["Little by ___, the new boy made friends.",["little","few","less"]],
+["A: Do you still pray at home? B: Now and ___, with my grandma.",["then","so","there"]],
+["We looked here and ___ for my old yearbook.",["there","that","those"]],
+["She's sick and ___ of being asked where she's really from.",["tired","tiring","tire"]],
+["He gave a ___ talk on rules and discipline.",["half-hour","half-hours","half-hour's"]],
+["No sooner had I said it ___ I heard how Brazilian it sounded.",["than","when","that"]]
+],
+"change":[
+{
+"do":["Replace one expression with a fixed pair.","Troque a expressão por um par fixo."],
+"items":[
+["Eventually you'll understand.",["Sooner or later you'll understand.","Sooner or later, you'll understand.","You'll understand sooner or later."]],
+["They came back unharmed.",["They came back safe and sound."]],
+["I repeated it many times.",["I repeated it over and over.","I repeated it over and over again.","I repeated it again and again.","I repeated it time and again.","I repeated it time after time."]]
+]
+},
+{
+"do":["Rewrite with a fixed pair.","Reescreva com um par fixo."],
+"items":[
+["In general, the exam was fair.",["By and large, the exam was fair.","By and large the exam was fair.","The exam was fair, by and large.","The exam was, by and large, fair."]],
+["Gradually, she lost her shyness.",["Little by little, she lost her shyness.","Bit by bit, she lost her shyness.","She lost her shyness little by little.","She lost her shyness bit by bit."]],
+["I visit my old school occasionally.",["I visit my old school now and then.","Now and then I visit my old school.","Now and then, I visit my old school.","I visit my old school now and again.","Now and again, I visit my old school.","I visit my old school every now and then.","Every now and then, I visit my old school.","I visit my old school from time to time.","From time to time, I visit my old school.","I visit my old school once in a while.","Once in a while, I visit my old school."]]
+]
+}
+],
+"oral":{
+"do":["Comfort them: Don't worry, sooner or later you'll ...","Anime a pessoa: Don't worry, sooner or later you'll ..."],
+"items":[
+["I can't pronounce this word.","Don't worry, sooner or later you'll pronounce it.","Calma, uma hora você consegue pronunciar."],
+["I don't understand the teacher.","Don't worry, sooner or later you'll understand the teacher.","Calma, uma hora você entende o professor."],
+["I haven't made any friends yet.","Don't worry, sooner or later you'll make some.","Calma, uma hora você faz amigos."],
+["I can't follow the jokes.","Don't worry, sooner or later you'll follow them.","Calma, uma hora você pega as piadas."],
+["I don't feel at home here.","Don't worry, sooner or later you'll feel at home.","Calma, uma hora você vai se sentir em casa."],
+["I haven't passed the exam.","Don't worry, sooner or later you'll pass it.","Calma, uma hora você passa."],
+["I don't think in English.","Don't worry, sooner or later you'll think in English.","Calma, uma hora você vai pensar em inglês."],
+["I can't get rid of my stage fright.","Don't worry, sooner or later you'll get rid of it.","Calma, uma hora você perde esse medo."]
+]
+}
+}
+],
+"sound":{
+"name":"British or American?",
+"en":"Listen for a few signals: the T in water and tomato, the R after a vowel, the vowel in can't and the start of schedule. Neither accent is more correct. Choose what is clear for you and be fairly consistent.",
+"pt":"No sotaque americano, o t entre vogais vira um som parecido com o r de \"caro\", e o r depois de vogal aparece bem. No britânico padrão, o t de water é um t mesmo, o r final quase some e can't tem um a comprido e aberto. Você não precisa imitar ninguém por inteiro. O que atrapalha de verdade é a vogal extra no fim das palavras e a sílaba forte no lugar errado.",
+"pairs":[
+["water","water"],
+["can't","can't"],
+["schedule","schedule"],
+["tomato","tomato"],
+["vitamin","vitamin"],
+["garage","garage"]
+],
+"say":["A glass of water, please.","I can't find my schedule.","There's a tomato in the garage.","Do you take a vitamin with your water?","I can't park in the garage, so my schedule's ruined."],
+"styles":["british","american"],
+"labels":["British","American"]
+},
+"story":{
+"title":"Story of the week: The woman on line four",
+"text":[
+["Marisol Restrepo, from Medellín, in Colombia, worked for nine years on the help line of a company that sells washing machines in the United States. Her English was fluent. Her accent was not thick, but it was there, and a new manager reckoned it was bad for the brand. He sent her on a course.",""],
+["For eight weeks she practiced flattening her vowels with a coach. She learned to say \"awesome\" the way a teenager in Ohio might. Her mother tongue, she was told, should not be allowed to give her away. She was good at it, too. By spring a stranger would have taken her for a native speaker.",""],
+["Then the complaints began. Nobody said she was hard to understand. The regular callers, many of them elderly, wanted to know where the other woman had gone, the one who said their names slowly and pronounced every letter. One man rang four times about a machine that wasn't broken. When a colleague finally asked what the trouble really was, he said he didn't have anyone else who asked about his dog.",""],
+["The manager canceled the course for the rest of the team. Marisol kept two things from it, a clearer \"th\" and a certificate, which now sits under a flower pot. Everything else she let go. The man with the healthy washing machine still calls on Fridays. She answers in her own voice, and the dog, she reports, is doing well.",""]
+],
+"quiz":[
+["Why was Marisol sent on a course?",["A manager thought her accent hurt the company.","Callers said they couldn't understand her.","She asked to improve her English."],""],
+["What happened after the course?",["Regular callers missed her old way of speaking.","She was promoted to manager.","Nobody noticed any change."],""],
+["Why did one man keep calling?",["He was lonely and liked talking to her.","His machine stopped working every week.","He wanted to sell her a dog."],""],
+["What does she do with the certificate?",["She keeps a flower pot on it.","She shows it to every caller.","She hangs it above her phone."],""]
+]
+},
+"listening":[
+{
+"kind":"debate",
+"title":"Should teachers correct how we talk?",
+"intro":["On Maya's radio show, a pilot and a family doctor argue about whether schools should correct the way children speak. Find out what they have in common.","No programa de rádio da Maya, um piloto e uma médica de família discutem se a escola deve corrigir o jeito de falar das crianças. Descubra o que eles têm em comum."],
+"people":{"Maya":"maya","George":"george","Dr. Nair":"priya"},
+"before":[
+["accent","sotaque"],
+["grammar","gramática"],
+["discipline","disciplina"],
+["fine","multa; multar"],
+["confidence","autoconfiança"]
+],
+"lines":[
+["Maya","This morning's question came from a listener. Her son, who's eight, got corrected in class for saying, me and Lucas was playing. Should schools do that? George?",""],
+["George","Yes. Kindly, but yes. I think you'd be letting the boy down if you didn't.",""],
+["Maya","Letting him down how?",""],
+["George","Because one day he'll be in an interview, and somebody across the table is going to judge him in the first ten seconds. Fair or not.",""],
+["Maya","Dr. Nair, you're shaking your head.",""],
+["Dr. Nair","Sorry, shaking doesn't really work on radio. I'm not against teaching the formal version. I'm against calling the other one wrong.",""],
+["Dr. Nair","When you tell a child that the way he talks is wrong, he doesn't hear a grammar point. He hears that his mother talks wrong. There goes his confidence.",""],
+["George","Oh, come on. It's one sentence.",""],
+["Dr. Nair","Is it? Have you ever watched a child go quiet?",""],
+["George","Well... yes, but...",""],
+["Dr. Nair","I have patients, grown men, who won't describe their own symptoms properly because they're afraid of sounding stupid. That's a medical problem, George.",""],
+["George","I take that point. I do. But you can't run a cockpit that way. In my job there's one correct phrase, and if you improvise, somebody may get hurt.",""],
+["George","That's discipline. It has to start somewhere.",""],
+["Dr. Nair","Agreed. And nobody's asking anyone to land a plane in slang. You learned the radio language for work. Did you have to be ashamed of the way you already talked?",""],
+["George","I, um... that's a different question.",""],
+["Maya","Is it? Because I've listened to you through, what, a lot of dinners, and your accent belongs to a man reading the news in nineteen sixty.",""],
+["George","Thank you.",""],
+["Maya","Was that how they talked at home?",""],
+["George","No. No, it wasn't. At home I said us dad, and I were, and nowt for nothing.",""],
+["Dr. Nair","You? Nowt?",""],
+["George","Till I was eleven. Then I got a place at a rather smart school.",""],
+["George","The first week, a master made me stand up and repeat a sentence until the others stopped laughing.",""],
+["Maya","How long did that take?",""],
+["George","I couldn't tell you. It felt like the whole afternoon. Probably three minutes.",""],
+["Dr. Nair","I'm sorry. I didn't know that.",""],
+["George","Well, it worked, didn't it? I haven't said nowt since. Apart from just now.",""],
+["Dr. Nair","At my school we had a little book. Every time a prefect heard you speak Malayalam in the yard, your name went in, and you paid a fine.",""],
+["George","For your own language?",""],
+["Dr. Nair","It was an English-medium school. My father paid it every month without a word. He thought it was part of the fees.",""],
+["Maya","Hold on. So you were both punished for how you talked.",""],
+["George","Apparently.",""],
+["Maya","And George, you're saying, do it to the next one.",""],
+["George","No. I'm saying I got somewhere. I'm not sure I'd have got there with the old voice.",""],
+["Dr. Nair","And I'm not sure either. That's what's uncomfortable. My English got me into medical school. I won't pretend it didn't.",""],
+["Maya","Wait, now you're on his side?",""],
+["Dr. Nair","I'm on the side of the English. I'm against the little book. Teach him, when you write to a stranger, it's Lucas and I were playing.",""],
+["George","And in the yard?",""],
+["Dr. Nair","In the yard he can say what he likes, and no grown-up takes notes.",""],
+["George","I could live with that. My master wouldn't have. He'd have had a fit.",""],
+["Maya","Do you ever talk the old way now?",""],
+["George","With me mum. On the phone.",""],
+["Maya","With who?",""],
+["George","With my... oh, very clever.",""],
+["Dr. Nair","No, leave it. It's the nicest thing you've said all morning.",""],
+["Maya","We'll take calls after this. And if you're eight and you're listening, you and Lucas was playing just fine.",""]
+],
+"gist":[
+["What do the two guests discover they share?",["Each was punished at school for the way they spoke.","Each went to the same kind of school in England.","Each has a child who's been corrected in class."],"O que os dois convidados descobrem que têm em comum?"],
+["Where do they end up?",["Teach the formal version without shaming the other one","Stop teaching formal grammar to young children","Correct children everywhere, including at play"],"A que conclusão eles chegam?"]
+],
+"detail":[
+["Why does George think schools should correct the boy?",["People will judge him by how he speaks later on.","His classmates won't understand what he means.","His mother has asked the school to do it."],"Por que o George acha que a escola deve corrigir o menino?",0,3],
+["What worries Dr. Nair about saying 'wrong'?",["The child may feel that his family is wrong too.","The child may stop doing his grammar homework.","The teacher may not know the right form either."],"O que preocupa a Dra. Nair na palavra 'errado'?",4,10],
+["What is George's example from flying?",["Using your own words there can be dangerous.","Pilots are allowed any accent they like.","He was once corrected in front of his crew."],"Qual é o exemplo do George sobre a aviação?",11,15],
+["What happened to George at his new school?",["He had to repeat a sentence while others laughed.","He was made to write a sentence all afternoon.","He was sent home until he spoke differently."],"O que aconteceu com o George na escola nova?",20,23],
+["How was Dr. Nair punished?",["Her family paid money when she used her first language.","She had to stay in the yard after school.","Her name was read out in front of the class."],"Como a Dra. Nair era punida?",26,29],
+["How does George give himself away near the end?",["He says 'me mum' without noticing.","He admits that he never phones home.","He forgets the name of his old teacher."],"Como o George se entrega perto do fim?",39,43]
+],
+"catch":[
+[1,"letting the boy down"],
+[8,"ever watched a child"],
+[15,"through, what, a lot"],
+[22,"did that take"],
+[32,"I'd have got"],
+[35,"when you write to"]
+],
+"fast":[
+[8,"watched a child","uótch-ta-tcháild","O -ed de watched soa como t e emenda no a."],
+[25,"Apart from","a-pát-fram","From é fraco: o som de o vira um a curto."],
+[29,"Hold on","rôul-don","O d de hold liga em on."]
+],
+"talk":[
+["Has anyone ever corrected the way you speak? How did it feel?","","When I moved to a different state at twelve, my new classmates imitated the way I pronounced the letter r. Nobody was cruel, exactly, but they did it every single time I read aloud. After a month I'd started copying them, without really deciding to. Now I switch back the moment I talk to my cousins. I'm not sure whether that's a useful skill or a small loss. Probably both.",""],
+["Whose side are you closer to, George's or the doctor's?","","I'm closer to the doctor, although I understand George. It's true that people judge you, and it would be irresponsible not to prepare a child for that. But I've seen what happens when a teacher corrects somebody in front of everyone: that person stops volunteering. I'd explain that there are different ways of talking for different places, the same way you don't wear a swimsuit to a wedding.",""]
+]
+},
+{
+"kind":"at school",
+"title":"How do you say that?",
+"intro":["A substitute teacher is reading the class list for the first time, and it isn't going well. A student offers to help. Find out what he wants in return.","Uma professora substituta está lendo a chamada pela primeira vez, e a coisa não vai bem. Um aluno se oferece para ajudar. Descubra o que ele quer em troca."],
+"people":{"Ms. Kelly":"kate","Omar":"leo"},
+"before":[
+["substitute","substituto"],
+["attendance","chamada, presença"],
+["tutor","professor particular"],
+["deal","acordo"],
+["examination","exame"]
+],
+"lines":[
+["Ms. Kelly","Morning, all. I'm Ms. Kelly, your substitute. I'm filling in for Mr. Adams, so bear with me while I take attendance.",""],
+["Ms. Kelly","Sigh-oh-ban?",""],
+["Omar","It's Siobhan, miss. You say it shiv-awn.",""],
+["Ms. Kelly","There's a B in it.",""],
+["Omar","There is. It's just there for decoration.",""],
+["Ms. Kelly","And where's the V coming from?",""],
+["Omar","From the B. It's an Irish name, miss. It's best not to fight it.",""],
+["Ms. Kelly","Right. Sorry, Siobhan. Next one. Joe-a-kim?",""],
+["Omar","Joaquim. He's Brazilian. He's stopped answering to the other one on principle.",""],
+["Ms. Kelly","Zhwah-keem. Any better?",""],
+["Omar","He's looking at you. That's huge.",""],
+["Ms. Kelly","Fair enough. And this one I'm not even going to try. N, G, U, Y, E, N.",""],
+["Omar","That's Linh. Just say win. It's close enough. She'll forgive you.",""],
+["Ms. Kelly","Where's all the rest gone? You give me six letters and I get win?",""],
+["Omar","Don't think too hard about it. Her grandma says it with a sort of tune, and none of us can manage the tune.",""],
+["Ms. Kelly","I'm doing brilliantly, aren't I? Three down, twenty-seven to go.",""],
+["Omar","Can I make a suggestion, miss? Come here a sec, so it's not in front of everyone.",""],
+["Ms. Kelly","I'm listening.",""],
+["Omar","I could tutor you. Five names a day, at the end of class. By Friday you'd sound like you'd been here for years.",""],
+["Ms. Kelly","That's very generous. What's it going to cost me?",""],
+["Omar","Cost? Why would you assume...",""],
+["Ms. Kelly","Because I've met people your age. I used to be one.",""],
+["Ms. Kelly","So let's skip the part where you pretend you're doing it out of kindness.",""],
+["Omar","Okay. There's a history test on Thursday.",""],
+["Ms. Kelly","So there is.",""],
+["Ms. Kelly","Your end of term examination, no less. Forty percent of the grade.",""],
+["Omar","And Thursday's also the day after the regional final. Half the choir's singing Wednesday night, and it doesn't finish till late.",""],
+["Ms. Kelly","Are you in the choir?",""],
+["Omar","I'm in the audience. It's a very demanding role.",""],
+["Ms. Kelly","So you want the test moved.",""],
+["Omar","I want the test to be fair. Moving it is just how we get there.",""],
+["Ms. Kelly","And who decides what's fair?",""],
+["Omar","Ideally, a new teacher with an open mind.",""],
+["Ms. Kelly","Oh, you're good. What date did you have in mind?",""],
+["Omar","Two weeks from now?",""],
+["Ms. Kelly","Not a chance. Mr. Adams will be back, and he'll think I've gone soft.",""],
+["Omar","Next Monday, then.",""],
+["Ms. Kelly","Monday I'm at the dentist. Tuesday.",""],
+["Omar","Tuesday. Deal?",""],
+["Ms. Kelly","Not so fast, I haven't finished. Five names a day isn't enough. I want all thirty by tomorrow.",""],
+["Omar","Tomorrow? That's a lot of tutoring.",""],
+["Ms. Kelly","Tomorrow I've got to read that list again, and I'd like to reach the end without anybody wincing.",""],
+["Ms. Kelly","And you write them down the way they sound. And you check with each person, because I'm not taking your word for it.",""],
+["Omar","You don't trust me?",""],
+["Ms. Kelly","You've got the face of someone who'd teach me to call some poor boy Banana.",""],
+["Omar","It crossed my mind.",""],
+["Ms. Kelly","I thought so. All right. Thirty names, checked, and the test is on Tuesday.",""],
+["Omar","Everyone, listen up! I've just got us the weekend!",""],
+["Ms. Kelly","Sit down, hero. One small thing. Have you looked at the board this week?",""],
+["Omar","The board?",""],
+["Ms. Kelly","Bottom left corner, under the drawing of a shark. Read it out for your public.",""],
+["Omar","History test... moved to Tuesday. Mr. Adams. Monday.",""],
+["Ms. Kelly","You negotiated beautifully. I've rarely seen anyone fight so hard for something he already had.",""],
+["Omar","That's not fair. Does the deal still count?",""],
+["Ms. Kelly","We shook on it. Thirty names, Omar. Start with mine. You've been calling me miss all morning.",""],
+["Omar","Fine. What is it?",""],
+["Ms. Kelly","Xanthe.",""],
+["Omar","Zan-thee. Okay. Z, A, N?",""],
+["Ms. Kelly","X, A, N, T, H, E. Take your time. You've got till tomorrow.",""]
+],
+"gist":[
+["What does Omar want in return for his help?",["A later date for a test","A better grade in history","A ticket for the choir's final"],"O que o Omar quer em troca da ajuda?"],
+["How does the deal turn out for him?",["He has to work for a change that had already been made.","He gets everything he asked for without any effort.","He loses the change because he tricked her."],"Como o acordo termina para ele?"]
+],
+"detail":[
+["What is the problem with Joaquim's name?",["He's given up answering when people say it wrong.","He prefers to be called by his family name.","There are two students with the same name."],"Qual é o problema com o nome do Joaquim?",5,10],
+["Why does Omar ask her to come closer?",["So he can offer help privately","So he can complain about a classmate","So she can see the list more clearly"],"Por que o Omar pede para ela chegar mais perto?",15,18],
+["What reason does Omar give for moving the test?",["The choir has a late final the night before.","Mr. Adams hasn't taught them the material.","He's singing in the final himself."],"Que motivo o Omar dá para mudar a prova?",23,30],
+["Which day do they settle on for the test?",["Tuesday","Next Monday","In two weeks"],"Que dia eles acabam combinando para a prova?",33,38],
+["Why does she want him to check the names?",["She suspects he might teach her something silly.","She knows he isn't good at spelling.","Mr. Adams told her to check everything."],"Por que ela quer que ele confira os nomes?",39,46],
+["What was on the board?",["A note saying the test had already been moved","A list of the names with their sounds","A drawing of Ms. Kelly as a shark"],"O que estava no quadro?",48,52]
+],
+"catch":[
+[0,"filling in for"],
+[8,"on principle"],
+[16,"Come here a sec"],
+[19,"What's it going to"],
+[42,"your word for it"],
+[54,"shook on it"]
+],
+"fast":[
+[0,"filling in","fi-lin-guin","O som nasal de filling liga na vogal de in."],
+[46,"I thought so","ai-thót-sôu","O t de thought encosta no s sem vogal entre eles."],
+[54,"shook on it","chu-kó-nit","O k passa para on, e o n passa para it."]
+],
+"talk":[
+["Do people often get your name wrong? What do you do about it?","","My name is Thais, and abroad it usually comes out rhyming with rice. The first few times I corrected people politely. These days it depends on how long I expect to know them. A waiter can call me whatever he likes, but if it's a classmate, I'll say it slowly and give them something to remember it by. What I appreciate is when someone asks before guessing, because it shows they actually care.",""],
+["Have you ever bargained with a teacher or a boss? How did it go?","","I once tried to get an essay deadline moved because half of us had a chemistry exam the same day. I went to the teacher with a calendar, two reasons and three classmates behind me for support. She listened very seriously and then gave us one extra day, on condition that the essay was a page longer. I'm still not convinced we won. The others certainly didn't think so.",""]
+]
+}
+],
+"reading":{
+"kind":"interview",
+"title":"\"My first language was the kitchen one\"",
+"voice":"maya",
+"text":[
+["Sofia Klug, 43, interprets between Portuguese and English at medical and engineering conferences. She grew up on a small coffee farm near Santa Maria de Jetibá, in the hills of Espírito Santo, in a family descended from Pomeranians who left northern Europe in the nineteenth century. We spoke in Vitória, between two of her bookings.",""],
+["How many languages did you have as a child? Three, although I would have said one and a half. Pomeranian was for the house, the hens and being told off. German was for hymns. I could sing whole verses without having the faintest idea what I was asking for. And Portuguese was for school, which I discovered on my first morning.",""],
+["Which one did you like best? Oh, the home one, without question. It had all the good things in it. My grandfather's stories, the names of the hens, a word for the exact noise a gate makes when somebody is trying to come in quietly. I still haven't found that word in any other language, and I have looked.",""],
+["What happened that morning? The teacher asked my name. That one I managed. Then she asked how old I was, very kindly, and I held up six fingers and said the number in Pomeranian. Two boys from town laughed. It wasn't cruel, particularly. But I remember deciding, on the spot, that this word was never coming out of my mouth again in that building.",""],
+["Were you told not to speak it? Not by that teacher. My grandmother had been, decades earlier, during the war years, when speaking anything that sounded German in public could get a family into real trouble. So she carried a fear that nobody had given me, and somehow I got it from her anyway. It was she who told my mother, \"Let the girl speak properly.\" Properly meant Portuguese.",""],
+["And at school after that? I turned into the most correct child in the hills. I learned Portuguese the way other children collect stickers. If my cousins spoke to me on the bus in Pomeranian, I looked out of the window. I once told a new girl that my family was from the capital. We had been to the capital once.",""],
+["So you dropped it? By thirteen I answered everything in Portuguese. My mother would ask me something in Pomeranian and I'd reply as though I hadn't noticed. She never complained. That was the worst of it, later. She simply began to use shorter sentences with me, because her Portuguese was limited, and mine was growing enormous. We didn't quarrel. We just ran out of things we could say.",""],
+["When did that change? At university, of all places. A visiting linguist, a tall man with a terrible cold, played us a recording and asked if anyone could guess what it was. It was an old woman explaining how to make a sweet potato bread. I understood every word. I was the only person in the room of fifty who did, and I burst into tears, which rather spoiled his demonstration.",""],
+["What did you do? I went home for the holidays intending to speak nothing else. I was insufferable. I also discovered that I had the vocabulary of a child of eight. I could say \"I don't want to\" beautifully. I couldn't say \"mortgage\" or \"disappointed.\" My mother laughed until she had to sit down, and then she started teaching me. It took years. It still isn't finished.",""],
+["Does being an interpreter come from all this? People like to think so, and it makes a tidy story. I'd say I became an interpreter because English paid well. But there is one thing. When a speaker says something clumsy and the whole room is about to laugh, I always rescue them. I do it without thinking. I suppose I know who I'm doing it for.",""],
+["Do you feel like a different person in each language? In Portuguese I'm quick. In English I'm polite and slightly careful, as though the furniture belonged to someone else. In Pomeranian I'm blunt and funny and about eight years old. My husband, who is from Recife, says that is the one he'd least like to argue with.",""],
+["What is hardest to interpret? Not the technical words. Those you can prepare. It's the little ones that carry a whole attitude. When an engineer says a plan is \"not ideal,\" I have about a second to decide whether he means slightly annoying or run for your lives. My Pomeranian grandfather would simply have said it was stupid, which saves a lot of time.",""],
+["Is the language safe now? Safer. In my town it has official status alongside Portuguese, and some schools teach children to read and write it, which my grandmother would have found completely mad. But a law can't make anyone speak it at breakfast. That happens or it doesn't.",""],
+["And at your breakfast? My daughter is ten. She understands it and answers in Portuguese. Yes, I know. Last month I was complaining about this to my mother on the phone, and there was a long silence. Then she said, in Pomeranian, \"How very annoying for you,\" and I'm fairly sure she enjoyed every syllable.",""]
+],
+"before":[
+["hymns","hinos religiosos"],
+["tell off","dar bronca"],
+["linguist","linguista"],
+["insufferable","insuportável"],
+["blunt","direto, sem rodeios"],
+["official status","status oficial"]
+],
+"gist":[
+["What is the interview mainly about?",["Losing a home language and working to get it back","Learning English in order to get a well-paid job","Teaching a daughter to interpret at conferences"],"Sobre o que é principalmente a entrevista?"],
+["How does Sofia talk about her past?",["With honesty and humor, including her own faults","With anger at the people who laughed at her","With pride that she never made any mistakes"],"Como a Sofia fala do passado?"]
+],
+"detail":[
+["What did the German hymns mean to Sofia as a little girl?",["She sang them without understanding the words.","She disliked them and refused to sing along.","She learned from them how to speak at school."],"O que os hinos em alemão significavam para a menina?",1],
+["Why did she decide to hide her home language at school?",["Her use of it had made other children laugh.","Her teacher had punished her for using it.","Her mother had warned her about it that day."],"Por que ela decidiu esconder a língua de casa na escola?",3],
+["Where did her grandmother's fear come from?",["Real dangers that she herself had lived through","Stories that she had read about other countries","Problems that Sofia had brought home from class"],"De onde vinha o medo da avó?",4],
+["What was \"the worst of it\"?",["Her mother quietly said less and less to her.","Her mother argued with her almost every day.","Her mother forbade Portuguese at the table."],"O que foi \"the worst of it\"?",6],
+["Why did the recording affect her so strongly?",["She realized she still knew what no one else there did.","She recognized the voice of her own grandmother.","She was upset that the linguist mocked the speaker."],"Por que a gravação a afetou tanto?",7],
+["Who is she really helping when she rescues a clumsy speaker?",["In a sense, the little girl she used to be","Above all, the company that is paying her","Mostly, the two boys from her old school"],"Quem ela ajuda de verdade quando socorre um palestrante?",9],
+["Why is the mother's last remark funny?",["Sofia is now getting the treatment she once gave.","Her mother has forgotten how to speak Portuguese.","Her daughter was secretly listening to the call."],"Por que o último comentário da mãe é engraçado?",13]
+],
+"truth":[
+["Sofia's ancestors arrived in Brazil after the war.","","false","The family left Europe in the nineteenth century."],
+["Her mother never protested when Sofia answered in Portuguese.","","true","She says her mother never complained."],
+["The linguist later invited her to work with him.","","not said","Nothing is said about him after the demonstration."],
+["Sofia now speaks Pomeranian as well as she would like.","","false","She says learning it still isn't finished."],
+["Her town has given the language a legal place.","","true","It has official status alongside Portuguese."]
+],
+"guess":[
+["faintest",1,["even the smallest","the saddest","the most secret"]],
+["on the spot",3,["right then and there","in one exact corner","after much thought"]],
+["ran out of",6,["had no more","hurried away from","became tired of"]],
+["tidy",9,["neat and simple","very long","hard to believe"]]
+],
+"talk":[
+["Is there anything from your family that you stopped doing and now miss?","","When I was little, I used to cook with my grandfather on Saturdays. Around twelve I decided it was boring and that my friends were much more interesting. He never insisted, so it just stopped. Now I'd love to know how he made his beans, and nobody else does it the same way. I've started asking him again, and he pretends to think about it before saying yes.",""],
+["Why might a child refuse to speak the language of the family?","","Mostly, I think, because children want to be like the others. If one word gets a laugh, that's enough. It doesn't help when the grown-ups themselves treat the language as something for the kitchen only. A child notices that. On the other hand, if there were friends, songs or videos in that language, it would feel like something extra instead of something to hide.",""]
+]
+},
+"writing":{
+"kind":"essay",
+"title":["An essay: who are you in another language?","Uma redação: quem é você em outro idioma?"],
+"situation":["A Brazilian lawyer writes for a language club's magazine about how she changes when she speaks Japanese.","Uma advogada brasileira escreve para a revista de um clube de idiomas sobre como ela muda quando fala japonês."],
+"model":[
+["Introduce the question and your first opinion.","Apresente a questão e a sua primeira opinião.","People who speak two languages often claim to have two personalities. I used to find this a little dramatic. Words are tools, I thought, and a person with a new hammer is still the same person."],
+["Give an example from your own life.","Dê um exemplo da sua vida.","Then I noticed how I talk to my grandmother. In Portuguese I am a fast-talking, sharp-tongued lawyer who interrupts, argues and has the last word. In Japanese, which I picked up at her kitchen table and never really mastered, I sound like a well-behaved six-year-old. I ask permission. I agree. I have never once won an argument about how to cut an onion."],
+["Consider the objection fairly.","Considere a objeção com justiça.","It could be said that this is simply a lack of vocabulary. There is some truth in that, since it is hard to be sarcastic when you are stuck for a word. Yet friends of mine who know both languages far better than I do report something similar, so skill cannot be the whole story."],
+["Conclude with your own view.","Conclua com o seu ponto de vista.","My own view is that a language does not create a new person. It brings back whoever we were when we learned it, and the people we learned it for. The child in my Japanese is not an act. She was there long before the lawyer, and, sooner or later, the lawyer always goes home to her for lunch."]
+],
+"modelPt":"",
+"phrases":[
+["People often claim that...","Costumam dizer que..."],
+["I used to find this...","Eu achava isso..."],
+["It could be said that...","Alguém poderia dizer que..."],
+["There is some truth in that, since...","Há um fundo de verdade nisso, já que..."],
+["Yet...","No entanto, ..."],
+["..., so... cannot be the whole story.","..., então... não pode ser a explicação toda."],
+["In my experience,...","Pela minha experiência, ..."],
+["My own view is that...","Minha opinião é que..."]
+],
+"correct":[
+["People usually think different in another language.",["People usually think differently in another language."],"Para o modo de pensar, use o advérbio differently."],
+["She is a person with open mind.",["She is a person with an open mind.","She has an open mind.","She is an open-minded person.","She is open-minded."],"Mind se conta: an open mind. Ou use open-minded."],
+["In my opinion, I think that language changes us.",["In my opinion, language changes us.","In my opinion language changes us.","I think that language changes us.","I think language changes us."],"In my opinion e I think juntos repetem a mesma ideia."],
+["The English gives me courage.",["English gives me courage."],"Nome de idioma não leva the."],
+["On the other side, vocabulary matters too.",["On the other hand, vocabulary matters too."],"Por outro lado é on the other hand."],
+["In English I don't have nothing to prove.",["In English I have nothing to prove.","In English I don't have anything to prove.","In English I've got nothing to prove.","In English I haven't got anything to prove."],"Em inglês, uma negação basta por frase."]
+],
+"change":[
+{
+"do":["Make one adjective with hyphens and put it before the noun.","Forme um adjetivo com hífen e coloque antes do substantivo."],
+"items":[
+["a talk that lasts ten minutes",["a ten-minute talk"]],
+["a person who speaks softly",["a soft-spoken person"]],
+["a teacher who has an open mind",["an open-minded teacher"]]
+]
+},
+{
+"do":["Use a fixed pair: safe and sound, sooner or later, little by little.","Use um par fixo: safe and sound, sooner or later, little by little."],
+"items":[
+["We got home with no problems at all.",["We got home safe and sound."]],
+["My English improved very slowly.",["My English improved little by little.","Little by little, my English improved.","Little by little my English improved."]],
+["One day, early or late, you will understand.",["Sooner or later, you will understand.","Sooner or later you will understand.","You will understand sooner or later."]]
+]
+}
+],
+"plan":[
+["What is your answer to the question, in one sentence?","Qual é a sua resposta à pergunta, em uma frase?"],
+["Which moment from your life shows it?","Que momento da sua vida mostra isso?"],
+["What would somebody who disagrees say?","O que diria alguém que discorda?"],
+["Where do you end up after hearing that?","Onde você chega depois de ouvir isso?"]
+],
+"task":["Write an essay: does a person change when speaking another language, or in a very different way of speaking? Use an example from your own life.","Escreva uma redação: a pessoa muda quando fala outro idioma, ou de um jeito muito diferente? Use um exemplo da sua vida."],
+"length":[180,250],
+"use":["In my experience","change","However","One could argue","I think"],
+"check":[
+["Is the question clear in the first paragraph?","A pergunta está clara no primeiro parágrafo?"],
+["Is your example a real scene, with something somebody did?","O seu exemplo é uma cena de verdade, com algo que alguém fez?"],
+["Did you give the other side its best argument?","Você deu ao outro lado o melhor argumento dele?"],
+["Does the ending say more than the beginning did?","O final diz mais do que o começo?"],
+["Did you use linking words such as Yet or However?","Você usou conectivos como Yet ou However?"]
+],
+"sample":"Does a second language change who we are? In my experience it does not change the person, but it can certainly change what that person dares to do.\n\nAt home I am the quiet one. My family is a loud, quick-witted crowd, and I usually give up halfway through a sentence because somebody else has finished it. Two years ago, however, I started working at a hotel reception desk, where I speak English with guests from all over the world. In English I am calm, clear and surprisingly firm. I have told a man twice my size that breakfast was over. In Portuguese I would have made him an omelet myself.\n\nOne could argue that this is the uniform talking rather than the language. A desk and a name badge do help. However, the same thing happens when I chat online on my day off, in pajamas, with nobody watching.\n\nI think the explanation is simple. My English has no history. Nobody who hears it remembers me at seven, crying over a lost kite, so I am free to sound like an adult. Little by little, some of that courage has followed me home. Last Sunday I finished a whole story, and my mother was so shocked that she let me.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Somewhere over the ocean","Em algum ponto sobre o oceano"],
+"partner":"george",
+"name":"Steward",
+"place":["On a long flight, the meal trolley stops beside you, and a chatty crew member wants to guess where you're from.","Num voo longo, o carrinho de comida para do seu lado, e um comissário falador quer adivinhar de onde você é."],
+"goal":["Correct his ideas about Brazil with good humor and teach him something.","Corrija as ideias dele sobre o Brasil com bom humor e ensine algo novo."],
+"swap":["Offer chicken or pasta, and guess from the accent that they are Spanish.","React to Brazil, and say you think they speak Spanish there.","Say you are sure every Brazilian is great at soccer and samba.","Ask if Brazil really has beach weather all year and no cold days.","Doubt it, and ask what other ideas of yours are wrong.","Admit you did not know, praise their English, and ask how they learned.","Say you know one Portuguese word, probably rude. Ask for a useful one.","Try the word, and ask if it was right or offensive.","Promise to practice, and serve dinner with a bonus dessert for teaching you."],
+"turns":[
+["Chicken or pasta? And hang on, don't tell me where you're from. That accent. Spain?","",["Choose your meal and correct his guess.",""],"Pasta, please. And close, but no. I'm from Brazil, born and bred.",""],
+["Brazil! Of course. So you speak Spanish, then. Hola and all that.","",["Correct him kindly.",""],"That's a common mix-up. We actually speak Portuguese, though plenty of us can get by in Spanish.",""],
+["Portuguese, right. Still, you must be brilliant at football and samba. Every Brazilian is, surely?","",["Say how true that is for you.",""],"I wish! I'm a well-meaning but hopeless dancer. Not everybody's got it in their blood.",""],
+["Ha! Well, at least you've got the sunshine. Beaches all year, never a cold day, am I right?","",["Tell him what he doesn't know.",""],"Not everywhere. Some towns in the south get frost in winter, and people walk around all wrapped up.",""],
+["Really? You're having me on. What else have I got wrong?","",["Tell him one more surprising fact.",""],"Did you know there are communities where people still grow up speaking German dialects, Italian ones or Indigenous languages?",""],
+["I had no idea. And your English? Where did you pick that up? It's very good.","",["Say how you learned it.",""],"Sooner or later you just have to open your mouth. I learned it bit by bit, with songs and a very patient teacher.",""],
+["I only know one word of Portuguese, and I suspect it's rude. Teach me a useful one.","",["Teach him a word or an expression and explain it.",""],"Try saudade. It's that bittersweet feeling when you miss someone or something that's far away.",""],
+["Lovely. Let me try it. Did I get it right, or did I just insult somebody?","",["Encourage him and give a tip.",""],"Not bad at all! Make the end a bit softer, and you'll sound like a local in no time.",""]
+],
+"end":["I'll practice all the way home. Here's your dinner, and an extra dessert for the lesson.",""]
+},
+{
+"title":["The exchange interview","A entrevista do intercâmbio"],
+"partner":"priya",
+"name":"Interviewer",
+"place":["You're on a video interview for an exchange program.","Você está numa entrevista por vídeo para um programa de intercâmbio."],
+"goal":["Show what you'd bring, how you'd handle being misjudged, and ask a good question.","Mostre o que levaria, como lidaria com julgamentos errados e faça uma boa pergunta."],
+"swap":["Check they can hear you, and ask why they want to live abroad.","Say host families like learning things. Ask what they would share from home.","Ask for something that does not fit in luggage, like a custom.","Ask what they would do if the host family found that habit odd.","Ask what they would do if a classmate publicly mocked their accent.","Ask what they would do if someone really disrespected their origins.","Praise the answer, then ask for a weakness, so you can be ready.","Thank them for honesty, say time is short, and invite their questions.","Promise an email answer, tell them to try new things, and mention news soon."],
+"turns":[
+["Hello, can you hear me all right? Good. Why do you want to spend time abroad?","",["Give your main reason.",""],"Hello! I want to get out of my comfort zone and find out how I cope when nothing's familiar.",""],
+["Our host families are curious people. What would you bring from home to share with them?","",["Name something and say why.",""],"I'd bring my grandmother's recipe for coconut cake. It's simple, mouth-watering and it always starts a conversation.",""],
+["And what about something you can't pack in a suitcase? A habit, perhaps, or a way of doing things.","",["Describe a habit you'd take with you.",""],"Probably our open-door policy. At home, whoever turns up gets a plate and a chair, no questions asked.",""],
+["Suppose your host family finds that habit rather strange. They do things differently. What then?","",["Say how you'd adapt.",""],"Then I'd follow their lead. I'd ask what's normal for them and tone it down.",""],
+["Imagine a classmate laughs at your accent in front of everyone. How would you react?","",["Explain what you'd do.",""],"I'd feel out of place for a moment, but I'd laugh it off. My accent just says where I'm from.",""],
+["And if it isn't a joke? If someone really thinks less of you because of where you come from?","",["Say how you'd handle it more seriously.",""],"I wouldn't simply tolerate it. I'd calmly tell them why it's wrong, and talk to a tutor if it went on.",""],
+["Thoughtful answer. Now tell me something you're not good at. We like to be prepared.","",["Admit a weak point honestly.",""],"I'm a bit short-tempered when I'm tired, and I sometimes get stuck for a word and give up too soon.",""],
+["Thank you for being frank. We've got a few minutes left. Is there anything you'd like to ask me?","",["Ask a good question.",""],"Yes. What do students who settle in well usually do differently in their first few weeks?",""]
+],
+"end":["Good question. I'll answer it properly by email. One tip for now: say yes to things. You'll hear from us very soon.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you ever think or dream in English?","","I've caught myself arguing in English in the shower. I win every time, which never happens in real life.",""],
+["Which subject would you take again if nobody gave you a grade?","","History. It was full of betrayals and terrible decisions, and I was too busy memorizing dates to notice.",""],
+["What word do people from your region say that others find funny?","","We call a traffic light a lighthouse, so visitors start looking around for the sea.",""],
+["Who in your family tells the stories about the old days?","","My great-aunt. Half of it can't possibly be true, but she's so sure that nobody dares argue.",""],
+["Which language would you love to wake up speaking?","","Japanese. I'd like to watch my favorite shows without reading, and find out what I've been missing.",""],
+["Did you have a teacher who changed how you saw something?","","A substitute who read us a poem instead of taking attendance. She stayed three weeks, and I still have the poem.",""],
+["Where do you feel most like yourself?","","At my grandparents' kitchen table, where nobody cares what I've achieved, only whether I've eaten.",""],
+["What do you do when you're stuck for a word?","","I describe it, wave my hands and say 'the thing for the thing' until somebody takes pity on me.",""]
+],
+"talk":{
+"topic":["A word or habit from home that says who I am","Uma palavra ou um costume de casa que diz quem eu sou"],
+"points":[
+["The word or habit","A palavra ou o costume"],
+["Who you got it from","De quem você pegou"],
+["A time somebody outside home noticed it","Uma vez em que alguém de fora notou"],
+["What it means to you now","O que significa para você agora"]
+],
+"useful":[
+["Where I come from, we...","De onde eu venho, a gente..."],
+["I'd never given it a second thought until...","Nunca tinha parado para pensar até..."],
+["It can mean anything from... to...","Pode significar de... até..."],
+["It's in my blood.","Está no sangue."],
+["For better or worse,...","Para o bem ou para o mal,..."]
+],
+"model":"I'm Lucas, I'm twenty, and I'm from a small town in Minas Gerais. Where I come from, people say 'uai'. It can mean anything from 'what?' to 'well, obviously'. I'd never given it a second thought until I went to study in Canada. There I was, speaking my most careful, well-prepared English, when somebody dropped a tray behind me. 'Uai!' I said. The whole table turned around. My roommate thought I was asking why. I tried to explain it and discovered that I couldn't. You just feel it. It's what my grandmother says when the price of beans goes up, or when you turn up unannounced. I was pretty embarrassed, and for a few weeks I tried to hold it in. No use. Sooner or later it slips out. Now my roommate says it too, completely wrong, with a strong Canadian accent. Oddly enough, that's when I stopped missing home so much.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"A new online friend asks about your accent. Talk about how you want to sound.",
+"pt":"Um amigo novo da internet pergunta sobre seu sotaque. Fale sobre como você quer soar.",
+"ask":["I like how you talk. Where's that accent from?","Do you want to sound American or British?","Has your accent ever given you away?"],
+"model":"Cheers! I'm from Belém, in the north of Brazil, so my mother tongue is Portuguese, and even in Portuguese people notice my accent. In English I reckon I'm a mix. I learned a lot of slang from games, so I say \"mate\" because of one British player, and then I say \"awesome\" like in the cartoons. I don't really want to sound like a native speaker from anywhere. I want to be intelligible and still sound like me, because it's part of my identity. And yes, it gives me away all the time, usually when I say a word ending in T and add a little extra sound. I'm working on that one."
+},
+"adult":{
+"task":"At a work conference someone asks about your English. Say what matters to you about accents.",
+"pt":"Num congresso alguém pergunta sobre seu inglês. Diga o que importa para você sobre sotaques.",
+"ask":["You're very fluent. Where did you learn your English?","Would you like to lose your accent?","Do people ever judge you for the way you speak?"],
+"model":"Thank you, that's kind. I learned at school first, but I became fluent much later, at work, on calls with people from everywhere. Very few of them were native speakers, and we all had to make ourselves intelligible. Would I like to lose my accent? I used to reckon I should. These days I'd rather keep it, because it's part of my identity and it often starts a nice conversation. What I do work on is stress and the ends of words. As for judging, it happens. Someone once assumed I was new in my job because of the way I said a word. I was a bit gutted, then I explained the whole project, slowly, and that was the end of it."
+},
+"role":["a person with an accent they like","a curious stranger who keeps guessing where it's from","explain your accent and how you want to sound"]
+},
+"write":["Write a comment about your accent for a language podcast.","Escreva um comentário sobre seu sotaque para um podcast de idiomas.","Hi, I loved the episode. My mother tongue is Portuguese and I've got what my cousin calls a thick accent. For years I tried to hide it. I copied actors, I learned their slang and I once said \"cheers, mate\" to a bus driver in Chicago, who looked worried. None of it made me more fluent. What helped was slowing down and putting the stress in the right place. Now people understand me the first time, and they often ask where I'm from. I reckon that's a good question to get. My accent gives me away, and these days I'm happy for it to."],
+"book":{
+"book":"The Understudy",
+"chapter":"No directions",
+"voice":"grace",
+"sofar":["Benny read the notebook aloud on the bus. Margo asked Ruth whether she had known that Conrad was alive, and when Ruth said yes, she walked away.","O Benny leu o caderno em voz alta no ônibus. A Margo perguntou se a Ruth sabia que o Conrad estava vivo e, quando a Ruth disse que sim, foi embora."],
+"text":[
+["By Thursday afternoon we had stopped being a company. We were five people who happened to be staying at the same motel in Sayer. Pilar took her meals to her room. Gus slept in the bus. Benny had discovered headphones, and Dot communicated by notes pushed under doors, the last of which said, \"Rehearsal is at four, attendance is in your own interest.\"",""],
+["Nobody came at four. I stood on the stage of the Sayer Grange Hall with the script, which I didn't need, and ran through the widow's lines and then the captain's, answering myself. I can do it for hours. It's so restful. There's no one to manage and no one to hurt, and I was getting along extremely well until I heard somebody at the back of the hall blow her nose.",""],
+["It was Pilar. \"You do both of them nicely,\" she said. \"You planning to sell that as an evening?\"",""],
+["\"Is she still at the gas station?\" I said.",""],
+["\"There's a room over the coffee shop. She's taken it by the week.\" Pilar came down the aisle, pulling a thread out of her sleeve. \"I'm not giving you a problem back, if that's what you're hoping. I'm just telling you. We open tomorrow and we've got no widow.\"",""],
+["\"I don't know what to say to her,\" I said.",""],
+["\"Good,\" said Pilar.",""],
+["\"Good?\"",""],
+["\"If you knew, you'd say it nicely.\" She bit off the thread. \"I liked being given the dress. I want that understood. I had a lovely time with that dress. I just don't care to find out afterwards that somebody wound me up like a toy.\"",""],
+["The gas station was twelve miles off. I asked Gus to drive me without asking after anything first. I simply knocked on the window of the bus and said, \"I need to go back to the gas station. You don't have to.\" The basil was still on the floor. It had lost three leaves. I looked at it, and then I made myself look out of the other window, and we drove the whole way like that.",""],
+["I counted mailboxes. Halfway there it began to rain, and Gus switched on the wipers, of which only one worked, and it was the one on my side. We passed a church, a tractor dealer and a sign offering fresh bait. I had a sentence ready about each of them, to make things easier between us, and I swallowed all three.",""],
+["When we got there he left the engine running. \"You could've asked how it was,\" said Gus.",""],
+["\"I could've,\" I said. \"I didn't think you'd want me to.\"",""],
+["\"I didn't,\" he said. \"Still. It's not very well.\"",""],
+["He got out an old jam jar of water, bent down with a grunt and gave the pot some. He didn't look at me while he did it. I waited in the rain until he'd finished, though no one had asked me to.",""],
+["Margo opened her door on the chain. Behind her I could see a narrow bed, her own pillow on it, and a row of eggshells on the windowsill. She didn't ask me in. She turned her head so that her right ear was in the gap, saw me notice, and turned it back with an angry little jerk. \"Well?\" she said. \"Which side would you like?\"",""],
+["I'd had twelve miles to prepare and I'd prepared nothing, on purpose. It turns out that this is not the same thing as being sincere. What came out was a mess. I said I was sorry about the bench. I said something about the pension, and then I heard that it sounded like a reason, so I said it wasn't a reason. I said I'd liked sitting on her right. I hadn't meant to say that. I said that she'd given me half an egg.",""],
+["\"This is dreadful,\" said Margo. \"Where's your breathing?\"",""],
+["\"I wanted to be him,\" I said. \"That's the reason. As long as he was missing, I could go on being him.\"",""],
+["I hadn't known that sentence was in there. It wasn't a good one to hear. Margo stayed very still behind her chain. A truck pulled in for gas, and someone shouted about pump number three, and she waited until he'd finished.",""],
+["Then she shut the door, took off the chain and opened it again.",""],
+["It was a small brown room that smelled of fried onions from downstairs. On the table by the bed she had a framed picture, face down, and a saucer with a ring in it, a big green one. She saw me looking. \"Not that ring,\" she said. \"I gave that one back. I'm not a museum.\"",""],
+["She made coffee and gave me the cup with the crack. \"He proposed in writing, you know,\" she said. \"On a napkin. He'd lost his voice from nerves. I thought it was the most charming thing I'd ever seen. Three weeks later I found another napkin, on which he'd made a few observations.\"",""],
+["\"About you?\"",""],
+["\"About how to handle me.\" She blew on her coffee. \"They were very good. That's why I gave back the ring. I couldn't think of one that was wrong.\"",""],
+["She'd played opposite him for eight seasons since then, because he was the best there was and because the rent doesn't pay itself. You can work with a man like that perfectly well, she said, provided you remember that he's always working too.",""],
+["\"Do you know the worst part? It's pleasant. Being handled by somebody who's good at it. You never have a cross word. You get the window seat. You can go for months before you notice that you haven't been surprised.\" She looked at me over the cup. \"You were getting very good.\"",""],
+["\"He's at Joan's,\" said Margo. \"His sister. I've known since the bus. Where else would he go to be fed?\" She wrote on the back of a motel receipt: Larch Hill, the house with the green gutters.",""],
+["\"Aren't you going?\" I said.",""],
+["\"He didn't leave me a book.\" She said it lightly, and then she had to do something with the coffee machine for quite a long time.",""],
+["On the way down the outside stairs I realized that I hadn't asked her to come back. I stood with my hand on the rail. It would have been easy to go up again, and I knew just which thing to say. I went and sat in the bus.",""],
+["She came back to us on Friday, in time for makeup. She told Dot that she was doing it for the rent and me that she was doing it for Dot. In the second act Benny, who hadn't said a word to me since the bus, looked past me at the fire extinguisher. I stood on the widow's right out of habit, and she walked around me, in front of the whole house, and stood where she pleased. She missed two cues. They were beautifully given.",""],
+["We had Sunday night off. On Monday Gus had the engine running at half past six, to take me to the station. I hadn't asked. The pot was back up on the dashboard, and neither of us mentioned it.",""],
+["It was two trains and a local bus, and then a long walk uphill past identical houses with identical lawns, looking at gutters. I had the notebook in my bag. I'd meant to give it back to him. I'd also meant to say several things about Margo, and I practiced them on the way up, and dropped them one by one, because each of them had a pause in it.",""],
+["The gutters were very green. There was a smell of onion soup. I rang, and somebody inside took a long time, and then the door opened and there he stood, in slippers and a brown cardigan, much smaller than I remembered, without any scarf at all.",""],
+["He looked at me. He didn't seem astonished. He felt in the pocket of the cardigan, took out a pad and a short pencil, wrote two words in block capitals and held them up.",""],
+["YOU'RE EARLY, said the pad.",""]
+],
+"words":[
+["attendance","presença","the fact of being at a meeting or class"],
+["restful","relaxante","making you feel calm and rested"],
+["sincere","sincera","saying what you really feel"],
+["provided","contanto que","only if"],
+["gutters","calhas","open pipes along a roof that carry away rain"],
+["astonished","espantado","very surprised"]
+],
+"quiz":[
+["What is Ruth doing alone in the hall?",["Saying both characters' lines herself","Writing a letter to apologize to Margo","Moving the chairs for the next show"],"O que a Ruth está fazendo sozinha no salão?",1],
+["Which reason does Ruth finally give Margo?",["She wanted to go on playing Conrad's part","She was afraid Margo would lose her pension","She had promised Dot not to say anything"],"Que motivo a Ruth finalmente dá à Margo?",18],
+["Why did Margo give back the ring?",["She found his notes on how to manage her","She discovered that he had another girlfriend","She did not want to stop working as an actress"],"Por que a Margo devolveu o anel?",24],
+["What happens when Margo comes back on Friday?",["She refuses to stand where Ruth puts her","She forgives Ruth in front of the audience","She lets Benny play her part for her"],"O que acontece quando a Margo volta na sexta?",31],
+["What is surprising about Conrad at the door?",["He seems to have been expecting her","He pretends not to know who she is","He shouts at her to go away"],"O que surpreende no Conrad à porta?",35]
+],
+"next":["What would you say to him first?","O que você diria a ele primeiro?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"a2-03",
-"can":[["compare two things","comparar duas coisas"],["shop for clothes and ask for your size","comprar roupa e pedir o seu tamanho"],["say and understand prices up to ninety","dizer e entender preços até noventa"]],
+"voices":{"wa":"sam","fm":"sam"},
+"can":[
+["compare two things","comparar duas coisas"],
+["shop for clothes and ask for your size","comprar roupa e pedir o seu tamanho"],
+["say and understand prices up to ninety","dizer e entender preços até noventa"]
+],
+"first":29,
 "words":[
 ["clothes","roupas","I need new clothes for work.","Preciso de roupas novas para o trabalho."],
 ["coat","casaco","Take your coat. It's cold outside.","Leve o casaco. Está frio lá fora."],
@@ -30,7 +36,52 @@
 ["different","diferente","The two sisters are very different.","As duas irmãs são muito diferentes."],
 ["same","mesmo, igual","We have the same phone. Look!","A gente tem o mesmo celular. Olha!"],
 ["both","os dois, ambos","I like both colors, the red and the green.","Gosto das duas cores, a vermelha e a verde."],
-["even","até, ainda","It's cold here, even in the kitchen.","Está frio aqui, até na cozinha."]
+["even","até, ainda","It's cold here, even in the kitchen.","Está frio aqui, até na cozinha."],
+["scarf","cachecol","It's so cold! Put a scarf around your neck.","Está tão frio! Ponha um cachecol no pescoço."],
+["modern","moderno","The building is very modern, with big new windows.","O prédio é muito moderno, com janelas novas enormes."],
+["medium","tamanho médio","The small is too small. Do you have a medium?","O pequeno é pequeno demais. Tem o médio?"],
+["compare","comparar","Before you buy, compare the prices online.","Antes de comprar, compare os preços na internet."],
+["percent","por cento","Today everything is twenty percent cheaper!","Hoje está tudo vinte por cento mais barato!"],
+["cowboy","de vaqueiro, cowboy","He's wearing cowboy boots, but he has no horse.","Ele está de bota de vaqueiro, mas não tem cavalo."],
+["earring","brinco","You're wearing only one earring! Did you lose one?","Você está só com um brinco! Perdeu um?"],
+["traditional","tradicional","At June parties, people wear traditional country clothes.","Nas festas juninas, as pessoas usam roupas caipiras tradicionais."],
+["although","embora, apesar de","I love these boots, although they're very old.","Adoro estas botas, embora sejam muito velhas."],
+["design","desenho, design","She draws the dresses. The design is all hers.","Ela desenha os vestidos. O design é todo dela."],
+["receive","receber","You'll receive your new jacket by Friday.","Você vai receber sua jaqueta nova até sexta."],
+["shave","barbear-se, fazer a barba","Dad has to shave before the party.","O papai tem que fazer a barba antes da festa."],
+["underwear","roupa íntima","I forgot to bring clean underwear for the weekend!","Esqueci de trazer roupa íntima limpa para o fim de semana!"],
+["golden","dourado","She wore a golden dress, bright like the sun.","Ela usou um vestido dourado, brilhante como o sol."],
+["differently","de um jeito diferente","My sister and I dress very differently.","Minha irmã e eu nos vestimos de um jeito bem diferente."],
+["option","opção","You can pay by card, but there's one more option.","Você pode pagar com cartão, mas tem mais uma opção."],
+["earn","ganhar (trabalhando)","I earn ten dollars an hour at the store.","Ganho dez dólares por hora na loja."],
+["review","avaliação","One star? Who wrote that bad review?","Uma estrela? Quem escreveu essa avaliação ruim?"],
+["diamond","diamante","Is that a real diamond on your ring?","Isso no seu anel é um diamante de verdade?"],
+["fancy","chique","It's a fancy hotel. Don't go in your gym clothes!","É um hotel chique. Não entre com roupa de academia!"],
+["unlike","ao contrário de","She loves hats, unlike me. I never wear them.","Ela ama chapéus, ao contrário de mim. Eu nunca uso."],
+["useless","inútil","This pocket is too small for anything. It's useless!","Neste bolso não cabe nada. É inútil!"],
+["rare","raro","Only ten people have this shirt. It's very rare.","Só dez pessoas têm esta camisa. É muito rara."],
+["sharp","afiado","Careful with those scissors. They're very sharp!","Cuidado com essa tesoura. Está muito afiada!"],
+["rather","bastante, um tanto","This coat is rather big. Where are my hands?","Este casaco está um tanto grande. Cadê minhas mãos?"],
+["sort","tipo","What sort of shoes do you wear to dance?","Que tipo de sapato você usa para dançar?"],
+["attractive","atraente","The price is very attractive: only five dollars.","O preço é muito atraente: só cinco dólares."],
+["mix","misturar","Don't mix red socks with white shirts!","Não misture meias vermelhas com camisas brancas!"],
+["inch","polegada","One inch is about two and a half centimeters.","Uma polegada tem uns dois centímetros e meio."],
+["embarrassed","com vergonha","My pants broke at school. I was so embarrassed!","Minha calça rasgou na escola. Fiquei morrendo de vergonha!"],
+["bet","apostar","I bet you five dollars he'll wear that shirt again.","Aposto cinco dólares que ele vai usar aquela camisa de novo."],
+["natural","natural","This red hair is natural. I was born with it!","Este cabelo ruivo é natural. Nasci com ele!"],
+["fabulous","fabuloso","You look fabulous! Like a movie star!","Você está fabulosa! Parece uma estrela de cinema!"],
+["perfectly","perfeitamente","Try it on. Look, it fits perfectly!","Experimente. Olha, serve perfeitamente!"],
+["plus","mais (somando)","The shirt is ten dollars, plus two for tax.","A camisa é dez dólares, mais dois de imposto."],
+["exchange","trocar (na loja)","The size is wrong. Can I exchange it?","O tamanho está errado. Posso trocar?"],
+["model","modelo","She's a model, so people take her picture all day.","Ela é modelo, então tiram foto dela o dia todo."],
+["clearly","claramente","That's clearly your dad's jacket. It's huge!","Essa é claramente a jaqueta do seu pai. Está enorme!"],
+["mostly","na maioria, principalmente","My clothes are mostly black, but I have one yellow sock.","Minhas roupas são na maioria pretas, mas tenho uma meia amarela."],
+["lower","baixar, abaixar","Fifty? That's too much. Can you lower the price?","Cinquenta? É muito. Você pode baixar o preço?"],
+["extremely","extremamente","These jeans are extremely small. I can't sit down!","Esta calça jeans está extremamente pequena. Não consigo sentar!"],
+["window shopping","olhar vitrines","No money today, so we're just window shopping.","Sem dinheiro hoje, então estamos só olhando vitrines."],
+["on sale","em promoção","These shoes were on sale, half price!","Esses sapatos estavam em promoção, pela metade do preço!"],
+["a pair of","um par de","I need a pair of gloves for the winter.","Preciso de um par de luvas para o inverno."],
+["go with","combinar com","Does this green tie go with my shirt?","Essa gravata verde combina com a minha camisa?"]
 ],
 "chunks":[
 ["How much does it cost?","Quanto custa?"],
@@ -67,12 +118,20 @@
 ["Why does Nina need a coat?",["It's getting cold.","She has a party.","She lost her old coat on the bus."],"Por que a Nina precisa de um casaco?"],
 ["How much is the black coat?",["Ninety dollars","Nineteen dollars","Forty dollars"],"Quanto custa o casaco preto?"],
 ["Who has the same red coat?",["Leo","Grace","Nina's mom"],"Quem tem o mesmo casaco vermelho?"]
-]},
+]
+},
 "pattern":{
 "name":"Bigger, better, more expensive than",
 "en":"To compare, add -er to most short words: cheaper, bigger. Use more with long words: more expensive. Good becomes better and bad becomes worse. Then use than.",
 "pt":"Para comparar, a maioria das palavras curtas ganha -er no final: cheap vira cheaper, big vira bigger. Palavras longas levam more antes: more expensive. Nunca use os dois juntos. Algumas mudam totalmente: good vira better e bad vira worse. O nosso \"do que\" é than, e para dizer \"tão quanto\" use as... as.",
-"table":[["It's cheaper than that one.","É mais barato que aquele."],["This one is bigger.","Este é maior."],["It's more expensive.","É mais caro."],["Red is better than black.","Vermelho é melhor que preto."],["Winter is worse.","O inverno é pior."],["It's not as cold as yesterday.","Não está tão frio quanto ontem."]],
+"table":[
+["It's cheaper than that one.","É mais barato que aquele."],
+["This one is bigger.","Este é maior."],
+["It's more expensive.","É mais caro."],
+["Red is better than black.","Vermelho é melhor que preto."],
+["Winter is worse.","O inverno é pior."],
+["It's not as cold as yesterday.","Não está tão frio quanto ontem."]
+],
 "traps":[
 ["This coat is more cheap.","This coat is cheaper.","Palavra curta usa -er, sem more."],
 ["She's taller that me.","She's taller than me.","O \"que\" de comparação é than, não that."],
@@ -89,12 +148,150 @@
 ["A: Is the dress fifty dollars? B: No, it's ___ than that. It's forty.",["less","few","small"]],
 ["My old phone was bad, but this one is even ___.",["worse","badder","more bad"]],
 ["The two shirts are the ___ color.",["same","equal of","as"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"It isn't as warm as it looks.",
+"en":"As ... as says two things are equal in some way. Not as ... as says the first one has less of it. Put the simple adjective in the middle. The same as compares things that are equal, with no adjective.",
+"pt":"As ... as é o nosso tão quanto: as cheap as, tão barato quanto. No meio vai o adjetivo simples, sem -er e sem more. Not as ... as quer dizer não tão quanto, e soa mais gentil do que dizer que uma coisa é pior. Para igual a, use the same as, sempre com the e com as, nunca com than nem com of.",
+"table":[
+["This scarf is as soft as my blanket.","Este cachecol é tão macio quanto meu cobertor."],
+["The coat isn't as warm as it looks.","O casaco não é tão quente quanto parece."],
+["My earrings weren't as expensive as yours.","Meus brincos não foram tão caros quanto os seus."],
+["Is the medium as big as the large?","O médio é tão grande quanto o grande?"],
+["Your hat is the same as mine.","Seu chapéu é igual ao meu."],
+["They're the same color as the sky.","Eles são da mesma cor do céu."],
+["I don't spend as much as my sister.","Eu não gasto tanto quanto minha irmã."]
+],
+"traps":[
+["This ring is as expensive than a bike.","This ring is as expensive as a bike.","Depois de as vem outro as. Than é só para more e -er."],
+["My boots aren't as newer as yours.","My boots aren't as new as yours.","Entre os dois as, o adjetivo fica simples."],
+["Her dress is the same of mine.","Her dress is the same as mine.","Igual a é the same as."]
+],
+"drills":[
+["My old sneakers are as comfortable ___ slippers.",["as","than","like"]],
+["This jacket is cheaper ___ the black one.",["than","as","of"]],
+["The fake diamond looks as ___ as the real one.",["pretty","prettier","prettiest"]],
+["Your scarf is the same ___ my grandma's!",["as","than","that"]],
+["Jack is only ten, but he's as ___ as his mother.",["tall","taller","tallest"]],
+["The sweater costs eighty dollars. The shirt costs twenty. The shirt isn't as ___ as the sweater.",["expensive","cheap","more expensive"]],
+["I have two pairs of jeans, and Laura has ten. I don't have as ___ jeans as Laura.",["many","much","more"]],
+["A: Is the blue dress nicer? B: No, it isn't as nice ___ the red one.",["as","than","that"]],
+["We bought the same earrings ___ you. Sorry!",["as","than","of"]],
+["This store is very fancy, but the clothes aren't ___ good as they look.",["as","more","much"]],
+["My new boots are ___ comfortable than the old ones. My feet hurt!",["less","as","so"]],
+["Nobody in my family spends as ___ money on hats as my uncle.",["much","many","more"]]
+],
+"change":[
+{
+"do":["Use not as ... as.","Use not as ... as."],
+"items":[
+["Silver is cheaper than gold.",["Silver isn't as expensive as gold.","Silver is not as expensive as gold.","Gold isn't as cheap as silver.","Gold is not as cheap as silver."]],
+["My bag is smaller than yours.",["My bag isn't as big as yours.","My bag is not as big as yours.","Your bag isn't as small as mine.","Your bag is not as small as mine."]],
+["Ben is older than Anna.",["Anna isn't as old as Ben.","Anna is not as old as Ben.","Ben isn't as young as Anna.","Ben is not as young as Anna."]]
+]
+},
+{
+"do":["Say they are equal. Use as ... as.","Diga que são iguais. Use as ... as."],
+"items":[
+["The hat is old. The coat is old too.",["The hat is as old as the coat.","The coat is as old as the hat."]],
+["Rita is elegant. Her mother is elegant too.",["Rita is as elegant as her mother.","Her mother is as elegant as Rita."]],
+["This ring is small. That ring is small too.",["This ring is as small as that ring.","This ring is as small as that one.","That ring is as small as this ring.","That ring is as small as this one."]]
+]
+}
+],
+"oral":{
+"do":["Disagree politely: No, it isn't as ... as that.","Discorde com gentileza: No, it isn't as ... as that."],
+"items":[
+["The blue coat is warm.","No, it isn't as warm as that.","Não, não é tão quente assim."],
+["That watch is expensive.","No, it isn't as expensive as that.","Não, não é tão caro assim."],
+["My old jacket is ugly.","No, it isn't as ugly as that.","Não, não é tão feia assim."],
+["The store is far.","No, it isn't as far as that.","Não, não é tão longe assim."],
+["This dress is long.","No, it isn't as long as that.","Não, não é tão comprido assim."],
+["The traffic is bad today.","No, it isn't as bad as that.","Não, não está tão ruim assim."],
+["Leo's bike is old.","No, it isn't as old as that.","Não, não é tão velha assim."],
+["The exam is difficult.","No, it isn't as difficult as that.","Não, não é tão difícil assim."]
+]
+}
+},
+{
+"name":"I like both, but neither fits.",
+"en":"Use these for two things or people. Both means the two. Neither means not one and not the other. In a sentence with not, use either. To agree: Me too after a yes sentence, Me neither after a no sentence.",
+"pt":"Both é os dois: I like both. Neither é nenhum dos dois e já é negativo, então o verbo fica afirmativo: Neither fits. Se a frase já tem not, use either: I don't like either. Para concordar, o português usa eu também para sim e eu também não para não. Em inglês são Me too e Me neither.",
+"table":[
+["Both shirts are on sale.","As duas camisas estão em promoção."],
+["I tried two hats. Neither fits me.","Experimentei dois chapéus. Nenhum serve em mim."],
+["Neither of them is my size.","Nenhum dos dois é do meu tamanho."],
+["I don't like either color.","Não gosto de nenhuma das duas cores."],
+["A: Which scarf? B: Either one is fine.","A: Qual cachecol? B: Qualquer um dos dois está bom."],
+["I love this store. Me too.","Adoro esta loja. Eu também."],
+["I don't have money. Me neither.","Não tenho dinheiro. Eu também não."]
+],
+"traps":[
+["Both of them doesn't fit.","Neither of them fits.","Os dois não servem é Neither of them: nenhum dos dois."],
+["I didn't buy neither.","I didn't buy either.","Com didn't, use either."],
+["I can't find my size. Me too.","I can't find my size. Me neither.","Para concordar com uma frase negativa, é Me neither."]
+],
+"drills":[
+["I have two belts, and ___ of them are old.",["both","every","all two"]],
+["The black dress is $90 and the green one is $95. I can't pay that, so I'm buying ___.",["neither","both","either"]],
+["I tried the two coats, but I didn't like ___.",["either","neither","both of"]],
+["A: I love window shopping. B: Me ___. Let's look!",["too","neither","either"]],
+["A: I don't wear earrings. B: Me ___.",["neither","too","both"]],
+["___ my parents wear glasses. Mom has red ones and Dad has black ones.",["Both","Neither","Either"]],
+["A: Do you want the gold ring or the silver one? B: ___ one. You choose.",["Either","Neither","Both"]],
+["A: Is the red bag or the blue bag yours? B: ___. Mine is green.",["Neither","Both","Either"]],
+["Both boots ___ too big for Emma.",["are","is","has"]],
+["Neither shoe ___ me. They're too small.",["fits","don't fit","fit not"]],
+["This hat isn't as nice ___ that one, but both are cheap.",["as","than","of"]],
+["I looked at two jackets and bought ___: one for me and one for my brother.",["both","neither","either"]]
+],
+"change":[
+{
+"do":["Join the two sentences with Both.","Junte as duas frases com Both."],
+"items":[
+["Kim has a cowboy hat. Ivan has a cowboy hat.",["Both Kim and Ivan have a cowboy hat.","Kim and Ivan both have a cowboy hat.","Both Kim and Ivan have cowboy hats.","Kim and Ivan both have cowboy hats."]],
+["The skirt is new. The blouse is new.",["Both the skirt and the blouse are new.","The skirt and the blouse are both new.","Both the skirt and blouse are new."]],
+["Maria likes green. Victor likes green.",["Both Maria and Victor like green.","Maria and Victor both like green."]]
+]
+},
+{
+"do":["Agree: write Me too or Me neither.","Concorde: escreva Me too ou Me neither."],
+"items":[
+["I'm looking for a cheap coat.",["Me too."]],
+["I can't wear wool.",["Me neither."]],
+["I didn't bring any money.",["Me neither."]]
+]
+}
+],
+"oral":{
+"do":["Agree with me: Me too or Me neither.","Concorde comigo: Me too ou Me neither."],
+"items":[
+["I love that dress.","Me too.","Eu também."],
+["I don't like pink.","Me neither.","Eu também não."],
+["I never wear a tie.","Me neither.","Eu também não."],
+["I need new socks.","Me too.","Eu também."],
+["I can't try it on here.","Me neither.","Eu também não."],
+["I bought something on sale.","Me too.","Eu também."],
+["I don't have a fancy suit.","Me neither.","Eu também não."],
+["I'm a bit embarrassed.","Me too.","Eu também."]
+]
+}
+}
+],
 "sound":{
 "name":"Fifteen or fifty?",
 "en":"When you say fifteen alone, the last part is long and strong, and you hear the N. In fifty, the first part is strong and the end is short and soft.",
 "pt":"Treze e trinta, quinze e cinquenta: aqui um erro custa dinheiro. Nos números com -teen (13 a 19), force o final, \"fif-TIIN\", e encoste a língua no n. Nos números com -ty (20 a 90), a força vai no começo, \"FIF-ti\", e o final é curtinho. Em thirty, forty e eighty, o t costuma soar como o r de \"caro\". Antes de outra palavra (fifteen dollars), a força do -teen pode ir para o começo. Aí o que ajuda é o t bem claro e o n do final.",
-"pairs":[["thirteen","thirty"],["fourteen","forty"],["fifteen","fifty"],["sixteen","sixty"],["eighteen","eighty"],["nineteen","ninety"]],
+"pairs":[
+["thirteen","thirty"],
+["fourteen","forty"],
+["fifteen","fifty"],
+["sixteen","sixty"],
+["eighteen","eighty"],
+["nineteen","ninety"]
+],
 "say":["It's fifteen dollars.","No, not fifty. Fifteen.","The hat is thirteen and the shirt is thirty.","My mom is forty and my brother is fourteen.","I had ninety dollars, I spent nineteen, and now I have seventy-one."]
 },
 "story":{
@@ -112,11 +309,392 @@
 ["How much was the pink coat?",["Thirty dollars","Thirteen dollars","A hundred dollars"],"Quanto custou o casaco rosa?"],
 ["What happened when winter got worse?",["People stopped talking about the coat.","Luis went back to Peru.","He bought a black coat."],"O que aconteceu quando o inverno piorou?"],
 ["Why doesn't Luis buy a new coat now?",["He likes being the pink man.","He doesn't have money.","The store is closed."],"Por que o Luis não compra um casaco novo agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"ad",
+"title":"The sale that changes every hour",
+"intro":["You hear an ad on the radio. Listen for the times and the prices. Find out why the last hour is so cheap.","Você ouve um anúncio no rádio. Preste atenção nos horários e preços. Descubra por que a última hora é tão barata."],
+"people":{"Announcer":"maya"},
+"before":[
+["second-hand","de segunda mão"],
+["half price","metade do preço"],
+["prize","prêmio"],
+["change","mudar"],
+["curtain","cortina"]
+],
+"lines":[
+["Announcer","Do you like clothes? Do you like money? Me too!","Você gosta de roupa? Gosta de dinheiro? Eu também!"],
+["Announcer","This Saturday there's a big second-hand sale at Harbor School.","Neste sábado tem um grande bazar de usados na Escola Harbor."],
+["Announcer","Coats, scarves, earrings, fancy dresses and two cowboy hats.","Casacos, cachecóis, brincos, vestidos chiques e dois chapéus de cowboy."],
+["Announcer","Some things are very old. Some are as good as new, or almost.","Algumas coisas são bem velhas. Outras estão como novas, ou quase."],
+["Announcer","And the prices change all day, so listen carefully.","E os preços mudam o dia todo, então preste atenção."],
+["Announcer","From nine to ten, everything is ten percent cheaper.","Das nove às dez, tudo fica dez por cento mais barato."],
+["Announcer","From ten to eleven, it's thirty percent.","Das dez às onze, são trinta por cento."],
+["Announcer","From eleven until noon, everything is half price.","Das onze ao meio-dia, tudo pela metade do preço."],
+["Announcer","Everything? Well, not the earrings. And not the diamond.","Tudo? Bem, os brincos não. E o diamante também não."],
+["Announcer","Yes, there's a diamond. It's rather small. Okay, it's extremely small.","Sim, tem um diamante. É bem pequeno. Tá, é extremamente pequeno."],
+["Announcer","We don't sell underwear. Please, please don't bring it.","Não vendemos roupa íntima. Por favor, não tragam."],
+["Announcer","We don't sell old pillows, either. Don't ask.","Também não vendemos travesseiro usado. Nem perguntem."],
+["Announcer","And listen to this. At eleven there's also a competition for the strangest hat.","E escutem essa. Às onze tem também um concurso do chapéu mais estranho."],
+["Announcer","The prize is a golden scarf. It isn't really gold.","O prêmio é um cachecol dourado. Não é ouro de verdade."],
+["Announcer","It isn't really a scarf, either. It was a curtain.","Também não é um cachecol de verdade. Era uma cortina."],
+["Announcer","And from noon to one, everything is ninety percent cheaper.","E do meio-dia à uma, tudo fica noventa por cento mais barato."],
+["Announcer","Why so cheap? Because my mother gets there at one o'clock.","Por que tão barato? Porque a minha mãe chega à uma."],
+["Announcer","A lot of these clothes are hers. She doesn't know about the sale.","Muitas dessas roupas são dela. Ela não sabe do bazar."],
+["Announcer","So come early, pay, say thank you and run.","Então venham cedo, paguem, agradeçam e corram."],
+["Announcer","And Mom, I hope you aren't listening to the radio.","E, mãe, espero que você não esteja ouvindo rádio."]
+],
+"gist":[
+["What is the ad for?",["A sale of used clothes","A new clothes store","A fashion show at a school"],"O anúncio é sobre o quê?"],
+["What is the speaker's secret?",["She is selling her mother's clothes.","The diamond is not a real one.","She wants the prize for herself."],"Qual é o segredo da locutora?"]
+],
+"detail":[
+["What is at the sale?",["Two cowboy hats","Two golden coats","New underwear"],"O que tem no bazar?",1,3],
+["When is everything thirty percent cheaper?",["From ten to eleven","From nine to ten","From eleven to noon"],"Quando tudo fica trinta por cento mais barato?",4,6],
+["What is not half price?",["The earrings","The dresses","The coats"],"O que não fica pela metade do preço?",7,11],
+["What was the prize before?",["A curtain","A dress","A hat"],"O que era o prêmio antes?",12,14],
+["What happens at one o'clock?",["Her mother arrives.","The school closes.","The competition starts."],"O que acontece à uma hora?",15,16],
+["What does her mother not know?",["That there is a sale","Where the school is","That the radio is on"],"O que a mãe dela não sabe?",17,19]
+],
+"catch":[
+[1,"there's a"],
+[3,"as good as"],
+[7,"half price"],
+[14,"It was a"],
+[16,"gets there at"],
+[17,"A lot of"]
+],
+"fast":[
+[3,"as good as new","az-gu-daz-niu","Os dois as são fracos, e o d de good liga no segundo as."],
+[8,"not the earrings","nót-di-ír-rings","The antes de vogal soa di e gruda em earrings."],
+[17,"A lot of","a-ló-da","O t vira um r de caro, e of fica bem fraco."]
+],
+"talk":[
+["Do you buy second-hand clothes?","Você compra roupa usada?","Yes, sometimes. They're cheaper than new clothes. My best jacket is second-hand, and it's as good as new. Nobody believes me.","Às vezes. É mais barata que roupa nova. Minha melhor jaqueta é usada e está como nova. Ninguém acredita em mim."],
+["Do you buy things on sale or at the normal price?","Você compra as coisas em promoção ou pelo preço normal?","I do both. I buy shoes on sale, but not pants, because pants on sale never fit me. My legs are too long.","Faço os dois. Compro sapato em promoção, mas calça não, porque calça em promoção nunca serve. Minhas pernas são compridas demais."]
+]
+},
+{
+"kind":"shopping",
+"title":"A present with no receipt",
+"intro":["George goes into a clothes store with a present that he got. Find out what is strange about it.","O George entra numa loja de roupas com um presente que ganhou. Descubra o que há de estranho nele."],
+"people":{"Shop assistant":"nina","George":"george"},
+"before":[
+["receipt","recibo, nota"],
+["sweater","suéter"],
+["pocket","bolso"],
+["car key","chave do carro"],
+["aunt","tia"]
+],
+"lines":[
+["Shop assistant","Hi there! Can I help you?","Olá! Posso ajudar?"],
+["George","Yes, please. I want to exchange this sweater. It was a present.","Sim, por favor. Quero trocar este suéter. Foi presente."],
+["Shop assistant","Sure. Do you have the receipt?","Claro. O senhor tem o recibo?"],
+["George","No, I don't. But the sweater was in your bag.","Não tenho. Mas o suéter estava na sacola de vocês."],
+["Shop assistant","Okay. And what's wrong with it?","Certo. E qual é o problema com ele?"],
+["George","It's too small. Look, I can't move in it.","Está pequeno demais. Olha, não consigo me mexer."],
+["Shop assistant","Hmm. Try this one. It's a medium.","Hum. Experimente este. É tamanho médio."],
+["George","It's as small as the other one.","É tão pequeno quanto o outro."],
+["Shop assistant","And this large one?","E este grande?"],
+["George","Now it's too big. Neither of them fits.","Agora está grande demais. Nenhum dos dois serve."],
+["Shop assistant","It looks like a dress on you.","No senhor, parece um vestido."],
+["George","Thank you very much.","Muito obrigado."],
+["Shop assistant","We have sweaters in blue and in gray. Both are nice.","Temos suéteres em azul e em cinza. Os dois são bonitos."],
+["George","I like the gray one.","Gosto do cinza."],
+["Shop assistant","Me too. But wait. Let me look at your sweater.","Eu também. Mas espere. Deixe-me ver o seu suéter."],
+["Shop assistant","Sir, this isn't our brand. And it isn't new.","Senhor, esta não é a nossa marca. E não é novo."],
+["George","Not new? My aunt gave it to me yesterday.","Não é novo? Minha tia me deu ontem."],
+["Shop assistant","There's a hole in it. And there's something in the pocket.","Tem um furo nele. E tem alguma coisa no bolso."],
+["George","What is it?","O que é?"],
+["Shop assistant","A car key. With a little dog on it.","Uma chave de carro. Com um cachorrinho."],
+["George","That's my key! I lost it in April!","É a minha chave! Perdi em abril!"],
+["Shop assistant","So this is your sweater.","Então este suéter é seu."],
+["George","It's my old one. I put it in your bag this morning.","É o meu suéter velho. Coloquei ele na sacola de vocês hoje de manhã."],
+["George","The new one is on my chair at home.","O novo está na minha cadeira, em casa."],
+["Shop assistant","Well, do you want to exchange it?","Bem, o senhor quer trocar?"],
+["George","No, thank you. This one found my car.","Não, obrigado. Este achou o meu carro."]
+],
+"gist":[
+["What does George want to do at first?",["Change a sweater","Buy a present","Find his car"],"O que o George quer fazer no começo?"],
+["Whose sweater is in the bag?",["His own old one","His aunt's","Another customer's"],"De quem é o suéter que está na sacola?"]
+],
+"detail":[
+["What does George not have?",["The receipt","The bag","The sweater"],"O que o George não tem?",1,3],
+["What is wrong with the sweater?",["It's too small.","It's the wrong color.","It's too long."],"O que há de errado com o suéter?",4,7],
+["What happens with the large size?",["It's too big.","It fits well.","It costs too much."],"O que acontece com o tamanho grande?",8,11],
+["Which color does George like?",["Gray","Blue","Green"],"De que cor o George gosta?",12,14],
+["What is in the pocket?",["A car key","A receipt","Some money"],"O que há no bolso?",15,20],
+["Where is the new sweater?",["On a chair at George's home","In a bag at the store","At his aunt's house"],"Onde está o suéter novo?",21,25]
+],
+"catch":[
+[5,"can't move"],
+[7,"as small as"],
+[9,"Neither of them"],
+[15,"isn't our"],
+[17,"in the pocket"],
+[22,"put it in"]
+],
+"fast":[
+[1,"want to","uón-ta","Os dois t viram um só, e to fica bem fraco."],
+[9,"Neither of them","nai-da-rov-dem","O George é britânico: ele diz nai, e não ni. O r no fim de neither liga em of."],
+[22,"put it in","pu-ti-tin","O t de put liga em it, e o t de it liga em in. Na voz britânica do George, os dois continuam com som de t."]
+],
+"talk":[
+["What do you do with a present that doesn't fit?","O que você faz com um presente que não serve?","I take it to the store and exchange it. But with my grandmother's presents I say thank you and keep them.","Levo à loja e troco. Mas os presentes da minha avó eu agradeço e guardo."],
+["Did you ever lose something in your clothes?","Você já perdeu alguma coisa na roupa?","Yes, I did. I lost ten dollars, and then I found it in my winter coat. It was a great day.","Já. Perdi dez dólares e depois achei no casaco de inverno. Foi um ótimo dia."]
+]
+}
+],
+"reading":{
+"kind":"review",
+"title":"Sunny Step sneakers: two opinions",
+"voice":"maya",
+"text":[
+["Sunny Step Classic sneakers. Price: $45, on sale from $60. Colors: white, green or banana.","Tênis Sunny Step Classic. Preço: 45 dólares, em promoção (era 60). Cores: branco, verde ou banana."],
+["Five stars. \"Better than my old expensive ones!\" by Rita","Cinco estrelas. \"Melhores que os meus antigos, que eram caros!\", por Rita"],
+["I didn't expect much, because these sneakers are so cheap. I was wrong. They are light and soft, and they fit perfectly. I walk to work, and my feet are as happy at night as in the morning. I got the green pair. It goes with everything, even my black dress. They arrived in two days. My sister wants a pair too.","Eu não esperava muito, porque este tênis é tão barato. Eu estava enganada. Ele é leve e macio, e serve perfeitamente. Vou a pé para o trabalho, e meus pés estão tão felizes à noite quanto de manhã. Peguei o par verde. Combina com tudo, até com meu vestido preto. Chegou em dois dias. Minha irmã também quer um par."],
+["Two stars. \"Not the shoes in the picture\" by Victor","Duas estrelas. \"Não é o sapato da foto\", por Victor"],
+["I wanted simple white sneakers for my new job. These are not white. They are yellow! Extremely yellow. People can see my feet from very far away. And they are too big. I usually wear a nine, but these are much too long for my feet. The delivery was slow too: eight days. I wanted to send them back, but I threw away the box.","Eu queria um tênis branco simples para o meu novo emprego. Este não é branco. É amarelo! Extremamente amarelo. As pessoas enxergam meus pés de muito longe. E é grande demais. Geralmente calço nove, mas este é comprido demais para os meus pés. A entrega também demorou: oito dias. Eu queria devolver, mas joguei a caixa fora."],
+["Answer from the Sunny Step store:","Resposta da loja Sunny Step:"],
+["Dear Victor, we are sorry about the long wait. We checked your order. You bought a size ten, not a nine. And the color you chose is called banana. It is rather yellow, like a banana. We can't change the color of a banana, but we can change your shoes. You don't need the box. Just bring them to our store.","Caro Victor, sentimos muito pela demora. Conferimos o seu pedido. Você comprou tamanho dez, não nove. E a cor que você escolheu se chama banana. Ela é bem amarela, como uma banana. Não podemos mudar a cor de uma banana, mas podemos trocar o seu tênis. Você não precisa da caixa. É só levá-lo à nossa loja."],
+["Victor's answer: Thank you. I am really embarrassed. But don't change them. A girl at work says they are fabulous.","Resposta do Victor: Obrigado. Estou com muita vergonha. Mas não precisa trocar. Uma garota do trabalho diz que eles são fabulosos."]
+],
+"before":[
+["sneakers","tênis"],
+["feet","pés"],
+["expect","esperar (contar com)"],
+["light","leve"],
+["order","pedido"],
+["threw away","joguei fora"]
+],
+"gist":[
+["What do Rita and Victor think of the shoes at first?",["One loves them and one doesn't.","Both love them very much.","Neither of them likes them."],"O que a Rita e o Victor acham do tênis no começo?"],
+["What was the real problem with Victor's pair?",["He made mistakes when he ordered.","The store sent him the wrong pair.","The picture showed a different shoe."],"Qual era o verdadeiro problema do par do Victor?"]
+],
+"detail":[
+["How much money can you save on the sneakers now?",["Fifteen dollars","Forty-five dollars","Sixty dollars"],"Quanto dá para economizar no tênis agora?",0],
+["Why was Rita surprised?",["The cheap shoes were very good.","The green color was very dark.","The shoes were very expensive."],"Por que a Rita ficou surpresa?",2],
+["How do Rita's feet feel after work?",["Just as good as before work","Much more tired than before","A little hurt and very hot"],"Como os pés da Rita ficam depois do trabalho?",2],
+["Who got the shoes faster, and how much faster?",["Rita, by six days","Victor, by six days","Rita, by two days"],"Quem recebeu o tênis mais rápido, e com quantos dias de diferença?",4],
+["Why didn't Victor send the shoes back?",["He didn't have the box anymore.","He didn't have the time for it.","He didn't know the store's address."],"Por que o Victor não devolveu o tênis?",4],
+["What does the store offer Victor?",["A different pair of shoes","All his money and a gift","A new box by mail"],"O que a loja oferece ao Victor?",6],
+["Why does Victor want to keep the shoes now?",["A person at his job likes them.","The store gave him a lower price.","They fit him better after a week."],"Por que agora o Victor quer ficar com o tênis?",7]
+],
+"truth":[
+["The sneakers are cheaper than before.","O tênis está mais barato que antes.","true","Estava 60 e agora está 45: on sale."],
+["Rita's sister bought a green pair.","A irmã da Rita comprou um par verde.","not said","O texto diz que ela quer um par, mas não que comprou nem a cor."],
+["Victor's shoes are one size bigger than his usual size.","O tênis do Victor é um número maior que o dele.","true","Ele calça nove e comprou dez."],
+["The store says the mistake was theirs.","A loja diz que o erro foi dela.","false","Ela explica que o Victor escolheu o tamanho e a cor."],
+["Victor wants new shoes from the store.","O Victor quer outro par da loja.","false","Ele escreve: don't change them."]
+],
+"guess":[
+["soft",2,["macios","duros","pesados"]],
+["goes with",2,["combina com","sai com","anda até"]],
+["slow",4,["demorada","barata","errada"]],
+["embarrassed",7,["com vergonha","com raiva","com sono"]]
+],
+"talk":[
+["Do you read reviews before you buy something?","Você lê avaliações antes de comprar alguma coisa?","Yes, I do. I always read the bad ones first, because they are more interesting.","Sim. Sempre leio as ruins primeiro, porque são mais interessantes."],
+["What color of shoes is too much for you?","Que cor de sapato é um exagero para você?","Orange, I think. I like black or white, because they go with all my clothes.","Laranja, eu acho. Gosto de preto ou branco, porque combinam com toda a minha roupa."]
+]
+},
+"writing":{
+"kind":"ad",
+"title":["Selling a costume online","Vendendo uma fantasia pela internet"],
+"situation":["Victor was a cowboy at one party, and now he wants to sell the costume on a website.","O Victor foi de caubói a uma única festa e agora quer vender a fantasia num site."],
+"model":[
+["Say what you are selling in a title.","Diga o que está vendendo num título.","FOR SALE: cowboy costume, almost new"],
+["Describe it: parts, color and size.","Descreva: peças, cor e tamanho.","A brown hat, a red shirt and a pair of boots with golden stars. The shirt is a medium, and the boots are size ten."],
+["Say how old it is and how much you used it.","Diga quanto tempo tem e quanto foi usado.","I bought everything last year and wore it only once. It looks as good as new."],
+["Explain why you are selling.","Explique por que está vendendo.","Why am I selling it? My friends say I am not a very good cowboy. My horse is a bicycle."],
+["Give the price and how to get it.","Dê o preço e como retirar.","$25 for everything. You can get it at my home or at the bus station. Send me a message!"]
+],
+"modelPt":"VENDO: fantasia de caubói, quase nova. Um chapéu marrom, uma camisa vermelha e um par de botas com estrelas douradas. A camisa é tamanho M, e as botas são número dez. Comprei tudo no ano passado e usei só uma vez. Está praticamente nova. Por que estou vendendo? Meus amigos dizem que não sou um caubói muito bom. Meu cavalo é uma bicicleta. 25 dólares por tudo. Pode retirar na minha casa ou na rodoviária. Me mande uma mensagem!",
+"phrases":[
+["For sale:...","Vende-se:..."],
+["It is almost new. I wore it only once.","Está quase novo. Usei só uma vez."],
+["It is made of...","É feito de..."],
+["It has a small mark on...","Tem uma marquinha em..."],
+["It looks as good as new.","Parece novo."],
+["I am selling it because...","Estou vendendo porque..."],
+["$... or best price","... dólares ou a melhor oferta"],
+["Send me a message.","Me mande uma mensagem."]
+],
+"correct":[
+["I used this dress only one time.",["I wore this dress only once.","I only wore this dress once.","I wore this dress only one time.","I only wore this dress one time.","I have only worn this dress once.","I have worn this dress only once.","I have only worn this dress one time."],"Para roupa no corpo, o verbo é wear: wore."],
+["The boots are as good than new ones.",["The boots are as good as new ones.","The boots are as good as new."],"A comparação de igualdade é as... as."],
+["The jacket doesn't serve me anymore.",["The jacket doesn't fit me anymore.","This jacket doesn't fit me anymore.","The jacket doesn't fit me any more.","This jacket doesn't fit me any more."],"Roupa que serve é fit. Serve é servir comida ou pessoas."],
+["Both of the shoes is very clean.",["Both of the shoes are very clean.","Both shoes are very clean.","Both the shoes are very clean."],"Both são dois, então o verbo é are."],
+["It costed $50 in the store.",["It cost $50 in the store.","It cost $50 at the store."],"O passado de cost é cost, sem ed."],
+["I'm selling a black pants.",["I'm selling black pants.","I'm selling a pair of black pants.","I'm selling some black pants.","I'm selling a black pair of pants."],"Pants é plural: sem a. Para uma só, a pair of."]
+],
+"change":[
+{
+"do":["Make one sentence with not as... as.","Faça uma frase com not as... as."],
+"items":[
+["The red bag is big. The green bag is bigger.",["The red bag is not as big as the green bag.","The red bag is not as big as the green one."]],
+["My hat is old. Your hat is older.",["My hat is not as old as your hat.","My hat is not as old as yours."]],
+["This coat is warm. That coat is warmer.",["This coat is not as warm as that coat.","This coat is not as warm as that one."]]
+]
+},
+{
+"do":["Put the two sentences together with both or neither.","Junte as duas frases com both ou neither."],
+"items":[
+["The hat is new. The shirt is new.",["Both the hat and the shirt are new.","Both the shirt and the hat are new.","The hat and the shirt are both new."]],
+["The red coat doesn't fit. The blue coat doesn't fit.",["Neither coat fits.","Neither of them fits.","Neither of the coats fits.","Neither the red coat nor the blue coat fits.","Neither of the coats fit.","Neither the red coat nor the blue one fits.","Neither of them fit."]],
+["Anna likes the boots. Jack likes the boots.",["Both Anna and Jack like the boots.","Anna and Jack both like the boots."]]
+]
+}
+],
+"plan":[
+["What do you want to sell?","O que você quer vender?"],
+["What color and size is it?","Qual é a cor e o tamanho?"],
+["How old is it, and how often did you wear it?","Quanto tempo tem, e quantas vezes você usou?"],
+["Why are you selling it, and for how much?","Por que está vendendo, e por quanto?"]
+],
+"task":["Sell one thing from your closet: a jacket, a dress, sneakers or a party costume. Give the size, color, age, reason and price.","Venda uma peça do seu armário: jaqueta, vestido, tênis ou fantasia. Diga tamanho, cor, tempo de uso, motivo e preço."],
+"length":[50,80],
+"use":["For sale","size","I wore","because","It was"],
+"check":[
+["Can a buyer see the thing, the size and the price fast?","Quem compra vê rápido a peça, o tamanho e o preço?"],
+["Did you say the color and how old it is?","Você disse a cor e há quanto tempo tem a peça?"],
+["Is the reason for selling there?","O motivo da venda está lá?"],
+["Is it honest about old or broken parts?","O anúncio é honesto sobre defeitos?"],
+["Does it say how to get the thing?","Diz como retirar?"]
+],
+"sample":"For sale: long green dress, size medium. I bought it last year, and I wore it once, at a big party.\n\nIt is soft and very comfortable, and it goes with golden earrings. There is one tiny mark on the back, but you can't see it when you dance.\n\nI am selling it because all my friends have a photo of me in it. It was $80. Now it is $30.\n\nSend me a message!",
+"samplePt":"Vendo: vestido verde longo, tamanho M. Comprei no ano passado e usei uma vez, numa festa grande.\n\nÉ macio e muito confortável, e combina com brincos dourados. Tem uma marquinha nas costas, mas ninguém vê quando você está dançando.\n\nEstou vendendo porque todos os meus amigos têm uma foto minha com ele. Custou 80 dólares. Agora sai por 30.\n\nMe mande uma mensagem!"
+},
+"conversations":[
+{
+"title":["Selling your jacket","Vendendo a sua jaqueta"],
+"partner":"leo",
+"name":"Leo",
+"place":["You are selling your old jacket at a second-hand market. A buyer stops.","Você está vendendo sua jaqueta velha numa feira de usados. Um comprador para."],
+"goal":["Sell your jacket for a good price.","Venda a jaqueta por um bom preço."],
+"turns":[
+["Hey, is this jacket yours? How much is it?","Oi, essa jaqueta é sua? Quanto é?",["Say yes and give your price.","Diga que sim e dê o preço."],"Yes, it is. It's twenty dollars.","É, sim. São vinte dólares."],
+["Hmm. That's a lot for an old jacket.","Hum. É muito para uma jaqueta velha.",["Say something good about it.","Diga algo bom sobre ela."],"It isn't that old, and it's really warm.","Não é tão velha assim, e é bem quentinha."],
+["Really? It looks as old as my grandpa.","Sério? Parece tão velha quanto o meu avô.",["Say when you got it or how often you wore it.","Diga quando ganhou ou comprou, ou quantas vezes usou."],"No way! I only wore it a few times last year.","Que nada! Só usei umas poucas vezes no ano passado."],
+["And this color... I kind of like black better.","E essa cor... Eu meio que prefiro preto.",["Say why the color is good.","Diga por que a cor é boa."],"This color is better than black. It goes with everything.","Essa cor é melhor que preto. Combina com tudo."],
+["Let me try it on. Look, the sleeves are so long!","Deixa eu experimentar. Olha, as mangas estão compridas demais!",["Don't agree. Say something nice about how it looks.","Discorde. Diga algo bom sobre como ficou."],"I don't think so. It looks great on you!","Acho que não. Ficou ótima em você!"],
+["The store over there has new ones for thirty dollars.","A loja ali tem novas por trinta dólares.",["Compare and say why yours is a better choice.","Compare e diga por que a sua é uma escolha melhor."],"But mine is cheaper, and the new ones aren't as nice.","Mas a minha é mais barata, e as novas não são tão bonitas."],
+["Okay, I can pay half your price. Is that all right?","Tá, posso pagar metade do preço. Pode ser?",["Say no and offer a different price.","Diga que não e proponha outro preço."],"Sorry, that's too low. How about fifteen dollars?","Desculpa, é muito pouco. Que tal quinze dólares?"],
+["Okay. And can I pay with my card?","Tá. E posso pagar no cartão?",["Say if he can, and why not if he can't.","Diga se ele pode e, se não puder, por quê."],"Sorry, no cards. There's a cash machine on the corner.","Desculpa, não aceito cartão. Tem um caixa eletrônico na esquina."]
+],
+"end":["Okay. Wow, I look fabulous in this. Thanks!","Certo. Nossa, fiquei um arraso com ela. Valeu!"]
+},
+{
+"title":["Two shoes, two sizes","Dois sapatos, dois tamanhos"],
+"partner":"maya",
+"name":"Shop assistant",
+"place":["You are in a shoe store abroad. There is a long line behind you.","Você está numa loja de sapatos no exterior. Atrás de você há uma fila enorme."],
+"goal":["Complain politely and get an exchange or your money back.","Reclame com educação e consiga a troca ou o dinheiro de volta."],
+"turns":[
+["Hi, next! It's a long line today, so tell me.","Oi, próximo! A fila está grande hoje, então pode falar.",["Say you bought shoes here yesterday, but they have different sizes.","Diga que comprou sapatos aqui ontem, mas os tamanhos são diferentes."],"Excuse me, I bought these shoes yesterday. The sizes are different.","Com licença, comprei estes sapatos ontem. Os tamanhos são diferentes."],
+["Different sizes? Can I see them?","Tamanhos diferentes? Posso ver?",["Show them and say the two sizes.","Mostre e diga os dois tamanhos."],"Sure, look. This one is a seven, and this one is a nine.","Claro, veja. Este é sete e este é nove."],
+["Wow, you're right. How much did you pay for them?","Nossa, é verdade. Quanto você pagou por eles?",["Say how much you paid.","Diga quanto pagou."],"I paid forty dollars, with my card.","Paguei quarenta dólares, no cartão."],
+["Okay. And what size do you really wear?","Certo. E qual é o seu número de verdade?",["Say your size.","Diga o seu número."],"I usually wear an eight.","Geralmente calço oito."],
+["Hmm. We don't have that size in this color today.","Hum. Hoje não temos esse número nessa cor.",["Ask about other colors.","Pergunte sobre outras cores."],"Oh. Do you have them in a different color?","Ah. Vocês têm em outra cor?"],
+["There's a red pair and a green pair. Any good?","Tem um par vermelho e um verde. Algum serve?",["Say what you think of them.","Diga o que você acha."],"Red is a bit much for me. What can we do?","Vermelho é um pouco demais para mim. O que dá para fazer?"],
+["Your choice: an exchange, or your money back.","Você escolhe: troca ou o dinheiro de volta.",["Choose one.","Escolha uma opção."],"I'd like my money back, please.","Quero meu dinheiro de volta, por favor."],
+["No problem. I'm really sorry. Anything else?","Sem problema. Peço mil desculpas. Mais alguma coisa?",["Say no, thank her and say something polite.","Diga que não, agradeça e diga algo gentil."],"No, that's all. Thank you for your help.","Não, é só isso. Obrigado pela ajuda."]
+],
+"end":["You're welcome. Next time, check both shoes! Next!","De nada. Da próxima vez, confira os dois pés do sapato! Próximo!"]
+}
+],
+"fluency":{
+"questions":[
+["What color do you never wear?","Que cor você nunca usa?","Yellow. I look like a lemon in it.","Amarelo. Fico parecendo um limão."],
+["Do you like window shopping?","Você gosta de olhar vitrines?","Yes. Looking doesn't cost anything.","Gosto. Olhar não custa nada."],
+["What was the last thing you bought on sale?","Qual foi a última coisa que você comprou em promoção?","A pair of socks. No, three pairs!","Um par de meias. Não, três pares!"],
+["Do you always try clothes on before you buy them?","Você sempre experimenta a roupa antes de comprar?","No, it's boring. I just guess the size.","Não, é chato. Eu chuto o tamanho."],
+["Who has nice clothes in your family?","Quem tem roupas bonitas na sua família?","My grandma. She's more modern than me.","Minha avó. Ela é mais moderna que eu."],
+["What do you wear to a fancy party?","O que você veste numa festa chique?","Something black, because it's easy and it always works.","Alguma coisa preta, porque é fácil e sempre funciona."],
+["What do you wear again and again?","O que você usa sem parar?","My old jeans. They're as soft as pajamas.","Minha calça jeans velha. É macia como um pijama."],
+["Do you buy clothes online?","Você compra roupa pela internet?","Sometimes, but the size is usually wrong.","Às vezes, mas o tamanho quase sempre vem errado."]
+],
+"talk":{
+"topic":["My strangest piece of clothing","A roupa mais esquisita que já tive"],
+"points":[
+["What it is and what it looks like","O que é e como é"],
+["How you got it","Como você conseguiu"],
+["When you wore it","Quando você usou"],
+["What people said","O que as pessoas disseram"]
+],
+"useful":[
+["It was a present from...","Foi presente de..."],
+["It's... and it has...","É... e tem..."],
+["It's as... as...","É tão... quanto..."],
+["The first time I wore it,...","Na primeira vez que usei,..."],
+["Believe me,...","Pode acreditar,..."]
+],
+"model":"My name's Lucas, and I'm from Rio. My strangest piece of clothing is a hat from my neighbor. It's red and green, and it has two long ears. It's also very warm, and Rio isn't! I wore it to a party for fun. But my friends loved it. Two people asked, \"Where can I buy one?\" I told my neighbor. Now she makes them every weekend and sells them online. She earns more money than I do, and I still have the worst one.",
+"modelPt":"Meu nome é Lucas e sou do Rio. A minha roupa mais esquisita é um gorro que ganhei da minha vizinha. É vermelho e verde e tem duas orelhas compridas. Também é muito quente, e o Rio não é frio! Usei numa festa, para me divertir. Mas meus amigos adoraram. Duas pessoas perguntaram: \"Onde eu compro um?\" Contei para a minha vizinha. Agora ela faz gorros todo fim de semana e vende pela internet. Ela ganha mais dinheiro que eu, e eu continuo com o pior de todos."
+}
+},
 "speak":{
-"teen":{"task":"You are buying clothes for a school party. Talk to the person in the store.","pt":"Você está comprando roupa para uma festa da escola. Fale com o vendedor.","ask":["Hi! What are you looking for?","What size do you need?","This one is fifty dollars, and that one is thirty. Which one do you want?"],"model":"Hi! I need clothes for a school party. I'm looking for black pants and a green shirt. I'm a small. Can I try on the thirty-dollar one? It's cheaper than the other one, and I don't want to spend more than forty dollars. It fits!","askPt":["Oi! O que você está procurando?","De que tamanho você precisa?","Este custa cinquenta dólares, e aquele custa trinta. Qual você quer?"],"modelPt":"Oi! Preciso de roupa para uma festa da escola. Estou procurando uma calça preta e uma camisa verde. Meu tamanho é P. Posso provar a de trinta dólares? É mais barata que a outra, e não quero gastar mais de quarenta dólares. Serviu!"},
-"adult":{"task":"You need a new coat for a cold trip. Choose between two coats.","pt":"Você precisa de um casaco novo para uma viagem fria. Escolha entre dois casacos.","ask":["Good afternoon. Can I help you?","We have a black coat and a blue coat. Which one is better for you?","The blue one is ninety dollars. Is that okay?"],"model":"Yes, please. I need a warm coat for a trip. Can I try on both? The blue one is nice, but the black one fits better. Ninety dollars is more than I thought. Is there a cheaper one in the same size? I can spend seventy.","askPt":["Boa tarde. Posso ajudar?","Temos um casaco preto e um casaco azul. Qual é melhor para você?","O azul custa noventa dólares. Tudo bem?"],"modelPt":"Sim, por favor. Preciso de um casaco quente para uma viagem. Posso provar os dois? O azul é bonito, mas o preto veste melhor. Noventa dólares é mais do que eu pensava. Tem um mais barato do mesmo tamanho? Posso gastar setenta."},
+"teen":{
+"task":"You are buying clothes for a school party. Talk to the person in the store.",
+"pt":"Você está comprando roupa para uma festa da escola. Fale com o vendedor.",
+"ask":["Hi! What are you looking for?","What size do you need?","This one is fifty dollars, and that one is thirty. Which one do you want?"],
+"model":"Hi! I need clothes for a school party. I'm looking for black pants and a green shirt. I'm a small. Can I try on the thirty-dollar one? It's cheaper than the other one, and I don't want to spend more than forty dollars. It fits!",
+"askPt":["Oi! O que você está procurando?","De que tamanho você precisa?","Este custa cinquenta dólares, e aquele custa trinta. Qual você quer?"],
+"modelPt":"Oi! Preciso de roupa para uma festa da escola. Estou procurando uma calça preta e uma camisa verde. Meu tamanho é P. Posso provar a de trinta dólares? É mais barata que a outra, e não quero gastar mais de quarenta dólares. Serviu!"
+},
+"adult":{
+"task":"You need a new coat for a cold trip. Choose between two coats.",
+"pt":"Você precisa de um casaco novo para uma viagem fria. Escolha entre dois casacos.",
+"ask":["Good afternoon. Can I help you?","We have a black coat and a blue coat. Which one is better for you?","The blue one is ninety dollars. Is that okay?"],
+"model":"Yes, please. I need a warm coat for a trip. Can I try on both? The blue one is nice, but the black one fits better. Ninety dollars is more than I thought. Is there a cheaper one in the same size? I can spend seventy.",
+"askPt":["Boa tarde. Posso ajudar?","Temos um casaco preto e um casaco azul. Qual é melhor para você?","O azul custa noventa dólares. Tudo bem?"],
+"modelPt":"Sim, por favor. Preciso de um casaco quente para uma viagem. Posso provar os dois? O azul é bonito, mas o preto veste melhor. Noventa dólares é mais do que eu pensava. Tem um mais barato do mesmo tamanho? Posso gastar setenta."
+},
 "role":["a customer who needs warm clothes","a salesperson in a clothes store","ask the price, try it on, compare two things and buy one"]
 },
-"write":["Compare two things you want to buy and say which one you choose.","Compare duas coisas que você quer comprar e diga qual você escolhe.","I want new shoes. The white shoes cost eighty dollars and the black shoes cost sixty. The white ones are nicer, but they are more expensive. The black ones fit better, so I'm going to buy those and spend less money.","Quero sapatos novos. Os brancos custam oitenta dólares e os pretos custam sessenta. Os brancos são mais bonitos, mas são mais caros. Os pretos servem melhor, então vou comprar esses e gastar menos dinheiro."]
+"write":["Compare two things you want to buy and say which one you choose.","Compare duas coisas que você quer comprar e diga qual você escolhe.","I want new shoes. The white shoes cost eighty dollars and the black shoes cost sixty. The white ones are nicer, but they are more expensive. The black ones fit better, so I'm going to buy those and spend less money.","Quero sapatos novos. Os brancos custam oitenta dólares e os pretos custam sessenta. Os brancos são mais bonitos, mas são mais caros. Os pretos servem melhor, então vou comprar esses e gastar menos dinheiro."],
+"book":{
+"book":"The Night Baker",
+"chapter":"A shirt every June",
+"voice":"leo",
+"sofar":["Omar hid in the closet to see the artist, but he fell asleep. In the morning there was a picture of him.","O Omar se escondeu no armário para ver o artista, mas pegou no sono. De manhã, havia um desenho dele."],
+"text":[
+["I didn't open the little door. I took a photo of the picture, and then I walked home very fast. After that night, I didn't hide again. But I started to come back before five every morning, to take a photo of the table.","Não abri a portinha. Tirei uma foto do desenho e fui para casa bem depressa. Depois daquela noite, não me escondi mais. Mas comecei a voltar antes das cinco toda manhã, para tirar uma foto da mesa."],
+["I showed the photos to Julia. She worked at Lee's, a clothes store on the corner. Julia was seventeen, like me, but she talked like a tired fifty-year-old store owner. She looked at the picture of me first.","Mostrei as fotos para a Julia. Ela trabalhava na Lee's, uma loja de roupas na esquina. A Julia tinha dezessete anos, como eu, mas falava como uma lojista cansada de cinquenta anos. Primeiro, ela olhou o meu desenho."],
+["\"You need new socks,\" she said. \"And maybe a new pillow. That's a towel.\"","\"Você precisa de meias novas\", ela disse. \"E talvez de um travesseiro novo. Isso aí é uma toalha.\""],
+["\"Is that all?\"","\"Só isso?\""],
+["\"No. You look better asleep.\"","\"Não. Você fica melhor dormindo.\""],
+["Then she looked at Monday's picture. It was a window with a lamp. A woman sat next to the lamp. She was old and thin, and there was a man's shirt on her knees. The shirt still had its price tag.","Depois ela olhou o desenho de segunda. Era uma janela com um abajur. Uma mulher estava sentada ao lado. Era velha e magra, e tinha uma camisa de homem no colo. A camisa ainda tinha a etiqueta de preço."],
+["Julia stopped smiling. \"That's Mrs. Diaz.\"","A Julia parou de sorrir. \"É a sra. Diaz.\""],
+["I knew her too. She came in every day at seven and bought one roll. She wore the same gray coat in winter and in summer. She never asked for anything else, and she always paid with small coins.","Eu também a conhecia. Ela entrava todo dia às sete e comprava um pãozinho. Usava o mesmo casaco cinza no inverno e no verão. Nunca pedia mais nada e sempre pagava com moedinhas."],
+["\"She comes to the store every June,\" said Julia. \"She buys a man's shirt. A nice one, not on sale. Last year it was blue. This year it's green, size large.\"","\"Ela vai à loja todo mês de junho\", disse a Julia. \"Compra uma camisa de homem. Uma boa, sem promoção. No ano passado foi azul. Este ano é verde, tamanho grande.\""],
+["\"Who is it for?\"","\"Para quem é?\""],
+["\"That's the thing. She lives alone. No husband, no brother, nobody.\"","\"Aí é que está. Ela mora sozinha. Não tem marido, nem irmão, nem ninguém.\""],
+["\"Maybe she wears them.\"","\"Talvez ela mesma use.\""],
+["\"Omar, she's as small as your sister. Both her arms can go in one sleeve.\"","\"Omar, ela é do tamanho da sua irmã. Os dois braços dela cabem numa manga só.\""],
+["That night, I walked to work past Mrs. Diaz's house. It was almost ten. Every house on the street was dark except hers. The lamp was in the window, and she sat next to it, just like in the picture. She didn't read or watch TV. She looked at the street, and then at her old clock, and then at the street again.","Naquela noite, a caminho do trabalho, passei pela casa da sra. Diaz. Eram quase dez. Todas as casas da rua estavam escuras, menos a dela. O abajur estava na janela, e ela estava sentada ao lado, igualzinho ao desenho. Ela não lia nem via TV. Ela olhava para a rua, depois para o relógio velho, depois para a rua de novo."],
+["I sent Julia a message: \"The lamp is on.\"","Mandei uma mensagem para a Julia: \"O abajur está aceso.\""],
+["Her answer came fast. \"My mom says it's always on. All night. People don't talk about it.\"","A resposta veio rápido. \"Minha mãe diz que está sempre aceso. A noite toda. As pessoas não falam disso.\""],
+["\"Why not?\"","\"Por que não?\""],
+["I waited a long time. The three little dots moved on my screen, stopped and moved again. Then the message came: \"Did you know that she had a son?\"","Esperei um tempão. Os três pontinhos se mexeram na tela, pararam e se mexeram de novo. Então a mensagem chegou: \"Você sabia que ela tinha um filho?\""]
+],
+"words":[
+["price tag","etiqueta de preço","the little paper on clothes that shows the price"],
+["sleeve","manga","the part of a shirt for your arm"],
+["roll","pãozinho","a small round bread for one person"],
+["except","menos, exceto","but not"],
+["store owner","dono de loja","the person who has a store"],
+["screen","tela","the part of a phone that you look at"]
+],
+"quiz":[
+["What did Omar start to do every morning?",["Take a photo of the table","Hide inside the closet","Clean the table himself"],"O que o Omar começou a fazer toda manhã?",0],
+["What was on Mrs. Diaz's knees in the picture?",["A new shirt for a man","A gray coat for winter","A green bag from a store"],"O que a sra. Diaz tinha no colo no desenho?",5],
+["Why are the shirts strange?",["She doesn't live with a man","She never pays for them","She always brings them back"],"Por que as camisas são estranhas?",10],
+["What did Omar see on his way to work?",["The woman was looking at the street","The woman was watching television","The woman was closing the window"],"O que o Omar viu a caminho do trabalho?",13],
+["What do people in town do about the lamp?",["They don't say anything","They complain to the police","They ask her to turn it off"],"O que as pessoas da cidade fazem sobre o abajur?",15]
+],
+"next":["Where is Mrs. Diaz's son?","Onde está o filho da sra. Diaz?"]
+}
 }

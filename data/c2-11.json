@@ -1,560 +1,797 @@
 {
-  "id": "c2-11",
-  "can": [
-    [
-      "give a short toast that people remember",
-      "fazer um brinde curto que as pessoas lembrem"
-    ],
-    [
-      "build a speech with three parts, a contrast and a callback",
-      "montar um discurso com três partes, contraste e retomada"
-    ],
-    [
-      "use silence to make a line land",
-      "usar o silêncio para uma frase ter efeito"
-    ]
-  ],
-  "words": [
-    [
-      "raise a glass",
-      "erguer um brinde",
-      "Let's raise a glass to the new graduates.",
-      "hold up a drink to honor someone"
-    ],
-    [
-      "pay tribute to",
-      "homenagear",
-      "The speech paid tribute to our first teacher.",
-      "publicly praise and thank someone"
-    ],
-    [
-      "on behalf of",
-      "em nome de",
-      "On behalf of the whole team, thank you.",
-      "as the voice of other people"
-    ],
-    [
-      "without further ado",
-      "sem mais delongas",
-      "And now, without further ado, the bride!",
-      "without any more delay"
-    ],
-    [
-      "it goes without saying",
-      "nem é preciso dizer",
-      "It goes without saying that you don't wear white to someone else's wedding.",
-      "it is obvious"
-    ],
-    [
-      "from the bottom of my heart",
-      "do fundo do coração",
-      "I thank you from the bottom of my heart.",
-      "very sincerely"
-    ],
-    [
-      "privilege",
-      "privilégio, honra",
-      "It's been a privilege to work with you.",
-      "a special honor"
-    ],
-    [
-      "gratitude",
-      "gratidão",
-      "She sent flowers to show her gratitude.",
-      "the feeling of being thankful"
-    ],
-    [
-      "heartwarming",
-      "de aquecer o coração",
-      "It was heartwarming to see the neighbors help.",
-      "making you feel happy and moved"
-    ],
-    [
-      "pause for effect",
-      "pausa de efeito",
-      "He said her name, then gave a long pause for effect.",
-      "a stop that makes words stronger"
-    ],
-    [
-      "callback",
-      "retomada de algo dito antes",
-      "The joke about the goat got a callback at the end.",
-      "a return to something said earlier"
-    ],
-    [
-      "memorable",
-      "inesquecível",
-      "It was a memorable night. The cake fell twice.",
-      "worth remembering"
-    ],
-    [
-      "here's to",
-      "um brinde a",
-      "Here's to the cook!",
-      "words used to toast someone"
-    ],
-    [
-      "bring the house down",
-      "levar a plateia ao delírio",
-      "Her last song brought the house down.",
-      "make the audience laugh or cheer wildly"
-    ],
-    [
-      "kindred spirit",
-      "alma gêmea (afinidade)",
-      "I found a kindred spirit who also loves old maps.",
-      "a person who thinks and feels like you"
-    ],
-    [
-      "the rest is history",
-      "o resto é história",
-      "She offered me a lift, and the rest is history.",
-      "you know what happened next"
-    ],
-    [
-      "stand the test of time",
-      "resistir ao tempo",
-      "Their friendship has stood the test of time.",
-      "stay strong for many years"
-    ],
-    [
-      "count your blessings",
-      "agradecer pelo que se tem",
-      "When I complain, Gran says count your blessings.",
-      "remember the good things you have"
-    ],
-    [
-      "toast",
-      "brinde",
-      "The best man's toast lasted twenty minutes.",
-      "a short speech before people drink"
-    ],
-    [
-      "do justice to",
-      "fazer jus a",
-      "Words can't do justice to that view.",
-      "show or describe something as well as it deserves"
-    ]
-  ],
-  "chunks": [
-    [
-      "Could I have your attention?",
-      "Um minuto da atenção de vocês?"
-    ],
-    [
-      "I'll keep this short.",
-      "Vou ser breve."
-    ],
-    [
-      "For those who don't know me...",
-      "Para quem não me conhece..."
-    ],
-    [
-      "It's an honor to be here.",
-      "É uma honra estar aqui."
-    ],
-    [
-      "Please raise your glasses.",
-      "Ergam os copos, por favor."
-    ],
-    [
-      "To Arthur and Clara!",
-      "Ao Arthur e à Clara!"
-    ],
-    [
-      "You'll do great.",
-      "Você vai arrasar."
-    ],
-    [
-      "Breathe, then begin.",
-      "Respire e comece."
-    ]
-  ],
-  "scene": {
-    "place": "The café storeroom. On the other side of the door, forty guests are waiting. Nina is sitting on a sack of coffee.",
-    "placePt": "O estoque do café. Do outro lado da porta, quarenta convidados esperam. A Nina está sentada num saco de café.",
-    "lines": [
-      [
-        "Nina",
-        "I've got nine pages. I can't feel my face.",
-        ""
-      ],
-      [
-        "Grace",
-        "Nine pages isn't a toast. It's a hostage situation. The guests won't count it a privilege.",
-        ""
-      ],
-      [
-        "Nina",
-        "It's forty years of gratitude! I can't do justice to it in two minutes.",
-        ""
-      ],
-      [
-        "Grace",
-        "Nobody can. Pick three things. Pause for effect. One callback, raise a glass, sit down.",
-        ""
-      ],
-      [
-        "Nina",
-        "What if I cry?",
-        ""
-      ],
-      [
-        "Grace",
-        "You stop, you drink some water, and they love you more. Go.",
-        ""
-      ],
-      [
-        "Nina",
-        "Could I have your attention? I'll keep this short, or Grace will take the microphone.",
-        ""
-      ],
-      [
-        "Nina",
-        "On behalf of everyone who's ever wondered why that door is blue, I'd like to pay tribute to two people.",
-        ""
-      ],
-      [
-        "Nina",
-        "Arthur painted it. He kept it. His sister June says he's painted it again, badly, about nine times.",
-        ""
-      ],
-      [
-        "Nina",
-        "Clara had a life. A good one, with children, noise and very strong coffee. She didn't sit waiting.",
-        ""
-      ],
-      [
-        "Nina",
-        "He didn't send the tape. But he didn't take the cup down either.",
-        ""
-      ],
-      [
-        "Nina",
-        "I came here with one suitcase and about a hundred words of English. Then I looked under my bed.",
-        ""
-      ],
-      [
-        "Nina",
-        "Some people say a thing the same day. Some take a week. Arthur holds the neighborhood record.",
-        ""
-      ],
-      [
-        "Nina",
-        "So if there's something you haven't said to somebody, you know, the café has a phone.",
-        ""
-      ],
-      [
-        "Nina",
-        "It goes without saying that I love these two. I'm saying it anyway. We've all learned that much.",
-        ""
-      ],
-      [
-        "Nina",
-        "So without further ado, please raise your glasses. Here's to Clara, who came. And to Arthur, who left the light on.",
-        ""
-      ],
-      [
-        "Grace",
-        "Six pages shorter, and I cried in my own café. Now I've got to ring London. Outrageous.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Grace's advice?",
-        [
-          "Choose three things, pause and sit down",
-          "Read all nine pages slowly",
-          "Let someone else speak"
-        ],
-        ""
-      ],
-      [
-        "What contrast does Nina make about Arthur?",
-        [
-          "He didn't send the tape, but he kept the cup.",
-          "He painted the door but sold the café.",
-          "He wrote letters but never phoned."
-        ],
-        ""
-      ],
-      [
-        "Which idea from Arthur's tape closes Nina's toast?",
-        [
-          "The light left on",
-          "The suitcase under the bed",
-          "The nine pages"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Three parts, contrast, a line that comes back",
-    "en": "Ears love threes: He painted it, he kept it, he waited. A contrast sharpens a point: Then he was young. Now he's brave. A callback repeats an earlier line at the end, when it means more. Keep the parts in the same grammar.",
-    "pt": "Um bom discurso usa o ritmo de três, com as partes na mesma forma: três verbos no passado, três nomes ou três frases curtas. O contraste põe duas ideias lado a lado, com but ou em duas frases. E a retomada traz no final uma frase do começo, agora com mais peso. Em português a gente gosta de frases longas; em inglês, num brinde, frases curtas funcionam muito melhor.",
-    "table": [
-      [
-        "He painted it, he kept it, and he waited.",
-        "Ele pintou, guardou e esperou."
-      ],
-      [
-        "For the food, the noise and the company.",
-        "Pela comida, pelo barulho e pela companhia."
-      ],
-      [
-        "We came as neighbors. We're leaving as family.",
-        "Chegamos como vizinhos. Saímos como família."
-      ],
-      [
-        "She was far away, but she was never gone.",
-        "Ela estava longe, mas nunca sumiu."
-      ],
-      [
-        "Some people talk. She listens.",
-        "Tem gente que fala. Ela escuta."
-      ],
-      [
-        "And yes, the light is still on.",
-        "E sim, a luz continua acesa."
-      ]
-    ],
-    "traps": [
-      [
-        "Here's to the grooms, Ana and Pedro!",
-        "Here's to the bride and groom, Ana and Pedro!",
-        "Grooms são dois ou mais homens se casando. \"Os noivos\", quando é um homem e uma mulher, é the bride and groom, ou the happy couple."
-      ],
-      [
-        "In name of my family, thank you.",
-        "On behalf of my family, thank you.",
-        "\"Em nome de\" vira on behalf of. In the name of soa como lei ou religião."
-      ],
-      [
-        "She is funny, generous and cooks well.",
-        "She is funny, generous and kind.",
-        "A frase de três pede a mesma forma nas três partes. Misturar adjetivo com verbo quebra o ritmo."
-      ]
-    ],
-    "drills": [
-      [
-        "She came, she saw the door, and she ___ in.",
-        [
-          "walked",
-          "walking",
-          "to walk"
-        ]
-      ],
-      [
-        "He's kind, he's patient and he's ___.",
-        [
-          "stubborn",
-          "stubbornness",
-          "stubbornly"
-        ]
-      ],
-      [
-        "For the laughing, the cooking and the ___.",
-        [
-          "singing",
-          "sang",
-          "sings"
-        ]
-      ],
-      [
-        "I'd like to propose a toast ___ the hosts.",
-        [
-          "to",
-          "for to",
-          "at"
-        ]
-      ],
-      [
-        "I'm speaking on ___ of the whole class.",
-        [
-          "behalf",
-          "half",
-          "favor to"
-        ]
-      ],
-      [
-        "Everyone, ___ your glass if you've ever borrowed her ladder.",
-        [
-          "raise",
-          "rise",
-          "arise"
-        ]
-      ],
-      [
-        "___ further ado, here's the cake.",
-        [
-          "Without",
-          "With no more of",
-          "Unless"
-        ]
-      ],
-      [
-        "It goes without ___ that we're proud of you.",
-        [
-          "saying",
-          "to say",
-          "said"
-        ]
-      ],
-      [
-        "Here's to ___ old friends and finding new ones.",
-        [
-          "keeping",
-          "keep",
-          "kept"
-        ]
-      ],
-      [
-        "I'm so lucky ___ you all.",
-        [
-          "to know",
-          "knowing to",
-          "known"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "The power of silence",
-    "en": "Stop before your best line and after it. Count one in your head. Look up while you're silent. The same words with a different pause can sound rushed, proud or funny.",
-    "pt": "Quando a gente está nervoso, emenda tudo para acabar logo. Faça o contrário: pare um tempo antes da melhor frase e outro depois, e olhe para as pessoas nessa hora. O silêncio não é erro, então não preencha com \"é...\". Marque as pausas no seu texto. Mudar o lugar da pausa pode até mudar o sentido.",
-    "pairs": [
-      [
-        "To Arthur, and Clara.",
-        "To Arthur and Clara."
-      ],
-      [
-        "Thank you all.",
-        "Thank you, all."
-      ],
-      [
-        "What a night.",
-        "What? A night?"
-      ],
-      [
-        "He left the light on.",
-        "He left... the light on."
-      ],
-      [
-        "No more speeches.",
-        "No, more speeches."
-      ],
-      [
-        "Now we can drink.",
-        "Now... we can drink."
-      ]
-    ],
-    "say": [
-      "Here's to you.",
-      "Thank you. Now, let's eat.",
-      "He didn't send it. But he kept the cup.",
-      "Some people bring flowers. Some bring wine. She brought... a ladder.",
-      "For forty years the door was blue, the cup was clean, and the light... was on."
-    ],
-    "styles": [
-      "pause",
-      "pause"
-    ]
-  },
-  "story": {
-    "title": "The wrong wedding",
-    "text": [
-      [
-        "This week's story comes from Hana, 29, from Brno, in the Czech Republic. Her oldest friend, Tereza, was getting married at a big hotel, and Hana had been asked to give the toast. She'd spent three weeks on it. It had three parts, a callback about a goldfish and a pause she had practiced on the tram.",
-        ""
-      ],
-      [
-        "The tram was late. She ran through the lobby, saw white flowers and an open door, and heard a man say, \"And now, without further ado, a few words from the bride's friend!\" Hana considers herself a punctual person. She took the microphone.",
-        ""
-      ],
-      [
-        "She began with gratitude. She spoke about loyalty, courage and a terrible summer in a tent. People were charmed. Halfway through she reached the goldfish, looked at the bride to pause for effect, and met the eyes of a complete stranger.",
-        ""
-      ],
-      [
-        "She says she had two seconds. She could run, or she could do justice to the woman in front of her, who was clearly waiting for an ending. \"I don't know you,\" said Hana, \"but I hope someone has kept a fish alive for you.\" It brought the house down. The bride cried. The groom's mother asked for her number.",
-        ""
-      ],
-      [
-        "She reached the right ballroom nine minutes later, out of breath, and gave the whole thing again, a little better. Tereza laughed at the goldfish, cried at the tent and didn't notice anything odd until a woman in a white dress slipped in at the back to listen. Tereza calls it a very memorable evening. The stranger's name is Monika, and she and Hana have lunch on the first Saturday of every month.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why did Hana walk into the wrong room?",
-        [
-          "She was late and heard a cue that seemed meant for her.",
-          "Tereza gave her the wrong hotel.",
-          "A waiter took her there."
-        ],
-        ""
-      ],
-      [
-        "When did she realize her mistake?",
-        [
-          "When she looked at the bride",
-          "When the groom stopped her",
-          "When nobody laughed"
-        ],
-        ""
-      ],
-      [
-        "What did she do then?",
-        [
-          "She finished with a line that fit a stranger",
-          "She ran out without a word",
-          "She pretended to faint"
-        ],
-        ""
-      ],
-      [
-        "How did it turn out?",
-        [
-          "She made a new friend.",
-          "She missed Tereza's wedding.",
-          "Tereza stopped speaking to her."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Give a short toast at your best friend's birthday or farewell party.",
-      "pt": "Faça um brinde curto na festa de aniversário ou de despedida do seu melhor amigo.",
-      "ask": [
-        "Can we have a few words about your friend?",
-        "What's one moment you'll never forget?",
-        "And what's your wish for them?"
-      ],
-      "model": "Could I have your attention? I'll keep this short, because the pizza's here. For those who don't know me, I'm the one who sat next to Duda on the first day and borrowed a pen. I never gave it back, and the rest is history. She listens, she laughs and she tells you when your haircut is wrong. Dona Marta, her mom, has asked me for something heartwarming, so here goes. My most memorable moment with Duda was getting completely lost on a school trip while she insisted we weren't. It goes without saying that we'll miss her. So, on behalf of everyone who ever copied her notes, raise your glasses. Juice counts. Here's to Duda, who is never lost."
-    },
-    "adult": {
-      "task": "Give a toast for a coworker who is retiring after many years.",
-      "pt": "Faça um brinde para um colega que está se aposentando depois de muitos anos.",
-      "ask": [
-        "Would you say something about him?",
-        "What will you miss most?",
-        "How should we finish the evening?"
-      ],
-      "model": "Good evening. On behalf of the whole department, it's a privilege to pay tribute to Sérgio. For twenty-six years he has arrived first, complained about the coffee and then made more of it. He taught me three things: read the whole email, never promise a Friday, and keep crackers in your drawer. Some people leave a clean desk. Sérgio leaves a system nobody else understands. What will I miss? The sigh he gives before he helps you, and the fact that he always does help. From the bottom of my heart, thank you. So let's finish properly. Please raise your glasses: to Sérgio, and may someone find the key to his drawer."
-    },
-    "role": [
-      "a friend who has to give the toast and is nervous",
-      "a calm friend who cuts the speech down",
-      "choose three things, then give the toast aloud"
-    ]
-  },
-  "write": [
-    "Write a toast for someone you're grateful to.",
-    "Escreva um brinde para alguém a quem você é grato.",
-    "For those who don't know me, I'm Lia, and this is my grandmother, who will say I've made too much fuss. Grandma taught me to fry an egg, to argue with a butcher and to count my blessings, in that order. When my parents worked nights, she stayed up. When I failed my driving test, she said the examiner looked unwell. When I moved away, she didn't cry, she packed cheese. She has never once said she loves me without adding that I look thin. So tonight, on behalf of all her underfed grandchildren, I want to say it without adding anything: we love you. Here's to Grandma. You look thin."
-  ]
+"id":"c2-11",
+"voices":{"wa":"nina","fm":"sam"},
+"can":[
+["give a short toast that people remember","fazer um brinde curto que as pessoas lembrem"],
+["build a speech with three parts, a contrast and a callback","montar um discurso com três partes, contraste e retomada"],
+["use silence to make a line land","usar o silêncio para uma frase ter efeito"]
+],
+"first":20,
+"words":[
+["raise a glass","erguer um brinde","Let's raise a glass to the new graduates.","hold up a drink to honor someone","Vamos erguer um brinde aos novos formandos."],
+["pay tribute to","homenagear","The speech paid tribute to our first teacher.","publicly praise and thank someone","O discurso homenageou nosso primeiro professor."],
+["on behalf of","em nome de","On behalf of the whole team, thank you.","as the voice of other people","Em nome de toda a equipe, agradecemos."],
+["without further ado","sem mais delongas","And now, without further ado, the bride!","without any more delay","E agora, sem mais delongas, a noiva!"],
+["it goes without saying","nem é preciso dizer","It goes without saying that you don't wear white to someone else's wedding.","it is obvious","Nem é preciso dizer que não se usa branco no casamento dos outros."],
+["from the bottom of my heart","do fundo do coração","I thank you from the bottom of my heart.","very sincerely","Eu te agradeço do fundo do coração."],
+["privilege","privilégio, honra","It's been a privilege to work with you.","a special honor","Foi um privilégio trabalhar com você."],
+["gratitude","gratidão","She sent flowers to show her gratitude.","the feeling of being thankful","Ela mandou flores para mostrar sua gratidão."],
+["heartwarming","de aquecer o coração","It was heartwarming to see the neighbors help.","making you feel happy and moved","Foi de aquecer o coração ver os vizinhos ajudando."],
+["pause for effect","pausa de efeito","He said her name, then gave a long pause for effect.","a stop that makes words stronger","Ele disse o nome dela e depois fez uma longa pausa de efeito."],
+["callback","retomada de algo dito antes","The joke about the goat got a callback at the end.","a return to something said earlier","A piada sobre a cabra foi retomada no final."],
+["memorable","inesquecível","It was a memorable night. The cake fell twice.","worth remembering","Foi uma noite inesquecível. O bolo caiu duas vezes."],
+["here's to","um brinde a","Here's to the cook!","words used to toast someone","Um brinde a quem cozinhou!"],
+["bring the house down","levar a plateia ao delírio","Her last song brought the house down.","make the audience laugh or cheer wildly","A última música dela levou a plateia ao delírio."],
+["kindred spirit","alma gêmea (afinidade)","I found a kindred spirit who also loves old maps.","a person who thinks and feels like you","Encontrei uma alma gêmea que também ama mapas antigos."],
+["the rest is history","o resto é história","She offered me a ride, and the rest is history.","you know what happened next","Ela me ofereceu uma carona, e o resto é história."],
+["stand the test of time","resistir ao tempo","Their friendship has stood the test of time.","stay strong for many years","A amizade deles resistiu ao tempo."],
+["count your blessings","agradecer pelo que se tem","When I complain, Gran says, \"Count your blessings.\"","remember the good things you have","Quando eu reclamo, a vovó diz para agradecer pelo que se tem."],
+["toast","brinde","The best man's toast lasted twenty minutes.","a short speech before people drink","O brinde do padrinho durou vinte minutos."],
+["do justice to","fazer jus a","Words can't do justice to that view.","show or describe something as well as it deserves","Palavras não conseguem fazer jus àquela vista."],
+["groom","noivo","The bride arrived on time, but the groom was still looking for his other shoe.","a man on his wedding day","A noiva chegou na hora, mas o noivo ainda estava procurando o outro sapato."],
+["dedicate","dedicar","I'd like to dedicate this song to the neighbor who lent us forty chairs.","say that something is in someone's honor","Eu queria dedicar esta música ao vizinho que nos emprestou quarenta cadeiras."],
+["vow","voto (de casamento)","His wedding vow included a promise to never touch her chocolate.","a serious promise","O voto de casamento dele incluía a promessa de nunca tocar no chocolate dela."],
+["wisdom","sabedoria","Grandpa's wisdom for newlyweds is simple: buy two blankets.","good judgment that comes from experience","A sabedoria do vovô para os recém-casados é simples: comprem dois cobertores."],
+["limo","limusine","We ordered a white limo and got my uncle's fish truck with a ribbon.","a very long, expensive car","Pedimos uma limusine branca e veio o caminhão de peixe do meu tio com um laço."],
+["tie the knot","casar (oficializar a união)","After eleven years and two dogs, they're finally going to tie the knot.","get married","Depois de onze anos e dois cachorros, eles finalmente vão casar."],
+["bouquet","buquê","She threw the bouquet so hard that it landed on the roof.","a bunch of flowers","Ela jogou o buquê com tanta força que ele foi parar no telhado."],
+["pledge","prometer solenemente","I solemnly pledge to return the casserole dish this year.","promise formally","Prometo solenemente devolver a travessa ainda este ano."],
+["legacy","legado","Her legacy at this school is a vegetable garden and a very loud bell.","what someone leaves for those who come after","O legado dela nesta escola é uma horta e um sino muito barulhento."],
+["lighten","aliviar, descontrair","Everyone's crying into the napkins; quick, tell a story to lighten the mood.","make something less serious","Está todo mundo chorando no guardanapo; rápido, conte uma história para aliviar o clima."],
+["gown","vestido longo, traje de gala","The mother of the bride swept in wearing a silver gown and sneakers.","a long formal dress","A mãe da noiva entrou de vestido longo prateado e tênis."],
+["the life and soul of the party","a alma da festa","Aunt Laura is the life and soul of the party until her feet hurt.","the person who makes a party fun","A tia Laura é a alma da festa até os pés começarem a doer."],
+["cracker","biscoito salgado","The food is late, so here's a cracker to keep you alive.","a thin, dry, salty snack made with flour","A comida está atrasada, então tome um biscoito salgado para sobreviver."],
+["honorable","honrado, digno","The honorable thing would be to admit you peeked at the presents.","honest and deserving respect","A atitude digna seria admitir que você espiou os presentes."],
+["oath","juramento","The new mayor took the oath with her hand on the wrong book, a cookbook.","a formal promise, often in public","A nova prefeita fez o juramento com a mão no livro errado, um livro de receitas."],
+["deed","feito, ato","Returning a lost ring to a stranger is a deed worth a toast with lemonade.","something that someone does, good or bad","Devolver um anel perdido a um desconhecido é um feito que merece um brinde de limonada."],
+["stiff","rígido, formal demais","Your speech sounds a bit stiff; nobody says \"heretofore\" at a picnic.","formal and not relaxed","Seu discurso está meio formal demais; ninguém diz \"heretofore\" num piquenique."],
+["a round of applause","uma salva de palmas","Let's have a round of applause for the man who carried the ice!","clapping for someone","Vamos dar uma salva de palmas para o homem que carregou o gelo!"],
+["gravy","molho de carne","Pass the gravy, please, before these potatoes turn to stone.","a brown sauce made from meat juices","Passe o molho de carne, por favor, antes que estas batatas virem pedra."],
+["grace","elegância, graça","She slipped in front of everyone and got up with such grace that we clapped.","calm elegance in the way you move or act","Ela escorregou na frente de todo mundo e levantou com tanta elegância que a gente bateu palmas."],
+["embrace","abraçar","The two old rivals stood up to embrace, and the whole room held its breath.","hold someone in your arms","Os dois velhos rivais se levantaram para se abraçar, e a sala inteira prendeu a respiração."],
+["integrity","integridade","A baker with integrity tells you which pie is from yesterday.","honesty and strong moral principles","Um padeiro com integridade conta para você qual torta é de ontem."],
+["genuine","sincero, genuíno","Her surprise looked genuine, although she'd chosen the date herself.","real and sincere","A surpresa dela pareceu genuína, embora ela mesma tivesse escolhido a data."],
+["steal the show","roubar a cena","The ring bearer is a puppy, so expect him to steal the show.","get more attention than everyone else","Quem leva as alianças é um filhote, então espere que ele roube a cena."],
+["esteem","estima, consideração","We hold our cook in such high esteem that we wash her pans.","great respect","Temos tanta estima pela nossa cozinheira que lavamos as panelas dela."],
+["beloved","amado, querido","Today we say goodbye to our beloved coffee machine, which retires after twenty years.","very much loved","Hoje nos despedimos da nossa amada máquina de café, que se aposenta depois de vinte anos."],
+["decency","decência","Have the decency to wait for the speeches before you attack the dessert.","polite and morally good behavior","Tenha a decência de esperar os discursos antes de atacar a sobremesa."],
+["summon","convocar","The bride's mother can summon fifteen relatives with one raised eyebrow.","order someone to come","A mãe da noiva consegue convocar quinze parentes levantando uma sobrancelha."],
+["elaborate","elaborado, caprichado","For a party of six, that's a very elaborate seating plan.","very detailed and complicated","Para uma festa de seis pessoas, esse mapa de mesas é bem caprichado."],
+["put someone on a pedestal","colocar alguém num pedestal","Be careful when you put someone on a pedestal; they still snore.","admire someone as if they were perfect","Cuidado ao colocar alguém num pedestal; a pessoa continua roncando."],
+["acquainted","familiarizado, apresentado","Are you two acquainted? No? Then why are you sharing a plate?","knowing someone a little","Vocês dois já foram apresentados? Não? Então por que estão dividindo o prato?"],
+["whip","bater (creme, claras)","Somebody has to whip the cream by hand, and you've got the biggest arms.","beat cream or eggs until thick","Alguém tem que bater o creme na mão, e você tem os maiores braços."],
+["grudge","rancor, mágoa","He still holds a grudge because she didn't invite him to her fifth birthday.","anger kept for a long time","Ele ainda guarda rancor porque ela não o convidou para a festa de cinco anos."],
+["maker","fabricante, criador","The maker of this wedding cake deserves a medal and a long nap.","a person who makes something","O criador deste bolo de casamento merece uma medalha e um bom cochilo."],
+["pat","dar um tapinha","Don't pat the bride on the head, Walter, her hair took three hours.","touch gently with an open hand","Não dê um tapinha na cabeça da noiva, Walter, ela levou três horas nesse penteado."],
+["a man of his word","um homem de palavra","He promised to dance, and being a man of his word, he's dancing, badly.","a man who keeps his promises","Ele prometeu dançar e, como é um homem de palavra, está dançando, mal."],
+["forgiving","que perdoa fácil","You'd better marry someone forgiving, considering how you cook.","ready to forgive","É melhor você casar com alguém que perdoa fácil, do jeito que você cozinha."],
+["betrayal","traição","Serving store-bought cake at her party? She'll see it as a betrayal.","breaking someone's trust","Servir bolo de padaria na festa dela? Ela vai encarar como uma traição."],
+["fleet","frota","They hired a whole fleet of bicycle taxis to take the guests to the beach.","a group of vehicles or ships","Contrataram uma frota inteira de triciclos para levar os convidados à praia."],
+["predictable","previsível","The best man's speech was so predictable that we said the last line with him.","happening just as you expected","O discurso do padrinho foi tão previsível que dissemos a última frase junto com ele."],
+["frank","franco, direto","May I be frank? Nobody can hear you past the second table.","honest and direct","Posso ser franco? Ninguém escuta você depois da segunda mesa."],
+["go down in history","entrar para a história","This will go down in history as the day the cake beat gravity.","be remembered for a very long time","Isto vai entrar para a história como o dia em que o bolo venceu a gravidade."],
+["forgiveness","perdão","I sat on your bouquet, and I'm here to beg your forgiveness.","the act of forgiving someone","Sentei em cima do seu buquê e vim implorar o seu perdão."],
+["obligated","obrigado (no dever)","Don't feel obligated to cry just because the violinist started.","feeling that you must do something","Não se sinta obrigado a chorar só porque o violinista começou."],
+["insensitive","insensível","Asking a jilted friend when she's getting married is pretty insensitive.","not caring about other people's feelings","Perguntar a uma amiga que levou um fora quando ela vai casar é bem insensível."],
+["disrespect","desrespeito","No disrespect to the chef, but I think this soup is still frozen.","a lack of respect","Sem nenhum desrespeito ao chef, mas acho que esta sopa ainda está congelada."],
+["break with tradition","quebrar a tradição","Let's break with tradition and have the speeches after people have eaten.","stop doing things the usual way","Vamos quebrar a tradição e fazer os discursos depois que o povo comer."],
+["say a few words","dizer algumas palavras","You're the oldest one here, so stand up and say a few words.","make a short speech","Você é a pessoa mais velha aqui, então levante e diga algumas palavras."]
+],
+"chunks":[
+["Could I have your attention?","Um minuto da atenção de vocês?"],
+["I'll keep this short.","Vou ser breve."],
+["For those who don't know me...","Para quem não me conhece..."],
+["It's an honor to be here.","É uma honra estar aqui."],
+["Please raise your glasses.","Ergam os copos, por favor."],
+["To Arthur and Clara!","Ao Arthur e à Clara!"],
+["You'll do great.","Você vai arrasar."],
+["Breathe, then begin.","Respire e comece."]
+],
+"scene":{
+"place":"The café storeroom. On the other side of the door, forty guests are waiting. Nina is sitting on a sack of coffee.",
+"placePt":"O estoque do café. Do outro lado da porta, quarenta convidados esperam. A Nina está sentada num saco de café.",
+"lines":[
+["Nina","I've got nine pages. I can't feel my face.",""],
+["Grace","Nine pages isn't a toast. It's a hostage situation. The guests won't count it a privilege.",""],
+["Nina","It's forty years of gratitude! I can't do justice to it in two minutes.",""],
+["Grace","Nobody can. Pick three things. Pause for effect. One callback, raise a glass, sit down.",""],
+["Nina","What if I cry?",""],
+["Grace","You stop, you drink some water, and they love you more. Go.",""],
+["Nina","Could I have your attention? I'll keep this short, or Grace will take the microphone.",""],
+["Nina","On behalf of everyone who's ever wondered why that door is blue, I'd like to pay tribute to two people.",""],
+["Nina","Arthur painted it. He kept it. His sister June says he's painted it again, badly, about nine times.",""],
+["Nina","Clara had a life. A good one, with children, noise and very strong coffee. She didn't sit waiting.",""],
+["Nina","He didn't send the tape. But he didn't take the cup down either.",""],
+["Nina","I came here with one suitcase and about a hundred words of English. Then I looked under my bed.",""],
+["Nina","Some people say a thing the same day. Some take a week. Arthur holds the neighborhood record.",""],
+["Nina","So if there's something you haven't said to somebody, you know, the café has a phone.",""],
+["Nina","It goes without saying that I love these two. I'm saying it anyway. We've all learned that much.",""],
+["Nina","So without further ado, please raise your glasses. Here's to Clara, who came. And to Arthur, who left the light on.",""],
+["Grace","Six pages shorter, and I cried in my own café. Now I've got to ring London. Outrageous.",""]
+],
+"quiz":[
+["What is Grace's advice?",["Choose three things, pause and sit down","Read all nine pages slowly","Let someone else speak"],""],
+["What contrast does Nina make about Arthur?",["He didn't send the tape, but he kept the cup.","He painted the door but sold the café.","He wrote letters but never phoned."],""],
+["Which idea from Arthur's tape closes Nina's toast?",["The light left on","The suitcase under the bed","The nine pages"],""]
+]
+},
+"pattern":{
+"name":"Three parts, contrast, a line that comes back",
+"en":"Ears love threes: He painted it, he kept it, he waited. A contrast sharpens a point: Then he was young. Now he's brave. A callback repeats an earlier line at the end, when it means more. Keep the parts in the same grammar.",
+"pt":"Um bom discurso usa o ritmo de três, com as partes na mesma forma: três verbos no passado, três nomes ou três frases curtas. O contraste põe duas ideias lado a lado, com but ou em duas frases. E a retomada traz no final uma frase do começo, agora com mais peso. Em português a gente gosta de frases longas; em inglês, num brinde, frases curtas funcionam muito melhor.",
+"table":[
+["He painted it, he kept it, and he waited.","Ele pintou, guardou e esperou."],
+["For the food, the noise and the company.","Pela comida, pelo barulho e pela companhia."],
+["We came as neighbors. We're leaving as family.","Chegamos como vizinhos. Saímos como família."],
+["She was far away, but she was never gone.","Ela estava longe, mas nunca sumiu."],
+["Some people talk. She listens.","Tem gente que fala. Ela escuta."],
+["And yes, the light is still on.","E sim, a luz continua acesa."]
+],
+"traps":[
+["Here's to the grooms, Ana and Pedro!","Here's to the bride and groom, Ana and Pedro!","Grooms são dois ou mais homens se casando. \"Os noivos\", quando é um homem e uma mulher, é the bride and groom, ou the happy couple."],
+["In name of my family, thank you.","On behalf of my family, thank you.","\"Em nome de\" vira on behalf of. In the name of soa como lei ou religião."],
+["She is funny, generous and cooks well.","She is funny, generous and kind.","A frase de três pede a mesma forma nas três partes. Misturar adjetivo com verbo quebra o ritmo."]
+],
+"drills":[
+["She came, she saw the door, and she ___ in.",["walked","walking","to walk"]],
+["He's kind, he's patient and he's ___.",["stubborn","stubbornness","stubbornly"]],
+["For the laughing, the cooking and the ___.",["singing","sang","sings"]],
+["I'd like to propose a toast ___ the hosts.",["to","for to","at"]],
+["I'm speaking on ___ of the whole class.",["behalf","half","favor to"]],
+["Everyone, ___ your glass if you've ever borrowed her ladder.",["raise","rise","arise"]],
+["___ further ado, here's the cake.",["Without","With no more of","Unless"]],
+["It goes without ___ that we're proud of you.",["saying","to say","said"]],
+["Here's to ___ old friends and finding new ones.",["keeping","keep","kept"]],
+["I'm so lucky ___ you all.",["to know","knowing to","known"]]
+]
+},
+"grammar":[
+{
+"name":"Better late than..., you know",
+"en":"Speakers often give only the first half of a saying, because everyone knows the rest: When in Rome, The early bird, If you can't beat them. Some sayings repeat a word to close a subject: enough is enough, a deal is a deal, it is what it is. Don't translate Brazilian ones word for word.",
+"pt":"Como a gente diz quem não tem cão, ou para bom entendedor, e para no meio, o inglês também corta o ditado: When in Rome... (faça como os romanos), The early bird... (catches the worm). Já as repetições encerram o assunto: a deal is a deal é trato é trato, boys will be boys é menino é assim mesmo. O ditado brasileiro traduzido ao pé da letra não funciona: procure o equivalente ou explique a ideia.",
+"table":[
+["Better late than never.","Antes tarde do que nunca."],
+["When in Rome...","Em Roma, faça como os romanos."],
+["The early bird gets the worm.","Quem chega primeiro bebe água limpa."],
+["If you can't beat them, join them.","Se não pode vencê-los, junte-se a eles."],
+["Speak of the devil!","Falando no diabo!"],
+["A promise is a promise.","Promessa é dívida."],
+["It is what it is.","É o que tem para hoje."]
+],
+"traps":[
+["Enough is the enough: give back that bouquet.","Enough is enough: give back that bouquet.","Já chega é enough is enough, sem artigo."],
+["Who doesn't have a dog hunts with a cat, so we used a spoon.","We had to make do, so we used a spoon.","Ditado traduzido não se entende. Make do é se virar com o que tem."],
+["A deal is deal.","A deal is a deal.","O artigo aparece nas duas metades."]
+],
+"drills":[
+["The groom turned up at noon. Oh well, better late than ___.",["never","nothing","no time"]],
+["A: Everyone's dancing on the chairs. B: Well, when in ___...",["Rome","Roma","a church"]],
+["The cake was gone by ten. The early ___, as they say.",["bird","birds gets","worm"]],
+["I said I'd give the toast, and a promise is a ___.",["promise","promising","promised"]],
+["Speak of the ___! We were just talking about you.",["devil","demon's","bad one of"]],
+["You can't have your cake and ___ it.",["eat","bake","cut"]],
+["Don't count your chickens before they're ___.",["hatched","born","cooked"]],
+["The band is awful and we've paid them. It is what it ___.",["is","does","has"]],
+["If you can't beat them, ___ them. Pass me that party hat.",["join","follow","copy"]],
+["Every cloud has a silver ___: the rain saved us from the speeches outside.",["lining","line","lane"]],
+["Actions speak louder than ___, so stop promising and wash the gravy boat.",["words","voices","noise"]],
+["A: He lost the rings again. B: Once bitten, twice ___. I kept the spare.",["shy","sorry","bitter"]]
+],
+"change":[
+{
+"do":["End the subject with a repeated saying: ... is ...","Encerre o assunto repetindo a palavra: ... is ..."],
+"items":[
+["We made a deal, so we keep it.",["A deal is a deal.","A deal's a deal."]],
+["I promised, so I have to do it.",["A promise is a promise.","A promise's a promise."]],
+["That's enough now. I mean it.",["Enough is enough."]]
+]
+},
+{
+"do":["Complete the saying.","Complete o ditado."],
+"items":[
+["When in Rome...",["When in Rome, do as the Romans do."]],
+["The early bird...",["The early bird gets the worm.","The early bird catches the worm."]],
+["If you can't beat them...",["If you can't beat them, join them.","If you can't beat them, join them!"]]
+]
+}
+],
+"oral":{
+"do":["Answer with the whole saying.","Responda com o ditado inteiro."],
+"items":[
+["He finally wrote the thank-you note, three years later.","Better late than never.","Antes tarde do que nunca."],
+["I know it's raining, but you said you'd come.","A promise is a promise.","Promessa é dívida."],
+["Look, there's Sam, just as we were talking about him!","Speak of the devil!","Falando no diabo!"],
+["Everyone here eats with their hands, so should I?","When in Rome, do as the Romans do.","Em Roma, faça como os romanos."],
+["The canceled wedding gave me a free weekend.","Every cloud has a silver lining.","Há males que vêm para o bem."],
+["She wants a big party, and she wants to keep her savings.","You can't have your cake and eat it.","Não dá para ter tudo."],
+["He's already spending the prize he hasn't won.","Don't count your chickens before they're hatched.","Não conte com o ovo antes de a galinha botar."],
+["Ten people came early and got all the good seats.","The early bird gets the worm.","Quem chega primeiro bebe água limpa."]
+]
+}
+},
+{
+"name":"Many a cake has fallen",
+"en":"English has special ways to say very little or very much. Next to nothing means almost nothing, and few and far between means rare. No end of means a lot of. Many a means many, but it takes a singular noun and verb: many a cake has fallen. It sounds like a speech or a story.",
+"pt":"São jeitos de exagerar para mais ou para menos com graça. Next to nothing é quase nada, few and far between é raro de achar, no end of é um monte de. A armadilha é many a: quer dizer muitos, mas a frase fica toda no singular, many a guest has cried, como em mais de um convidado chorou. Há também a good deal of, para o que não se conta, e a fair few, britânico, para o que se conta.",
+"table":[
+["Many a cake has fallen.","Muito bolo já desandou."],
+["Many a guest has cried at this point.","Mais de um convidado já chorou nessa hora."],
+["We paid next to nothing for the flowers.","Pagamos quase nada pelas flores."],
+["Honest toasts are few and far between.","Brindes sinceros são coisa rara."],
+["The seating plan gave us no end of trouble.","O mapa de lugares deu um trabalho sem fim."],
+["He owes her a great deal.","Ele deve muito a ela."],
+["There was precious little gravy left.","Sobrou bem pouco molho."]
+],
+"traps":[
+["Many a brides have been late.","Many a bride has been late.","Many a pede substantivo e verbo no singular."],
+["Good caterers are few and far among.","Good caterers are few and far between.","A expressão é fixa: few and far between."],
+["The band gave us no ends of problems.","The band gave us no end of problems.","Um monte de é no end of, com end no singular."]
+],
+"drills":[
+["Many a groom ___ forgotten his own vows.",["has","have","are"]],
+["I know next ___ nothing about flowers, so you choose the bouquet.",["to","of","from"]],
+["Men of his integrity are few and far ___.",["between","apart from","among"]],
+["The twins caused no ___ of excitement under the tables.",["end","ends","ending"]],
+["Many a ___ has been broken over a seating plan.",["friendship","friendships","of the friendships"]],
+["The wedding cost a great ___ more than they'd pledged.",["deal","number","many"]],
+["There's precious ___ room left on the dance floor.",["little","few","less of"]],
+["Quite a ___ guests stayed until sunrise.",["few","little","bit of"]],
+["He has ___ of stories and only one of them is true.",["any number","any amounts","a many"]],
+["Not a ___ person in the room kept a dry eye.",["single","only","alone"]],
+["We had ___ than enough crackers and not one bottle of water.",["more","much","most"]],
+["___ a speech has started with 'I'll be brief'.",["Many","Several","Few"]]
+],
+"change":[
+{
+"do":["Make it sound like a speech: Many a...","Dê um ar de discurso: Many a..."],
+"items":[
+["Many people have cried here.",["Many a person has cried here."]],
+["Many cooks have tried this gravy.",["Many a cook has tried this gravy."]],
+["Many promises were made at this table.",["Many a promise was made at this table.","Many a promise has been made at this table."]]
+]
+},
+{
+"do":["Say it with: next to nothing, or: few and far between.","Diga com next to nothing ou few and far between."],
+"items":[
+["He ate almost nothing.",["He ate next to nothing."]],
+["Good dancers are very rare here.",["Good dancers are few and far between here.","Good dancers are few and far between."]],
+["The ring cost almost nothing.",["The ring cost next to nothing."]]
+]
+}
+],
+"oral":{
+"do":["Agree, bigger: Yes, no end of...","Concorde e aumente: Yes, no end of..."],
+"items":[
+["Did the invitations cause trouble?","Yes, no end of trouble.","Sim, um trabalho sem fim."],
+["Did the children make noise?","Yes, no end of noise.","Sim, uma barulheira sem fim."],
+["Did the dress need work?","Yes, no end of work.","Sim, um trabalhão."],
+["Did the guests have complaints?","Yes, no end of complaints.","Sim, reclamação que não acabava."],
+["Did your uncle tell stories?","Yes, no end of stories.","Sim, um monte de histórias."],
+["Did the limo give you problems?","Yes, no end of problems.","Sim, problema que não acabava."],
+["Did the planner make lists?","Yes, no end of lists.","Sim, listas e mais listas."],
+["Did the cousins get presents?","Yes, no end of presents.","Sim, um monte de presentes."]
+]
+}
+}
+],
+"sound":{
+"name":"The power of silence",
+"en":"Stop before your best line and after it. Count one in your head. Look up while you're silent. The same words with a different pause can sound rushed, proud or funny.",
+"pt":"Quando a gente está nervoso, emenda tudo para acabar logo. Faça o contrário: pare um tempo antes da melhor frase e outro depois, e olhe para as pessoas nessa hora. O silêncio não é erro, então não preencha com \"é...\". Marque as pausas no seu texto. Mudar o lugar da pausa pode até mudar o sentido.",
+"pairs":[
+["To Arthur, and Clara.","To Arthur and Clara."],
+["Thank you all.","Thank you, all."],
+["What a night.","What? A night?"],
+["He left the light on.","He left... the light on."],
+["No more speeches.","No, more speeches."],
+["Now we can drink.","Now... we can drink."]
+],
+"say":["Here's to you.","Thank you. Now, let's eat.","He didn't send it. But he kept the cup.","Some people bring flowers. Some bring wine. She brought... a ladder.","For forty years the door was blue, the cup was clean, and the light... was on."],
+"styles":["pause","pause"]
+},
+"story":{
+"title":"The wrong wedding",
+"text":[
+["This week's story comes from Hana, 29, from Brno, in the Czech Republic. Her oldest friend, Tereza, was getting married at a big hotel, and Hana had been asked to give the toast. She'd spent three weeks on it. It had three parts, a callback about a goldfish and a pause she had practiced on the tram.",""],
+["The tram was late. She ran through the lobby, saw white flowers and an open door, and heard a man say, \"And now, without further ado, a few words from the bride's friend!\" Hana considers herself a punctual person. She took the microphone.",""],
+["She began with gratitude. She spoke about loyalty, courage and a terrible summer in a tent. People were charmed. Halfway through she reached the goldfish, looked at the bride to pause for effect, and met the eyes of a complete stranger.",""],
+["She says she had two seconds. She could run, or she could do justice to the woman in front of her, who was clearly waiting for an ending. \"I don't know you,\" said Hana, \"but I hope someone has kept a fish alive for you.\" It brought the house down. The bride cried. The groom's mother asked for her number.",""],
+["She reached the right ballroom nine minutes later, out of breath, and gave the whole thing again, a little better. Tereza laughed at the goldfish, cried at the tent and didn't notice anything odd until a woman in a white dress slipped in at the back to listen. Tereza calls it a very memorable evening. The stranger's name is Monika, and she and Hana have lunch on the first Saturday of every month.",""]
+],
+"quiz":[
+["Why did Hana walk into the wrong room?",["She was late and heard a cue that seemed meant for her.","Tereza gave her the wrong hotel.","A waiter took her there."],""],
+["When did she realize her mistake?",["When she looked at the bride","When the groom stopped her","When nobody laughed"],""],
+["What did she do then?",["She finished with a line that fit a stranger","She ran out without a word","She pretended to faint"],""],
+["How did it turn out?",["She made a new friend.","She missed Tereza's wedding.","Tereza stopped speaking to her."],""]
+]
+},
+"listening":[
+{
+"kind":"instructions",
+"title":"Left of the pillar",
+"intro":["It's the wedding rehearsal. The planner is showing Sam what to do, because he has to stand in for the little ring bearer, who's sick. Find out which step Sam misses, and what saves him.","É o ensaio do casamento. A cerimonialista está mostrando ao Sam o que fazer, porque ele vai substituir o menino das alianças, que está doente. Descubra qual passo o Sam perde e o que o salva."],
+"people":{"Planner":"maya","Sam":"sam"},
+"before":[
+["ring bearer","pajem (que leva as alianças)"],
+["cushion","almofada"],
+["pillar","pilar, coluna"],
+["groom","noivo"],
+["best man","padrinho (principal)"]
+],
+"lines":[
+["Planner","Sam. Over here. You're our ring bearer.",""],
+["Sam","I thought the ring bearer was five.",""],
+["Planner","He is five, and he's got a temperature. You're the only person here who isn't already doing something.",""],
+["Sam","I'm eating something.",""],
+["Planner","Not anymore. Here's your cushion.",""],
+["Planner","It's a cushion, not a sofa. Hold it level, with both hands, and don't pat it, squeeze it or wave it at anyone you know.",""],
+["Sam","It's kind of small.",""],
+["Planner","So is he. Now listen, because I'm saying this once. You start by the back door, left of the pillar. Not right. Left.",""],
+["Sam","Left of the pillar. Got it. Quick question. Is that the lunch going past?",""],
+["Planner","That's the flowers.",""],
+["Sam","They're carrying them on trays.",""],
+["Planner","Sam. Pillar. You wait there while the bride's gran is walked in. Then her mother. Then you count to five.",""],
+["Sam","Five. Fast five or slow five?",""],
+["Planner","Slow. Elaborate, even. When the cello starts, you walk.",""],
+["Sam","Which one's the cello?",""],
+["Planner","The very large violin with the very tired man behind it.",""],
+["Sam","And if my nose itches?",""],
+["Planner","It itches. It's forty seconds of your life. Be brave.",""],
+["Sam","Okay. I walk. How fast?",""],
+["Planner","Like you're carrying soup. Eyes up, shoulders down. And lighten up, you look like you're delivering a parcel that needs a signature.",""],
+["Sam","That's my walk. That's eight hours a day of walk.",""],
+["Planner","Then borrow someone else's. You stop at the second row. Not the front. The second row.",""],
+["Sam","What happens at the front?",""],
+["Planner","The groom happens at the front, and he's nervous enough. You stop, you wait, and when he turns round, you go to him.",""],
+["Sam","And if he doesn't turn round?",""],
+["Planner","He will. The best man will poke him.",""],
+["Sam","Poke him? In the middle of a wedding?",""],
+["Planner","Very gently. They've rehearsed it. It's the only part of his job he seemed excited about.",""],
+["Planner","Now, this next part is the one that matters. Are you listening?",""],
+["Sam","Totally.",""],
+["Planner","The rings on your cushion are fake. They're for the photographs. Brass. Before you set off, the best man gives you the real ones, and you tie them on.",""],
+["Sam","Mm-hm.",""],
+["Planner","Real ones. Before you walk. From Carlos.",""],
+["Sam","Sorry, I'm with you, only there's a guy going past with about forty little sausages. Are those for now or for after?",""],
+["Planner","After.",""],
+["Sam","All of them?",""],
+["Planner","Every last one. And that's you. Any questions?",""],
+["Sam","Is there cake and also a dessert, or is the cake the dessert?",""],
+["Planner","Any questions about you.",""],
+["Sam","Do stand-ins get a plate? Because I've had half a cracker since breakfast.",""],
+["Planner","Stand-ins get my deepest esteem.",""],
+["Sam","Okay. Left of the pillar, soup walk, second row. I've got this.",""],
+["Planner","It's two o'clock. The guests are in, the limo's arrived, the gown got through the door. Sam, are you in position?",""],
+["Sam","Left of the pillar. Can you hear me on this thing?",""],
+["Planner","Loud and clear. There's Grandma. Lovely. There's Mom. Start counting.",""],
+["Planner","Now breathe. The bride's right behind you with her dad, and she thinks everything's going perfectly. Let's keep her there.",""],
+["Sam","One. Two. Hey, quick thing while I'm counting.",""],
+["Planner","If it's the sausages, I'll scream.",""],
+["Sam","It's kind of the sausages. I went to check on them, and on the cheese table, next to the crackers, there was a little black box.",""],
+["Planner","What little black box?",""],
+["Sam","With two rings in it. I figured they were spares, because mine already has rings.",""],
+["Planner","Sam. Yours are brass. Didn't Carlos give you the real ones?",""],
+["Sam","The real what?",""],
+["Planner","The rings! I told you! Carlos is supposed to... where is Carlos?",""],
+["Sam","Up front, next to the groom. He's patting all his pockets. He looks terrible.",""],
+["Planner","Please tell me you took the box.",""],
+["Sam","I didn't want the cheese getting on it. It's in my jacket.",""],
+["Planner","Oh, you beautiful, greedy man. Tie them on. Quickly.",""],
+["Sam","With what? There's a ribbon, but it's in a knot.",""],
+["Planner","Then carry them. Cello's starting. Walk. Soup, Sam. Soup!",""],
+["Sam","Walking. Should I tell Carlos? He's gone completely white.",""],
+["Planner","Hold the box up where he can see it. Not too high. You're not winning a trophy.",""],
+["Sam","He's seen it. He just mouthed thank you. Now the groom's turning round, and he's mouthing what took you so long.",""],
+["Planner","Don't answer. Smile and hand it over.",""],
+["Sam","Done. Where do I go now? You never said where I go after.",""],
+["Planner","Anywhere. Sit down. Go and guard the cheese.",""]
+],
+"gist":[
+["What goes wrong at the wedding?",["The real rings are left on a food table.","The little boy loses the ring cushion.","The groom forgets to turn round in time."],"O que dá errado no casamento?"],
+["How is the problem solved?",["Sam's interest in the food leads him to them.","The planner has a spare pair in her pocket.","The brass rings are used for the ceremony."],"Como o problema é resolvido?"]
+],
+"detail":[
+["Why has Sam been chosen?",["The child is ill and Sam is free.","Sam asked to be part of the wedding.","The best man refused to carry the cushion."],"Por que o Sam foi escolhido?",0,7],
+["When should Sam start walking?",["When he hears the cello begin","As soon as the grandmother sits down","When the groom turns to look at him"],"Quando o Sam deve começar a andar?",11,18],
+["Where must Sam stop?",["At the second row of seats","Right beside the best man","Just behind the pillar"],"Onde o Sam deve parar?",19,25],
+["What is the vital instruction?",["To get the real rings before walking","To keep the fake rings for the photos","To untie the ribbon at the second row"],"Qual é a instrução essencial?",26,33],
+["Why didn't Sam mention the box earlier?",["He assumed the rings in it were extras.","He was afraid the planner would scream.","Carlos had told him to leave it there."],"Por que o Sam não tinha falado da caixa antes?",45,52],
+["What does Sam do as he walks?",["Shows the box so the best man can see it","Ties the rings to the cushion with ribbon","Explains to the groom why he was so late"],"O que o Sam faz enquanto anda?",58,65]
+],
+"catch":[
+[7,"I'm saying this"],
+[24,"doesn't turn round"],
+[30,"set off"],
+[37,"and also a"],
+[51,"Didn't Carlos give"],
+[56,"didn't want the"]
+],
+"fast":[
+[30,"set off","sé-dóf","O t de set, antes de vogal, vira um som de d rápido: sai como uma palavra só."],
+[41,"I've got this","aiv-gát-dhis","I've é curtinho e os dois sons de got this se chocam: o t quase não sai."],
+[43,"Can you hear me","ken-iu-hir-mi","Can é fraco: ken. A força vai para hear."]
+],
+"talk":[
+["Have you ever had a job to do at a wedding or a party? How did it go?","","I was once put in charge of the cake at my aunt's birthday, which meant carrying it across a dark room with sixty candles on it. I spent the whole walk staring at my feet. It arrived safely, but I'd forgotten to tell anyone to switch the music on, so she was welcomed in total silence. Nobody has asked me to carry anything since.",""],
+["Are you good at following instructions when you're nervous? What helps?","","Not particularly. I hear the first two steps, start picturing myself doing them, and miss the third completely. What helps is repeating the whole thing back to whoever's explaining, even if it annoys them. Writing three words on my hand works too. I've learned not to nod, because nodding convinces both of us that I was listening.",""]
+]
+},
+{
+"kind":"argument between friends",
+"title":"The part about the guitar",
+"intro":["Leo has to give a toast at his friend Marco's wedding, and he reads Grace the draft. They don't see eye to eye on one part of it. Find out who did what, and whether Grace changes her mind.","O Leo tem que fazer um brinde no casamento do amigo Marco e lê o rascunho para a Grace. Os dois não se entendem sobre uma parte dele. Descubra quem fez o quê e se a Grace muda de ideia."],
+"people":{"Grace":"grace","Leo":"leo"},
+"before":[
+["predictable","previsível"],
+["betrayal","traição"],
+["forgive","perdoar"],
+["a man of his word","um homem de palavra"],
+["pedestal","pedestal"]
+],
+"lines":[
+["Leo","Okay. Ready? Friends, family. I've known Marco since we were fifteen, and in that time he has never once been on time.",""],
+["Grace","Good. That's good. Predictable, but they'll like it.",""],
+["Leo","You haven't heard the joke about the bus.",""],
+["Grace","Is it the bus to Curitiba?",""],
+["Leo","It's the bus to Curitiba.",""],
+["Grace","Then I've heard it, and so has everybody who'll be there. Carry on.",""],
+["Leo","He's honest, he's generous, he's a man of his word.",""],
+["Grace","Steady on. You've put him on a pedestal and it's only line three.",""],
+["Leo","I know. It gets better. And then I want to talk about the guitar.",""],
+["Grace","The guitar. Leo. You told me about the guitar once, very late, and then you asked me never to bring it up.",""],
+["Leo","I asked you. I didn't ask me.",""],
+["Grace","At a wedding? In front of her parents?",""],
+["Leo","It's the most important thing I know about him. Without it, I'm just saying nice, you know, greeting card stuff. Anyone could say it.",""],
+["Leo","And it's two minutes. I get two minutes to say a few words about the best person I know.",""],
+["Grace","Say he's the best person you know, then. That's a perfectly good few words.",""],
+["Grace","People like greeting card stuff at weddings. That's what the day's for. Nobody goes home saying, lovely do, but not enough betrayal.",""],
+["Leo","It isn't a story about betrayal. It's about what came after.",""],
+["Grace","You can't tell what came after without telling what came before. And that was horrible. The one thing a boy had from his dad, sold to pay for a trip.",""],
+["Leo","Yeah. Horrible.",""],
+["Grace","And then not a word for a year.",""],
+["Leo","A year and two months.",""],
+["Grace","Well, there you are. Some things get forgiven on the understanding that they stay buried.",""],
+["Leo","There wasn't any understanding. We've never talked about it like that. One day he just turned up at the shop with a flat tire.",""],
+["Grace","And you fixed it.",""],
+["Leo","I fixed it. He asked how much. I said nothing. He said, okay, then I owe you a coffee. That was it. That was the whole peace treaty.",""],
+["Grace","That's rather lovely.",""],
+["Grace","No speeches? No tears?",""],
+["Leo","He had oil on his nose. You can't cry at a man with oil on his nose.",""],
+["Leo","Right? So that's my point.",""],
+["Grace","No, it's my point. It was done quietly. You'd be taking something quiet and putting a microphone on it.",""],
+["Leo","Hm. That's annoying. That's actually a good argument.",""],
+["Grace","I have them occasionally. And think of Sofia. Does she even know?",""],
+["Leo","She knows. She's the one who told him to go get the flat tire.",""],
+["Grace","Get it?",""],
+["Leo","He let the air out himself. She told me last week. He didn't know how else to walk in.",""],
+["Grace","Oh.",""],
+["Grace","Even so. It's one thing for her to know. It's another for his new in-laws to sit there deciding what sort of person would do that.",""],
+["Leo","Her dad's all right. He lends me his drill.",""],
+["Grace","He lends you a drill. That's before he hears the toast.",""],
+["Leo","What sort of person would sell a friend's guitar.",""],
+["Grace","Yes. Do you want them looking at him like that all evening?",""],
+["Leo","They won't be looking at him, Grace.",""],
+["Grace","Of course they will, he's the groom.",""],
+["Leo","It was his guitar.",""],
+["Grace","Sorry?",""],
+["Leo","His dad's guitar. I sold it. I wanted to go and see a girl in another state, who, by the way, didn't want to be seen.",""],
+["Grace","You sold it. I've had this the wrong way round for two years?",""],
+["Leo","You were half asleep when I told you.",""],
+["Grace","I've been rather cross with him on your behalf. I gave him a very small slice of cake in June.",""],
+["Leo","So does it change anything?",""],
+["Grace","It changes nearly everything. If you're the villain, you're allowed to say so. It's your dirty washing.",""],
+["Leo","But you said it was quiet, and I'd be putting a microphone on it.",""],
+["Grace","I did say that, and I still think it's partly true. So don't tell the story.",""],
+["Leo","You just said I could.",""],
+["Grace","Say you once did something to him that didn't deserve forgiving, and he forgave it. One sentence. No guitar, no year, no girl.",""],
+["Leo","And if people ask what I did?",""],
+["Grace","They'll ask you, not him. Which seems fair.",""],
+["Leo","Can I keep the flat tire?",""],
+["Grace","Ask him. The air's his.",""],
+["Leo","If I ask him, it won't be a surprise.",""],
+["Grace","Leo, you've given that man quite enough surprises.",""]
+],
+"gist":[
+["What do Leo and Grace disagree about?",["Whether an old wrong belongs in a wedding toast","Whether Leo is the right person to give a toast","Whether Marco should be forgiven for what he did"],"Sobre o que o Leo e a Grace discordam?"],
+["How does the disagreement end?",["She accepts a brief, honest mention without the story.","She persuades him to drop the subject completely.","He decides to tell the whole story against her advice."],"Como a discordância termina?"]
+],
+"detail":[
+["What does Grace think of the compliments?",["They praise the groom too much.","They're far too short for a toast.","They're mainly about the bride's family."],"O que a Grace acha dos elogios?",2,9],
+["Why does Leo want to include the story?",["Without it the toast could be anybody's.","Marco has asked him to tell it in public.","The bride's parents have never heard it."],"Por que o Leo quer incluir a história?",11,17],
+["How did the two friends make peace?",["Over a flat tire that Leo repaired for free","At a coffee that Grace had arranged for them","When Leo paid back the price of the guitar"],"Como os dois amigos fizeram as pazes?",21,28],
+["What had Leo learned from Sofia?",["Marco had caused the flat tire on purpose.","Sofia had never heard about the guitar.","Marco still hadn't quite forgiven him."],"O que o Leo ficou sabendo pela Sofia?",31,35],
+["What had Grace got wrong?",["She thought Marco had sold Leo's guitar.","She thought the guitar had been Sofia's.","She thought the two friends never made up."],"O que a Grace tinha entendido errado?",41,48],
+["What does Grace suggest saying?",["That Leo was forgiven for something serious","That Marco once lost a precious guitar","That friends should never lend instruments"],"O que a Grace sugere dizer?",52,56]
+],
+"catch":[
+[9,"bring it up"],
+[15,"not enough"],
+[24,"owe you a"],
+[34,"let the air out"],
+[46,"had this the"],
+[50,"you're allowed to"]
+],
+"fast":[
+[9,"bring it up","brin-gui-tâp","As três palavras se emendam. A Grace, que é britânica, diz um t claro em it."],
+[24,"owe you a coffee","ôu-iu-a-có-fi","Owe you a sai num fôlego só, sem pausa entre as vogais."],
+[34,"let the air out","lét-dhi-é-raut","Air out se emenda com o r: é-raut."]
+],
+"talk":[
+["Should an honest toast mention somebody's past mistakes?","","Only if the mistake belongs to the person speaking, or if the other one has clearly agreed. A wedding isn't a confession booth, and the guests haven't chosen to judge anybody. Having said that, praise with no shadow at all sounds like an advertisement. I liked Grace's solution, because one honest sentence can carry a lot of weight without handing people the details.",""],
+["Have you ever forgiven someone, or been forgiven, without much talking?","","Yes, with a friend who forgot my birthday two years running and then, the third year, turned up at seven in the morning with bread from my favorite bakery. Neither of us mentioned the other times. I suppose we could have discussed it, but the bread was warm and it had obviously cost her some sleep. That said what needed saying.",""]
+]
+}
+],
+"reading":{
+"kind":"speech",
+"title":"Somebody has to have the key",
+"voice":"walter",
+"text":[
+["Remarks by Mr. Oscar Baker, custodian of Hillcrest School for thirty-one years, at his retirement assembly. Printed, with his permission and several objections, in the school newsletter.",""],
+["Thank you. Sit down, please, you're making the floor nervous. The principal has just given a very handsome speech about a man of great integrity, wisdom and decency, and I was looking around to see who she meant. I'd like to meet him. She also said I'd leave a legacy. I've left a mop. It's in the usual place.",""],
+["I was asked to say a few words. I've been acquainted with this gym for three decades, I've waxed it sixty-two times, and this is the first time anybody has asked me to say anything on it. Usually the request is, 'Don't walk there, it's wet.' That was me making the request. I see some of you have walked on it anyway, to get to your seats, and as a parting gift I'm going to let it go.",""],
+["When I started, the man before me, Mr. Lee, gave me a ring with forty-seven keys and one piece of advice. He didn't tell me which key was which. That was not the advice. The advice was, 'Son, somebody has to have the key.' And he got in his car, and I never saw him again, and I spent a month trying to get into the library.",""],
+["I thought it was about doors. I really did, for years. Somebody has to have the key, because at six fifteen the boiler doesn't care how you're feeling. Somebody has to have the key when the heat fails on exam day. Somebody has to have it when the science teacher locks herself in with the stick insects. Twice. When the principal we had before this one summoned me at midnight because he'd left his car keys, house keys and dinner inside his office. Somebody has to.",""],
+["I've fished things out of this building that you would not believe. Fourteen retainers. A wedding ring, returned to a math teacher who had not yet noticed, and who I hope is still married. A trombone, in a ceiling. Three left sneakers. I never asked about the trombone. There are deeds in this world that it's better not to get to the bottom of. Let sleeping trombones lie.",""],
+["Some of you have left your mark. Literally. Under the third bleacher there's chewing gum dating from before your parents tied the knot, and I've come to regard it with a certain esteem. It's outlasted two principals. Better late than never, people say, and I've chosen never. Let the new custodian go down in history.",""],
+["There was a night, some years back, when a boy, who is grown now and may or may not be in this room, sat on the back steps long after the buses had gone. It was January, the steps were cold enough to hurt your teeth, and he had on a jacket that wouldn't have warmed a sandwich.",""],
+["He didn't want to go home just yet and he didn't want to talk about it. I didn't make him. I had floors. I left the side door unlocked, put half my crackers on the step and got on with the floors. After a while he came in and held the bucket, which didn't need holding. Somebody has to have the key.",""],
+["I mention it because people think this job is cleaning, and it is, it's mostly cleaning, let's not get carried away. But you're also the one who's here. Teachers go home. They have papers. The custodian's still around when the person nobody's waiting for comes out of the locker room. You don't need to say anything clever. In fact it's better if you can't think of anything. Ask if they've eaten. Show them where to put their feet so you can mop around them.",""],
+["I've held on to a grudge or two. I'll be frank. I have not forgiven the class that filled the hallway with crickets, and I don't intend to. Forgiveness is a beautiful thing and I've heard it highly spoken of. But crickets. I was finding them at Thanksgiving. One got into the gravy at the staff lunch, and Mr. Young ate around it, being a man of his word, having promised to eat whatever I served.",""],
+["To the new custodian, Ms. Carter, who starts Monday. You're better qualified than I was. You've got certificates, and a tablet that tells you when the soap's low. That's fine. Check the soap yourself anyway. Learn the children's names before the codes. Don't let anybody put you on a pedestal; it's one more thing to dust. And here's the ring. It's up to fifty-three keys. I'm not going to tell you which is which. It's a tradition, and I'm not the man to break with it.",""],
+["My wife says I'll be unbearable at home. She's predicting that I'll reorganize the garage by Wednesday, and she's wrong, I did it in August. So the principal and I have come to an arrangement. My wife calls this a mercy. The principal calls it volunteering, which means the same hours and no gravy. I'll be back on Thursday afternoons to run a repair table in the old woodshop. Bring me your broken lamps, your stiff zippers, your wobbly chairs. You'll hold the screwdriver. I'll sit and criticize.",""],
+["So don't cry. I see you, Ms. Evans, with the handkerchief. You'll get mascara on my floor. I've been beloved for about twenty minutes now and it's very tiring, and there's a sheet cake. I'd like you all to be seated until the little ones have gone through the door, and then walk, don't run, and take a napkin. Take two. You know why. Somebody has to clean it up, and as of five o'clock it isn't me. Now, where's that cake?",""]
+],
+"before":[
+["custodian","zelador"],
+["retirement","aposentadoria"],
+["boiler","caldeira"],
+["bleacher","arquibancada"],
+["grudge","rancor, mágoa"],
+["pedestal","pedestal"]
+],
+"gist":[
+["What does the line 'Somebody has to have the key' come to mean?",["Being there for people matters as much as opening doors.","Only experienced staff should be trusted with keys.","Every school needs a better system for its locks."],"O que a frase 'Alguém tem que ter a chave' passa a significar?"],
+["How would you describe the tone of the speech?",["Joking and plain, with real feeling underneath","Bitter about the way he has been treated","Solemn and formal from start to finish"],"Como você descreveria o tom do discurso?"]
+],
+"detail":[
+["What does Mr. Baker think of the principal's praise?",["He makes fun of it as if it described someone else.","He thinks she has confused him with Mr. Lee.","He complains that it did not go far enough."],"O que o sr. Baker pensa dos elogios da diretora?",1],
+["What is funny about the advice from Mr. Lee?",["It left out the one thing the new man needed to know.","It was given while both men were locked in the library.","It was repeated to him every day for a month."],"O que há de engraçado no conselho do sr. Lee?",3],
+["How did he help the boy on the steps?",["By staying nearby without asking him questions","By calling the boy's family to come for him","By giving him a floor to clean for money"],"Como ele ajudou o menino nos degraus?",8],
+["What does he believe a custodian can offer that a teacher often cannot?",["Presence after everyone else has left","Clever advice about problems at home","Help with papers and school assignments"],"O que ele acredita que um zelador pode oferecer e um professor muitas vezes não?",9],
+["In 'I've heard it highly spoken of', what is 'it', and what does he mean?",["Forgiveness, which he admits he has not tried here","The gravy, which others enjoyed more than he did","The class, which other teachers praised to him"],"Em 'I've heard it highly spoken of', o que é 'it' e o que ele quer dizer?",10],
+["Why won't he tell Ms. Carter which key is which?",["He is repeating what was done to him.","He no longer remembers the doors himself.","He doubts that she will stay very long."],"Por que ele não vai dizer à sra. Carter qual chave é qual?",11],
+["Why should nobody be too sad?",["He will still come to the school once a week.","He has decided to put off his retirement.","His wife will take over the repair table."],"Por que ninguém deveria ficar muito triste?",12]
+],
+"truth":[
+["Mr. Baker has often been invited to speak in the gym.","","false","This is the first time anybody has asked him to say anything there."],
+["The boy from the steps is now a teacher at the school.","","not said","He is grown and may or may not be in the room; nothing about his work."],
+["Ms. Carter has more formal training than Mr. Baker had.","","true","He says she is better qualified and has certificates."],
+["He plans to repair people's things while they watch him work.","","false","They will hold the screwdriver while he sits and criticizes."],
+["The key ring has grown since he received it.","","true","He got forty-seven keys and there are now fifty-three."]
+],
+"guess":[
+["summoned",4,["ordered someone to come","sent someone away","wrote to complain"]],
+["outlasted",6,["remained longer than","cost more than","stuck faster than"]],
+["get carried away",9,["exaggerate because of feeling","be taken home by someone","lose your place in line"]],
+["beloved",13,["loved very much","talked about secretly","thanked too late"]]
+],
+"talk":[
+["Why do you think he tells the story about the boy without giving a name?","","Because the point of what he did was that it cost the boy nothing. Naming him now would turn a private evening into a tale about how good Mr. Baker is. Saying 'may or may not be in this room' is rather clever, too. If the man is there, he knows he's been thanked for trusting him, and nobody else has a clue.",""],
+["Who does quiet work where you study or live, and what would you say about them?","","There's a woman at our bus station who sells snacks from a cart. She knows which driver is running late and who got on the wrong bus last week. When my phone died, she lent me hers without making a big deal out of it. If I had to say a few words, I'd say the station would still open without her, but it wouldn't be a place.",""]
+]
+},
+"writing":{
+"kind":"invitation",
+"title":["One celebration, two invitations","Uma comemoração, dois convites"],
+"situation":["Rosa and Victor Adams have been married for fifty years. Their granddaughter Zoe writes a formal invitation for their old friends and a casual one for the cousins.","Rosa e Victor Adams estão casados há cinquenta anos. A neta Zoe escreve um convite formal para os velhos amigos do casal e um informal para os primos."],
+"model":[
+["Write the formal invitation: hosts, occasion, date and place.","Escreva o convite formal: anfitriões, ocasião, data e lugar.","The children and grandchildren of Rosa and Victor Adams request the pleasure of your company at a dinner in honor of the couple's fiftieth wedding anniversary, on Saturday, June 20th, at seven o'clock in the evening, in the courtyard behind the Blue Door Café, Harbor Street."],
+["Add the practical details and the tactful lines, formally.","Acrescente os detalhes práticos e os avisos delicados, em tom formal.","Should you wish to share a memory of the couple, however small, a few minutes will be set aside after the main course. Your presence is the only present they wish for. As the courtyard is small, we are regretfully unable to welcome pets, however well behaved. Kindly reply by June 1st."],
+["Say the same thing casually, for close family.","Diga a mesma coisa de um jeito informal, para a família próxima.","Cousins! Grandma and Grandpa are hitting fifty years and we're throwing them a party: Saturday, June 20th, seven sharp, out the back of the Blue Door. Grandma says sharp means seven. Grandpa says it means whenever the food's ready. Come at seven. Wear what you like, though Grandma has been seen ironing."],
+["Repeat the tactful lines with warmth and a joke.","Repita os avisos delicados com carinho e humor.","Two things. No presents, and we mean it, they've spent a whole year trying to get rid of stuff. And please leave the dogs at home. We love Biscuit. We also remember what Biscuit did to the Christmas ham. If you've got an old photo of the two of them looking ridiculous, though, bring that. Tell us you're coming by the first, or Aunt Susan will phone you, and you know how long that takes. Zoe"]
+],
+"modelPt":"",
+"phrases":[
+["... request the pleasure of your company at...","... têm o prazer de convidar você para..."],
+["... in honor of...","... em homenagem a..."],
+["Your presence is the only present we ask for.","A sua presença é o único presente que pedimos."],
+["We are regretfully unable to welcome...","Infelizmente não poderemos receber..."],
+["Kindly reply by...","Por favor, confirme até..."],
+["We're throwing... a party.","Vamos dar uma festa para..."],
+["No presents, and we mean it.","Nada de presentes, e é sério."],
+["Tell us you're coming by...","Avise que vem até..."]
+],
+"correct":[
+["We would like to invite you for our anniversary dinner.",["We would like to invite you to our anniversary dinner."],"Convidar para um evento é invite to."],
+["Please confirm your presence until June 1st.",["Please confirm your presence by June 1st.","Please confirm your presence before June 1st.","Please confirm your presence no later than June 1st."],"Para prazo use by; until indica duração."],
+["They have been married since fifty years.",["They have been married for fifty years.","They have been married fifty years.","They got married fifty years ago."],"Uma situação que dura até hoje pede have been, com for para a duração."],
+["On Saturday we will make a party for our grandparents.",["On Saturday we will have a party for our grandparents.","On Saturday we will throw a party for our grandparents.","On Saturday we will give a party for our grandparents.","On Saturday we will be having a party for our grandparents.","On Saturday we will be throwing a party for our grandparents."],"Fazer uma festa é have, throw ou give a party, e não make."],
+["You don't need bring a present.",["You don't need to bring a present.","You needn't bring a present.","You don't have to bring a present.","You need not bring a present."],"Depois de don't need vem o verbo com to."],
+["It will be a pleasure receive you at our home.",["It will be a pleasure to receive you at our home.","It will be a pleasure to welcome you to our home.","It will be a pleasure to have you at our home.","It will be a pleasure to receive you in our home.","It will be a pleasure to welcome you in our home."],"Depois de a pleasure vem o verbo com to."]
+],
+"change":[
+{
+"do":["Sound more literary. Use many a.","Dê um tom mais literário. Use many a."],
+"items":[
+["Many friends have sat at their table.",["Many a friend has sat at their table."]],
+["Many evenings have ended with a song.",["Many an evening has ended with a song."]],
+["Many cakes have fallen in that kitchen.",["Many a cake has fallen in that kitchen."]]
+]
+},
+{
+"do":["Make it formal. Start with: Should you...","Deixe formal. Comece com: Should you..."],
+"items":[
+["If you need a ride, please tell us.",["Should you need a ride, please tell us."]],
+["If you have an old photo, please bring it.",["Should you have an old photo, please bring it."]],
+["If you wish to say a few words, please let us know.",["Should you wish to say a few words, please let us know."]]
+]
+}
+],
+"plan":[
+["What are you celebrating, and who is inviting?","O que você vai comemorar, e quem convida?"],
+["When and where is it, and by when should people answer?","Quando e onde é, e até quando as pessoas devem responder?"],
+["What or who is not invited, and what is the kind reason?","O que ou quem não está convidado, e qual é o motivo gentil?"],
+["Which details would only your close friends enjoy?","Que detalhes só os seus amigos próximos curtiriam?"]
+],
+"task":["Invite people to a celebration of your own twice: a formal invitation and a casual one for friends. Each needs a tactful line about something that is not welcome.","Convide pessoas para uma comemoração sua de duas formas: um convite formal e um informal para os amigos. Os dois precisam de um aviso delicado sobre algo que não é bem-vindo."],
+"length":[220,300],
+"use":["pleasure","company","Kindly","love","reply"],
+"check":[
+["Do both versions give the same date, time and place?","As duas versões trazem a mesma data, hora e lugar?"],
+["Does the formal one avoid short forms completely?","A formal evita totalmente as formas curtas?"],
+["Does the casual one sound like a real message?","A informal parece uma mensagem de verdade?"],
+["Could the line about who or what is not invited offend anybody?","O aviso sobre o que não é permitido pode ofender alguém?"],
+["Is it clear how and by when to answer?","Está claro como e até quando responder?"]
+],
+"sample":"Mr. and Mrs. Carter request the pleasure of your company at a supper to celebrate the graduation of their daughter, Maria, on Friday, December 11th, from six o'clock until ten, at 21 Acacia Street, fourth floor.\n\nMaria has been fed, driven and tested on chemistry by many a patient friend, and the family wishes to thank each of them in person.\n\nThe roof terrace holds twenty people at most. We are therefore able to welcome only those named on the envelope, and we trust that you will understand. Kindly reply by November 30th.\n\nAnd now the other one. I DID IT. Four years, one borrowed calculator and a truly alarming amount of coffee later, I'm officially done with school. Come and eat on the roof on Friday the 11th, any time from six. My mom's making her chicken pie and my dad's making a speech, so arrive hungry and sit near the stairs.\n\nAbout extra people: I'd love to meet your new neighbor, your cousin from out of town and that guy you met on the bus, just not that night. The roof has a weight limit and my mom has a plate limit, and frankly I'm more scared of the second one. It's the name on the message, no plus ones.\n\nNo need to bring anything either, except the story about me and the fire alarm, which I know one of you is dying to tell. Let me know by the 30th so she can count pies.\n\nLove,\nM.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The wrong table","A mesa errada"],
+"partner":"arthur",
+"name":"Arthur",
+"place":["At a wedding abroad, you've ended up at the wrong table, next to an old man called Arthur.","Num casamento no exterior, você foi parar na mesa errada, ao lado de um senhor chamado Arthur."],
+"goal":["Improvise a short, warm speech for people you barely know.","Improvise um discurso curto e caloroso para pessoas que você mal conhece."],
+"swap":["Offer a seat, say you expected Cousin Rita, and ask how they know the couple.","Warn them: the bride's mother believes they're an old friend and expects a speech.","Say it's too late: they have two minutes. Ask what they notice around them.","Approve that beginning. Ask what's honestly good about people they barely know.","Say a speech needs a wish, but not happiness. Ask what theirs is.","Say you'd like to steal that. Ask for a small joke.","Say the joke is harmless. Tell them to stand and give a short speech now.","Say the groom's uncle is crying into the bread. Ask how they feel.","Invite them for cake, but warn that the wedding next door has heard of them."],
+"turns":[
+["Sit, sit. Only you're not who I was promised. The card says 'Cousin Rita'. Never mind. How do you know the happy couple?","",["Explain that you hardly know them.",""],"I'm not Rita, I'm afraid. I came along with a friend, and I met the two of them for about a minute at the door.",""],
+["Splendid. Bad news: the bride's mother thinks you're a dear old friend, and she wants you to say a few words.","",["Try politely to get out of it.",""],"Oh, I couldn't possibly. Surely there's somebody here who knows them well enough to do it properly?",""],
+["Too late, she's tapping her glass at you. You've got two minutes. Start with what you can see. What's catching your eye?","",["Pick something around you that you could use.",""],"The way they keep looking for each other across the room, even when they're each talking to someone else.",""],
+["Good, there's your opening. Now, you can't praise people you don't know. What can you honestly say about them?","",["Find something true and kind to say.",""],"That they've gathered people who'd travel a long way for them, and nobody manages that by accident.",""],
+["Honest and warm. A wedding speech needs a wish, too. Not happiness, everybody says happiness. What'll you wish them?","",["Make a specific, unusual wish.",""],"I'd wish them a kitchen table where the good arguments end in laughter and somebody always puts the kettle on.",""],
+["Oh, that's nice. I've heard a great many toasts, and I'd happily pinch that one. Have you a joke? Only a little one.","",["Try out a gentle joke.",""],"I could say I've known them for years, pause, and admit it's only felt that long since the soup.",""],
+["Safe enough, nobody's mother will faint. Now stand up, they're looking. The whole thing, and keep it short.","",["Give your short speech.",""],"I've only just met you, but I've watched you find each other all evening. May you never stop looking. To you both!",""],
+["Listen to that! The groom's uncle is weeping into the bread basket. How do you feel?","",["Say how you feel and thank him.",""],"As if I've run a race in these shoes. Thank you for the prompting, I'd have gone completely blank without you.",""]
+],
+"end":["Stay for the cake, you've earned it. Though I should warn you, there's another wedding next door, and they've heard about you.",""]
+},
+{
+"title":["Gowns or a picnic","Beca ou piquenique"],
+"partner":"grace",
+"name":"Grace",
+"place":["Grace is helping to plan a school graduation. Two classmates want opposite ceremonies, and she's asked you to mediate.","Grace está ajudando a planejar uma formatura. Dois colegas querem cerimônias opostas, e ela pediu para você fazer a mediação."],
+"goal":["Argue both sides fairly and propose a version both can accept.","Defenda os dois lados com justiça e proponha uma versão que os dois aceitem."],
+"swap":["Say one classmate wants gowns and speeches, the other a picnic. You prefer tradition.","Say no ceremony means it's just lunch. Ask why anyone should drop tradition.","Argue that grandparents travel far to see gowns, not sandwiches.","Note that everyone wants it to feel important, but agrees on nothing more.","Ask about speeches, which you've seen go on forever.","Accept unhappily. Worry that gowns in this heat will make someone faint.","Insist on the school song. You'd rather lose your chair.","Accept, complaining a little. Ask how they'll convince the two classmates.","Agree. If it fails, it was their idea; if it works, it was tradition."],
+"turns":[
+["One of them wants gowns, speeches and the school song. The other wants a picnic and no speeches. I'm for tradition, I'll say that now.","",["Suggest how to discuss it fairly.",""],"That's honest. Before we take sides, could we list what each of them is actually hoping to feel on the day?",""],
+["Very diplomatic. But a graduation without any ceremony is just lunch. Why on earth should we break with tradition?","",["Put the case for the picnic, fairly.",""],"Because people can actually talk at a picnic. After years together, sitting silently in rows is a strange way to say goodbye.",""],
+["And the other side? There are grandparents coming a long way to see a gown, not a sandwich.","",["Recognize what matters most to that side.",""],"They've got a point. Some families have waited years for that photo, and it'd be cruel to shrug it off.",""],
+["So everybody wants to feel it mattered. We're agreed on that and on nothing whatsoever else.","",["Propose a compromise.",""],"What about two parts? A short, proper ceremony first, and then everyone changes pace and goes out onto the grass.",""],
+["And the speeches, in this compromise of yours? Left to themselves, I've known them to outlast the summer.","",["Set a clear limit.",""],"Forty minutes, all in. Two speakers, five minutes each, and a very visible clock.",""],
+["Cruel, but I'll take it. Gowns, though, in this heat? Somebody will faint into the potato salad.","",["Solve the problem of the gowns.",""],"Gowns for the ceremony and the photos, and then they're off. Nobody's asking anybody to picnic dressed as a wizard.",""],
+["And the song. I'm not giving up the school song. I'd sooner give up my chair.","",["Find a way to include it that both can live with.",""],"Keep it, but sing it outdoors at the end, standing up, arms around each other. It might even sound good.",""],
+["I can live with that, grumbling. Now how will you sell it to the two of them?","",["Say how you'd present it.",""],"I'd show each one what they're getting before mentioning what they're giving up, and let them name the two parts.",""]
+],
+"end":["Do that. And if it goes wrong, remember it was entirely your idea. If it goes well, it was tradition.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you dance at parties or guard the food?","","I guard the food until one particular song comes on, and then I've no dignity left whatsoever.",""],
+["Have you ever cried at a wedding?","","At a stranger's, through a church door, on my way to buy bread. I still can't explain it.",""],
+["How do you feel about people singing to you on your birthday?","","It's the longest half minute of the year. I never know whether to join in or just look grateful.",""],
+["What's the best present you've been given?","","A friend mended the zipper on my favorite jacket without telling me. I found out when it closed.",""],
+["Are you a person of your word?","","For big things, completely. If I've said I'll call you back in five minutes, don't wait up.",""],
+["When would you leave a party without saying goodbye?","","Whenever saying goodbye would take longer than the party. In my family it's a second event.",""],
+["Who deserves more thanks than they get?","","Whoever stays behind to stack the chairs. The speeches never mention them, and they never leave early.",""],
+["What tradition would you gladly drop?","","Throwing the bouquet. I've seen perfectly gentle people turn into professional goalkeepers.",""]
+],
+"talk":{
+"topic":["A person who deserves a prize that doesn't exist","Uma pessoa que merece um prêmio que não existe"],
+"points":[
+["Who it is and how you know them","Quem é e de onde você conhece"],
+["The thing they do that nobody notices","O que essa pessoa faz e ninguém nota"],
+["A moment that proves it","Um momento que prova isso"],
+["The name of the prize","O nome do prêmio"]
+],
+"useful":[
+["Nobody's ever going to give them a medal.","Ninguém nunca vai dar uma medalha para essa pessoa."],
+["It costs them more than you'd think.","Custa mais do que parece."],
+["Without making anything of it...","Sem fazer alarde..."],
+["I only noticed because...","Eu só percebi porque..."],
+["I'd like to propose...","Eu gostaria de propor..."]
+],
+"model":"I'd like to nominate the woman at my bus stop. I don't even know her name. I'm Nick, I'm thirty-eight, I clean windows. Her prize would be for Services to the Person Who's Just Missed It. Every morning, someone comes flying down the hill as the bus pulls out. And she could pretend not to see, the way the rest of us do. Instead she steps up to the door, very slowly, and starts looking for her card. She's got her card. It's in her hand. She searches her bag, she asks the driver about the weather, she drops something. She's got a whole repertoire. The runner arrives, gasping, and she finds the card at once. I've seen her do it for people who didn't even notice. The driver knows, obviously, and pretends he doesn't. Last winter the runner was me, and she gave me the longest story about her umbrella I've ever heard.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Give a short toast at your best friend's birthday or farewell party.",
+"pt":"Faça um brinde curto na festa de aniversário ou de despedida do seu melhor amigo.",
+"ask":["Can we have a few words about your friend?","What's one moment you'll never forget?","And what's your wish for them?"],
+"model":"Could I have your attention? I'll keep this short, because the pizza's here. For those who don't know me, I'm the one who sat next to Duda on the first day and borrowed a pen. I never gave it back, and the rest is history. She listens, she laughs and she tells you when your haircut is wrong. Dona Marta, her mom, has asked me for something heartwarming, so here goes. My most memorable moment with Duda was getting completely lost on a school trip while she insisted we weren't. It goes without saying that we'll miss her. So, on behalf of everyone who ever copied her notes, raise your glasses. Juice counts. Here's to Duda, who is never lost."
+},
+"adult":{
+"task":"Give a toast for a coworker who is retiring after many years.",
+"pt":"Faça um brinde para um colega que está se aposentando depois de muitos anos.",
+"ask":["Would you say something about him?","What will you miss most?","How should we finish the evening?"],
+"model":"Good evening. On behalf of the whole department, it's a privilege to pay tribute to Sérgio. For twenty-six years he has arrived first, complained about the coffee and then made more of it. He taught me three things: read the whole email, never promise a Friday, and keep crackers in your drawer. Some people leave a clean desk. Sérgio leaves a system nobody else understands. What will I miss? The sigh he gives before he helps you, and the fact that he always does help. From the bottom of my heart, thank you. So let's finish properly. Please raise your glasses: to Sérgio, and may someone find the key to his drawer."
+},
+"role":["a friend who has to give the toast and is nervous","a calm friend who cuts the speech down","choose three things, then give the toast aloud"]
+},
+"write":["Write a toast for someone you're grateful to.","Escreva um brinde para alguém a quem você é grato.","For those who don't know me, I'm Lia, and this is my grandmother, who will say I've made too much fuss. Grandma taught me to fry an egg, to argue with a butcher and to count my blessings, in that order. When my parents worked nights, she stayed up. When I failed my driving test, she said the examiner looked unwell. When I moved away, she didn't cry, she packed cheese. She has never once said she loves me without adding that I look thin. So tonight, on behalf of all her underfed grandchildren, I want to say it without adding anything: we love you. Here's to Grandma. You look thin."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"The last party",
+"voice":"nina",
+"sofar":["Anni has told the whole story: she informed on her father for a ribbon, and Rosa took the blame for good. Cida is still holding one last envelope from Rosa, to be delivered \"when the water came.\"","Anni contou tudo: denunciou o pai por causa de uma fita, e Rosa assumiu a culpa para sempre. Cida ainda guarda um último envelope de Rosa, para entregar \"quando a água chegasse\"."],
+"text":[
+["We argued about the word \"come\" for three weeks. Cida's position was that the gates closed on the twenty-fifth, that until then what we had was a river, and that a river isn't water in the sense intended. Anni's position was that she was ninety-five and might not last the debate. She offered Cida money. She offered her a hive, although she hadn't kept bees in twenty years. Cida was deeply offended and seemed to be enjoying herself more than at any time since I'd known her.",""],
+["They wouldn't address each other. Everything went through me or across the hen fence, and I was obliged to put Portuguese into Portuguese. \"Tell her a court would give it to me.\" \"Tell her to go and find a court before the twenty-fifth.\"",""],
+["I took no side. I did point out that the sender couldn't be consulted. In the meantime I had my own arrears to deal with. The clip was still out there. The woman with shifty-eyed views had acquired followers. I called Paula, who said that a correction was a lovely idea, but that the story had had its moment, and did I have anything with more emotion?",""],
+["So it would have to be the party. Every August the chapel of Santa Rita gives a supper in the yard, with a bonfire, and this was to be the last one. After it they would take the bell down.",""],
+["I told Sergio. He was packing crates of my grandmother's jelly jars, which were now, on his form, a collection. He thought about it with a jar in each hand. \"Will they unfreeze the money if you do?\" I said I had no idea. \"Will they freeze it more?\" I said I didn't see how. \"All right,\" said my cousin, and then, wrapping the jar, not looking at me: \"She'd have made you do it. Go back to the store.\"",""],
+["I crossed the river on the Friday to ask Anni's permission, having at last learned something about saying things in public. \"I want to take back what I said.\"",""],
+["\"Say what you like about yourself,\" said Anni. \"It's a free country. Leave me out of it.\"",""],
+["\"If it wasn't her, people will ask who it was.\"",""],
+["\"People can ask.\" She was brushing the dog, hard. \"I've got a week of having neighbors left. After that they're all in apartments, disapproving of other persons. I can hold out for a week.\"",""],
+["It rained from Monday to Saturday noon. Then it cleared, and turned cold and bright, and everyone came. The company had sent a banner and forty liters of hot spiced apple juice. There were pine nuts roasting in the ashes and corn cakes on doors laid across barrels, the doors being no longer needed as doors. The band was a man with an accordion and his nephew with a drum. The nephew had been playing for about a month.",""],
+["From the yard you could see the whole of what was going. The fire lit the chapel wall and the first few roofs, and beyond them it was dark where there used to be kitchens. Somebody had hung lanterns along the Hoffmanns' empty porch, so that it would look as if they were in. I wished they hadn't, and then I stood looking at it for ten minutes.",""],
+["People behaved as people do at a wedding and a funeral at once. They laughed too loudly and then stared at their plates. The Becker brothers were seen sharing a bench. Mr. Nilo danced, in the cardigan, with Mrs. Rita, who counted the steps in a whisper. Rafael, in three jackets, was being fed by five women at once, every one of whom had previously told him to go to the devil.",""],
+["Anni arrived at seven, in a wheelbarrow. It was Sergio's idea, the path from the landing being all mud, and she sat in it on two cushions, holding her handbag, with the expression of a queen being let down by her staff. Conversations stopped along the way. There were people of sixty who had never had a good look at her.",""],
+["\"Is that the German?\" I heard. \"I thought she was dead.\"",""],
+["Beto was there with his hat. The woman from the bakery was there, serving. I ate nothing. I'd written out my correction on a card, in two sentences, and checked it for anything that could be taken two ways. The chapel committee lets anybody who asks say a few words between the soup and the fireworks. Before me a man thanked the company for the juice, and a lady recited a poem about a tree at great length.",""],
+["The microphone smelled of onions and squealed when I touched it. \"In July,\" I read, \"on television, I said that my grandmother informed on the Kessler family. That was false. She said that she did, and I didn't take the trouble to find out why.\"",""],
+["It might have ended there. A few people clapped, uncertainly, as they would have clapped for anything. I was stepping down.",""],
+["\"Very nice,\" said Beto, not even getting up. \"Very loyal. So it wasn't the maid. Then who was it? The dog?\"",""],
+["\"That isn't mine to say.\"",""],
+["\"Ha! No. It never is, when there isn't anybody.\" He looked around for his laugh and got most of it. \"She takes it back because they've frozen her money. Ask at the bakery.\"",""],
+["I stood there with my card. I could have said the two initials. I had a stamped copy in my coat pocket. I could feel the edge of it, and I knew exactly how good it would feel, and I'd had that feeling before. I put my hand somewhere else.",""],
+["\"Bring me that thing,\" said a voice from the wheelbarrow.",""],
+["It wasn't a loud voice. It didn't have to be, because the accordion had stopped. Sergio took hold of the handles and wheeled her forward through the mud, with difficulty, saying excuse me, excuse me, and I lowered the microphone, and went on lowering it until it was level with her chin.",""],
+["\"My name is Anneliese Kessler,\" she said. She said it in Portuguese. The loudspeakers threw it at the chapel wall and across the yard and, I suppose, over the river to her own front door. \"I was twelve. I wanted a ribbon. It was me.\"",""],
+["I don't know what I had expected. There was no gasp. The bonfire popped. Old Mr. Weiss, who is deaf, asked his daughter what she'd wanted, and was told a ribbon, and said, \"Well, give her one.\" Beto stood with his mouth a little open. Some time later I noticed that he had taken off his hat, though he may only have been hot.",""],
+["The man from the company, who was running the juice table, wanted the microphone back, for the raffle. He held out his hand for it. Cida, without appearing to look, stepped on his foot.",""],
+["\"So which of them got the house?\" said the woman from the bakery, who likes to have things right.",""],
+["\"The one that was supposed to,\" said Anni. \"Is that soup? Is anybody going to offer me soup, or do I have to go to prison first?\"",""],
+["They brought her three bowls. The nephew hit the drum, by accident I think, and that seemed to release everybody, and the noise came back. Not all of it came near us. There was a clear space around the wheelbarrow about two meters wide, and some people who'd lived here all their lives took care not to look into it. Others came and stood in it, saying nothing much. One old woman held Anni's hand, told her about a goiter operation and left.",""],
+["Sergio stayed by the wheelbarrow the whole time, on guard, gripping the handles, as though he might be called on to make a fast getaway. He told a woman who was staring that it was rude. I hadn't known he had it in him. Neither, from his expression, had he.",""],
+["Cida had watched the whole performance from a bench. When the fireworks started she got up, beckoned to me and led the way down past the chapel, without a flashlight. At the bottom of the yard, where the lower field used to be, there was a flat black shine. Every bang put a green star in it.",""],
+["\"That's the rain,\" I said. \"It'll go down by Monday.\"",""],
+["\"It's in the mill yard,\" said Cida. \"It's touching her wheel.\" She looked at it for a long time. \"I'd call that come.\"",""],
+["The envelope had been in the bottom of the egg basket all along, under the cloth, the cushion of straw and, on most days, a dozen eggs. It had yellow stains. Anni held it in both hands, up in her wheelbarrow, and turned it over twice. Then she gave it to me. \"My glasses are at home,\" she said. They were on her nose.",""],
+["I opened it under the lamp by the soup table. Blue squares. One sheet, both sides, the letters standing each on its own. I read the first line to myself, and then I read it again, and checked it for any other way of taking it, and there wasn't one. \"Well?\" said Anni. \"What does she say?\"",""],
+["\"She says, I didn't only do it for you.\"",""]
+],
+"words":[
+["arrears","pendências, atrasados","things that you should have done or paid earlier"],
+["consulted","consultado","asked for an opinion or for permission"],
+["accordion","acordeão, sanfona","a musical instrument that you pull and push while pressing keys"],
+["wheelbarrow","carrinho de mão","a small cart with one wheel, used in gardens and on building sites"],
+["squealed","deu um chiado agudo","made a long high noise"],
+["beckoned","fez sinal para vir","moved a hand to ask someone to come closer"]
+],
+"quiz":[
+["Why do Cida and Anni argue for three weeks?",["They disagree on whether the water has really come","They both want to keep the envelope as a memory","They can't agree on who should pay for delivering it"],"Por que a Cida e a Anni discutem por três semanas?",0],
+["What does Anni say when Helena asks her permission?",["Helena may correct herself but must not mention her","Helena should tell everybody the whole story","Helena mustn't say anything until Anni has died"],"O que a Anni diz quando a Helena pede permissão?",6],
+["Why doesn't Helena name the real informer?",["She has learned not to trust how good it would feel","She has left the police document at home by mistake","She is afraid that Beto will call the police"],"Por que a Helena não diz quem foi o verdadeiro delator?",20],
+["How do people react after Anni's confession?",["Some keep away from her and others come closer","Everybody leaves the yard without saying a word","They all clap and ask her to repeat the story"],"Como as pessoas reagem depois da confissão da Anni?",28],
+["What makes Cida hand over the envelope?",["The water has reached the old mill wheel","Anni has agreed to give her money and a hive","The priest has decided that the time has come"],"O que faz a Cida entregar o envelope?",32]
+],
+"next":["\"I didn't only do it for you.\" What other reason could Rosa have had?","\"Não fiz isso só por você.\" Que outro motivo a Rosa poderia ter?"]
+}
 }

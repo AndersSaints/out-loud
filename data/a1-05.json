@@ -1,6 +1,12 @@
 {
 "id":"a1-05",
-"can":[["ask and tell the time","perguntar e dizer as horas"],["say the days of the week","dizer os dias da semana"],["talk about your week and your work","falar da sua semana e do seu trabalho"]],
+"voices":{"wa":"george","fm":"kate"},
+"can":[
+["ask and tell the time","perguntar e dizer as horas"],
+["say the days of the week","dizer os dias da semana"],
+["talk about your week and your work","falar da sua semana e do seu trabalho"]
+],
+"first":30,
 "words":[
 ["one","um, uma","I want one coffee, not two.","Eu quero um café, não dois."],
 ["two","dois, duas","She has two new friends.","Ela tem dois amigos novos."],
@@ -31,7 +37,44 @@
 ["work","trabalhar; trabalho","She works in a hospital.","Ela trabalha num hospital."],
 ["start","começar","We start at seven.","A gente começa às sete."],
 ["half","metade, meia","It starts in half an hour.","Começa daqui a meia hora."],
-["long","longo, comprido","It's a very long week.","É uma semana muito longa."]
+["long","longo, comprido","It's a very long week.","É uma semana muito longa."],
+["eleven","onze","Ten friends and me: that's eleven!","Dez amigos e eu: são onze!"],
+["twelve","doze","Six eggs and six eggs? That's twelve eggs!","Seis ovos e seis ovos? São doze ovos!"],
+["thirteen","treze","My brother is twelve. Tomorrow he's thirteen!","Meu irmão tem doze anos. Amanhã ele faz treze!"],
+["fourteen","catorze","Two weeks? That's fourteen long days!","Duas semanas? São catorze longos dias!"],
+["fifteen","quinze","Five, ten, fifteen... here I come!","Cinco, dez, quinze... lá vou eu!"],
+["sixteen","dezesseis","Eight and eight is sixteen. Very easy!","Oito mais oito é dezesseis. Muito fácil!"],
+["seventeen","dezessete","Ten and seven is seventeen, not seventy!","Dez mais sete é dezessete, não setenta!"],
+["eighteen","dezoito","In Brazil, you're an adult at eighteen.","No Brasil, você é adulto aos dezoito anos."],
+["nineteen","dezenove","Not twenty! One less: nineteen.","Vinte não! Um a menos: dezenove."],
+["twenty","vinte","Ten and ten is twenty. Great!","Dez mais dez é vinte. Ótimo!"],
+["thirty","trinta","Ten, twenty... and then? Thirty!","Dez, vinte... e depois? Trinta!"],
+["forty","quarenta","Thirty and ten is forty. Easy!","Trinta mais dez é quarenta. Fácil!"],
+["fifty","cinquenta","Half of one hundred is fifty.","A metade de cem é cinquenta."],
+["sixty","sessenta","One hour has sixty minutes.","Uma hora tem sessenta minutos."],
+["seventy","setenta","My grandpa is seventy: seven times ten!","Meu avô tem setenta anos: sete vezes dez!"],
+["eighty","oitenta","Four times twenty is eighty, right?","Quatro vezes vinte é oitenta, né?"],
+["ninety","noventa","Nine times ten is ninety.","Nove vezes dez é noventa."],
+["daily","diário","My daily coffee is at eight.","Meu café diário é às oito."],
+["noon","meio-dia","It's twelve. Noon! Time for lunch!","São doze horas. Meio-dia! Hora do almoço!"],
+["wake","acordar (despertar)","Please don't wake the baby!","Por favor, não acorde o bebê!"],
+["get up","levantar da cama","Get up! Your bed isn't your office!","Levanta! Sua cama não é seu escritório!"],
+["usually","geralmente","I usually get up at six, but not today!","Geralmente eu levanto às seis, mas hoje não!"],
+["pajamas","pijama","It's noon and you're in your pajamas?","É meio-dia e você está de pijama?"],
+["math","matemática","Two and two is five? Bad math!","Dois mais dois é cinco? Matemática ruim!"],
+["afternoon","tarde (depois do meio-dia)","Three in the afternoon and you're still sleeping?","Três da tarde e você ainda está dormindo?"],
+["often","muitas vezes, com frequência","How often do you eat pizza? Every Friday?","Com que frequência você come pizza? Toda sexta?"],
+["go to bed","ir dormir","Please go to bed. It's one in the morning!","Vá dormir, por favor. É uma da manhã!"],
+["during","durante","No phones during the class, please.","Nada de celular durante a aula, por favor."],
+["quick","rápido","Be quick! The coffee is getting cold.","Seja rápido! O café está esfriando."],
+["exercise","exercício, fazer exercício","Is coffee your only exercise in the morning?","Café é o seu único exercício de manhã?"],
+["have lunch","almoçar","I'm hungry. Can we have lunch now?","Estou com fome. Podemos almoçar agora?"],
+["normally","normalmente","I normally have tea, but today, coffee!","Normalmente eu tomo chá, mas hoje, café!"],
+["second","segundo","Wait a second! My bag is under the table.","Espera um segundo! Minha bolsa está debaixo da mesa."],
+["continue","continuar","Time for tea. We can continue tomorrow.","Hora do chá. Podemos continuar amanhã."],
+["on time","na hora, pontual","It's eight. Oh, you're on time today!","São oito horas. Ah, você chegou na hora hoje!"],
+["quarter","quarto (15 minutos)","It's a quarter to two. Run!","São quinze para as duas. Corre!"],
+["everyday","do dia a dia","These are my everyday shoes, not new ones.","Estes são meus sapatos do dia a dia, não os novos."]
 ],
 "chunks":[
 ["What time is it?","Que horas são?"],
@@ -66,12 +109,20 @@
 ["When is Leo free?",["Friday night","Tuesday night","Today at ten"],"Quando o Leo está livre?"],
 ["What don't they have?",["A cassette player","A tape","A phone"],"O que eles não têm?"],
 ["What is Leo's problem at the end?",["He is late for work.","He is very hungry.","It is Friday."],"Qual é o problema do Leo no final?"]
-]},
+]
+},
 "pattern":{
 "name":"I work, she works, he doesn't work",
 "en":"Use the present simple for things that happen every day or every week. With he, she and it, add s to the verb (sometimes es: goes). To say no, use don't or doesn't and the plain verb.",
 "pt":"Esse tempo é para rotina, coisas que se repetem. Com I, you, we e they, o verbo não muda: I work. Com he, she e it, ele ganha um s (às vezes es, como em goes): she works. Para negar, use don't, ou doesn't com he, she e it, e o verbo volta ao normal: he doesn't work. Note que have vira has.",
-"table":[["I work on Monday.","Eu trabalho na segunda."],["She works at night.","Ela trabalha à noite."],["He doesn't work on Sunday.","Ele não trabalha no domingo."],["We start at eight.","A gente começa às oito."],["I don't have time.","Eu não tenho tempo."],["She has two jobs.","Ela tem dois empregos."]],
+"table":[
+["I work on Monday.","Eu trabalho na segunda."],
+["She works at night.","Ela trabalha à noite."],
+["He doesn't work on Sunday.","Ele não trabalha no domingo."],
+["We start at eight.","A gente começa às oito."],
+["I don't have time.","Eu não tenho tempo."],
+["She has two jobs.","Ela tem dois empregos."]
+],
 "traps":[
 ["She work on Friday.","She works on Friday.","Com he, she e it o verbo ganha s. É o s mais esquecido pelos brasileiros."],
 ["He doesn't works.","He doesn't work.","O doesn't já carrega o s. O verbo fica sem nada."],
@@ -88,12 +139,150 @@
 ["A: Do you have a phone? B: No, I ___.",["don't","doesn't","not"]],
 ["They ___ a new house.",["have","has","having"]],
 ["Good night! ___ nine o'clock.",["It's","It has","He's"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"on Friday at noon, in the afternoon",
+"en":"Use at for a time on the clock: at five, at noon. Use on for a day: on Friday. Use in for parts of the day: in the morning, in the afternoon. But say at night.",
+"pt":"Em português dizemos às cinco, na sexta, à tarde. Em inglês também há três palavras. At é para a hora marcada: at five, at noon. On é para dias: on Monday, on Friday morning. In é para partes do dia: in the morning, in the evening. A exceção é at night, que se diz assim mesmo, sem the.",
+"table":[
+["I get up at six thirty.","Eu me levanto às seis e meia."],
+["We have lunch at noon.","Almoçamos ao meio-dia."],
+["My math class is on Monday.","Minha aula de matemática é na segunda."],
+["I exercise in the morning.","Eu me exercito de manhã."],
+["My husband works in the afternoon.","Meu marido trabalha à tarde."],
+["I don't work at night.","Eu não trabalho à noite."],
+["See you on Friday, at a quarter to nine.","Até sexta, às quinze para as nove."]
+],
+"traps":[
+["See you in Monday.","See you on Monday.","Para dias da semana, use on."],
+["I study at the afternoon.","I study in the afternoon.","À tarde é in the afternoon."],
+["The class is in eight.","The class is at eight.","Para a hora do relógio, use at."]
+],
+"drills":[
+["My English class is ___ Tuesday.",["on","in","at"]],
+["We have lunch ___ noon. Please be on time!",["at","on","in"]],
+["I usually wake up and exercise ___ the morning.",["in","on","at"]],
+["A: Do you work in the morning? B: No, ___ night.",["at","in","on"]],
+["See you ___ Friday afternoon!",["on","in","at"]],
+["My second lesson starts today ___ a quarter after ten.",["at","on","in"]],
+["I don't have any classes ___ the afternoon.",["in","at","on"]],
+["A: How ___ money do you have for lunch today? B: Five dollars.",["much","many","more"]],
+["Do you usually exercise ___ Sunday mornings?",["on","in","at"]],
+["Is your sister at work today? No, she's ___ home.",["at","in","on"]],
+["My roommate and I usually eat dinner ___ eight.",["at","in","on"]],
+["___ pajamas are these? They aren't mine!",["Whose","Who","Who's"]]
+],
+"change":[
+{
+"do":["Make one sentence, with at, on or in.","Junte em uma frase, com at, on ou in."],
+"items":[
+["I have lunch. It's noon.",["I have lunch at noon.","At noon, I have lunch."]],
+["I have math class. It's Wednesday.",["I have math class on Wednesday.","On Wednesday, I have math class."]],
+["I usually exercise. It's the afternoon.",["I usually exercise in the afternoon.","In the afternoon, I usually exercise."]]
+]
+},
+{
+"do":["Add at, on or in in the right place.","Coloque at, on ou in no lugar certo."],
+"items":[
+["The game is Saturday.",["The game is on Saturday."]],
+["My English class is a quarter to seven.",["My English class is at a quarter to seven."]],
+["I don't usually work the evening.",["I don't usually work in the evening.","I do not usually work in the evening."]]
+]
+}
+],
+"oral":{
+"do":["Answer with It's and at, on or in.","Responda com It's e at, on ou in."],
+"items":[
+["What day is your English class? Monday.","It's on Monday.","É na segunda."],
+["What time is lunch today? Noon.","It's at noon.","É ao meio-dia."],
+["What day is your math class? Thursday morning.","It's on Thursday morning.","É na quinta de manhã."],
+["What day is the game? Saturday night.","It's on Saturday night.","É no sábado à noite."],
+["What time is breakfast? Seven thirty.","It's at seven thirty.","É às sete e meia."],
+["What day do you exercise? Sunday.","It's on Sunday.","É no domingo."],
+["What day is your second lesson? Friday.","It's on Friday.","É na sexta."],
+["What time do you start work? Nine fifteen.","It's at nine fifteen.","É às nove e quinze."]
+]
+}
+},
+{
+"name":"I usually get up at seven. I'm never late.",
+"en":"Always, usually, often, sometimes and never say how often. They go before the verb: I usually walk. With am, is and are, they go after: I'm never late. Never is already a no.",
+"pt":"Essas palavras dizem com que frequência algo acontece: always (sempre), usually (normalmente), often (muitas vezes), sometimes (às vezes), never (nunca). Em inglês o lugar é quase fixo: antes do verbo, I often eat pasta. Com am, is e are, vão depois: He's always hungry. Never já é negativo. Por isso não se usa don't junto, mesmo que em português a gente diga eu não como nunca.",
+"table":[
+["I usually get up at seven.","Normalmente eu me levanto às sete."],
+["We often have class in the afternoon.","Muitas vezes temos aula à tarde."],
+["I sometimes exercise in my pajamas.","Às vezes faço exercício de pijama."],
+["I always have breakfast with my family.","Eu sempre tomo café da manhã com minha família."],
+["My friends never drink coffee at night.","Meus amigos nunca tomam café à noite."],
+["I'm never late.","Eu nunca me atraso."],
+["You're usually on time.","Você normalmente chega na hora."]
+],
+"traps":[
+["I get always up at six.","I always get up at six.","A palavra de frequência vem antes do verbo inteiro: get up."],
+["I don't never eat breakfast.","I never eat breakfast.","Never já diz não. Com don't ficam duas negações."],
+["I am tired always on Monday.","I'm always tired on Monday.","Com am, is e are, always vem logo depois, no meio da frase."]
+],
+"drills":[
+["I ___ lunch at noon with my friends.",["usually have","have usually a","am usually have"]],
+["My English teacher ___ on time.",["is usually","usually","usually be"]],
+["I ___ coffee at night. I want to go to bed!",["never drink","drink never","don't never drink"]],
+["We ___ math in the afternoon.",["often have","have often a","are often have"]],
+["My roommate is ___ hungry at noon.",["always","all","every"]],
+["They're very good students. They ___ tired in class.",["are never","never","don't never"]],
+["A: Do you exercise on Mondays? B: Yes, and I ___ do it on Sundays too.",["sometimes","some","any"]],
+["I usually have a math class ___ Thursday.",["on","in","at"]],
+["I don't usually ___ up before eight on Sunday.",["get","gets","am get"]],
+["You ___ in your pajamas in the afternoon!",["are often","often","often be"]],
+["I usually eat two ___ in the morning.",["eggs","egg","an egg"]],
+["I ___ my phone during lunch. I have friends here.",["never have","have never","no have"]]
+],
+"change":[
+{
+"do":["Add usually before the verb or after be.","Acrescente usually antes do verbo ou depois de be."],
+"items":[
+["I'm on time.",["I'm usually on time."]],
+["They're tired on Monday.",["They're usually tired on Monday."]],
+["We have a quick breakfast.",["We usually have a quick breakfast."]]
+]
+},
+{
+"do":["Add often.","Acrescente often."],
+"items":[
+["I eat pasta for dinner.",["I often eat pasta for dinner."]],
+["We're at home on Sunday.",["We're often at home on Sunday."]],
+["My parents work at night.",["My parents often work at night."]]
+]
+}
+],
+"oral":{
+"do":["Make one sentence with the word you hear.","Monte uma frase com a palavra que você ouvir."],
+"items":[
+["I drink coffee in the morning. Usually.","I usually drink coffee in the morning.","Eu normalmente tomo café de manhã."],
+["I eat a banana for breakfast. Often.","I often eat a banana for breakfast.","Eu muitas vezes como uma banana no café da manhã."],
+["I'm on time for work. Usually.","I'm usually on time for work.","Eu normalmente chego na hora no trabalho."],
+["We have pizza on Friday. Often.","We often have pizza on Friday.","Muitas vezes comemos pizza na sexta."],
+["I have coffee on Monday. Always.","I always have coffee on Monday.","Eu sempre tomo café na segunda."],
+["I'm hungry in the afternoon. Often.","I'm often hungry in the afternoon.","Eu muitas vezes fico com fome à tarde."],
+["I drink soda at night. Never.","I never drink soda at night.","Eu nunca tomo refrigerante à noite."],
+["We have lunch at one. Usually.","We usually have lunch at one.","Nós normalmente almoçamos à uma."]
+]
+}
+}
+],
 "sound":{
 "name":"The strong TH: three, think",
 "en":"Tip of the tongue between your teeth. Blow only air, with no voice. It is quiet and long, like a small leak.",
 "pt":"Aqui o brasileiro troca por T, F ou S: \"tri\", \"fri\", \"sri\". Coloque a ponta da língua entre os dentes e sopre, sem usar a voz. O ar passa o tempo todo. Se a língua encostar e soltar de repente, vira T. Se o lábio encostar no dente, vira F.",
-"pairs":[["three","tree"],["thin","tin"],["thank","tank"],["think","sink"],["mouth","mouse"],["thought","taught"]],
+"pairs":[
+["three","tree"],
+["thin","tin"],
+["thank","tank"],
+["think","sink"],
+["mouth","mouse"],
+["thought","taught"]
+],
 "say":["Three.","Thank you.","I think it's Thursday.","Three things for Thursday, thank you.","I think my birthday is on the third Thursday this month."]
 },
 "story":{
@@ -108,11 +297,376 @@
 ["What does she make?",["Bread","Bags","Windows"],"O que ela faz?"],
 ["What does the neighbor think?",["She is a thief.","She is a police officer.","She is hungry."],"O que o vizinho acha?"],
 ["When are the police at her door?",["On Wednesday","On Monday","On Sunday"],"Quando a polícia bate na porta dela?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"phone call",
+"title":"The class at six",
+"intro":["Priya is a busy doctor. She calls a gym to ask about an exercise class. Find out if the time is good for her.","A Priya é uma médica ocupada. Ela liga para uma academia para perguntar sobre uma aula de ginástica. Descubra se o horário é bom para ela."],
+"people":{"Gym worker":"sam","Priya":"priya"},
+"before":[
+["gym","academia"],
+["finish","terminar"],
+["dinner","jantar"],
+["never","nunca"],
+["noon","meio-dia"]
+],
+"lines":[
+["Gym worker","Good afternoon! This is the Harbor gym.","Boa tarde! Aqui é a academia Harbor."],
+["Priya","Hello. What time is your exercise class?","Olá. Que horas é a aula de ginástica?"],
+["Gym worker","Exercise class? We have a daily class at six.","Aula de ginástica? Temos uma aula diária às seis."],
+["Priya","Six! Great. I usually finish work at five.","Às seis! Ótimo. Eu costumo sair do trabalho às cinco."],
+["Priya","Is it on Friday too?","Tem na sexta também?"],
+["Gym worker","Yes. Monday to Friday, at six.","Tem. De segunda a sexta, às seis."],
+["Priya","How long is the class?","Quanto tempo dura a aula?"],
+["Gym worker","An hour. We finish at seven.","Uma hora. A gente termina às sete."],
+["Priya","Great. I can have dinner at quarter to eight.","Ótimo. Posso jantar às quinze para as oito."],
+["Gym worker","Dinner? Oh. No, no. Breakfast.","Jantar? Ah. Não, não. Café da manhã."],
+["Priya","Breakfast?","Café da manhã?"],
+["Gym worker","It's six in the morning.","É às seis da manhã."],
+["Priya","In the morning! I get up at seven!","Da manhã! Eu levanto às sete!"],
+["Gym worker","We have a class at noon, too.","Temos uma aula ao meio-dia também."],
+["Priya","At noon I'm at work. Okay. Six.","Ao meio-dia eu estou no trabalho. Tá bom. Seis."],
+["Priya","Are you the teacher?","É você o professor?"],
+["Gym worker","Me? No! I'm never up at six.","Eu? Não! Eu nunca estou acordado às seis."],
+["Priya","And what time do you get up?","E você acorda a que horas?"],
+["Gym worker","At noon. On a good day.","Ao meio-dia. Num dia bom."]
+],
+"gist":[
+["What is the gym worker like?",["He likes to sleep a lot.","He gets up very early.","He works as a doctor."],"Como é o funcionário da academia?"],
+["What is the problem with the time?",["It's in the morning.","It's late at night.","It's only on Friday."],"Qual é o problema com o horário?"]
+],
+"detail":[
+["What time does Priya usually finish work?",["At five","At six","At seven"],"A que horas a Priya costuma sair do trabalho?",1,3],
+["What days is the class?",["Monday to Friday","Only Friday","Saturday and Sunday"],"Em que dias tem aula?",4,5],
+["How long is the class?",["One hour","Half an hour","Two hours"],"Quanto tempo dura a aula?",6,8],
+["When is the class at six?",["In the morning","In the afternoon","At night"],"A aula das seis é quando?",9,12],
+["What does Priya do at noon?",["She works","She sleeps","She has breakfast"],"O que a Priya faz ao meio-dia?",13,14],
+["What time does the gym worker get up?",["At noon","At six","At seven"],"A que horas o funcionário da academia acorda?",15,18]
+],
+"catch":[
+[1,"What time is"],
+[3,"finish work at"],
+[7,"An hour"],
+[8,"quarter to"],
+[12,"get up at"],
+[16,"never up"]
+],
+"fast":[
+[7,"An hour","a-náur","O h de hour não se fala, e o n de an passa para a palavra."],
+[12,"get up at","gué-da-pat","O t de get fica rápido, como r de caro, e p liga em at."],
+[16,"never up","né-ve-râp","O r de never liga em up."]
+],
+"talk":[
+["What time do you usually get up and go to bed?","A que horas você costuma levantar e ir dormir?","I usually get up at seven, and I go to bed at eleven.","Geralmente levanto às sete e vou dormir às onze."],
+["When is a good time for you to exercise?","Qual é um bom horário para você se exercitar?","For me it's the afternoon. In the morning I'm never quick!","Para mim é à tarde. De manhã, rapidez não é comigo!"]
+]
+},
+{
+"kind":"announcement",
+"title":"The train to Green Hill",
+"intro":["You are at a train station, and you are going to Green Hill. The announcer has some news about the times. Find out when your train goes.","Você está em uma estação e vai para Green Hill. O locutor tem novidades sobre os horários. Descubra quando o seu trem sai."],
+"people":{"Announcer":"maya"},
+"before":[
+["train","trem"],
+["platform","plataforma"],
+["wait","espera"],
+["late","atrasado"],
+["early","adiantado"]
+],
+"lines":[
+["Announcer","Good afternoon. It's now twelve thirty.","Boa tarde. Agora é meio-dia e meia."],
+["Announcer","Please listen. We have some new times.","Atenção, por favor. Temos novos horários."],
+["Announcer","The twelve forty train to North Park is on time.","O trem de meio-dia e quarenta para North Park está no horário."],
+["Announcer","Please go to platform two.","Por favor, sigam para a plataforma dois."],
+["Announcer","The one fifteen train to Green Hill is late.","O trem de uma e quinze para Green Hill está atrasado."],
+["Announcer","The new time is one fifty.","O novo horário é uma e cinquenta."],
+["Announcer","Not one fifteen. Sorry! One five oh.","Não é uma e quinze. Desculpem! Uma, cinco, zero."],
+["Announcer","Fifty. Five, zero. One fifty.","Cinquenta. Cinco, zero. Uma e cinquenta."],
+["Announcer","Platform thirteen. Thirteen, not thirty.","Plataforma treze. Treze, não trinta."],
+["Announcer","We don't have thirty platforms.","Nós não temos trinta plataformas."],
+["Announcer","You have a long wait. Have lunch!","A espera vai ser longa. Vão almoçar!"],
+["Announcer","It's eighty minutes. Not eighteen. Eighty.","São oitenta minutos. Não dezoito. Oitenta."],
+["Announcer","There's good coffee next to platform four.","Tem um café bom ao lado da plataforma quatro."],
+["Announcer","One moment, please.","Um momento, por favor."],
+["Announcer","The Green Hill train is here now.","O trem de Green Hill já chegou."],
+["Announcer","It isn't late. It's very early.","Não está atrasado. Está muito adiantado."],
+["Announcer","It goes in two minutes. Run!","Ele sai em dois minutos. Corram!"],
+["Announcer","Sorry about your lunch.","Sinto muito pelo almoço."]
+],
+"gist":[
+["How many different trains does the announcer talk about?",["Two","One","Three"],"De quantos trens diferentes o locutor fala?"],
+["What happens to your train at the end?",["It arrives very early.","It doesn't arrive today.","It goes to North Park."],"O que acontece com o seu trem no final?"]
+],
+"detail":[
+["Where is the train to North Park?",["On platform two","On platform four","On platform thirteen"],"Onde está o trem para North Park?",2,3],
+["What is the new time of the Green Hill train?",["One fifty","One fifteen","Twelve forty"],"Qual é o novo horário do trem de Green Hill?",4,7],
+["What is the platform of the Green Hill train?",["Thirteen","Thirty","Two"],"Qual é a plataforma do trem de Green Hill?",8,9],
+["How long is the wait?",["Eighty minutes","Eighteen minutes","Thirty minutes"],"Quanto tempo é a espera?",10,11],
+["Is the train late now?",["No, it's very early.","Yes, one hour late.","Yes, two minutes late."],"O trem está atrasado agora?",13,15],
+["What do you need to do?",["Run to the train","Have a long lunch","Wait until one fifty"],"O que você precisa fazer?",14,17]
+],
+"catch":[
+[2,"is on time"],
+[3,"go to"],
+[8,"not thirty"],
+[10,"Have lunch"],
+[12,"next to"],
+[16,"in two"]
+],
+"fast":[
+[2,"is on time","i-zon-taim","O s de is soa como z e gruda em on."],
+[10,"have a long wait","ha-va-long-ueit","O a fraco gruda em have."],
+[12,"next to","neks-tu","Os dois t viram um só."]
+],
+"talk":[
+["What time do you usually have lunch?","A que horas você costuma almoçar?","I usually have lunch at noon, but on Sunday at two.","Geralmente almoço ao meio-dia, mas no domingo às duas."],
+["Are you usually on time or late?","Você costuma chegar na hora ou se atrasa?","I'm often late for class. I get up at the last minute.","Muitas vezes me atraso para a aula. Levanto no último minuto."]
+]
+}
+],
+"reading":{
+"kind":"timetable",
+"title":"Lucas's week at North Star Center",
+"voice":"leo",
+"text":[
+["NORTH STAR STUDY AND SPORTS CENTER. This week's timetable for one student: Lucas Young.","CENTRO DE ESTUDOS E ESPORTES NORTH STAR. Horário da semana de um aluno: Lucas Young."],
+["Have a good week, Lucas!","Tenha uma boa semana, Lucas!"],
+["Monday. 9:00, English. 10:15, exercise in the gym. 12:00, lunch.","Segunda. 9h, inglês. 10h15, exercícios na academia. 12h, almoço."],
+["Tuesday. 2:00 to 3:30, basketball. 4:00 to 5:00, quiet reading in the afternoon.","Terça. 14h às 15h30, basquete. 16h às 17h, leitura em silêncio à tarde."],
+["Wednesday. No classes. You can sleep! The gym is open from eight to noon.","Quarta. Sem aulas. Pode dormir! A academia fica aberta das oito ao meio-dia."],
+["Thursday. 7:45, running in the park. 12:00, lunch. 3:00, math.","Quinta. 7h45, corrida no parque. 12h, almoço. 15h, matemática."],
+["Friday. 9:00, English. 11:00, basketball. The afternoon is free.","Sexta. 9h, inglês. 11h, basquete. A tarde é livre."],
+["IMPORTANT! New time: the Thursday math class now starts at noon. It does not start at 3:00. Lunch is now at one o'clock. Please be on time.","IMPORTANTE! Novo horário: a aula de matemática de quinta agora começa ao meio-dia. Não começa às 15h. O almoço agora é à uma hora. Por favor, chegue na hora."],
+["A note from Lucas, in red pen: Noon?! My lunch is usually at noon. I'm never late for lunch. Sorry, math, you're number two.","Um recado do Lucas, com caneta vermelha: Meio-dia?! Meu almoço geralmente é ao meio-dia. Eu nunca me atraso para o almoço. Desculpa, matemática, você é a número dois."]
+],
+"before":[
+["timetable","horário (quadro de aulas)"],
+["center","centro"],
+["lunch","almoço"],
+["gym","academia"],
+["free","livre"],
+["o'clock","hora (em ponto)"]
+],
+"gist":[
+["What is this page?",["A plan of one student's week","A menu from a school cafe","A letter from a math teacher"],"O que é esta página?"],
+["What is the big change?",["A new time for a class","A new day for English","A new gym for running"],"Qual é a grande mudança?"]
+],
+"detail":[
+["What does Lucas do first on Monday?",["He studies English.","He goes to the gym.","He has lunch."],"O que o Lucas faz primeiro na segunda?",2],
+["How long is basketball on Tuesday?",["An hour and a half","An hour","Two hours"],"Quanto dura o basquete na terça?",3],
+["On which day can Lucas stay in bed in the morning?",["Wednesday","Friday","Tuesday"],"Em que dia o Lucas pode ficar na cama de manhã?",4],
+["It is Wednesday at two in the afternoon. What about the gym?",["It is closed.","It is open.","It is full."],"São duas da tarde de quarta. E a academia?",4],
+["What does Lucas do before his Friday basketball?",["He has an English class.","He runs in the park.","He has lunch."],"O que o Lucas faz antes do basquete na sexta?",6],
+["It is noon on Thursday. Where does the center want Lucas?",["In math class","At lunch","In the gym"],"É meio-dia de quinta. Onde o centro quer que o Lucas esteja?",7],
+["What is number one for Lucas?",["Food","Math","Sports"],"O que vem em primeiro lugar para o Lucas?",8]
+],
+"truth":[
+["Lucas has English two days a week.","O Lucas tem inglês dois dias por semana.","true","Segunda e sexta, às 9h."],
+["Lucas is free on Friday morning.","O Lucas está livre na sexta de manhã.","false","De manhã ele tem inglês e basquete. A tarde é livre."],
+["His math teacher is very nice.","O professor de matemática dele é muito simpático.","not said","O texto não fala do professor."],
+["Running is in the morning.","A corrida é de manhã.","true","Está na quinta: 7:45, running."],
+["Lucas is happy with the new time.","O Lucas está contente com o novo horário.","false","Ele reclama: Noon?! My lunch is usually at noon."]
+],
+"guess":[
+["quiet",3,["em silêncio","em grupo","rápido"]],
+["classes",4,["aulas","ônibus","lanches"]],
+["Running",5,["corrida","natação","dança"]],
+["late",8,["atrasado","cansado","sozinho"]]
+],
+"talk":[
+["What do you do on Monday?","O que você faz na segunda?","I work in the morning, and I study English at seven.","Eu trabalho de manhã e estudo inglês às sete."],
+["What time is dinner at your house?","A que horas é o jantar na sua casa?","Dinner is at eight, but on Sunday we eat at six.","O jantar é às oito, mas no domingo comemos às seis."]
+]
+},
+"writing":{
+"kind":"description",
+"title":["My normal day","Meu dia normal"],
+"situation":["Victor works at night in a hotel. In an English class, he writes about his normal day.","O Victor trabalha à noite em um hotel. Em uma aula de inglês, ele escreve sobre o seu dia normal."],
+"model":[
+["Start with one fact about your day.","Comece com um fato sobre o seu dia.","My day starts at night."],
+["Say what time you get up and what you do first.","Diga a que horas acorda e o que faz primeiro.","I usually get up at five in the afternoon and have breakfast at six."],
+["Talk about work.","Fale do trabalho.","I start work at ten. The hotel is very quiet, so I often study English."],
+["Say how your day ends.","Diga como o dia termina.","I finish at seven in the morning. I'm always tired, and I go to bed at nine."],
+["Finish with a joke or a greeting.","Termine com uma brincadeira ou uma despedida.","So, good night! Or is it good morning?"]
+],
+"modelPt":"Meu dia começa à noite. Geralmente acordo às cinco da tarde e tomo café da manhã às seis. Começo a trabalhar às dez. O hotel é silencioso, então muitas vezes estudo inglês. Saio às sete da manhã. Estou sempre cansado e vou para a cama às nove. Então, boa noite! Ou é bom dia?",
+"phrases":[
+["I usually get up at...","Geralmente acordo às..."],
+["I have lunch at...","Almoço às..."],
+["in the morning / in the afternoon","de manhã / à tarde"],
+["It's very quiet.","É muito silencioso."],
+["I go to school at...","Vou para a escola às..."],
+["I finish at...","Termino às..."],
+["I'm always tired.","Estou sempre cansado(a)."],
+["I go to bed at...","Vou para a cama às..."]
+],
+"correct":[
+["I get usually up at six.",["I usually get up at six."],"Usually vem antes do verbo."],
+["I have lunch in noon.",["I have lunch at noon."],"Com noon se usa at."],
+["I study in the night.",["I study at night."],"À noite é at night."],
+["I always am tired.",["I'm always tired.","I am always tired."],"Com o verbo be, always vem depois."],
+["On the morning I work.",["In the morning I work.","In the morning, I work.","I work in the morning."],"De manhã é in the morning."],
+["I don't never have breakfast.",["I never have breakfast.","I don't ever have breakfast."],"Never já é negativo: não use don't."]
+],
+"change":[
+{
+"do":["Put the word in the right place. Write the sentence with always.","Escreva a frase com always no lugar certo."],
+"items":[
+["I have breakfast at seven.",["I always have breakfast at seven."]],
+["I'm on time.",["I'm always on time.","I am always on time."]],
+["We study at night.",["We always study at night."]]
+]
+},
+{
+"do":["Change I to she. With she, the verb takes s: gets, goes, doesn't.","Troque I por she. Com she, o verbo ganha s: gets, goes, doesn't."],
+"items":[
+["I get up at six.",["She gets up at six."]],
+["I go to bed at ten.",["She goes to bed at ten."]],
+["I don't work on Sunday.",["She doesn't work on Sunday.","She does not work on Sunday."]]
+]
+}
+],
+"plan":[
+["What time do you get up?","A que horas você acorda?"],
+["What do you do in the morning, afternoon and at night?","O que você faz de manhã, à tarde e à noite?"],
+["What do you always or never do?","O que você sempre ou nunca faz?"],
+["What time do you go to bed?","A que horas você vai para a cama?"]
+],
+"task":["A new friend online asks: \"What is your day like?\" Write about your normal day, from the morning to bed.","Um amigo novo da internet pergunta: \"Como é o seu dia?\" Escreva sobre o seu dia normal, da manhã até a hora de dormir."],
+"length":[30,50],
+"use":["I usually","at noon","in the afternoon","never","go to bed"],
+"check":[
+["Is there a time with at?","Há um horário com at?"],
+["Do you say in the morning, but at night and at noon?","Você usou in the morning, mas at night e at noon?"],
+["Are always and usually before the verb, but after am?","Always e usually estão antes do verbo, mas depois de am?"],
+["Are the things in order, from morning to night?","As coisas estão em ordem, da manhã até a noite?"],
+["Does the reader learn one special thing?","Quem lê descobre uma coisa especial?"]
+],
+"sample":"I usually get up at a quarter to seven, but I'm never quick in the morning. I go to school at seven thirty.\n\nI have lunch at noon, and in the afternoon I study and exercise. I never go to bed before eleven. Don't tell my mom!",
+"samplePt":"Geralmente acordo às quinze para as sete, mas de manhã faço tudo bem devagar. Vou para a escola às sete e meia.\n\nAlmoço ao meio-dia, e à tarde estudo e faço exercício. Nunca vou para a cama antes das onze. Não conte para a minha mãe!"
+},
+"conversations":[
+{
+"title":["What time is it there?","Que horas são aí?"],
+"partner":"george",
+"name":"George",
+"place":["George, a pilot, is on a video call with you. He is in another country.","O George, que é piloto, está numa chamada de vídeo com você. Ele está em outro país."],
+"goal":["Compare the time and find an hour for your next call.","Compare os horários e combine a hora da próxima chamada."],
+"turns":[
+["Hello, hello! Is it morning in your city?","Alô, alô! É de manhã na sua cidade?",["Say hello and answer.","Diga oi e responda."],"Hi, George! No, it's afternoon here.","Oi, George! Não, aqui é de tarde."],
+["Oh! What time is it there?","Ah! Que horas são aí?",["Say what time it is.","Diga que horas são."],"It's a quarter to three.","São quinze para as três."],
+["Good. Now, what time is it here?","Certo. E agora, que horas são aqui?",["Guess a time.","Chute um horário."],"Is it eleven at night?","São onze da noite?"],
+["It's five in the morning. Look, pajamas!","São cinco da manhã. Olha o pijama!",["Say wow. Ask if he usually gets up at five.","Diga uau. Pergunte se ele costuma levantar às cinco."],"Wow! Do you usually get up at five?","Uau! Você costuma levantar às cinco?"],
+["Yes, on work days. What time do you get up?","Sim, em dia de trabalho. Que horas você levanta?",["Say when you usually get up.","Diga a que horas você costuma levantar."],"I usually get up at seven.","Normalmente eu levanto às sete."],
+["Nice! Are you free tomorrow? What time?","Que bom! Está livre amanhã? A que horas?",["Say a good time for a call.","Diga um bom horário para uma chamada."],"Is seven at night good?","Às sete da noite está bom?"],
+["Sorry, I work at that time. One hour later?","Desculpe, nessa hora eu trabalho. Uma hora depois?",["Say yes or no. Say the hour.","Diga sim ou não. Diga a hora."],"Yes, eight is good for me.","Sim, às oito está bom para mim."],
+["Great. Your time or my time?","Ótimo. No seu horário ou no meu?",["Say it's your time. Ask him to be on time.","Diga que é no seu horário. Peça para ele ser pontual."],"My time, please. And be on time!","No meu, por favor. E seja pontual!"]
+],
+"end":["I'm a pilot! I'm always... usually on time. Bye!","Sou piloto! Estou sempre... quase sempre na hora. Tchau!"]
+},
+{
+"title":["A new time, please","Outro horário, por favor"],
+"partner":"priya",
+"name":"Receptionist",
+"place":["You are at the front desk at a doctor's office.","Você está na recepção de um consultório médico."],
+"goal":["Get a new time and answer questions about your day.","Mude o seu horário e responda perguntas sobre o seu dia a dia."],
+"turns":[
+["Good afternoon! How are you?","Boa tarde! Tudo bem?",["Answer. Say you need a new time on Friday.","Responda. Diga que precisa de um novo horário na sexta."],"Fine, thanks. I want a new time on Friday.","Tudo bem, obrigado. Quero outro horário na sexta."],
+["Okay. What time is good for you?","Certo. Que horário é bom para você?",["Say a time.","Diga um horário."],"Is a quarter past four okay?","Quatro e quinze pode ser?"],
+["Good. And what time do you get up?","Bom. E que horas você levanta?",["Say when you get up.","Diga a que horas você levanta."],"I usually get up at six thirty.","Normalmente levanto às seis e meia."],
+["And what time do you go to bed?","E a que horas você vai dormir?",["Say when you go to bed.","Diga a que horas você vai dormir."],"I often go to bed at eleven.","Muitas vezes vou dormir às onze."],
+["How many meals do you have a day?","Quantas refeições você faz por dia?",["Say how many. Say what time you have lunch.","Diga quantas. Diga a que horas almoça."],"Three meals. I have lunch at noon.","Três refeições. Almoço ao meio-dia."],
+["Very good. Do you exercise?","Muito bem. Você faz exercício?",["Say yes or no. Say how often.","Diga sim ou não. Diga com que frequência."],"Yes, but only on Saturday.","Faço, mas só no sábado."],
+["How many hours are you in bed?","Quantas horas você fica na cama?",["Say how many hours.","Diga quantas horas."],"Usually about seven hours.","Geralmente umas sete horas."],
+["Oh, sorry, no doctor on Friday! Monday?","Ah, desculpe, na sexta não tem médico! Segunda?",["Say if Monday is good. Say the time you want.","Diga se segunda é bom. Diga o horário que quer."],"Monday is okay, at a quarter past four.","Segunda está bom, às quatro e quinze."]
+],
+"end":["Thank you! Now go and exercise. Bye!","Obrigada! Agora vá se exercitar. Tchau!"]
+}
+],
+"fluency":{
+"questions":[
+["What time do you wake up on Monday?","A que horas você acorda na segunda?","At six, but I get up at seven.","Às seis, mas só levanto às sete."],
+["Is math fun for you?","Você acha matemática divertida?","No! Math and I aren't friends.","Não! Eu e a matemática não somos amigos."],
+["What time is it now?","Que horas são agora?","It's about a quarter past eight.","São mais ou menos oito e quinze."],
+["Are you usually on time?","Você costuma chegar na hora?","No, I'm often ten minutes late.","Não, muitas vezes me atraso dez minutos."],
+["Where do you have lunch?","Onde você almoça?","I usually have lunch at work.","Normalmente almoço no trabalho."],
+["How long is your English class?","Quanto tempo dura a sua aula de inglês?","Fifty minutes, two days a week.","Cinquenta minutos, duas vezes por semana."],
+["What do you do on Sunday morning?","O que você faz no domingo de manhã?","I usually stay in my pajamas.","Geralmente fico de pijama."],
+["Do you often go to bed late?","Você vai dormir tarde com frequência?","Yes, often on Friday and Saturday.","Sim, muitas vezes na sexta e no sábado."]
+],
+"talk":{
+"topic":["My busiest day of the week","Meu dia mais corrido da semana"],
+"points":[
+["The day and when you get up","O dia e a hora em que você acorda"],
+["Your morning","Sua manhã"],
+["Your afternoon and evening","Sua tarde e sua noite"],
+["The best minute of the day","O melhor momento do dia"]
+],
+"useful":[
+["My busiest day is...","Meu dia mais corrido é..."],
+["I get up at...","Eu levanto às..."],
+["From two to six, I...","Das duas às seis, eu..."],
+["During a call, I...","Durante uma ligação, eu..."],
+["At ten, I'm...","Às dez, eu estou..."]
+],
+"model":"My busiest day is Wednesday. I'm Julia, and I get up at five thirty. I work from seven to four. I often have a sandwich for lunch during a phone call. I have a math class from six to eight, and I get home at nine. At ten, I'm in my pajamas with a cup of tea. Those ten minutes are for me!",
+"modelPt":"Meu dia mais corrido é quarta. Eu sou a Julia e levanto às cinco e meia. Trabalho das sete às quatro. Muitas vezes almoço um sanduíche durante uma ligação. Tenho aula de matemática das seis às oito e chego em casa às nove. Às dez, estou de pijama com uma xícara de chá. Esses dez minutos são meus!"
+}
+},
 "speak":{
-"teen":{"task":"A friend wants to play online with you. Talk about your week and find a time.","pt":"Um amigo quer jogar online com você. Fale da sua semana e combine um horário.","ask":["What time does school start?","Are you free on Friday?","What time is good for you?"],"model":"School starts at seven. On Monday and Wednesday I have English. Friday is good! I'm free at eight at night. See you on Friday!","askPt":["Que horas a escola começa?","Você está livre na sexta?","Que horas é bom para você?"],"modelPt":"A escola começa às sete. Na segunda e na quarta eu tenho inglês. Sexta é ótimo! Estou livre às oito da noite. Até sexta!"},
-"adult":{"task":"A new friend wants to have coffee with you. Find a day and a time.","pt":"Um novo amigo quer tomar um café com você. Combine um dia e um horário.","ask":["Do you work on Saturday?","What time do you start work?","When are you free?"],"model":"I don't work on Saturday. From Monday to Friday, I start at eight, and it's a long day. Saturday at ten is good. Coffee? See you then!","askPt":["Você trabalha no sábado?","Que horas você começa a trabalhar?","Quando você está livre?"],"modelPt":"Não trabalho no sábado. De segunda a sexta, começo às oito e o dia é longo. Sábado às dez é bom. Um café? Até lá!"},
+"teen":{
+"task":"A friend wants to play online with you. Talk about your week and find a time.",
+"pt":"Um amigo quer jogar online com você. Fale da sua semana e combine um horário.",
+"ask":["What time does school start?","Are you free on Friday?","What time is good for you?"],
+"model":"School starts at seven. On Monday and Wednesday I have English. Friday is good! I'm free at eight at night. See you on Friday!",
+"askPt":["Que horas a escola começa?","Você está livre na sexta?","Que horas é bom para você?"],
+"modelPt":"A escola começa às sete. Na segunda e na quarta eu tenho inglês. Sexta é ótimo! Estou livre às oito da noite. Até sexta!"
+},
+"adult":{
+"task":"A new friend wants to have coffee with you. Find a day and a time.",
+"pt":"Um novo amigo quer tomar um café com você. Combine um dia e um horário.",
+"ask":["Do you work on Saturday?","What time do you start work?","When are you free?"],
+"model":"I don't work on Saturday. From Monday to Friday, I start at eight, and it's a long day. Saturday at ten is good. Coffee? See you then!",
+"askPt":["Você trabalha no sábado?","Que horas você começa a trabalhar?","Quando você está livre?"],
+"modelPt":"Não trabalho no sábado. De segunda a sexta, começo às oito e o dia é longo. Sábado às dez é bom. Um café? Até lá!"
+},
 "role":["a busy person","a friend who wants to meet","talk about your week and agree on a day and a time"]
 },
-"write":["Write about your week: two or three days and times.","Escreva sobre a sua semana: dois ou três dias e horários.","On Monday I start at nine. On Tuesday and Thursday I work from two to ten. On Sunday I have a long breakfast with my family.","Na segunda começo às nove. Na terça e na quinta trabalho das duas às dez. No domingo tomo um café da manhã demorado com a minha família."]
+"write":["Write about your week: two or three days and times.","Escreva sobre a sua semana: dois ou três dias e horários.","On Monday I start at nine. On Tuesday and Thursday I work from two to ten. On Sunday I have a long breakfast with my family.","Na segunda começo às nove. Na terça e na quinta trabalho das duas às dez. No domingo tomo um café da manhã demorado com a minha família."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Every day at five",
+"voice":"nina",
+"sofar":["A girl, Sofia, says it's her grandpa's umbrella. Mrs. Stone hears his name, Paul Garcia, and her orange falls.","Uma menina, Sofia, diz que o guarda-chuva é do avô dela. A sra. Stone ouve o nome dele, Paul Garcia, e a laranja dela cai."],
+"text":[
+["\"Who is Paul Garcia?\"","\"Quem é Paul Garcia?\""],
+["\"Who? No one. Go and have lunch.\" That is Mrs. Stone. Lunch? It's nine in the morning!","\"Quem? Ninguém. Vá almoçar.\" Essa é a sra. Stone. Almoçar? São nove da manhã!"],
+["Now this is my normal day. I get up at six, and I start work at nine. At noon, Rosa comes with soup, two spoons and no proof. At three, Sofia is here, and she's usually hungry. At four, Victor comes with two coffees. I don't drink coffee. For Victor, this is no problem: he drinks two coffees.","Agora o meu dia normal é assim. Eu me levanto às seis e começo a trabalhar às nove. Ao meio-dia, a Rosa chega com sopa, duas colheres e nenhuma prova. Às três, a Sofia chega, e geralmente está com fome. Às quatro, o Victor chega com dois cafés. Eu não tomo café. Para o Victor, isso não é problema. Ele toma os dois."],
+["And Mrs. Stone? She eats, she eats, she eats. And every day at five, she does a strange thing. She looks at the door. She looks and looks, for one long minute. And now... an orange.","E a sra. Stone? Ela come, come e come. E todos os dias, às cinco, faz uma coisa estranha. Ela olha para a porta. Olha e olha, por um longo minuto. E agora... uma laranja."],
+["On Friday, I go to Nick's little cafe. He's a friend, and he's very good with people.","Na sexta, vou à lanchonete do Nick. Ele é um amigo, e é muito bom com as pessoas."],
+["\"Paul? Old Paul? Window three is his window, with the bus tickets. Now he doesn't work, but he comes here every day at five.\"","\"O Paul? O velho Paul? O guichê três é o guichê dele, o das passagens de ônibus. Agora não trabalha mais, mas vem aqui todos os dias às cinco.\""],
+["\"At five?\"","\"Às cinco?\""],
+["\"Five o'clock. But not this week.\"","\"Cinco em ponto. Mas esta semana, não.\""],
+["\"For your coffee?\"","\"Pelo seu café?\""],
+["Nick laughs and laughs. \"My coffee? No, no. He doesn't come to my cafe. He comes to your office.\"","O Nick ri e ri. \"Meu café? Não, não. Ele não vem à minha lanchonete. Ele vai ao escritório de vocês.\""]
+],
+"words":[
+["soup and spoons","sopa e colheres","hot food and the things that you eat it with"],
+["proof","prova","something that shows that it is true"],
+["coffees","cafés","cups of a hot, dark drink"],
+["strange","estranho","not normal"],
+["five o'clock","cinco horas","5:00"],
+["bus tickets","passagens de ônibus","papers that you buy to go by bus"]
+],
+"quiz":[
+["Who comes at noon?",["Rosa","Sofia","Victor"],"Quem vem ao meio-dia?",2],
+["Who drinks Ella's coffee?",["Victor","Sofia","Mrs. Stone"],"Quem toma o café da Ella?",2],
+["What does Mrs. Stone do at five?",["She looks at the door","She goes to her home","She opens a box"],"O que a sra. Stone faz às cinco?",3],
+["Where is Paul's old work?",["At window three","In Nick's cafe","On a bus"],"Onde era o trabalho antigo do Paul?",5],
+["Who does Paul visit at five?",["The lost-and-found people","Nick and his friends","The people at window three"],"Quem o Paul vai ver às cinco?",9]
+],
+"next":["Why does Paul come to Ella's office every day?","Por que o Paul vai todos os dias ao escritório da Ella?"]
+}
 }

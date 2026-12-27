@@ -1,577 +1,775 @@
 {
-  "id": "c1-11",
-  "can": [
-    [
-      "give delicate news with care",
-      "dar uma notícia delicada com cuidado"
-    ],
-    [
-      "comfort someone and show you're listening",
-      "confortar alguém e mostrar que está ouvindo"
-    ],
-    [
-      "make formal suggestions about what should happen",
-      "fazer sugestões formais sobre o que deve acontecer"
-    ]
-  ],
-  "words": [
-    [
-      "delicate",
-      "delicado",
-      "Money is a delicate subject in our family.",
-      "needing great care"
-    ],
-    [
-      "reassure",
-      "tranquilizar",
-      "The nurse tried to reassure him that it wouldn't hurt.",
-      "to make someone feel less worried"
-    ],
-    [
-      "empathy",
-      "empatia",
-      "A good doctor needs empathy as well as knowledge.",
-      "the ability to understand how others feel"
-    ],
-    [
-      "sincere",
-      "sincero",
-      "Please accept my sincere apologies.",
-      "honest and really meant"
-    ],
-    [
-      "heartfelt",
-      "de coração, sincero",
-      "They sent us a heartfelt letter of thanks.",
-      "showing deep and true feeling"
-    ],
-    [
-      "grief",
-      "luto, dor da perda",
-      "Her grief was still strong a year after the loss.",
-      "great sadness, especially after a death"
-    ],
-    [
-      "come to terms with",
-      "aceitar, se conformar com",
-      "It took him months to come to terms with losing the job.",
-      "to slowly accept something painful"
-    ],
-    [
-      "closure",
-      "um ponto final, encerramento",
-      "The family needed closure before they could move on.",
-      "the feeling that a painful story has ended"
-    ],
-    [
-      "dignity",
-      "dignidade",
-      "He lost the election but left with dignity.",
-      "calm self-respect"
-    ],
-    [
-      "compassion",
-      "compaixão",
-      "She listened with compassion and didn't judge him.",
-      "kindness toward someone who is suffering"
-    ],
-    [
-      "break the news",
-      "dar a notícia",
-      "Who's going to break the news to the children?",
-      "to tell someone something important first"
-    ],
-    [
-      "let that sink in",
-      "deixar a ficha cair",
-      "We won the whole thing. Just let that sink in.",
-      "to take time to really understand it"
-    ],
-    [
-      "mixed feelings",
-      "sentimentos conflitantes",
-      "I have mixed feelings about moving: I'm excited and sad.",
-      "feeling two different things at once"
-    ],
-    [
-      "lump in my throat",
-      "nó na garganta",
-      "I had a lump in my throat when we said goodbye.",
-      "the tight feeling before crying"
-    ],
-    [
-      "choke up",
-      "ficar com a voz embargada",
-      "Dad always starts to choke up at weddings.",
-      "to become unable to speak from emotion"
-    ],
-    [
-      "soften the blow",
-      "amenizar o baque",
-      "They offered extra pay to soften the blow.",
-      "to make bad news easier to accept"
-    ],
-    [
-      "in good hands",
-      "em boas mãos",
-      "Don't worry about your cat. She's in good hands.",
-      "being looked after well"
-    ],
-    [
-      "keep someone posted",
-      "manter alguém informado",
-      "The pilot kept us posted about the delay.",
-      "to keep giving someone the latest news"
-    ],
-    [
-      "take your time",
-      "sem pressa",
-      "You can take your time. The museum is open until nine.",
-      "do it slowly, don't rush"
-    ],
-    [
-      "bear with me",
-      "só um instante, tenha paciência comigo",
-      "Bear with me while I find your file.",
-      "please be patient"
-    ],
-    [
-      "touched",
-      "comovido",
-      "I was really touched that you remembered my birthday.",
-      "feeling grateful and emotional"
-    ],
-    [
-      "overcome",
-      "tomado pela emoção, comovido",
-      "She was overcome with joy and couldn't speak.",
-      "feeling something so strongly you can't act"
-    ]
-  ],
-  "chunks": [
-    [
-      "No need to answer right now.",
-      "Não precisa responder agora."
-    ],
-    [
-      "Bear with me a second.",
-      "Só um instante."
-    ],
-    [
-      "I'm so sorry to hear that.",
-      "Sinto muito em saber disso."
-    ],
-    [
-      "That's a lot to take in.",
-      "É muita coisa para assimilar."
-    ],
-    [
-      "I can only imagine.",
-      "Eu só posso imaginar."
-    ],
-    [
-      "You're in good hands.",
-      "Você está em boas mãos."
-    ],
-    [
-      "I'll keep you posted.",
-      "Eu vou te dando notícias."
-    ],
-    [
-      "It's important that you know this.",
-      "É importante que você saiba disso."
-    ]
-  ],
-  "scene": {
-    "place": "Nina's apartment, the same one where Clara once lived. It's late. The phone shows a number from Recife.",
-    "placePt": "O apartamento da Nina, o mesmo onde a Clara morou. É tarde. O celular mostra um número de Recife.",
-    "lines": [
-      [
-        "Clara",
-        "Is this Nina? My name's Clara. I have a letter here with your name on it. In English, please. I want to see if mine still works.",
-        ""
-      ],
-      [
-        "Nina",
-        "Clara. Oh, wow. Yes. Bear with me, I need to sit down. Are you sitting down?",
-        ""
-      ],
-      [
-        "Clara",
-        "I'm sixty-nine. I'm usually sitting down.",
-        ""
-      ],
-      [
-        "Nina",
-        "Good. This is a bit delicate. It's about Arthur, and it's important that you hear it slowly.",
-        ""
-      ],
-      [
-        "Clara",
-        "Ah. I see. When did he die?",
-        ""
-      ],
-      [
-        "Nina",
-        "What? No! He didn't! He's fine. He complains about the wind.",
-        ""
-      ],
-      [
-        "Clara",
-        "Then why are you talking like a doctor? My heart nearly stopped.",
-        ""
-      ],
-      [
-        "Nina",
-        "I'm sorry! I didn't know how to break the news. Let me reassure you: he's alive, he lives by the sea, and he recorded something for you in 1987.",
-        ""
-      ],
-      [
-        "Nina",
-        "He never sent it. We found it under the bed.",
-        ""
-      ],
-      [
-        "Clara",
-        "Under my bed. Of course.",
-        ""
-      ],
-      [
-        "Nina",
-        "Take your time. Let it sink in.",
-        ""
-      ],
-      [
-        "Clara",
-        "I waited, you know. I came to terms with it a long time ago. I thought I had. And now there's a lump in my throat.",
-        ""
-      ],
-      [
-        "Nina",
-        "He asked that you not be rushed. And I suggest you listen with somebody next to you.",
-        ""
-      ],
-      [
-        "Clara",
-        "My granddaughter's in the kitchen pretending not to listen. I'm in good hands.",
-        ""
-      ],
-      [
-        "Nina",
-        "Do you want to hear it now?",
-        ""
-      ],
-      [
-        "Clara",
-        "No. If I hear him tonight, I'll choke up, and he'll have won. Tell me one thing. Is the door still blue?",
-        ""
-      ],
-      [
-        "Nina",
-        "It's still blue.",
-        ""
-      ],
-      [
-        "Clara",
-        "...Have you still got the machine that records? I think I'd better answer him.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What does Clara think when Nina speaks so carefully?",
-        [
-          "That Arthur has died",
-          "That the café has closed",
-          "That Nina wants money"
-        ],
-        ""
-      ],
-      [
-        "What does Nina tell her about the tape?",
-        [
-          "Arthur never sent it.",
-          "Arthur sent it to the wrong address.",
-          "Arthur recorded it last week."
-        ],
-        ""
-      ],
-      [
-        "What does Clara want to do at the end?",
-        [
-          "Record a reply to Arthur",
-          "Listen to the tape immediately",
-          "Forget the whole thing"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "I suggest that he be told..., It's important that she know...",
-    "en": "To say what should happen, after verbs like suggest, ask and insist, and after it's important that, careful English uses the base verb for everyone: that he be, that she know, that you not go. No s, no to, no past form. With facts it's different: He insisted that he was right.",
-    "pt": "Esse é o subjuntivo do inglês: para dizer o que deve acontecer, depois de suggest that, insist that ou it's essential that, o verbo fica na forma base, até com he e she (that she know). O be continua be, e o não é só not na frente: that he not be told. Se parece com o nosso \"que ela saiba\", mas a forma nunca muda. Quando é só um fato, o verbo é normal: He insisted that he was right. Na fala informal, muita gente diz I think she should know.",
-    "table": [
-      [
-        "I suggest that he be told.",
-        "Sugiro que ele seja informado."
-      ],
-      [
-        "It's important that she know.",
-        "É importante que ela saiba."
-      ],
-      [
-        "They insisted that I stay.",
-        "Eles insistiram para eu ficar."
-      ],
-      [
-        "She asked that we not call late.",
-        "Ela pediu que a gente não ligasse tarde."
-      ],
-      [
-        "It's vital that he rest.",
-        "É fundamental que ele descanse."
-      ],
-      [
-        "I suggest you sit down.",
-        "Sugiro que você se sente."
-      ]
-    ],
-    "traps": [
-      [
-        "I suggest you to wait.",
-        "I suggest you wait.",
-        "Depois de suggest não vem pessoa mais to. Diga suggest you wait."
-      ],
-      [
-        "It's important that she don't find out.",
-        "It's important that she not find out.",
-        "Para negar, coloque not antes do verbo base: that she not find out."
-      ],
-      [
-        "I need give you a new.",
-        "I need to give you some news.",
-        "Depois de need vem to. E notícia é news, sem a: some news ou a piece of news."
-      ]
-    ],
-    "drills": [
-      [
-        "I suggest that the meeting ___ moved.",
-        [
-          "be",
-          "being",
-          "to be"
-        ]
-      ],
-      [
-        "It's important that he ___ his medicine.",
-        [
-          "take",
-          "taking",
-          "to take"
-        ]
-      ],
-      [
-        "The doctor recommended that he ___ at home.",
-        [
-          "stay",
-          "staying",
-          "to stay"
-        ]
-      ],
-      [
-        "It's essential that you ___ there on time.",
-        [
-          "be",
-          "being",
-          "to be"
-        ]
-      ],
-      [
-        "She insisted that I ___ down first.",
-        [
-          "sit",
-          "to sit",
-          "sitting"
-        ]
-      ],
-      [
-        "I ask that you ___ interrupt her.",
-        [
-          "not",
-          "no",
-          "not to"
-        ]
-      ],
-      [
-        "It's vital that the family ___ told first.",
-        [
-          "be",
-          "to be",
-          "being"
-        ]
-      ],
-      [
-        "I propose that we ___ her tomorrow.",
-        [
-          "call",
-          "calling",
-          "to call"
-        ]
-      ],
-      [
-        "It's important ___ he hear it from us.",
-        [
-          "that",
-          "what",
-          "which"
-        ]
-      ],
-      [
-        "A: Should I tell her now? B: I suggest you ___ until morning.",
-        [
-          "wait",
-          "to wait",
-          "waiting"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Show you're listening",
-    "en": "On the phone, small sounds tell the speaker you're still there. Mm-hm and uh-huh mean \"go on\". Oh with a falling voice means you understand; Oh? with a rising voice asks for more.",
-    "pt": "Em inglês, silêncio no telefone deixa a pessoa achando que a ligação caiu. Use mm-hm de boca fechada, com o tom subindo no fim, e uh-huh com o h bem soprado. Cuidado: uh-uh, sem o h, quer dizer não. A melodia muda o sentido, então copie a subida de Oh? e a descida de Oh. Não fique repetindo \"yes, yes, yes\", que soa impaciente.",
-    "pairs": [
-      [
-        "Oh?",
-        "Oh."
-      ],
-      [
-        "Right?",
-        "Right."
-      ],
-      [
-        "No way?",
-        "No way."
-      ],
-      [
-        "Really?",
-        "Really."
-      ],
-      [
-        "Yeah?",
-        "Yeah."
-      ],
-      [
-        "You did?",
-        "You did."
-      ]
-    ],
-    "say": [
-      "Yeah? Go on.",
-      "Oh, wow.",
-      "Right. Go on.",
-      "Oh, I see. I'm so sorry.",
-      "Really? No way. And what did you say?"
-    ],
-    "styles": [
-      "melody",
-      "melody"
-    ]
-  },
-  "story": {
-    "title": "Story of the week: Messages for Rosie",
-    "text": [
-      [
-        "Three years ago Hélène Tremblay, a bus company clerk in Montreal, began getting voice messages from a man she didn't know. He was old, he spoke slowly and he always started with \"Rosie, it's me.\" He reported on his tomatoes, the price of fish and a squirrel he disliked.",
-        ""
-      ],
-      [
-        "At first she meant to call back and explain. It seemed only decent that he be told. Then she heard him mention, very lightly, that it had been a year since the funeral, and she put the phone down with a lump in her throat. Rosie was not somebody who was ignoring him.",
-        ""
-      ],
-      [
-        "Breaking that kind of news, that a stranger had heard everything, felt too delicate. So she did nothing for a month, and then another. She listened on her way home. She worried when he had a cough. When two Sundays passed without a message, she was so anxious that she called, with a speech prepared to soften the blow.",
-        ""
-      ],
-      [
-        "He let her get through half of it. \"Take your time, dear,\" he said. \"I know you're not Rosie. Rosie's greeting said Rosie. Yours says Hélène.\"",
-        ""
-      ],
-      [
-        "He had known since the second week. Rosie's old number now belonged to her. He went on calling because no one had asked him to stop, and because he had a feeling that somebody on the other end wasn't getting many calls either. She has dinner there on Sundays now. The squirrel is still a problem.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Who was the man leaving messages for?",
-        [
-          "Someone who had died",
-          "His neighbor in Montreal",
-          "A clerk at the bus company"
-        ],
-        ""
-      ],
-      [
-        "Why didn't Hélène call him back at first?",
-        [
-          "She didn't know how to tell him gently.",
-          "She didn't have his number.",
-          "She found his messages annoying."
-        ],
-        ""
-      ],
-      [
-        "What made her finally call?",
-        [
-          "He stopped leaving messages for two weeks.",
-          "He asked her directly to call.",
-          "Someone told her about the funeral."
-        ],
-        ""
-      ],
-      [
-        "What had the man known almost from the start?",
-        [
-          "That a stranger was listening",
-          "That Hélène worked for a bus company",
-          "That the squirrel belonged to her"
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Your friend's pet is missing and you saw something sad. Tell them gently and support them.",
-      "pt": "O bichinho do seu amigo sumiu e você viu algo triste. Conte com cuidado e dê apoio.",
-      "ask": [
-        "Why are you looking at me like that? What happened?",
-        "It's my fault, isn't it?",
-        "What am I going to tell my little sister?"
-      ],
-      "model": "Come and sit down for a minute. I've got some news about Biscuit, and it's a bit delicate. First, he's alive. I want to reassure you about that. A car hit him on the corner and my mom took him to the vet. His leg is broken. Take your time, it's a lot. And no, it's not your fault. The gate was open because the lock is old, and it's important that you know that. He's in good hands, and the vet was really kind. I can only imagine how you feel. About your sister, I suggest you tell her together with your dad. You could soften the blow by saying he's coming home on Friday. I'll keep you posted, okay?"
-    },
-    "adult": {
-      "task": "A coworker didn't get the promotion they hoped for. Break the news kindly.",
-      "pt": "Um colega não conseguiu a promoção que esperava. Dê a notícia com gentileza.",
-      "ask": [
-        "You wanted to see me. Is it about the promotion?",
-        "So they didn't pick me. Was it something I did?",
-        "What do you think I should do now?"
-      ],
-      "model": "Yes, it is, and I wanted you to hear it from me before the email goes out. I'm sorry, Daniel. They've chosen someone else. Take your time. I know you were hoping for this, and honestly, so was I. It wasn't something you did wrong. The panel spoke very highly of your work, and they asked that you be considered first for the next opening. I realize that doesn't fix today, and you may have mixed feelings about staying. That's fair. I suggest you not decide anything this week. Go home early if you like. Next Monday, if you're ready, we can sit down and look at what the next role needs. I'll support you, and I'll keep you posted on the dates."
-    },
-    "role": [
-      "a person who has to give difficult news",
-      "the person who receives it",
-      "tell them gently, listen and offer support"
-    ]
-  },
-  "write": [
-    "Write a kind message to a friend who has had bad news.",
-    "Escreva uma mensagem gentil para um amigo que recebeu uma má notícia.",
-    "Dear Mari, Paul told me about your grandfather, and I'm so sorry. I won't pretend to know what to say. I only met him twice, but I remember that he insisted I take home half the cake, and that he walked me to the bus with great dignity in his slippers. I had a lump in my throat thinking about it. Please take your time with everything. It's important that you sleep and eat, so I suggest you let me bring dinner on Thursday. There's no need to talk, or even to let me in. Your dog is in good hands here as long as you like. With heartfelt sympathy, Ines"
-  ]
+"id":"c1-11",
+"voices":{"wa":"priya","fm":"george"},
+"can":[
+["give delicate news with care","dar uma notícia delicada com cuidado"],
+["comfort someone and show you're listening","confortar alguém e mostrar que está ouvindo"],
+["make formal suggestions about what should happen","fazer sugestões formais sobre o que deve acontecer"]
+],
+"first":22,
+"words":[
+["delicate","delicado","Money is a delicate subject in our family.","needing great care","Dinheiro é um assunto delicado na nossa família."],
+["reassure","tranquilizar","The nurse tried to reassure him that it wouldn't hurt.","to make someone feel less worried","A enfermeira tentou tranquilizá-lo, dizendo que não ia doer."],
+["empathy","empatia","A good doctor needs empathy as well as knowledge.","the ability to understand how others feel","Um bom médico precisa de empatia, além de conhecimento."],
+["sincere","sincero","Please accept my sincere apologies.","honest and really meant","Por favor, aceite minhas sinceras desculpas."],
+["heartfelt","de coração, sincero","They sent us a heartfelt letter of thanks.","showing deep and true feeling","Eles nos mandaram uma carta de agradecimento de coração."],
+["grief","luto, dor da perda","Her grief was still strong a year after the loss.","great sadness, especially after a death","O luto dela ainda era forte um ano depois da perda."],
+["come to terms with","aceitar, se conformar com","It took him months to come to terms with losing the job.","to slowly accept something painful","Ele levou meses para aceitar a perda do emprego."],
+["closure","um ponto final, encerramento","The family needed closure before they could move on.","the feeling that a painful story has ended","A família precisava de um ponto final antes de poder seguir em frente."],
+["dignity","dignidade","He lost the election but left with dignity.","calm self-respect","Ele perdeu a eleição, mas saiu com dignidade."],
+["compassion","compaixão","She listened with compassion and didn't judge him.","kindness toward someone who is suffering","Ela ouviu com compaixão e não o julgou."],
+["break the news","dar a notícia","Who's going to break the news to the children?","to tell someone something important first","Quem vai dar a notícia para as crianças?"],
+["let that sink in","deixar a ficha cair","We won the whole thing. Just let that sink in.","to take time to really understand it","A gente ganhou o campeonato todo. Deixa a ficha cair."],
+["mixed feelings","sentimentos conflitantes","I have mixed feelings about moving: I'm excited and sad.","feeling two different things at once","Tenho sentimentos conflitantes sobre a mudança: sinto empolgação e tristeza."],
+["lump in my throat","nó na garganta","I had a lump in my throat when we said goodbye.","the tight feeling before crying","Me deu um nó na garganta quando a gente se despediu."],
+["choke up","ficar com a voz embargada","Dad always starts to choke up at weddings.","to become unable to speak from emotion","Meu pai sempre começa a ficar com a voz embargada em casamentos."],
+["soften the blow","amenizar o baque","They offered extra pay to soften the blow.","to make bad news easier to accept","Eles ofereceram um pagamento extra para amenizar o baque."],
+["in good hands","em boas mãos","Don't worry about your cat. She's in good hands.","being looked after well","Não se preocupe com a sua gata. Ela está em boas mãos."],
+["keep someone posted","manter alguém informado","The pilot kept us posted about the delay.","to keep giving someone the latest news","O piloto nos manteve informados sobre o atraso."],
+["take your time","sem pressa","You can take your time. The museum is open until nine.","do it slowly, don't rush","Pode ir sem pressa. O museu fica aberto até as nove."],
+["bear with me","só um instante, tenha paciência comigo","Bear with me while I find your file.","please be patient","Só um instante, enquanto eu procuro a sua ficha."],
+["touched","comovido","I was really touched that you remembered my birthday.","feeling grateful and emotional","Me comoveu muito você ter lembrado do meu aniversário."],
+["overcome","tomado pela emoção, comovido","She was overcome with joy and couldn't speak.","feeling something so strongly you can't act","Ela foi tomada pela alegria e não conseguia falar."],
+["keep your chin up","não desanimar","Keep your chin up, the cast comes off just before carnival!","stay cheerful in a hard time","Trate de não desanimar, o gesso sai logo antes do carnaval!"],
+["antibiotics","antibióticos","The doctor says antibiotics won't help a cold, so stop asking.","medicine that kills bacteria","A médica diz que antibióticos não ajudam num resfriado, então pare de pedir."],
+["immune","imune","After twenty years of teaching, she thinks she's immune to every sneeze.","protected from a disease","Depois de vinte anos dando aula, ela acha que é imune a qualquer espirro."],
+["nursery","berçário","The baby is in the hospital nursery, screaming louder than all the others.","a room for babies","O bebê está no berçário do hospital, gritando mais alto que todos os outros."],
+["bruise","hematoma","That purple bruise on your knee looks exactly like a map of Australia.","a dark mark on the skin after a knock","Esse hematoma roxo no seu joelho parece certinho um mapa da Austrália."],
+["gently","com delicadeza","Tell him gently that his goldfish has gone to a better bowl.","in a soft, kind way","Conte a ele com delicadeza que o peixinho dele foi para um aquário melhor."],
+["on the waiting list","na lista de espera","I've been on the waiting list for so long that the knee healed.","waiting for your turn to be treated","Estou há tanto tempo na lista de espera que o joelho sarou."],
+["complication","complicação","The operation went well, without a single complication, so stop googling.","a new problem during an illness","A cirurgia correu bem, sem uma única complicação, então pare de pesquisar."],
+["counselor","orientador (conselheiro)","The school counselor has a box of tissues and endless patience.","a person trained to listen and advise","O orientador da escola tem uma caixa de lenços e uma paciência sem fim."],
+["kidney","rim","My uncle gave his sister a kidney and still reminds her at every birthday.","an organ that cleans the blood","Meu tio deu um rim à irmã e até hoje lembra isso a ela em todo aniversário."],
+["fortunate","afortunado","You fell off the roof into a mattress? You're a very fortunate man.","lucky","Você caiu do telhado num colchão? Você é um homem muito afortunado."],
+["supportive","solidário","My family was very supportive: they all came and ate my hospital dessert.","giving help and encouragement","Minha família foi muito solidária: todos vieram e comeram a minha sobremesa do hospital."],
+["be in shock","estar em choque","Give him a chair and some water, he might be in shock.","be badly affected by a sudden event","Dê a ele uma cadeira e um pouco de água, ele pode estar em choque."],
+["diagnosis","diagnóstico","The internet's diagnosis was a rare tropical disease; the doctor's was new shoes.","the naming of an illness","O diagnóstico da internet foi uma doença tropical rara; o da médica foi sapato novo."],
+["nursing","enfermagem","My brother studies nursing and now takes my temperature at breakfast.","the job of caring for sick people","Meu irmão estuda enfermagem e agora mede a minha temperatura no café da manhã."],
+["liver","fígado","Your liver does hundreds of jobs and never asks for a day off.","an organ that cleans and stores things","O seu fígado faz centenas de tarefas e nunca pede um dia de folga."],
+["recovery","recuperação","Grandpa's recovery is going so fast that he was caught dancing.","getting well again","A recuperação do vovô está tão rápida que ele foi pego dançando."],
+["protective","protetor (superprotetor)","Since my accident, Mom is so protective that I wear a helmet to breakfast.","wanting to keep someone safe","Desde o meu acidente, a mamãe está tão superprotetora que tomo café de capacete."],
+["sorry to hear that","sinto muito por isso","You broke both wrists? I'm so sorry to hear that. Who's feeding you?","a way to show you feel for someone","Você quebrou os dois pulsos? Sinto muito por isso. Quem está te dando comida?"],
+["dose","dose","One dose in the morning, and no, you can't take all seven on Monday.","the amount of medicine taken at one time","Uma dose de manhã, e não, você não pode tomar as sete na segunda."],
+["therapy","terapia","After a year of therapy, he can finally say no to his cousins.","treatment, often by talking","Depois de um ano de terapia, ele finalmente consegue dizer não aos primos."],
+["limb","membro (braço ou perna)","The climber was lucky: not one broken limb, only a broken phone.","an arm or a leg","O alpinista teve sorte: nenhum membro quebrado, só o celular."],
+["pregnancy","gravidez","During her pregnancy, my sister craved pickles with ice cream.","the time when a woman is expecting a baby","Durante a gravidez, minha irmã tinha desejo de picles com sorvete."],
+["affection","carinho","My cat shows affection by sitting on my face at five in the morning.","a gentle feeling of liking","Meu gato demonstra carinho sentando na minha cara às cinco da manhã."],
+["pull yourself together","se recompor","It's only a needle, so pull yourself together and roll up your sleeve.","control your feelings and behave calmly","É só uma agulha, então trate de se recompor e levante a manga."],
+["infect","contaminar","Cover your mouth, or you'll infect the whole bus!","pass a disease to someone","Cubra a boca, ou você vai contaminar o ônibus inteiro!"],
+["psychiatrist","psiquiatra","A psychiatrist is a medical doctor, so she can prescribe medicine.","a doctor for mental illness","Psiquiatra é médico, então pode receitar remédio."],
+["stroke","AVC (derrame)","Her face drooped on one side, so he thought of a stroke and called an ambulance.","a sudden problem with blood in the brain","O rosto dela caiu de um lado, então ele pensou em AVC e chamou uma ambulância."],
+["shaken","abalado","He wasn't hurt, but he was too shaken to hold his coffee.","upset and nervous after a shock","Ele não se machucou, mas estava abalado demais para segurar o café."],
+["tender","dolorido","Don't poke it, the skin around the cut is still tender!","painful when touched","Não cutuque, a pele em volta do corte ainda está dolorida!"],
+["be there in spirit","estar presente em pensamento","I can't make it to your surgery, but I'll be there in spirit, holding snacks.","think of someone when you cannot attend","Não posso ir à sua cirurgia, mas vou estar presente em pensamento, segurando uns petiscos."],
+["hormone","hormônio","This hormone tells your body it's time to sleep, and your phone argues with it.","a chemical that controls the body","Esse hormônio avisa o corpo que é hora de dormir, e o seu celular discorda dele."],
+["psychiatric","psiquiátrico","The hospital's psychiatric ward has the quietest garden in the city.","connected with mental illness","A ala psiquiátrica do hospital tem o jardim mais silencioso da cidade."],
+["unconscious","inconsciente","He was unconscious for a minute and woke up asking about the score.","not awake, as after a blow","Ele ficou inconsciente por um minuto e acordou perguntando pelo placar."],
+["helpless","impotente","I felt completely helpless watching my dad try to sneeze with broken ribs.","unable to do anything","Me senti completamente impotente vendo meu pai tentar espirrar com as costelas quebradas."],
+["shrink","encolher","Ice will make the swelling shrink, so stop putting your hot tea on it.","become smaller","O gelo vai fazer o inchaço encolher, então pare de encostar o chá quente nele."],
+["get through it","passar por isso","Chemistry week is awful, but we'll get through it together.","survive a difficult time","A semana de química é horrível, mas vamos passar por isso juntos."],
+["therapist","terapeuta","My therapist asked about my week, and I needed two sessions.","a person who gives therapy","Minha terapeuta perguntou como foi a semana, e precisei de duas sessões."],
+["wound","ferida","Clean the wound before you put the dinosaur bandage on it.","a cut or injury","Limpe a ferida antes de colar o curativo de dinossauro."],
+["trauma","trauma","The trauma of the accident stayed long after the broken leg healed.","a deep shock that lasts","O trauma do acidente durou muito depois de a perna quebrada sarar."],
+["ease","aliviar","A warm bath should ease the pain in your back.","make less painful","Um banho quente deve aliviar a dor nas suas costas."],
+["sympathetic","compreensivo","The nurse was very sympathetic about my splinter and didn't laugh once.","showing that you understand someone's pain","O enfermeiro foi muito compreensivo com a minha farpa e não riu nenhuma vez."],
+["sit someone down","chamar para uma conversa séria","When the news is bad, sit someone down and put the kettle on.","ask a person to sit so you can tell them something","Quando a notícia é ruim, é bom chamar a pessoa para uma conversa séria e botar a água do chá para ferver."],
+["psychology","psicologia","She studies psychology and now thinks my messy desk means something.","the study of the mind","Ela estuda psicologia e agora acha que a minha mesa bagunçada quer dizer alguma coisa."],
+["counseling","aconselhamento psicológico","The clinic offers free counseling on Fridays for students under pressure.","professional advice about personal problems","A clínica oferece aconselhamento psicológico de graça às sextas para estudantes sob pressão."],
+["faint","desmaiar","If you feel like you're going to faint, lie down, not on the cake!","suddenly lose consciousness","Se sentir que vai desmaiar, deite, mas não em cima do bolo!"],
+["terminal","em fase terminal","The hospice cares for people with a terminal illness, and it's full of music.","that will end in death","A casa de cuidados paliativos atende pessoas com doenças em fase terminal, e é cheia de música."],
+["depress","deprimir","Don't read the news in bed, it'll only depress you.","make someone very sad","Não leia notícias na cama, isso só vai te deprimir."],
+["distress","angústia","The dog howled in distress until the boy came out of the dentist's.","great worry or suffering","O cachorro uivou de angústia até o menino sair do dentista."],
+["worthy","digno","Your brave face during that injection was worthy of a medal.","deserving","Sua cara de coragem durante aquela injeção foi digna de medalha."],
+["dental","dentário","My dental insurance covers everything except, apparently, teeth.","connected with teeth","Meu plano odontológico cobre tudo menos, pelo visto, dentes."]
+],
+"chunks":[
+["No need to answer right now.","Não precisa responder agora."],
+["Bear with me a second.","Só um instante."],
+["I'm so sorry to hear that.","Sinto muito em saber disso."],
+["That's a lot to take in.","É muita coisa para assimilar."],
+["I can only imagine.","Eu só posso imaginar."],
+["You're in good hands.","Você está em boas mãos."],
+["I'll keep you posted.","Eu vou te dando notícias."],
+["It's important that you know this.","É importante que você saiba disso."]
+],
+"scene":{
+"place":"Nina's apartment, the same one where Clara once lived. It's late. The phone shows a number from Recife.",
+"placePt":"O apartamento da Nina, o mesmo onde a Clara morou. É tarde. O celular mostra um número de Recife.",
+"lines":[
+["Clara","Is this Nina? My name's Clara. I have a letter here with your name on it. In English, please. I want to see if mine still works.",""],
+["Nina","Clara. Oh, wow. Yes. Bear with me, I need to sit down. Are you sitting down?",""],
+["Clara","I'm sixty-nine. I'm usually sitting down.",""],
+["Nina","Good. This is a bit delicate. It's about Arthur, and it's important that you hear it slowly.",""],
+["Clara","Ah. I see. When did he die?",""],
+["Nina","What? No! He didn't! He's fine. He complains about the wind.",""],
+["Clara","Then why are you talking like a doctor? My heart nearly stopped.",""],
+["Nina","I'm sorry! I didn't know how to break the news. Let me reassure you: he's alive, he lives by the sea, and he recorded something for you in 1987.",""],
+["Nina","He never sent it. We found it under the bed.",""],
+["Clara","Under my bed. Of course.",""],
+["Nina","Take your time. Let it sink in.",""],
+["Clara","I waited, you know. I came to terms with it a long time ago. I thought I had. And now there's a lump in my throat.",""],
+["Nina","He asked that you not be rushed. And I suggest you listen with somebody next to you.",""],
+["Clara","My granddaughter's in the kitchen pretending not to listen. I'm in good hands.",""],
+["Nina","Do you want to hear it now?",""],
+["Clara","No. If I hear him tonight, I'll choke up, and he'll have won. Tell me one thing. Is the door still blue?",""],
+["Nina","It's still blue.",""],
+["Clara","...Have you still got the machine that records? I think I'd better answer him.",""]
+],
+"quiz":[
+["What does Clara think when Nina speaks so carefully?",["That Arthur has died","That the café has closed","That Nina wants money"],""],
+["What does Nina tell her about the tape?",["Arthur never sent it.","Arthur sent it to the wrong address.","Arthur recorded it last week."],""],
+["What does Clara want to do at the end?",["Record a reply to Arthur","Listen to the tape immediately","Forget the whole thing"],""]
+]
+},
+"pattern":{
+"name":"I suggest that he be told..., It's important that she know...",
+"en":"To say what should happen, after verbs like suggest, ask and insist, and after it's important that, careful English uses the base verb for everyone: that he be, that she know, that you not go. No s, no to, no past form. With facts it's different: He insisted that he was right.",
+"pt":"Esse é o subjuntivo do inglês: para dizer o que deve acontecer, depois de suggest that, insist that ou it's essential that, o verbo fica na forma base, até com he e she (that she know). O be continua be, e o não é só not na frente: that he not be told. Se parece com o nosso \"que ela saiba\", mas a forma nunca muda. Quando é só um fato, o verbo é normal: He insisted that he was right. Na fala informal, muita gente diz I think she should know.",
+"table":[
+["I suggest that he be told.","Sugiro que ele seja informado."],
+["It's important that she know.","É importante que ela saiba."],
+["They insisted that I stay.","Eles insistiram para eu ficar."],
+["She asked that we not call late.","Ela pediu que a gente não ligasse tarde."],
+["It's vital that he rest.","É fundamental que ele descanse."],
+["I suggest you sit down.","Sugiro que você se sente."]
+],
+"traps":[
+["I suggest you to wait.","I suggest you wait.","Depois de suggest não vem pessoa mais to. Diga suggest you wait."],
+["It's important that she don't find out.","It's important that she not find out.","Para negar, coloque not antes do verbo base: that she not find out."],
+["I need give you a new.","I need to give you some news.","Depois de need vem to. E notícia é news, sem a: some news ou a piece of news."]
+],
+"drills":[
+["I suggest that the meeting ___ moved.",["be","being","to be"]],
+["It's important that he ___ his medicine.",["take","taking","to take"]],
+["The doctor recommended that he ___ at home.",["stay","staying","to stay"]],
+["It's essential that you ___ there on time.",["be","being","to be"]],
+["She insisted that I ___ down first.",["sit","to sit","sitting"]],
+["I ask that you ___ interrupt her.",["not","no","not to"]],
+["It's vital that the family ___ told first.",["be","to be","being"]],
+["I propose that we ___ her tomorrow.",["call","calling","to call"]],
+["It's important ___ he hear it from us.",["that","what","which"]],
+["A: Should I tell her now? B: I suggest you ___ until morning.",["wait","to wait","waiting"]]
+]
+},
+"grammar":[
+{
+"name":"I was deeply moved, and it's highly unlikely I'll forget",
+"en":"Some strengthening words go with particular partners: deeply moved, highly unlikely, bitterly disappointed, bitterly cold, fully recovered, seriously injured, perfectly safe. Very works in many places, but these pairs sound more precise. Don't mix the partners.",
+"pt":"Em inglês, a palavra que faz o papel do nosso muito costuma ter par fixo, como o nosso redondamente enganado, que ninguém troca por profundamente enganado. Deeply vai com sentimento: deeply moved, deeply sorry. Highly vai com probabilidade e elogio: highly unlikely, highly recommended. Bitterly vai com frustração e frio: bitterly disappointed, bitterly cold. Fully acompanha recovered, seriously acompanha ill e injured. Aprenda o par inteiro, como uma palavra só.",
+"table":[
+["I was deeply moved by the nurse's kindness.","O carinho da enfermeira me comoveu profundamente."],
+["It's highly unlikely to happen again.","É muito pouco provável que aconteça de novo."],
+["We were bitterly disappointed by the news.","A notícia foi uma decepção enorme para a gente."],
+["It was bitterly cold outside the clinic.","Fazia um frio de rachar na porta da clínica."],
+["She's expected to be fully recovered by June.","A previsão é de que ela esteja totalmente recuperada até junho."],
+["He wasn't seriously hurt.","Ele não se machucou gravemente."],
+["The treatment is perfectly safe.","O tratamento é totalmente seguro."]
+],
+"traps":[
+["I was strongly moved by your letter.","I was deeply moved by your letter.","O par de moved é deeply."],
+["It's highly cold in the waiting room.","It's bitterly cold in the waiting room.","Para frio intenso é bitterly cold."],
+["The doctor says it's deeply unlikely.","The doctor says it's highly unlikely.","O par de unlikely é highly."]
+],
+"drills":[
+["We were ___ disappointed when the operation was postponed again.",["bitterly","highly","fully"]],
+["My therapist comes ___ recommended.",["highly","deeply","bitterly"]],
+["I'm ___ sorry for your loss. He was a lovely man.",["deeply","highly","strongly"]],
+["A: Could it be contagious? B: It's ___ unlikely.",["highly","deeply","bitterly"]],
+["The motorcyclist was ___ injured and needed surgery.",["seriously","deeply","bitterly"]],
+["It'll be weeks before her wrist is ___ recovered.",["fully","highly","bitterly"]],
+["The counselor is ___ aware of how hard this is for you.",["well","much","high"]],
+["He's ___ asleep, so speak softly.",["fast","deeply in","strong"]],
+["You needn't have ___. The results were fine.",["worried","worry","to worry"]],
+["She ___ believes that patients should hear the whole truth.",["strongly","bitterly","highly"]],
+["The nurse suggested that he ___ overnight.",["stay","will stay","to stay"]],
+["The whole family was ___ moved by the nurses' card.",["deeply","highly","fully"]]
+],
+"change":[
+{
+"do":["Replace very with the natural partner.","Troque very pelo parceiro natural."],
+"items":[
+["They were very disappointed.",["They were bitterly disappointed.","They were deeply disappointed."]],
+["It's very unlikely that he'll refuse.",["It's highly unlikely that he'll refuse.","It is highly unlikely that he will refuse."]],
+["The wind was very cold.",["The wind was bitterly cold."]]
+]
+},
+{
+"do":["Make it stronger. Choose deeply, fully or perfectly.","Reforce. Escolha deeply, fully ou perfectly."],
+"items":[
+["I'm grateful to the whole team.",["I'm deeply grateful to the whole team."]],
+["He hasn't recovered yet.",["He hasn't fully recovered yet.","He hasn't recovered fully yet."]],
+["It's safe to take both pills.",["It's perfectly safe to take both pills."]]
+]
+}
+],
+"oral":{
+"do":["Answer No, it's highly unlikely ... and finish the idea.","Responda No, it's highly unlikely ... e complete a ideia."],
+"items":[
+["Will I need another operation?","No, it's highly unlikely you'll need one.","Não, é muito pouco provável que você precise de outra."],
+["Is it going to get worse?","No, it's highly unlikely to get worse.","Não, é muito pouco provável que piore."],
+["Could the children catch it?","No, it's highly unlikely they'll catch it.","Não, é muito pouco provável que elas peguem."],
+["Will the pain come back?","No, it's highly unlikely to come back.","Não, é muito pouco provável que volte."],
+["Is the diagnosis wrong?","No, it's highly unlikely to be wrong.","Não, é muito pouco provável que esteja errado."],
+["Will they cancel the appointment?","No, it's highly unlikely they'll cancel it.","Não, é muito pouco provável que cancelem."],
+["Could the medicine make me faint?","No, it's highly unlikely to make you faint.","Não, é muito pouco provável que faça você desmaiar."],
+["Will he be home tonight?","No, it's highly unlikely he'll be home tonight.","Não, é muito pouco provável que ele esteja em casa hoje à noite."]
+]
+}
+},
+{
+"name":"It's not uncommon to feel that way, and not without reason",
+"en":"Two negatives can make a gentle yes. Not uncommon means fairly common. Not unreasonable means it makes some sense. Not without risk means there is some risk. Doctors and careful speakers use it to say things without sounding too sure or too harsh.",
+"pt":"É o nosso não é raro e não é à toa: negar o contrário suaviza a afirmação. It's not uncommon quer dizer que é bem comum, e não que é raro. Not unreasonable é até que faz sentido; not without risk é tem lá seus riscos. Médico, professor e quem dá notícia delicada usam muito, porque soa cuidadoso. Só não exagere: várias negativas seguidas confundem quem ouve.",
+"table":[
+["It's not uncommon to feel that way.","Não é raro se sentir assim."],
+["Your fear is not without reason.","Seu medo não é à toa."],
+["It's not unreasonable to ask for a second opinion.","Não é nenhum absurdo pedir uma segunda opinião."],
+["The operation is not without risk.","A cirurgia tem lá os seus riscos."],
+["The news was not entirely unexpected.","A notícia não foi totalmente inesperada."],
+["He's not unaware of the problem.","Ele não ignora o problema."],
+["It's not impossible that she'll walk by spring.","Não é impossível que ela volte a andar até a primavera."]
+],
+"traps":[
+["It's not uncommon feel dizzy after that.","It's not uncommon to feel dizzy after that.","Depois de uncommon vem to mais o verbo."],
+["Her anger is not without of reason.","Her anger is not without reason.","Without não leva of."],
+["It's not inusual to cry at the doctor's.","It's not unusual to cry at the doctor's.","O prefixo aqui é un: unusual."]
+],
+"drills":[
+["A lot of people faint at the sight of blood. It's not ___ at all.",["uncommon","uncommonly","uncommonness"]],
+["The treatment works well, but it's not ___ side effects.",["without","unless","except"]],
+["After a shock like that, it's not ___ for people to sleep badly.",["unusual","unusually","unusualness"]],
+["You've had two bad winters, so your worry is not ___.",["unreasonable","unreasonably","reasoning"]],
+["A: Did the diagnosis surprise you? B: It wasn't entirely ___.",["unexpected","unexpectedly","unexpect"]],
+["It's not ___ that he'll be home by Friday, but don't count on it.",["impossible","impossibly","impossibility"]],
+["The nurses work nights, which is not ___ its difficulties.",["without","with no","lacking of"]],
+["The psychologist says it's ___ unlikely that the child remembers it.",["highly","deeply","bitterly"]],
+["Having a second opinion is not a bad ___.",["idea","ideally","ideate"]],
+["No sooner had the doctor sat down ___ her phone rang.",["than","when","that"]],
+["My aunt, who's a nurse, is not ___ of hospitals herself. She hates them as a patient!",["fond","like","keen"]],
+["It's not uncommon for patients ___ the same question three times.",["to ask","asking to","that ask"]]
+],
+"change":[
+{
+"do":["Soften it with not plus un- or in-.","Suavize com not mais un- ou in-."],
+"items":[
+["It's common to feel helpless.",["It's not uncommon to feel helpless.","It's not unusual to feel helpless."]],
+["Your question is reasonable.",["Your question is not unreasonable.","Your question isn't unreasonable."]],
+["A full recovery is possible.",["A full recovery is not impossible.","A full recovery isn't impossible."]]
+]
+},
+{
+"do":["Rewrite with not without.","Reescreva com not without."],
+"items":[
+["The surgery has some risks.",["The surgery is not without risks.","The surgery isn't without risks.","The surgery is not without risk.","The surgery isn't without risk.","The surgery is not without its risks.","The surgery isn't without its risks."]],
+["His plan has some merit.",["His plan is not without merit.","His plan isn't without merit.","His plan is not without its merits.","His plan isn't without its merits."]],
+["She has some hope.",["She is not without hope.","She's not without hope.","She isn't without hope."]]
+]
+}
+],
+"oral":{
+"do":["Soften the sentence with not plus un- or in-, or with not without.","Suavize a frase com not mais un- ou in-, ou com not without."],
+"items":[
+["Crying afterwards is common.","Crying afterwards is not uncommon.","Chorar depois não é raro."],
+["A second test is reasonable.","A second test is not unreasonable.","Um segundo exame não é nenhum absurdo."],
+["This reaction is usual.","This reaction is not unusual.","Essa reação não é incomum."],
+["A relapse is possible.","A relapse is not impossible.","Uma recaída não é impossível."],
+["The news was expected.","The news was not unexpected.","A notícia não foi inesperada."],
+["The doctor is aware of it.","The doctor is not unaware of it.","A médica não ignora isso."],
+["The plan has risks.","The plan is not without risks.","O plano tem lá os seus riscos."],
+["Her anger has a reason.","Her anger is not without reason.","A raiva dela não é à toa."]
+]
+}
+}
+],
+"sound":{
+"name":"Show you're listening",
+"en":"On the phone, small sounds tell the speaker you're still there. Mm-hm and uh-huh mean \"go on\". Oh with a falling voice means you understand; Oh? with a rising voice asks for more.",
+"pt":"Em inglês, silêncio no telefone deixa a pessoa achando que a ligação caiu. Use mm-hm de boca fechada, com o tom subindo no fim, e uh-huh com o h bem soprado. Cuidado: uh-uh, sem o h, quer dizer não. A melodia muda o sentido, então copie a subida de Oh? e a descida de Oh. Não fique repetindo \"yes, yes, yes\", que soa impaciente.",
+"pairs":[
+["Oh?","Oh."],
+["Right?","Right."],
+["No way?","No way."],
+["Really?","Really."],
+["Yeah?","Yeah."],
+["You did?","You did."]
+],
+"say":["Yeah? Go on.","Oh, wow.","Right. Go on.","Oh, I see. I'm so sorry.","Really? No way. And what did you say?"],
+"styles":["melody","melody"]
+},
+"story":{
+"title":"Story of the week: Messages for Rosie",
+"text":[
+["Three years ago Hélène Tremblay, a bus company clerk in Montreal, began getting voice messages from a man she didn't know. He was old, he spoke slowly and he always started with \"Rosie, it's me.\" He reported on his tomatoes, the price of fish and a squirrel he disliked.",""],
+["At first she meant to call back and explain. It seemed only decent that he be told. Then she heard him mention, very lightly, that it had been a year since the funeral, and she put the phone down with a lump in her throat. Rosie was not somebody who was ignoring him.",""],
+["Breaking that kind of news, that a stranger had heard everything, felt too delicate. So she did nothing for a month, and then another. She listened on her way home. She worried when he had a cough. When two Sundays passed without a message, she was so anxious that she called, with a speech prepared to soften the blow.",""],
+["He let her get through half of it. \"Take your time, dear,\" he said. \"I know you're not Rosie. Rosie's greeting said Rosie. Yours says Hélène.\"",""],
+["He had known since the second week. Rosie's old number now belonged to her. He went on calling because no one had asked him to stop, and because he had a feeling that somebody on the other end wasn't getting many calls either. She has dinner there on Sundays now. The squirrel is still a problem.",""]
+],
+"quiz":[
+["Who was the man leaving messages for?",["Someone who had died","His neighbor in Montreal","A clerk at the bus company"],""],
+["Why didn't Hélène call him back at first?",["She didn't know how to tell him gently.","She didn't have his number.","She found his messages annoying."],""],
+["What made her finally call?",["He stopped leaving messages for two weeks.","He asked her directly to call.","Someone told her about the funeral."],""],
+["What had the man known almost from the start?",["That a stranger was listening","That Hélène worked for a bus company","That the squirrel belonged to her"],""]
+]
+},
+"listening":[
+{
+"kind":"at the doctor's",
+"title":"Just the good parts, please",
+"intro":["Grace has come back to Dr. Nair for the results of some blood tests. She has very clear ideas about what she wants to hear. Find out what she decides to do.","A Grace voltou ao consultório da Dra. Nair para saber o resultado de uns exames de sangue. Ela tem ideias bem claras sobre o que quer ouvir. Descubra o que ela decide fazer."],
+"people":{"Dr. Nair":"priya","Grace":"grace"},
+"before":[
+["kidney","rim"],
+["blood pressure","pressão arterial"],
+["painkillers","analgésicos"],
+["dose","dose"],
+["specialist","especialista"]
+],
+"lines":[
+["Dr. Nair","Come in, Grace, sit down. Your results are back, and there are a few things we need to go through.",""],
+["Grace","Can we do it the other way round? You tell me the good parts, and I'll be off.",""],
+["Dr. Nair","Just the good parts?",""],
+["Grace","Just those. I've got a café full of people and a girl who can't work the coffee machine.",""],
+["Dr. Nair","All right. Your heart sounds fine. Your blood sugar is normal. You're not short of iron.",""],
+["Grace","Well, there you are. I've been worrying all week for nothing.",""],
+["Dr. Nair","I haven't finished the list. Your lungs are clear, and there's no sign of any infection.",""],
+["Grace","Marvelous. Lovely. Thank you, Doctor.",""],
+["Dr. Nair","You're still standing by the door.",""],
+["Grace","I am, yes.",""],
+["Dr. Nair","Because you noticed I didn't say anything about your kidneys.",""],
+["Grace","I did notice that. It's not like you to leave things out.",""],
+["Dr. Nair","I can leave it for today, if that's what you want. I can't leave it for long.",""],
+["Grace","Is it bad?",""],
+["Dr. Nair","It's serious, and it's very treatable. I mean both of those, and I'd like you to hear both.",""],
+["Grace","...Right. Go on, then. All of it. The girl can learn.",""],
+["Dr. Nair","Thank you. Your kidneys are working at about half of what I'd expect. It's what we call chronic kidney disease, at an early-to-middle stage.",""],
+["Grace","Chronic. So it doesn't go away.",""],
+["Dr. Nair","What's been lost usually doesn't come back. What we're very good at is slowing it down, sometimes so much that it barely moves for years.",""],
+["Grace","Am I going to end up on one of those machines?",""],
+["Dr. Nair","I can't promise anything, but it's highly unlikely if we act now. Most people at your stage never need it.",""],
+["Grace","Highly unlikely. You'd tell me if it wasn't?",""],
+["Dr. Nair","I've never been much good at pretending. Ask my children.",""],
+["Grace","What's caused it? Did I do something?",""],
+["Dr. Nair","Your blood pressure has been high, probably for quite a while. And I want to ask about your back. Are you still taking things for it?",""],
+["Grace","Just the usual. Ibuprofen, from the chemist.",""],
+["Dr. Nair","How often?",""],
+["Grace","When I need it.",""],
+["Dr. Nair","And how often do you need it?",""],
+["Grace","Morning and night. Since about, um, spring. The flour sacks aren't getting any lighter.",""],
+["Dr. Nair","So that's twice a day for the best part of a year.",""],
+["Grace","When you put it like that, it sounds like a lot.",""],
+["Dr. Nair","That has to stop, starting today. Taken like that, it can be very hard on the kidneys.",""],
+["Grace","Nobody told me that. You can buy the things next to the chewing gum. Aren't painkillers supposed to be harmless?",""],
+["Dr. Nair","It's on the packet, in letters not unlike specks of dust. It's not your fault you missed it.",""],
+["Grace","I think I need a minute.",""],
+["Dr. Nair","Take it. It's not uncommon to feel a bit shaken. Is there anyone you could talk to tonight?",""],
+["Grace","My cousin George. He'd only fuss.",""],
+["Dr. Nair","A little fussing wouldn't do you any harm. Now, shall I go through the plan?",""],
+["Grace","No, let me. If you say it, I'll nod and forget it. So. No more ibuprofen. None.",""],
+["Dr. Nair","None. We'll find something safer and get somebody to look at that back.",""],
+["Grace","A new tablet for the blood pressure, one a day, in the morning.",""],
+["Dr. Nair","Yes, a low dose to begin with. And if you feel dizzy or faint, you ring me.",""],
+["Grace","Less salt. Which is tragic, because I run a place that sells soup.",""],
+["Dr. Nair","Your customers may not be entirely sorry.",""],
+["Grace","Cheek! A blood test in, what, three months?",""],
+["Dr. Nair","Two weeks, then three months. And I'm referring you to a specialist. There's a waiting list, so don't panic when the letter takes a while.",""],
+["Grace","Two weeks. And somebody else lifts the flour.",""],
+["Dr. Nair","You added that one yourself. It's the best thing on the list.",""],
+["Grace","Don't get used to it. And the girl stays on the coffee machine?",""],
+["Dr. Nair","That's outside my field, I'm afraid. I'd be deeply worried.",""],
+["Grace","I'll tell George he's volunteered.",""]
+],
+"gist":[
+["What is the news about Grace's health?",["A serious problem that can very likely be kept under control","A minor problem that'll disappear on its own","A problem with her heart that needs an operation"],"Qual é a notícia sobre a saúde da Grace?"],
+["How does Grace's attitude change?",["She goes from avoiding the news to taking charge of the plan.","She goes from being calm to refusing any treatment.","She goes from trusting the doctor to doubting her."],"Como a atitude da Grace muda?"]
+],
+"detail":[
+["How does Grace want the appointment to go at first?",["She only wants to hear what's good.","She wants the worst news first.","She wants her cousin to be told instead."],"Como a Grace quer que a consulta seja no começo?",0,4],
+["Why doesn't she leave?",["She realizes the doctor hasn't mentioned one thing.","The doctor asks her not to open the door.","She remembers that her back has been hurting."],"Por que ela não vai embora?",8,14],
+["What does the doctor say about the lost function?",["It's unlikely to return, but further loss can be slowed.","It'll come back completely with the right medicine.","It'll keep getting worse whatever they do."],"O que a médica diz sobre a função que foi perdida?",16,22],
+["What does Grace reveal about her back?",["She's been taking ibuprofen twice a day for months.","She's stopped taking anything for it since spring.","She takes it only after lifting flour sacks."],"O que a Grace revela sobre as costas?",28,32],
+["Why does Grace want to say the plan herself?",["So that she won't just nod and forget it","So that she can change the parts she dislikes","So that the doctor can write it down for George"],"Por que a Grace quer dizer o plano ela mesma?",39,44],
+["When is the first new blood test?",["In two weeks","In three months","After she sees the specialist"],"Quando é o primeiro exame novo?",46,47]
+],
+"catch":[
+[1,"I'll be off"],
+[11,"leave things out"],
+[15,"Go on, then"],
+[19,"end up on"],
+[38,"do you any harm"],
+[39,"forget it"]
+],
+"fast":[
+[19,"end up on","en-dâ-pon","O d de end passa para up e o p passa para on."],
+[36,"Take it","tei-kit","O k de take começa a palavra seguinte."],
+[12,"what you want","uó-tchu-uónt","O t de what e o y de you se juntam num som de tch."]
+],
+"talk":[
+["If you had worrying test results, would you want to hear everything at once?","","I think I'd want everything, but in a sensible order. Tell me first how serious it is, then what can be done, and leave the details for later, because I wouldn't take them in anyway. I'd also want to bring someone with me. When my mother had an operation, my aunt went along with a notebook, and it turned out she was the only one who could remember what had been said.",""],
+["What's a health habit you know you should change? What makes it hard?","","I sleep far too little during the week and then try to make up for it on Sunday. I know it doesn't really work, because I'm useless on Monday regardless. What makes it hard is that the evening is the only time that feels like mine. After work and dinner, going to bed seems like giving it away. I've tried leaving my phone in the kitchen, which helps until I go and fetch it.",""]
+]
+},
+{
+"kind":"radio call-in",
+"title":"The night before",
+"intro":["On Maya's radio program about health and feelings, people call about nights when they can't sleep. A woman called Clara phones from Brazil. Find out why she's awake.","No programa de rádio da Maya sobre saúde e sentimentos, as pessoas ligam para falar de noites sem dormir. Uma mulher chamada Clara liga do Brasil. Descubra por que ela está acordada."],
+"people":{"Maya":"maya","Victor":"sam","Dr. Stone":"george","Clara":"clara"},
+"before":[
+["counselor","conselheiro, psicólogo"],
+["nursing","enfermagem"],
+["ease","aliviar"],
+["guava","goiaba"],
+["be there in spirit","torcer de longe, estar junto em pensamento"]
+],
+"lines":[
+["Maya","You're listening to Late Line. I'm filling in, way past my bedtime. With me is Dr. Stone, a counselor. Our subject is the night before. Victor, you're on.",""],
+["Maya","And if you've just joined us, we're deep into exam season, so be gentle with each other out there.",""],
+["Victor","Hi. So, I've got my final nursing exam at eight, the practical one, and it's past midnight, and I'm wide awake.",""],
+["Dr. Stone","Hello, Victor. First of all, that's completely normal. I'd suggest some slow breathing. In for four, hold for seven, out for eight.",""],
+["Victor","I've done that. I've done it so many times I'm dizzy. I've also had warm milk, and I hate milk.",""],
+["Dr. Stone","Right. Have you tried picturing a calm place? A beach, perhaps.",""],
+["Victor","I tried. There's an examiner on it.",""],
+["Dr. Stone","I see. Is there anything that usually helps you unwind? Music? A warm shower?",""],
+["Victor","Usually I just sleep. That's why I've got no method.",""],
+["Maya","Well, hang in there, Victor. Stay on the line, because we've got another caller. Clara, calling from Recife, is that right?",""],
+["Clara","That's right. Good evening. Well, it's later for me than for you.",""],
+["Clara","I've been listening on my daughter's radio app. She put it on my phone, and I don't know how to take it off.",""],
+["Maya","What's keeping you up, Clara?",""],
+["Clara","Tomorrow I'm going to speak to someone. On the computer, where you see the face. I haven't seen this person in almost fifty years.",""],
+["Maya","Fifty years. Wow. An old friend?",""],
+["Clara","An old something. I was twenty. He had very bad shoes and very good manners, and that is all you're getting.",""],
+["Maya","Okay, I won't pry. How are you feeling?",""],
+["Clara","Ridiculous. I am sixty-nine years old, I have buried a husband, I have raised three children, and I've changed my blouse four times.",""],
+["Dr. Stone","That's not ridiculous at all. It might help to write down your expectations, and then ask yourself how realistic each one is.",""],
+["Clara","My dear, if I ask what's realistic, I will not go near the computer.",""],
+["Dr. Stone","Fair point.",""],
+["Clara","May I say something to the boy? Is he still there?",""],
+["Victor","Still here. Still awake.",""],
+["Clara","Good. Stop trying to sleep. You are lying there like a student of sleeping, checking if you pass.",""],
+["Victor","That is... exactly what I'm doing.",""],
+["Clara","My mother was a midwife. Before a difficult day, she didn't force it. She got up and did a small job with her hands, one with an end.",""],
+["Victor","What kind of job?",""],
+["Clara","Peel an orange. Iron one shirt. Not the whole basket. One. Then you lie down, and if sleep comes, good. If not, your body has rested anyway.",""],
+["Victor","But what if I mess up tomorrow because I'm tired?",""],
+["Clara","How many patients have you looked after in your training?",""],
+["Victor","I don't know. Hundreds.",""],
+["Clara","And were you fresh for every one?",""],
+["Victor","No! I did half of them on no sleep.",""],
+["Clara","Then your hands know how to do it tired.",""],
+["Victor","Huh. That actually helps. I'm going to iron my uniform.",""],
+["Maya","Dr. Stone, any objections?",""],
+["Dr. Stone","None whatsoever. I was about to say something similar, only longer and not as good.",""],
+["Dr. Stone","It's sound advice, actually. Forcing sleep tends to drive it away, and a familiar task can ease the mind.",""],
+["Maya","Clara, we should be hiring you. But what about your own night? What's your one shirt?",""],
+["Clara","I have a guava tree. Half the fruit is on the ground. I think I'll make jam.",""],
+["Maya","At this hour?",""],
+["Clara","Jam doesn't know the hour. It takes long, you must stir it, and you cannot think about your face.",""],
+["Maya","Will you call us and tell us how it went?",""],
+["Clara","If it goes badly, no. If it goes well... also no. That part is mine.",""],
+["Maya","I respect that. We'll be there in spirit.",""],
+["Victor","Good luck, Clara. Which blouse did you choose?",""],
+["Clara","The first one, naturally.",""]
+],
+"gist":[
+["Why can't Clara sleep?",["She's about to talk to someone from her distant past.","She's worried about one of her children's exams.","She's going to have an operation in the morning."],"Por que a Clara não consegue dormir?"],
+["Whose advice turns out to help Victor?",["The other caller's","The counselor's","The presenter's"],"De quem é o conselho que acaba ajudando o Victor?"]
+],
+"detail":[
+["How does Victor react to the counselor's suggestions?",["He's already tried them, and they haven't worked.","He finds them helpful and says goodnight.","He thinks they're too difficult to try."],"Como o Victor reage às sugestões do conselheiro?",2,9],
+["What does Clara admit she's been doing?",["Changing her clothes again and again","Reading her husband's old letters","Phoning her three children"],"O que a Clara confessa que andou fazendo?",13,17],
+["Why does she reject the counselor's idea?",["Being realistic would make her give up the call.","She has no paper to write anything on.","She's tried it before and it didn't work."],"Por que ela rejeita a ideia do conselheiro?",18,20],
+["What did Clara's mother do before a hard day?",["A small task with a clear end","A long walk until she was tired","All the ironing in the house"],"O que a mãe da Clara fazia antes de um dia difícil?",25,27],
+["What convinces Victor he can manage while tired?",["He's often worked well without sleeping.","The exam isn't going to take very long.","His examiner is someone he already knows."],"O que convence o Victor de que ele consegue mesmo cansado?",28,34],
+["What is Clara going to do tonight?",["Make jam from the fruit of her tree","Iron a blouse and go straight to bed","Call the program again after midnight"],"O que a Clara vai fazer esta noite?",38,43]
+],
+"catch":[
+[4,"I've done it"],
+[9,"hang in there"],
+[12,"keeping you up"],
+[25,"got up and"],
+[29,"have you looked after"],
+[36,"was about to"]
+],
+"fast":[
+[12,"keeping you up","qui-pin-iu-âp","As palavras saem emendadas, e o o de you liga em up."],
+[25,"got up and","gó-dâ-pan","O t de got vira um d rápido antes de up, e and fica curtinho."],
+[29,"looked after","luk-téf-ter","O ed de looked soa como t e pula para after."]
+],
+"talk":[
+["What keeps you awake the night before something important?","","It's almost never the big thing itself. Before a job interview I lay awake worrying about whether my alarm would go off and which bus to take. I set two alarms and still checked them both at three in the morning. These days I prepare everything physical the evening before, clothes, documents and route, so that my brain has less to argue about. The nerves are still there, but they're quieter.",""],
+["What do you think of Clara's advice? Would it work for you?","","I like it, particularly the part about a job with an end. If I start cleaning the whole kitchen at midnight, I'll still be going at two, but folding a few shirts would be perfect. I'm less sure about not trying to sleep at all. It's a clever trick, because once you stop chasing it, it sometimes turns up. Then again, if I got up to make jam, I'd burn it.",""]
+]
+}
+],
+"reading":{
+"kind":"science article",
+"title":"Where were you when you heard?",
+"voice":"priya",
+"text":[
+["Ask someone about the worst phone call of their life and you will probably not get a summary. You will get a kitchen. The rice was on the stove, they will tell you, the window was open, a neighbor's dog was barking, and the voice on the phone sounded strangely small. Years later, that same person may be unable to tell you what they did last Tuesday, yet they can describe the pattern on the dish towel they were holding.",""],
+["The body moves first. Within a second or two of hearing something alarming, before you have fully understood it, a small structure deep in the brain called the amygdala sounds the alarm. Adrenaline follows. The heart speeds up, breathing becomes quick and shallow, and blood is sent toward the large muscles. Your mouth dries and your stomach, which has been getting on with lunch, stops.",""],
+["None of this is much use against a sentence. The system is built for dogs, floods and falling branches, things you can run from. A diagnosis cannot be outrun. So a person stands perfectly still in a hospital corridor with a body that is ready for a sprint, and may feel shaky, cold or oddly far away. Some feel nothing at all for a while, and worry about that later. All of these are common.",""],
+["The same chemicals also act on memory. The amygdala works closely with the hippocampus, a neighbor that helps to record events, and in effect tells it that this one matters. A slower hormone, cortisol, arrives over the following minutes and also plays a part. From the point of view of survival this makes sense. An animal that remembers exactly where it met something dangerous has an advantage over one that forgets.",""],
+["What gets recorded, however, is not a film. Attention narrows. People often hold on to a few sharp details, such as a doctor's tie, and lose large parts of what was actually said. This is why someone can leave a consultation certain of the color of the walls and quite unsure whether the treatment starts this month or next.",""],
+["Nor is the sharp part as reliable as it feels. After major public shocks, researchers have asked people to write down how they heard the news, and asked them again months later. The second accounts often differ from the first, sometimes completely: a different room, a different messenger. The striking thing is that confidence stays high. People shown their own earlier handwriting have been known to insist that the memory is right and the paper is wrong.",""],
+["So what helps in the first minute? Start with what does not. \"Calm down\" has probably never calmed anyone. \"Take a deep breath\" is offered with the best intentions, but a frightened person who gulps in big breaths, one after another, can end up dizzier than before. The old trick of breathing into a paper bag is worse, and doctors now advise against it, because it can be dangerous when the problem turns out to be something else.",""],
+["\"Think positive\" is another favorite. It asks the person to do something nearly impossible and then to feel that they have failed at it. \"I know exactly how you feel\" usually leads to a story about somebody's uncle. Even the idea that everyone should talk through every detail straight away has not held up well: a single compulsory session soon after a shocking event has not been shown to prevent later problems, and for some people it may make things harder.",""],
+["The more useful things are dull. Let the person sit. If they want to slow their breathing, suggest gentle breaths with a long, unhurried breath out. Stay, and do not fill every silence. Offer something small and concrete, such as a glass of water, a phone call made for them or a ride home. Write down what the doctor says, or ask permission to record it, because the listener will not remember it all and will not know which parts are missing.",""],
+["There is one thing the person who brings the news can do, too. Say it in plain words, then stop. Many of us, out of kindness, keep talking, adding explanations and hopeful details before the first sentence has landed. A pause of half a minute feels endless to the speaker. To the listener it is often the first chance to hear anything at all.",""],
+["Later, sleep helps the mind to sort what happened, although the first night is often a bad one. Going over the event with people you trust, in your own time, is ordinary and healthy. If weeks pass and the scene keeps returning with the same force, so that sleeping, working or going out becomes difficult, that is a good reason to see a doctor or a counselor. It is not a sign of weakness, and it is not uncommon.",""],
+["And the dish towel? Keep it, if you like. Just hold the story that goes with it a little loosely. Your brain was not trying to make an accurate record for a court. It was trying, with some urgency and rather poor equipment, to make sure that you would be ready next time. That you can still see the towel shows how hard it was working. It does not show that the towel was blue.",""]
+],
+"before":[
+["shallow","superficial"],
+["sprint","corrida de velocidade"],
+["consultation","consulta"],
+["gulps in","puxa (o ar) com força"],
+["compulsory","obrigatório"],
+["unhurried","sem pressa"]
+],
+"gist":[
+["What is the article's central idea about these memories?",["They feel far more exact than they really are.","They are accurate because of the body's alarm.","They disappear quickly unless we talk about them."],"Qual é a ideia central do artigo sobre essas memórias?"],
+["What kind of help does the writer recommend?",["Quiet, practical support without pressure","Encouragement to look on the bright side","A detailed discussion as soon as possible"],"Que tipo de ajuda o autor recomenda?"]
+],
+"detail":[
+["Why does the writer mention a kitchen at the start?",["To show how small details stay with shocking news","To explain where most bad news tends to arrive","To suggest that cooking helps people remember"],"Por que o autor menciona uma cozinha no começo?",0],
+["Why might someone feel strange while standing in a corridor?",["The body is prepared for action that isn't needed.","The brain has not yet heard what was said.","The heart slows down to protect the muscles."],"Por que alguém pode se sentir estranho num corredor?",2],
+["Why would evolution favor a strong memory of danger?",["It helps a creature avoid the same threat again.","It helps a creature run faster than its enemies.","It helps a creature recover from its wounds."],"Por que a evolução favoreceria uma memória forte do perigo?",3],
+["Why is it wise to have a second person at a serious consultation?",["The patient may miss important parts without noticing.","The doctor is likely to speak only to the companion.","The patient will probably refuse the treatment."],"Por que é bom ter outra pessoa numa consulta séria?",4],
+["What happened when people saw what they had first written?",["Some trusted their memory over their own words.","Most of them corrected their story at once.","Many said that someone else had written it."],"O que houve quando as pessoas viram o que tinham escrito?",5],
+["What is wrong with telling a shocked person to think positive?",["It may leave them feeling they can't even do that.","It makes them talk about other people's troubles.","It causes them to breathe too fast and feel dizzy."],"Qual é o problema de mandar alguém pensar positivo?",7],
+["When does the writer advise getting professional help?",["When the effect stays strong and disturbs daily life","When the first night after the news is a bad one","When someone wants to go over the event with friends"],"Quando o autor aconselha buscar ajuda profissional?",10]
+],
+"truth":[
+["The alarm in the brain starts before the news is fully understood.","","true","It happens before you have fully understood it."],
+["Feeling nothing just after bad news is a sign of illness.","","false","The article says these reactions are all common."],
+["Women remember shocking moments better than men do.","","not said","No comparison between groups of people is made."],
+["Breathing into a paper bag is still the advice of doctors.","","false","Doctors now advise against it."],
+["The writer thinks talking about the event later with trusted people is normal.","","true","It is described as ordinary and healthy."]
+],
+"guess":[
+["outrun",2,["escaped by being faster","explained in simple words","noticed before it happens"]],
+["narrows",4,["covers a smaller area","becomes much stronger","stops completely"]],
+["held up",7,["proved to be right","been delayed for long","been kept a secret"]],
+["loosely",11,["without being too sure of it","with a lot of pride","as quietly as possible"]]
+],
+"talk":[
+["Is there a moment you remember with strange precision?","","I remember exactly where I was when my parents told us we were moving to another city. I was tying my left sneaker, and there was a yellow sticker on the fridge. After reading this, though, I wonder whether the sticker was really there that day or whether I added it later, because it was on the fridge for years. I'm sure about the sneaker. Well, fairly sure.",""],
+["What would you do for a friend who had just received bad news?","","I'd try to resist the urge to say something clever. I'd sit next to them, get some water and ask if there's anyone they want me to call. If they wanted to talk, I'd listen, and if they didn't, that would be fine too. The next day I'd check again, because people get lots of messages on the first day and then it goes quiet.",""]
+]
+},
+"writing":{
+"kind":"email",
+"title":["A formal email to a hospital ward","Um email formal para a ala de um hospital"],
+"situation":["Kim writes to the nursing team that looked after her mother, to thank them and to raise one concern.","A Kim escreve para a equipe de enfermagem que cuidou da mãe dela, para agradecer e apontar uma preocupação."],
+"model":[
+["Say who you are, who was looked after and why you are writing.","Diga quem você é, quem foi atendido e por que está escrevendo.","Dear Ms. Baker and the nursing team of Ward 3, My mother, Susan Martin, was in your care for six days after her fall, and she came home on Sunday. I am writing to thank you and, if I may, to raise one point."],
+["Thank them for one specific thing.","Agradeça por uma coisa específica.","What we will remember most is a night nurse called Emma. My mother woke up confused at about three, convinced that she had left soup on the stove. Instead of telling her she was mistaken, Emma asked what kind of soup it was and listened to the recipe until she fell asleep again. We were deeply touched, and Emma now knows more about that soup than anyone outside the family."],
+["Raise the concern with facts and without blame.","Apresente a preocupação com fatos e sem culpar ninguém.","My concern is about the day she left. The instructions for her medicine were explained to her alone, while she was still half asleep from the painkiller, and she arrived home not knowing whether to take the tablets before or after meals. A phone call to the ward soon solved it, but it is not unlikely that another patient would simply guess."],
+["Suggest something, gently, and close warmly.","Sugira algo com delicadeza e termine com carinho.","I wonder whether it might be possible to give such instructions when a relative is present, or to write them down in large print. I realize how busy your staff are, and I mean this as a suggestion rather than a complaint. With warm thanks and best wishes, Kim Martin"]
+],
+"modelPt":"",
+"phrases":[
+["... was in your care for...","... esteve sob os seus cuidados por..."],
+["I am writing to thank you and, if I may, to...","Escrevo para agradecer e, se me permitem, para..."],
+["What we will remember most is...","O que mais vamos lembrar é..."],
+["We were deeply touched by...","Ficamos profundamente tocados com..."],
+["My concern is about...","Minha preocupação é com..."],
+["It is not unlikely that...","Não é improvável que..."],
+["I wonder whether it might be possible to...","Será que seria possível..."],
+["I mean this as a suggestion rather than a complaint.","Digo isso como sugestão, e não como reclamação."]
+],
+"correct":[
+["My mother was internated for six days.",["My mother was hospitalized for six days.","My mother was in the hospital for six days.","My mother was admitted for six days.","My mother was admitted to the hospital for six days.","My mother stayed in the hospital for six days.","My mother was in hospital for six days."],"Internado não é internated: use hospitalized, admitted ou in the hospital."],
+["The nurses were very attentious with her.",["The nurses were very attentive to her.","The nurses were very attentive with her."],"Atencioso é attentive. Attentious não existe."],
+["She takes the tablets three times for day.",["She takes the tablets three times a day.","She takes the tablets three times per day.","She takes the tablets three times each day.","She takes the tablets three times daily."],"Vezes por dia é times a day."],
+["I was strongly moved by your kindness.",["I was deeply moved by your kindness.","I was very moved by your kindness.","I was really moved by your kindness.","I was very much moved by your kindness.","I was greatly moved by your kindness.","I was so moved by your kindness."],"Moved combina com deeply, não com strongly."],
+["She is recovering very good at home.",["She is recovering very well at home."],"Depois de um verbo de ação, use o advérbio well."],
+["Please explain a relative the instructions.",["Please explain the instructions to a relative.","Please explain to a relative the instructions."],"Explain não aceita a pessoa direto: explain something to somebody."]
+],
+"change":[
+{
+"do":["Say it more gently with not uncommon or not unlikely.","Diga com mais delicadeza usando not uncommon ou not unlikely."],
+"items":[
+["It is common for patients to forget instructions.",["It is not uncommon for patients to forget instructions."]],
+["It is likely that somebody will get confused.",["It is not unlikely that somebody will get confused."]],
+["It is common to feel nervous before leaving.",["It is not uncommon to feel nervous before leaving."]]
+]
+},
+{
+"do":["Use deeply, highly or bitterly instead of very.","Use deeply, highly ou bitterly no lugar de very."],
+"items":[
+["We were very grateful for her patience.",["We were deeply grateful for her patience."]],
+["It is very unlikely that we will forget her.",["It is highly unlikely that we will forget her."]],
+["We were very disappointed by the long wait.",["We were bitterly disappointed by the long wait.","We were deeply disappointed by the long wait."]]
+]
+}
+],
+"plan":[
+["Who was looked after, where and when?","Quem foi atendido, onde e quando?"],
+["What did one person do that you will remember?","O que uma pessoa fez que você vai lembrar?"],
+["What worried you, and what exactly happened?","O que te preocupou, e o que aconteceu exatamente?"],
+["What small change could help the next patient?","Que pequena mudança ajudaria o próximo paciente?"]
+],
+"task":["Write a formal email to a hospital ward or clinic. Thank the team for one specific thing and raise one concern gently.","Escreva um email formal para a ala de um hospital ou para uma clínica. Agradeça à equipe por uma coisa específica e apresente uma preocupação com delicadeza."],
+"length":[180,250],
+"use":["thank you","grateful","concern","not unlikely","Perhaps"],
+"check":[
+["Would the person you thank recognize the moment?","A pessoa a quem você agradece reconheceria o momento?"],
+["Do the thanks come before the concern?","O agradecimento vem antes da preocupação?"],
+["Is there only one concern, told with facts?","Tem só uma preocupação, contada com fatos?"],
+["Is your suggestion something they can really do?","A sua sugestão é algo que eles podem mesmo fazer?"],
+["Is the tone formal but still warm?","O tom é formal, mas ainda afetuoso?"]
+],
+"sample":"Dear Dr. Diaz and team,\n\nMy son Tom, who is nine, had two teeth treated at your clinic last Thursday. I would like to thank you for something in particular and to mention one difficulty.\n\nTom arrived absolutely certain that he would not open his mouth, today or ever. Your assistant, Karen, did not argue with him. She handed him a small mirror, showed him each instrument and let him give them names. By the time Mr. Drill appeared, he was more curious than frightened. We are truly grateful, and he has asked whether Karen works on his birthday.\n\nIf I may, I would also like to raise a concern about the waiting room. The screen above the door shows a video of dental surgery, with close-ups. I am not a nervous person, but I found it far from relaxing, and it is not unlikely that it undoes some of your team's good work before an appointment has even begun. Perhaps the video could be shown only on request, or replaced with something gentler. Fish in a tank have never, to my knowledge, sent a child running for the car.\n\nThank you again for your patience and kindness.\n\nYours truly,\nMaria Evans",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["It's just a scratch","É só um arranhão"],
+"partner":"kate",
+"name":"Kate",
+"place":["Kate calls you by video after a surfing accident. She's had a scan and is making jokes about it.","A Kate liga por vídeo depois de um acidente no surfe. Ela fez um exame e está fazendo piada."],
+"goal":["Ask carefully, react to what she admits and get her to tell her family.","Pergunte com cuidado, reaja ao que ela admitir e convença-a a contar para a família."],
+"swap":["Greet them cheerfully, joke that your bandage is fashion, and ask how they are.","Joke that a surfboard beat you, and say you had a fancy scan.","Report broken ribs, a head injury and six weeks without surfing. Call it funny.","Blame the medicine for your tears, and admit you fainted on the beach.","Admit some dizziness. The doctor wants you watched, and you offered your cat.","Guess they want you to phone your mother, who would fly over immediately.","Say you hate being cared for and fear your words will frighten her.","Agree, but blame them if your mother moves in and rearranges your kitchen.","Thank your friend, and ask them to wait by the phone while you call."],
+"turns":[
+["G'day! Don't stare at the bandage. It's a fashion thing. How are you going?","",["Say how you are and ask what happened.",""],"I'm fine, but you're clearly not. That's not an ordinary bruise. What happened to you?",""],
+["Me and a surfboard had a disagreement. The board won. They did a scan, very fancy machine.","",["Ask gently what the scan showed.",""],"Oh, Kate, I'm so sorry to hear that. Would you mind telling me what the scan showed?",""],
+["Cracked a couple of ribs and knocked my head. No surfing for six weeks. Which is hilarious, obviously.","",["Show you understand how hard that is.",""],"I'm not surprised you're upset. It's not easy to be stuck on land when the sea's your whole life.",""],
+["Yeah. Well. I'm not crying, it's the painkillers. I did faint on the beach, actually.","",["React with concern and ask about now.",""],"That's not a small thing. I'm really glad someone was there. Have you felt dizzy since then?",""],
+["A bit dizzy once or twice. The doctor wants someone to keep an eye on me. I said I've got a very observant cat.","",["Say gently that a cat isn't enough.",""],"I don't doubt the cat's talents, but it can't call for help. You need a person around for a few nights.",""],
+["You're going to say I should ring my mum, aren't you? She'll be on the next flight.","",["Say why her family should know.",""],"Would that really be so bad? She'd be bitterly disappointed to find out later from somebody else.",""],
+["Maybe. I just hate being looked after. I don't know what to say without scaring her.","",["Help her with what to say.",""],"Start with the good part: you're all right. Then tell her plainly what happened and what the doctor said.",""],
+["Okay. But if she moves into my flat and reorganizes my kitchen, that's on you.","",["Accept the blame and offer support.",""],"I'll gladly take the blame. Ring her now, and call me back afterwards if you want to moan.",""]
+],
+"end":["Deal. Thanks, mate. Right, finding the number. Stay by your phone, I might need backup.",""]
+},
+{
+"title":["Bad news at the gate","Más notícias no portão de embarque"],
+"partner":"george",
+"name":"Stranger",
+"place":["At an airport gate, the man beside you has just learned that his flight is canceled. His father's operation is tomorrow.","No portão de embarque, o homem ao seu lado acabou de saber que o voo foi cancelado. A operação do pai dele é amanhã."],
+"goal":["Show you care, help him find another way and know when to stop talking.","Mostre que se importa, ajude a achar outro caminho e saiba a hora de parar de falar."],
+"swap":["React to the cancellation: you must arrive tonight. Apologize for talking to yourself.","Explain your father has a heart operation early tomorrow, and you promised to be there.","Say your mind is blank, and ask what you should do.","Say the desk line is huge and you are shaking too much to manage.","Ask if it's crazy to fly to a nearby city and drive three hours.","Ask what if something bad happens while you fly, and you're too late.","Say your sister is with him and will be angry. Then correct yourself.","Ask them to sit with you quietly for a little while.","Thank them, say it helped a lot, and decide to take that flight."],
+"turns":[
+["Canceled. No. No, no. I was meant to be there tonight. Sorry, I'm talking to myself.","",["React kindly and ask if he's all right.",""],"Please don't apologize. You look really shaken. Is there anything I can do?",""],
+["It's my dad. He's having heart surgery first thing tomorrow. I promised I'd be holding his hand.","",["Say something sympathetic.",""],"I'm so sorry. That's an awfully hard thing to hear when you're stuck here.",""],
+["I can't even think straight. What am I supposed to do now?","",["Suggest a first step.",""],"Let's take it one step at a time. Why don't we go to the desk and ask about other flights?",""],
+["I ought to get to the desk, but the queue's enormous, and my hands won't stop shaking. I'd never get to the front in time.","",["Offer practical help.",""],"You stay here and sit down. I'll hold a place in the line, and you can look for trains on your phone.",""],
+["There's a flight to the next city in an hour. Then it's three hours by road. Is that mad?","",["Say what you think and encourage him.",""],"It's not mad at all. You'd be there tonight, so you could still hold his hand before he goes in.",""],
+["But what if something goes wrong while I'm in the air? What if it's already too late?","",["Comfort him without promising too much.",""],"I can't promise anything, but he's in good hands. Is there someone at the hospital you could call?",""],
+["My sister's with him. She'll be furious I'm late. She always is. No, that's not fair.","",["Respond gently and help him call her.",""],"You're both probably frightened. Give her a call and tell her you're on your way.",""],
+["Would you mind just sitting here a moment? I don't think I want to talk.","",["Agree in a few quiet words.",""],"Of course. Take all the time you need. I'm right here.",""]
+],
+"end":["Thank you. That helps more than you'd think. Right. I'm going to get that flight.",""]
+}
+],
+"fluency":{
+"questions":[
+["What's the first sign that you're running yourself down?","","I start crying at commercials. When a dog food one gets to me, it's time for an early night.",""],
+["Are you a good patient or a terrible one?","","Terrible. I ignore it for a week and then expect the whole house to gather round my bed.",""],
+["What did someone at home give you when you were ill as a child?","","Chicken soup and a warm blanket. The soup probably did nothing medically, but I recovered out of sheer affection.",""],
+["Who's the person you turn to after bad news?","","An old friend who doesn't try to fix anything. She just says 'that's awful' and puts the kettle on.",""],
+["Do you find it easy to tell people you're not all right?","","Not at all. I say I'm a bit tired, which in my language means please sit down and ask again.",""],
+["What actually helps you fall asleep?","","A very dull radio program. If it's interesting, I'm lost, so I choose one about road repairs.",""],
+["How do you feel about going to the dentist?","","I'm a grown adult and I still grip the chair as if it were about to take off.",""],
+["What's a small, healthy thing that's made a difference to you?","","Walking after lunch. It's only fifteen minutes, but it's not unusual for my best ideas to turn up then.",""]
+],
+"talk":{
+"topic":["Someone who took care of me, or someone I took care of","Alguém que cuidou de mim, ou de quem eu cuidei"],
+"points":[
+["Who it was and what had happened","Quem era e o que tinha acontecido"],
+["What the care looked like day by day","Como era o cuidado no dia a dia"],
+["One moment that was hard or funny","Um momento difícil ou engraçado"],
+["What changed between you","O que mudou entre vocês"]
+],
+"useful":[
+["I was in no state to...","Eu não tinha condições de..."],
+["Without being asked,...","Sem ninguém pedir,..."],
+["It wasn't easy for either of us.","Não foi fácil para nenhum dos dois."],
+["I was deeply touched when...","Fiquei muito emocionado(a) quando..."],
+["We got through it by...","A gente superou..."]
+],
+"model":"I'm Ivan, I'm forty-seven, and last year I had an operation on my knee. I live alone with my daughter, who was fifteen and who, until then, had never made anything more complicated than toast. I was in no state to cook. So she took over. She made a chart with my pills on it. She set alarms. She refused, very firmly, to let me climb the stairs. The food was not without its problems. One evening she served rice that you could have built a wall with. I ate every bit, naturally. One night the pain was bad and I thought she was asleep, but she came down and sat on the floor beside me, not saying anything, just doing her homework there. I was deeply moved. I'm walking fine now. She still tells me to hold the rail, and the odd thing is that I always do.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Your friend's pet is missing and you saw something sad. Tell them gently and support them.",
+"pt":"O bichinho do seu amigo sumiu e você viu algo triste. Conte com cuidado e dê apoio.",
+"ask":["Why are you looking at me like that? What happened?","It's my fault, isn't it?","What am I going to tell my little sister?"],
+"model":"Come and sit down for a minute. I've got some news about Biscuit, and it's a bit delicate. First, he's alive. I want to reassure you about that. A car hit him on the corner and my mom took him to the vet. His leg is broken. Take your time, it's a lot. And no, it's not your fault. The gate was open because the lock is old, and it's important that you know that. He's in good hands, and the vet was really kind. I can only imagine how you feel. About your sister, I suggest you tell her together with your dad. You could soften the blow by saying he's coming home on Friday. I'll keep you posted, okay?"
+},
+"adult":{
+"task":"A coworker didn't get the promotion they hoped for. Break the news kindly.",
+"pt":"Um colega não conseguiu a promoção que esperava. Dê a notícia com gentileza.",
+"ask":["You wanted to see me. Is it about the promotion?","So they didn't pick me. Was it something I did?","What do you think I should do now?"],
+"model":"Yes, it is, and I wanted you to hear it from me before the email goes out. I'm sorry, Daniel. They've chosen someone else. Take your time. I know you were hoping for this, and honestly, so was I. It wasn't something you did wrong. The panel spoke very highly of your work, and they asked that you be considered first for the next opening. I realize that doesn't fix today, and you may have mixed feelings about staying. That's fair. I suggest you not decide anything this week. Go home early if you like. Next Monday, if you're ready, we can sit down and look at what the next role needs. I'll support you, and I'll keep you posted on the dates."
+},
+"role":["a person who has to give difficult news","the person who receives it","tell them gently, listen and offer support"]
+},
+"write":["Write a kind message to a friend who has had bad news.","Escreva uma mensagem gentil para um amigo que recebeu uma má notícia.","Dear Mari, Paul told me about your grandfather, and I'm so sorry. I won't pretend to know what to say. I only met him twice, but I remember that he insisted I take home half the cake, and that he walked me to the bus with great dignity in his slippers. I had a lump in my throat thinking about it. Please take your time with everything. It's important that you sleep and eat, so I suggest you let me bring dinner on Thursday. There's no need to talk, or even to let me in. Your dog is in good hands here as long as you like. With heartfelt sympathy, Ines"],
+"book":{
+"book":"The Understudy",
+"chapter":"Nine hundred seats",
+"voice":"grace",
+"sofar":["Ruth found Conrad at his sister's and learned that she had only been copying him. Now the company has one night in a big city theater, and Benny has invited a journalist.","A Ruth encontrou o Conrad na casa da irmã e ouviu que ela só vinha imitando o que ele fazia. Agora a companhia tem uma noite num grande teatro da cidade, e o Benny convidou um jornalista."],
+"text":[
+["The Regent has a stage door with a man behind it who has heard of no one. It has red stairs, brass rails, a dressing room with light bulbs all around the mirror and a smell of face powder that must be sixty years old. On the door of this room there was a card. MISS R. ELLERY. I went in and out three times.",""],
+["We'd rehearsed at two. Gus had discovered that the Regent possesses forty-two blue lights, every one of them in working order, and had to be coaxed down. Dot walked up and down the empty rows, counting seats, apparently in case somebody had exaggerated.",""],
+["Conrad had been operated on nine days before. Joan sent a message, which Dot read out to us in the green room: it had gone as well as could be expected, he was forbidden to utter a sound until December, and he was being impossible on paper. Margo said that was deeply unsurprising. Then she went to the window and stayed there.",""],
+["The man from the Evening Star, a Mr. Adams, was coming at seven. At five I found Benny on the back stairs, in his sacks. He wasn't filming himself. He had a paper cup, and he put it down very carefully on the step when he saw me.",""],
+["\"Don't,\" he said. \"Whatever it is. Don't ask how I am, don't tell me there's someone in row C. I've got you worked out. Frankly, you're every bit as bad as him.\"",""],
+["\"I think so too,\" I said.",""],
+["That wasn't what he'd been expecting. I sat down two steps below him, because there was nowhere else.",""],
+["\"I'm going to tell Adams all of it,\" said Benny. \"The operation. The contract. The scarf. Do you know how long I stood on those ferry steps? I cried. I did three takes. For a man who was having soup.\"",""],
+["His page would have told me what to do in under a minute. Somebody who matters. I could have said that a director was coming, or that Conrad thought highly of him, and I could see the exact spot on the wall where I'd have looked while I said it.",""],
+["\"I haven't got anything you'll like,\" I said. \"If you tell him, the halls ask for their money back. There's no spring tour. Gus loses the bus and Margo's finished. You'd get a story with your name in it, and it'd last about a week.\"",""],
+["He flinched at that. \"You're doing it again. About a week.\"",""],
+["\"Maybe I am. I can't always tell where it stops any more. It's still what would happen.\"",""],
+["\"And what do I get?\" he said.",""],
+["\"Nothing. You get the scene. I'd like to do it once with you looking at me. There's no one from anywhere in the house. I haven't even made one up.\"",""],
+["\"That's a terrible offer.\"",""],
+["\"It's awful,\" I agreed.",""],
+["He picked up the cup in one hand, looked into it and finished what was there. \"My mother's in row F,\" he said at last. \"She thinks it all happened. She's been lighting a candle for him.\" He got up and stepped over me. He didn't say what he was going to do, and I made myself not ask.",""],
+["Pilar had taken in the coat again. It fit. I hadn't noticed when that happened. It was just a coat, navy, with seven buttons firmly sewn on, and it smelled of me, or at any rate not of menthol.",""],
+["At seven Mr. Adams arrived, a tired young man with a wet umbrella. I watched Benny take him into the green room and shut the door. I stood outside it for perhaps a minute. It's a thin door. Then Pilar called me, and I went.",""],
+["\"Stand still,\" she said. She put the cap on my head, without newspaper. \"What are you going to do about the pause?\"",""],
+["\"I don't know,\" I said.",""],
+["\"Is that a fact or a reading?\" said Pilar.",""],
+["I had to think. \"A fact,\" I said, and she nodded and went away.",""],
+["It was not a great performance for most of its length. I want to be accurate. Without his way of standing, I didn't have one of my own yet. In the first act I bumped into the rail. My hands came back, both of them, and hung at the ends of my sleeves as if they'd never been away. A man in the second row looked at his watch, and I saw him do it, because I was no longer anywhere else to stop me seeing.",""],
+["I'd given up one thing and not yet found the next. Every time I reached for something, it was his, and I had to put it back, and that left me standing there in front of nine hundred people with nothing at all. Somewhere a seat banged. Somewhere else a woman unwrapped something for a very long time.",""],
+["Benny played the whole long scene straight into my face. He was nervous and he was not outstanding. His voice didn't crack on cue. But he held on to the hem of the coat as though he really didn't know what I'd say, which was reasonable, since neither did I.",""],
+["And then there was the fog, and the sacks, and Margo with her basket, and it was time. She drew herself up. She has asked that question some nine hundred times, and after it she always settles her weight on her back foot, to wait.",""],
+["\"Are you taking us,\" said the widow, \"or not, Cap...\"",""],
+["\"Cast off,\" I said.",""],
+["I didn't let her finish. It was out before I knew it, fast and much too loud, the answer of a person who has been standing by a door with her coat on for three years, hoping to be asked. My cap was in my hand. I don't remember taking it off.",""],
+["Nine hundred people did nothing. Somebody laughed, one short laugh. Margo's mouth was still open. For perhaps the first time since the tent and the hailstorm, she had no idea what came next, and nor did the script, which says that the lights fade on the captain alone. Then she picked up her basket, walked straight past me and got on the boat.",""],
+["Gus, up in his box, hesitated, and faded the lights on the wrong person.",""],
+["The applause took a long time to start. It was nowhere near what we'd had in Hadley. It was uneven, and some people were obviously asking each other whether that was the end. When the lights came up I looked for my father, in row H, and then past him, to the very back.",""],
+["A small man in a brown cardigan and no scarf was standing by the exit. He was not clapping. He looked at me for as long as it takes to count to four or five. Then he did up his bottom button, pushed the door and was gone.",""],
+["\"Was that how it's meant to go?\" said Dad, in the corridor. He was holding flowers from a gas station, with the price still on.",""],
+["\"No,\" I said.",""],
+["\"Didn't think so.\" He gave me the flowers. \"I liked it,\" he said, and then he had a great deal to say about the trains.",""],
+["At half past eleven I locked the door of the room with my name on it, sat down among the light bulbs and took the notebook out of my bag. The paper clip had rusted slightly and left a brown mark. I slid it off. I'd expected several pages, on both sides. There was one, and he hadn't needed all of it.",""]
+],
+"words":[
+["utter","emitir, proferir","to make a sound or say a word"],
+["flinched","se encolheu","made a small sudden movement because something hurt"],
+["accurate","precisa, exata","correct in every detail"],
+["hem","barra (da roupa)","the bottom edge of a coat or a skirt"],
+["uneven","irregular","not the same all the way through"],
+["rusted","enferrujou","became brown and rough because of water"]
+],
+"quiz":[
+["What does Ruth offer Benny to stop him?",["Nothing except playing the scene together","A part for him on television next year","A meeting with an important director"],"O que a Ruth oferece ao Benny para que ele desista?",13],
+["Why is Ruth's performance uneven at first?",["She has no way of her own to stand and move yet","The coat is still far too big for her to walk","Benny keeps looking at the fire extinguisher"],"Por que a atuação da Ruth é irregular no começo?",23],
+["What does Ruth do differently at the end?",["She answers before the widow has finished","She waits twice as long as Conrad used to","She walks off without saying the last line"],"O que a Ruth faz de diferente no final?",29],
+["What does Margo do when the line comes too soon?",["She improvises and gets on the boat","She repeats her question more slowly","She leaves the stage in tears"],"O que a Margo faz quando a fala vem cedo demais?",30],
+["Who does Ruth see at the back of the theater?",["Conrad, who leaves without clapping","Her father, holding a bunch of flowers","The journalist, writing in a notebook"],"Quem a Ruth vê no fundo do teatro?",33]
+],
+"next":["What do you think is written on Ruth's page?","O que você acha que está escrito na página da Ruth?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"a2-07",
-"can":[["offer to help","se oferecer para ajudar"],["make a promise","fazer uma promessa"],["decide something fast and say it","decidir uma coisa na hora e falar"]],
+"voices":{"wa":"leo","fm":"nina"},
+"can":[
+["offer to help","se oferecer para ajudar"],
+["make a promise","fazer uma promessa"],
+["decide something fast and say it","decidir uma coisa na hora e falar"]
+],
+"first":28,
 "words":[
 ["will","vai, vou (futuro)","I think it will rain tomorrow.","Acho que vai chover amanhã."],
 ["promise","prometer; promessa","He made a promise to call his mom every week.","Ele fez a promessa de ligar para a mãe toda semana."],
@@ -22,14 +28,56 @@
 ["drop","deixar cair","Hold the bottle with two hands. Don't drop it!","Segure a garrafa com as duas mãos. Não deixe cair!"],
 ["wash","lavar","Wash your hands before you eat.","Lave as mãos antes de comer."],
 ["touch","tocar, encostar","Please don't touch the pictures.","Por favor, não toque nos quadros."],
-["myself","eu mesmo, sozinho","I made this cake myself.","Fui eu mesmo que fiz este bolo."],
+["myself","eu mesmo, sozinho","I made this cake myself.","Fui eu mesma que fiz este bolo."],
 ["yourself","você mesmo","Did you hurt yourself?","Você se machucou?"],
 ["while","enquanto","Watch my bag while I pay, please.","Olhe minha bolsa enquanto eu pago, por favor."],
 ["until","até","The store is open until nine.","A loja fica aberta até as nove."],
 ["without","sem","I can't work without my glasses.","Não consigo trabalhar sem meus óculos."],
 ["trouble","encrenca, problema","My brother is in trouble because he broke the window.","Meu irmão está encrencado porque quebrou a janela."],
 ["be able to","conseguir, poder","He won't be able to fix it today.","Ele não vai conseguir consertar isso hoje."],
-["expect","esperar (achar que vai acontecer)","We expect ten guests, maybe more.","Esperamos dez convidados, talvez mais."]
+["expect","esperar (achar que vai acontecer)","We expect ten guests, maybe more.","Esperamos dez convidados, talvez mais."],
+["factory","fábrica","My uncle makes cars in a big factory.","Meu tio faz carros em uma fábrica grande."],
+["volunteer","voluntário","I'm a volunteer, so nobody pays me.","Sou voluntária, então ninguém me paga."],
+["career","carreira","She wants a career as a doctor.","Ela quer uma carreira de médica."],
+["shall","será que (eu/a gente)?","It's hot in here. Shall I open the window?","Está quente aqui. Quer que eu abra a janela?"],
+["suggestion","sugestão","I have a suggestion: let's order pizza!","Tenho uma sugestão: vamos pedir pizza!"],
+["equipment","equipamento","The band's equipment fills the whole van.","O equipamento da banda enche a van inteira."],
+["staff","equipe (funcionários)","The hotel staff are all very polite.","A equipe do hotel é toda muito educada."],
+["partner","parceiro, sócio","Meet Rosa, my partner in the business.","Esta é a Rosa, minha sócia no negócio."],
+["successful","bem-sucedido","The bake sale was very successful. We sold everything!","A venda de bolos foi muito bem-sucedida. Vendemos tudo!"],
+["till","até (tempo)","The store is open till ten tonight.","A loja fica aberta até as dez hoje."],
+["discussion","discussão (debate)","We had a long discussion about the new rules.","Tivemos uma longa discussão sobre as regras novas."],
+["lead","liderar, guiar","You know the way, so you lead the group.","Você sabe o caminho, então você guia o grupo."],
+["employee","empregado, funcionário","She was the best employee of the month.","Ela foi a melhor funcionária do mês."],
+["leader","líder","Who's the leader of your group?","Quem é o líder do seu grupo?"],
+["manage","dar conta, conseguir","Three tables alone? Don't worry, I can manage.","Três mesas sozinho? Não se preocupe, eu dou conta."],
+["ability","capacidade","He has the ability to sleep anywhere.","Ele tem a capacidade de dormir em qualquer lugar."],
+["agreement","acordo","We have an agreement: I cook and you clean.","Temos um acordo: eu cozinho e você limpa."],
+["concentrate","concentrar-se","Turn off the TV. I can't concentrate!","Desligue a TV. Não consigo me concentrar!"],
+["assistant","assistente, auxiliar","The boss is busy, but her assistant can help you.","A chefe está ocupada, mas a assistente dela pode ajudar."],
+["director","diretor","The movie director shouted, \"Quiet, please!\"","O diretor do filme gritou: \"Silêncio, por favor!\""],
+["serve","servir","We can't serve breakfast after eleven, sorry.","Não podemos servir café da manhã depois das onze, desculpe."],
+["talent","talento","You sing so well. That's real talent!","Você canta muito bem. Isso é talento de verdade!"],
+["industry","indústria, setor","He works in the movie industry in Los Angeles.","Ele trabalha na indústria do cinema em Los Angeles."],
+["tip","gorjeta, dica","Great service! Let's leave a good tip.","Ótimo atendimento! Vamos deixar uma boa gorjeta."],
+["success","sucesso","The party was a great success!","A festa foi um grande sucesso!"],
+["permission","permissão","You need permission to leave work early.","Você precisa de permissão para sair cedo do trabalho."],
+["product","produto","This new product cleans windows in seconds.","Este produto novo limpa janelas em segundos."],
+["action","ação, atitude","Stop talking! It's time for action.","Chega de conversa! É hora de ação."],
+["bin","lixeira (de reciclagem)","Paper goes in the blue bin, and glass in the green one.","Papel vai na lixeira azul, e vidro, na verde."],
+["result","resultado","I took the test, and I'm waiting for the result.","Fiz a prova e estou esperando o resultado."],
+["effect","efeito","The coffee had no effect. I'm still sleepy.","O café não fez efeito. Ainda estou com sono."],
+["base","base","The lamp has a heavy base, so it doesn't fall.","O abajur tem uma base pesada, então não cai."],
+["create","criar","I want to create my own video game.","Quero criar meu próprio videogame."],
+["positive","positivo","Stay positive! Tomorrow is going to be better.","Pense positivo! Amanhã vai ser melhor."],
+["unit","unidade","Unit two of the book is about food.","A unidade dois do livro é sobre comida."],
+["apply","candidatar-se","Are you going to apply for that summer job?","Você vai se candidatar àquele emprego de verão?"],
+["negative","negativo","Don't be so negative. Try it first!","Não seja tão negativo. Tente primeiro!"],
+["role","papel (função)","In the school play, I have the role of a tree.","Na peça da escola, tenho o papel de uma árvore."],
+["part-time job","emprego de meio período","I only work three afternoons a week. It's a part-time job.","Só trabalho três tardes por semana. É um emprego de meio período."],
+["take a break","fazer uma pausa","You've worked for five hours. Take a break!","Você trabalhou cinco horas. Faça uma pausa!"],
+["full-time job","emprego de tempo integral","I work forty hours a week. It's a full-time job.","Trabalho quarenta horas por semana. É um emprego de tempo integral."],
+["sign up","inscrever-se","Sign up here if you want to help.","Inscreva-se aqui se quiser ajudar."]
 ],
 "chunks":[
 ["I'll take care of it.","Eu cuido disso."],
@@ -66,12 +114,20 @@
 ["What did Grace tell them not to touch?",["The old coffee machine","The money","The wall"],"No que a Grace pediu para não encostarem?"],
 ["What did Leo drop?",["An egg","A cup","A sandwich"],"O que o Leo deixou cair?"],
 ["Who arrives at the end?",["Grace","A new customer","The police"],"Quem chega no final?"]
-]},
+]
+},
 "pattern":{
 "name":"will and 'll: offers and promises",
 "en":"Use will when you decide something now, offer help or make a promise. People usually say I'll, you'll, she'll. The negative is won't. The verb after will never changes.",
 "pt":"Use will quando decidir na hora, oferecer ajuda ou prometer: I'll do it, \"deixa que eu faço\". Em português a gente usa o presente, \"eu faço\", mas em inglês precisa do 'll. A negativa é won't. Depois de will vem o verbo puro, sem to e sem s. Para um plano que você já tinha, continue com going to.",
-"table":[["I'll do it.","Deixa que eu faço."],["I'll call you later.","Depois eu te ligo."],["She'll love it.","Ela vai amar."],["I won't tell Grace.","Não vou contar para a Grace."],["Will you help me?","Você me ajuda?"],["We won't be able to open.","Não vamos conseguir abrir."]],
+"table":[
+["I'll do it.","Deixa que eu faço."],
+["I'll call you later.","Depois eu te ligo."],
+["She'll love it.","Ela vai amar."],
+["I won't tell Grace.","Não vou contar para a Grace."],
+["Will you help me?","Você me ajuda?"],
+["We won't be able to open.","Não vamos conseguir abrir."]
+],
 "traps":[
 ["Don't get up, I open the window.","Don't get up, I'll open the window.","Em português \"eu abro a janela\" está no presente. Quando você se oferece para fazer algo em inglês, use I'll."],
 ["I will to send it.","I will send it.","Depois de will não vai to."],
@@ -88,12 +144,152 @@
 ["He'll ___ here at six.",["be","is","to be"]],
 ["A: Coffee or tea? B: I ___ have tea, please.",["will","am","was"]],
 ["I'll wash the cups while you ___ the floor.",["clean","will to clean","cleaning"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I made a mistake while doing the report.",
+"en":"Do is for work, jobs and tasks: do the dishes, do a report, do your homework. Make is for something new that you create or cause: make a mistake, make lunch, make a suggestion.",
+"pt":"Fazer em português é uma palavra só, e o inglês tem duas. Do é para tarefa e trabalho, aquilo que se cumpre: homework, the dishes, a good job. Make é para criar ou produzir alguma coisa que não existia: a cake, a mistake, a noise, a suggestion. Como sempre há exceções, decore os pares que aparecem todo dia, como make the bed e do the shopping.",
+"table":[
+["I made a mistake on the list.","Cometi um erro na lista."],
+["Can you do the dishes?","Você pode lavar a louça?"],
+["She does her homework at work.","Ela faz o dever de casa no trabalho."],
+["Don't make so much noise.","Não faça tanto barulho."],
+["May I make a suggestion?","Posso fazer uma sugestão?"],
+["You're doing a great job.","Você está fazendo um ótimo trabalho."],
+["He makes the coffee for the staff.","Ele faz o café para a equipe."],
+["Who makes the beds here?","Quem arruma as camas aqui?"]
+],
+"traps":[
+["I did a mistake.","I made a mistake.","Erro se faz com make."],
+["I need to make my homework.","I need to do my homework.","Dever de casa é tarefa: do."],
+["Can you make me a favor?","Can you do me a favor?","Fazer um favor é do a favor."]
+],
+"drills":[
+["Sorry, I ___ a mistake with your order.",["made","did","got"]],
+["On my first day I had to ___ the dishes for everyone at the factory.",["do","make","go"]],
+["Could you ___ me a favor and answer the phone?",["do","make","give to"]],
+["The new assistant ___ a very good suggestion at the meeting.",["made","did","said to"]],
+["Be quiet, please. You're ___ too much noise.",["making","doing","having to"]],
+["Well done! You ___ a great job today.",["did","made","took"]],
+["I can't go out. I have to ___ my homework.",["do","make","go"]],
+["Our director ___ a big effort to learn everyone's name.",["made","did","gave to"]],
+["A: Why is the boss angry? B: Somebody keeps ___ mistakes.",["making","doing","having got"]],
+["On Saturdays Dad and I ___ the shopping.",["do","make","go"]],
+["Take a break and I'll ___ you a cup of tea.",["make","cook","create"]],
+["I'll ___ my best, boss, but I can't promise.",["do","make","have"]]
+],
+"change":[
+{
+"do":["Put it in the past.","Passe para o passado."],
+"items":[
+["I make a lot of mistakes.",["I made a lot of mistakes."]],
+["She does the report.",["She did the report."]],
+["We make a plan.",["We made a plan."]]
+]
+},
+{
+"do":["Offer to do it. Start with I'll.","Ofereça ajuda. Comece com I'll."],
+"items":[
+["The bed isn't made.",["I'll make the bed.","I'll make it.","I will make the bed.","I will make it."]],
+["The dishes are still dirty.",["I'll do the dishes.","I'll do them.","I will do the dishes.","I will do them.","I'll wash the dishes.","I'll wash them.","I will wash the dishes.","I will wash them."]],
+["There isn't any coffee for the staff.",["I'll make some coffee.","I'll make the coffee.","I'll make coffee.","I will make some coffee.","I will make the coffee.","I'll make some coffee for the staff.","I'll make coffee for the staff.","I'll make them some coffee.","I will make some coffee for the staff.","I'll make some.","I will make some."]]
+]
+}
+],
+"oral":{
+"do":["Say you did it this morning, with did or made: I did the report this morning.","Diga que fez hoje de manhã, com did ou made: I did the report this morning."],
+"items":[
+["Can you do the report?","I did the report this morning.","Fiz o relatório hoje de manhã."],
+["Can you make the coffee?","I made the coffee this morning.","Fiz o café hoje de manhã."],
+["Can you do the laundry?","I did the laundry this morning.","Lavei a roupa hoje de manhã."],
+["Can you make a list?","I made a list this morning.","Fiz uma lista hoje de manhã."],
+["Can you do the shopping?","I did the shopping this morning.","Fiz as compras hoje de manhã."],
+["Can you make the sandwiches?","I made the sandwiches this morning.","Fiz os sanduíches hoje de manhã."],
+["Can you do your homework?","I did my homework this morning.","Fiz o dever de casa hoje de manhã."],
+["Can you make a reservation?","I made a reservation this morning.","Fiz uma reserva hoje de manhã."]
+]
+}
+},
+{
+"name":"I did it all by myself.",
+"en":"Myself, yourself, himself, herself, ourselves and themselves point back to the same person: I cut myself. By myself means alone, or without help.",
+"pt":"Essas palavras com -self mostram que a ação volta para quem fez: I hurt myself é eu me machuquei. Também dão ênfase: I made it myself, fui eu que fiz. By myself quer dizer sozinho, sem ajuda ou sem companhia. Muitos verbos que em português levam me ou se não levam nada em inglês: I feel tired, I relax, I wash and get dressed.",
+"table":[
+["I did it by myself.","Fiz sozinho(a)."],
+["Did you make this cake yourself?","Foi você mesmo que fez este bolo?"],
+["He cut himself with the scissors.","Ele se cortou com a tesoura."],
+["She works by herself on Mondays.","Ela trabalha sozinha às segundas."],
+["We cleaned the office ourselves.","Nós mesmos limpamos o escritório."],
+["The children can't stay there by themselves.","As crianças não podem ficar lá sozinhas."],
+["Be careful, don't cut yourself.","Cuidado, não se corte."],
+["The cat washes itself all day.","O gato se lava o dia inteiro."]
+],
+"traps":[
+["I did it alone by me.","I did it by myself.","Sozinho é by myself."],
+["He fixed the machine by hisself.","He fixed the machine by himself.","A forma é himself, sem s no meio."],
+["I feel myself tired.","I feel tired.","Sentir-se não leva myself."]
+],
+"drills":[
+["I don't need help. I can carry the box by ___.",["myself","me","my"]],
+["Tom never asks for help with the coffee. He always makes it ___.",["himself","herself","hisself"]],
+["Laura is learning the job by ___. Nobody has time to help her.",["herself","her","himself"]],
+["We don't have a cleaner, so we clean the office ___.",["ourselves","us","themselves"]],
+["Careful with that knife, Jack! Don't cut ___.",["yourself","you","your"]],
+["The new employees can't open the factory by ___.",["themselves","theirselves","them"]],
+["Grandpa hurt ___ while he was fixing the door.",["himself","hisself","his"]],
+["A: Did you buy this table? B: No, I made it ___!",["myself","me","by my"]],
+["Kids, please help ___ to some cake.",["yourselves","themselves","ourselves"]],
+["I ___ very happy at my new part-time job.",["feel","feel myself","am feeling me"]],
+["The door locks ___. Don't forget your key!",["itself","himself","it"]],
+["Who ___ this mistake? Not me!",["made","did","got"]]
+],
+"change":[
+{
+"do":["Say it with by and a -self word.","Diga com by e uma palavra com -self."],
+"items":[
+["I live alone.",["I live by myself."]],
+["Ruth had lunch alone.",["Ruth had lunch by herself."]],
+["They went there alone.",["They went there by themselves."]]
+]
+},
+{
+"do":["Change the person as shown in brackets.","Troque a pessoa como mostrado entre parênteses."],
+"items":[
+["I made it myself. Start with: He.",["He made it himself."]],
+["She can do it herself. Start with: We.",["We can do it ourselves."]],
+["He hurt himself. Start with: You.",["You hurt yourself.","You hurt yourselves."]]
+]
+}
+],
+"oral":{
+"do":["Say you did it alone: I ... it by myself.","Diga que fez sozinho: I ... it by myself."],
+"items":[
+["Who helped you do your homework?","I did it by myself.","Fiz sozinho(a)."],
+["Who helped you make the dinner?","I made it by myself.","Fiz sozinho(a)."],
+["Who helped you fix the chair?","I fixed it by myself.","Consertei sozinho(a)."],
+["Who helped you wash the car?","I washed it by myself.","Lavei sozinho(a)."],
+["Who helped you carry the box?","I carried it by myself.","Carreguei sozinho(a)."],
+["Who helped you write the letter?","I wrote it by myself.","Escrevi sozinho(a)."],
+["Who helped you clean the room?","I cleaned it by myself.","Limpei sozinho(a)."],
+["Who helped you find the office?","I found it by myself.","Achei sozinho(a)."]
+]
+}
+}
+],
 "sound":{
 "name":"The L at the end",
 "en":"For the L in I'll, the tip of the tongue touches behind the top teeth and stays there. The lips do not become round.",
 "pt":"No Brasil o l no final da palavra vira \"u\": \"Brasiu\". Em inglês não. Encoste a ponta da língua atrás dos dentes de cima e deixe ela lá, sem fazer bico. É essa diferença que separa I de I'll, ou seja, \"eu\" de \"eu vou\". Treine na frente do espelho: os lábios não podem arredondar.",
-"pairs":[["I","I'll"],["you","you'll"],["we","we'll"],["code","cold"],["go","goal"],["toe","toll"]],
+"pairs":[
+["I","I'll"],
+["you","you'll"],
+["we","we'll"],
+["code","cold"],
+["go","goal"],
+["toe","toll"]
+],
 "say":["I'll call.","We'll pay the bill.","You'll feel cold.","She'll tell Paul the whole deal.","I'll fill the bottle while you pull the table to the wall."]
 },
 "story":{
@@ -111,11 +307,388 @@
 ["What did Santiago promise?",["To take care of the parrot","To clean her house","To visit her son"],"O que o Santiago prometeu?"],
 ["Where did he take the parrot?",["To his home","To school","To the park"],"Para onde ele levou o papagaio?"],
 ["What did the parrot learn?",["To tell Santiago to clean his room","To say hello to Mrs. Flores","To sing a song"],"O que o papagaio aprendeu?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"instructions",
+"title":"Never the green door first",
+"intro":["It is your first day as a volunteer at an animal shelter. Listen to the supervisor. Find out which door is important, and why.","É o seu primeiro dia fazendo trabalho voluntário num abrigo de animais. Ouça o supervisor. Descubra que porta é importante e por quê."],
+"people":{"Supervisor":"george"},
+"before":[
+["shelter","abrigo"],
+["goose","ganso"],
+["tip","dica"],
+["bowl","tigela"],
+["glove","luva"]
+],
+"lines":[
+["Supervisor","Hello, and thank you for helping our shelter. I'm the boss.","Olá, e obrigado por ajudar o nosso abrigo. O chefe sou eu."],
+["Supervisor","The staff is very small. It's me, myself, and you.","A equipe é bem pequena. Sou eu, eu mesmo e você."],
+["Supervisor","One tip. There are two doors, a green one and a white one.","Uma dica. Há duas portas, uma verde e uma branca."],
+["Supervisor","Never open the green door first. Close the white one, and then open it.","Nunca abra a porta verde primeiro. Feche a branca e só então abra."],
+["Supervisor","Why? Because of the dogs. They run very fast.","Por quê? Por causa dos cachorros. Eles correm muito."],
+["Supervisor","This is the equipment. Gloves, bowls, and a bin for the trash.","Este é o equipamento. Luvas, tigelas e uma lixeira."],
+["Supervisor","Your first job is to make the food for the cats.","Sua primeira tarefa é preparar a comida dos gatos."],
+["Supervisor","They eat at nine. If it's late, they make a lot of noise.","Eles comem às nove. Se atrasa, fazem o maior barulho."],
+["Supervisor","Then you do the laundry. Blankets, towels, everything.","Depois você lava a roupa. Cobertores, toalhas, tudo."],
+["Supervisor","The little brown dog is Coffee. He can open the fridge by himself.","O cachorrinho marrom é o Coffee. Ele abre a geladeira sozinho."],
+["Supervisor","So don't leave your lunch in there. It's a suggestion.","Então não deixe o seu almoço lá. É uma sugestão."],
+["Supervisor","The big white one isn't a dog. It's a goose, Duchess.","Aquele branco grande não é um cachorro. É um ganso, a Duchess."],
+["Supervisor","Don't try to make friends with her. I made that mistake once.","Não tente fazer amizade com ela. Eu cometi esse erro uma vez."],
+["Supervisor","Now I'm going to the store. Can you manage by yourself?","Agora vou à loja. Você dá conta sem ajuda?"],
+["Supervisor","Good. Close this door, and...","Ótimo. Feche esta porta e..."],
+["Supervisor","Oh. Oh, no. I did it myself.","Ah. Ah, não. Eu mesmo fiz."],
+["Supervisor","I closed it, and the key is on the table. Inside.","Eu fechei, e a chave está em cima da mesa. Lá dentro."],
+["Supervisor","Can you see me? I'm at the window. I'm in the yard.","Você está me vendo? Estou na janela. Estou no quintal."],
+["Supervisor","Please open the door for me. No, not the green one!","Abra a porta para mim, por favor. Não, a verde não!"],
+["Supervisor","Too late. The dogs are out, and Duchess is looking at me.","Tarde demais. Os cachorros saíram, e a Duchess está olhando para mim."],
+["Supervisor","Shall we make a deal? You hold the goose, and I'll run.","Vamos fazer um trato? Você segura o ganso, e eu corro."]
+],
+"gist":[
+["What makes this job difficult?",["Some of the animals cause trouble.","All of the animals are very sick.","There are too many visitors there."],"O que torna esse trabalho difícil?"],
+["What happens at the end?",["He can't get back inside.","He loses the little dog.","He forgets to buy the food."],"O que acontece no final?"]
+],
+"detail":[
+["How many people work there today?",["Only him and you","A very big team","Him and two others"],"Quantas pessoas trabalham lá hoje?",0,1],
+["What is the rule about the doors?",["Close the white one, then open the green one.","Open the green one, then close the white one.","Leave the two of them open."],"Qual é a regra das portas?",2,4],
+["What is the first job?",["Making food for the cats","Washing the blankets","Taking the dogs out"],"Qual é a primeira tarefa?",5,8],
+["What can the little dog do?",["Open the fridge","Open the green door","Catch a goose"],"O que o cachorrinho sabe fazer?",9,10],
+["What is Duchess?",["A goose","A white dog","A cat"],"O que é a Duchess?",11,12],
+["Where is the key?",["On the table inside","In his pocket","In the yard"],"Onde está a chave?",13,20]
+],
+"catch":[
+[1,"me, myself"],
+[3,"open it"],
+[9,"by himself"],
+[13,"by yourself"],
+[15,"did it myself"],
+[20,"make a deal"]
+],
+"fast":[
+[3,"open it","ou-pe-nit","O n de open liga em it."],
+[5,"and a bin","an-da-bin","And e a são fracos e saem juntos."],
+[20,"You hold the goose","iu-rroul-da-gus","O d de hold é bem leve e encosta direto no the, sem vogal depois."]
+],
+"talk":[
+["What jobs do you do at home?","Que tarefas você faz em casa?","I make my bed and I do the dishes after dinner. On Saturdays I clean my room by myself. My brother never does anything.","Arrumo a cama e lavo a louça depois do jantar. Aos sábados limpo o quarto sozinho. Meu irmão nunca faz nada."],
+["Do you want to volunteer somewhere? Where?","Você gostaria de ser voluntário em algum lugar? Onde?","Yes, at a place for dogs. I love animals. I can wash them and take them for a walk. I can start this month.","Sim, num lugar de cachorros. Amo animais. Posso dar banho e levar para passear. Posso começar este mês."]
+]
+},
+{
+"kind":"job interview",
+"title":"I can manage everything",
+"intro":["Sam has an interview, and the manager asks him some questions. Find out what Sam doesn't really know.","O Sam tem uma entrevista, e a gerente faz umas perguntas. Descubra o que o Sam, na verdade, não sabe fazer."],
+"people":{"Manager":"maya","Sam":"sam"},
+"before":[
+["interview","entrevista"],
+["popcorn","pipoca"],
+["machine","máquina"],
+["weekend","fim de semana"],
+["corn","milho"]
+],
+"lines":[
+["Manager","So, Sam, this is your interview. Why this job?","Então, Sam, esta é a sua entrevista. Por que este trabalho?"],
+["Sam","I love movies, and I need the money. Mostly the money.","Adoro filmes e preciso do dinheiro. Principalmente do dinheiro."],
+["Manager","That's honest. Is this your first part-time job?","Sincero. É o seu primeiro trabalho de meio período?"],
+["Sam","No. I deliver packages all week.","Não. Eu entrego pacotes a semana toda."],
+["Manager","And can you work at night?","E você pode trabalhar à noite?"],
+["Sam","Yes. I'm never sleepy at night. Only in the morning.","Posso. Nunca tenho sono à noite. Só de manhã."],
+["Manager","Good. Can you serve customers when there's a long line?","Ótimo. Você consegue atender clientes com uma fila grande?"],
+["Sam","Of course. I can manage everything by myself.","Claro. Eu dou conta de tudo sozinho."],
+["Manager","Everything? The tickets, the drinks, the money?","Tudo? Os ingressos, as bebidas, o dinheiro?"],
+["Sam","Everything. It's a talent.","Tudo. É um talento."],
+["Manager","I like that. My last worker couldn't find the door.","Gostei. Meu último funcionário não achava nem a porta."],
+["Manager","Great. And the popcorn machine?","Ótimo. E a máquina de pipoca?"],
+["Sam","Popcorn is my favorite thing. I make it all the time.","Pipoca é a minha coisa favorita. Faço o tempo todo."],
+["Manager","Show me. It's right here. What do you do first?","Me mostra. Está bem aqui. O que você faz primeiro?"],
+["Sam","First, I... turn it on.","Primeiro eu... ligo."],
+["Manager","Good. And then?","Certo. E depois?"],
+["Sam","Then I put the corn in. In here.","Depois ponho o milho. Aqui."],
+["Manager","That's the bin for the trash.","Isso é a lixeira."],
+["Sam","Right. Of course. I put it in here.","Certo. Claro. Ponho aqui."],
+["Manager","Sam, you didn't close the little door!","Sam, você não fechou a portinha!"],
+["Sam","Why is it flying? Make it stop!","Por que está voando? Faz parar!"],
+["Manager","Do it yourself. You can manage everything.","Faça você mesmo. Você dá conta de tudo."],
+["Sam","Okay. I never used one. I'm sorry. I made it all up.","Tá. Eu nunca usei uma. Desculpa. Inventei tudo."],
+["Manager","Do you make friends easily?","Você faz amigos com facilidade?"],
+["Sam","I think so. Why?","Acho que sim. Por quê?"],
+["Manager","Because you start this weekend, and somebody has to teach you.","Porque você começa neste fim de semana, e alguém vai ter que te ensinar."],
+["Manager","And somebody has to clean this floor. Today.","E alguém vai ter que limpar este chão. Hoje."]
+],
+"gist":[
+["What does Sam want?",["A job at a movie theater","A ticket for a movie","A new popcorn machine"],"O que o Sam quer?"],
+["How does the interview end?",["Sam gets the job.","Sam doesn't get the job.","Sam doesn't want the job."],"Como termina a entrevista?"]
+],
+"detail":[
+["Why does Sam want the job?",["For money, more than for movies","To learn about old movies","To stop delivering packages"],"Por que o Sam quer o trabalho?",0,1],
+["What does Sam do during the week?",["He delivers packages.","He serves in a café.","He cleans a theater."],"O que o Sam faz durante a semana?",2,5],
+["What does Sam say he can do?",["All the jobs alone","Only the tickets","The drinks with a partner"],"O que o Sam diz que sabe fazer?",6,10],
+["Where does Sam want to put the corn first?",["In the trash bin","In the ticket box","In a drink"],"Onde o Sam quer pôr o milho primeiro?",13,18],
+["What does Sam forget to do?",["Close a little door","Turn the machine on","Put in the corn"],"O que o Sam esquece de fazer?",19,22],
+["What does Sam have to do today, probably?",["Clean the floor","Serve customers","Go home early"],"O que o Sam provavelmente vai ter que fazer hoje?",23,26]
+],
+"catch":[
+[6,"serve customers"],
+[12,"make it all"],
+[14,"turn it on"],
+[20,"Make it stop"],
+[22,"made it all up"],
+[25,"has to teach"]
+],
+"fast":[
+[14,"turn it on","târ-ni-tón","As três palavras se juntam, sem pausa."],
+[20,"Make it stop","mei-kit-stóp","O k de make liga em it."],
+[22,"made it all up","mei-di-dó-lâp","Cada consoante do fim liga na palavra seguinte."]
+],
+"talk":[
+["What are you good at? Give an example.","Em que você manda bem? Dê um exemplo.","I'm good with computers. Last week I fixed my aunt's laptop by myself, and she made me a cake. It was a very good cake.","Mando bem com computadores. Semana passada consertei o notebook da minha tia sem ajuda de ninguém, e ela me fez um bolo. O bolo estava muito bom."],
+["What job do you want to have on weekends?","Que trabalho você queria ter nos fins de semana?","I want to work in a book store. It's quiet, and I can read when there are no customers. I love the smell of new books.","Queria trabalhar numa livraria. É tranquilo, e posso ler quando não tem cliente. Adoro o cheiro de livro novo."]
+]
+}
+],
+"reading":{
+"kind":"ad",
+"title":"Three jobs for beginners",
+"voice":"leo",
+"text":[
+["FIRST STEPS: the jobs page of your neighborhood. No career yet? Start here.","PRIMEIROS PASSOS: a página de empregos do seu bairro. Ainda não tem carreira? Comece por aqui."],
+["1. HELPER AT THE CAT CAFE","1. AJUDANTE NO CAFÉ DOS GATOS"],
+["Saturdays and Sundays, 9:00 to 2:00. $8 an hour. Age 16 or older. You will serve drinks, clean tables and empty the cat boxes. You need to be patient. Can you say \"No, Princess, that is not your muffin\" many times a day? Then this is your job. You can't work here if animals make you sneeze.","Sábados e domingos, das 9h às 14h. 8 dólares por hora. A partir de 16 anos. Você vai servir bebidas, limpar mesas e esvaziar as caixas de areia dos gatos. Precisa ter paciência. Consegue dizer \"Não, Princesa, esse muffin não é seu\" muitas vezes por dia? Então este emprego é seu. Não dá para trabalhar aqui se animais fazem você espirrar."],
+["2. SUMMER ASSISTANT, TOY FACTORY","2. ASSISTENTE DE VERÃO, FÁBRICA DE BRINQUEDOS"],
+["Full-time, Monday to Friday, 8:00 to 5:00, in July and August. $12 an hour. Age 18 or older. You will put toys in boxes and check them. You must be careful and able to concentrate. You will stand for many hours. Free lunch and two breaks a day. You don't need experience. We will teach you everything on the first day.","Período integral, de segunda a sexta, das 8h às 17h, em julho e agosto. 12 dólares por hora. A partir de 18 anos. Você vai pôr brinquedos em caixas e conferi-los. Precisa ter cuidado e capacidade de se concentrar. Vai ficar muitas horas de pé. Almoço grátis e duas pausas por dia. Não precisa de experiência. Ensinamos tudo no primeiro dia."],
+["3. PHONE TEACHER FOR OLDER PEOPLE","3. PROFESSOR DE CELULAR PARA PESSOAS IDOSAS"],
+["Part-time, Tuesday and Thursday afternoons, 4:00 to 6:00. $10 an hour. Age 15 or older. At our library, you will help people with their phones: photos, messages and video calls. You must speak clearly and slowly. You mustn't take the phone and do it for them. Show them how to do it themselves. Then show them again. And again.","Meio período, terças e quintas à tarde, das 16h às 18h. 10 dólares por hora. A partir de 15 anos. Na nossa biblioteca, você vai ajudar pessoas com o celular: fotos, mensagens e chamadas de vídeo. Precisa falar com clareza e devagar. Nada de pegar o celular e fazer por elas. Mostre como fazer sozinhas. Depois mostre de novo. E de novo."],
+["HOW TO APPLY: send us your name, your age, the number of the job and one example of when you helped somebody. A small example is fine. \"I carried my neighbor's bags\" is better than \"I am a natural leader.\" Please don't send a video of you singing. Well, not a long one.","COMO SE CANDIDATAR: mande seu nome, idade, o número da vaga e um exemplo de quando você ajudou alguém. Pode ser um exemplo pequeno. \"Carreguei as sacolas do meu vizinho\" é melhor que \"Sou um líder nato\". Por favor, não mande vídeo seu cantando. Bom, pelo menos não um longo."]
+],
+"before":[
+["helper","ajudante"],
+["patient","paciente"],
+["sneeze","espirrar"],
+["toys","brinquedos"],
+["experience","experiência"],
+["library","biblioteca"]
+],
+"gist":[
+["Who are these ads for?",["People looking for a first job","People who want to hire helpers","People with many years of work"],"Para quem são estes anúncios?"],
+["What do you send when you apply?",["A short story of a time you helped","A long list of all your old jobs","A nice video of you and a song"],"O que se manda para se candidatar?"]
+],
+"detail":[
+["Zoe is 16 and can work only on weekends. Which job is for her?",["The cat café","The toy factory","The phone lessons"],"A Zoe tem 16 anos e só pode trabalhar no fim de semana. Qual vaga é para ela?",2],
+["Who can't work at the café?",["A person who has a problem with animals","A person who doesn't like muffins","A person who is older than sixteen"],"Quem não pode trabalhar no café?",2],
+["Marco is 19 and free all summer. He wants the best pay. What should he take?",["The job with the toys","The job with the cats","The job at the library"],"O Marco tem 19 anos e está livre o verão todo. Quer o melhor salário. Qual vaga ele deve escolher?",4],
+["What is hard about the factory job?",["Being on your feet for a long time","Knowing a lot before the first day","Bringing your own lunch every day"],"O que é difícil no trabalho da fábrica?",4],
+["A woman at the library can't send a photo. What should the teacher do?",["Let her try while he explains","Send the photo for her quickly","Ask her to come back next week"],"Uma senhora na biblioteca não consegue mandar uma foto. O que o professor deve fazer?",6],
+["Rita is 15. Which jobs can she apply for?",["Only the phone one","Only the café one","The phone and café ones"],"A Rita tem 15 anos. Para quais vagas ela pode se candidatar?",6],
+["What does the page think of \"I am a natural leader\"?",["A real example says more.","It is the best way to start.","It is too short for an ad."],"O que a página acha de \"I am a natural leader\"?",7]
+],
+"truth":[
+["The café job pays less than the other two.","A vaga no café paga menos que as outras duas.","true","Paga 8, e as outras pagam 12 e 10."],
+["You need experience to work at the factory.","É preciso ter experiência para trabalhar na fábrica.","false","O anúncio diz: You don't need experience."],
+["There are more than ten cats at the café.","Há mais de dez gatos no café.","not said","O anúncio não diz quantos gatos há."],
+["The library job is full-time.","A vaga na biblioteca é de período integral.","false","É meio período: part-time."],
+["The page asks for a video of you.","A página pede um vídeo seu.","false","Ela pede para não mandar: please don't send a video."]
+],
+"guess":[
+["empty",2,["esvaziar","pintar","comprar"]],
+["careful",4,["cuidadoso","famoso","barulhento"]],
+["breaks",4,["pausas","presentes","ônibus"]],
+["clearly",6,["com clareza","com pressa","baixinho"]]
+],
+"talk":[
+["Which of the three jobs would you like? Why?","Qual das três vagas você gostaria? Por quê?","I'd like the phone job, because I'm patient and I already teach my grandfather at home.","Eu queria a do celular, porque sou paciente e já ensino o meu avô em casa."],
+["What example of helping can you give?","Que exemplo de ajuda você pode dar?","Last month I looked after my neighbor's two children while she was at the dentist.","No mês passado cuidei dos dois filhos da minha vizinha enquanto ela estava no dentista."]
+]
+},
+"writing":{
+"kind":"profile for a job",
+"title":["A short profile for a first job","Um perfil curto para o primeiro emprego"],
+"situation":["Omar, 17, wants a weekend job at a bike repair place. He writes a short profile for the manager.","O Omar, de 17 anos, quer um trabalho de fim de semana numa oficina de bicicletas. Ele escreve um perfil curto para o gerente."],
+"model":[
+["Say who you are and what you want.","Diga quem você é e o que quer.","My name is Omar Diaz. I'm seventeen, I'm a student and I want a part-time job."],
+["Say what you can do.","Diga o que sabe fazer.","I can fix and clean bikes. I speak Portuguese and some English. I learn fast, and I like working with people."],
+["Give one example of when you helped.","Dê um exemplo de quando ajudou.","Last summer my neighbor broke his arm, so I took his bread to all his customers by bike. I didn't lose any bread."],
+["Say when you are free and how to reach you.","Diga quando está livre e como falar com você.","I'm free on Saturdays and Sundays. You can call me any day after four."]
+],
+"modelPt":"Meu nome é Omar Diaz. Tenho dezessete anos, sou estudante e quero um trabalho de meio período. Sei consertar e limpar bicicletas. Falo português e um pouco de inglês. Aprendo rápido e gosto de trabalhar com pessoas. No verão passado meu vizinho quebrou o braço, então levei o pão dele a todos os clientes de bicicleta. Não perdi nenhum pão. Estou livre aos sábados e domingos. Pode me ligar qualquer dia depois das quatro.",
+"phrases":[
+["I want a part-time job.","Quero um trabalho de meio período."],
+["I can...","Sei..."],
+["I'm good at...ing.","Mando bem em..."],
+["I learn fast.","Aprendo rápido."],
+["I like working with...","Gosto de trabalhar com..."],
+["Last year I helped...","No ano passado ajudei..."],
+["I'm free on...","Estou livre na/no..."],
+["You can call me...","Pode me ligar..."]
+],
+"correct":[
+["I have seventeen years old.",["I'm seventeen years old.","I'm seventeen.","I'm 17 years old.","I'm 17."],"Idade é com be: I am."],
+["I'm student at a high school.",["I'm a student at a high school.","I'm a high school student.","I'm a high-school student.","I'm a student at high school.","I'm a student in high school.","I'm a student in a high school."],"Antes da profissão ou ocupação vai a ou an."],
+["I'm free in the weekends.",["I'm free on weekends.","I'm free on the weekends.","I'm free at weekends.","I'm free at the weekends.","I'm free on the weekend.","I'm free during the weekends."],"No inglês americano: on weekends."],
+["I work very good with other people.",["I work very well with other people.","I work really well with other people.","I work well with other people."],"Depois do verbo, o bem é well."],
+["I helped my uncle during two months.",["I helped my uncle for two months."],"Duração é for, não during."],
+["I did a lot of mistakes at first.",["I made a lot of mistakes at first.","I made many mistakes at first.","I made lots of mistakes at first."],"Cometer erro é make a mistake."]
+],
+"change":[
+{
+"do":["Use by myself, by himself or by herself.","Use by myself, by himself ou by herself."],
+"items":[
+["I painted the room alone.",["I painted the room by myself.","I painted the room all by myself."]],
+["Linda lives alone.",["Linda lives by herself.","Linda lives all by herself."]],
+["He made lunch alone.",["He made lunch by himself.","He made lunch all by himself."]]
+]
+},
+{
+"do":["Offer to do it. Start with I'll.","Ofereça-se para fazer. Comece com I'll."],
+"items":[
+["Somebody has to wash the cups.",["I'll wash the cups.","I'll wash them.","I'll do it."]],
+["Somebody has to answer the phone.",["I'll answer the phone.","I'll answer it.","I'll do it."]],
+["Somebody has to carry the boxes.",["I'll carry the boxes.","I'll carry them.","I'll do it."]]
+]
+}
+],
+"plan":[
+["Which job do you want?","Que trabalho você quer?"],
+["What can you do well?","O que você faz bem?"],
+["When did you help somebody?","Quando você ajudou alguém?"],
+["When are you free?","Quando você está livre?"]
+],
+"task":["You want to help at a summer camp, a pet shop or a food market. Write a short profile: who you are, what you can do, an example and your free time.","Você quer ajudar numa colônia de férias, num pet shop ou numa feira de comida. Escreva um perfil: quem é, o que sabe fazer, um exemplo e quando está livre."],
+"length":[50,80],
+"use":["My name is","I can","I like","Last","I'm free"],
+"check":[
+["Does the manager know your name, age and goal at once?","O gerente sabe logo seu nome, idade e objetivo?"],
+["Did you say things you can really do?","Você disse coisas que sabe mesmo fazer?"],
+["Is there one real example in the past?","Há um exemplo real no passado?"],
+["Are your free days clear?","Os dias livres estão claros?"],
+["Is it polite, without slang?","Está educado, sem gíria?"]
+],
+"sample":"My name is Sofia Lee. I'm nineteen, and I'd like to work at your pet shop. I can feed animals, clean floors and use a computer. I'm calm, and I like talking to customers.\n\nLast year I took care of my neighbor's three dogs for a month. One of them ate my shoe, but all of them were happy.\n\nI'm free every afternoon and on Saturdays.",
+"samplePt":"Meu nome é Sofia Lee. Tenho dezenove anos e gostaria de trabalhar no seu pet shop. Sei alimentar animais, limpar o chão e usar computador. Sou calma e gosto de conversar com clientes.\n\nNo ano passado cuidei dos três cachorros da minha vizinha por um mês. Um deles comeu meu sapato, mas todos ficaram felizes.\n\nEstou livre todas as tardes e aos sábados."
+},
+"conversations":[
+{
+"title":["He isn't here right now","Ele não está agora"],
+"partner":"walter",
+"name":"Mr. Stone",
+"place":["You work in a small office. The phone rings, and your boss, Mr. Baker, is out.","Você trabalha num escritório pequeno. O telefone toca, e o seu chefe, o Sr. Baker, saiu."],
+"goal":["Take a message with a name, a number and a reason, and promise a call back.","Anote um recado com nome, número e motivo, e prometa um retorno."],
+"turns":[
+["Hello. Can I speak to Mr. Baker, please?","Alô. Posso falar com o Sr. Baker, por favor?",["Say he is out, and offer to take a message.","Diga que ele saiu e ofereça anotar um recado."],"I'm sorry, he isn't here right now. Can I take a message?","Desculpe, ele não está no momento. Posso anotar um recado?"],
+["Oh, not again. Yes, please. Are you ready?","Ah, de novo não. Pode, sim. Pode anotar?",["Say yes and ask for his name.","Diga que sim e pergunte o nome dele."],"Yes, I'm ready. What's your name, please?","Sim, pode falar. Qual é o seu nome, por favor?"],
+["It's Stone, Victor Stone. Did you get that?","É Stone, Victor Stone. Anotou?",["Check how to spell the family name.","Confirme como se escreve o sobrenome."],"Sorry, how do you spell your last name?","Desculpe, como se escreve o seu sobrenome?"],
+["S, T, O, N, E. Stone. Like a stone in a wall.","S, T, O, N, E. Stone. Pedra, como as do muro.",["Thank him and ask for his phone number.","Agradeça e peça o telefone dele."],"Thank you, Mr. Stone. What's your phone number?","Obrigado(a), Sr. Stone. Qual é o seu telefone?"],
+["It's three oh two, six one nine four.","É três zero dois, seis um nove quatro.",["Say the number again to check it.","Repita o número para conferir."],"So that's three oh two, six one nine four?","Então é três zero dois, seis um nove quatro?"],
+["Right. Now, it's about the new tables.","Isso. Agora, é sobre as mesas novas.",["Ask what the problem is.","Pergunte qual é o problema."],"I see. What's the problem with the tables?","Entendo. Qual é o problema com as mesas?"],
+["Your boss sent me ten tables with only three legs!","O seu chefe me mandou dez mesas com só três pernas!",["Say sorry and promise that your boss will call back.","Peça desculpa e prometa que o chefe vai retornar."],"I'm really sorry. I promise he'll call you back.","Sinto muito. Prometo que ele vai ligar de volta."],
+["Today, I hope. When will he be back?","Hoje, eu espero. Quando ele volta?",["Say when.","Diga quando."],"He'll be back at three. I'll tell him immediately.","Ele volta às três. Aviso assim que chegar."]
+],
+"end":["All right. I'll wait by the phone. It's on one of those tables!","Está bem. Vou esperar do lado do telefone. Ele está em cima de uma daquelas mesas!"]
+},
+{
+"title":["Who can help at the fair?","Quem pode ajudar na feira?"],
+"partner":"grace",
+"name":"Grace",
+"place":["You are at a volunteer meeting. There is a charity fair on Saturday.","Você está numa reunião de voluntários. No sábado vai ter uma feira beneficente."],
+"goal":["Offer to do two tasks, say what you can't do alone and suggest who can help.","Ofereça-se para duas tarefas, diga o que não consegue fazer sem ajuda e sugira quem pode ajudar."],
+"turns":[
+["Hi! Thanks for coming. The fair's on Saturday. Can you help?","Oi! Obrigada por vir. A feira é no sábado. Você pode ajudar?",["Say yes and say when you are free.","Diga que sim e quando você pode."],"Yes, of course. I'm free all morning.","Posso, claro. Estou livre a manhã toda."],
+["Great. And what are you good at?","Ótimo. E no que você manda bem?",["Say one or two things you can do well.","Diga uma ou duas coisas que você faz bem."],"I'm good at cooking, and I like talking to people.","Cozinho bem e gosto de conversar com as pessoas."],
+["Nice. Which two jobs can you do for us?","Que bom. Quais duas tarefas você pode fazer para a gente?",["Offer to do two tasks.","Ofereça-se para duas tarefas."],"I'll make a cake, and I'll sell drinks.","Eu faço um bolo e vendo as bebidas."],
+["Perfect. Can you also move all the big tables?","Perfeito. Você também pode mudar todas as mesas grandes de lugar?",["Say politely that you can't do it by yourself.","Diga com educação que sem ajuda não dá."],"I'm sorry, but I can't do that by myself.","Desculpa, mas sem ajuda não consigo."],
+["Hmm, they're really big. Who can help you?","Hum, são bem grandes mesmo. Quem pode ajudar você?",["Suggest someone.","Sugira alguém."],"My friend Lucas can help. He's really strong.","Meu amigo Lucas pode ajudar. Ele é muito forte."],
+["Good idea. We also need somebody for the children.","Boa ideia. Também precisamos de alguém para as crianças.",["Offer help or suggest another person.","Ofereça ajuda ou sugira outra pessoa."],"Maybe Sofia can do it. She's great with kids.","Talvez a Sofia possa. Ela leva jeito com crianças."],
+["Oh, no. A message: our clown is sick.","Ah, não. Chegou um recado: nosso palhaço ficou doente.",["React and suggest what to do.","Reaja e sugira o que fazer."],"Oh, poor man! Let's ask another volunteer.","Ah, coitado! Vamos pedir a outro voluntário."],
+["Well, we have the clown clothes. Are they your size?","Bom, a roupa de palhaço nós temos. É do seu tamanho?",["Answer honestly. Say what you prefer to do.","Responda com sinceridade. Diga o que prefere fazer."],"Maybe, but I'd like to stay with the cake!","Talvez, mas prefiro ficar com o bolo!"]
+],
+"end":["We'll talk about it! See you on Saturday!","A gente conversa sobre isso! Até sábado!"]
+}
+],
+"fluency":{
+"questions":[
+["What job did you want when you were a child?","Que profissão você queria quando era criança?","A bus driver. I loved the big buses.","Motorista de ônibus. Eu adorava aqueles ônibus enormes."],
+["Would you like to be the boss?","Você gostaria de ser chefe?","No way. The boss always goes home late.","De jeito nenhum. O chefe sempre sai tarde."],
+["What's a good first job for a teenager?","Qual é um bom primeiro emprego para um adolescente?","Walking dogs. You get money and exercise.","Passear com cachorros. Ganha dinheiro e faz exercício."],
+["Who do you ask when you need help?","A quem você pede ajuda quando precisa?","My sister. She's always busy, but she helps.","À minha irmã. Ela está sempre ocupada, mas ajuda."],
+["Do you like working alone or with people?","Você gosta de trabalhar sozinho(a) ou com outras pessoas?","With people, but not people who talk all day.","Com gente, mas não gente que fala o dia inteiro."],
+["Did you help anybody today?","Você ajudou alguém hoje?","Yes, I showed an old man the way.","Ajudei, mostrei o caminho para um senhor."],
+["Do you always keep your promises?","Você sempre cumpre o que promete?","I try. That's why I don't make many.","Eu tento. Por isso não prometo muito."],
+["What are you really good at?","No que você manda bem de verdade?","Fixing my family's phones. It's a full-time job.","Consertar o celular da família. É um emprego de tempo integral."]
+],
+"talk":{
+"topic":["A job I'd love and one I'd hate","Um trabalho que eu amaria e um que eu odiaria"],
+"points":[
+["The job you'd like to do","O trabalho que você gostaria de fazer"],
+["Why you would be good at it","Por que você faria bem"],
+["The job you would never do","O trabalho que você jamais faria"],
+["Why not","Por que não"]
+],
+"useful":[
+["I'd love to work as...","Eu adoraria trabalhar como..."],
+["I'm good at...","Mando bem em..."],
+["I don't mind...","Não me importo de..."],
+["I'll never be...","Nunca vou ser..."],
+["Once, I had to...","Uma vez, tive que..."]
+],
+"model":"I'm only seventeen, but I know this: I'd love to work at an animal shelter. The noise and the dirty floor are okay, and dogs like me. The job I'll never do is selling things on the phone. Last summer my dad's friend gave me that job for one week. I called fifty people. Forty-nine said no. The other one talked about her cats for an hour, and then she said no too. But the cats are very nice, I think.",
+"modelPt":"Só tenho dezessete anos, mas de uma coisa eu sei: eu adoraria trabalhar num abrigo de animais. O barulho e o chão sujo não me incomodam, e os cachorros gostam de mim. O trabalho que nunca vou fazer é vender coisas por telefone. No verão passado um amigo do meu pai me deu esse emprego por uma semana. Liguei para cinquenta pessoas. Quarenta e nove disseram não. A outra falou dos gatos dela por uma hora e depois também disse não. Mas os gatos são ótimos, eu acho."
+}
+},
 "speak":{
-"teen":{"task":"Your parents are going out. Promise to take care of the house.","pt":"Seus pais vão sair. Prometa que vai cuidar da casa.","ask":["We're going out. Who'll take care of your little sister?","What will you make for dinner?","Who will wash the dirty plates?"],"model":"Don't worry, I'll take care of her. I'll make some pasta and I'll wash the plates myself. I won't watch videos until she's in bed. You can trust me. If there's any trouble, I'll send you a message. Relax and have fun!","askPt":["Nós vamos sair. Quem vai cuidar da sua irmãzinha?","O que você vai fazer para o jantar?","Quem vai lavar os pratos sujos?"],"modelPt":"Não se preocupem, eu cuido dela. Vou fazer um macarrão e eu mesma vou lavar os pratos. Não vou ver vídeos até ela estar na cama. Podem confiar em mim. Se acontecer algum problema, mando uma mensagem. Relaxem e divirtam-se!"},
-"adult":{"task":"Your boss is in a hurry. Offer to help with the work.","pt":"Seu chefe está com pressa. Ofereça ajuda com o trabalho.","ask":["I have to leave now. Will you be able to finish the job today?","A customer is going to call. What will you tell her?","Can I expect your message tonight?"],"model":"Yes, don't worry. I'll finish the job before five. When the customer calls, I'll say you're out and take a message. I'll follow your list and I won't make any mistakes. I'll send you everything tonight, I promise. Hurry, or you'll miss your train!","askPt":["Tenho que sair agora. Você vai conseguir terminar o trabalho hoje?","Uma cliente vai ligar. O que você vai dizer a ela?","Posso esperar a sua mensagem hoje à noite?"],"modelPt":"Sim, não se preocupe. Vou terminar o trabalho antes das cinco. Quando a cliente ligar, vou dizer que você saiu e anotar o recado. Vou seguir a sua lista e não vou cometer nenhum erro. Vou mandar tudo hoje à noite, prometo. Corra, ou você vai perder o trem!"},
+"teen":{
+"task":"Your parents are going out. Promise to take care of the house.",
+"pt":"Seus pais vão sair. Prometa que vai cuidar da casa.",
+"ask":["We're going out. Who'll take care of your little sister?","What will you make for dinner?","Who will wash the dirty plates?"],
+"model":"Don't worry, I'll take care of her. I'll make some pasta and I'll wash the plates myself. I won't watch videos until she's in bed. You can trust me. If there's any trouble, I'll send you a message. Relax and have fun!",
+"askPt":["Nós vamos sair. Quem vai cuidar da sua irmãzinha?","O que você vai fazer para o jantar?","Quem vai lavar os pratos sujos?"],
+"modelPt":"Não se preocupem, eu cuido dela. Vou fazer um macarrão e eu mesma vou lavar os pratos. Não vou ver vídeos até ela estar na cama. Podem confiar em mim. Se acontecer algum problema, mando uma mensagem. Relaxem e divirtam-se!"
+},
+"adult":{
+"task":"Your boss is in a hurry. Offer to help with the work.",
+"pt":"Seu chefe está com pressa. Ofereça ajuda com o trabalho.",
+"ask":["I have to leave now. Will you be able to finish the job today?","A customer is going to call. What will you tell her?","Can I expect your message tonight?"],
+"model":"Yes, don't worry. I'll finish the job before five. When the customer calls, I'll say you're out and take a message. I'll follow your list and I won't make any mistakes. I'll send you everything tonight, I promise. Hurry, or you'll miss your train!",
+"askPt":["Tenho que sair agora. Você vai conseguir terminar o trabalho hoje?","Uma cliente vai ligar. O que você vai dizer a ela?","Posso esperar a sua mensagem hoje à noite?"],
+"modelPt":"Sim, não se preocupe. Vou terminar o trabalho antes das cinco. Quando a cliente ligar, vou dizer que você saiu e anotar o recado. Vou seguir a sua lista e não vou cometer nenhum erro. Vou mandar tudo hoje à noite, prometo. Corra, ou você vai perder o trem!"
+},
 "role":["a new worker","a nervous boss who is leaving for the day","offer to do things, make two promises and say goodbye"]
 },
-"write":["Your friend is away. Write and promise to take care of something.","Seu amigo está viajando. Escreva prometendo cuidar de alguma coisa.","Hi! Your flowers will be fine. I'll give them some water every morning, and I won't forget the little one in the bathroom! If a letter comes, I'll keep it for you. If it rains, I'll close your windows. When will you be back? I'll wait for you at the station!","Oi! Suas flores vão ficar bem. Vou dar água para elas toda manhã e não vou esquecer a pequenininha do banheiro! Se chegar uma carta, eu guardo para você. Se chover, eu fecho as suas janelas. Quando você volta? Vou te esperar na estação!"]
+"write":["Your friend is away. Write and promise to take care of something.","Seu amigo está viajando. Escreva prometendo cuidar de alguma coisa.","Hi! Your flowers will be fine. I'll give them some water every morning, and I won't forget the little one in the bathroom! If a letter comes, I'll keep it for you. If it rains, I'll close your windows. When will you be back? I'll wait for you at the station!","Oi! Suas flores vão ficar bem. Vou dar água para elas toda manhã e não vou esquecer a pequenininha do banheiro! Se chegar uma carta, eu guardo para você. Se chover, eu fecho as suas janelas. Quando você volta? Vou te esperar na estação!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"Salt in the coffee",
+"voice":"leo",
+"sofar":["The artist is Theo, Mrs. Carter's husband. He is sick, he draws from upstairs, and he thinks that Omar is Danny.","O artista é o Theo, marido da sra. Carter. Ele está doente, desenha lá de cima e pensa que o Omar é o Danny."],
+"text":[
+["Mrs. Carter is not good at asking. The next night, she was waiting for me at the table. \"I need to sleep,\" she said. \"I can't do it all by myself anymore. You'll sit with my husband from twelve to two, while the dough rests. I'll pay you for it.\"","A sra. Carter não sabe pedir. Na noite seguinte, ela estava me esperando à mesa. \"Eu preciso dormir\", ela disse. \"Não consigo mais fazer tudo sozinha. Você vai ficar com o meu marido da meia-noite às duas, enquanto a massa descansa. Eu pago por isso.\""],
+["\"Is that a question?\"","\"Isso é uma pergunta?\""],
+["\"No. And you won't tell people. If people know, they'll come and look at him. He was somebody in this town. I don't want them to see him with his shirt on backwards.\"","\"Não. E você não vai contar para ninguém. Se as pessoas souberem, vão vir olhar para ele. Ele foi alguém nesta cidade. Não quero que o vejam com a camisa de trás para a frente.\""],
+["So Theo came downstairs. The first thing that he did was to make me a cup of coffee with three spoons of salt. I had a little of it, because I'm nice.","Então o Theo desceu. A primeira coisa que fez foi me preparar um café com três colheres de sal. Tomei um pouco porque sou legal."],
+["Then he washed his hands, and something happened. He took the dough, and his fingers knew everything. He made thirty rolls while I was making six. He didn't look at them once. \"You're doing it with your arms,\" he said. \"Do it with your back.\"","Depois ele lavou as mãos, e uma coisa aconteceu. Pegou a massa, e os dedos dele sabiam tudo. Fez trinta pãezinhos enquanto eu fazia seis. Não olhou para eles nem uma vez. \"Você está fazendo com os braços\", ele disse. \"Faça com as costas.\""],
+["We made a good team. He did the bread, and I did the dishes. I also took the salt and put it on a very high shelf.","A gente fazia uma boa dupla. Ele fazia o pão, e eu lavava a louça. Também peguei o sal e coloquei numa prateleira bem alta."],
+["On the fourth night, I put flour on the table and showed him my photo of the boy on the roof. \"Tell me about this,\" I said.","Na quarta noite, coloquei farinha na mesa e mostrei para ele a minha foto do garoto no telhado. \"Me fale sobre isso\", eu disse."],
+["He didn't say a word. He took the wooden spoon and drew. First, he made a small boat full of people. There was no room for one more person. The boy was on the roof, and the man in the boat had one finger up. One. One more trip.","Ele não disse uma palavra. Pegou a colher de pau e desenhou. Primeiro, fez um barquinho cheio de gente. Não cabia mais ninguém. O garoto estava no telhado, e o homem no barco levantava um dedo. Um. Só mais uma viagem."],
+["Next to it, he drew the second picture. The boat was empty now. The man was standing in it with his mouth open. The roof was there, and the rain was there. The boy wasn't.","Ao lado, fez o segundo desenho. O barco agora estava vazio. O homem estava em pé nele, de boca aberta. O telhado estava ali, e a chuva estava ali. O garoto, não."],
+["Theo looked at the empty roof. He cried a little, without any noise. Then he forgot why, and he asked me for a towel.","O Theo ficou olhando o telhado vazio. Chorou um pouco, sem barulho nenhum. Depois esqueceu por quê e me pediu uma toalha."],
+["At two, Mrs. Carter came to take him to bed. I didn't clean the table. She saw the two pictures and stopped.","Às duas, a sra. Carter veio levá-lo para a cama. Não limpei a mesa. Ela viu os dois desenhos e parou."],
+["\"You told me that Danny ran away with the money,\" I said. \"Theo thinks that Danny is still in the water. Which story is right?\"","\"A senhora me disse que o Danny fugiu com o dinheiro\", eu falei. \"O Theo acha que o Danny ainda está na água. Qual história é a certa?\""],
+["She picked up the cloth, but she didn't use it. \"He ran,\" she said. \"He ran, do you hear me?\" She wasn't talking to me. She was talking to the picture.","Ela pegou o pano, mas não usou. \"Ele fugiu\", disse. \"Ele fugiu, está me ouvindo?\" Ela não estava falando comigo. Estava falando com o desenho."]
+],
+"words":[
+["backwards","de trás para a frente","with the back part in the front"],
+["salt","sal","white grains that you put on food to give it taste"],
+["fingers","dedos","you have five of them on each hand"],
+["shelf","prateleira","a flat piece of wood on a wall for things"],
+["team","dupla, equipe","people who work or play together"],
+["ran away","fugiu","left fast and did not come back"]
+],
+"quiz":[
+["What does Mrs. Carter want Omar to do?",["Stay with Theo for two hours","Take Theo to the doctor","Tell the town about Theo"],"O que a sra. Carter quer que o Omar faça?",0],
+["Why doesn't she want people to know?",["She doesn't want them to see him like this","She is afraid that they will take his boat","She thinks that they will stop buying bread"],"Por que ela não quer que as pessoas saibam?",2],
+["What can Theo still do very well?",["Make bread","Make coffee","Remember names"],"O que o Theo ainda sabe fazer muito bem?",4],
+["What does the man's one finger mean in the drawing?",["He is going to make one more trip","He has only one place in the boat","He saved only one person that night"],"O que significa o dedo levantado do homem no desenho?",7],
+["What is the problem at the end?",["The two stories about Danny can't both be true","The two pictures in the flour are exactly the same","Omar doesn't want to work with Theo anymore"],"Qual é o problema no final?",11]
+],
+"next":["Did Danny run away, or did he die that night?","O Danny fugiu ou morreu naquela noite?"]
+}
 }

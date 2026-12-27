@@ -1,31 +1,86 @@
 {
 "id":"b2-01",
-"can":[["say what you or others should have done","dizer o que você ou outros deveriam ter feito"],["own up to a mistake without making a drama","assumir um erro sem fazer drama"],["talk about blame and consequences","falar sobre culpa e consequências"]],
+"voices":{"wa":"maya","fm":"maya"},
+"can":[
+["say what you or others should have done","dizer o que você ou outros deveriam ter feito"],
+["own up to a mistake without making a drama","assumir um erro sem fazer drama"],
+["talk about blame and consequences","falar sobre culpa e consequências"]
+],
+"first":24,
 "words":[
-["fault","culpa","Whose fault is it that the milk was left out?","the responsibility for something bad"],
-["blame","culpar; culpa","Don't blame the dog. You left the cake on the floor.","to say somebody caused a problem"],
-["guilty","culpado; com peso na consciência","I feel guilty because I forgot her birthday.","feeling bad because you did something wrong"],
-["innocent","inocente","He looked innocent, but he had chocolate on his chin.","not responsible for anything wrong"],
-["responsibility","responsabilidade","Feeding the cat is your responsibility, not mine.","a duty that you have to take care of"],
-["mess up","estragar, fazer besteira","I practiced for weeks, so I hope I don't mess up the song.","to do something badly or wrong"],
-["ruin","arruinar, estragar","The rain is going to ruin our picnic.","to spoil something completely"],
-["fail","reprovar, não passar; fracassar","If you don't study, you'll fail the test.","to not succeed"],
-["failure","fracasso, falha","The first cake was a total failure, so we bought one.","something that did not work"],
-["ignore","ignorar","Please don't ignore my messages. Just answer.","to act as if you don't notice something"],
-["assume","presumir, achar sem conferir","I assume you've eaten, so I only made coffee.","to think something is true without checking"],
-["turn out","acabar sendo, no fim das contas","The quiet new student turned out to be a great dancer.","to be discovered in the end"],
-["obviously","obviamente","You're soaking wet, so obviously it's raining.","in a way that is easy to see"],
-["careless","descuidado","Leaving your phone on the train was really careless.","not paying enough attention"],
-["in hindsight","olhando para trás","In hindsight, we should have left earlier.","thinking about it now, after it happened"],
-["make up for","compensar","I missed lunch with Mom, so I'll make up for it with dinner.","to do something good after something bad"],
-["own up to","assumir, admitir","Someone broke the lamp, and nobody wants to own up to it.","to admit that you did something"],
-["get away with","sair impune","My little brother gets away with everything because he's cute.","to do something wrong and not be punished"],
-["let someone down","decepcionar alguém","Dad is counting on me, so I can't let him down.","to disappoint a person who trusts you"],
-["permit","licença, alvará","You need a permit to sell food in the park.","an official paper that allows something"],
-["apply for","solicitar, se candidatar a","You have to apply for your passport two months before the trip.","to ask officially for something"],
-["learn the hard way","aprender na marra","I learned the hard way to save my work every ten minutes.","to learn from a bad experience"],
-["unfair","injusto","It's unfair that he gets a longer break than me.","not equal or not right"],
-["consequence","consequência","He slept late, and the consequence was a missed flight.","a result of something you did"]
+["fault","culpa","Whose fault is it that the milk was left out?","the responsibility for something bad","De quem é a culpa de o leite ter ficado fora da geladeira?"],
+["blame","culpar; culpa","Don't blame the dog. You left the cake on the floor.","to say somebody caused a problem","Não culpe o cachorro. Você deixou o bolo no chão."],
+["guilty","culpado; com peso na consciência","I feel guilty because I forgot her birthday.","feeling bad because you did something wrong","Estou com peso na consciência porque esqueci o aniversário dela."],
+["innocent","inocente","He looked innocent, but he had chocolate on his chin.","not responsible for anything wrong","Ele parecia inocente, mas estava com chocolate no queixo."],
+["responsibility","responsabilidade","Feeding the cat is your responsibility, not mine.","a duty that you have to take care of","Dar comida para o gato é responsabilidade sua, não minha."],
+["mess up","estragar, fazer besteira","I practiced for weeks, so I hope I don't mess up the song.","to do something badly or wrong","Ensaiei por semanas, então espero não fazer besteira na música."],
+["ruin","arruinar, estragar","The rain is going to ruin our picnic.","to spoil something completely","A chuva vai estragar o nosso piquenique."],
+["fail","reprovar, não passar; fracassar","If you don't study, you'll fail the test.","to not succeed","Se você não estudar, vai reprovar na prova."],
+["failure","fracasso, falha","The first cake was a total failure, so we bought one.","something that did not work","O primeiro bolo foi um fracasso total, então a gente comprou um."],
+["ignore","ignorar","Please don't ignore my messages. Just answer.","to act as if you don't notice something","Por favor, não ignore as minhas mensagens. Só responde."],
+["assume","presumir, achar sem conferir","I assume you've eaten, so I only made coffee.","to think something is true without checking","Imagino que você já comeu, então só fiz café."],
+["turn out","acabar sendo, no fim das contas","The quiet new student turned out to be a great dancer.","to be discovered in the end","O aluno novo, todo quietinho, acabou se revelando um ótimo dançarino."],
+["obviously","obviamente","You're soaking wet, so obviously it's raining.","in a way that is easy to see","Você está encharcado, então obviamente está chovendo."],
+["careless","descuidado","Leaving your phone on the train was really careless.","not paying enough attention","Deixar o celular no trem foi muito descuido."],
+["in hindsight","olhando para trás","In hindsight, we should have left earlier.","thinking about it now, after it happened","Olhando para trás, a gente devia ter saído mais cedo."],
+["make up for","compensar","I missed lunch with Mom, so I'll make up for it with dinner.","to do something good after something bad","Perdi o almoço com a minha mãe, então vou compensar com um jantar."],
+["own up to","assumir, admitir","Someone broke the lamp, and nobody wants to own up to it.","to admit that you did something","Alguém quebrou o abajur, e ninguém quer assumir."],
+["get away with","sair impune","My little brother gets away with everything because he's cute.","to do something wrong and not be punished","Meu irmãozinho sai impune de tudo porque é fofo."],
+["let someone down","decepcionar alguém","Dad is counting on me, so I can't let him down.","to disappoint a person who trusts you","Meu pai está contando comigo, então não posso decepcionar ele."],
+["permit","licença, alvará","You need a permit to sell food in the park.","an official paper that allows something","Você precisa de uma licença para vender comida no parque."],
+["apply for","solicitar, se candidatar a","You have to apply for your passport two months before the trip.","to ask officially for something","Você tem que solicitar o passaporte dois meses antes da viagem."],
+["learn the hard way","aprender na marra","I learned the hard way to save my work every ten minutes.","to learn from a bad experience","Aprendi na marra a salvar o meu trabalho a cada dez minutos."],
+["unfair","injusto","It's unfair that he gets a longer break than me.","not equal or not right","É injusto ele ter um intervalo maior que o meu."],
+["consequence","consequência","He slept late, and the consequence was a missed flight.","a result of something you did","Ele dormiu demais, e a consequência foi perder o voo."],
+["mayor","prefeito","The mayor cut the ribbon, and the new bridge stayed closed anyway.","the elected leader of a city","O prefeito cortou a fita, e a ponte nova continuou fechada mesmo assim."],
+["shame","vergonha","The dog ate my neighbor's birthday cake, and he shows no shame.","the bad feeling after doing something wrong","O cachorro comeu o bolo de aniversário do vizinho e não demonstra nenhuma vergonha."],
+["require","exigir","Do you really require three photos of me just to borrow a ladder?","to say that something is necessary","Vocês realmente exigem três fotos minhas só para emprestar uma escada?"],
+["deliberately","de propósito","I didn't deliberately step on your foot. You put it under mine!","on purpose, not by accident","Eu não pisei no seu pé de propósito. Você colocou ele embaixo do meu!"],
+["postpone","adiar","It's pouring. Can we postpone the picnic until Sunday?","to move something to a later time","Está caindo um temporal. Podemos adiar o piquenique para domingo?"],
+["foolish","tolo, bobo","I felt so foolish waving back at someone who wasn't waving at me.","silly, not sensible","Me senti tão bobo acenando de volta para alguém que não estava acenando para mim."],
+["apology","pedido de desculpas","You ate my lunch, so I'm waiting for an apology. And a sandwich.","words that say you are sorry","Você comeu meu almoço, então estou esperando um pedido de desculpas. E um sanduíche."],
+["insurance","seguro","A coconut fell on your car? I hope you've got good insurance.","money protection you pay for, in case something bad happens","Um coco caiu no seu carro? Espero que você tenha um bom seguro."],
+["strictly","estritamente","Phones are strictly forbidden during the test, even to check the time.","with no exceptions at all","Celulares são estritamente proibidos durante a prova, até para ver a hora."],
+["attempt","tentativa","On my third attempt, the parking machine finally took my coin.","a try at doing something","Na terceira tentativa, a máquina do estacionamento finalmente aceitou minha moeda."],
+["committee","comissão, comitê","A committee of six people met twice to choose the color of a door.","a group chosen to decide things","Uma comissão de seis pessoas se reuniu duas vezes para escolher a cor de uma porta."],
+["whom","quem (formal, após preposição)","With whom am I speaking? You sound very official.","the formal form of who, used after words like with or to","Com quem estou falando? Você parece muito oficial."],
+["signature","assinatura","Without your signature at the bottom, this check is just a pretty piece of paper.","your name written by your own hand","Sem a sua assinatura embaixo, este cheque é só um pedaço de papel bonito."],
+["punish","castigar, punir","Please don't punish the whole class because one person barked.","to make someone suffer for doing wrong","Por favor, não castigue a turma toda porque uma pessoa latiu."],
+["access","acesso","Only the staff have access to the roof. So who left that chair up there?","the right or way to get in","Só os funcionários têm acesso ao telhado. Então quem deixou aquela cadeira lá em cima?"],
+["unfortunate","lamentável, infeliz","It's unfortunate that the fire drill started in the middle of your shower.","unlucky, causing regret","É lamentável que o treino de incêndio tenha começado no meio do seu banho."],
+["surely","com certeza, certamente","Surely you didn't think the cat could pay the electricity bill?","used to show you can't believe something is otherwise","Com certeza você não achou que o gato podia pagar a conta de luz, achou?"],
+["agency","agência","The agency that found us the apartment forgot to mention the rooster next door.","a business that arranges things for people","A agência que encontrou o apartamento para nós esqueceu de mencionar o galo do vizinho."],
+["official","funcionário público, autoridade","An official in a gray suit told us the fountain was not for swimming.","a person with a position of authority","Uma autoridade de terno cinza nos disse que o chafariz não era para nadar."],
+["request","solicitação","We sent a request for one new bench, and the city sent forty.","a formal act of asking","Mandamos uma solicitação de um banco novo, e a prefeitura mandou quarenta."],
+["rate","taxa, tarifa","The hotel has a special rate for families, but a hamster doesn't count.","a fixed price or amount","O hotel tem uma tarifa especial para famílias, mas um hamster não conta."],
+["approve","aprovar","Will your parents approve of a trip with no adults and no plan?","to think or say that something is all right","Seus pais vão aprovar uma viagem sem adultos e sem plano?"],
+["clerk","atendente, escriturário","The clerk at the grocery store packed my eggs under a watermelon.","a person who works in a store or an office","O atendente do mercado colocou meus ovos embaixo de uma melancia."],
+["error","erro","Because of a computer error, my grandmother got a letter about starting kindergarten.","a mistake, a more formal word","Por causa de um erro de computador, minha avó recebeu uma carta sobre começar o jardim de infância."],
+["protection","proteção","This helmet gives no protection if you carry it under your arm.","the thing that keeps you safe","Este capacete não oferece nenhuma proteção se você o carrega debaixo do braço."],
+["policy","política, norma","Sorry, it's store policy: no returns on socks that have been worn.","an official rule of a company or government","Desculpe, é a política da loja: não aceitamos devolução de meias usadas."],
+["inspector","fiscal, inspetor","The health inspector is coming, so get that pigeon out of the kitchen!","a person whose job is to check things","O fiscal da saúde está vindo, então tire aquele pombo da cozinha!"],
+["reject","rejeitar","If they reject our idea again, I'll draw it in bigger letters.","to say no to something","Se rejeitarem nossa ideia de novo, vou desenhá-la com letras maiores."],
+["forbid","proibir","I forbid you to open that box before your birthday!","to say that someone must not do something","Eu proíbo você de abrir essa caixa antes do seu aniversário!"],
+["punishment","castigo, punição","Washing all the dishes was a fair punishment for hiding the remote.","what you get for doing wrong","Lavar toda a louça foi um castigo justo por esconder o controle."],
+["process","processo","Getting a new passport is a slow process, so bring a book.","a series of steps","Tirar um passaporte novo é um processo lento, então leve um livro."],
+["arrangement","acordo, combinado","We have an arrangement: I cook, and he pretends to like it.","an agreement about how to do things","A gente tem um acordo: eu cozinho, e ele finge que gosta."],
+["approval","aprovação, autorização","You can't paint the school wall without the principal's approval, not even pink.","official permission","Você não pode pintar o muro da escola sem a autorização do diretor, nem de rosa."],
+["council","câmara, conselho municipal","The city council voted to plant trees, right in the middle of the soccer field.","the elected group that runs a city","A câmara municipal votou para plantar árvores, bem no meio do campo de futebol."],
+["application","requerimento, inscrição","Your application for the job arrived, but the second page is a pizza menu.","a written request, for example for a job","Sua inscrição para a vaga chegou, mas a segunda página é um cardápio de pizza."],
+["minister","ministro","The education minister visited our school, so suddenly all the toilets worked.","a person who leads a government department","O ministro da educação visitou nossa escola, então de repente todos os banheiros funcionaram."],
+["officially","oficialmente","We've been friends for years, but he's only been my roommate officially since Monday.","in a formal, public way","Somos amigos há anos, mas ele só é oficialmente meu colega de quarto desde segunda."],
+["seek","buscar","Seek help from a grown-up before you try to fry ice cream.","to look for or ask for, formal","Busque a ajuda de um adulto antes de tentar fritar sorvete."],
+["nor","nem (tampouco)","I didn't break the vase, nor did I hide the pieces in your shoe.","and not, used after a negative","Eu não quebrei o vaso, nem escondi os cacos no seu sapato."],
+["nonsense","bobagem, absurdo","No homework because Mercury is in a bad mood? What nonsense!","words or ideas that make no sense","Sem lição porque Mercúrio está de mau humor? Que bobagem!"],
+["drag on","arrastar-se","These meetings drag on until somebody's stomach makes a noise.","to last much longer than necessary","Essas reuniões se arrastam até a barriga de alguém fazer barulho."],
+["fall through","não dar certo","If our beach plans fall through, we'll put sand in the living room.","to fail to happen","Se nossos planos de praia forem por água abaixo, vamos botar areia na sala."],
+["pass the buck","empurrar a responsabilidade","Don't pass the buck to your sister. She wasn't even born then!","to blame or leave a job to someone else","Não empurre a responsabilidade para sua irmã. Ela nem era nascida!"],
+["slip through the cracks","passar despercebido","One small email can slip through the cracks and ruin the whole wedding.","to be missed or forgotten by a system","Um e-mail pequeno pode passar despercebido e estragar o casamento inteiro."],
+["for the record","que fique registrado","And for the record, I did say the ice wouldn't hold you.","used to make your position clear","E que fique registrado: eu avisei, sim, que o gelo não ia aguentar você."],
+["jump through hoops","fazer mil malabarismos","Why do I have to jump through hoops just to cancel one magazine?","to do many annoying things to get something","Por que eu tenho que fazer mil malabarismos só para cancelar uma revista?"],
+["get hold of","conseguir falar com","I've called all morning, but I can't get hold of the landlord.","to manage to contact someone","Liguei a manhã toda, mas não consigo falar com o proprietário."],
+["in black and white","preto no branco","It's here in black and white: the winner gets a year of cheese.","clearly written down","Está aqui, preto no branco: o vencedor ganha um ano de queijo."],
+["file a complaint","registrar uma reclamação","If the soup has a button in it, you should file a complaint.","to officially say that you're unhappy","Se a sopa tem um botão dentro, você deveria registrar uma reclamação."]
 ],
 "chunks":[
 ["It's not your fault.","Não é culpa sua."],
@@ -63,12 +118,20 @@
 ["Why did the city say no?",["Nobody asked for the permit in time.","The posters had a mistake.","Ms. Reed complained about the noise."],""],
 ["What did Leo do with Nina's messages?",["He ignored them.","He answered them late.","He showed them to Grace."],""],
 ["What is Nina's new idea?",["Use the space behind the café","Print new posters","Move the festival to Friday"],""]
-]},
+]
+},
 "pattern":{
 "name":"should have, could have, might have",
 "en":"Use should have + past participle for the right thing that didn't happen. Could have often means it was possible, but it didn't happen. Might have means maybe, or a soft complaint. In speech they sound like shoulda, coulda, mighta.",
 "pt":"Essas formas olham para trás. Should have é o nosso \"devia ter\", could have é \"podia ter\" e might have é \"talvez tenha\" ou um \"podia ter\" mais suave. Depois do have vem sempre o particípio: gone, seen, called. Nunca use of no lugar do have na escrita, mesmo que o som pareça. Para dizer não, o not vem depois do primeiro verbo: shouldn't have.",
-"table":[["I should have called.","Eu devia ter ligado."],["You shouldn't have said that.","Você não devia ter falado isso."],["We could have asked for help.","A gente podia ter pedido ajuda."],["It could have been a disaster.","Podia ter sido um desastre."],["She might have missed the bus.","Talvez ela tenha perdido o ônibus."],["You might have told me!","Você bem que podia ter me avisado!"]],
+"table":[
+["I should have called.","Eu devia ter ligado."],
+["You shouldn't have said that.","Você não devia ter falado isso."],
+["We could have asked for help.","A gente podia ter pedido ajuda."],
+["It could have been a disaster.","Podia ter sido um desastre."],
+["She might have missed the bus.","Talvez ela tenha perdido o ônibus."],
+["You might have told me!","Você bem que podia ter me avisado!"]
+],
 "traps":[
 ["I should had studied.","I should have studied.","Depois de should, could e might o verbo fica sem mudar: é sempre have, nunca had ou has."],
 ["You should of called.","You should have called.","O som de \"should've\" parece \"should of\", mas na escrita é sempre have."],
@@ -85,12 +148,150 @@
 ["A: I failed the test. B: Well, you ___ studied.",["should have","should had","should has"]],
 ["I didn't see your message. I ___ deleted it by mistake, I'm not sure.",["might have","might has","should"]],
 ["It was a surprise party! You ___ her about it.",["shouldn't have told","shouldn't have tell","don't should have told"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Someone must have seen the email",
+"en":"To guess about the past, use must, can't, may or might, then have and the past participle. Must have means I'm almost sure it happened, can't have means I'm almost sure it didn't, and may have or might have means it's possible. You're not stating a fact: you're reading the clues.",
+"pt":"É o que a gente diz com deve ter, não pode ter e pode ter. Em português quem leva o passado é o ter: ela deve ter esquecido. Em inglês é igual: she must have forgotten, e nunca must forgot. Para o não deve ter de quem tem quase certeza, o inglês usa can't have, e não mustn't have. E o have não muda com he ou she: she must have, nunca she must has.",
+"table":[
+["The clerk must have gone home.","O atendente deve ter ido para casa."],
+["She can't have read the whole contract.","Ela não pode ter lido o contrato inteiro."],
+["I may have left a box empty.","Eu posso ter deixado um campo em branco."],
+["They might have sent it to the wrong office.","Talvez eles tenham mandado para o setor errado."],
+["You must have been really annoyed.","Você deve ter ficado muito irritado."],
+["He can't have been at the meeting.","Ele não pode ter estado na reunião."],
+["What could have happened to my request?","O que pode ter acontecido com o meu pedido?"]
+],
+"traps":[
+["She must forgot the meeting.","She must have forgotten the meeting.","Ela deve ter esquecido: depois de must vem have e o particípio. O passado não vai direto no verbo."],
+["You must to have typed the wrong date.","You must have typed the wrong date.","Depois de must não entra to."],
+["He mustn't have seen my message, or he would've answered.","He can't have seen my message, or he would've answered.","Não deve ter visto, com quase certeza, é can't have. Mustn't quer dizer proibido."]
+],
+"drills":[
+["Laura answered every question in the letter, so she ___ read it.",["must have","can't have","must"]],
+["Marco ___ signed the form this morning. He's been in Salvador since Sunday.",["can't have","must have","must"]],
+["A: Where's my application? B: I'm not sure. The new clerk ___ filed it under your first name.",["might have","can't have","must to have"]],
+["The office is dark and the door is locked. Everybody must have ___ early.",["left","leave","leaving"]],
+["A: I waited two hours and nobody called my number. B: Wow, you must ___ furious.",["have been","been","have being"]],
+["Rita got the fine in the mail, but she doesn't even own a car. Somebody ___ made a mistake.",["must have","can't have","must has"]],
+["The inspector can't have ___ the kitchen. He never got past the front desk.",["checked","check","checking"]],
+["I'm not sure why the payment failed. I may ___ typed the wrong number.",["have","of","had to"]],
+["A: Did Pedro get my email? B: He ___ have. He quoted it word for word.",["must","can't","mustn't"]],
+["It's my own fault. I ___ have checked the date before I paid, but I didn't.",["should","must","can't"]],
+["The mayor's speech was on the city's website an hour before he gave it. Somebody must have ___ it too early.",["posted","post","been posted"]],
+["If you'd asked at the front desk, they could have ___ you the right form.",["given","give","gave"]]
+],
+"change":[
+{
+"do":["Say you're almost sure. Use must have.","Diga que você tem quase certeza. Use must have."],
+"items":[
+["I'm sure she missed the deadline.",["She must have missed the deadline."]],
+["I'm sure they changed the rules.",["They must have changed the rules."]],
+["I'm sure he took the wrong folder.",["He must have taken the wrong folder."]]
+]
+},
+{
+"do":["Say it's impossible. Use can't have.","Diga que é impossível. Use can't have."],
+"items":[
+["I'm sure she didn't see the sign.",["She can't have seen the sign."]],
+["I'm sure they didn't count the votes.",["They can't have counted the votes."]],
+["I'm sure he didn't write that report.",["He can't have written that report."]]
+]
+}
+],
+"oral":{
+"do":["Answer with: Yes, he must have...","Responda com: Yes, he must have..."],
+"items":[
+["Paul's desk is empty. Did he go home?","Yes, he must have gone home.","Sim, ele deve ter ido para casa."],
+["Paul's laughing at his phone. Did he read something funny?","Yes, he must have read something funny.","Sim, ele deve ter lido alguma coisa engraçada."],
+["Paul's soaking wet. Did he walk in the rain?","Yes, he must have walked in the rain.","Sim, ele deve ter andado na chuva."],
+["Paul can't stop yawning. Did he sleep badly?","Yes, he must have slept badly.","Sim, ele deve ter dormido mal."],
+["Paul's holding a brand new passport. Did he just get it?","Yes, he must have just gotten it.","Sim, ele deve ter acabado de tirar."],
+["Paul knows the clerk's first name. Has he been here before?","Yes, he must have been here before.","Sim, ele deve ter vindo aqui antes."],
+["Paul threw the form in the trash. Did he make a mistake?","Yes, he must have made a mistake.","Sim, ele deve ter errado alguma coisa."],
+["Paul's smiling at a stamped paper. Did he get the permit?","Yes, he must have gotten the permit.","Sim, ele deve ter conseguido a licença."]
+]
+}
+},
+{
+"name":"He admitted losing it and apologized for being late",
+"en":"Some verbs report what somebody said in one word. Admit, deny and suggest take the -ing form, and refuse takes to. Apologize takes for plus -ing, and accuse takes somebody plus of plus -ing.",
+"pt":"Em vez de repetir a frase inteira, o inglês resume com um verbo: ele admitiu, negou, sugeriu, se recusou. O problema é o que vem depois, porque cada verbo pede uma forma. Admit, deny e suggest pedem -ing; refuse pede to. Sugeriu que eu ligasse é suggested that I call, e sugeriu ligar é suggested calling. Nunca suggested me to call. E acusar alguém de fazer é accuse somebody of doing.",
+"table":[
+["He admitted losing the file.","Ele admitiu ter perdido o arquivo."],
+["She denied opening my mail.","Ela negou ter aberto a minha correspondência."],
+["The clerk suggested coming back on Monday.","O atendente sugeriu voltar na segunda."],
+["They refused to accept a photocopy.","Eles se recusaram a aceitar uma cópia."],
+["I apologized for shouting.","Pedi desculpa por ter gritado."],
+["He accused me of cutting in line.","Ele me acusou de furar a fila."],
+["My lawyer suggested that I write it down.","Minha advogada sugeriu que eu anotasse."]
+],
+"traps":[
+["He suggested me to call the agency.","He suggested that I call the agency.","Suggest não aceita pessoa e to. Use that mais a frase."],
+["She accused him to lie.","She accused him of lying.","Acusar de: accuse somebody of, e o verbo depois leva -ing."],
+["They apologized me for the error.","They apologized to me for the error.","Pede-se desculpa to alguém, for alguma coisa."]
+],
+"drills":[
+["The guard admitted ___ the gate open all night.",["leaving","to leave","leave"]],
+["Julia denied ___ the parking ticket off the windshield.",["taking","to take","take"]],
+["The bank refused ___ me the money back.",["to give","giving","give"]],
+["Oscar apologized ___ so long to answer.",["for taking","of taking","to take"]],
+["My neighbor accused me ___ her newspaper.",["of stealing","for stealing","to steal"]],
+["A: What did the woman at window three say? B: She suggested ___ online next time.",["applying","to apply","apply"]],
+["He suggested that I ___ a copy of everything.",["keep","to keep","keeping"]],
+["The director finally apologized ___ the parents for the confusion.",["to","at","with"]],
+["A: Did Victor admit it? B: No, he denied ___ anything wrong.",["doing","to do","do"]],
+["The inspector refused ___ the building until the exit sign was fixed.",["to approve","approving","approve"]],
+["Sofia can't ___ seen the notice. It went up after she left.",["have","had","to have"]],
+["They accused the company of ___ the report.",["hiding","hide","hid"]]
+],
+"change":[
+{
+"do":["Report it with admit or deny and the -ing form. Start with He or She.","Conte com admit ou deny e o verbo com -ing. Comece com He ou She."],
+"items":[
+["He said, \"Yes, I broke the printer.\"",["He admitted breaking the printer.","He admitted that he had broken the printer.","He admitted he had broken the printer.","He admitted having broken the printer.","He admitted to breaking the printer.","He admitted to having broken the printer.","He admitted that he broke the printer.","He admitted he broke the printer."]],
+["She said, \"No, I didn't touch your papers.\"",["She denied touching my papers.","She denied touching your papers.","She denied having touched my papers.","She denied having touched your papers.","She denied that she had touched my papers.","She denied that she had touched your papers.","She denied she had touched my papers.","She denied she had touched your papers.","She denied that she touched my papers.","She denied that she touched your papers.","She denied she touched my papers.","She denied she touched your papers."]],
+["He said, \"Okay, I forgot the password.\"",["He admitted forgetting the password.","He admitted that he had forgotten the password.","He admitted he had forgotten the password.","He admitted having forgotten the password.","He admitted to forgetting the password.","He admitted that he forgot the password.","He admitted he forgot the password.","He admitted to having forgotten the password."]]
+]
+},
+{
+"do":["Report it with apologized for or refused to.","Conte com apologized for ou refused to."],
+"items":[
+["Emma said, \"Sorry I'm late.\"",["Emma apologized for being late.","She apologized for being late."]],
+["Frank said, \"No, I won't sign it.\"",["Frank refused to sign it.","He refused to sign it."]],
+["The clerk said, \"Sorry for losing your form.\"",["The clerk apologized for losing my form.","The clerk apologized for losing your form.","The clerk apologized for losing the form.","The clerk apologized for having lost my form.","The clerk apologized for having lost your form.","The clerk apologized for having lost the form."]]
+]
+}
+],
+"oral":{
+"do":["Report what they said. Start with He.","Conte o que a pessoa disse. Comece com He."],
+"items":[
+["Ben said, \"I'm sorry I shouted.\"","He apologized for shouting.","Ele pediu desculpa por ter gritado."],
+["Ben said, \"I won't pay that fine.\"","He refused to pay that fine.","Ele se recusou a pagar aquela multa."],
+["Ben said, \"Let's ask at the front desk.\"","He suggested asking at the front desk.","Ele sugeriu perguntar na recepção."],
+["Ben said, \"You opened my letter!\"","He accused me of opening his letter.","Ele me acusou de ter aberto a carta dele."],
+["Ben said, \"Yes, I lost the receipt.\"","He admitted losing the receipt.","Ele admitiu ter perdido o recibo."],
+["Ben said, \"I didn't park there.\"","He denied parking there.","Ele negou ter estacionado lá."],
+["Ben said, \"Let's file a complaint.\"","He suggested filing a complaint.","Ele sugeriu registrar uma reclamação."],
+["Ben said, \"Sorry I forgot your birthday.\"","He apologized for forgetting my birthday.","Ele pediu desculpa por ter esquecido o meu aniversário."]
+]
+}
+}
+],
 "sound":{
 "name":"shoulda, coulda, mighta",
 "en":"In fast speech should have becomes should've or shoulda. The have is very short and weak.",
 "pt":"Não fale o have inteiro. Junte-o ao verbo anterior como um \"a\" bem fraquinho: \"xúda\", \"cúda\", \"máira\". O l de should, could e would é mudo. A diferença entre \"You should call\" e \"You should've called\" está nesse sonzinho e no final do verbo, então não engula nenhum dos dois.",
-"pairs":[["You should've called.","You should call."],["I could've won.","I could win."],["They might've left.","They might leave."],["We should've asked.","We should ask."],["She would've paid.","She would pay."],["He could've driven.","He could drive."]],
+"pairs":[
+["You should've called.","You should call."],
+["I could've won.","I could win."],
+["They might've left.","They might leave."],
+["We should've asked.","We should ask."],
+["She would've paid.","She would pay."],
+["He could've driven.","He could drive."]
+],
 "say":["I should've known.","You could've warned me.","It might've been the dog.","We shouldn't have waited so long.","I would've come if you'd asked, but you should've asked sooner."]
 },
 "story":{
@@ -107,11 +308,439 @@
 ["What did she do after sending the message?",["She admitted it to her boss.","She blamed a child.","She quit."],""],
 ["Why did the boss have trouble with the calendar?",["He needed glasses.","He was too busy.","He used an old phone."],""],
 ["How did it end for Amara?",["She got more money and a new task.","She lost her job.","Her friend sent the message again."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"phone call",
+"title":"Rejected, approved, and lost",
+"intro":["Sam calls the city permit office about some parcel lockers for his building. He has just had bad news by mail. Find out: what really happened to his request?","O Sam liga para o setor de licenças da prefeitura sobre uns armários de encomendas para o prédio dele. Ele acaba de receber uma má notícia pelo correio. Descubra: o que aconteceu de verdade com o pedido dele?"],
+"people":{"Clerk":"priya","Sam":"sam"},
+"before":[
+["permit","licença, alvará"],
+["locker","armário com chave"],
+["clerk","atendente, funcionário"],
+["hallway","corredor"],
+["envelope","envelope"]
+],
+"lines":[
+["Clerk","City permit office, this is Dana. How can I help?",""],
+["Sam","Hi. My name's Sam Torres. I've got a letter here that says you rejected my request.",""],
+["Clerk","Okay. What was the request for?",""],
+["Sam","Parcel lockers. In the lobby of my building. Twelve little metal doors, that's all.",""],
+["Clerk","And the reason on the letter?",""],
+["Sam","It doesn't give one. It says \"rejected under current policy,\" and then there's a signature I can't read.",""],
+["Clerk","Right. I'm only the clerk, but can I ask why it's urgent? You sound a bit, um...",""],
+["Sam","Desperate? The company holds our order until Friday. No permit in black and white, no lockers.",""],
+["Sam","And people keep leaving boxes in the hallway, and the boxes keep walking away.",""],
+["Sam","Mrs. Adams on the third floor has lost a pair of boots and a birthday cake.",""],
+["Clerk","A cake? Somebody took a cake?",""],
+["Sam","It was in the hallway for twenty minutes.",""],
+["Clerk","I see. Give me a second. Torres, Torres... Here you are. Oh. That's odd.",""],
+["Sam","Odd good or odd bad?",""],
+["Clerk","You applied twice.",""],
+["Sam","I didn't apply twice. I... Okay. Your website froze, so I may have clicked the button again.",""],
+["Clerk","You must have, because there are two files. The system rejected the second one as a copy.",""],
+["Sam","A copy. So what happened to the first one?",""],
+["Clerk","The first one was approved. Last week.",""],
+["Sam","You're kidding! Then why did nobody tell me?",""],
+["Clerk","Somebody did. We sent the permit on Monday, in a brown envelope, by courier. Forty-two Pine Road.",""],
+["Sam","That's my old place. I moved out in April.",""],
+["Clerk","Then you can't have received it.",""],
+["Sam","No. And for the record, I gave you the new address. So can you admit that one's your mistake?",""],
+["Clerk","I'm not going to pass the buck. It looks as if somebody used your old file. That's on us.",""],
+["Sam","Thank you. Wow. I didn't expect that.",""],
+["Clerk","Don't get used to it. We're not all like that up here.",""],
+["Clerk","The trouble is, it's marked as delivered. Somebody signed for it.",""],
+["Sam","Who? The new tenant?",""],
+["Clerk","It just says S. Torres.",""],
+["Sam","That's impossible. I haven't been there since... Wait. What day did you say?",""],
+["Clerk","Monday. A little after four.",""],
+["Sam","Monday. Pine Road. Oh, no. I deliver packages. That's my Monday route.",""],
+["Clerk","Sorry, are you telling me you delivered it?",""],
+["Sam","I can't have. I'd have seen my own name! Unless it was raining, and I had sixty stops, and...",""],
+["Clerk","Was it raining?",""],
+["Sam","It was pouring. Nobody answered, so I signed and left it with the lady next door.",""],
+["Clerk","So you signed for your own letter and then gave it away.",""],
+["Sam","Please don't put that in the file.",""],
+["Clerk","I don't have to. You've just told me on a recorded line.",""],
+["Sam","Oh, great. So what do I do? Apply a third time and jump through hoops all over again?",""],
+["Clerk","Please don't. That's how we got here.",""],
+["Clerk","Go knock on her door, Mr. Torres. If she's lost it, call me back and I'll print you another one.",""],
+["Sam","You could've said that first!",""],
+["Clerk","And miss the story?",""]
+],
+"gist":[
+["What is the clerk like on the phone?",["Helpful, and ready to admit a mistake","Cold, and unwilling to check anything","Confused, and unsure of the rules"],"Como é a atendente ao telefone?"],
+["How does the call end for Sam?",["His permit exists, and he has to go and find it","His permit is refused, and he has to apply again","His permit is delayed until the lockers arrive"],"Como a ligação termina para o Sam?"]
+],
+"detail":[
+["What does Sam say the letter is missing?",["The reason for the decision","The date of the decision","The signature of an official"],"O que o Sam diz que falta na carta?",4,5],
+["Why is Friday important?",["The company won't keep the order after that","The office stops taking requests after that","The building gets a new policy after that"],"Por que sexta-feira é importante?",6,11],
+["Why was one request rejected?",["The system took it for a repeat","The website showed an old policy","The form didn't have a signature"],"Por que um dos pedidos foi recusado?",14,18],
+["Whose mistake is the wrong address?",["The office's","Sam's","The courier company's"],"De quem é o erro do endereço?",20,24],
+["What does Sam realize?",["He delivered the letter himself","His neighbor signed with his name","The new tenant threw the letter out"],"O que o Sam percebe?",30,37],
+["What should Sam do first now?",["Visit the woman next door","Print a second copy at home","Send the clerk a complaint"],"O que o Sam deve fazer primeiro agora?",38,43]
+],
+"catch":[
+[3,"that's all"],
+[12,"Give me a"],
+[16,"must have"],
+[22,"can't have received"],
+[30,"did you say"],
+[43,"could've said that"]
+],
+"fast":[
+[16,"must have","mâs-tav","O have depois de must é fraco, sem h, e gruda no t: parece uma palavra só."],
+[43,"could've","ku-dav","Could have vira could've: um d rápido e um av fraco. O l de could não se pronuncia."],
+[12,"Give me a","gui-mi-a","Na fala bem informal, o v de give some antes do m (tem gente que até escreve gimme), e o a fraco gruda em me."]
+],
+"talk":[
+["Have you ever had to deal with an office to get something done? What happened?","","Yes, when I needed a new student bus card. They sent me from one window to another, and each person passed the buck. In the end it turned out my photo was the wrong size. Someone could've told me that on the first day.",""],
+["When a mistake is partly yours, do you admit it straight away? Why?","","Usually, yes, although not always fast enough. If I deny it and people find out later, it looks much worse. I once blamed the printer for a late project, and then my brother mentioned that I hadn't even started it.",""]
+]
+},
+{
+"kind":"radio news",
+"title":"A problem on Ocean Avenue",
+"intro":["A news reader on a city radio station reports on some brand-new bus shelters. Something has gone wrong with them. Find out: who is responsible?","Uma locutora de uma rádio da cidade dá a notícia sobre uns pontos de ônibus novinhos. Alguma coisa deu errado com eles. Descubra: quem é o responsável?"],
+"people":{"News reader":"maya"},
+"before":[
+["bus shelter","ponto de ônibus coberto"],
+["to face","estar virado para"],
+["puddles","poças d'água"],
+["drawing","desenho, planta"],
+["upside down","de cabeça para baixo"]
+],
+"lines":[
+["News reader","Good evening. It's six o'clock, and this is the city news.",""],
+["News reader","The mayor apologized this afternoon for the thirty new bus shelters on Ocean Avenue.",""],
+["News reader","They were officially opened on Monday, with a ribbon, a band and a long speech.",""],
+["News reader","The mayor called them \"a small step for the city and a big one for anyone who waits in the rain.\"",""],
+["News reader","There was just one problem. Every single shelter was installed facing the wall.",""],
+["News reader","Passengers have to squeeze in sideways, and they can't see the bus coming.",""],
+["News reader","One man waited at the Fifth Street stop for forty minutes while three buses drove straight past him.",""],
+["News reader","The drivers say they didn't know anyone was in there.",""],
+["News reader","So who's to blame? We asked around.",""],
+["News reader","The transportation department denies designing them that way. It suggests the building company must have misread the plan.",""],
+["News reader","The company refuses to accept that. Its manager says, and I quote, \"We followed the drawing strictly.\"",""],
+["News reader","He also suggested asking the city inspector, who approved the work on Friday.",""],
+["News reader","The inspector admits approving it. However, she says she was asked to check the screws, not the direction.",""],
+["News reader","The screws, we're happy to report, are excellent.",""],
+["News reader","One council member has accused the mayor's office of rushing the whole process before the holidays.",""],
+["News reader","The mayor's office calls that nonsense.",""],
+["News reader","Mayor Collins himself sounded less sure. \"It's an unfortunate error,\" he told reporters. \"We will turn them around.\"",""],
+["News reader","Asked how much that would cost, he said, \"Not much,\" and then asked a clerk, who said, \"Quite a lot.\"",""],
+["News reader","And you'd think that would be the end of it. Well, it isn't.",""],
+["News reader","This afternoon more than two hundred people signed a request to leave the shelters exactly where they are.",""],
+["News reader","Why? It rained on Tuesday, and Ocean Avenue has some very deep puddles.",""],
+["News reader","One woman told us, \"For the first time in nine years, a truck went by and I stayed dry.\"",""],
+["News reader","She has no wish to see the bus, she says. She can hear it.",""],
+["News reader","So the city now has to choose between shelters you can use and shelters people like.",""],
+["News reader","The council will discuss it next week, unless the meeting is postponed again.",""],
+["News reader","It has already been postponed twice this month, once because nobody could find the key to the meeting room.",""],
+["News reader","Just before we went on air, we got hold of a copy of the original drawing.",""],
+["News reader","It shows the shelters facing the wall. So the company can't have misread it.",""],
+["News reader","There's one signature at the bottom. It's hard to make out, but it looks like... yes. It's the mayor's.",""],
+["News reader","We called his office again. A spokesman says the mayor may have been holding the page upside down.",""],
+["News reader","Surely there's a form for that.",""],
+["News reader","Coming up after the break: your weekend weather.",""]
+],
+"gist":[
+["What is the news story about?",["Bus shelters that were put in the wrong way round","Bus shelters that were damaged by a heavy storm","Bus shelters that cost more than the city planned"],"Sobre o que é a notícia?"],
+["What makes the story more complicated?",["Many people want to keep the mistake","Many people want the mayor to resign","Many people want the old stops back"],"O que complica a história?"]
+],
+"detail":[
+["What is the problem for passengers?",["They can't watch for the bus","They can't stay out of the rain","They can't find a place to sit"],"Qual é o problema para os passageiros?",1,7],
+["What does the transportation department suggest?",["The builders read the plan wrong","The inspector never saw the work","The council hurried the process"],"O que o departamento de transportes sugere?",8,10],
+["What does the inspector admit?",["Approving the work","Choosing the direction","Forgetting the screws"],"O que a fiscal admite?",11,15],
+["What does the mayor promise to do?",["Turn the shelters around","Punish the building company","Ask the public what they want"],"O que o prefeito promete fazer?",16,18],
+["Why does one woman like the shelters now?",["They keep the splashes off her","They are warmer than before","They are closer to her house"],"Por que uma mulher gosta dos pontos agora?",19,22],
+["What does the drawing show?",["The error was on the plan the mayor signed","The company changed the plan after Friday","The inspector signed the plan for the mayor"],"O que a planta mostra?",26,29]
+],
+"catch":[
+[5,"have to"],
+[10,"refuses to accept"],
+[12,"was asked to"],
+[18,"it isn't"],
+[26,"we got hold of"],
+[29,"may have been"]
+],
+"fast":[
+[5,"have to","haf-ta","Antes de to, o v de have vira f: haf-ta."],
+[29,"may have been","mei-av-bin","Have no meio fica fraco, sem h: av. E been soa como bin."],
+[26,"got hold of","gót-hou-dav","O d de hold gruda em of, e o f de of soa como v: hou-dav."]
+],
+"talk":[
+["Which mistake in your city or neighborhood would you report on the news?","","There's a crosswalk near my school that leads straight into a fence. Someone must have painted it without looking. People cross there anyway and walk along the road, which is risky. I'd ask the city who approved it and when they're going to move it.",""],
+["Should public officials apologize for mistakes like this one? Why?","","Yes, I think they should, as long as they also fix the problem. An apology costs nothing, so it isn't enough. What I can't stand is when every department suggests that another one did it and nothing happens for months.",""]
+]
+}
+],
+"reading":{
+"kind":"letter",
+"title":"Application number four one seven",
+"head":[
+["From","City Office of Parks and Public Land"],
+["To","The Garden Committee, Hillside School"],
+["Subject","Your application for a school garden"]
+],
+"voice":"george",
+"text":[
+["Dear Members of the Committee, we write with reference to your request, received on March 3rd, to create a vegetable garden on the strip of public land behind your gymnasium. We regret to inform you that your application has been rejected.",""],
+["We wish to stress that the Office found your project admirable. The drawings were clear, the budget was reasonable, and the letter from your youngest gardener, in which she promises to water the tomatoes \"even on boring days,\" was read aloud at our meeting. Two inspectors asked for a copy.",""],
+["Unfortunately, section seven of Form G requires three signatures: that of the school principal, that of the committee chair, and that of an adult who will be responsible for the land during the summer. Your form carries two. The third line is empty, except for a small drawing of a carrot.",""],
+["We understand that the person concerned may have been on leave, or may simply have turned the page too quickly. Surely no one left the line blank deliberately. Nevertheless, our policy does not allow a clerk to approve an incomplete form, nor to add a signature on anyone's behalf, however obvious the intention may be.",""],
+["Several of your supporters may wonder whether an official could simply telephone the missing person and ask. We have asked ourselves the same question. The answer is that a voice on the telephone is not a signature, and that the last clerk who accepted one later discovered that he had been speaking to somebody's older brother.",""],
+["We cannot say who was responsible for checking the form before it was sent. It may have been the secretary, the chair or all of you, each assuming that another person had done it. That is a matter for your committee, and we suggest that you settle it kindly.",""],
+["Your committee has the right to appeal. An appeal is not a new application and will not be placed at the back of the line. To appeal, please send the following documents to the Appeals Clerk, Room two oh four, City Hall:",""],
+["1. A copy of this letter.",""],
+["2. A new Form G with all three signatures in blue or black ink. The Office does not accept green, even for gardens.",""],
+["3. A written statement, no longer than one page, explaining why the signature was missing. Please do not suggest that the Office lost it. We have checked.",""],
+["4. A map showing the exact position of the garden, the nearest water tap and any trees. A photograph may be attached but cannot replace the map.",""],
+["All documents must reach us by 5:00 p.m. on April 15th. The Committee for Public Land meets on April 22nd and will not meet again until September. Appeals that arrive late, even by one day, will be postponed until then, which in practice means that nothing can be planted until the following spring.",""],
+["Please note that we cannot accept documents by telephone. We are aware that this sounds obvious. Nor can we accept a voice message in which all three signers say that they agree, although we did find last month's example very cheerful.",""],
+["You may have heard that digging can begin while an appeal is being considered. This is not the case. It is strictly forbidden to plant, dig or place any container on public land without written approval. Last year one school admitted planting potatoes \"just to test the soil\" and was asked to remove every one of them.",""],
+["Should you require help, our clerk, Ms. Rita Evans, is available on Mondays from nine to eleven. She has offered to check your documents before you officially hand them in. We strongly recommend accepting this offer. She has been known to find empty lines that three other people missed.",""],
+["We look forward to receiving your appeal and, we hope, to tasting your tomatoes.",""],
+["Sincerely, Martin Stone, Deputy Director",""],
+["Copy to: The Principal, Riverside School, 18 Canal Road",""]
+],
+"before":[
+["application","pedido formal, requerimento"],
+["reject","rejeitar"],
+["appeal","recorrer; recurso"],
+["on behalf","em nome de"],
+["postpone","adiar"],
+["approval","aprovação"]
+],
+"gist":[
+["What is the main purpose of the letter?",["To refuse a plan for now and explain how to try again","To close the matter because the land cannot be used","To approve a plan on condition that rules are followed"],"Qual é o principal objetivo da carta?"],
+["What does the Office seem to think of the idea itself?",["It likes it, but it cannot ignore its own rules.","It doubts that children can look after a garden.","It finds it too expensive for a piece of public land."],"O que o órgão parece achar da ideia em si?"]
+],
+"detail":[
+["What was wrong with the school's form?",["One person who had to sign it had not done so.","It was signed with the wrong color of ink.","It arrived without any drawings of the garden."],"O que havia de errado no formulário da escola?",2],
+["What can a clerk not do, even when the school's wishes are clear?",["Complete the form for the school","Read the school's letters in a meeting","Give advice before a form is handed in"],"O que um funcionário não pode fazer, mesmo quando a vontade da escola é clara?",3],
+["Why is it good news that an appeal is not a new application?",["The school will not have to wait its turn all over again.","The school will not have to get any signatures this time.","The school will be able to start digging immediately."],"Por que é uma boa notícia o recurso não ser um novo pedido?",6],
+["What should the written explanation avoid?",["Blaming the city office for the problem","Saying that somebody made a mistake","Mentioning the empty line on the form"],"O que a explicação por escrito deve evitar?",9],
+["What would happen if the papers arrived on April 16th?",["The garden would have to wait until next spring.","The appeal would be refused and could not be sent again.","The committee would look at them one week later."],"O que aconteceria se os documentos chegassem em 16 de abril?",11],
+["Why does the writer mention the potatoes?",["To show that early planting will be punished","To show that the soil in the area is poor","To show that other schools have good gardens"],"Por que o autor menciona as batatas?",13],
+["What is odd about the end of a letter that is so careful?",["The copy goes to a different school.","The director forgets to sign his name.","The deadline is given to the wrong person."],"O que há de estranho no fim de uma carta tão cuidadosa?",17]
+],
+"truth":[
+["Somebody had drawn a vegetable where a name should have been.","","true","The third line is empty, except for a small drawing of a carrot."],
+["The school principal is the person who forgot to sign.","","not said","The letter says the form has two signatures, but not which one is missing."],
+["A good photograph can be sent instead of a map.","","false","A photograph may be attached but cannot replace the map."],
+["The committee that decides meets every month.","","false","After April it will not meet again until September."],
+["Ms. Evans is willing to look at the papers before they are delivered.","","true","She has offered to check the documents before they are officially handed in."]
+],
+"guess":[
+["on leave",3,["away from work with permission","angry about the whole plan","too busy in the office to think"]],
+["incomplete",3,["with something missing","written too quickly","not honest"]],
+["blank",3,["with nothing written on it","crossed out in ink","signed by the wrong person"]],
+["available",14,["free to see people","paid to check mistakes","famous for something"]]
+],
+"talk":[
+["Have you ever had something refused because of one small detail?","","Yes, I have. I tried to get a student bus card and they rejected it because my photo had a colored background. I couldn't believe it. I had to take another one and wait three more weeks. I must have read the instructions too fast, to be honest.",""],
+["Are strict rules about forms useful or just annoying?","","I think they're a bit of both. If clerks could change forms, people might cheat, so some rules make sense. But they should be able to call you and let you fix a small mistake. It's silly to lose a whole year because of one missing name.",""]
+]
+},
+"writing":{
+"kind":"complaint",
+"title":["The claim that never arrived","O pedido de seguro que nunca chegou"],
+"situation":["Renata Silva sent her insurance company a claim for a ruined laptop. Three weeks later they say they never received it, but she can prove that they did.","A Renata Silva mandou à seguradora um pedido de reembolso por um laptop estragado. Três semanas depois, eles dizem que nunca receberam, mas ela pode provar que receberam."],
+"model":[
+["Say who you are and what you are complaining about.","Diga quem você é e do que está reclamando.","Dear Claims Manager, I am writing to complain about the way my claim, number four eight two, has been handled. Yesterday I was told that your company had never received it. This is not correct."],
+["Give the facts in order, with dates.","Conte os fatos em ordem, com datas.","On March 3rd, water from a broken pipe damaged my laptop. Two days later, I uploaded the claim form, three photos and the repair estimate to your website. At 9:14 that evening, I received an automatic email confirming that all five files had arrived."],
+["Say what must have happened, without attacking anyone.","Diga o que deve ter acontecido, sem atacar ninguém.","I can only assume that the documents must have been saved under the wrong number, or that someone may have closed the case by mistake. They cannot simply have disappeared."],
+["Say exactly what you want and by when.","Diga exatamente o que você quer e até quando.","I would therefore ask you to find my claim, confirm this in writing and give me a decision by April 26th. I have attached a copy of your confirmation email. For the record, I have also kept the laptop, which still smells like a wet dog."],
+["Close formally.","Encerre formalmente.","I look forward to your reply. Sincerely, Renata Silva"]
+],
+"modelPt":"",
+"phrases":[
+["I am writing to complain about...","Escrevo para reclamar de..."],
+["I was told that...","Me disseram que..."],
+["I have attached a copy of...","Anexei uma cópia de..."],
+["I can only assume that...","Só posso supor que..."],
+["For the record, ...","Que fique registrado, ..."],
+["I would therefore ask you to...","Peço, portanto, que vocês..."],
+["If I do not hear from you by..., I will file a formal complaint.","Se eu não tiver resposta até..., vou registrar uma reclamação formal."],
+["I look forward to your reply.","Aguardo sua resposta."]
+],
+"correct":[
+["I am writing for complain about your service.",["I am writing to complain about your service."],"Para dizer a finalidade, o inglês usa to + verbo, nunca for + verbo."],
+["I sent the form before two weeks.",["I sent the form two weeks ago."],"Há duas semanas, contando de hoje, é two weeks ago. O ago vem depois do tempo."],
+["Someone must has deleted my file.",["Someone must have deleted my file."],"Depois de must vem sempre have, nunca has: must have + particípio."],
+["I am attaching an copy of the receipt.",["I am attaching a copy of the receipt.","I am attaching the copy of the receipt."],"Copy começa com som de consoante, então é a copy."],
+["I have not received no answer.",["I have not received any answer.","I have received no answer.","I have not received an answer.","I have not received any answers.","I have received no answers."],"Em inglês, uma negação basta: not ... any ou no."],
+["I am waiting your reply.",["I am waiting for your reply.","I am awaiting your reply.","I am waiting on your reply."],"Esperar alguma coisa é wait for something."]
+],
+"change":[
+{
+"do":["Make it formal. Start with: I would be grateful if you could...","Deixe formal. Comece com: I would be grateful if you could..."],
+"items":[
+["Check my file.",["I would be grateful if you could check my file."]],
+["Send me a written answer.",["I would be grateful if you could send me a written answer.","I would be grateful if you could send a written answer to me."]],
+["Explain what happened.",["I would be grateful if you could explain what happened."]]
+]
+},
+{
+"do":["Guess about the past. Use must have.","Faça uma suposição sobre o passado. Use must have."],
+"items":[
+["I am sure someone lost my form.",["Someone must have lost my form."]],
+["I am sure you received my email.",["You must have received my email."]],
+["I am sure there was a mistake.",["There must have been a mistake."]]
+]
+}
+],
+"plan":[
+["What did you send, to whom and when?","O que você mandou, para quem e quando?"],
+["What proof do you have?","Que prova você tem?"],
+["What must or may have happened?","O que deve ou pode ter acontecido?"],
+["What exactly do you want now, and by what date?","O que exatamente você quer agora, e até que data?"]
+],
+"task":["A sports club, a music school or an online course says you never signed up, and your place has been given to someone else. You have proof that you did. Write a formal complaint.","Um clube, uma escola de música ou um curso online diz que você nunca se inscreveu, e sua vaga foi para outra pessoa. Você tem provas de que se inscreveu. Escreva uma reclamação formal."],
+"length":[140,190],
+"use":["I am writing to complain","was told","must have","I would therefore ask you","attached"],
+"check":[
+["Are the facts in order, each with a date or a time?","Os fatos estão em ordem, cada um com data ou hora?"],
+["Is your proof named and attached?","A sua prova está citada e anexada?"],
+["Did you guess what happened without calling anyone a liar?","Você supôs o que aconteceu sem chamar ninguém de mentiroso?"],
+["Can the reader see exactly what you want and by when?","Quem lê vê exatamente o que você quer e até quando?"],
+["Did you avoid short forms such as don't and can't?","Você evitou formas curtas como don't e can't?"]
+],
+"sample":"Dear Ms. Carter,\n\nI am writing to complain about my place on the Saturday swimming course. When I arrived at the pool last week, I was told that I had never signed up and that the group was already full.\n\nIn fact, I filled in the online form on January 12th, the day registration opened. I paid the fee of $45 the same afternoon, and your office sent me a receipt with my name and the course number on it.\n\nI can only assume that the payment must have been recorded, but my name was not added to the list. Someone may have copied the list before it was complete.\n\nI would therefore ask you to give me back my place before the second class on Saturday. If that is really impossible, I expect a full refund and the first place in the next group. I have attached the receipt and a screenshot of the form. For the record, I have already bought new goggles.\n\nSincerely,\nPedro Lee",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["No pass, no entry","Sem crachá, não entra"],
+"partner":"walter",
+"name":"Guard",
+"place":["You're at the front gate of a building. Your exam or meeting starts in five minutes, and your entry pass is at home.","Você está no portão de um prédio. A sua prova ou reunião começa em cinco minutos, e o seu crachá ficou em casa."],
+"goal":["Get inside without the pass.","Consiga entrar sem o crachá."],
+"swap":["Greet them, stop them at the gate, and ask to see their pass.","Say that is a problem, and ask where the pass is now.","Ask if someone could deliver it here within a few minutes.","Say you understand, but the rule is strict: without a pass, nobody enters.","Say maybe, and ask what they are carrying that shows their name.","Say it helps but is not enough. Ask who inside can confirm their identity.","Say you could try, but ask how to explain breaking a rule to your boss.","Offer a visitor's slip. Tell them to sign and write down what happened.","Tell them to run instead of thanking you, and bring the pass tomorrow."],
+"turns":[
+["Morning! Hold on there. I need to see your pass before you go through that gate.","",["Explain that you don't have it and why you're in a hurry.",""],"I'm really sorry, I haven't got it with me, and my exam starts in five minutes.",""],
+["No pass? Well, that's a problem. Any idea where it is right now?","",["Guess where it must be, or where it can't be.",""],"I must have left it on the kitchen table. It can't be in my bag, I've checked twice.",""],
+["Hmm. Is there anybody who could bring it over in the next few minutes?","",["Answer and explain why that will or won't work.",""],"My dad could, but it'd take him half an hour, and I haven't got that long.",""],
+["I hear you. But the policy is strictly no pass, no entry. I didn't write it.","",["Admit it's your mistake and ask for another way to prove who you are.",""],"It's completely my fault, I admit that. Is there another way to prove who I am?",""],
+["There might be. What have you got on you with your name on it?","",["Say what you can show him, even on your phone.",""],"I've got my ID card, and there's an email on my phone with my name and today's time.",""],
+["Let's see. Hmm. That's a start, but it isn't a pass. Who inside can speak for you?","",["Name someone he could call, or suggest where he could check.",""],"You could call Ms. Parker in the office. Or check the list, my name must be on it.",""],
+["I could try. If I break a rule for you, what do I tell my boss?","",["Suggest what he can say, or promise something.",""],"Tell him you checked my name properly. And I promise I'll show you the pass tomorrow.",""],
+["All right. I'll give you a visitor's slip. Sign here and write what happened. For the record.","",["Agree and say in one sentence what you'll write.",""],"Sure. I'll write that I forgot my pass at home and you checked who I am. Thank you so much!",""]
+],
+"end":["Don't thank me, run! And tomorrow I want to see that pass.",""]
+},
+{
+"title":["The policy started too late","A apólice começou tarde demais"],
+"partner":"priya",
+"name":"Agent",
+"place":["You're at an airport on a trip. You call your travel insurer and hear that your policy started a day late.","Você está num aeroporto, viajando. Você liga para a seguradora e descobre que a sua apólice começou um dia atrasada."],
+"goal":["Stay calm and get the date checked and corrected.","Mantenha a calma e consiga que a data seja conferida e corrigida."],
+"swap":["Answer the phone for the travel insurance company and offer help.","Say the policy began only this morning, so yesterday's problem is not covered.","Say your computer has today as day one. Ask if they made a typing mistake.","Accept that, and ask for their own explanation of what happened.","Say that, whatever the reason, you have no permission to change dates.","Say your supervisor is busy in a meeting, maybe for quite some time.","Agree to do it, and ask what they want you to tell her.","Mention they can complain officially if she says no. Ask if they need anything more.","Give the reference number 427B, tell them to save the email, and wish a good flight."],
+"turns":[
+["Travel insurance, how can I help you today?","",["Say you need help with a claim from yesterday.",""],"Hello. I need help with a claim. My suitcase was damaged yesterday and I want to report it.",""],
+["I've got your file open. I'm afraid your policy only started this morning, so yesterday isn't covered.","",["Say that can't be right and say when you bought it.",""],"That can't be right. I bought it two weeks ago, and it should've started yesterday.",""],
+["I understand, but our system shows today as the first day. Could you have typed the wrong date?","",["Answer calmly and say what proof you have.",""],"I don't think so. I've got the confirmation email, and it says yesterday in black and white.",""],
+["Right. Then what do you think happened?","",["Guess what must or may have happened.",""],"Someone must have entered the wrong date in your system, or the application may have been processed late.",""],
+["Either way, I'm not allowed to change dates myself.","",["Ask politely to speak to a supervisor.",""],"I see. Could I speak to your supervisor, then, so somebody can check it?",""],
+["My supervisor could, but she's in a meeting. It might drag on for a while.","",["Say you can't wait long and suggest another solution.",""],"My flight leaves in an hour. Could you send her the email now and call me back?",""],
+["I can do that. What exactly should I tell her you want?","",["Say clearly what you want.",""],"I'd like the start date corrected and my claim accepted. And I'd like it confirmed in writing.",""],
+["Noted. If she rejects the request, you can file a complaint. Is there anything else?","",["Say what you'll do, and ask for a reference number.",""],"If she does, I'll definitely file one. Could you give me a reference number for this call?",""]
+],
+"end":["Your reference number is four, two, seven, B. Keep that email safe, and have a good flight.",""]
+}
+],
+"fluency":{
+"questions":[
+["Which rule at home did you break the most as a kid?","","No food in bed. My mom must have found crumbs every single week.",""],
+["When you make a mistake, do you own up straight away?","","Usually, if somebody might get blamed for it. If it's only my problem, I take my time.",""],
+["Do you read the terms before you click accept?","","Never. I may have promised somebody my house by now.",""],
+["What's the worst kind of form you've ever had to fill in?","","Anything that asks for the same address three times and then says there's an error.",""],
+["Are you the one who complains when something's wrong, or do you let it go?","","I let it go, and then I complain about it at home for a week.",""],
+["If you were mayor for a day, what would you forbid?","","Parking on the sidewalk. People in wheelchairs shouldn't have to go out into the street.",""],
+["What makes an apology sound real to you?","","No excuses. When somebody adds \"but\", I stop listening.",""],
+["Have you ever been blamed for something you didn't do?","","Yes, a broken window at school. I wasn't even there, but I'd broken one before, so they guessed.",""]
+],
+"talk":{
+"topic":["A rule I thought was nonsense, and now think is right","Uma regra que eu achava besteira e hoje acho certa"],
+"points":[
+["The rule and where you heard it","A regra e onde você a ouviu"],
+["Why it annoyed you","Por que ela te irritava"],
+["What happened to change your mind","O que aconteceu para você mudar de ideia"],
+["What you think about it now","O que você pensa dela agora"]
+],
+"useful":[
+["I used to think it was complete nonsense.","Eu achava que era pura besteira."],
+["The rule says you have to...","A regra diz que você tem que..."],
+["I didn't see the point until...","Não via sentido até que..."],
+["I must have looked really foolish.","Devo ter feito um papel bem ridículo."],
+["For the record, I now think...","Que fique registrado: hoje eu acho..."]
+],
+"model":"I'm Ruth, I'm thirty-four, and I go climbing twice a week in Toronto. At my gym there's a strict rule: before you leave the ground, your partner has to check your knot. Every single time. I thought it was nonsense. I'd been climbing for eight years, and some kid who started in March was supposed to inspect me? I used to hold out the rope and roll my eyes. Then one evening the kid, Lucas, looked at it and said, \"Sorry, I think that's wrong.\" I almost told him it couldn't be. It was. I must have stopped halfway to answer a message, and I never finished tying it. I didn't say much. I tied it again, climbed badly, and bought him a sandwich afterwards. Now I'm the most annoying person there. If you skip the check, I'll call you back down, and I don't care how long you've been climbing.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Your group got a bad grade because the project was handed in late. Talk about what went wrong without a fight.","pt":"Seu grupo tirou nota baixa porque o trabalho foi entregue atrasado. Converse sobre o que deu errado sem brigar.","ask":["What happened with the project?","Was it anybody's fault?","What should you have done differently?"],"model":"We handed it in two days late, so we lost a lot of points. I don't want to blame anyone. Obviously, Pedro should have sent his part earlier, but I assumed he was working on it and I never asked. That was careless. I could have checked on Monday. In hindsight, we should have made a plan with dates. I feel a bit guilty, to be honest. Next time I won't let the group down, and I'll ask the teacher for help before it's too late."},
-"adult":{"task":"You missed an important deadline at work. Explain it to your manager and suggest how to fix it.","pt":"Você perdeu um prazo importante no trabalho. Explique ao seu gestor e sugira como resolver.","ask":["Can you tell me why the report wasn't ready?","Could you have done anything to avoid it?","How are you going to make up for it?"],"model":"I want to own up to this: it was my fault. I assumed the numbers from the sales team would arrive on Friday, and they didn't. I should have warned you that same day, but I ignored the problem and hoped it would go away. In hindsight, that was a mistake. To make up for it, I'll finish the report today and send it to you before five. From now on, I'll check everything two days early. I've learned the hard way, and I won't let you down again."},
+"teen":{
+"task":"Your group got a bad grade because the project was handed in late. Talk about what went wrong without a fight.",
+"pt":"Seu grupo tirou nota baixa porque o trabalho foi entregue atrasado. Converse sobre o que deu errado sem brigar.",
+"ask":["What happened with the project?","Was it anybody's fault?","What should you have done differently?"],
+"model":"We handed it in two days late, so we lost a lot of points. I don't want to blame anyone. Obviously, Pedro should have sent his part earlier, but I assumed he was working on it and I never asked. That was careless. I could have checked on Monday. In hindsight, we should have made a plan with dates. I feel a bit guilty, to be honest. Next time I won't let the group down, and I'll ask the teacher for help before it's too late."
+},
+"adult":{
+"task":"You missed an important deadline at work. Explain it to your manager and suggest how to fix it.",
+"pt":"Você perdeu um prazo importante no trabalho. Explique ao seu gestor e sugira como resolver.",
+"ask":["Can you tell me why the report wasn't ready?","Could you have done anything to avoid it?","How are you going to make up for it?"],
+"model":"I want to own up to this: it was my fault. I assumed the numbers from the sales team would arrive on Friday, and they didn't. I should have warned you that same day, but I ignored the problem and hoped it would go away. In hindsight, that was a mistake. To make up for it, I'll finish the report today and send it to you before five. From now on, I'll check everything two days early. I've learned the hard way, and I won't let you down again."
+},
 "role":["someone who forgot to book the place for a friend's party","the friend whose party it is, very disappointed","explain what happened, own up to it, say what you should have done and offer a way to make up for it"]
 },
-"write":["Write a message apologizing for a mistake you made. Say what you should have done.","Escreva uma mensagem pedindo desculpas por um erro que você cometeu. Diga o que você deveria ter feito.","Hi Julia, I'm so sorry about Saturday. It was completely my fault. I assumed the show started at nine and I didn't check the tickets. I should have looked, and I could have called you when I saw the time. You waited outside in the cold, and you had every right to be angry. I don't want to blame the traffic or anything else. I'd love to make up for it. Can I take you out for dinner this week? I promise I'll check the tickets next time."]
+"write":["Write a message apologizing for a mistake you made. Say what you should have done.","Escreva uma mensagem pedindo desculpas por um erro que você cometeu. Diga o que você deveria ter feito.","Hi Julia, I'm so sorry about Saturday. It was completely my fault. I assumed the show started at nine and I didn't check the tickets. I should have looked, and I could have called you when I saw the time. You waited outside in the cold, and you had every right to be angry. I don't want to blame the traffic or anything else. I'd love to make up for it. Can I take you out for dinner this week? I promise I'll check the tickets next time."],
+"book":{
+"book":"The Weather Station",
+"chapter":"A quarter past one",
+"voice":"leo",
+"sofar":["Jack, a young radio technician, is spending a year at a weather station on a remote island with three other people.","Jack, um jovem técnico de rádio, vai passar um ano numa estação meteorológica numa ilha remota com mais três pessoas."],
+"text":[
+["The first time I heard Dr. Adams say something nice about me, she was sitting across the table with her mouth shut. Before I get to that, you need to know about the island, because nothing that happened there could have happened anywhere else.",""],
+["Gannet Island is a rock about two miles long, a day and a half from the mainland by ship. It has no trees, no store, no dentist and roughly forty thousand birds. It smells of wet grass, seaweed and diesel. The ship comes once a year, in April. Whatever you forgot to bring, you do without.",""],
+["There were four of us. Marco Silva cooked and fixed engines. He was fifty, wide and loud, and he claimed he'd cooked for two hundred men on an oil platform and most of them had lived. Anna Young counted seabirds. She ate standing up and wrote everything down in a waterproof notebook, including, I suspected, me.",""],
+["And there was Dr. Diana Adams, sixty-one, the chief. She'd been measuring weather for thirty years. She called us by our family names and she never used contractions. She didn't say \"I'm cold.\" She said, \"I am cold, Miller. Shut the door.\"",""],
+["On my first day she watched me unpack. I had brought a guitar, three novels and a very expensive jacket. She examined the jacket, felt the sleeve between her finger and thumb, and said that the birds would be delighted. They were. Within a week it looked like a public monument.",""],
+["I was the radio man and the trainee. Every three hours somebody had to go out and read the thermometers in a white wooden box, forty-two steps from the kitchen door. Twice a day we sent up a balloon. It's exciting for about a week.",""],
+["In May I'd repaired the old emergency transmitter in the boathouse, an orange thing that had been dead for years. I did it mostly to impress her. When I showed her the little green light, she looked at it for a long moment and said, \"Why?\"",""],
+["That was Dr. Adams all over. I'd been on the island for seven months, and I was still waiting for her to say \"good.\" Once she said \"adequate.\" I thought about it for days. I even told my mother, over the radio, and my mother asked if I was eating properly.",""],
+["On the twelfth of November a storm arrived out of the blue, or out of the black, since it was night. At a quarter past one the lights died. Something heavy was banging on the roof, so nobody could have slept anyway. We all ended up in the radio room in our socks.",""],
+["The radio had its own battery, and its little yellow screen was the only light we had. Marco made cocoa on the gas stove by feel. Anna wrapped herself in a blanket. Dr. Adams sat very straight in the chief's chair, holding her cup with both hands.",""],
+["\"It must be the cable by the generator,\" said Marco. \"I'll go and look when the roof stops trying to leave.\" He handed me a cup. \"Drink that. There's real chocolate in it. Don't tell the bird lady. Hers came out of a packet.\"",""],
+["\"I can hear you,\" said Anna. \"I'm sitting right here. I'm literally touching your elbow.\" Marco said that in that case she could give him his elbow back. It was the middle of the night in a storm, and honestly, it was kind of cozy.",""],
+["That was how evenings went. Marco talked, Anna corrected him, the chief pretended to read, and I fiddled with something that wasn't broken yet. We didn't know much about one another. You'd think that in seven months you'd find out, but in a small place people are careful.",""],
+["Then the radio clicked. There was a long hiss, the sound you get when somebody presses the button and hasn't started talking yet. I reached for the volume. You don't get calls at that hour unless a boat is in trouble.",""],
+["\"Gannet Island,\" said a woman's voice, calm and slow, \"this is Adams.\" Marco stopped with the pot in the air. I turned to the chief. She was right there, two feet from the microphone, and her lips were closed. The microphone was hanging on its hook.",""],
+["\"From today,\" the voice went on, \"I am not able to read the instruments.\" There was no mistaking it. It had her dry little pause before the important word. It said \"I am\" and not \"I'm.\" Dr. Adams put her cup down, missed the edge of the table, and caught it.",""],
+["\"Miller is in charge of the,\" said the radio, and the lights came back on, and there was nothing but hiss. We sat there blinking at one another. I remember that the clock on the wall said one twenty-one, and that cocoa was running across the floor.",""],
+["Marco was no longer in the room. I hadn't even seen him leave. Less than a minute later he came in from the storm, water pouring off his beard. \"Done!\" he said. \"Am I a genius or what?\" Then he saw our faces.",""],
+["Nobody moved. I wish I could say that I jumped up and checked the equipment, like a professional. What I actually did was look under the table, as if there might be a second, smaller Dr. Adams down there.",""],
+["\"Which of you did that?\" asked Dr. Adams. She wasn't shouting. I'd never heard her shout, and I didn't want to. She looked slowly around the room, past each of us, as if the guilty one were standing just beside our heads.",""],
+["Nobody answered. Marco said it could be a ghost, and nobody laughed, not even Marco. Anna pulled her blanket tighter and turned her whole body toward me. \"You're the one who plays with radios,\" she said. \"So who gets to be in charge, Jack?\"",""]
+],
+"words":[
+["trainee","estagiário","a person who is still learning a job"],
+["out of the blue","do nada","suddenly, when nobody expects it"],
+["emergency transmitter","transmissor de emergência","a radio that sends a call for help"],
+["hiss","chiado","a long sound like sss"],
+["hook","gancho","a curved piece of metal or plastic to hang things on"],
+["blinking","piscando","closing and opening your eyes quickly"]
+],
+"quiz":[
+["How often does the ship come to the island?",["Once a year","Every six weeks","Twice a month"],"Com que frequência o navio vai à ilha?",1],
+["Why did Jack repair the old orange transmitter?",["He wanted to impress the chief","The chief ordered him to do it","The radio in the house was broken"],"Por que o Jack consertou o transmissor laranja?",6],
+["What is strange about the message?",["The woman it sounds like is silent and in the room","It comes from a boat that sank many years ago","It is in a language that only Anna understands"],"O que há de estranho na mensagem?",14],
+["What did Marco do while the radio was talking?",["He went out and got the power back","He recorded it on his own phone","He hid under his bed until it ended"],"O que o Marco fez enquanto o rádio falava?",17],
+["Why does Anna look at Jack?",["He knows radios and the message favors him","He was the only one who was out of the room","He started laughing when the voice spoke"],"Por que a Anna olha para o Jack?",20]
+],
+"next":["If you were Jack, what would you say to Anna?","Se você fosse o Jack, o que diria para a Anna?"]
+}
 }

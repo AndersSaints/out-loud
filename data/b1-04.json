@@ -1,6 +1,12 @@
 {
 "id":"b1-04",
-"can":[["say what you'd rather do","dizer o que você prefere fazer"],["suggest plans and say yes or no nicely","sugerir programas e aceitar ou recusar com jeito"],["talk about films, music and videos","falar de filmes, músicas e vídeos"]],
+"voices":{"wa":"maya","fm":"maya"},
+"can":[
+["say what you'd rather do","dizer o que você prefere fazer"],
+["suggest plans and say yes or no nicely","sugerir programas e aceitar ou recusar com jeito"],
+["talk about films, music and videos","falar de filmes, músicas e vídeos"]
+],
+"first":27,
 "words":[
 ["prefer","preferir","I prefer tea to coffee.","Prefiro chá a café."],
 ["would rather","preferiria, preferir","I'd rather walk than take the bus.","Prefiro ir a pé do que pegar o ônibus."],
@@ -28,10 +34,59 @@
 ["look forward to","esperar ansiosamente por","I always look forward to the weekend.","Sempre espero ansiosamente pelo fim de semana."],
 ["whatever","tanto faz; o que for","Order whatever you like. I'm paying.","Peça o que quiser. Eu pago."],
 ["either","qualquer um dos dois; também não","We can meet on Friday or Sunday. Either day is fine.","A gente pode se encontrar na sexta ou no domingo. Qualquer um dos dois serve."],
-["club","clube; boate, casa de show","She joined a chess club at school.","Ela entrou para um clube de xadrez na escola."]
+["club","clube; boate, casa de show","She joined a chess club at school.","Ela entrou para um clube de xadrez na escola."],
+["hobby","passatempo","Collecting spoons is a cheap hobby, until you need a second room.","Colecionar colheres é um passatempo barato, até você precisar de mais um quarto."],
+["drum","tambor","Who gave the baby a drum? I want a name!","Quem deu um tambor para o bebê? Quero um nome!"],
+["novel","romance (livro)","I'm reading a long novel, and I've already forgotten who married whom.","Estou lendo um romance comprido e já esqueci quem casou com quem."],
+["carve","esculpir, entalhar","Can you carve a face into this pumpkin without cutting your finger?","Você consegue esculpir um rosto nesta abóbora sem cortar o dedo?"],
+["take up","começar a praticar","I want to take up running, but my sofa has other plans.","Quero começar a praticar corrida, mas meu sofá tem outros planos."],
+["sold out","esgotado","The concert is sold out, so we'll have to listen from the parking lot.","O show está esgotado, então vamos ter que ouvir do estacionamento."],
+["circus","circo","At the circus, a woman juggled six plates while riding one wheel.","No circo, uma mulher fazia malabarismo com seis pratos em cima de uma roda."],
+["lyrics","letra (de música)","I always sing the wrong lyrics, but I sing them very loud.","Eu sempre canto a letra errada, mas canto bem alto."],
+["gallery","galeria de arte","The gallery is showing paintings of famous people's feet. Shall we go?","A galeria está expondo pinturas de pés de gente famosa. Vamos?"],
+["surf","surfar","I came to surf, but the sea is as flat as a plate.","Vim para surfar, mas o mar está liso como um prato."],
+["penalty","pênalti","The referee says it's a penalty, and half the stadium wants new glasses for him.","O juiz diz que é pênalti, e metade do estádio quer dar óculos novos para ele."],
+["be into","curtir, ser ligado em","You have to be into fish to enjoy this museum.","Você precisa curtir peixes para gostar deste museu."],
+["entertainment","entretenimento","On this bus the only entertainment is a man arguing with his phone.","Neste ônibus o único entretenimento é um homem discutindo com o celular."],
+["rhythm","ritmo","Clap with me! No, no, you've completely lost the rhythm.","Bata palmas comigo! Não, não, você perdeu totalmente o ritmo."],
+["statue","estátua","I asked that statue for directions, and it didn't even blink.","Pedi informação àquela estátua, e ela nem piscou."],
+["dive","mergulhar","Don't dive there! The water only comes up to your knees.","Não mergulhe aí! A água só chega até o joelho."],
+["trophy","troféu","We won a trophy so big that the baby can sleep in it.","Ganhamos um troféu tão grande que o bebê cabe dormindo dentro dele."],
+["join in","participar, entrar na brincadeira","We're dancing in the kitchen. Don't just watch, join in!","Estamos dançando na cozinha. Não fique só olhando, venha participar!"],
+["orchestra","orquestra","The whole orchestra waited while the drummer looked for his glasses.","A orquestra inteira esperou enquanto o baterista procurava os óculos."],
+["poet","poeta","My brother thinks he's a poet because he rhymed pizza with Lisa.","Meu irmão acha que é poeta porque rimou pizza com Lisa."],
+["skate","andar de skate","Dad wants to learn to skate, so we bought him two helmets.","Meu pai quer aprender a andar de skate, então compramos dois capacetes para ele."],
+["medal","medalha","She came in third and wore her bronze medal to the supermarket.","Ela ficou em terceiro e foi ao supermercado usando a medalha de bronze."],
+["work up a sweat","suar a camisa","Carry those boxes upstairs and you'll work up a sweat in no time.","Carregue essas caixas escada acima e você vai suar a camisa rapidinho."],
+["celebrity","celebridade","A celebrity walked into the café, and everyone pretended not to look.","Uma celebridade entrou no café, e todo mundo fingiu que não estava olhando."],
+["jazz","jazz","Dad puts on old jazz with lots of saxophone when he cooks.","Meu pai põe jazz antigo com muito saxofone quando cozinha."],
+["poetry","poesia","He reads poetry to his plants, and honestly, they look great.","Ele lê poesia para as plantas, e, sinceramente, elas estão ótimas."],
+["champion","campeão","My aunt is the neighborhood champion of arm wrestling. Nobody argues with her.","Minha tia é campeã de queda de braço do bairro. Ninguém discute com ela."],
+["movement","movimento","One sudden movement and that cat will jump off the piano.","Um movimento brusco e aquele gato vai pular de cima do piano."],
+["board game","jogo de tabuleiro","We played a board game until midnight, and now two cousins aren't speaking.","A gente jogou um jogo de tabuleiro até meia-noite, e agora dois primos não se falam."],
+["creative","criativo","You used a sock as a phone case? That's very creative.","Você usou uma meia como capinha de celular? Isso é muito criativo."],
+["ballet","balé","My six-year-old daughter does ballet, mostly lying on the floor.","Minha filha de seis anos faz balé, quase sempre deitada no chão."],
+["literature","literatura","She studies literature at college, so she reads all day and calls it work.","Ela estuda literatura na faculdade, então lê o dia inteiro e chama isso de trabalho."],
+["compete","competir","Only dogs under ten kilos can compete in the small-dog race.","Só cachorros com menos de dez quilos podem competir na corrida de cães pequenos."],
+["sail","velejar","One day I'd love to sail around the island in my own boat.","Um dia eu adoraria velejar em volta da ilha no meu próprio barco."],
+["culture","cultura","Food is a big part of our culture, so please take a second plate.","A comida é uma parte importante da nossa cultura, então pegue mais um prato, por favor."],
+["for a change","para variar","Let's walk to school today, for a change.","Vamos a pé para a escola hoje, para variar."],
+["musical","musical (peça ou filme)","It's a musical about taxes, and even the accountants are singing.","É um musical sobre impostos, e até os contadores cantam."],
+["fiction","ficção","The story of how my homework flew out the window is pure fiction.","A história de que minha lição saiu voando pela janela é pura ficção."],
+["active","ativo","My grandpa is very active: he swims, gardens and annoys the neighbors.","Meu avô é muito ativo: nada, cuida do jardim e irrita os vizinhos."],
+["fame","fama","He wanted fame, and he got it: his fall has two million views.","Ele queria fama e conseguiu: o tombo dele tem dois milhões de visualizações."],
+["attraction","atração","The main attraction in our town is a giant plastic pineapple.","A principal atração da nossa cidade é um abacaxi gigante de plástico."],
+["give it a go","dar uma chance, experimentar","You've never tried karaoke? Come on, give it a go!","Você nunca tentou karaokê? Vamos lá, experimente!"],
+["comic","gibi","I hid a comic inside my math book, and the teacher asked to borrow it.","Escondi um gibi dentro do livro de matemática, e o professor pediu emprestado."],
+["lifestyle","estilo de vida","No phone, no car, three goats: that's quite a lifestyle!","Sem celular, sem carro, três cabras: isso é que é estilo de vida!"],
+["excitement","empolgação","In all the excitement, the goalkeeper hugged the referee.","No meio de toda a empolgação, o goleiro abraçou o juiz."],
+["dice","dados","Roll the dice, and don't blow on them for ten minutes first.","Jogue os dados, e não fique soprando neles dez minutos antes."],
+["chapter","capítulo","Just one more chapter, and then I'll turn off the light.","Só mais um capítulo, e aí eu apago a luz."],
+["edition","edição","This is a rare first edition, so please put down that sandwich.","Esta é uma primeira edição rara, então largue esse sanduíche, por favor."],
+["warm up","aquecer-se","Always warm up before you play, or your legs will complain.","Sempre se aqueça antes de jogar, ou suas pernas vão reclamar."]
 ],
 "chunks":[
-["I'd rather not, thanks.","Prefiro não, obrigado."],
+["I'd rather not, thanks.","Prefiro não, obrigado(a)."],
 ["What do you feel like doing?","O que você está a fim de fazer?"],
 ["That sounds like fun.","Parece divertido."],
 ["I'm not in the mood.","Não estou no clima."],
@@ -64,12 +119,20 @@
 ["What would Grace rather do?",["Stay in and watch a film","Go to the Fish Club","Play in a band"],"O que a Grace prefere fazer?"],
 ["What happens to Leo during the film?",["He gets really interested in it.","He falls asleep.","He turns it off."],"O que acontece com o Leo durante o filme?"],
 ["What has Leo forgotten?",["The band's drums are in his car.","He has a film at home.","It is Grace's birthday."],"O que o Leo esqueceu?"]
-]},
+]
+},
 "pattern":{
 "name":"I'd rather, I prefer; enjoy doing, want to do",
 "en":"After would rather, use the verb without to: I'd rather stay. After enjoy and suggest, use -ing. Can't stand usually takes -ing too. After want and would like, use to.",
 "pt":"I'd rather é um \"eu prefiro\" muito usado na conversa, e o verbo vem sem to: I'd rather walk. Com prefer, para comparar duas coisas, use to, e não than: I prefer tea to coffee. Cada verbo pede uma forma depois dele: enjoy watching, want to watch. Vale a pena decorar em bloco.",
-"table":[["I'd rather stay in.","Prefiro ficar em casa."],["I'd rather not go.","Prefiro não ir."],["I prefer films to series.","Prefiro filmes a séries."],["I enjoy cooking for friends.","Gosto de cozinhar para os amigos."],["Do you want to hang out?","Quer fazer alguma coisa juntos?"],["He suggested going to a club.","Ele sugeriu ir a uma boate."]],
+"table":[
+["I'd rather stay in.","Prefiro ficar em casa."],
+["I'd rather not go.","Prefiro não ir."],
+["I prefer films to series.","Prefiro filmes a séries."],
+["I enjoy cooking for friends.","Gosto de cozinhar para os amigos."],
+["Do you want to hang out?","Quer fazer alguma coisa juntos?"],
+["He suggested going to a club.","Ele sugeriu ir a uma boate."]
+],
 "traps":[
 ["I'd rather to stay home.","I'd rather stay home.","Depois de would rather o verbo vem sozinho, sem to."],
 ["I prefer pizza than pasta.","I prefer pizza to pasta.","Em português é \"do que\", mas com prefer o inglês usa to."],
@@ -86,12 +149,150 @@
 ["We look forward to ___ your new apartment.",["seeing","see","saw"]],
 ["A: Pizza or salad? B: I'd ___ have pizza.",["rather","prefer","better to"]],
 ["She would like ___ in a film one day.",["to act","acting","act"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Swimming helps me relax",
+"en":"When an action is the subject of the sentence, use the -ing form: Swimming helps me relax. After a preposition like at, in, of, without, before or instead of, the verb also takes -ing: good at drawing, without looking.",
+"pt":"Em português dizemos: nadar me ajuda a relaxar, sou bom em desenhar. Usamos o verbo no infinitivo, a forma terminada em ar, er ou ir. Em inglês, nesses dois lugares, o natural é o -ing: no começo da frase, como assunto, e depois de palavrinhas como at, of, without e before. Cuidado com nadar no começo: To swim soa muito estranho na conversa. E o verbo que vem depois concorda no singular: Painting is fun.",
+"table":[
+["Swimming helps me relax.","Nadar me ajuda a relaxar."],
+["Playing the drums is great exercise.","Tocar bateria é um ótimo exercício."],
+["I'm not very good at dancing.","Não danço muito bem."],
+["She left without saying goodbye.","Ela foi embora sem se despedir."],
+["Always warm up before running.","Sempre faça aquecimento antes de correr."],
+["Why don't you join in instead of watching?","Por que você não participa em vez de só assistir?"],
+["I'm thinking of taking up ballet.","Estou pensando em começar balé."]
+],
+"traps":[
+["To read comics is my hobby.","Reading comics is my hobby.","Como assunto da frase, o natural é o -ing."],
+["He went out without to say anything.","He went out without saying anything.","Depois de preposição vem o verbo com -ing, sem to."],
+["I'm good in draw animals.","I'm good at drawing animals.","Ser bom em é good at, e o verbo depois leva -ing."]
+],
+"drills":[
+["___ in the ocean is harder than in a pool.",["Swimming","Swim","Swam"]],
+["My little brother is really good at ___ things out of wood.",["carving","carve","carved"]],
+["You can't win a medal without ___ a lot.",["practicing","practice","to practice"]],
+["A: What do you do before ___? B: I read a few pages of a novel.",["sleeping","to sleep","slept"]],
+["Instead of ___ at home on Saturday, let's go to the circus.",["staying","stay","to stay"]],
+["Collecting stamps ___ a very cheap hobby, at least at first.",["is","are","be"]],
+["Are you interested ___ joining our board game night?",["in","on","at"]],
+["My mom says that ___ poetry helps her forget about work.",["writing","write","wrote"]],
+["Thank you for ___ me to the show. It was fantastic!",["inviting","invite","to invite"]],
+["She's so into jazz that she talks about it ___ stopping.",["without","instead","unless"]],
+["I don't know how ___ a sail, but I want to learn.",["to use","using","use"]],
+["My dad has been skating ___ he was fifty, and he still falls a lot.",["since","for","during"]]
+],
+"change":[
+{
+"do":["Start the sentence with the -ing form.","Comece a frase com o verbo em -ing."],
+"items":[
+["It's fun to skate.",["Skating is fun."]],
+["It's expensive to sail.",["Sailing is expensive."]],
+["It's relaxing to draw comics.",["Drawing comics is relaxing."]]
+]
+},
+{
+"do":["Make one sentence with without.","Junte em uma frase com without."],
+"items":[
+["She sang. She didn't look at the lyrics.",["She sang without looking at the lyrics."]],
+["He dived in. He didn't think.",["He dived in without thinking.","He dove in without thinking."]],
+["They left. They didn't pay.",["They left without paying."]]
+]
+}
+],
+"oral":{
+"do":["Say you love it: I love it. ... is great.","Diga que você adora: I love it. ... is great."],
+"items":[
+["Do you like dancing?","I love it. Dancing is great.","Adoro. Dançar é ótimo."],
+["Do you like surfing?","I love it. Surfing is great.","Adoro. Surfar é ótimo."],
+["Do you like reading in bed?","I love it. Reading in bed is great.","Adoro. Ler na cama é ótimo."],
+["Do you like singing in the shower?","I love it. Singing in the shower is great.","Adoro. Cantar no chuveiro é ótimo."],
+["Do you like going to the theater?","I love it. Going to the theater is great.","Adoro. Ir ao teatro é ótimo."],
+["Do you like playing board games?","I love it. Playing board games is great.","Adoro. Jogar jogos de tabuleiro é ótimo."],
+["Do you like walking in the rain?","I love it. Walking in the rain is great.","Adoro. Andar na chuva é ótimo."],
+["Do you like visiting galleries?","I love it. Visiting galleries is great.","Adoro. Visitar galerias é ótimo."]
+]
+}
+},
+{
+"name":"Both of us like it, none of us can dance",
+"en":"Both and neither are for two: both of us, neither of them. Either A or B gives a choice, and neither A nor B says no to the two. All, most and none are for three or more, and each takes them one by one. None and neither already mean no, so the verb stays positive.",
+"pt":"Para duas pessoas ou coisas: both é os dois, neither é nenhum dos dois, either ... or é ou um ou outro. Para três ou mais: all é todos, most é a maioria, none é nenhum. Em português é comum usar duas negativas, como em não veio nenhum. Em inglês só pode uma: none of us can dance, sem not. E each olha um por um, por isso leva verbo no singular: each of them has a ticket.",
+"table":[
+["Both of us like jazz.","Nós dois gostamos de jazz."],
+["Neither of us can dance.","Nenhum de nós dois sabe dançar."],
+["You can have either a ticket or a T-shirt.","Você pode ficar com um ingresso ou com uma camiseta."],
+["Neither my mom nor my dad likes musicals.","Nem minha mãe nem meu pai gostam de musicais."],
+["All of my friends are into comics.","Todos os meus amigos curtem quadrinhos."],
+["Most of the statues are very old.","A maioria das estátuas é muito antiga."],
+["Each of the players got a medal.","Cada um dos jogadores ganhou uma medalha."]
+],
+"traps":[
+["Neither of us don't like the circus.","Neither of us likes the circus.","Neither já é negativo. Não coloque don't."],
+["All of us doesn't play an instrument.","None of us plays an instrument.","Para nenhum de nós toca, o inglês usa none of us. All com doesn't não diz isso."],
+["Both of my sister surf.","Both of my sisters surf.","Both fala de dois, então o substantivo vai para o plural."]
+],
+"drills":[
+["My two dogs love music. ___ of them sing when I play.",["Both","Every","Each two"]],
+["I have two brothers, and ___ of them can cook. They can't even boil an egg.",["neither","both","every"]],
+["There were twenty people at the gallery, and ___ of them bought anything. Not one!",["none","neither","nobody"]],
+["You can pay either in cash ___ by card.",["or","nor","and"]],
+["Neither the drummer ___ the singer arrived on time.",["nor","or","and"]],
+["___ of the five dancers has a different costume.",["Each","Both","Every"]],
+["A: Do you want jazz or rock? B: ___ is fine. I like both.",["Either","Neither","None"]],
+["___ my friends are into sports, but a few prefer books.",["Most of","Most","The most of"]],
+["We invited two celebrities, but neither of them ___.",["came","didn't come","don't come"]],
+["The dice are on the table. ___ of you wants to start?",["Which","What","Who one"]],
+["After ___ the last chapter, I couldn't sleep.",["reading","read","to read"]],
+["My aunt is both a poet ___ a diving champion.",["and","or","nor"]]
+],
+"change":[
+{
+"do":["Join with Both ... and.","Junte com Both ... and."],
+"items":[
+["Carlos surfs. Anna surfs too.",["Both Carlos and Anna surf."]],
+["Julia plays the drums. Mike plays the drums too.",["Both Julia and Mike play the drums."]],
+["The book is great. The movie is great too.",["Both the book and the movie are great."]]
+]
+},
+{
+"do":["Say it with Neither of them.","Diga com Neither of them."],
+"items":[
+["They can't sing.",["Neither of them can sing."]],
+["They don't dance.",["Neither of them dances.","Neither of them dance."]],
+["They haven't read the novel.",["Neither of them has read the novel.","Neither of them have read the novel."]]
+]
+}
+],
+"oral":{
+"do":["Your friend is the same. Answer: Both of us.","Vale para você e para a outra pessoa. Responda com Both of us."],
+"items":[
+["Do you like ballet?","Yes, both of us like it.","Sim, nós dois gostamos."],
+["Can you skate?","Yes, both of us can.","Sim, nós dois sabemos."],
+["Are you on the team?","Yes, both of us are.","Sim, nós dois estamos."],
+["Have you read this comic?","Yes, both of us have.","Sim, nós dois já lemos."],
+["Did you go to the show?","Yes, both of us went.","Sim, nós dois fomos."],
+["Were you at the final?","Yes, both of us were.","Sim, nós dois estávamos."],
+["Will you join in?","Yes, both of us will.","Sim, nós dois vamos."],
+["Do you want to compete?","Yes, both of us want to.","Sim, nós dois queremos."]
+]
+}
+}
+],
 "sound":{
 "name":"wanna, kinda, lemme",
 "en":"In fast speech, want to becomes wanna, kind of becomes kinda and let me becomes lemme. Understand them first, then use them with friends.",
 "pt":"Americanos juntam as palavras quando falam rápido: want to vira \"uána\", kind of vira \"cáinda\" e let me vira \"lémi\". Não coloque um \"t\" forte no meio. Essas formas são da fala e de mensagens informais; num e-mail de trabalho, escreva as palavras inteiras.",
-"pairs":[["I want to see.","I went to sea."],["I want to go.","I won't go."],["Let me go.","Let's go."],["He's kind of shy.","He's kind and shy."],["We want to pay.","We won't pay."],["You want to sit.","You want me to sit."]],
+"pairs":[
+["I want to see.","I went to sea."],
+["I want to go.","I won't go."],
+["Let me go.","Let's go."],
+["He's kind of shy.","He's kind and shy."],
+["We want to pay.","We won't pay."],
+["You want to sit.","You want me to sit."]
+],
 "say":["I wanna go.","Lemme see.","It's kinda scary.","Do you wanna watch a film?","Lemme tell you, I kinda wanna stay in and watch whatever's on."]
 },
 "story":{
@@ -109,11 +310,392 @@
 ["What was her first video about?",["A very bad film","A concert","Her roommates"],"Sobre o que era o primeiro vídeo?"],
 ["How did people react?",["They thought it was hilarious.","They were scared.","They didn't watch it."],"Como as pessoas reagiram?"],
 ["What is her problem now?",["She has to go out a lot.","Nobody watches her channel.","Her sofa is broken."],"Qual é o problema dela agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"podcast",
+"title":"My first wooden spoon",
+"intro":["Sam and Maya have a little podcast about free time. This week the subject is strange hobbies, and Sam has brought something he made. Find out: what is it supposed to be?","O Sam e a Maya têm um pequeno podcast sobre tempo livre. O assunto da semana são hobbies estranhos, e o Sam trouxe uma coisa que ele fez. Descubra: o que era para ser?"],
+"people":{"Sam":"sam","Maya":"maya"},
+"before":[
+["carve","entalhar"],
+["spoon","colher"],
+["paddle","remo"],
+["handle","cabo"],
+["gallery","galeria"]
+],
+"lines":[
+["Maya","Welcome back to Spare Time, the show for people who have some. Today, strange hobbies.","Bem-vindos de volta ao Spare Time, o programa para quem tem tempo livre. Hoje, hobbies estranhos."],
+["Sam","I've got a list. There's a man in my building who collects the little stickers off bananas.","Eu tenho uma lista. Tem um homem no meu prédio que coleciona as etiquetinhas de banana."],
+["Maya","Okay, that's odd. But is it a hobby or is it just not cleaning?","Tá, isso é esquisito. Mas é um hobby ou é só preguiça de limpar?"],
+["Sam","He's got an album. Neither of us has an album of anything, so be nice.","Ele tem um álbum. Nenhum de nós dois tem álbum de coisa nenhuma, então seja legal."],
+["Maya","Fair. My neighbor's into competitive sleeping. Don't ask. What about you? Anything new?","Justo. Meu vizinho curte campeonato de soneca. Nem pergunte. E você? Alguma novidade?"],
+["Sam","Actually, yeah. I've taken up spoon carving.","Na verdade, sim. Comecei a entalhar colheres."],
+["Maya","Carving spoons? You? You can't even open a yogurt without cutting yourself.","Entalhar colheres? Você? Você não consegue nem abrir um iogurte sem se cortar."],
+["Sam","That's why I wear gloves. Carving helps me relax after work. It's just me and the wood.","Por isso eu uso luvas. Entalhar me ajuda a relaxar depois do trabalho. Sou só eu e a madeira."],
+["Maya","And how long does one spoon take?","E quanto tempo leva uma colher?"],
+["Sam","My first one took three weekends. And I brought it. Are you ready?","A primeira levou três fins de semana. E eu trouxe. Está preparada?"],
+["Maya","For our listeners, Sam is opening a box. There's a soft cloth in it. Very serious.","Para os ouvintes: o Sam está abrindo uma caixa. Tem um pano macio dentro. Muito sério."],
+["Sam","Ta-da! Look at the shape. Look at that long, smooth handle.","Tcharam! Olha o formato. Olha esse cabo comprido e lisinho."],
+["Maya","Oh. Oh, wow. Sam, that's lovely. I didn't know you were into boats.","Ah. Nossa. Sam, que lindo. Não sabia que você curtia barcos."],
+["Sam","Boats?","Barcos?"],
+["Maya","It's a paddle, right? For a little canoe?","É um remo, né? De uma canoinha?"],
+["Sam","It's a spoon.","É uma colher."],
+["Maya","It's as long as my arm.","É do tamanho do meu braço."],
+["Sam","I kept fixing one side, and then the other side, and both sides got flat.","Fui consertando um lado, depois o outro, e os dois lados ficaram achatados."],
+["Maya","What do you eat with it? Soup from a swimming pool?","O que se come com isso? Uma piscina de sopa?"],
+["Sam","You can either stir with it or hang it on the wall. It's art.","Dá para mexer a panela ou pendurar na parede. É arte."],
+["Maya","Or are you going to put it in a gallery?","Ou você vai pôr numa galeria?"],
+["Sam","Laugh all you like. My landlady saw it and ordered two.","Pode rir. A dona do meu apartamento viu e encomendou duas."],
+["Maya","Two? To cook with?","Duas? Para cozinhar?"],
+["Sam","For her kayak. She's got a kayak in the hallway.","Para o caiaque dela. Ela tem um caiaque no corredor."],
+["Maya","So I was right. It's a paddle.","Então eu tinha razão. É um remo."],
+["Sam","It was a spoon when I started. Anyway, she's paying, so now I'm a professional.","Era uma colher quando comecei. Enfim, ela vai pagar, então agora sou profissional."],
+["Maya","Listeners, have you got a hobby that went a bit wrong? Send us a message.","Ouvintes, vocês têm um hobby que desandou um pouco? Mandem uma mensagem."],
+["Sam","But not about spoons. None of you know how hard it is.","Mas não sobre colheres. Nenhum de vocês sabe como é difícil."]
+],
+"gist":[
+["How does Maya react to what Sam made?",["She jokes about its size and shape.","She asks if he can make her one too.","She says she's too busy to look at it."],"Como a Maya reage ao que o Sam fez?"],
+["What does Maya think it is?",["something for a small boat","something for a big soup","something for his wall"],"O que a Maya acha que é?"]
+],
+"detail":[
+["What does the man in Sam's building collect?",["stickers from bananas","albums of music","spoons made of wood"],"O que o homem do prédio do Sam coleciona?",1,3],
+["Why does Sam like carving?",["It helps him relax after work.","It helps him make some money.","It helps him meet new people."],"Por que o Sam gosta de entalhar?",5,7],
+["How long did the first one take?",["three weekends","three weeks","three evenings"],"Quanto tempo levou a primeira?",8,11],
+["Why is the spoon so flat?",["He kept repairing one side after the other.","He left it in the box under a heavy cloth.","He wanted it to look like a small boat."],"Por que a colher ficou tão achatada?",14,17],
+["What did Sam's landlady do?",["She ordered two of them.","She hung it on her wall.","She laughed at it."],"O que a dona do apartamento fez?",19,23],
+["How will the landlady use them?",["as paddles for her kayak","as spoons for her kitchen","as art for her living room"],"Como a dona do apartamento vai usá-las?",21,25]
+],
+"catch":[
+[2,"is it a"],
+[5,"taken up"],
+[6,"can't even"],
+[9,"Are you"],
+[17,"kept fixing"],
+[19,"stir with it"]
+],
+"fast":[
+[5,"taken up","tei-kâ-nâp","O n de taken se liga a up: parece uma palavra só."],
+[8,"how long does","hau-lón-daz","Does é fraco e sai rápido, colado em long."],
+[19,"stir with it","stâr-ui-dit","With e it se juntam, e it quase não tem força."]
+],
+"talk":[
+["What are you into in your free time, and how did you start?","O que você curte fazer no tempo livre, e como começou?","I'm really into skating. I started two years ago because both of my cousins do it. At first I was terrible at stopping, but now I'm quite good at it.","Curto muito andar de skate. Comecei há dois anos porque meus dois primos andam. No começo eu era péssimo em parar, mas agora sou bem bom."],
+["Have you ever made something that came out wrong?","Você já fez alguma coisa que saiu errado?","Yes, I tried to make a small cushion for my cat. It was so hard and flat that she refused to sit on it. She slept in the box instead.","Já, tentei fazer uma almofadinha para minha gata. Ficou tão dura e achatada que ela se recusou a sentar. Dormiu na caixa mesmo."]
+]
+},
+{
+"kind":"sports commentary",
+"title":"The neighborhood skate final",
+"intro":["Two commentators are talking on a loudspeaker at a neighborhood skate final. Three skaters are competing. Find out: what goes wrong for the champion, and who gets the ribbon?","Dois comentaristas falam pelo alto-falante na final de skate do bairro. Três skatistas estão competindo. Descubra: o que dá errado para o campeão e quem fica com a fita?"],
+"people":{"Commentator":"george","Second commentator":"kate"},
+"before":[
+["skater","skatista"],
+["track","pista"],
+["judge","juiz, jurado"],
+["trophy","troféu"],
+["ribbon","fita"]
+],
+"lines":[
+["Commentator","Welcome back to the big final! The sun's out, the track's dry, and the drums are warming up.","De volta à grande final! O sol saiu, a pista está seca e os tambores estão esquentando."],
+["Second commentator","Three skaters left. All of them are good, but only one of them gets the trophy.","Sobraram três. Todos são bons, mas só um leva o troféu."],
+["Commentator","First up, Victor Diaz, champion three years in a row. Nobody has beaten him on this track.","Primeiro, Victor Diaz, campeão três anos seguidos. Ninguém o venceu nesta pista."],
+["Second commentator","He looks very relaxed. He's eating a sandwich.","Ele parece bem tranquilo. Está comendo um sanduíche."],
+["Commentator","Off he goes! Beautiful jump. Another one. Oh, he's so fast on that ramp!","Lá vai ele! Belo salto. Mais um. Nossa, como ele é rápido nessa rampa!"],
+["Second commentator","He's still holding the sandwich! Is that allowed?","Ele ainda está segurando o sanduíche! Isso pode?"],
+["Commentator","And he's going for the big turn, and... no! He's down! Diaz is on the ground!","E vai para a grande curva, e... não! Caiu! Diaz está no chão!"],
+["Second commentator","He's fine, he's fine. He's getting up. The sandwich isn't.","Ele está bem, está bem. Está levantando. O sanduíche, não."],
+["Commentator","What a moment. So now it's the youngest skater of the day. Zoe Lee, twelve years old.","Que momento. Agora é a mais nova do dia. Zoe Lee, doze anos."],
+["Second commentator","Her grandmother says she took up skating to get out of ballet.","A avó dela diz que ela começou no skate para escapar do balé."],
+["Commentator","Well, there's some ballet in that! Look at her. No hurry, no fear.","Pois tem um pouco de balé aí! Olha só. Sem pressa, sem medo."],
+["Second commentator","She goes up, she turns in the air, she lands it! Listen to this crowd!","Ela sobe, gira no ar e aterrissa! Escuta essa torcida!"],
+["Commentator","I've been doing this for ten years, and I've never seen anything like it.","Faço isso há dez anos e nunca vi nada igual."],
+["Second commentator","The judges are talking. Eight. Nine. Nine and a half! Zoe Lee takes the lead!","Os jurados estão conversando. Oito. Nove. Nove e meio! Zoe Lee assume a liderança!"],
+["Commentator","Only one skater can stop her now, and that's... wait. Who's that on the track?","Só um competidor pode tirar isso dela, e é... espera. Quem é aquele na pista?"],
+["Second commentator","It's a dog. A small brown dog. On a skateboard.","É um cachorro. Um cachorrinho marrom. Num skate."],
+["Commentator","He's not on my list. Has anybody got a number for this dog?","Ele não está na minha lista. Alguém tem o número desse cachorro?"],
+["Second commentator","He's quite good, you know. He's pushing with one leg.","Ele é bem bom, viu. Está dando impulso com uma pata."],
+["Commentator","He's heading for the judges' table. Somebody stop him. Oh, he's taken something!","Ele está indo para a mesa dos jurados. Alguém segure. Ah, ele pegou alguma coisa!"],
+["Second commentator","It's the ribbon! The ribbon from the trophy! He's got it in his mouth!","É a fita! A fita do troféu! Está na boca dele!"],
+["Commentator","He's going round the whole track with it. That's a victory lap!","Ele está dando a volta na pista inteira com ela. É a volta da vitória!"],
+["Second commentator","Zoe's running after him. No, she's skating after him. Both of them are flying.","A Zoe está correndo atrás. Não, andando de skate atrás. Os dois estão voando."],
+["Commentator","Ladies and gentlemen, the last skater has asked for ten minutes. He just can't stop laughing.","Senhoras e senhores, o último competidor pediu dez minutos. Ele não para de rir."]
+],
+"gist":[
+["What happens to the champion?",["He falls before the end.","He wins for the fourth time.","He leaves to eat lunch."],"O que acontece com o campeão?"],
+["What surprises the commentators at the end?",["a dog that runs off with the ribbon","a girl who doesn't want the trophy","a judge who gets up on a skateboard"],"O que surpreende os comentaristas no final?"]
+],
+"detail":[
+["What is Victor Diaz doing before he starts?",["eating a sandwich","warming up his legs","talking to a judge"],"O que Victor Diaz está fazendo antes de começar?",2,3],
+["When does Victor fall?",["during the big turn","after his first jump","on the way to the ramp"],"Quando o Victor cai?",4,7],
+["Why did Zoe start skating, according to her grandmother?",["to get out of ballet","to be like Victor","to lose her fear"],"Segundo a avó, por que a Zoe começou no skate?",8,10],
+["What do the judges' numbers mean for Zoe?",["She is in first place now.","She has to try once more.","She is just behind Victor."],"O que as notas dos jurados significam para a Zoe?",11,13],
+["What does the dog take?",["the ribbon from the trophy","the sandwich from the ground","the list from the table"],"O que o cachorro pega?",14,20],
+["Why is there a pause at the end?",["The last skater is laughing too much.","The dog is still sitting on the track.","Zoe needs a rest after running."],"Por que há uma pausa no final?",21,22]
+],
+"catch":[
+[0,"warming up"],
+[2,"has beaten him"],
+[7,"getting up"],
+[12,"I've never seen"],
+[14,"can stop her"],
+[19,"got it in"]
+],
+"fast":[
+[2,"beaten him","bí-t'nim","O h de him some, e him gruda em beaten."],
+[7,"getting up","gué-ri-nâp","O t vira um som rápido como o r de caro, e ing se liga a up."],
+[19,"got it in","gó-ri-tin","Os t entre vogais viram um som rápido, e as três palavras saem juntas."]
+],
+"talk":[
+["Do you prefer watching sports or playing them? Why?","Você prefere assistir ou praticar esportes? Por quê?","I prefer playing, because watching makes me nervous. I play volleyball on Saturdays. None of us is very good, but we work up a sweat and have a great time.","Prefiro jogar, porque assistir me dá nervoso. Jogo vôlei aos sábados. Nenhum de nós é muito bom, mas a gente sua a camisa e se diverte muito."],
+["Have you seen something funny happen at a game or a show?","Você já viu alguma coisa engraçada acontecer num jogo ou num show?","Yes, at a school show the music stopped in the middle of a dance. Instead of leaving, the dancers started singing it themselves. Everybody in the theater joined in.","Já, num show da escola a música parou no meio de uma dança. Em vez de ir embora, os dançarinos começaram a cantar. Todo mundo no teatro entrou junto."]
+]
+}
+],
+"reading":{
+"kind":"leaflet",
+"title":"Try something new at Ferry House",
+"voice":"maya",
+"text":[
+["THE OLD FERRY HOUSE. Ferries stopped coming here years ago. People didn't. Four new courses start in March, and the first lesson of each one is free.","A VELHA CASA DA BALSA. As balsas pararam de vir aqui há anos. As pessoas, não. Quatro cursos novos começam em março, e a primeira aula de cada um é gratuita."],
+["DRUMS. Saturdays, 10:00 to 11:30. Ages fifteen and up. $60 a month. You don't need to own a drum. We have twelve, and all of them are loud. Bring water and a spare T-shirt, because playing for ninety minutes is hard work.","PERCUSSÃO. Sábados, das 10:00 às 11:30. A partir de quinze anos. $60 por mês. Você não precisa ter tambor. Temos doze, e todos fazem muito barulho. Traga água e uma camiseta extra, porque tocar por noventa minutos dá trabalho."],
+["BALLET FOR GROWN-UPS. Mondays and Wednesdays, 6:00 to 7:00 in the evening. Ages eighteen to one hundred. $45 a month. No jumping in the first year. We stretch, we balance and we listen to quiet piano music. Wear comfortable clothes and warm socks. Nobody will ask you to wear pink.","BALÉ PARA ADULTOS. Segundas e quartas, das 6:00 às 7:00 da noite. De dezoito a cem anos. $45 por mês. Sem saltos no primeiro ano. Fazemos alongamento, equilíbrio e ouvimos música calma de piano. Use roupas confortáveis e meias quentes. Ninguém vai pedir que você use rosa."],
+["SURFING. Sundays, 7:00 to 9:00 in the morning, at North Beach. Ages ten and up. $70 a month, boards included. You must be able to swim fifty meters without stopping. Bring a towel, sunscreen and a good sense of humor. You will fall off. Everybody does, even the teacher.","SURFE. Domingos, das 7:00 às 9:00 da manhã, na praia do Norte. A partir de dez anos. $70 por mês, pranchas incluídas. Você precisa conseguir nadar cinquenta metros sem parar. Traga toalha, protetor solar e bom humor. Você vai cair. Todo mundo cai, até o professor."],
+["COMIC DRAWING. Tuesdays, 4:00 to 5:30. Ages eleven to sixteen. $25 a month. Invent a hero, give him or her a terrible enemy and finish your first four pages. You don't have to talk in class if you don't want to. Bring a pencil. We have the paper.","DESENHO DE QUADRINHOS. Terças, das 4:00 às 5:30. De onze a dezesseis anos. $25 por mês. Invente um herói ou uma heroína, crie um inimigo terrível e termine suas primeiras quatro páginas. Você não precisa falar na aula se não quiser. Traga um lápis. O papel é nosso."],
+["CAN'T DECIDE? Here are three messages that we got last week. Which course would you give each person?","NÃO CONSEGUE DECIDIR? Aqui estão três mensagens que recebemos na semana passada. Que curso você daria a cada pessoa?"],
+["\"Hello. I'm writing about my son Tom. He's thirteen and very shy. He hates joining in, and he hates sports even more. But he draws on everything: his books, his bed, last week the dog. Please help. Both of us need it.\"","\"Olá. Escrevo sobre meu filho Tom. Ele tem treze anos e é muito tímido. Detesta participar das coisas e detesta esporte mais ainda. Mas desenha em tudo: nos livros, na cama, na semana passada no cachorro. Ajudem, por favor. Nós dois precisamos.\""],
+["\"I'm Frank, I'm thirty-five, and I drive a truck all week. I want to work up a sweat and make some noise. I can't swim, and I'm only free before lunch on the weekend.\"","\"Sou o Frank, tenho trinta e cinco anos e dirijo caminhão a semana inteira. Quero suar e fazer barulho. Não sei nadar e só estou livre antes do almoço no fim de semana.\""],
+["\"My name is Ruth, and I'm seventy-six. My doctor says I should move more. I can't stand loud noise, and I'm not getting up early for anybody. I did try running once, in 1987. Neither of my knees has forgotten it.\"","\"Meu nome é Ruth e tenho setenta e seis anos. Minha médica diz que devo me mexer mais. Não suporto barulho e não vou acordar cedo por ninguém. Até tentei correr uma vez, em 1987. Nenhum dos meus joelhos esqueceu.\""],
+["Ruth came to her first lesson in March. She now stands on one leg longer than our teacher can, and she mentions it often. Then she asked us about surfing.","A Ruth veio à primeira aula em março. Agora ela fica numa perna só por mais tempo que a professora, e comenta isso com frequência. Depois ela nos perguntou sobre o surfe."],
+["\"Is there an upper age limit?\" she asked. There isn't. \"And do I have to swim fifty meters?\" You do. She's been at the pool every Friday since April.","\"Tem idade máxima?\", ela quis saber. Não tem. \"E eu preciso nadar cinquenta metros?\" Precisa. Desde abril ela vai à piscina toda sexta."]
+],
+"before":[
+["spare","extra, reserva"],
+["stretch","alongar-se"],
+["balance","equilibrar-se"],
+["board","prancha"],
+["towel","toalha"],
+["shy","tímido"]
+],
+"gist":[
+["What is the leaflet for?",["To get people to join a course","To sell drums and surfboards","To find teachers for a center"],"Para que serve o folheto?"],
+["What do we learn from Ruth's story?",["It is possible to surprise yourself at any age.","Old people should only choose quiet activities.","Surfing is easier than dancing for most people."],"O que a história da Ruth mostra?"]
+],
+"detail":[
+["Why should drum students bring a second shirt?",["The lesson makes them sweat.","The drums are often dirty.","The room is very cold."],"Por que quem faz percussão deve levar outra camiseta?",1],
+["What won't happen to new ballet students?",["They won't be asked to jump.","They won't be asked to stretch.","They won't hear any music."],"O que não vai acontecer com quem começa no balé?",2],
+["Who can't join the surfing course?",["Someone who can only swim a little","Someone who has never fallen off a board","Someone who doesn't own a surfboard"],"Quem não pode entrar no curso de surfe?",3],
+["Which course is the best one for Tom?",["The one on Tuesday afternoons","The one on Saturday mornings","The one on Sunday mornings"],"Qual curso é o melhor para o Tom?",6],
+["Which course should Frank take?",["Drums","Surfing","Ballet"],"Que curso o Frank deveria fazer?",7],
+["Why does Ruth mention her knees?",["Running hurt them a long time ago.","Dancing has made them stronger.","A doctor wants to operate on them."],"Por que a Ruth fala dos joelhos?",8],
+["Why does Ruth go to the pool now?",["She wants to be ready for another course.","She has stopped going to her dance lessons.","Her doctor told her that dancing wasn't enough."],"Por que a Ruth vai à piscina agora?",10]
+],
+"truth":[
+["You can try one lesson of any course without paying.","Dá para experimentar uma aula de qualquer curso sem pagar.","true","A primeira aula de cada curso é gratuita."],
+["Surfing students have to buy their own boards.","Os alunos de surfe precisam comprar a própria prancha.","false","O preço já inclui as pranchas."],
+["The ballet teacher used to be a famous dancer.","A professora de balé foi uma bailarina famosa.","not said","O folheto não conta nada sobre o passado dela."],
+["Comic drawing is the cheapest of the four courses.","O desenho de quadrinhos é o mais barato dos quatro cursos.","true","Custa $25 por mês, menos que os outros."],
+["Tom loves playing sports with other children.","O Tom adora praticar esporte com outras crianças.","false","A mensagem diz que ele detesta esporte."]
+],
+"guess":[
+["grown-ups",2,["adults","children","dancers"]],
+["sunscreen",3,["cream that protects your skin","glasses that protect your eyes","a hat that keeps you dry"]],
+["enemy",4,["someone who fights against you","someone who helps you a lot","someone who draws with you"]],
+["mentions",9,["talks about","worries about","forgets about"]]
+],
+"talk":[
+["Which of the four courses would you take?","Qual dos quatro cursos você faria?","I'd take the drum course. Neither of my parents would be happy about it, but I love rhythm, and playing loud music is a great way to relax after a long week at school.","Eu faria o curso de percussão. Nenhum dos meus pais ia gostar, mas adoro ritmo, e tocar música alta é um ótimo jeito de relaxar depois de uma semana longa na escola."],
+["Have you ever seen an older person learn something new?","Você já viu uma pessoa mais velha aprender algo novo?","My grandfather started swimming when he was sixty-five. At first he was afraid of the water, but he didn't give up. Now he goes three times a week and tells everybody about it.","Meu avô começou a nadar com sessenta e cinco anos. No começo ele tinha medo de água, mas não desistiu. Agora vai três vezes por semana e conta para todo mundo."]
+]
+},
+"writing":{
+"kind":"profile",
+"title":["Hello to a hobby group","Um oi para um grupo de hobby"],
+"situation":["Beatriz wants to join an online group of people who draw outdoors. New members have to introduce themselves.","A Beatriz quer entrar num grupo da internet de pessoas que desenham ao ar livre. Quem chega precisa se apresentar."],
+"model":[
+["Say hello to the group and introduce yourself.","Cumprimente o grupo e se apresente.","Hi, everyone! I'm Beatriz, I'm thirty-four, and I work at a bank in Belo Horizonte."],
+["Say what you are into and why.","Diga do que gosta e por quê.","I'm really into drawing buildings. Sitting on a bench with a pencil is the best way I know to stop thinking about numbers."],
+["Tell how it all started.","Conte como tudo começou.","I took it up two years ago, after missing a bus. I had forty minutes to wait, so I drew the bakery across the street. It looked like a shoe box, but I enjoyed every minute."],
+["Say honestly how good you are.","Diga com sinceridade em que nível está.","I'm still not very good at drawing people. My dogs and my neighbors both move too much."],
+["Say what you hope to do in the group.","Diga o que espera fazer no grupo.","I'd love to learn from you and join in on Sunday mornings. See you soon!"]
+],
+"modelPt":"Oi, pessoal! Sou a Beatriz, tenho trinta e quatro anos e trabalho num banco em Belo Horizonte. Gosto muito de desenhar prédios. Sentar num banco de praça com um lápis é o melhor jeito que conheço de parar de pensar em números. Comecei há dois anos, depois de perder um ônibus. Eu tinha quarenta minutos de espera, então desenhei a padaria do outro lado da rua. Ficou parecendo uma caixa de sapato, mas curti cada minuto. Ainda não sou muito craque em desenhar gente. Tanto os meus cachorros quanto os meus vizinhos se mexem demais. Eu adoraria aprender com vocês e participar nas manhãs de domingo. Até breve!",
+"phrases":[
+["Hi, everyone! I'm...","Oi, pessoal! Eu sou..."],
+["I'm really into...","Curto muito..."],
+["... is the best way to...","... é o melhor jeito de..."],
+["I took it up... ago.","Comecei há..."],
+["It all started when...","Tudo começou quando..."],
+["I'm still not very good at...","Ainda não mando muito bem em..."],
+["I enjoy... without worrying about...","Gosto de... sem me preocupar com..."],
+["I'd love to join in.","Eu adoraria participar."]
+],
+"correct":[
+["I'm very good in drawing.",["I'm very good at drawing.","I'm really good at drawing.","I'm pretty good at drawing."],"Ser bom em alguma coisa é good at."],
+["Play the drums relaxes me.",["Playing the drums relaxes me.","Playing drums relaxes me.","To play the drums relaxes me."],"Quando a ação é o assunto da frase, use -ing, e o verbo leva s."],
+["I practice before to sleep.",["I practice before sleeping.","I practice before going to sleep.","I practice before going to bed.","I practice before I go to sleep.","I practice before I go to bed.","I practice before I sleep."],"Depois de before não vem to: use o verbo com -ing."],
+["Both of us doesn't dance.",["Neither of us dances.","Neither of us can dance.","Neither of us dance.","Both of us don't dance."],"Para nenhum dos dois, o mais natural é neither of us com o verbo na afirmativa. Both of us doesn't está errado."],
+["I practice this sport since I was a child.",["I've been practicing this sport since I was a child.","I've practiced this sport since I was a child.","I've been doing this sport since I was a child.","I've done this sport since I was a child.","I've been playing this sport since I was a child.","I've played this sport since I was a child."],"Começou no passado e continua: present perfect com since."],
+["I stayed two years without to play.",["I didn't play for two years.","I went two years without playing.","I spent two years without playing.","I stayed two years without playing."],"Depois de without vem -ing. O mais natural é I didn't play for two years."]
+],
+"change":[
+{
+"do":["Start the sentence with the -ing form.","Comece a frase com o verbo em -ing."],
+"items":[
+["It's relaxing to swim.",["Swimming is relaxing."]],
+["It's not easy to draw hands.",["Drawing hands isn't easy.","Drawing hands is not easy."]],
+["It's great fun to dance.",["Dancing is great fun."]]
+]
+},
+{
+"do":["Make one sentence with both, neither or without.","Faça uma frase só com both, neither ou without."],
+"items":[
+["I like jazz. So does my sister.",["Both my sister and I like jazz.","My sister and I both like jazz.","Both of us like jazz.","We both like jazz."]],
+["Tom doesn't skate. Ana doesn't skate either.",["Neither Tom nor Ana skates.","Neither Tom nor Ana skate."]],
+["I relax. I don't look at my phone.",["I relax without looking at my phone."]]
+]
+}
+],
+"plan":[
+["What are you into at the moment?","O que você anda curtindo?"],
+["When and how did you start? Was there a funny moment?","Quando e como você começou? Teve algum momento engraçado?"],
+["What can you do well, and what is still difficult?","O que você já faz bem, e o que ainda é difícil?"],
+["What would you like to do with the group?","O que você gostaria de fazer com o grupo?"]
+],
+"task":["Join an online group for a hobby you like, or one you want to try. Introduce yourself, say what you are into and how you started.","Entre num grupo da internet de um hobby que você curte, ou que quer experimentar. Apresente-se, diga do que gosta e como começou."],
+"length":[90,130],
+"use":["I'm into","I started","good at","without","I'd love to"],
+"check":[
+["Does the group know your name and one thing about your life?","O grupo fica sabendo o seu nome e algo da sua vida?"],
+["After at, without, before and of, is the verb in the -ing form?","Depois de at, without, before e of, o verbo está com -ing?"],
+["Is there a small story about how you started?","Tem uma pequena história de como você começou?"],
+["Do you say something that you can't do well yet?","Você conta alguma coisa que ainda não faz bem?"],
+["Would somebody in the group want to answer you?","Alguém do grupo teria vontade de responder?"]
+],
+"sample":"Hello, all!\n\nMy name is Marco, and I'm fifteen. I'm into board games, especially long ones with maps and dice. Playing with real people is much better than playing on a screen.\n\nI started last winter, when there was a power cut at home. My mom found an old game in the closet, and none of us knew the rules. We invented them, and I won, of course. Now I'm good at explaining games, but I'm not very good at losing. My sister says that's my real hobby.\n\nI'd love to learn some new games and meet people who can play for hours without looking at the clock.",
+"samplePt":"Olá, pessoal!\n\nMeu nome é Marco e tenho quinze anos. Curto jogos de tabuleiro, principalmente os longos, com mapas e dados. Jogar com gente de verdade é muito melhor que jogar numa tela.\n\nComecei no inverno passado, quando faltou luz em casa. Minha mãe achou um jogo antigo no armário, e nenhum de nós sabia as regras. A gente inventou, e eu ganhei, claro. Agora sou bom em explicar jogos, mas não sou muito bom em perder. Minha irmã diz que esse é o meu verdadeiro hobby.\n\nEu adoraria aprender jogos novos e conhecer gente que consegue jogar por horas sem olhar o relógio."
+},
+"conversations":[
+{
+"title":["One free afternoon","Uma tarde livre"],
+"partner":"kate",
+"name":"Kate",
+"place":["You're on a trip and walk into a sports and culture center.","Numa viagem, você entra num centro de esporte e cultura."],
+"goal":["Choose an activity for this afternoon.","Escolha uma atividade para hoje à tarde."],
+"turns":[
+["Hi there! Welcome to the center. What can I do for you?","Oi! Boas-vindas ao centro. Como posso ajudar?",["Say you have a free afternoon and want to try something.","Diga que tem a tarde livre e quer experimentar algo."],"Hi! I've got a free afternoon, and I'd like to try something new.","Oi! Estou com a tarde livre e queria experimentar uma coisa nova."],
+["Great. Are you more into sports, or into art and that kind of thing?","Ótimo. Você curte mais esporte, ou arte e essas coisas?",["Say what you enjoy doing.","Diga o que você gosta de fazer."],"Both, really. I enjoy swimming, and I'm really into music.","Os dois. Gosto de nadar e curto muito música."],
+["Well, this afternoon there's surfing at two and a drum class at three.","Hoje à tarde tem surfe às duas e aula de bateria às três.",["Ask what you need for each one.","Pergunte o que precisa levar para cada um."],"Sounds fun. What do I need to bring for each one?","Parece divertido. O que preciso levar para cada um?"],
+["For surfing, just a towel. For drums, nothing, but warn your neighbors afterwards.","Para o surfe, só uma toalha. Para a bateria, nada, mas depois avise os vizinhos.",["Ask about the price.","Pergunte sobre o preço."],"And how much is it? Are they both the same price?","E quanto custa? Os dois têm o mesmo preço?"],
+["They're both fifteen dollars. Have you ever tried either of them?","Os dois custam quinze dólares. Você já experimentou algum?",["Say what you've tried.","Diga o que você já experimentou."],"No, neither of them, but I can swim pretty well.","Não, nenhum dos dois, mas nado bem."],
+["Okay. And what do you want to get out of this afternoon?","Certo. E o que você quer dessa tarde?",["Say what you're looking for.","Diga o que você está procurando."],"I want to move a bit, meet some people and have a good time.","Quero me mexer um pouco, conhecer gente e me divertir."],
+["Oh, hang on. Surfing's just filled up. There's skating instead. Skating or drums?","Ih, espera. O surfe acabou de lotar. No lugar tem skate. Skate ou bateria?",["Choose one and explain why.","Escolha um e explique por quê."],"I'd rather play the drums. I love rhythm, and I don't want to fall.","Prefiro tocar bateria. Adoro ritmo e não quero levar tombo."],
+["Good choice. Are you coming on your own, or is somebody joining in?","Boa escolha. Vem só você ou mais alguém vai participar?",["Say who's coming, if anybody.","Diga quem vem, se alguém vier."],"Just me. My brother would rather stay at the hotel and read.","Só eu. Meu irmão prefere ficar no hotel lendo."]
+],
+"end":["Lovely. Be here ten minutes early, and have fun!","Ótimo. Chegue dez minutos antes e divirta-se!"]
+},
+{
+"title":["The extra ticket","O ingresso que sobrou"],
+"partner":"walter",
+"name":"Stranger",
+"place":["You're in line at a theater. The show is sold out.","Você está na fila de um teatro. Os ingressos esgotaram."],
+"goal":["Get the old man's extra ticket.","Consiga o ingresso que está sobrando com o senhor."],
+"turns":[
+["Sold out. Look at that sign. Were you hoping to get in?","Esgotado. Olha a placa. Você queria entrar?",["Say yes and why you wanted to see the show.","Diga que sim e por que queria ver a peça."],"Yes, I was. I've heard the music is amazing.","Queria. Ouvi dizer que a música é incrível."],
+["Hmm. I happen to have one extra ticket. What do you know about this show?","Hum. Por acaso tenho um ingresso sobrando. O que você sabe sobre a peça?",["Say what you know, or admit you don't know much.","Diga o que sabe ou admita que sabe pouco."],"Not much, to be honest. I know it's a musical about a circus.","Pouca coisa. Sei que é um musical sobre um circo."],
+["I've seen it eleven times. What was the last show you saw?","Já vi onze vezes. Qual foi o último espetáculo que você viu?",["Talk about the last show or film you saw.","Fale do último espetáculo ou filme que viu."],"I saw a ballet last year. I didn't understand it, but I liked it.","Vi um balé ano passado. Não entendi nada, mas gostei."],
+["My friend always falls asleep. Do you fall asleep, talk or look at your phone?","Meu amigo sempre dorme. Você dorme, conversa ou fica no celular?",["Tell him how you behave at a show.","Diga como você se comporta num espetáculo."],"None of those! I turn my phone off before it starts.","Nada disso! Desligo o celular antes de começar."],
+["Hmm, noted. So why should it be you and not somebody else?","Hum, anotado. Então por que você e não outra pessoa?",["Give him a good reason.","Dê um bom motivo."],"Because I'm really into theater, and I don't often get the chance.","Porque adoro teatro e quase nunca tenho essa chance."],
+["Fair point. Do you do anything creative yourself?","Bom argumento. Você faz alguma coisa criativa?",["Talk about something creative you do.","Fale de algo criativo que você faz."],"I write poems sometimes. Writing helps me relax.","Escrevo poemas de vez em quando. Escrever me ajuda a relaxar."],
+["Here's the thing. The seat's next to mine, and I sing along. Still interested?","Tem um porém. O lugar é do lado do meu e eu canto junto. Ainda quer?",["Answer and set one friendly condition.","Responda e faça uma condição, com bom humor."],"Sure, as long as you don't sing louder than the singers.","Quero, desde que o senhor não cante mais alto que os cantores."],
+["No promises. Now, the ticket was a present, so I won't take money. Any other offer?","Sem promessas. O ingresso foi presente, então não aceito dinheiro. Alguma outra oferta?",["Offer him something else.","Ofereça outra coisa a ele."],"How about I get you a coffee at intermission?","Que tal um café no intervalo, por minha conta?"]
+],
+"end":["You've got yourself a deal. Come on, it starts in five minutes!","Negócio fechado. Vamos, começa em cinco minutos!"]
+}
+],
+"fluency":{
+"questions":[
+["What have you been listening to lately?","O que você anda ouvindo ultimamente?","A lot of old samba, because my neighbor plays it very loudly.","Muito samba antigo, porque meu vizinho ouve bem alto."],
+["Would you rather play a board game or watch a show?","Você prefere jogar um jogo de tabuleiro ou ver uma série?","A board game, as long as my sister isn't the one keeping score.","Um jogo de tabuleiro, desde que não seja minha irmã contando os pontos."],
+["What did you give up, and do you miss it?","O que você largou, e sente falta?","I gave up ballet at ten. I don't miss it, but my mom does.","Larguei o balé aos dez anos. Não sinto falta, mas minha mãe sente."],
+["Are you a good loser?","Você sabe perder?","Not at all. I smile, and then I think about it all night.","Nem um pouco. Sorrio e depois fico pensando nisso a noite toda."],
+["What's a great way to spend a rainy Sunday?","Qual é um ótimo jeito de passar um domingo de chuva?","Reading a novel in bed and getting up only to look for food.","Ler um romance na cama e levantar só para procurar comida."],
+["Which hobby would you give a go if it were free?","Que hobby você experimentaria se fosse de graça?","Diving. I'd love to see what's going on down there.","Mergulho. Queria muito ver o que acontece lá embaixo."],
+["What was the last live show or game you went to?","Qual foi o último show ou jogo ao vivo a que você foi?","A small jazz night in a square. I only stopped to buy popcorn.","Uma noite de jazz numa praça. Eu só parei para comprar pipoca."],
+["Which song do you know all the words to?","De que música você sabe a letra inteira?","A silly one from a toothpaste ad. I can't get it out of my head.","Uma boba de um comercial de pasta de dente. Não sai da cabeça."]
+],
+"talk":{
+"topic":["Something I started and gave up, or never gave up","Algo que comecei e larguei, ou nunca larguei"],
+"points":[
+["What it was and how you started","O que era e como começou"],
+["What you liked and didn't like","O que você gostava e não gostava"],
+["The moment you nearly stopped","O momento em que quase parou"],
+["Where it is in your life now","Onde isso está na sua vida hoje"]
+],
+"useful":[
+["I took it up when...","Comecei quando..."],
+["At first I was terrible at...","No começo eu mandava muito mal em..."],
+["I was about to give up when...","Eu ia desistir quando..."],
+["Both my... and my...","Tanto meu... quanto meu..."],
+["I still do it, mostly for...","Ainda faço, principalmente para..."]
+],
+"model":"Three years ago, when I was thirty-two, I took up the accordion. I live in Gdansk, in Poland, in a small apartment with very thin walls. My grandfather's accordion had been sleeping in the closet for years, so I thought, why not give it a go? At first it sounded like a sick cow. Both my sons left the room, and my husband suddenly had to walk the dog, again and again. After two months I was ready to give up. Then the old man from downstairs knocked on my door. I expected him to complain. Instead, he asked me if I knew a song from his youth. I didn't, so he sang it to me. Now we practice every Friday. I'm still not good, but he's a bit deaf.",
+"modelPt":"Três anos atrás, aos trinta e dois, comecei a tocar acordeão. Moro em Gdansk, na Polônia, num apartamentinho de paredes bem finas. O acordeão do meu avô estava dormindo no armário havia anos, então pensei: por que não tentar? No começo parecia uma vaca doente. Meus dois filhos saíam da sala, e meu marido de repente precisava passear com o cachorro toda hora. Depois de dois meses, eu já ia desistir. Aí o senhor do andar de baixo bateu na minha porta. Achei que ia reclamar. Em vez disso, perguntou se eu conhecia uma música da juventude dele. Eu não conhecia, então ele cantou para mim. Agora a gente ensaia toda sexta. Ainda não toco bem, mas ele é meio surdo."
+}
+},
 "speak":{
-"teen":{"task":"Make plans for Saturday with a friend. You don't want the same thing.","pt":"Combine o sábado com um amigo. Vocês não querem a mesma coisa.","ask":["What do you feel like doing on Saturday?","There's a scary film at the movies. Do you want to see it?","Okay, so what would you rather do?"],"model":"I'd rather not stay in all day. Let's hang out at the park in the afternoon. A scary film? I can't stand them, and I can't sleep after them. I'd rather see something hilarious, or we can go to my cousin's concert. His band plays at the youth club at six. It sounds like fun, and it's free. We can meet at three or at five. Either is fine with me. Are you in?"},
-"adult":{"task":"A coworker invites you out after work. You're tired. Find a plan you both like.","pt":"Um colega chama você para sair depois do trabalho. Você está cansado. Achem um programa bom para os dois.","ask":["Do you want to go out after work on Friday?","Don't you enjoy live music?","So what do you suggest?"],"model":"That sounds like fun, but I'm not in the mood for a club. On Fridays I'd rather stay in. I do enjoy live music, but I can't stand very loud places. I prefer small concerts where you can talk. Can I suggest something? Come to my place for dinner. We can listen to some songs or watch a series. We can order whatever you like. I'm looking forward to it!"},
+"teen":{
+"task":"Make plans for Saturday with a friend. You don't want the same thing.",
+"pt":"Combine o sábado com um amigo. Vocês não querem a mesma coisa.",
+"ask":["What do you feel like doing on Saturday?","There's a scary film at the movies. Do you want to see it?","Okay, so what would you rather do?"],
+"model":"I'd rather not stay in all day. Let's hang out at the park in the afternoon. A scary film? I can't stand them, and I can't sleep after them. I'd rather see something hilarious, or we can go to my cousin's concert. His band plays at the youth club at six. It sounds like fun, and it's free. We can meet at three or at five. Either is fine with me. Are you in?"
+},
+"adult":{
+"task":"A coworker invites you out after work. You're tired. Find a plan you both like.",
+"pt":"Um colega chama você para sair depois do trabalho. Você está cansado. Achem um programa bom para os dois.",
+"ask":["Do you want to go out after work on Friday?","Don't you enjoy live music?","So what do you suggest?"],
+"model":"That sounds like fun, but I'm not in the mood for a club. On Fridays I'd rather stay in. I do enjoy live music, but I can't stand very loud places. I prefer small concerts where you can talk. Can I suggest something? Come to my place for dinner. We can listen to some songs or watch a series. We can order whatever you like. I'm looking forward to it!"
+},
 "role":["a tired person who would rather stay in","a friend full of energy who wants to go out","say what you'd rather do, say no nicely and suggest another plan"]
 },
-"write":["Write a message to a friend who has invited you to go out. Suggest a different plan.","Escreva uma mensagem para um amigo que convidou você para sair. Sugira outro programa.","Hey, Rafa! Thanks for asking. I love that band, but I've spent all my money this month. How about my place instead? I have a new game, and I'll make popcorn. I'd rather laugh with one friend than stand next to two thousand strangers! If you prefer to go out, maybe some other time. Ju"]
+"write":["Write a message to a friend who has invited you to go out. Suggest a different plan.","Escreva uma mensagem para um amigo que convidou você para sair. Sugira outro programa.","Hey, Rafa! Thanks for asking. I love that band, but I've spent all my money this month. How about my place instead? I have a new game, and I'll make popcorn. I'd rather laugh with one friend than stand next to two thousand strangers! If you prefer to go out, maybe some other time. Ju"],
+"book":{
+"book":"Room 9",
+"chapter":"Nine letters",
+"voice":"grace",
+"sofar":["Olivia and the guest write to each other on paper napkins. He seems to know more than a man behind a closed door should know.","A Olivia e o hóspede trocam bilhetes em guardanapos de papel. Ele parece saber mais do que um homem atrás de uma porta fechada deveria saber."],
+"text":[
+["\"How do you know it's violet?\" I didn't write it on a napkin. I said it to the door, quite loudly. Nothing happened. Then a piece of paper slid out from under it and touched my sock.",""],
+["\"I have a window,\" it said. \"You have trash. You take it out at three o'clock and sing to it.\" I went downstairs and checked. From the back yard you could see the window of room nine, with its curtain almost closed. So that was that. I also decided to stop singing.",""],
+["After that the notes didn't really stop. Winter evenings at the High Pines are long. The Parkers play cards and accuse each other of cheating, Mrs. Novak does her accounts, and Oscar goes home. There is one television, and it only likes the weather channel.",""],
+["So after dinner I sat on the floor in the hall with my back against the wall of nine. Sending notes was easier than talking. I'd write, push the paper under the door and wait. He'd answer. He was quick, and he was rude about my spelling.",""],
+["I told him I was into drawing. He told me he was into not being disturbed. \"Then why do you answer?\" I wrote. It took him a long time. \"Answering isn't disturbing,\" he said. \"And your notes are better than the weather channel.\"",""],
+["He was crazy about crosswords. I found an old book of them in the dining room, and we took turns. Neither of us was allowed to use a phone. \"Frozen water that hangs from a roof, six letters.\" I couldn't get it. \"ICICLE,\" he wrote. \"You have about a hundred of them outside your window.\"",""],
+["On Saturday night we tried a game of battleships with two sheets of paper. He sank my last ship in eleven turns. I said he was cheating, and he said that I always started in the top corner. It was true. I'd never noticed it, and I didn't like it that somebody else had.",""],
+["By Sunday I knew that he liked jazz but hated drums, that he could explain how a bridge stands up, and that he had read every detective novel in the hotel. Both of us thought the endings were too easy. Neither of us said anything about why we were there.",""],
+["Then there was Mr. Parker. He'd started to leave his own messages under the door. \"ARE YOU A LADY OR A GENTELMAN?\" said one. It came back in two minutes, with the spelling corrected. Mr. Parker took this as proof that the guest was a retired teacher. His wife took it as proof that Frank couldn't spell.",""],
+["\"Who are you talking to?\" It was Mrs. Novak, at the end of the hall, in a long brown robe. I hadn't heard a single board. \"Nobody,\" I said. \"I'm doing a crossword.\" \"On the floor?\" she asked. \"I think better down here.\" She looked at the door for a long while. It was not an angry look. It was the look you give the phone when it doesn't ring.",""],
+["\"Does he do the difficult ones?\" she asked quietly. \"All of them,\" I said. Something happened to her mouth. \"He always did,\" she said. Then she remembered herself, told me that the eggs had to come out of the fridge at six, and went to bed.",""],
+["He always did. I sat there with the pencil in my hand and said it over to myself. So she knew him. She had known him for a long time. Under the door the light was still on.",""],
+["I wrote, \"Mrs. Novak says you always did the difficult ones.\" No answer came for ten minutes. I could hear him walking up and down. When the paper finally came out, it wasn't about her, and it wasn't about crosswords either.",""],
+["It was on a whole napkin, not folded. The writing was slower than usual, and he'd pressed so hard with the pen that it had made a hole. \"The cook,\" it said. \"Does he still limp?\"",""]
+],
+"words":[
+["slid","deslizou","moved easily and quietly along the floor"],
+["rude","grosseiro, mal-educado","not polite"],
+["crosswords","palavras cruzadas","a game where you write words in little squares"],
+["icicle","estalactite de gelo","a long thin piece of ice that hangs from a roof"],
+["robe","roupão","a long soft coat that you wear at home over your night clothes"],
+["limp","mancar","to walk with difficulty because a leg hurts or doesn't work well"]
+],
+"quiz":[
+["How did the guest know the color of the sweater?",["He had seen her from his window","Mrs. Novak had told him about it","He had looked through the door"],"Como o hóspede sabia a cor do suéter?",1],
+["What do Olivia and the guest do in the evenings?",["Pass notes and do crosswords","Watch the weather together","Play cards with the Parkers"],"O que a Olivia e o hóspede fazem à noite?",5],
+["What don't they talk about?",["The reason why they are there","The books they have both read","The kind of music they like"],"Sobre o que eles não conversam?",7],
+["What does Olivia learn from \"He always did\"?",["Mrs. Novak has known him for years","Mrs. Novak also does the crosswords","Mrs. Novak wants him to leave soon"],"O que a Olivia descobre com \"He always did\"?",11],
+["What shows that the last question is important to him?",["He pressed the pen until it made a hole","He answered faster than he normally did","He folded the napkin into a bigger boat"],"O que mostra que a última pergunta é importante para ele?",13]
+],
+"next":["What does Olivia find out if she asks about Oscar's leg?","O que a Olivia vai descobrir se perguntar sobre a perna do Oscar?"]
+}
 }

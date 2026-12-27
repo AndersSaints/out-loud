@@ -1,6 +1,12 @@
 {
 "id":"a1-11",
-"can":[["talk about your weekend","falar do seu fim de semana"],["say where you were and what you did","dizer onde você esteve e o que fez"],["ask someone about the past","perguntar a alguém sobre o que já passou"]],
+"voices":{"wa":"sam","fm":"maya"},
+"can":[
+["talk about your weekend","falar do seu fim de semana"],
+["say where you were and what you did","dizer onde você esteve e o que fez"],
+["ask someone about the past","perguntar a alguém sobre o que já passou"]
+],
+"first":26,
 "words":[
 ["yesterday","ontem","Yesterday was Sunday, so I stayed in bed.","Ontem foi domingo, então fiquei na cama."],
 ["last","passado; último","I went to the beach last Saturday.","Fui à praia sábado passado."],
@@ -27,7 +33,44 @@
 ["all","tudo, todos","The kids ate all the cake.","As crianças comeram o bolo todo."],
 ["everyone","todo mundo","Hi, everyone! Come in.","Oi, pessoal! Podem entrar."],
 ["bad","ruim","The movie was very bad. Don't watch it!","O filme era muito ruim. Não assista!"],
-["tonight","hoje à noite","Are you free tonight?","Você está livre hoje à noite?"]
+["tonight","hoje à noite","Are you free tonight?","Você está livre hoje à noite?"],
+["zoo","zoológico","We saw a big lion at the zoo.","Vimos um leão grande no zoológico."],
+["theme park","parque temático","We stayed at the theme park all day!","Ficamos no parque temático o dia inteiro!"],
+["castle","castelo","The king lived in a big castle.","O rei morava em um grande castelo."],
+["lake","lago","Is there a boat on the lake?","Tem um barco no lago?"],
+["ship","navio","A big ship is coming from China.","Um navio grande está vindo da China."],
+["camp","acampar","Do you like to camp in the woods?","Você gosta de acampar na mata?"],
+["tent","barraca","We slept in a little tent outside.","Dormimos em uma barraca pequena ao ar livre."],
+["picnic","piquenique","We had a picnic in the park.","Fizemos um piquenique no parque."],
+["adventure","aventura","No phone, no bed: what an adventure!","Sem celular, sem cama: que aventura!"],
+["climb","escalar, subir","My cat can climb the door!","Meu gato consegue escalar a porta!"],
+["tour","passeio guiado","We took a bus tour of the city.","Fizemos um passeio guiado de ônibus pela cidade."],
+["guide","guia","Our guide knew all the old stories.","Nosso guia sabia todas as histórias antigas."],
+["history","história (do passado)","I love history. Who made this, and when?","Eu amo história. Quem fez isto, e quando?"],
+["hero","herói","You found my dog? You're my hero!","Você achou meu cachorro? Você é meu herói!"],
+["king","rei","He was a prince, but now he's the king.","Ele era príncipe, mas agora é o rei."],
+["queen","rainha","In my house, Mom is the queen.","Na minha casa, a mamãe é a rainha."],
+["prince","príncipe","The queen's son is a prince.","O filho da rainha é um príncipe."],
+["princess","princesa","My little sister wants to be a princess.","Minha irmãzinha quer ser princesa."],
+["gold","ouro","Is this old ring real gold?","Este anel velho é de ouro de verdade?"],
+["silver","prata","Second place gets silver, not gold.","O segundo lugar ganha prata, não ouro."],
+["steal","roubar","That monkey wants to steal my sandwich!","Aquele macaco quer roubar o meu sanduíche!"],
+["rose","rosa (flor)","A red rose from my garden, for you!","Uma rosa vermelha do meu jardim, para você!"],
+["balloon","balão, bexiga","Oh no, my balloon is going up, up, up!","Ah, não, meu balão está subindo, subindo!"],
+["popcorn","pipoca","We need popcorn for the movie!","Precisamos de pipoca para o filme!"],
+["candy","doce, bala","Too much candy is bad for your teeth.","Doce demais faz mal para os dentes."],
+["groceries","compras de mercado","Can you help me with the groceries?","Você me ajuda com as compras?"],
+["sale","liquidação","Everything is half price. It's a big sale!","Tudo pela metade do preço. É uma liquidação!"],
+["Halloween","Halloween, Dia das Bruxas","On Halloween, I was a very small monster.","No Halloween, eu fui um monstro bem pequeno."],
+["merry","feliz (no Natal)","Merry Christmas, Grandma! I love you.","Feliz Natal, vovó! Eu te amo."],
+["fantastic","fantástico","The show was fantastic! I loved it!","O show foi fantástico! Eu amei!"],
+["wow","uau","Wow, you made this cake? It's so big!","Uau, você fez este bolo? É tão grande!"],
+["extra","extra, a mais","Bring an extra shirt, just in case.","Leve uma camisa extra, só por garantia."],
+["least","o menos","Monday is the day I like least.","Segunda é o dia de que eu menos gosto."],
+["however","porém, no entanto","It rained. However, we had a great day.","Choveu. Porém, tivemos um ótimo dia."],
+["have a good time","divirta-se","Enjoy the party! Have a good time!","Aproveite a festa! Divirta-se!"],
+["costume party","festa à fantasia","I was a dog at the costume party.","Fui de cachorro na festa à fantasia."],
+["at least","pelo menos","Stay for at least one more song!","Fique pelo menos para mais uma música!"]
 ],
 "chunks":[
 ["How was your weekend?","Como foi seu fim de semana?"],
@@ -63,12 +106,20 @@
 ["Where did Nina and Leo go on Saturday?",["To a market","To a hospital","To a party"],"Aonde a Nina e o Leo foram no sábado?"],
 ["What did Leo buy?",["A big hat","A cassette player","A shirt"],"O que o Leo comprou?"],
 ["When do they want to play the tape?",["Tonight, after the café closes","On Saturday","Before lunch"],"Quando eles querem tocar a fita?"]
-]},
+]
+},
 "pattern":{
 "name":"Past: was, were; worked, played; went, had, got, bought",
 "en":"For finished time, use the past. Be becomes was or were. Many verbs add ed. Some change: go went, have had, get got, buy bought. To ask, use did and the plain verb. With be, don't use did: Were you there?",
 "pt":"O passado não muda com a pessoa: I went, she went. Be tem duas formas: was (I, he, she, it) e were (you, we, they). Muitos verbos ganham ed: worked, played. Outros mudam e precisam ser decorados: went, had, got, bought. Para perguntar ou negar, use did ou didn't e o verbo volta ao normal: Did you go? Com o verbo be, não use did: Were you there?",
-"table":[["I was tired.","Eu estava cansado."],["We were at home.","A gente estava em casa."],["She worked yesterday.","Ela trabalhou ontem."],["They went to a party.","Eles foram a uma festa."],["Did you buy it?","Você comprou?"],["I didn't have lunch.","Eu não almocei."]],
+"table":[
+["I was tired.","Eu estava cansada."],
+["We were at home.","A gente estava em casa."],
+["She worked yesterday.","Ela trabalhou ontem."],
+["They went to a party.","Eles foram a uma festa."],
+["Did you buy it?","Você comprou?"],
+["I didn't have lunch.","Eu não almocei."]
+],
 "traps":[
 ["I didn't went.","I didn't go.","O didn't já mostra o passado. O verbo fica na forma normal."],
 ["We was there.","We were there.","We pede were, assim como you e they. Was é para I, he, she e it."],
@@ -85,12 +136,150 @@
 ["A: ___ you at home last night? B: Yes, I was.",["Were","Was","Did"]],
 ["A: What ___ you do yesterday? B: I visited my mom.",["did","were","was"]],
 ["I started here two years ___.",["ago","before of","last"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Were you there? Did you see it? I didn't.",
+"en":"In the past, be is was or were: I was at home. Were you there? Other verbs use did for questions and didn't for no: Did you see it? I didn't see it. After did and didn't, the verb is in its simple form.",
+"pt":"Para falar do passado, o verbo be vira was (com I, he, she, it) ou were (com you, we, they). Ele faz a pergunta sozinho: Were you there? Os outros verbos precisam do ajudante did, igual para todas as pessoas. Como o did já mostra que é passado, o verbo volta à forma simples: Did you see it? Para negar, use didn't. Em português basta mudar o tom de voz, mas em inglês a ordem muda.",
+"table":[
+["Were you at the party?","Você estava na festa?"],
+["Yes, I was.","Sim, estava."],
+["My sister wasn't at home last night.","Minha irmã não estava em casa ontem à noite."],
+["Did you see the castle?","Você viu o castelo?"],
+["No, I didn't.","Não, não vi."],
+["We didn't have a tent.","A gente não tinha barraca."],
+["What did you do last weekend?","O que você fez no fim de semana passado?"]
+],
+"traps":[
+["What you saw at the zoo?","What did you see at the zoo?","Falta o did depois de what, e com did o verbo volta para see."],
+["Did you saw my balloon?","Did you see my balloon?","O did já é passado. O verbo fica simples."],
+["I didn't went to the zoo.","I didn't go to the zoo.","Depois de didn't vem a forma simples: go."]
+],
+"drills":[
+["A: ___ you at home yesterday? B: No, I was at the zoo.",["Were","Did","Was"]],
+["The party ___ fantastic last night.",["was","were","did"]],
+["___ you enjoy the picnic?",["Did","Were","Was"]],
+["We didn't ___ any popcorn at the theater.",["buy","bought","buying"]],
+["My parents ___ at the museum on Saturday.",["were","was","did"]],
+["A: Did Tom stay for dinner? B: No, he ___.",["didn't","wasn't","doesn't"]],
+["Where ___ you go last weekend?",["did","were","was"]],
+["I ___ see the princess. I arrived too late.",["didn't","wasn't","don't"]],
+["A: ___ the tour good? B: Yes, very good!",["Was","Did","Were"]],
+["What time did the party ___?",["finish","finished","finishing"]],
+["I looked for my jacket, but it ___ there.",["wasn't","didn't","weren't"]],
+["These costumes are great! The red ___ is mine.",["one","ones","it"]]
+],
+"change":[
+{
+"do":["Make it a question.","Transforme em pergunta."],
+"items":[
+["You were at the lake.",["Were you at the lake?"]],
+["She visited the castle.",["Did she visit the castle?"]],
+["They had a good time.",["Did they have a good time?"]]
+]
+},
+{
+"do":["Say no.","Passe para a negativa."],
+"items":[
+["I was at the party.",["I wasn't at the party.","I was not at the party."]],
+["We climbed the hill.",["We didn't climb the hill.","We did not climb the hill."]],
+["He bought the candy.",["He didn't buy the candy.","He did not buy the candy."]]
+]
+}
+],
+"oral":{
+"do":["Answer with: No, I didn't or No, I wasn't.","Responda: No, I didn't ou No, I wasn't."],
+"items":[
+["Did you go to the party?","No, I didn't.","Não, não fui."],
+["Were you at home last night?","No, I wasn't.","Não, não estava."],
+["Did you buy the tickets?","No, I didn't.","Não, não comprei."],
+["Were you tired this morning?","No, I wasn't.","Não, não estava."],
+["Did you visit your grandma on Sunday?","No, I didn't.","Não, não visitei."],
+["Were you at the zoo yesterday?","No, I wasn't.","Não, não estava."],
+["Did you sleep in a tent?","No, I didn't.","Não, não dormi."],
+["Were you the winner of the game?","No, I wasn't.","Não, não fui."]
+]
+}
+},
+{
+"name":"We ate, we saw, we came home.",
+"en":"Many common verbs don't take -ed in the past. They change: eat, ate; see, saw; come, came; take, took; make, made. The past form is the same for all people.",
+"pt":"Muitos verbos fazem o passado com -ed, como visit, visited. Os mais usados do dia a dia mudam por dentro e precisam ser decorados: eat vira ate, drink vira drank, see vira saw, come vira came, take vira took, make vira made, sleep vira slept, run vira ran, go vira went. A boa notícia: a forma é a mesma para I, he, we e they. Fazer um piquenique é have a picnic, então we had a picnic.",
+"table":[
+["We ate popcorn at the theater.","Comemos pipoca no teatro."],
+["I drank some orange juice.","Tomei um pouco de suco de laranja."],
+["She saw a monkey at the zoo.","Ela viu um macaco no zoológico."],
+["My friend came with his guitar.","Meu amigo veio com o violão dele."],
+["I took a picture of the lake.","Tirei uma foto do lago."],
+["Dad made pancakes for everyone.","Meu pai fez panquecas para a gente."],
+["We slept in a tent and then went home.","Dormimos numa barraca e depois fomos para casa."]
+],
+"traps":[
+["We eated at the park.","We ate at the park.","Eat muda por dentro: ate. Não leva -ed."],
+["My friends comed to the party.","My friends came to the party.","O passado de come é came."],
+["We made a picnic on Sunday.","We had a picnic on Sunday.","Fazer um piquenique, o passeio, é have a picnic. Make é só preparar a comida."]
+],
+"drills":[
+["Yesterday we ___ the castle and the old church.",["saw","see","seed"]],
+["Yesterday I ___ three bottles of water after the race.",["drank","drink","drinked"]],
+["My brother ___ to dinner last night.",["came","come","comed"]],
+["A: What did you ___ at the party? B: Candy!",["eat","ate","eaten"]],
+["The dog ___ my sandwich and ran home.",["took","take","taked"]],
+["Mom ___ a fantastic costume for my party.",["made","maked","make"]],
+["Yesterday I ___ for two hours in the car.",["slept","sleeped","sleep"]],
+["Yesterday the children ___ to the lake before lunch.",["ran","runned","run"]],
+["We ___ to a theme park last Saturday.",["went","go","goed"]],
+["___ you take any pictures of the queen?",["Did","Were","Was"]],
+["A: Who ___ my candy? B: Me. Sorry!",["ate","eat","eated"]],
+["We ___ a picnic by the lake yesterday.",["had","have","haved"]]
+],
+"change":[
+{
+"do":["Start with Yesterday and use the past.","Comece com Yesterday e use o passado."],
+"items":[
+["I eat at home.",["Yesterday I ate at home.","Yesterday, I ate at home."]],
+["She takes the bus.",["Yesterday she took the bus.","Yesterday, she took the bus."]],
+["We see our friends.",["Yesterday we saw our friends.","Yesterday, we saw our friends."]]
+]
+},
+{
+"do":["Put it in the past.","Passe para o passado."],
+"items":[
+["They come by train.",["They came by train."]],
+["He makes dinner.",["He made dinner."]],
+["I drink a soda.",["I drank a soda."]]
+]
+}
+],
+"oral":{
+"do":["Answer with Yes and the verb in the past.","Responda Yes e use o verbo no passado."],
+"items":[
+["Did you eat the cake?","Yes, I ate it.","Sim, comi."],
+["Did you see the king?","Yes, I saw him.","Sim, vi."],
+["Did you take the pictures?","Yes, I took them.","Sim, tirei."],
+["Did you drink the juice?","Yes, I drank it.","Sim, tomei."],
+["Did you make the dinner?","Yes, I made it.","Sim, fiz."],
+["Did your friends come?","Yes, they came.","Sim, vieram."],
+["Where did you sleep? In your bed?","Yes, I slept in my bed.","Sim, dormi na minha cama."],
+["Did you go to the party?","Yes, I went.","Sim, fui."]
+]
+}
+}
+],
 "sound":{
 "name":"Three -ED endings",
 "en":"The ed is usually not a new syllable. Say t after p, k, f, s, sh and ch: worked. Say d after voiced sounds: played. Say id only after t and d: wanted.",
 "pt":"Não leia o ed como está escrito. Worked não é \"uôrkedi\", é uma sílaba só, com um t no fim. Played termina num d seco, sem \"i\". Só depois de t ou d o ed vira uma sílaba, id: wanted, needed. Esse final curtinho é o que mostra que foi no passado, então não engula.",
-"pairs":[["walk","walked"],["play","played"],["call","called"],["want","wanted"],["ask","asked"],["live","lived"]],
+"pairs":[
+["walk","walked"],
+["play","played"],
+["call","called"],
+["want","wanted"],
+["ask","asked"],
+["live","lived"]
+],
 "say":["Worked.","I played.","We walked home.","She called and asked about you.","I wanted to stay, so I waited and watched a movie."]
 },
 "story":{
@@ -105,11 +294,373 @@
 ["How did he get home?",["He walked.","He went by car.","He took a train."],"Como ele voltou para casa?"],
 ["Who was in his house?",["His friends and his sister","Nobody","His parents and a dog"],"Quem estava na casa dele?"],
 ["Where was his phone?",["In the car","In his shoe","On the table"],"Onde estava o celular dele?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"voice message",
+"title":"My night in a tent",
+"intro":["Sam leaves a voice message for his friend Lucas. He tells him about a night of camping. Find out where he really was.","O Sam deixa um áudio para o amigo Lucas. Ele conta sobre uma noite acampando. Descubra onde ele estava de verdade."],
+"people":{"Sam":"sam"},
+"before":[
+["camping","acampamento"],
+["tent","barraca"],
+["lake","lago"],
+["squirrel","esquilo"],
+["neighbor","vizinho"]
+],
+"lines":[
+["Sam","Lucas! It's Sam. Listen to this.","Lucas! É o Sam. Escuta essa."],
+["Sam","Last night I went camping. Me! Camping!","Ontem à noite eu fui acampar. Eu! Acampar!"],
+["Sam","I had a tent, a small lake and the moon.","Eu tinha uma barraca, um laguinho e a lua."],
+["Sam","I made a hot dinner. Okay, it was popcorn.","Fiz um jantar quente. Tá, foi pipoca."],
+["Sam","Then there was something. Right next to me.","Aí apareceu uma coisa. Bem do meu lado."],
+["Sam","Was it a lion? No. It was a duck.","Era um leão? Não. Era um pato."],
+["Sam","It was a very, very unhappy duck.","Era um pato muito, muito mal-humorado."],
+["Sam","I didn't sleep much. I went to sleep at five.","Não dormi muito. Peguei no sono às cinco."],
+["Sam","And this morning, wow. What a surprise.","E hoje de manhã, uau. Que surpresa."],
+["Sam","I opened my eyes, and there was a squirrel.","Abri os olhos, e tinha um esquilo."],
+["Sam","He was in my tent. He ate my breakfast!","Ele estava na minha barraca. Comeu meu café da manhã!"],
+["Sam","My bread, my banana, all of it. Bye, lake!","Meu pão, minha banana, tudo. Tchau, lago!"],
+["Sam","I came home. It didn't take long.","Voltei para casa. Não demorou."],
+["Sam","About ten seconds. The lake is a little pool.","Uns dez segundos. O lago é uma piscininha."],
+["Sam","It's my neighbor's. The tent was in my garden.","É do meu vizinho. A barraca estava no meu jardim."],
+["Sam","But it was fantastic. Were you busy last night?","Mas foi fantástico. Você estava ocupado ontem à noite?"],
+["Sam","Come next time. Bring your own breakfast.","Vem na próxima. Traga o seu café da manhã."]
+],
+"gist":[
+["Who visited Sam in his tent or next to it?",["Animals","His friends","His family"],"Quem fez visita ao Sam na barraca ou perto dela?"],
+["Where was Sam's camp?",["At home","Near a big lake, far away","In a city park"],"Onde o Sam acampou?"]
+],
+"detail":[
+["What did Sam have at his camp?",["A tent, a small lake and the moon","A car, a dog and a big fire","A boat, a friend and a picnic"],"O que o Sam tinha no acampamento?",1,3],
+["What did he eat for dinner?",["Popcorn","A sandwich","A banana"],"O que ele jantou?",3,3],
+["What was next to him at night?",["A duck","A lion","A squirrel"],"O que apareceu do lado dele à noite?",4,6],
+["Who ate his breakfast?",["A squirrel","A frog","His neighbor"],"Quem comeu o café da manhã dele?",8,11],
+["How long did it take to get home?",["About ten seconds","About ten minutes","About five hours"],"Quanto tempo ele levou para voltar?",12,14],
+["What does Sam want Lucas to bring next time?",["His own breakfast","His own tent","A new squirrel"],"O que o Sam quer que o Lucas leve na próxima?",15,16]
+],
+"catch":[
+[0,"Listen to"],
+[1,"went camping"],
+[5,"Was it a"],
+[7,"didn't sleep"],
+[9,"there was a"],
+[12,"didn't take"]
+],
+"fast":[
+[0,"Listen to","li-san-ta","O t de listen não se fala, e to fica fraco."],
+[5,"Was it a","uó-zi-da","O s soa como z, e o t fica rápido antes do a."],
+[12,"came home","kei-mrroum","O m de came liga no som de h de home."]
+],
+"talk":[
+["What did you do last weekend?","O que você fez no último fim de semana?","I went to the mall with my friends, and we ate pizza.","Fui ao shopping com meus amigos e comemos pizza."],
+["Do you like camping? Why?","Você gosta de acampar? Por quê?","No, I don't. I like my bed, and I don't like spiders.","Não gosto. Gosto da minha cama e não gosto de aranhas."]
+]
+},
+{
+"kind":"news",
+"title":"The monkey and the hat",
+"intro":["This is the news on the radio. Something happened at the city zoo on Saturday. Find out how the zoo worker got the hat back.","São as notícias no rádio. Aconteceu uma coisa no zoológico da cidade no sábado. Descubra como a funcionária do zoo conseguiu o chapéu de volta."],
+"people":{"News reader":"grace","Zoo worker":"kate"},
+"before":[
+["zoo","zoológico"],
+["monkey","macaco"],
+["hat","chapéu"],
+["popcorn","pipoca"],
+["visitor","visitante"]
+],
+"lines":[
+["News reader","And now, some news from the city zoo.","E agora, uma notícia do zoológico da cidade."],
+["News reader","On Saturday, a monkey took a visitor's hat.","No sábado, um macaco pegou o chapéu de um visitante."],
+["News reader","Then he ran. He ran all over the zoo.","Depois saiu correndo. Correu o zoológico inteiro."],
+["News reader","I have a zoo worker here. What did you see?","Tenho aqui uma funcionária do zoo. O que você viu?"],
+["Zoo worker","Well, I saw a monkey with a big hat.","Bom, eu vi um macaco com um chapelão."],
+["Zoo worker","He was very happy. The man wasn't.","Ele estava muito feliz. O homem, não."],
+["News reader","Did you run after him?","Você correu atrás dele?"],
+["Zoo worker","We did. For forty minutes. He's very quick.","Corremos. Por quarenta minutos. Ele é muito rápido."],
+["News reader","So how did you get the hat back?","E como vocês pegaram o chapéu de volta?"],
+["Zoo worker","With popcorn. Monkeys love popcorn.","Com pipoca. Macacos adoram pipoca."],
+["Zoo worker","He wanted it in both hands.","Ele quis pegar com as duas mãos."],
+["Zoo worker","So he had to put the hat down.","Aí teve que largar o chapéu."],
+["News reader","Fantastic. And the visitor was happy?","Fantástico. E o visitante ficou feliz?"],
+["Zoo worker","No. It wasn't his hat.","Não. O chapéu não era dele."],
+["News reader","Sorry? Not his hat?","Como assim? Não era dele?"],
+["Zoo worker","No. The monkey had two hats that day.","Não. O macaco pegou dois chapéus naquele dia."],
+["News reader","So where is the other one?","E onde está o outro?"],
+["Zoo worker","Good question. Look up. He's wearing it.","Boa pergunta. Olhe para cima. Está na cabeça dele."]
+],
+"gist":[
+["Who has a good time in this story?",["The monkey","The visitor","The news reader"],"Quem se diverte nesta história?"],
+["What is the problem at the end?",["The visitor's hat is still with the monkey.","The monkey is not in the zoo now.","The zoo has no more popcorn."],"Qual é o problema no final?"]
+],
+"detail":[
+["When did this happen?",["On Saturday","On Sunday","This morning"],"Quando isso aconteceu?",0,2],
+["How was the monkey with the hat?",["Very happy","Very sad","Very tired"],"Como o macaco estava com o chapéu?",3,5],
+["How long did they run after him?",["Forty minutes","Fourteen minutes","Four hours"],"Por quanto tempo correram atrás dele?",6,7],
+["How did they get a hat back?",["With popcorn","With a banana","With another hat"],"Como pegaram um chapéu de volta?",8,11],
+["Is the visitor happy?",["No, it isn't his hat.","Yes, very happy.","No, he wants popcorn."],"O visitante ficou feliz?",12,14],
+["Where is the other hat?",["On the monkey","On the floor","With the zoo worker"],"Onde está o outro chapéu?",15,17]
+],
+"catch":[
+[2,"all over"],
+[6,"run after him"],
+[8,"did you get"],
+[10,"wanted it"],
+[11,"put the"],
+[13,"It wasn't his"]
+],
+"fast":[
+[6,"after him","af-te-rim","O h de him quase não se ouve, e o r de after liga nele."],
+[8,"did you","di-dja","O d de did e o y de you viram um som de dj."],
+[11,"had to","rré-ta","Had to sai junto: o d se une ao t, e to fica bem fraco."]
+],
+"talk":[
+["Did you ever go to a zoo? What did you see?","Você já foi a um zoológico? O que viu?","Yes, I did. I saw lions, elephants and a very old tiger.","Já fui. Vi leões, elefantes e um tigre bem velho."],
+["What did you eat last Saturday?","O que você comeu no sábado passado?","I had rice and beans for lunch, and popcorn at night.","Almocei arroz e feijão e comi pipoca à noite."]
+]
+}
+],
+"reading":{
+"kind":"diary",
+"title":"The night I won by mistake",
+"voice":"maya",
+"text":[
+["Saturday. Dear diary, last night was fantastic. I went to a June party in a small town in the northeast of Brazil. I'm still a bit tired.","Sábado. Querido diário, a noite de ontem foi fantástica. Fui a uma festa junina numa cidadezinha do Nordeste do Brasil. Ainda estou um pouco cansada."],
+["The street was full of little flags. There was a big fire, and people danced around it. The women wore long dresses with flowers. The men had straw hats. I wore jeans.","A rua estava cheia de bandeirinhas. Havia uma grande fogueira, e as pessoas dançavam em volta dela. As mulheres usavam vestidos longos floridos. Os homens estavam de chapéu de palha. Eu estava de jeans."],
+["I ate corn, corn bread and a white thing with coconut. I don't know the name, and I love it. I had hot milk with peanuts. Then I ate more corn.","Comi milho, pão de milho e um doce branco com coco. Não sei o nome e adoro. Tomei leite quente com amendoim. Depois comi mais milho."],
+["Next, I saw a line. \"Popcorn!\" I said, and I stood behind a woman in a very big pink dress. It was not the popcorn line. It was the dress competition.","Aí vi uma fila. \"Pipoca!\", eu disse, e entrei atrás de uma mulher com um vestido rosa enorme. Não era a fila da pipoca. Era o concurso de vestidos."],
+["Then I was on the stage, in my jeans, with a little boy's straw hat. I didn't understand a thing. I turned around and smiled. Everyone was very happy.","De repente eu estava no palco, de jeans, com o chapéu de palha de um menininho. Não entendi nada. Dei uma volta e sorri. Todos ficaram muito contentes."],
+["I won! \"A very original dress,\" the man said. The prize? A very big bag of popcorn. So it was the popcorn line.","Eu ganhei! \"Um vestido muito original\", disse o homem. O prêmio? Um saco enorme de pipoca. Então era a fila da pipoca."]
+],
+"before":[
+["flags","bandeirinhas"],
+["straw","palha"],
+["corn","milho"],
+["line","fila"],
+["stage","palco"],
+["won","ganhei"]
+],
+"gist":[
+["What did the girl write about?",["A night at a party","A day at a dress shop","A class on Brazilian food"],"Sobre o que a garota escreveu?"],
+["What was the surprise?",["She won a competition.","She lost her jeans.","She cooked for everyone."],"Qual foi a surpresa?"]
+],
+"detail":[
+["Where was the party?",["In a little northeastern town","In a big city in the south","In a school in the north"],"Onde foi a festa?",0],
+["What did people do near the fire?",["They danced.","They slept.","They sang songs."],"O que as pessoas fizeram perto do fogo?",1],
+["Why was she different from the other women?",["She didn't have a long dress.","She didn't have shoes.","She didn't like the music."],"Por que ela era diferente das outras mulheres?",1],
+["What did she eat two times?",["Corn","Coconut","Peanuts"],"O que ela comeu duas vezes?",2],
+["Why did she stand behind the woman?",["She wanted something to eat.","She wanted to dance.","She knew the woman."],"Por que ela entrou atrás da mulher?",3],
+["What did she do on the stage?",["She turned and smiled.","She sang a song.","She asked for help."],"O que ela fez no palco?",4],
+["\"So it was the popcorn line.\" Why?",["In the end she got popcorn.","The man sold popcorn there.","The woman had popcorn."],"\"So it was the popcorn line.\" Por quê?",5]
+],
+"truth":[
+["The girl danced with a boy.","A garota dançou com um menino.","not said","O texto só fala do chapéu do menino, não de dança."],
+["She had a long dress with flowers.","Ela estava com um vestido longo florido.","false","Ela estava de jeans: I wore jeans."],
+["She drank something hot.","Ela tomou algo quente.","true","I had hot milk with peanuts."],
+["On the stage, she understood everything.","No palco, ela entendeu tudo.","false","Ela não entendeu nada: I didn't understand a thing."],
+["The prize was food.","O prêmio foi comida.","true","Um saco enorme de pipoca."]
+],
+"guess":[
+["prize",5,["prêmio","preço","vestido"]],
+["coconut",2,["coco","chocolate","queijo"]],
+["competition",3,["concurso","cozinha","loja"]],
+["smiled",4,["sorri","chorei","corri"]]
+],
+"talk":[
+["Did you go to a June party last year? What did you eat?","Você foi a uma festa junina no ano passado? O que comeu?","Yes, I did. I ate corn cake and I drank orange juice.","Fui. Comi bolo de milho e tomei suco de laranja."],
+["Did you ever win anything?","Você já ganhou alguma coisa?","Yes, I won a T-shirt at school, but it was very big!","Sim, ganhei uma camiseta na escola, mas era enorme!"]
+]
+},
+"writing":{
+"kind":"review",
+"title":["A review of a weekend visit","A avaliação de um passeio de fim de semana"],
+"situation":["Pedro went to a ship museum with his sister. He writes a short review on a travel site.","O Pedro foi a um museu num navio com a irmã. Ele escreve uma avaliação curta num site de viagens."],
+"model":[
+["Give a title or your opinion first.","Comece com um título ou a sua opinião.","Four stars for the old ship museum!"],
+["Say when you went and with whom.","Diga quando foi e com quem.","I went there on Saturday with my sister."],
+["Say what you saw and did.","Diga o que viu e fez.","We saw old maps and silver cups, and we climbed to the top. The guide told great stories."],
+["Say what was not good.","Diga o que não foi bom.","However, the sandwiches were cold and expensive."],
+["Recommend it.","Recomende.","Go, but take your own food!"]
+],
+"modelPt":"Quatro estrelas para o museu do navio antigo! Fui lá no sábado com a minha irmã. Vimos mapas antigos e taças de prata e subimos até o topo. O guia contou ótimas histórias. Porém, os sanduíches estavam frios e caros. Vá, mas leve sua própria comida!",
+"phrases":[
+["Five stars for...!","Cinco estrelas para...!"],
+["I went there on...","Fui lá no / na..."],
+["We saw...","Vimos..."],
+["The guide was...","O guia foi..."],
+["The best part was...","A melhor parte foi..."],
+["However,...","Porém,..."],
+["It was a bit expensive.","Foi um pouco caro."],
+["Have a good time!","Divirta-se!"]
+],
+"correct":[
+["I goed to a theme park.",["I went to a theme park."],"O passado de go é went."],
+["We didn't saw the lions.",["We didn't see the lions.","We did not see the lions."],"Depois de didn't, o verbo volta à forma normal."],
+["The museum was very fantastic.",["The museum was fantastic.","The museum was really fantastic.","The museum was absolutely fantastic.","The museum was so fantastic."],"Fantastic já é forte: não leva very."],
+["Had a lot of people there.",["There were a lot of people there.","There were a lot of people."],"Havia se diz there was ou there were, e não had."],
+["We was very tired.",["We were very tired."],"Com we, o passado de be é were."],
+["Did you liked the castle?",["Did you like the castle?"],"Depois de did, o verbo fica sem -ed."]
+],
+"change":[
+{
+"do":["Put it in the past.","Passe para o passado."],
+"items":[
+["We eat popcorn.",["We ate popcorn."]],
+["I take a lot of photos.",["I took a lot of photos."]],
+["They come by bus.",["They came by bus."]]
+]
+},
+{
+"do":["Say the opposite: add not.","Diga o contrário: acrescente a negação."],
+"items":[
+["The tour was long.",["The tour wasn't long.","The tour was not long."]],
+["We slept in a tent.",["We didn't sleep in a tent.","We did not sleep in a tent."]],
+["I saw the king's room.",["I didn't see the king's room.","I did not see the king's room."]]
+]
+}
+],
+"plan":[
+["Where did you go, and with whom?","Aonde você foi e com quem?"],
+["What did you see and do?","O que você viu e fez?"],
+["What was fantastic?","O que foi fantástico?"],
+["What was not so good?","O que não foi tão bom?"]
+],
+"task":["Write a review of a place from a weekend: a park, a party place, a food market or a theme park.","Escreva a avaliação de um lugar de um fim de semana: um parque, um salão de festas, uma feira de comida ou um parque de diversões."],
+"length":[30,50],
+"use":["I went","We","was","However","stars"],
+"check":[
+["Are all the verbs in the past?","Todos os verbos estão no passado?"],
+["After didn't, is the verb in the normal form?","Depois de didn't o verbo está na forma normal?"],
+["Is it was for one and were for more?","É was para um e were para vários?"],
+["Is there a good thing and a bad thing?","Há um ponto bom e um ruim?"],
+["Does the reader know if it is a good idea to go?","Quem lê sabe se vale a pena ir?"]
+],
+"sample":"Three stars for Adventure Land. I went there on Sunday with my friends. We took the little train and saw a castle. The castle was plastic!\n\nHowever, the pizza was fantastic, and we ate a lot. My friend slept on the bus home.",
+"samplePt":"Três estrelas para o Adventure Land. Fui lá no domingo com meus amigos. Pegamos o trenzinho e vimos um castelo. O castelo era de plástico!\n\nPorém, a pizza estava fantástica, e comemos muito. Meu amigo dormiu no ônibus na volta."
+},
+"conversations":[
+{
+"title":["The queen with one shoe","A rainha de um sapato só"],
+"partner":"maya",
+"name":"Maya",
+"place":["It's Monday in the kitchen at work. Maya looks very tired.","É segunda, na copa do trabalho. A Maya está com cara de cansada."],
+"goal":["Ask about her party and talk about your weekend.","Pergunte sobre a festa dela e fale do seu fim de semana."],
+"turns":[
+["Coffee, coffee, coffee. What a weekend!","Café, café, café. Que fim de semana!",["Say good morning. Ask where she was.","Diga bom dia. Pergunte onde ela esteve."],"Good morning! Where were you?","Bom dia! Onde você estava?"],
+["At a costume party! It was fantastic.","Numa festa à fantasia! Foi fantástica.",["Ask what she wore.","Pergunte o que ela vestiu."],"Cool! What did you wear?","Que legal! O que você vestiu?"],
+["I was a queen, all in gold!","Fui de rainha, toda de dourado!",["Ask if she had a good time.","Pergunte se ela se divertiu."],"Wow! Did you have a good time?","Uau! Você se divertiu?"],
+["Yes! But somebody took my left shoe.","Muito! Mas alguém levou meu sapato esquerdo.",["Ask if she found it.","Pergunte se ela achou."],"Really? Did you find it?","Sério? Você achou?"],
+["No. I came home with one shoe!","Não. Voltei para casa com um sapato só!",["Say something about that.","Comente o que aconteceu."],"That's terrible, but very funny!","Que horror, mas muito engraçado!"],
+["And you? How was your weekend?","E você? Como foi o seu fim de semana?",["Say how it was.","Diga como foi."],"It was great, but very short.","Foi ótimo, mas muito curto."],
+["Did you go out on Saturday night?","Você saiu no sábado à noite?",["Answer and say what you did.","Responda e diga o que fez."],"No, I didn't. I watched a movie.","Não saí. Vi um filme."],
+["And what did you do on Sunday?","E o que você fez no domingo?",["Say one or two things you did.","Diga uma ou duas coisas que você fez."],"I had lunch with my grandma.","Almocei com a minha avó."]
+],
+"end":["Nice! Now please help me find my shoe.","Que bom! Agora me ajude a achar meu sapato."]
+},
+{
+"title":["The lost jacket","A jaqueta perdida"],
+"partner":"george",
+"name":"Receptionist",
+"place":["You are at your hotel. Yesterday you did a city tour. Now you can't find your jacket.","Você está no hotel. Ontem fez um passeio pela cidade. Agora não acha a sua jaqueta."],
+"goal":["Say where you went and find your jacket.","Conte por onde passou e encontre a sua jaqueta."],
+"turns":[
+["Good morning! Is everything okay?","Bom dia! Está tudo bem?",["Say no. You can't find your jacket.","Diga que não. Você não acha a sua jaqueta."],"No, it isn't. I can't find my jacket.","Não. Não estou achando a minha jaqueta."],
+["I see. What color is it?","Entendi. De que cor ela é?",["Say the color and one more thing.","Diga a cor e mais um detalhe."],"It's gray, and it has two pockets.","É cinza e tem dois bolsos."],
+["Did you go on the city tour yesterday?","Você fez o passeio pela cidade ontem?",["Say yes. You saw the old fort first.","Diga que sim. Primeiro você viu o forte antigo."],"Yes, I did. First we saw the old fort.","Fiz. Primeiro vimos o forte antigo."],
+["Did you wear the jacket there?","Você usou a jaqueta lá?",["Answer. Say how the weather was.","Responda. Diga como estava o tempo."],"Yes, I did. It was very cold.","Usei. Estava muito frio."],
+["And where did you go after that?","E para onde vocês foram depois?",["You went to the history museum.","Vocês foram ao museu de história."],"We went to the history museum.","Fomos ao museu de história."],
+["What did you do in the museum?","O que vocês fizeram no museu?",["Say two things you did there.","Diga duas coisas que fez lá."],"We saw old maps, and I had a coffee.","Vimos mapas antigos, e eu tomei um café."],
+["One moment. I'm calling the museum.","Um momento. Estou ligando para o museu.",["Thank him.","Agradeça a ele."],"Oh, thank you! You're very helpful.","Ah, obrigado(a)! O senhor ajuda muito."],
+["They have it! Is there candy in it?","Está lá! Tem bala nela?",["Answer. Say why, if you can.","Responda. Diga por quê, se conseguir."],"Yes, there is. It's for my sister.","Tem. É para a minha irmã."]
+],
+"end":["Okay! The museum opens at ten. Have fun!","Certo! O museu abre às dez. Divirta-se!"]
+}
+],
+"fluency":{
+"questions":[
+["What did you do last Saturday?","O que você fez no sábado passado?","I went to the market with my mom.","Fui ao mercado com a minha mãe."],
+["Where were you on Sunday afternoon?","Onde você estava no domingo à tarde?","At home. I slept on the sofa.","Em casa. Dormi no sofá."],
+["What did you eat last night?","O que você comeu ontem à noite?","Soup, some bread and a big salad.","Sopa, um pão e uma saladona."],
+["Who did you see last weekend?","Quem você viu no fim de semana?","My grandpa. He made lunch for me.","Meu avô. Ele fez o almoço para mim."],
+["Did you sleep well last night?","Você dormiu bem esta noite?","No, I didn't. My neighbor played guitar!","Não. Meu vizinho ficou tocando violão!"],
+["Was your last party good?","A sua última festa foi boa?","Yes, it was. I danced all night.","Foi, sim. Dancei a noite toda."],
+["Did you go to a museum this year?","Você foi a algum museu este ano?","No, but I went to the zoo.","Não, mas fui ao zoológico."],
+["Did you buy anything yesterday?","Você comprou alguma coisa ontem?","Yes, some candy. I ate it all.","Comprei umas balas. Comi todas."]
+],
+"talk":{
+"topic":["A party or festival I remember","Uma festa que eu não esqueço"],
+"points":[
+["The party and your age then","A festa e sua idade na época"],
+["What you wore","O que você vestiu"],
+["What happened","O que aconteceu"],
+["How you felt and what you think now","Como você se sentiu e o que acha hoje"]
+],
+"useful":[
+["When I was...","Quando eu tinha..."],
+["My mom made...","Minha mãe fez..."],
+["The people were...","As pessoas estavam..."],
+["But then...","Mas aí..."],
+["It was the best party!","Foi a melhor festa!"]
+],
+"model":"When I was seven, there was a big Carnival party at my school. All the girls wanted to be princesses. But my mom made my costume, and I was a banana. A very big, yellow banana. I was so sad! But then everybody wanted a picture with the banana. The princesses too! I'm Rosa, I'm forty now, and I still have that picture.",
+"modelPt":"Quando eu tinha sete anos, teve uma festona de Carnaval na minha escola. Todas as meninas queriam ser princesas. Mas minha mãe fez a minha fantasia, e eu fui de banana. Uma banana enorme e amarela. Fiquei tão triste! Mas aí todos quiseram tirar foto com a banana. Até as princesas! Eu sou a Rosa, hoje tenho quarenta anos, e ainda tenho essa foto."
+}
+},
 "speak":{
-"teen":{"task":"It's Monday at school. Tell a friend about your weekend.","pt":"É segunda na escola. Conte a um amigo sobre o seu fim de semana.","ask":["Hey! Did you have a good weekend?","What did you do on Saturday?","Who was with you?"],"model":"It was great! On Saturday I went to a party with my friends. We played games and had pizza. Yesterday I stayed home and watched a movie. Did you have fun?","askPt":["E aí! Seu fim de semana foi bom?","O que você fez no sábado?","Quem estava com você?"],"modelPt":"Foi ótimo! No sábado fui a uma festa com meus amigos. A gente jogou e comeu pizza. Ontem fiquei em casa e vi um filme. Você se divertiu?"},
-"adult":{"task":"At work, a person asks about your weekend.","pt":"No trabalho, alguém pergunta sobre o seu fim de semana.","ask":["Good morning! Did you have a nice weekend?","Where did you go?","Did you stay home on Sunday?"],"model":"It was very good, thanks. On Saturday I visited my parents, and we had lunch together. After that, I bought some shoes. On Sunday I just stayed home.","askPt":["Bom dia! Seu fim de semana foi bom?","Aonde você foi?","Você ficou em casa no domingo?"],"modelPt":"Foi muito bom, obrigado. No sábado visitei meus pais, e almoçamos juntos. Depois disso, comprei uns sapatos. No domingo só fiquei em casa."},
+"teen":{
+"task":"It's Monday at school. Tell a friend about your weekend.",
+"pt":"É segunda na escola. Conte a um amigo sobre o seu fim de semana.",
+"ask":["Hey! Did you have a good weekend?","What did you do on Saturday?","Who was with you?"],
+"model":"It was great! On Saturday I went to a party with my friends. We played games and had pizza. Yesterday I stayed home and watched a movie. Did you have fun?",
+"askPt":["E aí! Seu fim de semana foi bom?","O que você fez no sábado?","Quem estava com você?"],
+"modelPt":"Foi ótimo! No sábado fui a uma festa com meus amigos. A gente jogou e comeu pizza. Ontem fiquei em casa e vi um filme. Você se divertiu?"
+},
+"adult":{
+"task":"At work, a person asks about your weekend.",
+"pt":"No trabalho, alguém pergunta sobre o seu fim de semana.",
+"ask":["Good morning! Did you have a nice weekend?","Where did you go?","Did you stay home on Sunday?"],
+"model":"It was very good, thanks. On Saturday I visited my parents, and we had lunch together. After that, I bought some shoes. On Sunday I just stayed home.",
+"askPt":["Bom dia! Seu fim de semana foi bom?","Aonde você foi?","Você ficou em casa no domingo?"],
+"modelPt":"Foi muito bom, obrigado. No sábado visitei meus pais, e almoçamos juntos. Depois disso, comprei uns sapatos. No domingo só fiquei em casa."
+},
 "role":["a person back from the weekend","a curious friend at the café","tell what happened on Saturday and Sunday"]
 },
-"write":["Write about last weekend.","Escreva sobre o último fim de semana.","Last Saturday I got up at nine. Then I went to the park with my dog. In the evening I had dinner with my family. It was a great day.","No sábado passado me levantei às nove. Depois fui ao parque com o meu cachorro. À noite jantei com a minha família. Foi um dia ótimo."]
+"write":["Write about last weekend.","Escreva sobre o último fim de semana.","Last Saturday I got up at nine. Then I went to the park with my dog. In the evening I had dinner with my family. It was a great day.","No sábado passado me levantei às nove. Depois fui ao parque com o meu cachorro. À noite jantei com a minha família. Foi um dia ótimo."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Seven ten",
+"voice":"nina",
+"sofar":["Mrs. Stone is Lena. Now somebody has to tell Rosa that the second ticket isn't hers.","A sra. Stone é a Lena. Agora alguém tem que contar à Rosa que a segunda passagem não é dela."],
+"text":[
+["It's Saturday night now, and I can't sleep.","Agora é sábado à noite, e não consigo dormir."],
+["On Thursday, I told Rosa. She listened. \"I bought him that umbrella,\" she said. \"I saw him put the little key in it.\" Then she ate all her soup, alone. After that, she telephoned Victor and told him the day and the time.","Na quinta, contei à Rosa. Ela escutou. \"Fui eu que comprei aquele guarda-chuva para ele\", disse. \"Vi quando ele pôs a chavinha nele.\" Depois tomou toda a sopa dela, sozinha. Em seguida, telefonou para o Victor e contou o dia e a hora."],
+["This morning, I arrived at six. Mrs. Stone was on the bench with a green bag and a red hat. She didn't have an orange.","Hoje de manhã, cheguei às seis. A sra. Stone estava no banco, com uma bolsa verde e um chapéu vermelho. Não tinha nenhuma laranja."],
+["At six thirty, there was no Paul. At six fifty, Victor arrived with Rosa.","Às seis e meia, nada do Paul. Às dez para as sete, o Victor chegou com a Rosa."],
+["\"He isn't coming,\" said Victor. \"His shoes are in my car.\"","\"Ele não vem\", disse o Victor. \"Os sapatos dele estão no meu carro.\""],
+["At seven, the driver started the bus. Mrs. Stone looked at the street, then at the clock. At seven eight, she stood up.","Às sete, o motorista ligou o ônibus. A sra. Stone olhou para a rua, depois para o relógio. Às sete e oito, ela se levantou."],
+["\"Thirty years,\" she said. \"That's a lot of waiting. Not one more minute.\"","\"Trinta anos\", ela disse. \"É muita espera. Nem um minuto a mais.\""],
+["\"But the umbrella!\" I said. \"It says: Wait for me!\"","\"Mas e o guarda-chuva?\", eu disse. \"Está escrito: Espere por mim!\""],
+["\"He can read it to me later.\"","\"Ele pode ler para mim depois.\""],
+["She gave me the office keys and a big bag of oranges. \"You're the boss today,\" she said. She didn't look back.","Ela me deu as chaves do escritório e um sacolão de laranjas. \"Hoje a chefe é você\", disse. E não olhou para trás."],
+["At seven ten, the bus left.","Às sete e dez, o ônibus partiu."],
+["At seven fourteen, a taxi stopped. Sofia got out first. After her came an old man in pajamas, a coat and wet socks.","Às sete e catorze, um táxi parou. A Sofia desceu primeiro. Depois dela veio um senhor de pijama, casaco e meias molhadas."]
+],
+"words":[
+["alone","sozinha","with no other people"],
+["bench","banco (de sentar)","a long seat for two or more people"],
+["driver","motorista","the person who drives the bus"],
+["clock","relógio","it shows the time"],
+["boss","chefe","the person who tells workers what to do"],
+["socks","meias","you wear them on your feet, in your shoes"]
+],
+"quiz":[
+["What did Rosa do after the soup?",["She telephoned Victor","She went to the sea","She helped Mrs. Stone"],"O que a Rosa fez depois da sopa?",1],
+["Why did Victor think that Paul wasn't coming?",["He had Paul's shoes","He had Paul's ticket","He had Paul's umbrella"],"Por que o Victor achava que o Paul não vinha?",4],
+["What did Mrs. Stone do at seven eight?",["She stood up","She ate an orange","She called a taxi"],"O que a sra. Stone fez às sete e oito?",5],
+["What did Mrs. Stone give Ella?",["Her keys and oranges","Her ticket and hat","Her picture and pen"],"O que a sra. Stone deu à Ella?",9],
+["When did Paul arrive?",["After the bus left","Before Victor arrived","At six thirty"],"Quando o Paul chegou?",11]
+],
+"next":["What is Paul going to do now?","O que o Paul vai fazer agora?"]
+}
 }

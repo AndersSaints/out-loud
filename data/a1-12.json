@@ -1,6 +1,12 @@
 {
 "id":"a1-12",
-"can":[["talk about your plans","falar dos seus planos"],["say what you hear and what you understand","dizer o que você ouve e o que entende"],["say what you hope to do","dizer o que você espera fazer"]],
+"voices":{"r":"nina","wa":"priya","fm":"walter"},
+"can":[
+["talk about your plans","falar dos seus planos"],
+["say what you hear and what you understand","dizer o que você ouve e o que entende"],
+["say what you hope to do","dizer o que você espera fazer"]
+],
+"first":29,
 "words":[
 ["plan","plano; planejar","What's the plan for Saturday?","Qual é o plano para sábado?"],
 ["hope","esperar, torcer; esperança","I hope you can come.","Espero que você possa vir."],
@@ -30,7 +36,43 @@
 ["let","deixar","Let me see that picture.","Deixa eu ver essa foto."],
 ["over","acabado; por cima","The party is over. Go home!","A festa acabou. Vão para casa!"],
 ["end","fim; terminar","I don't like the end of the story.","Não gosto do fim da história."],
-["write","escrever","Please write your name here.","Escreva seu nome aqui, por favor."]
+["write","escrever","Please write your name here.","Escreva seu nome aqui, por favor."],
+["January","janeiro","New year, new plans! It's January.","Ano novo, planos novos! É janeiro."],
+["February","fevereiro","Carnival is usually in February.","O carnaval geralmente é em fevereiro."],
+["June","junho","The Festa Junina starts in June.","A Festa Junina começa em junho."],
+["July","julho","Brazil has a winter school vacation in July.","O Brasil tem férias escolares de inverno em julho."],
+["August","agosto","After July comes August.","Depois de julho vem agosto."],
+["September","setembro","Brazil's Independence Day is in September.","O Dia da Independência do Brasil é em setembro."],
+["October","outubro","Children's Day in Brazil is in October.","O Dia das Crianças no Brasil é em outubro."],
+["November","novembro","It's the month before December: November.","É o mês antes de dezembro: novembro."],
+["December","dezembro","The last month of the year is December.","O último mês do ano é dezembro."],
+["third","terceiro","She's first, he's second, and I'm third.","Ela é a primeira, ele é o segundo e eu fico em terceiro."],
+["fourth","quarto (número de ordem)","April is the fourth month of the year.","Abril é o quarto mês do ano."],
+["fifth","quinto","Four people are in front of me. I'm fifth.","Tem quatro pessoas na minha frente. Estou em quinto lugar."],
+["vacation","férias","No school, no work: I'm on vacation!","Sem escola, sem trabalho: estou de férias!"],
+["airplane","avião","Look, an airplane! It's so high up!","Olha, um avião! Está tão alto!"],
+["boarding","embarque","Flight two is now boarding at gate six.","O voo dois está em embarque no portão seis."],
+["gate","portão de embarque","Our airplane is waiting at gate ten.","Nosso avião está esperando no portão dez."],
+["pack a suitcase","fazer a mala","We leave tonight, and I need to pack a suitcase!","Vamos viajar hoje à noite, e preciso fazer a mala!"],
+["good luck","boa sorte","You have an exam today? Good luck!","Você tem prova hoje? Boa sorte!"],
+["next year","ano que vem","I want to visit Japan next year.","Quero visitar o Japão ano que vem."],
+["congratulations","parabéns (por uma conquista)","You passed the exam? Congratulations!","Você passou na prova? Parabéns!"],
+["university","universidade","My sister is going to study at a university.","Minha irmã vai estudar em uma universidade."],
+["teach","ensinar","Can you teach me to dance?","Você pode me ensinar a dançar?"],
+["practice","praticar, treinar","To speak well, you have to practice.","Para falar bem, você tem que praticar."],
+["science","ciências, ciência","We see planets in science class.","Vemos planetas na aula de ciências."],
+["future","futuro","In the future, maybe robots will cook for us.","No futuro, talvez robôs cozinhem para nós."],
+["century","século","A century is one hundred years.","Um século são cem anos."],
+["plant","planta, plantar","This plant needs water and sun.","Esta planta precisa de água e sol."],
+["ocean","oceano","The Atlantic is a very big ocean.","O Atlântico é um oceano muito grande."],
+["desert","deserto","No water, no rain, only sand: a desert.","Sem água, sem chuva, só areia: um deserto."],
+["sand","areia","I have sand in my shoes after the beach.","Estou com areia nos sapatos depois da praia."],
+["star","estrela","Look at that star. It's so bright!","Olha aquela estrela. É tão brilhante!"],
+["oil","óleo, petróleo","Put a little oil in the salad.","Ponha um pouco de óleo na salada."],
+["clean up the beach","limpar a praia","Bring a bag. We're going to clean up the beach.","Traga um saco. Vamos limpar a praia."],
+["double","o dobro, duplo","I'm so hungry. A double burger, please!","Estou com tanta fome. Um hambúrguer duplo, por favor!"],
+["include","incluir","Does the price include breakfast?","O preço inclui o café da manhã?"],
+["excellent","excelente","Ten out of ten! Excellent work!","Dez de dez! Excelente trabalho!"]
 ],
 "chunks":[
 ["What are you going to do?","O que você vai fazer?"],
@@ -66,12 +108,20 @@
 ["What does Leo want to do?",["Eat chips","Sing a song","Go to bed"],"O que o Leo quer fazer?"],
 ["Which words does Nina hear?",["Blue door, cup, coffee, bye","Red car, bank, hello","Dog, cat, baby, mom"],"Quais palavras a Nina ouve?"],
 ["What is Nina going to do?",["Find out who Clara is","Open a new café","Go back to Recife"],"O que a Nina vai fazer?"]
-]},
+]
+},
 "pattern":{
 "name":"going to: plans",
 "en":"Use am, is or are plus going to plus a verb for plans. When people speak fast, going to before a verb often sounds like gonna. Do not write gonna in formal messages.",
 "pt":"Para planos, use be + going to + verbo, como o nosso \"vou fazer\": I'm going to study. O be muda com a pessoa: she's going to, they're going to. Na fala, going to antes de um verbo vira gonna, e want to vira wanna. Entenda os dois, mas na escrita do trabalho ou da escola use a forma inteira.",
-"table":[["I'm going to study.","Eu vou estudar."],["She's going to make dinner.","Ela vai fazer o jantar."],["We're going to travel.","A gente vai viajar."],["I'm not going to cry.","Eu não vou chorar."],["Are you going to come?","Você vai vir?"],["What are we going to eat?","O que a gente vai comer?"]],
+"table":[
+["I'm going to study.","Eu vou estudar."],
+["She's going to make dinner.","Ela vai fazer o jantar."],
+["We're going to travel.","A gente vai viajar."],
+["I'm not going to cry.","Eu não vou chorar."],
+["Are you going to come?","Você vai vir?"],
+["What are we going to eat?","O que a gente vai comer?"]
+],
 "traps":[
 ["I going to buy a car.","I'm going to buy a car.","Falta o am. O going to sempre vem com am, is ou are."],
 ["I will go to travel next month.","I'm going to travel next month.","\"Vou viajar\" não é will go to. Para plano, use be + going to + o verbo."],
@@ -88,12 +138,150 @@
 ["My parents ___ going to travel next year.",["are","is","do"]],
 ["He isn't going to ___.",["sleep","sleeps","sleeping"]],
 ["What ___ she going to say?",["is","does","are"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"on May third, on the second floor",
+"en":"For dates and floors, use order numbers: first, second, third, fourth, fifth. Most of them end in th. Write May 3 or May 3rd, and say May third. Use on with a date and in with a month.",
+"pt":"Em português dizemos três de maio e só o primeiro dia tem número de ordem. Em inglês todos os dias do mês e os andares usam número de ordem: first, second, third, depois quase sempre com th no fim, como fourth e fifth. Na fala, o jeito mais comum é o mês e depois o número: May third. Também se ouve the third of May. Com data use on, só com o mês use in.",
+"table":[
+["Our party is on May third.","Nossa festa é em três de maio."],
+["The boarding is on June first.","O embarque é no dia primeiro de junho."],
+["We start on the second of July.","Começamos em dois de julho."],
+["Our vacation is in August.","Nossas férias são em agosto."],
+["The science class is on the second floor.","A aula de ciências é no segundo andar."],
+["Your gate is the fifth one.","O seu portão é o quinto."],
+["It's my third time on an airplane.","É a minha terceira vez num avião."]
+],
+"traps":[
+["The party is on May three.","The party is on May third.","Na data, o número é de ordem: third."],
+["I arrive on the day five of June.","I arrive on June fifth.","Não se usa day. Diga o mês e o número de ordem."],
+["My room is on the floor two.","My room is on the second floor.","Segundo andar é the second floor."]
+],
+"drills":[
+["January is the ___ month of the year.",["first","one","once"]],
+["My English class is on the ___ floor.",["third","three","thirst"]],
+["The science exam is ___ October fourth.",["on","in","at"]],
+["We always go to the ocean ___ January.",["in","on","at"]],
+["A: When's your vacation? B: It starts on July ___.",["fifth","five","fifteen of"]],
+["February is the ___ month.",["second","two","twice"]],
+["They live on the fourth ___.",["floor","ground","stair"]],
+["We visited the university on the third ___ September.",["of","in","from"]],
+["Is your vacation in June? No, it's in ___.",["August","the August","a August"]],
+["We ___ to the desert last November.",["went","go","goed"]],
+["___ you at the university on December first?",["Were","Did","Was"]],
+["Gate five isn't open. Go to the fourth ___.",["one","ones","it"]]
+],
+"change":[
+{
+"do":["Say the date with the month and the order number, starting with It's on.","Diga a data com o mês e o número de ordem, começando com It's on."],
+"items":[
+["The party: May 3.",["It's on May third.","It's on the third of May.","It's on May 3rd.","It's on May 3.","It's on May the third."]],
+["The exam: June 1.",["It's on June first.","It's on the first of June.","It's on June 1st.","It's on June 1.","It's on June the first."]],
+["The game: August 5.",["It's on August fifth.","It's on the fifth of August.","It's on August 5th.","It's on August 5.","It's on August the fifth."]]
+]
+},
+{
+"do":["Start with: It's on the.","Comece com: It's on the."],
+"items":[
+["The office is on floor two.",["It's on the second floor.","It's on the 2nd floor."]],
+["The library is on floor four.",["It's on the fourth floor.","It's on the 4th floor."]],
+["The gym is on floor three.",["It's on the third floor.","It's on the 3rd floor."]]
+]
+}
+],
+"oral":{
+"do":["Answer with It's on. Say the date or the floor.","Responda com It's on, dizendo a data ou o andar."],
+"items":[
+["When is the party? May third.","It's on May third.","É em três de maio."],
+["When is the exam? June first.","It's on June first.","É no dia primeiro de junho."],
+["When is the picnic? July fifth.","It's on July fifth.","É em cinco de julho."],
+["When is the game? August second.","It's on August second.","É em dois de agosto."],
+["What day do you start your vacation? September fourth.","It's on September fourth.","É em quatro de setembro."],
+["When is the science class? October third.","It's on October third.","É em três de outubro."],
+["Where's the cafe? Floor one.","It's on the first floor.","Fica no primeiro andar."],
+["Where's the gym? Floor two.","It's on the second floor.","Fica no segundo andar."]
+]
+}
+},
+{
+"name":"Let's go. Why don't we walk? How about Friday?",
+"en":"Use these to suggest a plan. After Let's and Why don't we, use the simple verb. After How about, use a day, a thing or a verb with -ing: How about going by bus?",
+"pt":"São três jeitos de dar uma ideia. Let's go é o nosso vamos: depois vem o verbo simples, sem to. Why don't we walk? é por que a gente não vai a pé, e também vem com o verbo simples. How about é que tal: depois pode vir um dia, uma coisa ou um verbo com -ing, como How about taking the train? Para sugerir que a gente não faça uma coisa, diga Let's not.",
+"table":[
+["Let's clean up the beach.","Vamos limpar a praia."],
+["Let's not go by airplane.","Melhor a gente não ir de avião."],
+["Why don't we pack a suitcase today?","Por que a gente não faz uma mala hoje?"],
+["How about Friday?","Que tal sexta?"],
+["How about a picnic in February?","Que tal um piquenique em fevereiro?"],
+["How about visiting the university?","Que tal visitar a universidade?"],
+["Good idea! Let's do it.","Boa ideia! Vamos nessa."]
+],
+"traps":[
+["Let's to go to the ocean.","Let's go to the ocean.","Depois de let's vem o verbo sem to."],
+["How about to plant a tree?","How about planting a tree?","Depois de how about, o verbo leva -ing."],
+["Why we don't travel in July?","Why don't we travel in July?","A ordem é why don't we, e depois o verbo."]
+],
+"drills":[
+["It's very hot. Let's ___ swimming!",["go","to go","going"]],
+["How about ___ the plants today?",["buying","buy","to buy"]],
+["Why don't we ___ our vacation now?",["plan","to plan","planning"]],
+["A: ___ about Saturday? B: Saturday is great.",["How","Why","What's"]],
+["___ don't we ask the teacher?",["Why","How","Because"]],
+["I'm too tired. Let's ___ go out.",["not","doesn't","no"]],
+["How about ___? We can make sandwiches.",["a picnic","to picnic","have a picnic"]],
+["___ clean up the beach. It's dirty!",["Let's","Let","How about"]],
+["A: Why don't we take a taxi? B: Good ___!",["idea","a idea","the idea"]],
+["Our party is on the ___ of December.",["fifth","five","fifteen"]],
+["We ___ a lot of stars last night. Let's go back!",["saw","see","seed"]],
+["___ you have a good time in June?",["Did","Were","Was"]]
+],
+"change":[
+{
+"do":["Suggest it with Let's.","Sugira usando Let's."],
+"items":[
+["We study science.",["Let's study science."]],
+["We go to the desert.",["Let's go to the desert."]],
+["We don't buy more oil.",["Let's not buy more oil."]]
+]
+},
+{
+"do":["Suggest it with Why don't we.","Sugira usando Why don't we."],
+"items":[
+["We meet at the gate.",["Why don't we meet at the gate?"]],
+["We travel in September.",["Why don't we travel in September?"]],
+["We plant a tree.",["Why don't we plant a tree?"]]
+]
+}
+],
+"oral":{
+"do":["Suggest it with How about and -ing.","Sugira com How about e o verbo com -ing."],
+"items":[
+["Let's walk.","How about walking?","Que tal ir a pé?"],
+["Let's swim in the ocean.","How about swimming in the ocean?","Que tal nadar no mar?"],
+["Let's plant a tree.","How about planting a tree?","Que tal plantar uma árvore?"],
+["Let's watch the stars.","How about watching the stars?","Que tal olhar as estrelas?"],
+["Let's cook dinner together.","How about cooking dinner together?","Que tal fazer o jantar juntos?"],
+["Let's visit the university.","How about visiting the university?","Que tal visitar a universidade?"],
+["Let's play on the sand.","How about playing on the sand?","Que tal brincar na areia?"],
+["Let's take an airplane.","How about taking an airplane?","Que tal ir de avião?"]
+]
+}
+}
+],
 "sound":{
 "name":"The lazy vowel and \"gonna\"",
 "en":"Small words like a, the, to and of have a weak, relaxed vowel. So does the first part of about. Keep your mouth almost closed and say them fast. The strong words stay clear.",
 "pt":"Existe um som curtinho e mole, parecido com o último a de \"cama\". Ele aparece em a, the, to, of e no começo de about. O brasileiro tende a pronunciar cada palavrinha inteira e a frase fica dura. Deixe a boca relaxada, passe rápido pelas pequenas e capriche nas importantes. Assim nascem gonna e wanna.",
-"pairs":[["I'm gonna go.","I wanna go."],["I'm gonna see it.","I wanna see it."],["We're gonna stay.","We wanna stay."],["A cup of tea.","A cup for tea."],["Look at a map.","Look at the map."],["I have to fish.","I have two fish."]],
+"pairs":[
+["I'm gonna go.","I wanna go."],
+["I'm gonna see it.","I wanna see it."],
+["We're gonna stay.","We wanna stay."],
+["A cup of tea.","A cup for tea."],
+["Look at a map.","Look at the map."],
+["I have to fish.","I have two fish."]
+],
 "say":["About.","A cup of tea.","I'm gonna call you.","What are you gonna do about it?","I'm gonna go to the store for a box of chocolates."]
 },
 "story":{
@@ -108,11 +296,378 @@
 ["What is one of her plans?",["Find a job","Buy a car","Cook every day"],"Qual é um dos planos dela?"],
 ["What is the one more thing about?",["An old voice","A new movie","A video game"],"Essa outra coisa é sobre o quê?"],
 ["Why can't she tell the story?",["She doesn't know the end.","She is too hungry.","Davi is asleep."],"Por que ela não pode contar a história?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"announcement",
+"title":"Gate five, gate twelve",
+"intro":["Leo is at the airport. He is going to fly to Canada. Listen to the announcements and find out what Leo's real problem is.","O Leo está no aeroporto. Ele vai voar para o Canadá. Ouça os avisos e descubra qual é o verdadeiro problema do Leo."],
+"people":{"Announcer":"priya","Leo":"leo"},
+"before":[
+["boarding","embarque"],
+["gate","portão"],
+["flight","voo"],
+["May","maio"],
+["early","adiantado"]
+],
+"lines":[
+["Announcer","Good morning. This is a call for the Toronto flight.","Bom dia. Atenção para o voo de Toronto."],
+["Announcer","Boarding is at gate five, at nine thirty.","O embarque é no portão cinco, às nove e meia."],
+["Leo","Gate five. Great. That's near the coffee.","Portão cinco. Ótimo. É perto do café."],
+["Announcer","New gate! The flight is at gate twelve.","Portão novo! O voo é no portão doze."],
+["Leo","Twelve! Okay, I'm going to run.","Doze! Tá, vou correr."],
+["Announcer","Sorry! Not twelve. Gate three, at ten fifteen.","Desculpem! Não é doze. Portão três, às dez e quinze."],
+["Leo","Three? Three is next to the coffee again!","Três? O três é do lado do café de novo!"],
+["Leo","Excuse me. Is this the flight to Toronto?","Com licença. É este o voo para Toronto?"],
+["Announcer","Yes, it is. Can I see your ticket, please?","É, sim. Posso ver a sua passagem?"],
+["Leo","Here you are. June third.","Aqui está. Três de junho."],
+["Announcer","Yes. It says June third.","Isso. Diz três de junho."],
+["Leo","So am I at the right gate?","Então estou no portão certo?"],
+["Announcer","You're at the right gate. Today is May third.","No portão certo. Hoje é três de maio."],
+["Leo","May? No. It's June. Isn't it?","Maio? Não. É junho. Não é?"],
+["Announcer","No. You're one month early.","Não. O senhor está um mês adiantado."],
+["Leo","One month! I got up at five for this.","Um mês! Eu levantei às cinco para isso."],
+["Announcer","So you're not going to be late.","Então atrasado o senhor não vai ficar."]
+],
+"gist":[
+["What changes two times?",["The gate","The city","The date"],"O que muda duas vezes?"],
+["What is Leo's real problem?",["He is there on the wrong date.","He can't find gate three.","His ticket is for another city."],"Qual é o verdadeiro problema do Leo?"]
+],
+"detail":[
+["Where is the boarding at first?",["Gate five","Gate twelve","Gate three"],"Onde é o embarque no começo?",0,2],
+["What is the first new gate?",["Twelve","Three","Twenty"],"Qual é o primeiro portão novo?",3,4],
+["What is next to gate three?",["The coffee","The bathroom","The bus stop"],"O que há ao lado do portão três?",5,6],
+["What does the woman ask to see?",["His ticket","His suitcase","His phone"],"O que a mulher pede para ver?",7,8],
+["What is the date today?",["May third","June third","June thirteenth"],"Que dia é hoje?",9,12],
+["How early is Leo?",["One month","One day","One hour"],"O quanto Leo está adiantado?",13,16]
+],
+"catch":[
+[1,"at gate"],
+[4,"going to run"],
+[5,"Not twelve"],
+[8,"Can I see"],
+[14,"one month"],
+[15,"got up at"]
+],
+"fast":[
+[4,"I'm going to","aim-gó-na","Na fala rápida, I'm going to vira algo como aim gonna."],
+[9,"Here you are","rri-iu-ar","As três palavras saem juntas, sem pausa."],
+[15,"got up at","ga-da-pat","No inglês americano, o t de got fica rápido, como o r de caro, e as três palavras saem juntas."]
+],
+"talk":[
+["What are you going to do on your next vacation?","O que você vai fazer nas próximas férias?","I'm going to visit my grandma and go to the beach every day.","Vou visitar minha avó e ir à praia todos os dias."],
+["When is your birthday?","Quando é o seu aniversário?","My birthday is on July fifth. I'm going to have a party.","Meu aniversário é cinco de julho. Vou fazer uma festa."]
+]
+},
+{
+"kind":"podcast",
+"title":"The year twenty one hundred",
+"intro":["Maya has a science show for kids. She asks a science teacher about the future of the city. Find out what he really wants.","A Maya tem um programa de ciências para crianças. Ela pergunta a um professor de ciências sobre o futuro da cidade. Descubra o que ele quer de verdade."],
+"people":{"Maya":"maya","Science teacher":"walter"},
+"before":[
+["future","futuro"],
+["century","século"],
+["ocean","oceano"],
+["plant","planta"],
+["star","estrela"]
+],
+"lines":[
+["Maya","Hi, kids! Today we're talking about the future.","Oi, crianças! Hoje vamos falar do futuro."],
+["Maya","What's our city going to be like in 2100?","Como vai ser a nossa cidade em 2100?"],
+["Science teacher","At the end of the century? Green, I hope.","No fim do século? Verde, eu espero."],
+["Science teacher","There are going to be plants on every house.","Vai ter planta em cima de todas as casas."],
+["Maya","Nice! And the ocean? Is it going to be clean?","Legal! E o oceano? Vai estar limpo?"],
+["Science teacher","It can be. But we need to start now.","Pode estar. Mas precisamos começar agora."],
+["Science teacher","No more plastic. No more oil in the water.","Chega de plástico. Chega de óleo na água."],
+["Maya","Let's think big. What about the stars?","Vamos pensar grande. E as estrelas?"],
+["Science teacher","People are going to live very far away.","As pessoas vão morar muito longe."],
+["Science teacher","Maybe some of these kids, too.","Talvez algumas destas crianças também."],
+["Maya","Wow. And what do you hope for, teacher?","Uau. E o senhor, professor, o que espera?"],
+["Science teacher","Me? I hope the number twelve bus comes.","Eu? Espero que o ônibus número doze venha."],
+["Maya","In 2100?","Em 2100?"],
+["Science teacher","No, today! I'm waiting for it right now.","Não, hoje! Estou esperando por ele agora mesmo."],
+["Maya","Where are you?","Onde o senhor está?"],
+["Science teacher","At the bus stop. I'm on my phone.","No ponto. Estou falando pelo celular."],
+["Maya","Kids, the future is a great thing.","Crianças, o futuro é uma coisa ótima."],
+["Science teacher","Yes. And I hope it's on time.","É. E espero que chegue na hora."]
+],
+"gist":[
+["What kind of city does the teacher hope for?",["A green city","A city with a lot of cars","A city with no people"],"Que tipo de cidade o professor espera?"],
+["What does the teacher want today?",["His bus to come","A house with plants","A trip to the stars"],"O que o professor quer hoje?"]
+],
+"detail":[
+["What year do they talk about?",["2100","2001","2010"],"De que ano eles falam?",0,2],
+["What is going to be on every house?",["Plants","Stars","Phones"],"O que vai haver em todas as casas?",3,3],
+["What do we need to stop for the ocean?",["Plastic and oil","Ships and boats","Sand and rocks"],"O que precisa parar de ir para o oceano?",4,6],
+["What does he say about the stars?",["People can live far away.","We can't see them.","Kids don't like them."],"O que ele diz sobre as estrelas?",7,9],
+["What is the teacher waiting for?",["The number twelve bus","The end of the show","A call from a student"],"O que o professor está esperando?",10,13],
+["Where is the teacher?",["At the bus stop","At the school","On the bus"],"Onde o professor está?",14,17]
+],
+"catch":[
+[1,"going to be"],
+[2,"At the end"],
+[6,"in the"],
+[7,"What about"],
+[13,"waiting for it"],
+[17,"it's on"]
+],
+"fast":[
+[1,"going to be","gó-na-bi","Na fala rápida, going to vira gonna."],
+[7,"What about","ua-da-baut","No inglês americano, esse t entre vogais vira um som rápido, como o r de caro."],
+[13,"waiting for it","uei-rin-fe-rit","For fica fraco e o r liga em it."]
+],
+"talk":[
+["What is your city going to be like in the future?","Como vai ser a sua cidade no futuro?","I hope it's going to be clean and green, with good buses.","Espero que seja limpa e verde, com ônibus bons."],
+["What are you going to do for the planet?","O que você vai fazer pelo planeta?","I'm not going to use plastic bags, and I'm going to walk more.","Não vou usar sacola plástica e vou andar mais a pé."]
+]
+}
+],
+"reading":{
+"kind":"email",
+"title":"Turtle Beach camp: read before you come",
+"head":[
+["From","Turtle Beach Camp"],
+["Subject","Your two weeks in January"]
+],
+"voice":"leo",
+"text":[
+["Hello, and congratulations! You're going to be a volunteer at Turtle Beach Camp. The camp starts on January 5th and ends on January 19th.","Olá, e parabéns! Você vai ser voluntário no acampamento Turtle Beach. O acampamento começa em 5 de janeiro e termina em 19 de janeiro."],
+["In the first week we're going to clean up the beach. We find bottles and shoes there. Last year we found a sofa! In the second week we're going to plant three hundred small trees.","Na primeira semana vamos limpar a praia. A gente acha garrafas e sapatos lá. No ano passado achamos um sofá! Na segunda semana vamos plantar trezentas mudas de árvores."],
+["Please bring a cap, sunscreen, old sneakers and a water bottle. Don't bring a TV. We have one plug, and it is for the fridge.","Traga boné, protetor solar, tênis velhos e uma garrafa de água. Não traga televisão. Só temos uma tomada, e ela é da geladeira."],
+["Girls sleep in the first house, boys sleep in the second house, and the cook sleeps next to the food. Nobody knows why.","As meninas dormem na primeira casa, os meninos na segunda, e o cozinheiro dorme ao lado da comida. Ninguém sabe por quê."],
+["One important rule: after eight at night, no lights on the beach. No phones, no photos. Baby turtles find the ocean because there is more light over the water. Your phone has light too, so they are going to follow you to bed.","Uma regra importante: depois das oito da noite, nada de luz na praia. Nada de celular nem fotos. As tartaruguinhas acham o mar porque há mais luz sobre a água. O seu celular também tem luz, então elas vão seguir você até a cama."],
+["On Friday nights we have a party. How about teaching us a Brazilian song? See you in January!","Nas noites de sexta temos uma festa. Que tal ensinar uma música brasileira para a gente? Até janeiro!"]
+],
+"before":[
+["volunteer","voluntário"],
+["turtle","tartaruga"],
+["sunscreen","protetor solar"],
+["plug","tomada"],
+["rule","regra"],
+["light","luz"]
+],
+"gist":[
+["Why did the camp send this email?",["To get a new helper ready","To sell a beach house","To cancel a vacation"],"Por que o acampamento mandou este e-mail?"],
+["What is the work at the camp?",["Cleaning and planting","Cooking and painting","Fishing and swimming"],"Qual é o trabalho no acampamento?"]
+],
+"detail":[
+["How long is the camp?",["Two weeks","One week","A month"],"Quanto dura o acampamento?",0],
+["What are people going to do first?",["Take things away from the sand","Put new trees in the ground","Build a new house"],"O que vão fazer primeiro?",1],
+["\"Last year we found a sofa.\" What does this show?",["People leave strange things there.","The camp is very comfortable.","The team bought new furniture."],"\"Last year we found a sofa.\" O que isso mostra?",1],
+["Why can't you take a TV?",["There is no place to plug it in.","Turtles don't like the noise.","The cook wants to sleep."],"Por que não pode levar televisão?",2],
+["Who sleeps near the food?",["The cook","The boys","The girls"],"Quem dorme perto da comida?",3],
+["Why is a phone a problem at night?",["Its light can take turtles the wrong way.","Its music can wake up the team.","The sand and water can break it."],"Por que o celular é um problema à noite?",4],
+["What does the camp want you to teach?",["A song from your country","A Brazilian dish","An English game"],"O que o acampamento quer que você ensine?",5]
+],
+"truth":[
+["The camp ends in January.","O acampamento termina em janeiro.","true","Termina em 19 de janeiro: January 19th."],
+["The food at the camp is good.","A comida do acampamento é boa.","not said","O e-mail fala do cozinheiro e da geladeira, mas não diz como é a comida."],
+["There are a lot of plugs in the camp.","Há muitas tomadas no acampamento.","false","Há uma só: We have one plug."],
+["You can take photos of turtles at ten at night.","Você pode fotografar tartarugas às dez da noite.","false","Depois das oito não pode: no phones, no photos."],
+["The trees are for the second week.","As árvores são para a segunda semana.","true","In the second week we're going to plant trees."]
+],
+"guess":[
+["bottles",1,["garrafas","botas","caixas"]],
+["fridge",2,["geladeira","fogão","televisão"]],
+["ocean",4,["mar","morro","mato"]],
+["follow",4,["seguir","fugir de","acordar"]]
+],
+"talk":[
+["Are you going to go to the beach on your next vacation?","Você vai à praia nas próximas férias?","Yes, I am. I'm going to go in February with my family.","Vou. Vou em fevereiro com minha família."],
+["What can you do for the planet next year?","O que você pode fazer pelo planeta no ano que vem?","I'm going to use my bike and take my own bottle to school.","Vou usar a bicicleta e levar minha própria garrafa para a escola."]
+]
+},
+"writing":{
+"kind":"invitation",
+"title":["An invitation to a beach clean-up","Um convite para um mutirão na praia"],
+"situation":["Rita and her neighbors are going to clean up their beach. She writes an invitation for everyone on her street.","A Rita e os vizinhos vão limpar a praia. Ela escreve um convite para todos da rua."],
+"model":[
+["Invite with a question or a strong line.","Convide com uma pergunta ou uma frase forte.","Do you love our beach? Let's clean it!"],
+["Give date, time and place.","Diga a data, a hora e o lugar.","Saturday, February third, at nine, next to the old gate."],
+["Say what the plan is.","Diga qual é o plano.","We're going to pick up paper and plastic. Then we're going to have lunch together."],
+["Say what to bring.","Diga o que levar.","Bring gloves, a cap and water."],
+["Finish with a suggestion.","Termine com uma sugestão.","Why don't you bring a friend? Bring two!"]
+],
+"modelPt":"Você ama a nossa praia? Vamos limpá-la! Sábado, 3 de fevereiro, às nove, ao lado do portão velho. Vamos recolher papel e plástico. Depois vamos almoçar juntos. Leve luvas, boné e água. Por que você não leva um amigo? Leve dois!",
+"phrases":[
+["You're invited!","Você está convidado(a)!"],
+["Let's...","Vamos..."],
+["We're going to...","Nós vamos..."],
+["It starts at... on...","Começa às... no dia..."],
+["Please bring...","Por favor, traga..."],
+["Why don't you...?","Por que você não...?"],
+["How about...?","Que tal...?"],
+["See you there!","Até lá!"]
+],
+"correct":[
+["The party is on May three.",["The party is on May third.","The party is on May 3rd.","The party is on May 3.","The party is on May the third."],"Na data, o dia se diz com número de ordem: third."],
+["Let's to clean the beach.",["Let's clean the beach."],"Depois de let's vem o verbo sem to."],
+["How about to meet at nine?",["How about meeting at nine?","How about we meet at nine?"],"Depois de how about vem o verbo com -ing."],
+["Why we don't walk?",["Why don't we walk?"],"Na pergunta, don't vem antes de we."],
+["We going to plant trees.",["We're going to plant trees.","We are going to plant trees."],"Falta o are antes de going to."],
+["It's on the two floor.",["It's on the second floor.","It is on the second floor.","It's on the 2nd floor.","It's on floor two."],"Andar pede número ordinal: second."]
+],
+"change":[
+{
+"do":["Make a suggestion with Let's.","Faça uma sugestão com Let's."],
+"items":[
+["We can walk.",["Let's walk."]],
+["We can plant a tree.",["Let's plant a tree."]],
+["We can meet on Sunday.",["Let's meet on Sunday."]]
+]
+},
+{
+"do":["Make it a plan with going to.","Transforme em plano com going to."],
+"items":[
+["I bring the gloves.",["I'm going to bring the gloves.","I am going to bring the gloves."]],
+["We have lunch.",["We're going to have lunch.","We are going to have lunch."]],
+["Paul makes a cake.",["Paul is going to make a cake.","Paul's going to make a cake."]]
+]
+}
+],
+"plan":[
+["What are you going to clean or plant?","O que vocês vão limpar ou plantar?"],
+["What date and time?","Em que data e horário?"],
+["Where do people meet?","Onde as pessoas se encontram?"],
+["What do people need to bring?","O que as pessoas precisam levar?"]
+],
+"task":["Your school or street is going to have a garden day. Write an invitation with date, time, place, plan and what to bring.","A sua escola ou a sua rua vai ter um dia de cuidar do jardim. Escreva um convite com data, hora, lugar, programa e o que levar."],
+"length":[30,50],
+"use":["Let's","on","going to","bring","at"],
+"check":[
+["Is there a date with on and a time with at?","Há uma data com on e um horário com at?"],
+["Is the date with first, second, third...?","A data usa first, second, third...?"],
+["Is it going to for the plan?","O plano está com going to?"],
+["Does it say the place?","O convite diz o lugar?"],
+["Is it nice to read? Do you want to go?","É gostoso de ler? Dá vontade de ir?"]
+],
+"sample":"Let's make our school garden beautiful again!\n\nCome on Friday, June fifth, at two, behind the library. We're going to plant a lot of flowers and two small trees.\n\nPlease bring old shoes and some water. How about some music too?",
+"samplePt":"Vamos deixar o jardim da escola bonito de novo!\n\nVenha na sexta, 5 de junho, às duas, atrás da biblioteca. Vamos plantar muitas flores e duas arvorezinhas.\n\nTraga sapatos velhos e um pouco de água. Que tal um pouco de música também?"
+},
+"conversations":[
+{
+"title":["A vacation together","Férias juntos"],
+"partner":"kate",
+"name":"Kate",
+"place":["You and Kate are on a video call. You want to plan a vacation.","Você e a Kate estão numa chamada de vídeo. Querem planejar as férias."],
+"goal":["Choose a month, a place and a date.","Escolham o mês, o lugar e a data."],
+"turns":[
+["Let's go on vacation together this year!","Vamos tirar férias juntos este ano!",["Say great idea. Suggest a month.","Diga que é ótima ideia. Sugira um mês."],"Great idea! How about July?","Ótima ideia! Que tal julho?"],
+["Nice month! Where do you want to go?","Bom mês! Para onde você quer ir?",["Suggest a place.","Sugira um lugar."],"Why don't we go to Salvador?","Por que não vamos para Salvador?"],
+["Maybe! Or how about the desert?","Pode ser! Ou que tal o deserto?",["Say no nicely. Say why.","Recuse com jeito. Diga por quê."],"Sorry, but it's too hot for me.","Desculpe, mas é quente demais para mim."],
+["Okay. Why don't we sleep in a tent?","Tá. Por que a gente não acampa?",["Say yes or no. Say what you want.","Diga sim ou não. Diga o que prefere."],"Hmm, let's stay at a small hotel.","Hum, vamos ficar num hotel pequeno."],
+["All right. How long are we going to stay?","Fechado. Quanto tempo vamos ficar?",["Say how long.","Diga quanto tempo."],"Let's stay for a week.","Vamos ficar uma semana."],
+["Good. What date are we going to leave?","Ótimo. Em que data vamos viajar?",["Say a date.","Diga uma data."],"How about July third?","Que tal três de julho?"],
+["Oh, that's my mom's birthday! One day later?","Ah, é aniversário da minha mãe! Um dia depois?",["Say okay and say the new date.","Diga que tudo bem e diga a nova data."],"No problem. Let's leave on July fourth.","Sem problema. Vamos no dia quatro de julho."],
+["Perfect! What are you going to pack first?","Perfeito! O que você vai pôr na mala primeiro?",["Say what you're going to pack.","Diga o que você vai levar."],"I'm going to pack my sunglasses.","Vou pôr meus óculos de sol."]
+],
+"end":["Great! I'm going to pack right now. Bye!","Ótimo! Vou fazer a mala agora mesmo. Tchau!"]
+},
+{
+"title":["Goodbye, Sam","Até logo, Sam"],
+"partner":"sam",
+"name":"Sam",
+"place":["Sam is going away for three months to study. You see him after class.","O Sam vai estudar três meses fora. Você o encontra depois da aula."],
+"goal":["Ask about his plans and invite him to a goodbye lunch.","Pergunte sobre os planos dele e convide-o para um almoço de despedida."],
+"turns":[
+["Hey! Did you hear my big plan?","Ei! Ficou sabendo do meu grande plano?",["Say yes and congratulations.","Diga que sim e dê os parabéns."],"Yes, I did. Congratulations, Sam!","Fiquei, sim. Parabéns, Sam!"],
+["Thank you! I'm happy and a bit sad.","Obrigado! Estou feliz e um pouco triste.",["Ask what he's going to study.","Pergunte o que ele vai estudar."],"What are you going to study?","O que você vai estudar?"],
+["Ocean science! It's a short course in Australia.","Ciências do mar! É um curso rápido na Austrália.",["Say wow. Ask when he's going to leave.","Diga uau. Pergunte quando ele vai."],"Wow! When are you going to leave?","Uau! Quando você vai?"],
+["On February third. It's very soon!","Dia três de fevereiro. É logo ali!",["Ask where he's going to live.","Pergunte onde ele vai morar."],"Where are you going to live?","Onde você vai morar?"],
+["With two students and a very old dog.","Com dois estudantes e um cachorro bem velhinho.",["Invite him to a goodbye lunch.","Convide-o para um almoço de despedida."],"Let's have a goodbye lunch together!","Vamos fazer um almoço de despedida!"],
+["Great idea! What day?","Ótima ideia! Que dia?",["Say a date.","Diga uma data."],"How about January fifth?","Que tal cinco de janeiro?"],
+["Good. Where are we going to eat?","Boa. Onde vamos comer?",["Suggest a place.","Sugira um lugar."],"Why don't we go to the pizza place?","Por que não vamos à pizzaria?"],
+["Perfect. Are you going to write to me?","Perfeito. Você vai escrever para mim?",["Say yes and wish him good luck.","Diga que sim e deseje boa sorte."],"Of course I am. Good luck, Sam!","Claro que vou. Boa sorte, Sam!"]
+],
+"end":["Thanks! I'm going to be back in May.","Valeu! Em maio eu volto."]
+}
+],
+"fluency":{
+"questions":[
+["When's your birthday?","Quando é o seu aniversário?","It's on June fifth. Write it down!","É no dia cinco de junho. Anota aí!"],
+["Where do you want to go on vacation?","Para onde você quer ir nas férias?","To a small beach with no phone.","Para uma praia pequena, sem celular."],
+["What are you going to do tonight?","O que você vai fazer hoje à noite?","I'm going to cook and sleep.","Vou cozinhar e dormir."],
+["What's your favorite month?","Qual é o seu mês favorito?","December, because of the vacation.","Dezembro, por causa das férias."],
+["How about a walk on Sunday?","Que tal uma caminhada no domingo?","Good idea! Let's go in the morning.","Boa ideia! Vamos de manhã."],
+["Are you going to study next year?","Você vai estudar no ano que vem?","Yes, I am. More English!","Vou, sim. Mais inglês!"],
+["What floor do you live on?","Em que andar você mora?","On the third floor, above a shop.","No terceiro andar, em cima de uma loja."],
+["What do you hope for the future?","O que você espera do futuro?","Clean oceans and new plants.","Oceanos limpos e plantas novas."]
+],
+"talk":{
+"topic":["My plans and one hope","Meus planos e uma esperança"],
+"points":[
+["Your big plan for next year","Seu grande plano para o ano que vem"],
+["When and how you're going to do it","Quando e como você vai fazer"],
+["Who is going to help you","Quem vai ajudar você"],
+["One hope for the planet","Uma esperança para o planeta"]
+],
+"useful":[
+["Next year I'm going to...","No ano que vem eu vou..."],
+["I'm going to start in...","Vou começar em..."],
+["My teacher is going to be...","Quem vai me ensinar é..."],
+["I hope...","Espero que..."],
+["Wish me luck!","Me deseje sorte!"]
+],
+"model":"I'm Victor, I'm sixty-six, and next year I'm going to learn to swim. My classes are going to start on January third. My teacher is going to be my grandson. He's nine, and he's very serious. I'm a bit afraid, but don't tell him. And my hope for the planet? Clean oceans, please. I'm going to be in one!",
+"modelPt":"Eu sou o Victor, tenho sessenta e seis anos, e no ano que vem vou aprender a nadar. Minhas aulas vão começar no dia três de janeiro. Quem vai me ensinar é o meu neto. Ele tem nove anos e é muito sério. Estou com um pouco de medo, mas não contem para ele. E minha esperança para o planeta? Mares limpos, por favor. Vou estar dentro de um!"
+}
+},
 "speak":{
-"teen":{"task":"School vacation is next month. Tell a friend your plans.","pt":"As férias são no mês que vem. Conte seus planos a um amigo.","ask":["What are you going to do on vacation?","Are you going to travel?","Who are you going to see?"],"model":"I'm going to visit my family next month. We're going to the beach. I'm not going to study. I'm going to swim and read all day. I hope it's sunny!","askPt":["O que você vai fazer nas férias?","Você vai viajar?","Quem você vai ver?"],"modelPt":"Vou visitar a minha família no mês que vem. Vamos à praia. Não vou estudar. Vou nadar e ler o dia todo. Espero que faça sol!"},
-"adult":{"task":"A new friend asks about your plans for this year.","pt":"Um novo amigo pergunta sobre seus planos para este ano.","ask":["What are your plans for this year?","Why are you learning English?","What are you going to do next weekend?"],"model":"This year I'm going to study English a lot, because I hope to work in a new country. Later I'm going to travel. Next weekend? Nothing. I'm only going to sleep.","askPt":["Quais são os seus planos para este ano?","Por que você está aprendendo inglês?","O que você vai fazer no próximo fim de semana?"],"modelPt":"Este ano vou estudar muito inglês, porque espero trabalhar num país novo. Mais tarde vou viajar. No próximo fim de semana? Nada. Só vou dormir."},
+"teen":{
+"task":"School vacation is next month. Tell a friend your plans.",
+"pt":"As férias são no mês que vem. Conte seus planos a um amigo.",
+"ask":["What are you going to do on vacation?","Are you going to travel?","Who are you going to see?"],
+"model":"I'm going to visit my family next month. We're going to the beach. I'm not going to study. I'm going to swim and read all day. I hope it's sunny!",
+"askPt":["O que você vai fazer nas férias?","Você vai viajar?","Quem você vai ver?"],
+"modelPt":"Vou visitar a minha família no mês que vem. Vamos à praia. Não vou estudar. Vou nadar e ler o dia todo. Espero que faça sol!"
+},
+"adult":{
+"task":"A new friend asks about your plans for this year.",
+"pt":"Um novo amigo pergunta sobre seus planos para este ano.",
+"ask":["What are your plans for this year?","Why are you learning English?","What are you going to do next weekend?"],
+"model":"This year I'm going to study English a lot, because I hope to work in a new country. Later I'm going to travel. Next weekend? Nothing. I'm only going to sleep.",
+"askPt":["Quais são os seus planos para este ano?","Por que você está aprendendo inglês?","O que você vai fazer no próximo fim de semana?"],
+"modelPt":"Este ano vou estudar muito inglês, porque espero trabalhar num país novo. Mais tarde vou viajar. No próximo fim de semana? Nada. Só vou dormir."
+},
 "role":["a person with big plans","a friend who asks a lot of questions","talk about plans for tonight, next week and next year"]
 },
-"write":["Write about three plans.","Escreva sobre três planos seus.","Next month I'm going to start a new class. This year I'm going to write a story. Soon I'm going to visit my friend in Salvador.","No mês que vem vou começar um curso novo. Este ano vou escrever uma história. Em breve vou visitar meu amigo em Salvador."]
+"write":["Write about three plans.","Escreva sobre três planos seus.","Next month I'm going to start a new class. This year I'm going to write a story. Soon I'm going to visit my friend in Salvador.","No mês que vem vou começar um curso novo. Este ano vou escrever uma história. Em breve vou visitar meu amigo em Salvador."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"No proof",
+"voice":"nina",
+"sofar":["The bus to Salt Bay left at seven ten with Mrs. Stone. Paul arrived four minutes later, in his pajamas.","O ônibus para Salt Bay partiu às sete e dez com a sra. Stone. O Paul chegou quatro minutos depois, de pijama."],
+"text":[
+["\"Where is she?\" asked Paul.","\"Onde ela está?\", perguntou o Paul."],
+["\"On the bus,\" I said.","\"No ônibus\", eu disse."],
+["Paul sat on the bench. For a long time, he didn't say a word. Victor didn't say \"I'm sorry.\" He said, \"Okay, Dad. Let's go home.\"","O Paul se sentou no banco. Por muito tempo, não disse uma palavra. O Victor não disse \"desculpe\". Ele disse: \"Está bem, pai. Vamos para casa.\""],
+["\"No,\" said Paul. \"There's a bus tomorrow at seven ten. I'm going to wait.\"","\"Não\", disse o Paul. \"Tem um ônibus amanhã às sete e dez. Vou esperar.\""],
+["\"Here? All night? In pajamas?\" said Victor.","\"Aqui? A noite toda? De pijama?\", disse o Victor."],
+["\"That Monday I saw your car,\" said his father. \"I ran, and I fell on the stairs. She waited for me. Now it's my turn.\"","\"Naquela segunda eu vi o seu carro\", disse o pai. \"Corri e caí na escada. Ela esperou por mim. Agora é a minha vez.\""],
+["Victor looked at his father's wet socks. Then he walked to his car, and he came back with the shoes. He put them next to the bench and left.","O Victor olhou para as meias molhadas do pai. Depois foi até o carro e voltou com os sapatos. Colocou-os ao lado do banco e foi embora."],
+["Rosa asked Paul for her twelve dollars.","A Rosa pediu ao Paul os doze dólares dela."],
+["On Sunday, Paul got a new ticket at window three, his old window. He took the bus with the brown suitcase. He didn't take the umbrella.","No domingo, o Paul comprou uma passagem nova no guichê três, o antigo guichê dele. Pegou o ônibus com a mala marrom. Ele não levou o guarda-chuva."],
+["Today is June thirtieth, and I have a postcard. \"Dear Ella, the sea is cold. Paul talks a lot at breakfast. I'm not going to send him back this week. Don't open umbrellas in my office. L.\"","Hoje é trinta de junho, e recebi um cartão-postal. \"Querida Ella, o mar está gelado. O Paul fala muito no café da manhã. Não vou mandá-lo de volta esta semana. Não abra guarda-chuvas no meu escritório. L.\""],
+["Tomorrow is July, and now I'm the boss. The umbrella is number fifty-two again. Sofia wants it, and Rosa wants it too. This morning, a tall man with a big hat came in and said that it was his.","Amanhã é julho, e agora a chefe sou eu. O guarda-chuva é o número cinquenta e dois de novo. A Sofia quer, e a Rosa também. Hoje de manhã, um homem alto com um chapelão entrou e disse que era dele."],
+["I took an orange.","Peguei uma laranja."],
+["\"Okay,\" I said. \"And what's inside it?\"","\"Certo\", eu disse. \"E o que há dentro dele?\""]
+],
+"words":[
+["turn","vez","the time when it is for you to do something"],
+["shoes","sapatos","you wear them on your feet"],
+["brown","marrom","the color of coffee"],
+["postcard","cartão-postal","a picture that you send from a trip"],
+["send him back","mandá-lo de volta","make him go home again"],
+["fell","caí","went down to the floor"]
+],
+"quiz":[
+["What does Paul want to do?",["Wait for the next bus","Go home with Victor","Sleep in Ella's office"],"O que o Paul quer fazer?",3],
+["What did Victor bring from his car?",["The shoes","A suitcase","Some money"],"O que o Victor trouxe do carro?",6],
+["What did Paul not take with him?",["The yellow umbrella","The brown suitcase","His bus ticket"],"O que o Paul não levou?",8],
+["Who sent the postcard?",["Mrs. Stone","Rosa","Sofia"],"Quem mandou o cartão-postal?",9],
+["What does Ella ask the tall man for?",["Proof","Money","An orange"],"O que a Ella pede ao homem alto?",12]
+],
+"next":["Does the man with the big hat know what is inside the umbrella?","Será que o homem de chapelão sabe o que há dentro do guarda-chuva?"]
+}
 }

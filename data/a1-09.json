@@ -1,6 +1,12 @@
 {
 "id":"a1-09",
-"can":[["say what you are doing right now","dizer o que você está fazendo agora"],["talk on the phone","conversar ao telefone"],["talk about the weather and how you feel","falar do tempo e de como você se sente"]],
+"voices":{"wa":"maya","fm":"leo"},
+"can":[
+["say what you are doing right now","dizer o que você está fazendo agora"],
+["talk on the phone","conversar ao telefone"],
+["talk about the weather and how you feel","falar do tempo e de como você se sente"]
+],
+"first":26,
 "words":[
 ["call","ligar, chamar","Call me at eight, please.","Me liga às oito, por favor."],
 ["come","vir","Come here! Look at this.","Vem cá! Olha isto."],
@@ -24,10 +30,46 @@
 ["just","só, apenas; agora mesmo","Just a minute! I'm coming.","Só um minuto! Já estou indo."],
 ["still","ainda","It's ten and he is still in bed.","São dez horas e ele ainda está na cama."],
 ["again","de novo","Can you say that again, please?","Pode repetir, por favor?"],
-["busy","ocupado","I can't talk. I'm very busy.","Não posso falar. Estou muito ocupado."],
-["tired","cansado","I'm tired. I need my bed.","Estou cansado. Preciso da minha cama."],
+["busy","ocupado","I can't talk. I'm very busy.","Não posso falar. Estou muito ocupada."],
+["tired","cansado","I'm tired. I need my bed.","Estou cansada. Preciso da minha cama."],
 ["happy","feliz","My mom is happy because I'm home.","Minha mãe está feliz porque estou em casa."],
-["sad","triste","Why are you sad? Talk to me.","Por que você está triste? Fala comigo."]
+["sad","triste","Why are you sad? Talk to me.","Por que você está triste? Fala comigo."],
+["summer","verão","It's summer! Time for the pool.","É verão! Hora de piscina."],
+["winter","inverno","It's winter. Close the window, please!","É inverno. Feche a janela, por favor!"],
+["spring","primavera","It's spring, and there are flowers in my garden.","É primavera, e tem flores no meu jardim."],
+["season","estação do ano","What's your favorite season? I love summer.","Qual é a sua estação favorita? Eu amo o verão."],
+["warm","quentinho, morno","It's cold outside, but my bed is warm.","Está frio lá fora, mas minha cama está quentinha."],
+["wet","molhado","My hair is wet. It's raining outside.","Meu cabelo está molhado. Está chovendo lá fora."],
+["cloud","nuvem","Look, that cloud looks like a dog!","Olha, aquela nuvem parece um cachorro!"],
+["moon","lua","The moon is so big tonight!","A lua está tão grande hoje à noite!"],
+["bright","forte, brilhante","The sun is very bright. I can't see!","O sol está muito forte. Não consigo enxergar!"],
+["air","ar","Open the window. I need some air.","Abra a janela. Preciso de um ar."],
+["flower","flor","This yellow flower is for you, Mom.","Esta flor amarela é para você, mãe."],
+["jacket","jaqueta","Close your jacket. The wind is cold!","Feche sua jaqueta. O vento está frio!"],
+["sweater","suéter","Grandma, this warm sweater has a duck on it!","Vovó, este suéter quentinho tem um pato!"],
+["skirt","saia","This skirt is too long for dancing.","Esta saia é comprida demais para dançar."],
+["sock","meia","Put your sock on first, then your shoe.","Coloque a meia primeiro, depois o sapato."],
+["boot","bota","There's a mouse in my left boot!","Tem um camundongo na minha bota esquerda!"],
+["glove","luva","One glove on, and one hand is cold!","Uma luva só, e uma mão está gelada!"],
+["cap","boné","Wear a cap. The sun is on your head!","Use um boné. O sol está na sua cabeça!"],
+["sneakers","tênis (calçado)","For the gym, I wear sneakers, not shoes.","Para a academia, eu uso tênis, não sapatos."],
+["glasses","óculos (de grau)","I can't see the words. Where are my glasses?","Não enxergo as palavras. Cadê meus óculos?"],
+["pink","rosa (cor)","The pig in the picture is pink.","O porco no desenho é rosa."],
+["belt","cinto","These pants are too big. I need a belt!","Esta calça está grande demais. Preciso de um cinto!"],
+["pocket","bolso","Is that a phone in your shirt pocket?","Isso no bolso da sua camisa é um celular?"],
+["uniform","uniforme","At my school, we all wear a uniform.","Na minha escola, todos nós usamos uniforme."],
+["sunglasses","óculos de sol","Sunglasses at night? Very funny, Leo.","Óculos de sol à noite? Muito engraçado, Leo."],
+["purple","roxo","Your hands are cold and purple!","Suas mãos estão geladas e roxas!"],
+["gray","cinza","No sun today: the sky is gray.","Hoje não tem sol: o céu está cinza."],
+["brown","marrom","His eyes are brown, like coffee.","Os olhos dele são marrons, da cor de café."],
+["yellow","amarelo","The taxi is yellow, like a banana.","O táxi é amarelo, como uma banana."],
+["fashion","moda","Socks on your hands? Is that fashion now?","Meias nas mãos? Isso é moda agora?"],
+["makeup","maquiagem","Wait, I'm still doing my makeup!","Espera, ainda estou fazendo a maquiagem!"],
+["jewelry","joias, bijuterias","Her jewelry is so bright, I can't see!","As joias dela brilham tanto que não enxergo!"],
+["what's the weather like","como está o tempo","Hi! What's the weather like in Recife today?","Oi! Como está o tempo em Recife hoje?"],
+["take an umbrella","leve um guarda-chuva","It's raining. Take an umbrella with you!","Está chovendo. Leve um guarda-chuva com você!"],
+["get dressed","se vestir","The bus is here! Get dressed, quick!","O ônibus chegou! Se vista, rápido!"],
+["right now","agora mesmo","I can't talk. I'm cooking right now.","Não posso falar. Estou cozinhando agora mesmo."]
 ],
 "chunks":[
 ["What are you doing?","O que você está fazendo?"],
@@ -63,12 +105,20 @@
 ["Where is Nina?",["Outside the store","In Leo's kitchen","In the hospital"],"Onde a Nina está?"],
 ["What is the man in the store doing?",["He is sleeping.","He is cooking.","He is running."],"O que o homem da loja está fazendo?"],
 ["What does Nina see?",["A cassette player","A chicken","A red shoe"],"O que a Nina vê?"]
-]},
+]
+},
 "pattern":{
 "name":"I'm waiting, she's cooking",
 "en":"For something happening right now, use am, is or are plus the verb with -ing. To ask, put am, is or are first: Are you sleeping?",
 "pt":"É o nosso \"estou fazendo\": be + verbo com ing. Vale para o que acontece agora. Não esqueça o am, is ou are: I waiting não existe. Na escrita, run dobra o n (running) e come perde o e (coming). Para rotina, continue usando o presente simples: I cook on Sunday.",
-"table":[["I'm waiting.","Estou esperando."],["She's cooking.","Ela está cozinhando."],["It's raining.","Está chovendo."],["They're playing outside.","Eles estão brincando lá fora."],["Are you sleeping?","Você está dormindo?"],["He isn't working now.","Ele não está trabalhando agora."]],
+"table":[
+["I'm waiting.","Estou esperando."],
+["She's cooking.","Ela está cozinhando."],
+["It's raining.","Está chovendo."],
+["They're playing outside.","Eles estão brincando lá fora."],
+["Are you sleeping?","Você está dormindo?"],
+["He isn't working now.","Ele não está trabalhando agora."]
+],
 "traps":[
 ["I waiting for you.","I'm waiting for you.","Falta o am. Em inglês, o ing sozinho não faz a frase."],
 ["She is cook now.","She is cooking now.","Depois de is, o verbo que está acontecendo precisa de ing."],
@@ -85,12 +135,153 @@
 ["He is ___ in the park now.",["running","run","runs"]],
 ["A: Is Nina waiting? B: Yes, she ___.",["is","does","waiting"]],
 ["I ___ coffee every morning.",["drink","am drink","drinking"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I work at home, but today I'm working outside.",
+"en":"Use the simple verb for habits: I work at home. Use am, is or are plus the verb with -ing for now and for today: I'm working outside. With know, want, need, like and understand, use the simple verb even for now: I need help.",
+"pt":"Em português dá para dizer eu trabalho agora ou eu estou trabalhando. O inglês separa bem. O que você faz sempre, por hábito, é I work, She cooks. O que está acontecendo neste momento, ou só hoje, pede be mais o verbo com -ing: I'm working, She's cooking. Sem o be, a frase fica quebrada. Palavras como now, right now e today costumam pedir o -ing. Alguns verbos ficam na forma simples até para falar de agora: know, want, need, like e understand. Por isso, estou precisando de ajuda é I need help.",
+"table":[
+["I usually work at home.","Eu normalmente trabalho em casa."],
+["Today I'm working in the park.","Hoje estou trabalhando no parque."],
+["Look, it's raining!","Olha, está chovendo!"],
+["It often rains in spring.","Chove muito na primavera."],
+["She's wearing my sweater right now.","Ela está usando meu suéter agora mesmo."],
+["What are you doing?","O que você está fazendo?"],
+["They aren't sleeping, they're cooking.","Eles não estão dormindo, estão cozinhando."],
+["I need some help right now.","Estou precisando de ajuda agora."]
+],
+"traps":[
+["Right now I study in my room.","Right now I'm studying in my room.","Com right now, a ação está acontecendo: use am mais -ing."],
+["She cooking dinner now.","She's cooking dinner now.","Falta o is. O verbo com -ing não anda sozinho."],
+["I'm wear a uniform every day.","I wear a uniform every day.","Para um hábito, o verbo vai sozinho. O am só entra junto com a forma -ing."],
+["I'm needing a towel.","I need a towel.","Need não usa -ing, mesmo quando é agora."]
+],
+"drills":[
+["Be quiet, please. The baby ___.",["is sleeping","sleeps usually","sleeping"]],
+["My dad ___ a uniform to work every day.",["wears","is wear","wearing"]],
+["Look! Your dog ___ with my sock!",["is running","run","running"]],
+["A: What ___ you doing? B: I'm looking for my glasses.",["are","do","is"]],
+["It usually ___ a lot here in summer.",["rains","raining","rain"]],
+["Take your jacket. It ___ right now.",["is raining","rains often","rain"]],
+["A: Where's Grace? B: She's in the kitchen. She ___ a cake.",["is making","make","making"]],
+["I often ___ sneakers, but today I'm wearing boots.",["wear","am wear","wearing"]],
+["___ your sister working today?",["Is","Does","Do"]],
+["They usually walk, but today they ___ the bus.",["are taking","taking","takes"]],
+["Whose cap are you wearing? It isn't ___!",["yours","your","you"]],
+["I love ___ in the park when it's warm.",["sitting","sit","to sitting"]],
+["Sorry, I ___ this word. Can you help me?",["don't understand","am not understand","not understand"]]
+],
+"change":[
+{
+"do":["It's happening now. Change the sentence.","Está acontecendo agora. Mude a frase."],
+"items":[
+["I cook dinner.",["I'm cooking dinner.","I'm cooking dinner now.","I'm cooking dinner right now."]],
+["He wears glasses.",["He's wearing glasses.","He's wearing glasses now.","He's wearing glasses right now."]],
+["They wait outside.",["They're waiting outside.","They're waiting outside now.","They're waiting outside right now."]]
+]
+},
+{
+"do":["It's a habit. Start with: Every day.","É um hábito. Comece com: Every day."],
+"items":[
+["She's taking the bus.",["Every day she takes the bus.","Every day, she takes the bus."]],
+["I'm wearing a skirt.",["Every day I wear a skirt.","Every day, I wear a skirt."]],
+["We're working outside.",["Every day we work outside.","Every day, we work outside."]]
+]
+}
+],
+"oral":{
+"do":["Say what is happening now or today, with -ing.","Diga o que está acontecendo agora ou hoje, com -ing."],
+"items":[
+["I usually walk. Right now? Run.","Right now I'm running.","Agora eu estou correndo."],
+["She usually works. Today? Sleep.","Today she's sleeping.","Hoje ela está dormindo."],
+["He usually wears shoes. Today? Boots.","Today he's wearing boots.","Hoje ele está usando botas."],
+["They usually study at night. Right now? Cook.","Right now they're cooking.","Agora eles estão cozinhando."],
+["It's usually warm. Today? Rain.","Today it's raining.","Hoje está chovendo."],
+["You usually wear sneakers. Today? Shoes.","Today I'm wearing shoes.","Hoje estou usando sapatos."],
+["We usually take the car. Today? The bus.","Today we're taking the bus.","Hoje estamos indo de ônibus."],
+["She usually drinks coffee. Right now? Tea.","Right now she's drinking tea.","Agora ela está tomando chá."]
+]
+}
+},
+{
+"name":"It's too cold, and I'm very wet.",
+"en":"Very and really make a word stronger: very warm, really nice. Too means more than is good: too hot, so there is a problem. With a verb, say a lot or very much.",
+"pt":"Very e really querem dizer muito: It's very cold. Too também se traduz por muito, mas significa demais, passou do ponto e isso é um problema: It's too big, então não serve. Por isso too beautiful soa como reclamação. Gosto muito não é I like too much. Diga I like it a lot ou I really like it.",
+"table":[
+["It's very warm today.","Hoje está bem quente."],
+["Your jacket is really nice.","Sua jaqueta é muito legal."],
+["It's too hot for a sweater.","Está quente demais para um suéter."],
+["These boots are too big.","Estas botas estão grandes demais."],
+["I'm too tired to cook.","Estou cansada demais para cozinhar."],
+["I really like your glasses.","Gosto muito dos seus óculos."],
+["I like summer a lot.","Gosto muito do verão."]
+],
+"traps":[
+["I like too much your skirt.","I really like your skirt.","Gosto muito, como elogio, é I really like."],
+["Your flowers are too beautiful!","Your flowers are very beautiful!","Too é demais, um problema. Para elogiar, use very."],
+["It's very hot to sleep.","It's too hot to sleep.","Se o calor não deixa dormir, passou do ponto: too."]
+],
+"drills":[
+["I can't wear this cap. It's ___ small.",["too","a lot","much"]],
+["This coffee is ___ hot. I can't drink it.",["too","a lot","much"]],
+["A: Do you like my new belt? B: Yes, I ___ like it!",["really","very","a lot"]],
+["I love winter ___.",["a lot","very","too much of"]],
+["Thank you, you're ___ nice.",["very","too much","a lot"]],
+["It's ___ cold to swim today. Let's stay home.",["too","a lot","much"]],
+["The weather is ___ good today. Come outside!",["really","too much","a lot"]],
+["She ___ likes her purple boots.",["really","very","a lot"]],
+["He's ___ tired to go out tonight.",["too","much","a lot"]],
+["My jacket is small, but its pockets are ___ big.",["very","a lot","much"]],
+["Look, it ___ now. Don't go out!",["is raining","rain","raining"]],
+["Those are Sam's gloves. They're ___.",["his","him","he"]]
+],
+"change":[
+{
+"do":["It's a problem. Use too.","É um problema. Use too."],
+"items":[
+["This sweater is very big. I can't wear it.",["This sweater is too big.","This sweater is too big. I can't wear it.","This sweater is too big to wear.","This sweater is too big for me.","This sweater is too big for me to wear."]],
+["The water is very cold. I can't swim.",["The water is too cold.","The water is too cold. I can't swim.","The water is too cold to swim.","The water is too cold to swim in."]],
+["These socks are very wet. I can't use them.",["These socks are too wet.","These socks are too wet. I can't use them.","These socks are too wet to use.","These socks are too wet to wear."]]
+]
+},
+{
+"do":["Say it with really.","Diga usando really."],
+"items":[
+["I like your jacket a lot.",["I really like your jacket."]],
+["She likes spring a lot.",["She really likes spring."]],
+["We love the moon a lot.",["We really love the moon."]]
+]
+}
+],
+"oral":{
+"do":["Answer with: Yes, it's too...","Concorde e diga que é demais: Yes, it's too..."],
+"items":[
+["Is the soup hot? You can't eat it.","Yes, it's too hot.","Sim, está quente demais."],
+["Is the cap small? You can't wear it.","Yes, it's too small.","Sim, é pequeno demais."],
+["Is the sweater big? You can't wear it.","Yes, it's too big.","Sim, é grande demais."],
+["Is the water cold? You can't swim.","Yes, it's too cold.","Sim, está fria demais."],
+["Is the jacket warm for summer? You can't wear it.","Yes, it's too warm.","Sim, é quente demais."],
+["Is the park far? You can't walk there.","Yes, it's too far.","Sim, é longe demais."],
+["Is the light bright? You can't see.","Yes, it's too bright.","Sim, é forte demais."],
+["Is the class long? You're really tired.","Yes, it's too long.","Sim, é longa demais."]
+]
+}
+}
+],
 "sound":{
 "name":"The -ING ending",
 "en":"For -ing, lift the back of your tongue and let the sound go through your nose. Do not add a hard g or an i after it.",
 "pt":"Brasileiro costuma dizer \"singui\", ou trocar o final por um \"m\" ou um \"n\" comum. No -ing, a parte de trás da língua encosta no céu da boca, o som sai pelo nariz e para ali. A ponta da língua fica embaixo, sem tocar em nada. Não solte o G.",
-"pairs":[["thing","thin"],["sing","sin"],["wing","win"],["king","kin"],["bang","ban"],["sung","sun"]],
+"pairs":[
+["thing","thin"],
+["sing","sin"],
+["wing","win"],
+["king","kin"],
+["bang","ban"],
+["sung","sun"]
+],
 "say":["Sing.","She's running.","I'm waiting and looking.","The king is singing in the morning.","We're sitting, eating and talking about everything."]
 },
 "story":{
@@ -105,11 +296,377 @@
 ["Where does Mei live now?",["In London","In China","In Lisbon"],"Onde a Mei mora agora?"],
 ["What is her dad doing?",["Cooking","Sleeping","Running"],"O que o pai dela está fazendo?"],
 ["What is the party for?",["Mei's birthday","Her mom's new job","The new dog"],"A festa é para quê?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"weather report",
+"title":"Maya looks out the window",
+"intro":["Maya reads the weather for the week on the radio. She also says what to wear. Find out what happens to today's weather.","A Maya lê no rádio a previsão da semana. Ela também diz o que vestir. Descubra o que acontece com o tempo de hoje."],
+"people":{"Maya":"maya"},
+"before":[
+["weather","tempo, clima"],
+["sunny","ensolarado"],
+["jacket","jaqueta"],
+["boot","bota"],
+["wet","molhado"]
+],
+"lines":[
+["Maya","Good morning, everybody! Here's your weather.","Bom dia, pessoal! Aqui está o tempo."],
+["Maya","Today is Monday, and it's sunny and warm.","Hoje é segunda, e o dia é ensolarado e quente."],
+["Maya","Wear a T-shirt. Take your sunglasses.","Vista uma camiseta. Leve os óculos de sol."],
+["Maya","On Tuesday, there's no spring at all.","Na terça, a primavera some de vez."],
+["Maya","It's cold and gray. Wear a warm sweater.","Faz frio e o céu fica cinza. Use um suéter quente."],
+["Maya","Wednesday is very wet. Boots, please!","Quarta vai chover muito. Botas, por favor!"],
+["Maya","On Thursday, there's sun in the morning.","Na quinta, tem sol de manhã."],
+["Maya","But take a jacket for the night.","Mas leve uma jaqueta para a noite."],
+["Maya","And Friday? Friday is a really nice day.","E sexta? Sexta vai ser um dia muito bom."],
+["Maya","So today, again: sunny, warm, no clouds.","Então hoje, de novo: sol, calor, sem nuvens."],
+["Maya","I'm at my window now, and...","Estou na janela agora, e..."],
+["Maya","Oh. It's raining. It's really raining.","Ah. Está chovendo. Chovendo muito."],
+["Maya","The man across the street has three umbrellas. Three!","O homem do outro lado da rua tem três guarda-chuvas. Três!"],
+["Maya","Okay! New weather for today.","Muito bem! Nova previsão para hoje."],
+["Maya","No sunglasses today. Take an umbrella.","Nada de óculos de sol hoje. Levem um guarda-chuva."],
+["Maya","Take two. One is for me.","Levem dois. Um é para mim."],
+["Maya","I'm wearing gray shoes and a yellow skirt.","Estou de sapato cinza e saia amarela."]
+],
+"gist":[
+["What is the week like?",["Very different from day to day","Warm and sunny every day","Very cold all week"],"Como vai ser a semana?"],
+["What surprises Maya?",["The rain today","The sun on Friday","The snow on Tuesday"],"O que surpreende a Maya?"]
+],
+"detail":[
+["What does Maya say for Monday at first?",["Sunny and warm","Cold and gray","Very wet"],"O que a Maya diz sobre segunda no começo?",0,2],
+["What do you wear on Tuesday?",["A warm sweater","Boots","A T-shirt"],"O que vestir na terça?",3,4],
+["What day is very wet?",["Wednesday","Thursday","Friday"],"Em que dia chove muito?",5,5],
+["When do you need a jacket on Thursday?",["At night","In the morning","At noon"],"Quando precisa de jaqueta na quinta?",6,8],
+["What is the weather today, really?",["It's raining.","It's sunny.","It's gray and dry."],"Como está o tempo hoje de verdade?",9,13],
+["Why does Maya ask for two umbrellas?",["She needs one too.","The rain is in two cities.","The first one is old."],"Por que a Maya pede dois guarda-chuvas?",14,16]
+],
+"catch":[
+[2,"Wear a"],
+[3,"there's no"],
+[6,"there's sun"],
+[10,"at my"],
+[11,"It's raining"],
+[15,"is for"]
+],
+"fast":[
+[2,"Take your","tei-kior","O k de take gruda em your."],
+[10,"at my","at-mai","O t de at quase não solta ar antes do m."],
+[14,"an umbrella","a-nam-bré-la","O n de an passa para umbrella."]
+],
+"talk":[
+["What's the weather like today?","Como está o tempo hoje?","It's hot and sunny here. I think it's a good day for the beach.","Aqui faz calor e sol. Acho que é um bom dia para a praia."],
+["What are you wearing right now?","O que você está vestindo agora?","I'm wearing jeans, a blue T-shirt and sneakers. I'm very comfortable.","Estou de jeans, camiseta azul e tênis. Estou bem confortável."]
+]
+},
+{
+"kind":"shopping",
+"title":"Ready for a real winter",
+"intro":["Kate is from Australia. She is in a clothes store, because winter is coming. Find out what her problem is at the end.","A Kate é da Austrália. Ela está numa loja de roupas, porque o inverno está chegando. Descubra qual é o problema dela no final."],
+"people":{"Shop assistant":"sam","Kate":"kate"},
+"before":[
+["winter","inverno"],
+["try them on","experimentar"],
+["glove","luva"],
+["arm","braço"],
+["pocket","bolso"]
+],
+"lines":[
+["Shop assistant","Hi! Are you looking for something?","Oi! Está procurando alguma coisa?"],
+["Kate","Yes. It's my first winter here.","Estou. É meu primeiro inverno aqui."],
+["Shop assistant","You need warm clothes. Here's a sweater.","Você precisa de roupa quente. Aqui está um suéter."],
+["Kate","I love it. Can I have two?","Adorei. Posso levar dois?"],
+["Shop assistant","Two sweaters. And a jacket?","Dois suéteres. E uma jaqueta?"],
+["Kate","The big purple one, please. And that cap.","A roxa grandona, por favor. E aquele boné."],
+["Shop assistant","The pink socks are really warm too.","As meias cor-de-rosa também esquentam muito."],
+["Kate","Three, please. And gloves and boots.","Três, por favor. E luvas e botas."],
+["Shop assistant","Do you want to try them on?","Quer experimentar?"],
+["Kate","Yes. The sweaters, the socks, the cap. Now.","Quero. Os suéteres, as meias, o boné. Agora."],
+["Shop assistant","Now? Here?","Agora? Aqui?"],
+["Kate","Yes, here! Look! I'm a winter girl.","Sim, aqui! Olha! Sou uma garota do inverno."],
+["Shop assistant","You look like a big purple ball.","Você parece uma bola roxa gigante."],
+["Kate","But I'm a warm ball. How much is it?","Mas sou uma bola quentinha. Quanto é?"],
+["Shop assistant","Ninety dollars, please.","Noventa dólares, por favor."],
+["Kate","My money's in my pocket. Um...","Meu dinheiro está no bolso. Hum..."],
+["Kate","I can't move my arms.","Não consigo mexer os braços."],
+["Shop assistant","Where's your pocket?","Onde está o seu bolso?"],
+["Kate","Under the first sweater. Can you help me?","Embaixo do primeiro suéter. Pode me ajudar?"]
+],
+"gist":[
+["How much does Kate want to buy?",["A lot of clothes","Only one sweater","Nothing at all"],"Quanto a Kate quer comprar?"],
+["What is her problem at the end?",["She can't move her arms.","She doesn't have any money.","The jacket is very small."],"Qual é o problema dela no final?"]
+],
+"detail":[
+["What is new for Kate?",["A real winter","A big store","A pink color"],"O que é novidade para a Kate?",0,1],
+["How many sweaters does she want?",["Two","One","Three"],"Quantos suéteres ela quer?",2,4],
+["What color is the jacket?",["Purple","Pink","Yellow"],"De que cor é a jaqueta?",4,7],
+["What does Kate want to try on?",["A lot of things","Only the boots","Only the jacket"],"O que a Kate quer experimentar?",8,10],
+["What does she look like?",["A big ball","A real Australian","A shop assistant"],"Com o que ela se parece?",11,13],
+["Where is her money?",["In a pocket under a sweater","In her bag, at home","In the pocket of the new jacket"],"Onde está o dinheiro dela?",14,18]
+],
+"catch":[
+[1,"It's my"],
+[3,"Can I have"],
+[8,"try them on"],
+[9,"the cap"],
+[16,"can't move my"],
+[18,"help me"]
+],
+"fast":[
+[8,"try them on","trai-dem-on","O m de them gruda em on."],
+[13,"But I'm a","ba-dai-ma","O t de but fica rápido e o m de I'm passa para o a."],
+[12,"like a","lai-ka","O k de like gruda no a."]
+],
+"talk":[
+["What do you wear when it's cold?","O que você veste quando faz frio?","I wear jeans, a warm sweater and my old black jacket.","Uso jeans, um suéter quente e minha jaqueta preta velha."],
+["What clothes do you want to buy?","Que roupa você quer comprar?","I want to buy new sneakers, because my old ones are very ugly.","Quero comprar um tênis novo, porque o meu está muito feio."]
+]
+}
+],
+"reading":{
+"kind":"chat",
+"title":"Four friends, one chat",
+"voice":"kate",
+"text":[
+["Rita: Good morning from Curitiba! It's winter here, and it's really cold. I'm wearing two sweaters, three socks and a cap.","Rita: Bom dia de Curitiba! Aqui é inverno e faz muito frio. Estou usando dois suéteres, três meias e um gorro."],
+["Frank: Three socks, Rita?","Frank: Três meias, Rita?"],
+["Rita: One is on my nose.","Rita: Uma está no meu nariz."],
+["Frank: Ha! It's summer here in Miami. The sun is very bright. I'm sitting under a tree with a cold juice.","Frank: Ha! Aqui em Miami é verão. O sol está muito forte. Estou sentado embaixo de uma árvore com um suco gelado."],
+["Linda: It's raining in London. Again. I'm waiting for the bus in my purple boots. They're the only happy thing in this street.","Linda: Está chovendo em Londres. De novo. Estou esperando o ônibus com minhas botas roxas. Elas são a única coisa alegre nesta rua."],
+["Omar: Friends, I'm at home in Boston, in a video meeting for a job in Canada. I'm wearing a white shirt, a gray jacket... and yellow pajama pants.","Omar: Gente, estou em casa em Boston, numa reunião por vídeo para um emprego no Canadá. Estou de camisa branca, paletó cinza... e calça de pijama amarela."],
+["Linda: Don't stand up!","Linda: Não se levante!"],
+["Omar: I'm standing up. My cat is on the computer! Oh, they're looking at my pants. The boss is standing up too. She's wearing pajamas with little bananas. I think I like this job.","Omar: Estou me levantando. Meu gato está em cima do computador! Ah, estão olhando para a minha calça. A chefe também está se levantando. Ela está de pijama com bananinhas. Acho que gosto deste emprego."]
+],
+"before":[
+["nose","nariz"],
+["tree","árvore"],
+["meeting","reunião"],
+["job","emprego"],
+["pants","calça"],
+["boss","chefe"]
+],
+"gist":[
+["What are the friends talking about?",["The weather and their clothes now","A trip to Canada next summer","New jobs for all of them"],"Sobre o que os amigos estão falando?"],
+["What is Omar's problem?",["His pants aren't for work.","He doesn't have a computer.","He is late for the meeting."],"Qual é o problema do Omar?"]
+],
+"detail":[
+["Why does Rita have a sock on her nose?",["Her nose is very cold.","Her socks are very big.","She can't find her cap."],"Por que a Rita está com uma meia no nariz?",2],
+["Who is enjoying hot weather?",["Frank","Rita","Linda"],"Quem está curtindo calor?",3],
+["\"Again.\" What does Linda think about the rain?",["She has a lot of it.","She wants more of it.","It is new for her."],"\"Again.\" O que a Linda acha da chuva?",4],
+["\"They're the only happy thing.\" What are \"they\"?",["Her boots","Her friends","The buses"],"\"They're the only happy thing.\" O que é \"they\"?",4],
+["What can the people in the meeting see at first?",["His shirt and jacket","His yellow pajama pants","His cat and his bed"],"O que as pessoas da reunião veem no começo?",5],
+["Why does Linda say \"Don't stand up\"?",["So they don't see his pants.","So the cat doesn't sit down.","So the video doesn't stop."],"Por que a Linda diz \"Don't stand up\"?",6],
+["Why does Omar like the job at the end?",["The boss is in pajamas too.","The money is very good.","He can work with bananas."],"Por que o Omar gosta do emprego no final?",7]
+],
+"truth":[
+["It is winter in Curitiba and summer in Miami.","É inverno em Curitiba e verão em Miami.","true","É o que a Rita e o Frank escrevem na mesma manhã."],
+["Frank has a job in Miami.","O Frank tem um emprego em Miami.","not said","Ele só fala do verão, da árvore e do suco."],
+["Linda is on the bus.","A Linda está no ônibus.","false","Ela ainda está esperando: waiting for the bus."],
+["Omar stands up because of his cat.","O Omar se levanta por causa do gato.","true","O gato está no computador."],
+["The boss is angry with Omar.","A chefe fica brava com o Omar.","false","Ela também se levanta, de pijama."]
+],
+"guess":[
+["cold",0,["frio","calor","vento"]],
+["bright",3,["forte, brilhante","fraco","escondido"]],
+["boots",4,["botas","luvas","bolsas"]],
+["looking",7,["olhando","lavando","vendendo"]]
+],
+"talk":[
+["What's the weather like in July in your city?","Como é o tempo em julho na sua cidade?","It's cold in the morning and warm in the afternoon. I love it!","Faz frio de manhã e calor à tarde. Adoro!"],
+["What do you wear when it rains?","O que você usa quando chove?","I wear my old shoes and a big jacket, and I take an umbrella.","Uso meus sapatos velhos e uma jaqueta grande e levo um guarda-chuva."]
+]
+},
+"writing":{
+"kind":"postcard",
+"title":["A postcard from a strange place","Um cartão-postal de um lugar estranho"],
+"situation":["Emma is visiting a little village in the south of Chile. She writes a postcard to her brother.","A Emma está visitando um vilarejo no sul do Chile. Ela escreve um cartão-postal para o irmão."],
+"model":[
+["Say hello and where you are.","Cumprimente e diga onde você está.","Hi, Victor! Greetings from the south of Chile!"],
+["Say what the weather is usually like.","Diga como costuma ser o tempo.","We usually have summer, winter and spring in one day."],
+["Say what is happening now and what you are wearing.","Diga o que está acontecendo e o que está usando.","Right now it's raining, and I'm wearing boots, gloves and sunglasses."],
+["Say what you usually do there.","Diga o que costuma fazer aí.","I walk in the hills every morning."],
+["Send a last word.","Mande um último recado.","Take care of my flowers!"]
+],
+"modelPt":"Oi, Victor! Saudações do sul do Chile! Aqui a gente costuma ter verão, inverno e primavera no mesmo dia. Agora está chovendo, e estou de botas, luvas e óculos escuros. Caminho pelos morros toda manhã. Cuide das minhas flores!",
+"phrases":[
+["Greetings from...!","Saudações de...!"],
+["The weather is... here.","O tempo aqui é..."],
+["It usually rains...","Geralmente chove..."],
+["Right now it's...ing.","Agora está..."],
+["I'm wearing...","Estou usando..."],
+["It's too hot / cold to...","Está quente / frio demais para..."],
+["I... every morning.","Toda manhã eu..."],
+["Wish you were here!","Queria que você estivesse aqui!"]
+],
+"correct":[
+["It rain every day here.",["It rains every day here.","It's raining every day here."],"No presente, com it, o verbo ganha s: it rains."],
+["Now I drink a hot chocolate.",["Now I'm drinking a hot chocolate.","Now I am drinking a hot chocolate.","I'm drinking a hot chocolate now.","I am drinking a hot chocolate now."],"O que acontece agora pede be mais -ing."],
+["Is very cold here.",["It's very cold here.","It is very cold here."],"Para o tempo, não esqueça o it."],
+["I'm using a red jacket.",["I'm wearing a red jacket.","I am wearing a red jacket."],"Roupa no corpo é wear, não use."],
+["The beach is too beautiful!",["The beach is very beautiful!","The beach is so beautiful!","The beach is really beautiful!"],"Too quer dizer demais, com problema. Para elogiar, use very, so ou really."],
+["I'm wearing a red pants.",["I'm wearing red pants.","I am wearing red pants.","I'm wearing a pair of red pants.","I am wearing a pair of red pants."],"Pants é plural em inglês: sem a."]
+],
+"change":[
+{
+"do":["Say it is happening now.","Diga que está acontecendo agora."],
+"items":[
+["I wear a cap.",["I'm wearing a cap now.","Now I'm wearing a cap.","I'm wearing a cap.","I'm wearing a cap right now."]],
+["It rains.",["It's raining now.","Now it's raining.","It's raining.","It's raining right now."]],
+["She sleeps in a tent.",["She's sleeping in a tent now.","She's sleeping in a tent.","Now she's sleeping in a tent.","She's sleeping in a tent right now."]]
+]
+},
+{
+"do":["Make one sentence with too and to.","Faça uma frase só com too e to."],
+"items":[
+["It's hot. I can't sleep.",["It's too hot to sleep.","It's too hot for me to sleep."]],
+["It's cold. I can't swim.",["It's too cold to swim.","It's too cold for me to swim."]],
+["The jacket is big. I can't wear it.",["The jacket is too big to wear.","The jacket is too big for me.","The jacket is too big for me to wear.","It's too big to wear."]]
+]
+}
+],
+"plan":[
+["Where are you?","Onde você está?"],
+["What is the weather like there, usually and now?","Como é o tempo lá, em geral e agora?"],
+["What are you wearing?","O que você está usando?"],
+["What do you do there every day?","O que você faz lá todos os dias?"]
+],
+"task":["You are in a very hot place, real or not. Write a postcard to a friend: the weather, your clothes, what you usually do and what is happening now.","Você está em um lugar muito quente, real ou inventado. Escreva um cartão-postal para um amigo: o tempo, sua roupa, o que você costuma fazer e o que está acontecendo agora."],
+"length":[30,50],
+"use":["Greetings from","The weather","Right now","I'm wearing","usually"],
+"check":[
+["Are there habits with the present simple?","Os hábitos estão no present simple?"],
+["Is now with be and -ing?","O que é de agora está com be e -ing?"],
+["Is there it before is or rains?","Tem it antes de is ou rains?"],
+["Is too only for a problem?","Too foi usado só para problema?"],
+["Is there a hello and a last word?","Há uma saudação e um recado final?"]
+],
+"sample":"Greetings from a very hot village, Susan!\n\nThe weather is warm in the morning and too hot after lunch. I usually sleep in the afternoon.\n\nRight now it's night, and I'm looking at the moon. I'm wearing a sweater! The nights are really cold here.",
+"samplePt":"Saudações de um vilarejo muito quente, Susan!\n\nO tempo é quentinho de manhã e quente demais depois do almoço. Geralmente durmo à tarde.\n\nAgora é noite, e estou olhando a lua. Estou de suéter! As noites são frias mesmo aqui."
+},
+"conversations":[
+{
+"title":["The night before the visit","Na véspera da visita"],
+"partner":"kate",
+"name":"Kate",
+"place":["Kate is coming to your city tomorrow. She calls you on video.","A Kate chega amanhã à sua cidade. Ela faz uma chamada de vídeo com você."],
+"goal":["Tell her about the weather and what to bring.","Fale sobre o clima e diga o que ela deve levar."],
+"turns":[
+["Hi! I'm coming to your city tomorrow!","Oi! Chego aí na sua cidade amanhã!",["Say great. Ask what she's doing now.","Diga que ótimo. Pergunte o que ela está fazendo."],"Great! What are you doing right now?","Que ótimo! O que você está fazendo agora?"],
+["I'm getting my things ready! Is it hot there?","Estou arrumando minhas coisas! Está calor aí?",["Say what the weather is like now.","Diga como está o tempo agora."],"Yes, it's very hot and sunny.","Sim, está muito quente, um solzão!"],
+["And what's the summer like there?","E como é o verão aí?",["Say what summer is like.","Diga como é o verão."],"It's really hot, and it often rains.","É muito quente e chove muito."],
+["What about winter? Is it cold?","E o inverno? Faz frio?",["Say what winter is like.","Diga como é o inverno."],"No, not really. It's warm and nice.","Nem tanto. É ameno e gostoso."],
+["And spring? Is it a nice season?","E a primavera? É uma estação boa?",["Say something about spring.","Fale algo sobre a primavera."],"Yes, there are flowers everywhere.","É, tem flor por toda parte."],
+["Okay. So what do I need to bring?","Tá. Então o que eu preciso levar?",["Tell her two things to wear.","Diga duas peças para ela levar."],"Bring sunglasses and a cap.","Traga óculos de sol e um boné."],
+["I have big winter boots. Are they okay?","Tenho umas botas enormes de inverno. Servem?",["Answer. Say what is good for her feet.","Responda. Diga o que é bom usar nos pés."],"No! It's too hot. Bring sneakers.","Não! É quente demais. Traga tênis."],
+["Good idea. What are you wearing right now?","Boa. O que você está usando agora?",["Say what you're wearing.","Diga o que você está usando."],"I'm wearing a T-shirt and sneakers.","Estou de camiseta e tênis."]
+],
+"end":["I'm wearing a sweater and a cap! See you!","Eu estou de suéter e boné! Até amanhã!"]
+},
+{
+"title":["Where are you?","Cadê você?"],
+"partner":"leo",
+"name":"Leo",
+"place":["You are meeting Leo in a big park. There are people everywhere.","Você marcou com o Leo num parque grande. O parque está cheio."],
+"goal":["Say where you are and find each other.","Diga onde você está e encontrem um ao outro."],
+"turns":[
+["Hey, it's Leo! Where are you?","Ei, é o Leo! Cadê você?",["Say you're in the park. Ask where he is.","Diga que está no parque. Pergunte onde ele está."],"I'm in the park. Where are you?","Estou no parque. Cadê você?"],
+["I'm in the park too! What are you wearing?","Eu também! O que você está usando?",["Say two things you're wearing.","Diga duas coisas que você está usando."],"I'm wearing a white cap and jeans.","Estou de boné branco e calça jeans."],
+["There are a lot of people! What's near you?","Tem muita gente! O que tem perto de você?",["Say what is near you.","Diga o que tem perto de você."],"There's a big tree and a coffee van.","Tem uma árvore grande e uma van de café."],
+["Okay. And what are you doing?","Certo. E o que você está fazendo?",["Say what you're doing.","Diga o que você está fazendo."],"I'm eating popcorn and looking for you.","Estou comendo pipoca e procurando você."],
+["Look for a yellow cap. That's me!","Procure um boné amarelo. Sou eu!",["Say you can't see him. Ask what he's doing.","Diga que não está vendo. Pergunte o que ele está fazendo."],"I can't see you. What are you doing?","Não estou vendo você. O que está fazendo?"],
+["I'm jumping up and down like a child!","Estou pulando que nem criança!",["You see a man jumping. Ask Leo if his jacket is brown.","Você vê um homem pulando. Pergunte se a jaqueta dele é marrom."],"I can see a man. Is your jacket brown?","Estou vendo um homem. Sua jaqueta é marrom?"],
+["No, it's purple! Can you call my name?","Não, é roxa! Você pode gritar meu nome?",["Call him. Tell him to look left.","Chame o Leo. Mande olhar para a esquerda."],"Leo! Leo! Look left!","Leo! Leo! Olha para a esquerda!"],
+["I see you! You're right behind me!","Achei! Você está bem atrás de mim!",["React. Say you're cold and want a coffee.","Reaja. Diga que está com frio e quer um café."],"At last! I'm cold. I want a coffee.","Até que enfim! Estou com frio. Quero um café."]
+],
+"end":["Me too! And you can wear my cap!","Eu também! E pode usar meu boné!"]
+}
+],
+"fluency":{
+"questions":[
+["What's the weather like today?","Como está o tempo hoje?","It's warm, but there are some clouds.","Está quente, mas tem umas nuvens."],
+["Do you like rainy days?","Você gosta de dias de chuva?","Yes! I love sleeping when it rains.","Gosto! Adoro dormir quando chove."],
+["What do you wear at home?","O que você veste em casa?","An old sweater and very warm socks.","Um suéter velho e meias bem quentinhas."],
+["Do you wear glasses?","Você usa óculos?","Only sunglasses, in the summer.","Só óculos de sol, no verão."],
+["What are you doing right now?","O que você está fazendo agora?","I'm talking to you, of course!","Estou falando com você, claro!"],
+["What color do you usually wear?","Que cor você costuma vestir?","Purple! My sweaters are all purple.","Roxo! Meus suéteres são todos roxos."],
+["Is summer too hot for you?","O verão é quente demais para você?","Yes! I'm always looking for cold water.","É! Vivo procurando água gelada."],
+["Do you usually take an umbrella?","Você costuma levar guarda-chuva?","Never. And I often get very wet.","Nunca. E muitas vezes tomo um banho de chuva."]
+],
+"talk":{
+"topic":["My favorite season","Minha estação favorita"],
+"points":[
+["The season","A estação"],
+["The weather in your city","O tempo na sua cidade"],
+["What you wear and do","O que você veste e faz"],
+["How the weather is today","Como está o tempo hoje"]
+],
+"useful":[
+["My favorite season is...","Minha estação favorita é..."],
+["It's warm and...","Faz calor e..."],
+["I usually wear...","Eu costumo usar..."],
+["But right now...","Mas agora..."],
+["I'm waiting for...","Estou esperando..."]
+],
+"model":"I'm Nick, I'm nineteen, and my favorite season is winter. In my city, Curitiba, winter is really cold. I wear two pairs of socks, a big sweater and a brown cap. My mom makes soup, and we watch movies. It's great! But today it's summer. It's very hot, the sun is bright, and I'm wearing the cap. I'm waiting.",
+"modelPt":"Eu sou o Nick, tenho dezenove anos, e minha estação favorita é o inverno. Na minha cidade, Curitiba, o inverno é bem frio. Uso dois pares de meia, um suéter grosso e um gorro marrom. Minha mãe faz sopa e a gente vê filme. É ótimo! Mas hoje é verão. Está muito calor, o sol está forte, e eu estou de gorro. Estou esperando."
+}
+},
 "speak":{
-"teen":{"task":"A friend calls you. Say what you're doing now.","pt":"Um amigo te liga. Diga o que você está fazendo agora.","ask":["Hey! What are you doing?","How is the weather there?","Are you wearing your school shirt?"],"model":"Hi! I'm sitting in my room. I'm just listening to music. It's raining outside, so I'm not going to the park. I'm wearing an old shirt. And you?","askPt":["Ei! O que você está fazendo?","Como está o tempo aí?","Você está com a camisa da escola?"],"modelPt":"Oi! Estou sentada no meu quarto. Só estou ouvindo música. Está chovendo lá fora, então não vou ao parque. Estou com uma camisa velha. E você?"},
-"adult":{"task":"Someone from work calls you on your day off.","pt":"Alguém do trabalho te liga no seu dia de folga.","ask":["Hi! Are you busy now?","Are you having a good day?","Can I call you again later?"],"model":"Hi! I'm a little busy. I'm cooking lunch, and my kids are playing outside. I'm tired, but I'm happy. Can you call me again at three?","askPt":["Oi! Você está ocupado agora?","Você está tendo um bom dia?","Posso ligar de novo mais tarde?"],"modelPt":"Oi! Estou um pouco ocupado. Estou fazendo o almoço, e meus filhos estão brincando lá fora. Estou cansado, mas feliz. Pode me ligar de novo às três?"},
+"teen":{
+"task":"A friend calls you. Say what you're doing now.",
+"pt":"Um amigo te liga. Diga o que você está fazendo agora.",
+"ask":["Hey! What are you doing?","How is the weather there?","Are you wearing your school shirt?"],
+"model":"Hi! I'm sitting in my room. I'm just listening to music. It's raining outside, so I'm not going to the park. I'm wearing an old shirt. And you?",
+"askPt":["Ei! O que você está fazendo?","Como está o tempo aí?","Você está com a camisa da escola?"],
+"modelPt":"Oi! Estou sentada no meu quarto. Só estou ouvindo música. Está chovendo lá fora, então não vou ao parque. Estou com uma camisa velha. E você?"
+},
+"adult":{
+"task":"Someone from work calls you on your day off.",
+"pt":"Alguém do trabalho te liga no seu dia de folga.",
+"ask":["Hi! Are you busy now?","Are you having a good day?","Can I call you again later?"],
+"model":"Hi! I'm a little busy. I'm cooking lunch, and my kids are playing outside. I'm tired, but I'm happy. Can you call me again at three?",
+"askPt":["Oi! Você está ocupado agora?","Você está tendo um bom dia?","Posso ligar de novo mais tarde?"],
+"modelPt":"Oi! Estou um pouco ocupado. Estou fazendo o almoço, e meus filhos estão brincando lá fora. Estou cansado, mas feliz. Pode me ligar de novo às três?"
+},
 "role":["a person waiting in the rain","a friend who is at home","say where you are, what you are doing and what you see"]
 },
-"write":["Write a message: where are you and what is happening now?","Escreva uma mensagem: onde você está e o que está acontecendo agora?","Hi! I'm on the bus now. It's a beautiful day, and I'm eating some bread. I'm tired, but I'm coming home.","Oi! Estou no ônibus agora. O dia está lindo, e estou comendo pão. Estou cansado, mas estou indo para casa."]
+"write":["Write a message: where are you and what is happening now?","Escreva uma mensagem: onde você está e o que está acontecendo agora?","Hi! I'm on the bus now. It's a beautiful day, and I'm eating some bread. I'm tired, but I'm coming home.","Oi! Estou no ônibus agora. O dia está lindo, e estou comendo pão. Estou cansado, mas estou indo para casa."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Under the rain",
+"voice":"nina",
+"sofar":["In locker seventeen there's a suitcase and two tickets to the sea. Rosa thinks that one ticket is for her.","No armário dezessete há uma mala e duas passagens para o mar. A Rosa acha que uma delas é dela."],
+"text":[
+["It's Wednesday, and it's raining and raining. Rosa is wearing a pink cap and sunglasses. \"I'm getting ready for the sea!\" Mrs. Stone is eating an orange next to the window.","É quarta e está chovendo muito. A Rosa está usando um boné rosa e óculos escuros. \"Estou me preparando para o mar!\" A sra. Stone está chupando uma laranja ao lado da janela."],
+["Victor comes in. His jacket is very wet, and today he has no coffee.","O Victor entra. A jaqueta dele está encharcada, e hoje ele não traz café."],
+["\"I'm taking my father's umbrella.\"","\"Vou levar o guarda-chuva do meu pai.\""],
+["He takes it and runs out. I run into the rain in only my shirt. \"No proof, no umbrella!\"","Ele pega o guarda-chuva e sai correndo. Corro para a chuva só de camisa. \"Sem prova, sem guarda-chuva!\""],
+["In the middle of the street, he stops and opens it. And I see it. Inside, there's a purple fish, a very ugly one. Below the fish, there are big black words.","No meio da rua, ele para e abre o guarda-chuva. E eu vejo. Dentro há um peixe roxo, bem feio. Abaixo do peixe há palavras pretas grandes."],
+["LENA. SATURDAY. WAIT FOR ME. P.","LENA. SÁBADO. ESPERE POR MIM. P."],
+["Victor doesn't see them. He's looking at his wet shoes.","O Victor não vê. Ele está olhando para os sapatos molhados."],
+["\"Victor, what's inside your umbrella?\"","\"Victor, o que há dentro do seu guarda-chuva?\""],
+["\"Inside? I don't know! It's an umbrella!\"","\"Dentro? Sei lá! É um guarda-chuva!\""],
+["\"No proof, no umbrella.\"","\"Sem prova, sem guarda-chuva.\""],
+["People at the bus stop are looking at us. Victor is not happy. He puts the umbrella in my hand and walks to his car.","As pessoas no ponto de ônibus estão olhando para nós. O Victor não está nada feliz. Ele põe o guarda-chuva na minha mão e vai andando até o carro."],
+["I close it and go in. I stop at our door. There's a name on the door: H. STONE. I'm very wet and very slow, but now I'm thinking. H. Helen? Helena?","Fecho o guarda-chuva e entro. Paro diante da nossa porta. Há um nome na porta: H. STONE. Estou muito molhada e muito lenta, mas agora estou pensando. H. Helen? Helena?"],
+["Helena. Lena!","Helena. Lena!"]
+],
+"words":[
+["sunglasses","óculos escuros","dark glasses for the sun"],
+["ready","pronta","all set to go or start"],
+["purple fish","peixe roxo","a fish in a color between red and blue"],
+["black words","palavras pretas","words in the darkest color"],
+["proof","prova","something that shows that it is true"],
+["inside","dentro","in it, not out of it"]
+],
+"quiz":[
+["What is Rosa wearing?",["A pink cap and sunglasses","A yellow coat and boots","A purple sweater and a cap"],"O que a Rosa está usando?",0],
+["What does Victor do with the umbrella?",["He runs out with it","He gives it to Rosa","He puts it in a locker"],"O que o Victor faz com o guarda-chuva?",3],
+["What is above the big black words?",["A purple fish","A small key","A bus ticket"],"O que há acima das palavras pretas?",4],
+["Why can't Victor answer the question?",["He doesn't look inside","He can't see the rain","He doesn't speak English"],"Por que o Victor não sabe responder?",6],
+["Who is the message for?",["Lena","Rosa","Sofia"],"Para quem é o recado?",5]
+],
+"next":["What is Ella going to say to Mrs. Stone?","O que a Ella vai dizer à sra. Stone?"]
+}
 }

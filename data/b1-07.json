@@ -1,6 +1,12 @@
 {
 "id":"b1-07",
-"can":[["say what you would do in an imaginary situation","dizer o que você faria numa situação imaginária"],["give advice and opinions","dar conselhos e opiniões"],["talk about money, borrowing and saving","falar de dinheiro, empréstimos e economia"]],
+"voices":{"wa":"george","fm":"nina"},
+"can":[
+["say what you would do in an imaginary situation","dizer o que você faria numa situação imaginária"],
+["give advice and opinions","dar conselhos e opiniões"],
+["talk about money, borrowing and saving","falar de dinheiro, empréstimos e economia"]
+],
+"first":29,
 "words":[
 ["would","usado para \"faria\", \"seria\"","If I lived there, I would swim every day.","Se eu morasse lá, nadaria todo dia."],
 ["could","poderia, conseguiria","We could take a taxi if it rains.","A gente poderia pegar um táxi se chover."],
@@ -27,10 +33,59 @@
 ["waste","desperdiçar; desperdício","Don't waste water. Turn it off.","Não desperdice água. Desligue."],
 ["goal","meta, objetivo","My goal is to speak English by December.","Minha meta é falar inglês até dezembro."],
 ["cause","causa","We ran ten kilometers for a good cause.","Corremos dez quilômetros por uma boa causa."],
-["besides","além disso","I'm too tired to go out. Besides, it's raining.","Estou cansado demais para sair. Além disso, está chovendo."],
+["besides","além disso","I'm too tired to go out. Besides, it's raining.","Estou cansada demais para sair. Além disso, está chovendo."],
 ["luck","sorte","Good luck on your test tomorrow!","Boa sorte na prova amanhã!"],
 ["none","nenhum","I wanted a cookie, but there were none left.","Eu queria um biscoito, mas não sobrou nenhum."],
-["except","exceto, menos","The shop is open every day except Monday.","A loja abre todo dia, menos segunda."]
+["except","exceto, menos","The shop is open every day except Monday.","A loja abre todo dia, menos segunda."],
+["reward","recompensa","The poster offers a reward to whoever finds a very grumpy parrot.","O cartaz oferece uma recompensa a quem encontrar um papagaio muito rabugento."],
+["valuable","valioso","Don't throw that away! Old toys can be really valuable.","Não jogue isso fora! Brinquedos antigos podem ser muito valiosos."],
+["palace","palácio","The queen's palace has three hundred rooms, and she can't find her glasses.","O palácio da rainha tem trezentos cômodos, e ela não acha os óculos."],
+["invent","inventar","Somebody should invent an alarm clock that makes pancakes.","Alguém devia inventar um despertador que faz panqueca."],
+["save up","juntar dinheiro","I'm trying to save up for a bike, one coin at a time.","Estou tentando juntar dinheiro para uma bicicleta, uma moeda de cada vez."],
+["for free","de graça","The bakery gives away yesterday's bread for free after seven.","A padaria dá o pão de ontem de graça depois das sete."],
+["billion","bilhão","There are more than eight billion people, and you had to sit here?","Existem mais de oito bilhões de pessoas, e você tinha que sentar logo aqui?"],
+["donate","doar","I'm going to donate the clothes that don't fit me anymore.","Vou doar as roupas que não servem mais em mim."],
+["villa","casa de campo luxuosa","They rented a villa in Italy with a pool and lemon trees.","Eles alugaram uma casa de campo luxuosa na Itália, com piscina e limoeiros."],
+["cart","carrinho, carroça","The man sells hot corn from a little cart with a bell.","O homem vende milho quente num carrinho com um sininho."],
+["pay back","devolver (dinheiro)","Lend me five dollars today, and I swear I'll pay back six.","Me empreste cinco dólares hoje, e eu juro que te devolvo seis."],
+["realistic","realista","Twelve pizzas in ten minutes? Be realistic.","Doze pizzas em dez minutos? Seja realista."],
+["donation","doação","Every donation helps, even a single can of beans.","Toda doação ajuda, até uma única lata de feijão."],
+["cottage","chalé, casinha de campo","We stayed in a tiny cottage with a red door and roses all around.","Ficamos num chalé minúsculo com uma porta vermelha e rosas em volta."],
+["coin","moeda","Flip a coin: heads, you do the dishes; tails, you do them too.","Jogue uma moeda: cara, você lava a louça; coroa, lava também."],
+["pocket money","mesada","My pocket money is gone, and it's only the third of the month.","Minha mesada acabou, e ainda é dia três."],
+["wealthy","abastado","A wealthy woman left all her money to her cat.","Uma mulher abastada deixou todo o dinheiro para o gato."],
+["minus","menos (negativo)","It's minus ten outside, and you're wearing shorts?","Está menos dez lá fora, e você está de bermuda?"],
+["economy","economia (do país)","When the economy is bad, people fix their shoes instead of buying new ones.","Quando a economia vai mal, as pessoas consertam o sapato em vez de comprar novo."],
+["hut","cabana","The fisherman lives in a wooden hut with no door and a great view.","O pescador mora numa cabana de madeira sem porta e com uma vista ótima."],
+["receipt","recibo, nota","Keep the receipt, in case the toaster wants to go back to the store.","Guarde a nota, caso a torradeira queira voltar para a loja."],
+["run a business","administrar um negócio","It's hard to run a business when your partner naps in the storeroom.","É difícil administrar um negócio quando seu sócio cochila no depósito."],
+["simply","simplesmente","I didn't forget your birthday. I simply remembered it late.","Não esqueci seu aniversário. Simplesmente lembrei atrasado."],
+["landlord","proprietário (do imóvel)","Our landlord raised the rent and calls the hole in the roof a skylight.","O proprietário aumentou o aluguel e chama o buraco no telhado de claraboia."],
+["luxury","luxo","A hot shower after five days of camping is pure luxury.","Um banho quente depois de cinco dias acampando é puro luxo."],
+["kingdom","reino","The king promised half his kingdom to anyone who could stop his hiccups.","O rei prometeu metade do reino a quem conseguisse acabar com o soluço dele."],
+["entry","entrada (ingresso)","Entry is five dollars for adults, and grandmothers get in first.","A entrada custa cinco dólares para adultos, e as avós passam na frente."],
+["on a budget","com pouco dinheiro","We're traveling on a budget, so dinner is bread and more bread.","Estamos viajando com pouco dinheiro, então o jantar é pão e mais pão."],
+["personally","pessoalmente (na minha opinião)","Everybody loves that movie, but personally, I fell asleep.","Todo mundo adora aquele filme, mas eu, pessoalmente, dormi."],
+["advertise","anunciar, fazer propaganda","If you want to sell your guitar, advertise it online.","Se você quer vender o violão, faça um anúncio dele na internet."],
+["scholarship","bolsa de estudos","She won a scholarship, so college won't cost her parents a thing.","Ela ganhou uma bolsa de estudos, então a faculdade não vai custar nada aos pais."],
+["satisfaction","satisfação","Nothing gives me more satisfaction than a sock that finds its partner.","Nada me dá mais satisfação do que uma meia que encontra o par."],
+["miracle","milagre","My plant has a new leaf. It's a miracle!","Minha planta deu uma folha nova. É um milagre!"],
+["a waste of time","perda de tempo","Arguing with my brother about money is a waste of time.","Discutir com meu irmão sobre dinheiro é perda de tempo."],
+["powerful","poderoso","This little vacuum is so powerful that it swallowed my curtain.","Este aspiradorzinho é tão poderoso que engoliu minha cortina."],
+["independent","independente","Now that she cooks and pays her own bills, she feels really independent.","Agora que ela cozinha e paga as próprias contas, se sente bem independente."],
+["equal","igual","Cut the cake into equal pieces, or there will be a war.","Corte o bolo em pedaços iguais, ou vai ter guerra."],
+["importance","importância","Grandpa keeps talking about the importance of saving every penny.","O vovô vive falando da importância de economizar cada centavo."],
+["growth","crescimento","The kid's growth is incredible: these pants fit him last month!","O crescimento desse menino é incrível: essa calça servia nele no mês passado!"],
+["be worth it","valer a pena","The climb is long, but the view will be worth it.","A subida é longa, mas a vista vai valer a pena."],
+["define","definir","How would you define a rich person: by money or by free time?","Como você definiria uma pessoa rica: pelo dinheiro ou pelo tempo livre?"],
+["think twice","pensar duas vezes","I'd think twice before buying a phone from a man in a tree.","Eu pensaria duas vezes antes de comprar um celular de um homem numa árvore."],
+["multiple","vários, múltiplos","He has multiple jobs: he bakes, drives and teaches the drums.","Ele tem vários empregos: faz pão, dirige e dá aula de bateria."],
+["crucial","crucial, decisivo","It's crucial that you don't tell Mom the price before she sits down.","É crucial que você não conte o preço à mamãe antes de ela se sentar."],
+["majority","maioria","The majority voted for pizza, so your salad idea has lost.","A maioria votou na pizza, então sua ideia de salada perdeu."],
+["volume","volume","Can you turn down the volume? I'm counting my money.","Dá para abaixar o volume? Estou contando meu dinheiro."],
+["maximum","máximo","The elevator takes a maximum of six people, not six people and a piano.","O elevador leva no máximo seis pessoas, e não seis pessoas e um piano."],
+["minimum","mínimo","To open an account you need a minimum of fifty dollars, not less.","Para abrir uma conta você precisa de no mínimo cinquenta dólares, não menos."],
+["pros and cons","prós e contras","Let's list the pros and cons of buying a goat.","Vamos listar os prós e contras de comprar uma cabra."]
 ],
 "chunks":[
 ["What would you do?","O que você faria?"],
@@ -66,13 +121,21 @@
 "quiz":[
 ["How much money do they have?",["Very little","Half a million dollars","Enough to buy the building"],"Quanto dinheiro eles têm?"],
 ["What is Nina's idea?",["A street festival","A new menu","A concert at midnight"],"Qual é a ideia da Nina?"],
-["Who is going to do the paperwork?",["Nobody has said who.","Grace","Leo"],"Quem vai cuidar da papelada?"]
-]},
+["Who is going to do the paperwork?",["Nobody has said who","Grace","Leo"],"Quem vai cuidar da papelada?"]
+]
+},
 "pattern":{
 "name":"If I had…, I would…",
 "en":"Use if + past simple for something that isn't true or probably won't happen, and would + verb for the result. The past form here talks about now or the future.",
 "pt":"É o nosso \"se eu tivesse, eu faria\". Depois de if vem o passado simples (if I had, if I were), e na outra parte vem would + verbo sem to. Não coloque would depois do if. Na fala, would vira 'd: I'd buy it. Com o verbo be, muita gente diz if I were, também para he e she.",
-"table":[["If I had money, I'd help.","Se eu tivesse dinheiro, ajudaria."],["If I were you, I'd call her.","Se eu fosse você, ligaria para ela."],["What would you do if you won?","O que você faria se ganhasse?"],["I wouldn't sell it if it were mine.","Eu não venderia se fosse meu."],["If we tried, we could win.","Se a gente tentasse, poderia ganhar."],["Would you lend him your car?","Você emprestaria o seu carro para ele?"]],
+"table":[
+["If I had money, I'd help.","Se eu tivesse dinheiro, ajudaria."],
+["If I were you, I'd call her.","Se eu fosse você, ligaria para ela."],
+["What would you do if you won?","O que você faria se ganhasse?"],
+["I wouldn't sell it if it were mine.","Eu não venderia se fosse meu."],
+["If we tried, we could win.","Se a gente tentasse, poderia ganhar."],
+["Would you lend him your car?","Você emprestaria o seu carro para ele?"]
+],
 "traps":[
 ["If I would have time, I would go.","If I had time, I would go.","Em português as duas partes mudam (tivesse, iria), e dá vontade de pôr would nas duas. Depois de if, use o passado, sem would."],
 ["If I was you, I will say no.","If I were you, I'd say no.","No conselho, use If I were you e depois would."],
@@ -89,12 +152,150 @@
 ["I need to ___ a suit from my uncle.",["borrow","lend","owe"]],
 ["I'd call her if I ___ her number.",["knew","know","will know"]],
 ["I wouldn't worry if I ___ in your place.",["were","am","will be"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"If I were you, I might wait",
+"en":"To give soft advice, say If I were you, I'd wait. Might means maybe I would, and could shows one possibility. To ask somebody to imagine, say: If you could choose, where would you live? The verb after if is in the past, but the meaning is not past.",
+"pt":"No seu lugar é If I were you, com were mesmo depois de I. Depois vem would, might ou could: nunca will, porque a situação é imaginada. Would soa decidido, might é como dizer talvez eu, e could abre uma possibilidade, o nosso você podia. São jeitos de aconselhar sem parecer mandão. Na pergunta, If you could choose é se você pudesse escolher.",
+"table":[
+["If I were you, I'd think twice.","No seu lugar, eu pensaria duas vezes."],
+["If I were you, I might wait a week.","Se eu fosse você, talvez esperasse uma semana."],
+["You could ask your landlord.","Você podia perguntar ao proprietário."],
+["It might be worth it.","Talvez valha a pena."],
+["If you could choose, where would you live?","Se você pudesse escolher, onde moraria?"],
+["If I had a cottage, I could grow tomatoes.","Se eu tivesse uma casinha, podia plantar tomates."],
+["I wouldn't buy it if I were you.","Eu não compraria se fosse você."]
+],
+"traps":[
+["If I were you, I will save that money.","If I were you, I would save that money.","A situação é imaginada: would, não will."],
+["If I would be you, I'd take the job.","If I were you, I'd take the job.","Depois de if não vem would. Use were."],
+["If you could to choose, what would you do?","If you could choose, what would you do?","Could já vem direto com o verbo, sem to."]
+],
+"drills":[
+["If I ___ you, I'd keep the receipt.",["were","am","would be"]],
+["If I were you, I ___ lend him any more money. He never pays it back.",["wouldn't","won't","don't"]],
+["A: I can't afford that trip. B: You ___ save up for a few months.",["could","could to","can to"]],
+["If you ___ invent anything, what would it be?",["could","will","would can"]],
+["It's an old coin. It ___ be valuable, but I'm not sure.",["might","might to","may to"]],
+["If I had a free month, I ___ visit my cousins up north.",["might","will","am"]],
+["What would you do if a stranger ___ you a villa?",["offered","would offer","will offer"]],
+["If I ___ rich, I'd donate half my money to the animal shelter.",["were","would be","will be"]],
+["A: Should I sell my old guitar? B: If I were you, ___.",["I wouldn't","I won't","I don't"]],
+["I'd love to know how much ___. It looks like real gold.",["this cart costs","does this cart cost","costs this cart"]],
+["My sister says she's stopped ___ things online. She's on a budget.",["buying","buy","to buying"]],
+["If you could live in a palace or a hut, which one ___ you choose?",["would","are","were"]]
+],
+"change":[
+{
+"do":["Give the advice with If I were you, I'd.","Dê o conselho com If I were you, I'd."],
+"items":[
+["Save some money.",["If I were you, I'd save some money.","If I were you, I would save some money."]],
+["Ask for a receipt.",["If I were you, I'd ask for a receipt.","If I were you, I would ask for a receipt."]],
+["Don't buy that car.",["If I were you, I wouldn't buy that car.","If I were you, I would not buy that car."]]
+]
+},
+{
+"do":["Imagine it. Start with If I had and use could.","Imagine. Comece com If I had e use could."],
+"items":[
+["I don't have a garden, so I can't have a dog.",["If I had a garden, I could have a dog."]],
+["I don't have a scholarship, so I can't study abroad.",["If I had a scholarship, I could study abroad."]],
+["I don't have a car, so I can't visit you.",["If I had a car, I could visit you."]]
+]
+}
+],
+"oral":{
+"do":["Advise against it: If I were you, I wouldn't.","Desaconselhe: If I were you, I wouldn't."],
+"items":[
+["I'm going to lend him fifty dollars.","If I were you, I wouldn't lend it to him.","No seu lugar, eu não emprestaria."],
+["I'm going to buy that lottery ticket.","If I were you, I wouldn't buy it.","No seu lugar, eu não compraria."],
+["I'm going to tell my boss he's wrong.","If I were you, I wouldn't tell him that.","No seu lugar, eu não diria isso a ele."],
+["I'm going to sell my bike.","If I were you, I wouldn't sell it.","No seu lugar, eu não venderia."],
+["I'm going to paint the kitchen black.","If I were you, I wouldn't paint it black.","No seu lugar, eu não pintaria de preto."],
+["I'm going to spend all my savings.","If I were you, I wouldn't spend them all.","No seu lugar, eu não gastaria tudo."],
+["I'm going to sleep in the hut.","If I were you, I wouldn't sleep there.","No seu lugar, eu não dormiria lá."],
+["I'm going to eat that old sandwich.","If I were you, I wouldn't eat it.","No seu lugar, eu não comeria."]
+]
+}
+},
+{
+"name":"The more you save, the sooner you'll get it",
+"en":"Use the more, the better to show that two things change together. Before a comparative, a bit means a small difference, and much or far mean a big one. By far goes with the most or the -est form: by far the cheapest.",
+"pt":"Quanto mais você guarda, mais cedo consegue: em inglês é The more you save, the sooner you'll get it, com the nas duas partes e nada de how much. Para dizer muito mais caro, o very não serve: é much more expensive ou far more expensive. Um pouco é a bit. E de longe é by far: by far the best.",
+"table":[
+["The more you save, the sooner you'll get it.","Quanto mais você guardar, mais cedo consegue."],
+["The sooner, the better.","Quanto antes, melhor."],
+["The bigger the house, the higher the rent.","Quanto maior a casa, mais alto o aluguel."],
+["This one is much cheaper.","Este é muito mais barato."],
+["My new landlord is far nicer.","Meu novo senhorio é muito mais gentil."],
+["The villa is a bit bigger than the cottage.","A casa de campo é um pouco maior que o chalé."],
+["It's by far the best offer.","É de longe a melhor oferta."]
+],
+"traps":[
+["How much more I work, more tired I get.","The more I work, the more tired I get.","Quanto mais é the more, e a segunda parte também começa com the."],
+["This phone is very cheaper.","This phone is much cheaper.","Com comparativo use much, não very."],
+["It's very far the most expensive one.","It's by far the most expensive one.","De longe é by far."]
+],
+"drills":[
+["The ___ you practice, the more confident you'll feel.",["more","most","much"]],
+["The longer we wait, ___ the price gets.",["the higher","higher","the highest"]],
+["My new job is ___ better than the old one. I love it!",["much","very","more"]],
+["Their house is ___ the biggest on the street.",["by far","very","more"]],
+["The second-hand bike is only a ___ cheaper, just two dollars.",["bit","very","too"]],
+["A: When do you need the money back? B: The ___, the better.",["sooner","soon","soonest"]],
+["The less you spend, the ___ you can save.",["more","most","many"]],
+["Flying is ___ more expensive than taking the bus, about five times more.",["far","very","too"]],
+["If I ___ you, I'd take the cheaper room.",["were","am","would be"]],
+["The older my grandpa gets, the ___ he becomes.",["funnier","funny","more funny"]],
+["Running a business is ___ harder than it looks. I never sleep!",["much","very","so"]],
+["Instead of ___ a new one, why don't you fix the old one?",["buying","buy","to buy"]]
+],
+"change":[
+{
+"do":["Make one sentence with The ..., the ...","Junte em uma frase com The ..., the ..."],
+"items":[
+["You work more. You earn more.",["The more you work, the more you earn."]],
+["You wait longer. It gets harder.",["The longer you wait, the harder it gets."]],
+["You start earlier. You finish sooner.",["The earlier you start, the sooner you finish.","The earlier you start, the earlier you finish."]]
+]
+},
+{
+"do":["Say the difference is big. Add much.","Diga que a diferença é grande. Acrescente much."],
+"items":[
+["The palace is older.",["The palace is much older."]],
+["Gold is more valuable than silver.",["Gold is much more valuable than silver."]],
+["My plan is more realistic.",["My plan is much more realistic."]]
+]
+}
+],
+"oral":{
+"do":["Agree with Yes, much.","Concorde com Yes, much."],
+"items":[
+["Is the train faster?","Yes, much faster.","Sim, muito mais rápido."],
+["Is the villa more expensive?","Yes, much more expensive.","Sim, muito mais cara."],
+["Is this plan better?","Yes, much better.","Sim, muito melhor."],
+["Is the hut smaller?","Yes, much smaller.","Sim, muito menor."],
+["Is the second exam harder?","Yes, much harder.","Sim, muito mais difícil."],
+["Is your new boss more relaxed?","Yes, much more relaxed.","Sim, muito mais tranquilo."],
+["Is the weather worse today?","Yes, much worse.","Sim, muito pior."],
+["Is the old sofa more comfortable?","Yes, much more comfortable.","Sim, muito mais confortável."]
+]
+}
+}
+],
 "sound":{
 "name":"The tiny 'd",
 "en":"The 'd of would is very short, but it changes the sentence from real to imaginary.",
 "pt":"O 'd é um toque rápido da língua atrás dos dentes de cima, sem vogal depois. I'd go soa quase \"aid-gôu\": a língua encosta, segura um instante e já vai para o g. Não diga \"aidi\". Se você pular o 'd, a frase vira presente.",
-"pairs":[["I go.","I'd go."],["We help you.","We'd help you."],["They live there.","They'd live there."],["I love it.","I'd love it."],["You like him.","You'd like him."],["We pay more.","We'd pay more."]],
+"pairs":[
+["I go.","I'd go."],
+["We help you.","We'd help you."],
+["They live there.","They'd live there."],
+["I love it.","I'd love it."],
+["You like him.","You'd like him."],
+["We pay more.","We'd pay more."]
+],
 "say":["I'd go.","We'd love it.","I'd buy a bike.","She'd help if you asked.","If they had the money, they'd build a house and we'd all live there."]
 },
 "story":{
@@ -113,11 +314,400 @@
 ["What did he do with some of the money?",["He lent it to his brother.","He bought a boat for a friend.","He gave it all to a bank."],"O que ele fez com parte do dinheiro?"],
 ["Why did he talk to the fish?",["He was very bored.","The fish answered him.","His brother told him to."],"Por que ele conversava com os peixes?"],
 ["What does he do now?",["He drives five mornings a week.","He fishes every day.","He sleeps until noon."],"O que ele faz agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"radio interview",
+"title":"Fifty pairs of boots",
+"intro":["Maya, on Harbor Radio, talks to Laura, a young inventor who has just won a big prize. Find out what she has already bought, and why.","A Maya, na Harbor Radio, conversa com a Laura, uma jovem inventora que acabou de ganhar um grande prêmio. Descubra o que ela já comprou, e por quê."],
+"people":{"Maya":"maya","Laura":"kate"},
+"before":[
+["invent","inventar"],
+["cart","carrinho (de carga)"],
+["judge","jurado"],
+["boots","botas"],
+["donate","doar"]
+],
+"lines":[
+["Maya","With me today is Laura Stone, who's twenty-three and has just won twenty thousand dollars. Hi, Laura!","Comigo hoje está a Laura Stone, que tem vinte e três anos e acabou de ganhar vinte mil dólares. Oi, Laura!"],
+["Laura","Hi! Um, I still check my bank account every hour. You know, in case it was a mistake.","Oi! Hum, eu ainda olho minha conta de hora em hora. Sabe, caso tenha sido um engano."],
+["Maya","It wasn't! So tell people what you invented.","Não foi! Então conta para o pessoal o que você inventou."],
+["Laura","It's a cart that carries water up a hill. In my grandma's village, the well is at the bottom.","É um carrinho que leva água morro acima. Na vila da minha avó, o poço fica lá embaixo."],
+["Laura","The women carry it up by hand. Every single day.","As mulheres sobem com a água na mão. Todo santo dia."],
+["Maya","And your cart has a motor?","E o seu carrinho tem motor?"],
+["Laura","No motor. It has a simple lock, so it can't roll back. You push, you rest, it waits.","Sem motor. Tem uma trava simples, então ele não desce de volta. Você empurra, descansa, e ele espera."],
+["Maya","Did it work the first time?","Funcionou de primeira?"],
+["Laura","Oh, no. The first one went all the way down the hill and into a neighbor's chickens.","Ah, não. O primeiro desceu o morro inteiro e foi parar no meio das galinhas do vizinho."],
+["Maya","Were they okay?","Elas ficaram bem?"],
+["Laura","The chickens were fine. The neighbor's still not talking to me.","As galinhas ficaram bem. O vizinho até hoje não fala comigo."],
+["Maya","I can imagine. And who decided you should win?","Imagino. E quem decidiu que você ia ganhar?"],
+["Laura","Five judges. One of them pushed it up the stairs himself, in a very expensive suit.","Cinco jurados. Um deles subiu a escada empurrando o carrinho, de terno caríssimo."],
+["Maya","Okay, the money. If I were you, I'd buy something silly. A little villa by the sea?","Certo, o dinheiro. Se eu fosse você, comprava uma bobagem. Uma casinha chique na praia?"],
+["Laura","With twenty thousand? That'd be a very, very small villa.","Com vinte mil? Ia ser uma casa muito, muito pequena."],
+["Laura","Actually, I've already spent some of it. On fifty pairs of rubber boots.","Na verdade, eu já gastei uma parte. Em cinquenta pares de botas de borracha."],
+["Maya","Fifty? Laura, that's a lot of feet.","Cinquenta? Laura, é muito pé."],
+["Laura","When it rains, that hill is just mud. The women wear sandals, and they fall.","Quando chove, aquele morro vira só lama. As mulheres usam sandália, e caem."],
+["Laura","My cart can stop itself. Your feet can't.","Meu carrinho consegue se segurar sozinho. Os seus pés, não."],
+["Maya","Huh. So the boots are part of the invention.","Ah. Então as botas fazem parte da invenção."],
+["Laura","Exactly. The more they slip, the less my cart matters.","Isso. Quanto mais elas escorregam, menos o meu carrinho importa."],
+["Maya","And the rest of the money? I hear a big company wants to buy your idea.","E o resto do dinheiro? Ouvi dizer que uma grande empresa quer comprar sua ideia."],
+["Laura","They do. But then each cart would cost much more. I might put the drawings online, for free.","Quer. Mas aí cada carrinho ia custar bem mais caro. Talvez eu coloque os desenhos na internet, de graça."],
+["Maya","For free? You could be wealthy!","De graça? Você podia ficar rica!"],
+["Laura","Maybe. Personally, I'd rather see a thousand carts than one big car.","Talvez. Eu, pessoalmente, prefiro ver mil carrinhos do que um carrão."],
+["Maya","If you could choose, though, what would you buy just for you?","Mas, se você pudesse escolher, o que compraria só para você?"],
+["Laura","A new phone. Mine fell in the well while I was testing the cart.","Um celular novo. O meu caiu no poço enquanto eu testava o carrinho."],
+["Maya","Well, if you ever donate boots to radio hosts, I'm a size seven.","Bom, se um dia você doar botas para radialistas, eu calço trinta e sete."]
+],
+"gist":[
+["What is Laura's invention for?",["Getting water up a hill","Cleaning the water in a well","Keeping the mud out of houses"],"Para que serve a invenção da Laura?"],
+["How does Laura feel about getting rich?",["It isn't the most important thing to her.","It is the reason she invented the cart.","She is sure that it will never happen to her."],"O que a Laura acha de ficar rica?"]
+],
+"detail":[
+["Why does Laura keep checking her bank account?",["She can hardly believe the money is real.","She is waiting for the company to pay her.","She has spent almost all of the prize."],"Por que a Laura fica olhando a conta no banco?",0,2],
+["What is special about the cart?",["It can't roll back down the hill.","It has a small motor that pushes it.","It can carry people up the hill."],"O que o carrinho tem de especial?",3,6],
+["What happened with the first cart?",["It rolled down among the neighbor's chickens.","It broke while the neighbor was pushing it.","It got stuck in the mud halfway up the hill."],"O que aconteceu com o primeiro carrinho?",7,10],
+["Why did she buy the boots?",["The women slip on the muddy hill.","The cart doesn't work without them.","The water at the well is very cold."],"Por que ela comprou as botas?",15,20],
+["What would happen if the company bought the idea?",["Every cart would be much more expensive.","The drawings would be free on the internet.","A thousand carts would be given away."],"O que aconteceria se a empresa comprasse a ideia?",21,22],
+["What does Maya ask for at the end, as a joke?",["A pair of boots for herself","A ride in a big new car","A share of the prize money"],"O que a Maya pede no final, de brincadeira?",24,27]
+],
+"catch":[
+[1,"in case it"],
+[6,"it can't"],
+[8,"all the way"],
+[14,"That'd be"],
+[15,"some of it"],
+[24,"I'd rather"]
+],
+"fast":[
+[15,"some of it","sâ-mâ-vit","As três palavras saem grudadas: o m passa para of, e o v de of passa para it."],
+[16,"a lot of","a-ló-rav","O t de lot entre vogais vira um som rápido, como o r de caro, e of fica bem fraco."],
+[8,"all the way","ól-dhe-uêi","The é fraco e rápido; o peso fica em all e way."]
+],
+"talk":[
+["If you won a prize like Laura's, what would you do with it first?","Se você ganhasse um prêmio como o da Laura, o que faria primeiro?","First, I'd pay my mom's bills, because she's helped me a lot. Then I might save most of it for a course. If there was something left, I'd travel to Salvador.","Primeiro, eu pagaria as contas da minha mãe, porque ela me ajudou muito. Depois talvez guardasse a maior parte para um curso. Se sobrasse algo, viajaria para Salvador."],
+["What problem in your neighborhood would you like to solve with an invention?","Que problema do seu bairro você gostaria de resolver com uma invenção?","On my street the water comes into the houses when it rains hard. I'd invent a cheap door that closes by itself when the water gets high. My neighbors would love it.","Na minha rua a água entra nas casas quando chove forte. Eu inventaria uma porta barata que fecha sozinha quando a água sobe. Meus vizinhos iam adorar."]
+]
+},
+{
+"kind":"debate",
+"title":"The bag in the wall",
+"intro":["Sam brings a package to Grace's café. She has just found an old bag of coins inside a wall. Find out what each of them would do with it.","O Sam leva uma encomenda ao café da Grace. Ela acabou de achar um saquinho velho de moedas dentro de uma parede. Descubra o que cada um faria com ele."],
+"people":{"Grace":"grace","Sam":"sam"},
+"before":[
+["coin","moeda"],
+["landlord","dono do imóvel"],
+["keep","ficar com"],
+["on a budget","com o dinheiro contado"],
+["think twice","pensar duas vezes"]
+],
+"lines":[
+["Sam","Package for you, Grace. Whoa, what happened to your wall?","Encomenda para você, Grace. Nossa, o que aconteceu com a sua parede?"],
+["Grace","I pulled a shelf down, half the wall came with it, and look what was inside.","Fui tirar uma prateleira, metade da parede veio junto, e olha o que tinha dentro."],
+["Sam","A bag? Is that... are those gold coins?","Um saquinho? Isso aí... são moedas de ouro?"],
+["Grace","Well, they're gold-colored. I haven't counted them. I'm calling the landlord.","Douradas elas são. Ainda não contei. Vou ligar para o dono do prédio."],
+["Sam","You're what? Grace, no. Put the phone down and think.","Vai o quê? Grace, não. Larga esse telefone e pensa."],
+["Grace","It's his wall, Sam. If it's his wall, it's probably his bag.","A parede é dele, Sam. Se a parede é dele, o saquinho provavelmente é também."],
+["Sam","He didn't even know it was there! If I found that, I'd keep every coin.","Ele nem sabia que isso estava lá! Se eu achasse, ficava com todas as moedas."],
+["Grace","And if it were your wall, and I found it?","E se a parede fosse sua, e eu achasse?"],
+["Sam","That's, um, completely different.","Aí é, hum, completamente diferente."],
+["Grace","Is it?","É mesmo?"],
+["Sam","Look, I'm on a budget. I eat noodles four nights a week.","Olha, eu vivo com o dinheiro contado. Janto macarrão instantâneo quatro noites por semana."],
+["Sam","The more coins there are, the fewer noodles I have to eat.","Quanto mais moedas, menos macarrão instantâneo eu preciso comer."],
+["Grace","They aren't your coins! You just walked in with a box.","As moedas não são suas! Você só entrou aqui com uma caixa."],
+["Sam","I'm giving advice. Good advice costs, what, half?","Estou dando um conselho. Um bom conselho custa o quê, metade?"],
+["Grace","Half! For walking through a door?","Metade! Por passar pela porta?"],
+["Sam","For walking through the door at the right time. That's a skill.","Por passar pela porta na hora certa. Isso é um talento."],
+["Sam","Come on. What would you do with all that money? A new coffee machine? A little cottage?","Vai. O que você faria com esse dinheiro todo? Uma cafeteira nova? Um chalezinho?"],
+["Grace","I'd sleep very badly, probably. Every time the door opened, I'd think it was the police.","Eu ia dormir muito mal, provavelmente. Toda vez que a porta abrisse, ia achar que era a polícia."],
+["Grace","If I were you, I might think twice. Somebody could be looking for this.","Se eu fosse você, pensava duas vezes. Alguém pode estar procurando isso."],
+["Sam","After a hundred years? They've stopped looking. Hang on, let me feel how heavy one is.","Depois de cem anos? Já desistiram. Calma aí, deixa eu sentir o peso de uma."],
+["Grace","Careful!","Cuidado!"],
+["Sam","Huh. It's really light. And it's kind of... soft.","Ué. É bem levinha. E é meio... mole."],
+["Grace","Soft? Gold isn't soft.","Mole? Ouro não é mole."],
+["Sam","Grace, it's chocolate. It's old chocolate in gold paper.","Grace, é chocolate. Chocolate velho em papel dourado."],
+["Sam","I can smell it. Here, smell. It smells like the inside of a candy store.","Dá para sentir o cheiro. Aqui, cheira. Cheira a loja de doces."],
+["Grace","So it's still noodles for you, then.","Então para você continua sendo macarrão instantâneo."],
+["Grace","Oh, that's brilliant. So, partner, do you still want half?","Ah, que maravilha. E então, sócio, ainda quer metade?"],
+["Sam","You know, I've been thinking. It's his wall. An honest person gives it back.","Sabe, eu andei pensando. A parede é dele. Uma pessoa honesta devolve."],
+["Grace","How beautiful. Wait, there's a note at the bottom.","Que bonito. Espera, tem um bilhete no fundo."],
+["Grace","It says, this is Jenny's treasure. If you eat one, you owe me a dollar.","Está escrito: este é o tesouro da Jenny. Quem comer uma me deve um dólar."],
+["Sam","Ah. Can you lend me a dollar? I ate one while you were reading.","Ah. Você me empresta um dólar? Comi uma enquanto você lia."]
+],
+"gist":[
+["What does Grace want to do with the coins at first?",["Tell the man who owns the building","Spend them on a new coffee machine","Take them to the police right away"],"O que a Grace quer fazer com as moedas no começo?"],
+["Why does Sam change his opinion?",["The coins turn out to be worth nothing.","Grace offers to give him a dollar.","The landlord comes into the café."],"Por que o Sam muda de opinião?"]
+],
+"detail":[
+["How did Grace find the bag?",["Part of the wall fell when she took down a shelf.","The landlord was repairing the wall of the café.","It was inside the package that Sam brought her."],"Como a Grace achou o saquinho?",0,3],
+["Why does Grace want to call the landlord?",["The wall belongs to him.","The wall has to be repaired.","The bag has his name on it."],"Por que a Grace quer ligar para o dono?",3,5],
+["What does Sam say when Grace asks about his own wall?",["That would be another thing.","He would share the coins with her.","She could keep every coin."],"O que o Sam diz quando a Grace pergunta sobre a parede dele?",6,9],
+["Why is the money important to Sam?",["He doesn't have much to spend on food.","He has to pay for a broken wall.","He wants to buy the whole café."],"Por que o dinheiro é importante para o Sam?",10,13],
+["How does Sam discover the truth?",["He holds a coin and it feels light and soft.","He reads the note that is inside the bag.","He sees Grace breaking a coin in two."],"Como o Sam descobre a verdade?",19,23],
+["Why does Sam need a dollar at the end?",["He has already eaten one of the coins.","He wants to buy chocolate from Jenny.","He has to pay Grace for his coffee."],"Por que o Sam precisa de um dólar no final?",27,30]
+],
+"catch":[
+[6,"even know it"],
+[7,"if it were"],
+[11,"have to"],
+[18,"If I were"],
+[27,"gives it back"],
+[30,"lend me a"]
+],
+"fast":[
+[1,"came with it","kêim-ui-dhit","With e it saem juntas: o th se liga direto na vogal."],
+[6,"keep every","ki-pé-vri","O p de keep se junta à vogal de every, e every tem só duas sílabas."],
+[30,"lend me a","lén-mi-â","O d de lend quase não se ouve antes do m, e a gruda em me."]
+],
+"talk":[
+["If you found a bag of real gold coins in your house, what would you do?","Se você achasse um saco de moedas de ouro de verdade na sua casa, o que faria?","I think I'd tell my family first. If the house was ours, we might sell some coins and fix the roof. But if we were renting, I'd call the owner, even if it hurt.","Acho que eu contaria para a minha família primeiro. Se a casa fosse nossa, talvez a gente vendesse algumas moedas e consertasse o telhado. Mas se fosse alugada, eu ligaria para o dono, mesmo que doesse."],
+["Have you ever found something that wasn't yours? What did you do?","Você já achou alguma coisa que não era sua? O que fez?","Yes, I found a wallet on the bus last year. There was some money and an ID inside. I looked for the man online and he picked it up. He gave me a chocolate bar.","Já, achei uma carteira no ônibus ano passado. Tinha um dinheiro e um documento dentro. Procurei o homem na internet e ele foi buscar. Ele me deu uma barra de chocolate."]
+]
+}
+],
+"reading":{
+"kind":"article",
+"title":"Who is paying for the bread?",
+"voice":"walter",
+"text":[
+["If you go to Adams Bakery in Millbrook for your bread, you might not have to pay for it. Every morning for a year, the first twenty loaves have been free. Somebody has paid for them already, and nobody knows who.","Se você for buscar pão na padaria Adams, em Millbrook, talvez nem precise pagar. Todas as manhãs, há um ano, os primeiros vinte pães saem de graça. Alguém já pagou por eles, e ninguém sabe quem."],
+["\"An envelope comes through the door on the first of the month,\" says Anna Adams, who has been running the bakery since 2009. \"There are bills inside, and some coins. There's never a letter, just the words 'For whoever needs it, or whoever's passing.'\"","\"Um envelope passa pela porta no primeiro dia do mês\", conta Anna Adams, que toca a padaria desde 2009. \"Dentro tem notas e algumas moedas. Nunca tem carta, só as palavras 'Para quem precisar, ou para quem estiver passando'.\""],
+["At first, people were suspicious. Was it an advertisement? Was it a mistake? One man wanted to call the police. Now the line starts at six, and it isn't only people who are short of money. There's the mayor's driver, two nurses and a boy who saves his pocket money for a skateboard.","No começo, as pessoas desconfiaram. Era propaganda? Era um engano? Um homem quis chamar a polícia. Hoje a fila começa às seis, e não é só de gente com pouco dinheiro. Tem o motorista do prefeito, duas enfermeiras e um menino que está juntando a mesada para um skate."],
+["Not everybody is happy. \"If I were that person, I'd give the money to something useful,\" says Karen Lee, a teacher. \"A scholarship, for example. Bread is gone by lunch.\" Her neighbor, a retired mailman, disagrees. \"The more you plan a present, the less it feels like one,\" he says. \"It's much nicer to get something for no reason.\"","Nem todo mundo gosta. \"Se eu fosse essa pessoa, daria o dinheiro para algo útil\", diz Karen Lee, professora. \"Uma bolsa de estudos, por exemplo. O pão acaba antes do almoço.\" O vizinho dela, um carteiro aposentado, discorda. \"Quanto mais você planeja um presente, menos ele parece um presente\", diz. \"É muito mais gostoso ganhar uma coisa sem motivo.\""],
+["The strongest opinion belongs to Mr. Stone, who lives across the street. \"It's a waste of money,\" he says. \"People should pay for what they eat. If you give it away, they'll expect it.\" Has he ever taken a free loaf? \"Certainly not.\"","A opinião mais forte é a do sr. Stone, que mora do outro lado da rua. \"É um desperdício de dinheiro\", diz. \"As pessoas deveriam pagar pelo que comem. Se você dá de graça, elas passam a esperar.\" Ele já pegou um pão de graça? \"De jeito nenhum.\""],
+["Last month there was a clue. When Mrs. Adams opened the envelope, a small receipt fell out. It was stuck to one of the bills with something that looked like jam. It came from Green's Garden Shop, and it was for a large bag of birdseed.","No mês passado apareceu uma pista. Quando a sra. Adams abriu o envelope, caiu um pequeno recibo. Estava grudado em uma das notas com algo que parecia geleia. Era da loja de jardinagem Green's, e era de um saco grande de comida para passarinhos."],
+["We went to Green's. The owner was careful, but he did tell us one thing. Only three customers buy that large bag. One is the school, which feeds birds as part of a science project. One is an old lady who moved away in May. The third is Mr. Stone.","Fomos até a Green's. O dono foi cauteloso, mas contou uma coisa. Só três clientes compram aquele saco grande. Uma é a escola, que alimenta pássaros como parte de um projeto de ciências. Outra é uma senhora que se mudou em maio. A terceira é o sr. Stone."],
+["We crossed the street again. Mr. Stone's front yard is full of little houses for birds. \"Lots of people buy birdseed,\" he said. We told him that, according to the shop, they don't. He looked at the receipt for a long time. \"Birds don't thank you,\" he said at last. \"That's what I like about them.\" Then he closed the door.","Atravessamos a rua de novo. O jardim da frente do sr. Stone é cheio de casinhas de passarinho. \"Muita gente compra comida de passarinho\", disse ele. Respondemos que, segundo a loja, não é bem assim. Ele ficou um bom tempo olhando o recibo. \"Passarinho não agradece\", disse por fim. \"É disso que eu gosto neles.\" E fechou a porta."],
+["Mrs. Adams doesn't want to hear any of this. \"If I knew, I might have to say thank you,\" she told us, \"and then it could stop.\"","A sra. Adams não quer saber de nada disso. \"Se eu soubesse, talvez tivesse que agradecer\", ela nos disse, \"e aí poderia acabar.\""],
+["On the first of this month, the envelope arrived as usual. This time the words inside were a little longer. \"For whoever needs it, or whoever's passing. Not for journalists.\"","No dia primeiro deste mês, o envelope chegou como sempre. Desta vez as palavras eram um pouco mais longas. \"Para quem precisar, ou para quem estiver passando. Menos para jornalistas.\""]
+],
+"before":[
+["loaves","pães (inteiros)"],
+["envelope","envelope"],
+["suspicious","desconfiado"],
+["receipt","recibo"],
+["jam","geleia"],
+["birdseed","comida para passarinhos"]
+],
+"gist":[
+["What is the mystery in this article?",["The name of a person who gives bread away","The reason why a bakery might have to close","The way some money disappeared from a shop"],"Qual é o mistério da reportagem?"],
+["What does the article suggest about Mr. Stone?",["He may be the secret giver.","He may be taking the money.","He may want to buy the bakery."],"O que a reportagem dá a entender sobre o sr. Stone?"]
+],
+"detail":[
+["How does the money reach the bakery?",["In an envelope once a month","From a bank every morning","In the hands of a young boy"],"Como o dinheiro chega à padaria?",1],
+["Who gets the free bread now?",["All kinds of people who come early","Only people who have very little money","Only people who work for the city"],"Quem recebe o pão de graça agora?",2],
+["What does Karen Lee think?",["The money could do more good in another way.","The bread should be given out after lunch.","The giver should tell the town who they are."],"O que a Karen Lee pensa?",3],
+["In the mailman's opinion, what makes a present nice?",["It comes without a special reason.","It has been planned very carefully.","It is something that lasts for years."],"Na opinião do carteiro, o que torna um presente gostoso?",3],
+["Why is the receipt important?",["It shows what the giver may have bought.","It has the giver's name written on it.","It proves that the money isn't real."],"Por que o recibo é importante?",5],
+["Why is it hard for Mr. Stone to say that the receipt isn't his?",["Very few people buy that product.","His name is printed at the bottom.","The owner saw him at the bakery."],"Por que é difícil para o sr. Stone dizer que o recibo não é dele?",6],
+["Why would Mrs. Adams rather not know the truth?",["She is afraid the gifts might end.","She doesn't like any of her neighbors.","She would have to return the money."],"Por que a sra. Adams prefere não saber a verdade?",8]
+],
+"truth":[
+["The free bread began about twelve months ago.","O pão de graça começou há uns doze meses.","true","O texto diz: every morning for a year."],
+["Mr. Stone says he has eaten the free bread once.","O sr. Stone diz que já comeu o pão de graça uma vez.","false","Ele responde: Certainly not."],
+["Mr. Stone used to work as a baker.","O sr. Stone já trabalhou como padeiro.","not said","A reportagem não diz qual é ou foi a profissão dele."],
+["The school buys the same large bag of birdseed.","A escola compra o mesmo saco grande de comida de passarinho.","true","É um dos três compradores."],
+["After the journalists' visit, no more money came.","Depois da visita dos jornalistas, não chegou mais dinheiro.","false","O envelope chegou como sempre no dia primeiro."]
+],
+"guess":[
+["whoever",1,["any person who","one person only","nobody who"]],
+["short of",2,["not having enough","not interested in","not careful with"]],
+["clue",5,["something that helps to solve a mystery","something that makes a problem bigger","something that you get without paying"]],
+["at last",7,["after a long wait","in a loud voice","for the last time"]]
+],
+"talk":[
+["If you could give something away every day, what would it be?","Se você pudesse dar uma coisa de graça todo dia, o que seria?","If I had the money, I'd pay for bus tickets. Some students in my city walk for an hour because they can't afford the fare. It would be a small thing, but it could change their day.","Se eu tivesse dinheiro, pagaria passagens de ônibus. Alguns estudantes da minha cidade andam uma hora porque não podem pagar a passagem. Seria uma coisa pequena, mas poderia mudar o dia deles."],
+["Would you try to find out who the person was?","Você tentaria descobrir quem era a pessoa?","I'd be very curious, but I don't think I would. If somebody wants to help in secret, we should respect that. I'd just enjoy the bread and maybe do something nice for another person.","Eu teria muita curiosidade, mas acho que não. Se alguém quer ajudar em segredo, a gente deve respeitar. Eu só aproveitaria o pão e talvez fizesse algo legal por outra pessoa."]
+]
+},
+"writing":{
+"kind":"application",
+"title":["Asking for a small scholarship","Pedindo uma pequena bolsa de estudos"],
+"situation":["A music school is offering a scholarship for adult beginners. Marcos, who delivers bread, applies for it.","Uma escola de música está oferecendo uma bolsa para adultos iniciantes. O Marcos, que entrega pão, se candidata."],
+"model":[
+["Say what you are applying for.","Diga a que está se candidatando.","Dear Scholarship Team, I would like to apply for your scholarship for adult students."],
+["Say who you are.","Diga quem você é.","My name is Marcos Lee, I'm thirty-nine, and I deliver bread for a living. I start work at four in the morning, so my afternoons are free."],
+["Say what you would study and why.","Diga o que estudaria e por quê.","I would like to study the piano. I've been teaching myself on a very small keyboard for a year, and the more I learn, the more I want a real teacher."],
+["Say how the money would help.","Diga como o dinheiro ajudaria.","My budget is tight because I help my mother with her rent. The scholarship would pay for my lessons, and I would save up for the books myself."],
+["Say why it would be worth it, and thank them.","Diga por que valeria a pena e agradeça.","If you gave me this chance, I could one day play for the people at my mother's senior center. Thank you for reading my application. Sincerely, Marcos Lee"]
+],
+"modelPt":"Prezada equipe da bolsa, gostaria de me candidatar à bolsa de estudos para alunos adultos. Meu nome é Marcos Lee, tenho trinta e nove anos e ganho a vida entregando pão. Começo a trabalhar às quatro da manhã, então tenho as tardes livres. Gostaria de estudar piano. Há um ano venho aprendendo sozinho num teclado bem pequeno, e quanto mais aprendo, mais quero um professor de verdade. Meu orçamento é apertado porque ajudo minha mãe com o aluguel. A bolsa pagaria as aulas, e eu juntaria dinheiro para os livros por conta própria. Se vocês me dessem essa chance, um dia eu poderia tocar para o pessoal do centro de idosos que a minha mãe frequenta. Obrigado por lerem a minha inscrição. Atenciosamente, Marcos Lee",
+"phrases":[
+["I would like to apply for...","Gostaria de me candidatar a..."],
+["I... for a living.","Ganho a vida..."],
+["I would like to study...","Gostaria de estudar..."],
+["My budget is tight because...","Meu orçamento é apertado porque..."],
+["The scholarship would pay for...","A bolsa pagaria..."],
+["If I had the chance, I could...","Se eu tivesse a chance, poderia..."],
+["It would mean a lot to me.","Significaria muito para mim."],
+["Thank you for reading my application.","Obrigado(a) por ler a minha inscrição."]
+],
+"correct":[
+["I want to apply for a scholarship to make a course.",["I want to apply for a scholarship to take a course.","I want to apply for a scholarship to do a course.","I want to apply for a scholarship to take a class.","I want to apply for a scholarship for a course."],"Fazer um curso é take a course ou do a course, e não make."],
+["If I would have the money, I would study design.",["If I had the money, I would study design.","If I had the money, I'd study design."],"Depois de if, use o passado: had. O would fica só na outra parte."],
+["How much more I learn, more I like it.",["The more I learn, the more I like it."],"Quanto mais, mais é the more, the more."],
+["My salary is very smaller than the price of the course.",["My salary is much smaller than the price of the course.","My salary is much lower than the price of the course.","My salary is far smaller than the price of the course.","My salary is far lower than the price of the course."],"Com comparativo não se usa very: use much ou far."],
+["I need to economize money to pay for the books.",["I need to save money to pay for the books.","I need to save up to pay for the books.","I need to save up money to pay for the books.","I need to save money for the books.","I need to save up for the books.","I need to economize to pay for the books."],"Juntar dinheiro é save money ou save up. Economize money não se diz."],
+["I spend a lot of money with rent.",["I spend a lot of money on rent.","I spend a lot of money on my rent.","I spend a lot of money on the rent."],"Gastar dinheiro com alguma coisa é spend money on, e não with."]
+],
+"change":[
+{
+"do":["Make it one sentence with The ..., the ...","Faça uma frase só no padrão The more..., the..."],
+"items":[
+["You practice more. Then you play better.",["The more you practice, the better you play.","The more you practice, the better you'll play."]],
+["You save more. Then you can buy more.",["The more you save, the more you can buy.","The more you save, the more you'll be able to buy."]],
+["We start earlier. Then we finish sooner.",["The earlier we start, the sooner we finish.","The sooner we start, the sooner we finish.","The earlier we start, the sooner we'll finish.","The sooner we start, the sooner we'll finish.","The earlier we start, the earlier we finish.","The earlier we start, the earlier we'll finish."]]
+]
+},
+{
+"do":["Change it to an unreal situation with if and would.","Transforme numa situação imaginária com if e would."],
+"items":[
+["I don't have a computer, so I write on my phone.",["If I had a computer, I wouldn't write on my phone.","If I had a computer, I would not write on my phone.","If I had a computer, I wouldn't have to write on my phone.","If I had a computer, I wouldn't need to write on my phone.","If I had a computer, I wouldn't be writing on my phone."]],
+["The course is expensive, so I can't take it.",["If the course weren't expensive, I could take it.","If the course wasn't expensive, I could take it.","If the course weren't expensive, I would take it.","If the course weren't expensive, I would be able to take it.","If the course wasn't expensive, I would take it.","If the course wasn't expensive, I would be able to take it."]],
+["I work on Saturdays, so I can't go to class.",["If I didn't work on Saturdays, I could go to class.","If I didn't work on Saturdays, I would be able to go to class.","If I didn't work on Saturdays, I would go to class."]]
+]
+}
+],
+"plan":[
+["Who are you, and what do you do now?","Quem é você, e o que você faz hoje?"],
+["What would you study if you could choose?","O que você estudaria se pudesse escolher?"],
+["What have you already done to learn it?","O que você já fez para aprender isso?"],
+["What exactly would the money pay for?","O que exatamente o dinheiro pagaria?"]
+],
+"task":["A language or technology center is giving one scholarship. Apply: say who you are, what you would study and how the money would help.","Um centro de idiomas ou de tecnologia vai dar uma bolsa. Candidate-se: diga quem você é, o que estudaria e como o dinheiro ajudaria."],
+"length":[90,130],
+"use":["apply for","I would","because","If I","Thank you"],
+"check":[
+["Does the first line say what you want?","A primeira linha diz o que você quer?"],
+["Is there one fact that shows you are already trying?","Tem um fato que mostra que você já está se esforçando?"],
+["Do you say exactly what the money would pay for?","Você diz exatamente o que o dinheiro pagaria?"],
+["After if, is the verb in the past, without would?","Depois de if, o verbo está no passado, sem would?"],
+["Do you sound sure of yourself without begging?","O texto passa confiança, sem implorar?"]
+],
+"sample":"Dear Ms. Turner,\n\nI would like to apply for the scholarship at your technology center. My name is Ana Evans, I'm seventeen, and I'm in my last year of school.\n\nI would love to learn how to build websites. I've already made one for my uncle's bike repair shop. It isn't beautiful, but the phone number is correct, and he says that's far better than before.\n\nI can't pay for the course because my family is on a very tight budget. The scholarship would cover the classes and the bus tickets. If I learned to do this well, I could work for other small businesses and help at home.\n\nThank you for your time.\n\nSincerely,\nAna Evans",
+"samplePt":"Prezada sra. Turner,\n\nGostaria de me candidatar à bolsa do seu centro de tecnologia. Meu nome é Ana Evans, tenho dezessete anos e estou no último ano da escola.\n\nEu adoraria aprender a fazer sites. Já fiz um para a oficina de bicicletas do meu tio. Não é bonito, mas o número de telefone está certo, e ele diz que isso já é bem melhor do que antes.\n\nNão posso pagar o curso porque o orçamento da minha família é muito apertado. A bolsa cobriria as aulas e as passagens de ônibus. Se eu aprendesse a fazer isso bem, poderia trabalhar para outros pequenos negócios e ajudar em casa.\n\nObrigada pela atenção.\n\nAtenciosamente,\nAna Evans"
+},
+"conversations":[
+{
+"title":["Too many passengers","Passageiro demais"],
+"partner":"george",
+"name":"Passenger",
+"place":["You're at an airport. There are more passengers than seats, and a man is ahead of you in line.","Você está no aeroporto. Venderam mais passagens que assentos, e há um homem na sua frente na fila."],
+"goal":["Talk about taking money to fly tomorrow, and give advice.","Converse sobre aceitar dinheiro para voar amanhã e dê conselhos."],
+"turns":[
+["Did you hear that? They've sold more tickets than there are seats!","Você ouviu? Venderam mais passagens do que há lugares!",["React and ask what the airline is offering.","Reaja e pergunte o que a companhia está oferecendo."],"Seriously? So what are they offering?","Sério? E o que eles estão oferecendo?"],
+["Three hundred dollars and a hotel, if you fly tomorrow. Would you take it?","Trezentos dólares e hotel, para quem voar amanhã. Você aceitaria?",["Say what you would do, and why.","Diga o que você faria e por quê."],"I think I would. I could save up much faster with that money.","Acho que sim. Com esse dinheiro eu juntaria bem mais rápido."],
+["Hmm. And if it were five hundred, would that change your mind?","Hum. E se fossem quinhentos, você mudaria de ideia?",["Say if more money would change your answer.","Diga se mais dinheiro mudaria a sua resposta."],"Well, the more they pay, the happier I'd be to wait.","Bom, quanto mais pagarem, mais feliz eu espero."],
+["My problem is my sister. It's her birthday dinner tonight, and I promised to be there.","O meu problema é minha irmã. Hoje é o jantar de aniversário dela, e prometi ir.",["Give him some advice.","Dê um conselho a ele."],"If I were you, I'd call her first and see how she feels.","No seu lugar, eu ligaria para ela primeiro para ver o que ela acha."],
+["Maybe. I don't know if she'd mind. But I hate breaking a promise.","Pode ser. Não sei se ela ligaria. Mas detesto quebrar uma promessa.",["Say what you think is more important.","Diga o que você acha mais importante."],"Family is far more important than three hundred dollars, I think.","Acho que a família é muito mais importante que trezentos dólares."],
+["What would you do with the money, if you could choose anything?","O que você faria com o dinheiro, se pudesse escolher qualquer coisa?",["Say what you'd do with it.","Diga o que você faria com ele."],"I'd pay back my dad and then buy a much better phone.","Eu pagaria o que devo ao meu pai e depois compraria um celular bem melhor."],
+["Not bad. Oh, look, the desk is open and they're calling me. Any last advice?","Nada mau. Olha, abriram o balcão e estão me chamando. Um último conselho?",["Tell him what to ask before he decides.","Diga o que ele deve perguntar antes de decidir."],"You could ask if the money's real cash or just a voucher.","O senhor podia perguntar se é dinheiro mesmo ou só um voucher."],
+["Good point. And if they ask you next, what'll you tell them?","Bem lembrado. E se perguntarem a você depois, o que vai dizer?",["Give your final decision.","Dê a sua decisão final."],"I'll probably say yes, as long as breakfast is included.","Provavelmente vou aceitar, desde que tenha café da manhã."]
+],
+"end":["Ha! Good thinking. Wish me luck!","Ha! Bem pensado. Me deseje sorte!"]
+},
+{
+"title":["The scholarship interview","A entrevista para a bolsa"],
+"partner":"grace",
+"name":"Mrs. Evans",
+"place":["You're at an interview for a small scholarship.","Você está numa entrevista para uma pequena bolsa de estudos."],
+"goal":["Explain your plans and why you should get it.","Explique os seus planos e por que você merece a bolsa."],
+"turns":[
+["Come in and sit down. To start, what would you like to study?","Entre e sente-se. Para começar, o que você gostaria de estudar?",["Say what you'd like to study.","Diga o que gostaria de estudar."],"I'd like to study nursing, if I can get in.","Eu queria estudar enfermagem, se eu conseguir entrar."],
+["And what made you choose that?","E o que fez você escolher isso?",["Explain where the idea came from.","Explique de onde veio a ideia."],"I took care of my grandfather last year, and I really enjoyed helping.","Cuidei do meu avô ano passado e gostei muito de ajudar."],
+["How would the money help you, exactly?","Como exatamente o dinheiro ajudaria você?",["Say what you'd spend it on.","Diga com o que você gastaria."],"It would pay for books and the bus, so I could work less.","Pagaria os livros e o ônibus, e eu poderia trabalhar menos."],
+["Now, if you could change one thing about your school or town, what would it be?","Agora, se você pudesse mudar uma coisa na escola ou na cidade, o que seria?",["Choose one thing and say why.","Escolha uma coisa e diga por quê."],"I'd open the library at night. Many people can only study then.","Eu abriria a biblioteca à noite. Muita gente só pode estudar nessa hora."],
+["And how would you make that happen? There's never much money for that kind of thing.","E como você faria isso acontecer? Nunca tem muito dinheiro para esse tipo de coisa.",["Suggest how to do it.","Sugira como fazer."],"Volunteers might help, and local stores could donate something.","Voluntários poderiam ajudar, e as lojas do bairro poderiam doar algo."],
+["Where do you see yourself in five years?","Onde você se vê daqui a cinco anos?",["Talk about your future realistically.","Fale do seu futuro com os pés no chão."],"Hopefully I'll have a job, and I'll be a bit more independent.","Espero ter um emprego e ser um pouco mais independente."],
+["Suppose you don't get the scholarship. What would you do?","Suponha que você não ganhe a bolsa. O que você faria?",["Explain your other plan.","Explique o seu plano alternativo."],"I'd save up for a year and then try again.","Eu juntaria dinheiro por um ano e tentaria de novo."],
+["Last question. There are many good people waiting outside. Why you?","Última pergunta. Há muita gente boa esperando lá fora. Por que você?",["Give your best reason.","Dê o seu melhor motivo."],"Because I don't give up easily, and I'll make good use of it.","Porque não desisto fácil e vou aproveitar muito bem."]
+],
+"end":["Thank you. You'll hear from us by the end of the month.","Obrigada. Você vai ter notícias nossas até o fim do mês."]
+}
+],
+"fluency":{
+"questions":[
+["Are you better at saving money or at spending it?","Você é melhor em guardar dinheiro ou em gastar?","Spending, definitely. Money and I never stay together for long.","Em gastar, sem dúvida. Eu e o dinheiro nunca ficamos juntos por muito tempo."],
+["What was the first thing you bought with your own money?","Qual foi a primeira coisa que você comprou com o seu dinheiro?","A kite. It flew once, and it's been in a mango tree ever since.","Uma pipa. Voou uma vez e está numa mangueira até hoje."],
+["What's worth paying more for?","Pelo que vale a pena pagar mais?","Good shoes. The cheaper they are, the more my feet complain.","Sapato bom. Quanto mais barato, mais meus pés reclamam."],
+["If somebody gave you a hundred dollars right now, what would you do?","Se alguém te desse cem dólares agora, o que você faria?","I'd take my family out for pizza and keep the change.","Levaria minha família para comer pizza e ficaria com o troco."],
+["Would you rather have more time or more money?","Você prefere ter mais tempo ou mais dinheiro?","Time. Although with more money I could probably buy some of it.","Tempo. Se bem que com mais dinheiro talvez desse para comprar um pouco."],
+["What's something fun that you can do for free in your city?","O que dá para fazer de graça e é divertido na sua cidade?","Watch the sunset from the old bridge with half the city.","Ver o pôr do sol na ponte velha junto com meia cidade."],
+["Do you believe in luck?","Você acredita em sorte?","A little. I've never won anything, so somebody else must have mine.","Um pouco. Nunca ganhei nada, então alguém deve estar com a minha."],
+["If you could change one thing about your life, what would it be?","Se pudesse mudar uma coisa na sua vida, o que mudaria?","I'd live much closer to work and get two hours back every day.","Moraria bem mais perto do trabalho e ganharia duas horas por dia."]
+],
+"talk":{
+"topic":["What I'd do with a free year","O que eu faria com um ano livre"],
+"points":[
+["The first thing you'd do","A primeira coisa que faria"],
+["Where you'd go or stay","Aonde iria ou se ficaria"],
+["How you'd pay for it","Como pagaria"],
+["What would probably really happen","O que provavelmente aconteceria de verdade"]
+],
+"useful":[
+["If I had a whole year, I'd...","Se eu tivesse um ano inteiro, eu..."],
+["I might even...","Talvez eu até..."],
+["To pay for it, I could...","Para pagar, eu poderia..."],
+["The longer I think about it, the more...","Quanto mais penso, mais..."],
+["Realistically, though,...","Mas, sendo realista,..."]
+],
+"model":"A free year? Easy. I'm sixteen, my name's Zoe, and I live in a small town in Canada. I wouldn't go to a palace or a luxury island. I'd learn to build a wooden boat. There's an old man near the lake who builds them, and I'd ask him to teach me. I'd work in my aunt's store on weekends to pay for the wood. It might take all year, and it might be a very ugly boat. Then I'd put it in the water with the whole town watching. If it floated, I'd sail to the other side and buy an ice cream. If it didn't, well, I can swim. My mom says I should think twice. I've thought about it for much longer than that.",
+"modelPt":"Um ano livre? Fácil. Tenho dezesseis anos, meu nome é Zoe e moro numa cidadezinha no Canadá. Eu não iria para um palácio nem para uma ilha de luxo. Aprenderia a construir um barco de madeira. Tem um senhor perto do lago que faz barcos, e eu pediria para ele me ensinar. Trabalharia na loja da minha tia nos fins de semana para pagar a madeira. Talvez levasse o ano todo, e talvez saísse um barco muito feio. Aí eu botaria o barco na água com a cidade inteira olhando. Se boiasse, eu iria até o outro lado e compraria um sorvete. Se não, bom, eu sei nadar. Minha mãe diz que devo pensar duas vezes. Já pensei por muito mais tempo que isso."
+}
+},
 "speak":{
-"teen":{"task":"Your class has to raise money for a trip. Share your ideas with a classmate.","pt":"Sua turma precisa arrecadar dinheiro para um passeio. Troque ideias com um colega.","ask":["How would you raise money for the trip?","What would you do if nobody bought anything?","What would you do if you won a big prize?"],"model":"If I were in charge, I'd have a bake sale, because everybody loves cake and we could borrow tables from the school. It's worth a try. If nobody bought anything, I'd change my mind and wash cars. Besides, it would be fun. In my opinion, a school concert would also help. If I won a big prize, I'd pay for the whole class, except Tom, who still owes me money."},
-"adult":{"task":"A friend can't afford to fix the car and asks you for advice.","pt":"Um amigo não tem dinheiro para consertar o carro e pede um conselho.","ask":["My car's broken and I can't afford to fix it. What would you do?","Would you borrow money from the bank?","Would you sell the car if it were yours?"],"model":"That's a difficult one. If I were you, I'd ask two other places for a price first. It depends on the car, too. If it's old, it might not be worth it. I wouldn't borrow from the bank, because it's a big risk and you'd owe much more. I could lend you a little until next month. I wouldn't sell it, unless you can go to work by bus."},
+"teen":{
+"task":"Your class has to raise money for a trip. Share your ideas with a classmate.",
+"pt":"Sua turma precisa arrecadar dinheiro para um passeio. Troque ideias com um colega.",
+"ask":["How would you raise money for the trip?","What would you do if nobody bought anything?","What would you do if you won a big prize?"],
+"model":"If I were in charge, I'd have a bake sale, because everybody loves cake and we could borrow tables from the school. It's worth a try. If nobody bought anything, I'd change my mind and wash cars. Besides, it would be fun. In my opinion, a school concert would also help. If I won a big prize, I'd pay for the whole class, except Tom, who still owes me money."
+},
+"adult":{
+"task":"A friend can't afford to fix the car and asks you for advice.",
+"pt":"Um amigo não tem dinheiro para consertar o carro e pede um conselho.",
+"ask":["My car's broken and I can't afford to fix it. What would you do?","Would you borrow money from the bank?","Would you sell the car if it were yours?"],
+"model":"That's a difficult one. If I were you, I'd ask two other places for a price first. It depends on the car, too. If it's old, it might not be worth it. I wouldn't borrow from the bank, because it's a big risk and you'd owe much more. I could lend you a little until next month. I wouldn't sell it, unless you can go to work by bus."
+},
 "role":["a person with a money problem","a friend who gives advice","explain the problem, hear two ideas and say what you would do"]
 },
-"write":["What would you do if you won a lot of money? Write your answer.","O que você faria se ganhasse muito dinheiro? Escreva a sua resposta.","If I won a lot of money, I wouldn't buy a huge house. First, I'd pay back my parents, because I owe them so much. Then I'd buy a small apartment for my grandmother, who can't afford her rent. I'd save some and I'd give some to a good cause, maybe an animal hospital. I'd still work, except on Mondays. I'd also learn to cook well. What would you do?"]
+"write":["What would you do if you won a lot of money? Write your answer.","O que você faria se ganhasse muito dinheiro? Escreva a sua resposta.","If I won a lot of money, I wouldn't buy a huge house. First, I'd pay back my parents, because I owe them so much. Then I'd buy a small apartment for my grandmother, who can't afford her rent. I'd save some and I'd give some to a good cause, maybe an animal hospital. I'd still work, except on Mondays. I'd also learn to cook well. What would you do?"],
+"book":{
+"book":"Room 9",
+"chapter":"Every single room",
+"voice":"grace",
+"sofar":["Lucas has been hiding upstairs, and his mother keeps his money in a cookie tin without spending it. Now a man called Carter wants to buy the hotel and see every room.","O Lucas está escondido no andar de cima, e a mãe guarda o dinheiro dele numa lata de biscoitos, sem gastar. Agora um homem chamado Carter quer comprar o hotel e ver todos os quartos."],
+"text":[
+["Mr. Carter stayed for lunch. He said the soup was fantastic, the view was fantastic and the old wood stove was fantastic, although he was going to take it out. Then he asked Mrs. Novak how many guests she'd had last winter, and she answered so quietly that he had to ask again.",""],
+["I was clearing the plates, so I heard the rest. The roof was old. The bank had written to her twice. If he were her, Mr. Carter said, he'd sell now, because the longer she waited, the less the place would be worth. He wrote a number on his card and pushed it across the table.",""],
+["\"And what would happen to my cook?\" said Mrs. Novak. \"Our hotels have a system,\" said Mr. Carter. \"The food comes in boxes. You just heat it up.\" In the kitchen something very heavy hit the floor.",""],
+["Mrs. Parker stopped knitting. \"Sell it? Where would we go in the winter?\" \"We've got a lovely hotel by the airport,\" said Mr. Carter. \"Two hundred rooms, all identical.\" \"Are there birds?\" asked Mr. Parker. Mr. Carter thought about it and said that there were planes.",""],
+["\"I'll come back on Friday the nineteenth with my engineer,\" said Mr. Carter at the door. \"We'll look at all fourteen rooms. Fantastic!\" \"One of them is taken,\" said Mrs. Novak. \"Then your guest won't mind saying hello,\" said Mr. Carter.",""],
+["That night I told Lucas everything on the usual napkins. I hadn't called him by his name before. I wrote it at the top, looked at it for a while and then pushed it under the door quickly, so that I couldn't change my mind.",""],
+["The answer took half an hour. \"If I were you,\" he wrote, \"I'd stay out of this. You're here for one winter. You make the beds, you get your money and you go home.\" I was so angry that I broke the pencil.",""],
+["\"If you were me,\" I wrote with what was left of it, \"you'd be out of that room. Your mother has three thousand dollars of yours in a tin, and she won't touch it. That's the roof! Or half of the roof.\"",""],
+["He didn't know about the tin. I could tell, because for a long time nothing happened at all, and then I heard the bed make a noise, as if a heavy person had sat down on it suddenly.",""],
+["I took the question down to the pantry. \"Why don't you use it?\" I asked Mrs. Novak. \"It's rent. He's paid it.\" \"That isn't rent,\" she said. \"Rent is what strangers give you. That's my son, in envelopes.\" She shut the lid and told me to go and do the Parkers' towels.",""],
+["I carried the towels up in a very bad mood. Room nine was none of my business. He was right about that. I was here for one winter. The trouble was that I'd started to like the place, with its cold hall and its grumpy old lady, and I didn't want it to smell of food out of boxes.",""],
+["When I came back, there was a new napkin outside nine. \"You've got a lot of opinions for a new girl,\" it said. \"Haven't you ever hidden anything from anybody?\" Under that, very small, he'd written, \"Who calls you on Sundays?\"",""],
+["It had to be the pipes. My phone calls had been going straight down to his room. So I told him. College, the exams I didn't go to, the internship, my aunts. It was easy to write it to a door. It took me five napkins.",""],
+["\"The longer you wait, the worse it gets,\" he wrote. \"Says who?\" I wrote. \"Says a man who's been waiting for twelve years.\" I wanted to ask what he was waiting for, but the light under the door went out.",""],
+["In the morning he hadn't touched his eggs. He had only touched the napkin. It was a boat again, standing in the middle of the cold eggs, with five words on it. \"On Friday I'll be gone.\"",""]
+],
+"words":[
+["view","vista","what you can see from a place"],
+["roof","telhado","the top of a building, which keeps out the rain"],
+["worth","que vale","having a price or a value"],
+["rent","aluguel","money that you pay to live in a room or a house"],
+["towels","toalhas","cloths that you use to dry your body"],
+["change my mind","mudar de ideia","decide something different from before"]
+],
+"quiz":[
+["Why might Mrs. Novak have to sell?",["The roof is old and the bank is writing","Her son wants her to live in Australia","Oscar has found a job in another hotel"],"Por que a sra. Novak talvez tenha que vender?",1],
+["Why is Friday the nineteenth dangerous for Lucas?",["Every room is going to be seen","His mother is going to sell the tin","The police are going to visit"],"Por que sexta, dia dezenove, é um perigo para o Lucas?",4],
+["Why won't Mrs. Novak spend the money?",["To her it means more than rent","She thinks that it isn't enough","Lucas has asked her to save it"],"Por que a sra. Novak não gasta o dinheiro?",9],
+["How does Lucas know about Olivia's Sunday calls?",["He can hear her through the pipes","He has read the messages on her phone","Mrs. Novak has told him everything"],"Como o Lucas sabe das ligações de domingo?",12],
+["What does Lucas plan to do?",["Leave before the rooms are seen","Talk to Mr. Carter on Friday","Give the roof money to Oscar"],"O que o Lucas pretende fazer?",14]
+],
+"next":["If you were Olivia, would you tell Mrs. Novak that he wants to leave?","Se você fosse a Olivia, contaria à sra. Novak que ele quer ir embora?"]
+}
 }

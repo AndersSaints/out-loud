@@ -1,6 +1,12 @@
 {
 "id":"b1-08",
-"can":[["pass on what somebody said","repassar o que alguém disse"],["take and give a phone message","anotar e dar um recado por telefone"],["report questions and requests","contar perguntas e pedidos de outra pessoa"]],
+"voices":{"wa":"nina","fm":"sam"},
+"can":[
+["pass on what somebody said","repassar o que alguém disse"],
+["take and give a phone message","anotar e dar um recado por telefone"],
+["report questions and requests","contar perguntas e pedidos de outra pessoa"]
+],
+"first":28,
 "words":[
 ["mention","mencionar","Did he mention the price?","Ele mencionou o preço?"],
 ["reply","responder; resposta","I sent her a message, but she didn't reply.","Mandei uma mensagem, mas ela não respondeu."],
@@ -29,7 +35,56 @@
 ["announce","anunciar","They'll announce the winner tonight.","Vão anunciar o vencedor hoje à noite."],
 ["in fact","na verdade","It's not cold today. In fact, it's quite warm.","Hoje não está frio. Na verdade, está bem quente."],
 ["point","ponto, questão","That's a good point. I didn't think of it.","É um bom ponto. Não tinha pensado nisso."],
-["mad","bravo, com raiva","My mom was mad because I got home late.","Minha mãe ficou brava porque cheguei tarde."]
+["mad","bravo, com raiva","My mom was mad because I got home late.","Minha mãe ficou brava porque cheguei tarde."],
+["phrase","expressão","\"Break a leg\" is a phrase we use to wish actors luck.","\"Break a leg\" é uma expressão que usamos para desejar sorte aos atores."],
+["detention","castigo depois da aula","I got detention for barking in class. The dog got nothing.","Fiquei de castigo depois da aula por latir na sala. Para o cachorro não sobrou nada."],
+["pronounce","pronunciar","How do you pronounce your last name? I don't want to get it wrong.","Como se pronuncia seu sobrenome? Não quero falar errado."],
+["absence","ausência, falta","Your absence on Monday was noticed, especially by your empty chair.","Sua ausência na segunda foi notada, principalmente pela sua cadeira vazia."],
+["group chat","grupo de mensagens","Who added my grandma to our class group chat?","Quem colocou minha avó no grupo de mensagens da turma?"],
+["unnecessary","desnecessário","Sending twenty messages to say \"ok\" is completely unnecessary.","Mandar vinte mensagens para dizer \"ok\" é totalmente desnecessário."],
+["praise","elogiar, elogio","My dog expects loud praise every time he sits down.","Meu cachorro espera um grande elogio toda vez que senta."],
+["reminder","lembrete","This is a friendly reminder that your library book is a year late.","Este é um lembrete amigável de que seu livro da biblioteca está um ano atrasado."],
+["correctly","corretamente","You're the first person who has spelled my name correctly!","Você é a primeira pessoa que escreveu meu nome corretamente!"],
+["yell","berrar","There's no need to yell. I'm right next to you!","Não precisa berrar. Estou bem do seu lado!"],
+["hand in","entregar (um trabalho)","We have to hand in our essays by Friday, so goodbye, weekend.","Temos que entregar as redações até sexta, então adeus, fim de semana."],
+["significant","significativo","There's a significant difference between \"maybe\" and \"yes\", young man.","Há uma diferença significativa entre \"talvez\" e \"sim\", mocinho."],
+["disappoint","decepcionar","I hate to disappoint you, but the cake is made of soap.","Detesto decepcionar você, mas o bolo é de sabão."],
+["semester","semestre","This semester I have math at seven in the morning. Why?","Neste semestre tenho matemática às sete da manhã. Por quê?"],
+["quietly","em silêncio, baixinho","He came home quietly and then knocked over every pot in the kitchen.","Ele chegou em casa em silêncio e depois derrubou todas as panelas da cozinha."],
+["insist","insistir","If you insist, I'll have a third piece of pie.","Se você insiste, eu aceito um terceiro pedaço de torta."],
+["info","informação (informal)","Can you send me the info about the trip? Time, place, price.","Pode me mandar as informações da viagem? Hora, lugar e preço."],
+["leave a message","deixar um recado","Sam isn't answering. Would you like to leave a message?","O Sam não está atendendo. Quer deixar um recado?"],
+["disappointment","decepção","Imagine my disappointment: the cookie box was full of sewing things.","Imagine minha decepção: a lata de biscoitos estava cheia de coisas de costura."],
+["topic","tema, assunto (de trabalho)","Pick a topic you like, because you'll talk about it for ten minutes.","Escolha um tema de que você goste, porque vai falar dele por dez minutos."],
+["communicate","comunicar-se","My brother and I communicate by hitting the wall between our rooms.","Meu irmão e eu nos comunicamos batendo na parede entre os nossos quartos."],
+["generally","geralmente, em geral","Teachers generally know when you haven't read the book.","Os professores geralmente sabem quando você não leu o livro."],
+["pay attention","prestar atenção","Pay attention, because I'm only going to explain this once.","Prestem atenção, porque só vou explicar isso uma vez."],
+["naughty","levado, travesso","That naughty puppy has hidden the teacher's shoe again.","Aquele filhote levado escondeu o sapato da professora de novo."],
+["delightful","encantador","What a delightful little song! Now please stop singing it.","Que musiquinha encantadora! Agora, por favor, pare de cantar."],
+["speaker","palestrante","Our guest speaker lost her voice, so she's using a puppet.","Nossa palestrante convidada perdeu a voz, então está usando um fantoche."],
+["link","link","Click the link I sent you, and don't ask your uncle's opinion.","Clique no link que mandei, e não peça a opinião do seu tio."],
+["occasionally","de vez em quando","I don't usually cook, but I occasionally burn some toast.","Não costumo cozinhar, mas de vez em quando queimo uma torrada."],
+["speak up","falar mais alto","Could you speak up, please? We can't hear you at the back.","Você pode falar mais alto, por favor? Aqui no fundo não dá para ouvir."],
+["definition","definição","The dictionary definition of \"clean\" doesn't include your room.","A definição de \"limpo\" no dicionário não inclui o seu quarto."],
+["offensive","ofensivo","It was meant as a joke, but some people found it offensive.","Era para ser uma piada, mas algumas pessoas acharam ofensivo."],
+["theme","tema (de festa ou obra)","The theme of the party is space, so come as a planet.","O tema da festa é o espaço, então venha de planeta."],
+["broadcast","transmitir (no rádio ou TV)","They're going to broadcast our school play live, forgotten lines and all.","Vão transmitir nossa peça da escola ao vivo, com falas esquecidas e tudo."],
+["strongly","fortemente, muito","I strongly recommend that you read the question before you answer it.","Recomendo fortemente que você leia a pergunta antes de responder."],
+["mix up","confundir, trocar","People always mix up the twins, and the twins love it.","As pessoas vivem confundindo os gêmeos, e os gêmeos adoram."],
+["pressure","pressão","I can't think under pressure, so please stop counting down.","Não consigo pensar sob pressão, então pare de fazer contagem regressiva, por favor."],
+["instance","exemplo (for instance)","Some animals sleep standing up. Horses, for instance.","Alguns animais dormem em pé. Os cavalos, só para citar um caso."],
+["therefore","portanto","The museum is closed on Mondays; therefore, our class trip is on Tuesday.","O museu fecha às segundas; portanto, nosso passeio será na terça."],
+["remotely","a distância, remotamente","Since the roof fell in, we've been studying remotely.","Desde que o telhado caiu, estamos estudando a distância."],
+["addition","acréscimo (in addition to: além de)","In addition to the homework, she gave us a poem to learn.","Além da lição de casa, ela nos deu um poema para decorar."],
+["strike","greve","The teachers' strike is over, so set your alarm for tomorrow.","A greve dos professores acabou, então ponha o despertador para amanhã."],
+["get the message","entender o recado","She closed her eyes and yawned, but he didn't get the message.","Ela fechou os olhos e bocejou, mas ele não entendeu o recado."],
+["spite","apesar (in spite of: apesar de)","We had the picnic in spite of the rain and the ants.","Fizemos o piquenique apesar da chuva e das formigas."],
+["partly","em parte","It's partly my fault: I told him the parrot could keep a secret.","Em parte é culpa minha: eu disse a ele que o papagaio sabia guardar segredo."],
+["exception","exceção","No phones in class, but I'll make an exception for a real emergency.","Nada de celular na aula, mas abro uma exceção para uma emergência de verdade."],
+["calendar","calendário, agenda","I put your birthday on my calendar, with three exclamation points.","Marquei seu aniversário no meu calendário, com três pontos de exclamação."],
+["keep it short","ser breve","You can ask one question, but keep it short.","Você pode fazer uma pergunta, mas seja breve."],
+["for example","por exemplo","Name a cheap activity, for example, walking.","Cite uma atividade barata, por exemplo, caminhar."],
+["drop a class","abandonar uma matéria","If math on top of work is too much, you can drop a class.","Se matemática somada ao trabalho for demais, você pode abandonar uma matéria."]
 ],
 "chunks":[
 ["Can I take a message?","Quer deixar recado?"],
@@ -67,12 +122,20 @@
 ["What did Leo think Ms. Reed wanted?",["A cake","A new contract","A photo of the door"],"O que o Leo achou que a Sra. Reed queria?"],
 ["What did she probably say instead of cake?",["Date","Coffee","Key"],"O que ela provavelmente disse no lugar de bolo?"],
 ["What has Leo done without asking Grace?",["He has invited Ms. Reed to the festival.","He has sold the sound system.","He has signed a new contract."],"O que o Leo fez sem perguntar para a Grace?"]
-]},
+]
+},
 "pattern":{
 "name":"She said…, He told me…, They asked if…",
 "en":"When you report words, the verb usually goes one step into the past: \"I'll call\" becomes She said she'd call. Use told + person, said without a person, and asked if for yes or no questions.",
 "pt":"Para contar o que alguém falou, o verbo costuma dar um passo para o passado: is vira was, will vira would. Said vem sem a pessoa (she said), told pede a pessoa logo depois (she told me). Perguntas de sim ou não viram asked if, na ordem de uma afirmação. Para pedidos, use told ou asked + pessoa + to.",
-"table":[["She said she was busy.","Ela disse que estava ocupada."],["He told me he'd call.","Ele me disse que ia ligar."],["They asked if we were open.","Perguntaram se estávamos abertos."],["She asked where I lived.","Ela perguntou onde eu morava."],["He told me to wait.","Ele me mandou esperar."],["She told me not to worry.","Ela me disse para não me preocupar."]],
+"table":[
+["She said she was busy.","Ela disse que estava ocupada."],
+["He told me he'd call.","Ele me disse que ia ligar."],
+["They asked if we were open.","Perguntaram se estávamos abertos."],
+["She asked where I lived.","Ela perguntou onde eu morava."],
+["He told me to wait.","Ele me mandou esperar."],
+["She told me not to worry.","Ela me disse para não me preocupar."]
+],
 "traps":[
 ["He said me that he was tired.","He told me that he was tired.","Said não leva a pessoa logo depois. Com a pessoa, use told."],
 ["He asked what did I want.","He asked what I wanted.","Na pergunta contada, a ordem volta ao normal: primeiro quem, depois o verbo."],
@@ -89,12 +152,150 @@
 ["Can you remind me ___ the cat tonight?",["to feed","feed","feeding to"]],
 ["A: What did Ana say? B: She said she ___ the film already.",["had seen","has see","have saw"]],
 ["My mom ___ to wear a jacket.",["told me","said me","told to me"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"She told me to wait",
+"en":"To report an order, use told plus a person plus to and the verb: She told me to wait. To report a request, use asked: He asked me to help. For the negative, put not before to.",
+"pt":"Para contar o que mandaram ou pediram, a gente diz ela me disse para esperar, ou disse que era para eu esperar. Em inglês é mais simples: pessoa, to e verbo. She told me to wait. O não vem antes do to: He asked me not to call. E atenção: told leva a pessoa direto (told me), sem to, e said não serve para dar ordem assim.",
+"table":[
+["The teacher told us to sit down.","A professora mandou a gente sentar."],
+["She told me not to be late.","Ela me disse para não me atrasar."],
+["Dad asked me to turn the music down.","Meu pai pediu para eu abaixar a música."],
+["He asked us not to yell.","Ele pediu que a gente não gritasse."],
+["I told my brother to stay out of my room.","Falei para o meu irmão não entrar no meu quarto."],
+["Can you ask Lucas to call me back?","Você pode pedir ao Lucas para me ligar de volta?"],
+["The coach told her to speak up.","O treinador disse para ela falar mais alto."]
+],
+"traps":[
+["She said me to wait.","She told me to wait.","Com a pessoa logo depois, use told. Said não leva me."],
+["He asked me that I help him.","He asked me to help him.","Na conversa, o natural é asked, a pessoa e to."],
+["My mom told to me not to forget the form.","My mom told me not to forget the form.","Told leva a pessoa direto, sem to antes dela."]
+],
+"drills":[
+["Our teacher ___ us to hand in the essay on Friday.",["told","said","spoke"]],
+["The librarian asked us ___ more quietly.",["to talk","talk","talking"]],
+["I was shouting on the phone, so my sister asked me ___ so loudly.",["not to speak","don't speak","to not speaking"]],
+["A: What did the doctor say? B: She told ___ stay in bed.",["me to","to me to","me that to"]],
+["The guard told the boys not ___ the statue.",["to touch","touch","touching"]],
+["Mr. Carter asked ___ to repeat the phrase, because he couldn't hear it.",["her","to her","she"]],
+["My boss told me ___ personal calls at work.",["not to make","don't make","no make"]],
+["Can you ___ Rosa to send me the link?",["ask","say","ask to"]],
+["If I were you, I ___ ask her to explain it again.",["would","will","am"]],
+["The more he yelled at them to be quiet, ___ they got.",["the noisier","noisier","the noisiest"]],
+["We were told ___ our phones off during the exam.",["to turn","turning","turn"]],
+["She asked me if I remembered ___ her the calendar. I didn't.",["to send","send","sent"]]
+],
+"change":[
+{
+"do":["Report it. Start with She told me.","Conte o que ela disse. Comece com She told me."],
+"items":[
+["Sit down.",["She told me to sit down."]],
+["Don't worry.",["She told me not to worry.","She told me to not worry."]],
+["Keep it short.",["She told me to keep it short."]]
+]
+},
+{
+"do":["Report the request. Start with He asked me.","Conte o pedido. Comece com He asked me."],
+"items":[
+["Can you open the window, please?",["He asked me to open the window."]],
+["Please don't tell anyone.",["He asked me not to tell anyone.","He asked me to not tell anyone."]],
+["Could you pronounce it again, please?",["He asked me to pronounce it again."]]
+]
+}
+],
+"oral":{
+"do":["Somebody asks you to repeat a message. Say: She told you to ... or not to ...","Passe o recado: She told you to ... ou not to ..."],
+"items":[
+["Mom said, call your grandma.","She told you to call your grandma.","Ela disse para você ligar para a sua avó."],
+["Mom said, don't be late.","She told you not to be late.","Ela disse para você não se atrasar."],
+["Mom said, do your homework.","She told you to do your homework.","Ela disse para você fazer a lição."],
+["Mom said, don't eat the cake.","She told you not to eat the cake.","Ela disse para você não comer o bolo."],
+["Mom said, feed the cat.","She told you to feed the cat.","Ela disse para você dar comida ao gato."],
+["Mom said, don't forget your keys.","She told you not to forget your keys.","Ela disse para você não esquecer as chaves."],
+["Mom said, wait for her.","She told you to wait for her.","Ela disse para você esperar por ela."],
+["Mom said, don't open the door.","She told you not to open the door.","Ela disse para você não abrir a porta."]
+]
+}
+},
+{
+"name":"First of all it's cheap; on the other hand, it's far",
+"en":"First of all starts your list of reasons. Besides adds one more. On the other hand shows the opposite side. In the end tells what was finally decided or what finally happened.",
+"pt":"Essas expressões são como placas que organizam uma opinião. First of all é antes de tudo. Besides é além disso. On the other hand é por outro lado. In the end é no fim das contas, depois de tudo que aconteceu. Cuidado: no fim do ano, do filme ou do mês é at the end of, sempre com of. Depois dessas expressões no começo da frase, vai uma vírgula.",
+"table":[
+["First of all, the course is free.","Antes de tudo, o curso é de graça."],
+["Besides, the teacher is great.","Além disso, o professor é ótimo."],
+["On the other hand, it's very far.","Por outro lado, é muito longe."],
+["In addition, classes start at seven.","Além do mais, as aulas começam às sete."],
+["For example, you can study remotely.","Por exemplo, dá para estudar a distância."],
+["In the end, I decided to join.","No fim, resolvi entrar."],
+["We have a test at the end of the semester.","Temos uma prova no fim do semestre."]
+],
+"traps":[
+["We get our grades in the end of the year.","We get our grades at the end of the year.","No fim de um período é at the end of."],
+["For other side, the bus is slow.","On the other hand, the bus is slow.","Por outro lado é on the other hand."],
+["First of all, it's near. Beside, it's cheap.","First of all, it's near. Besides, it's cheap.","Beside é ao lado de. Além disso é besides, com s."]
+],
+"drills":[
+["I don't want that phone. First of ___, it's too expensive.",["all","everything","anything"]],
+["Living downtown is fun. On the other ___, it's noisy.",["hand","side","way"]],
+["I can't go to the party. I have to study. ___, I don't have a present.",["Besides","Beside","In the end"]],
+["We argued about the topic for an hour. ___, we chose space.",["In the end","At the end of","First of all"]],
+["The exam is ___ the end of the month.",["at","in","on"]],
+["Some words sound alike. For ___, ship and sheep.",["instance","case","sample"]],
+["The school is near my house. In ___, it has a great library.",["addition","add","plus of"]],
+["Online classes are convenient. ___, it's easy to feel lonely.",["On the other hand","For example","In addition"]],
+["The trip was delightful, ___ spite of the rain.",["in","for","at"]],
+["My mom told me ___ my phone during dinner.",["not to use","don't use","not use"]],
+["I clearly remember ___ my first message in English.",["sending","send","sent"]],
+["A: Why do you like your school? B: First of all, ___ to my house.",["it's close","because close","for being closes"]]
+],
+"change":[
+{
+"do":["Put On the other hand in front of the second sentence.","Coloque On the other hand antes da segunda frase."],
+"items":[
+["It's cheap. It's far.",["It's cheap. On the other hand, it's far.","It is cheap. On the other hand, it is far."]],
+["It's fun. It's dangerous.",["It's fun. On the other hand, it's dangerous.","It is fun. On the other hand, it is dangerous."]],
+["He's strict. He's fair.",["He's strict. On the other hand, he's fair.","He is strict. On the other hand, he is fair."]]
+]
+},
+{
+"do":["Now put Besides in front of the second sentence.","Agora coloque Besides antes da segunda frase."],
+"items":[
+["I'm tired. It's late.",["I'm tired. Besides, it's late.","I am tired. Besides, it is late."]],
+["The food is bad. It's expensive.",["The food is bad. Besides, it's expensive.","The food is bad. Besides, it is expensive."]],
+["She's smart. She works hard.",["She's smart. Besides, she works hard.","She is smart. Besides, she works hard."]]
+]
+}
+],
+"oral":{
+"do":["Give the other side: That's true. On the other hand, ...","Mostre o outro lado: That's true. On the other hand, ..."],
+"items":[
+["Cities are exciting. And noisy?","That's true. On the other hand, they're noisy.","É verdade. Por outro lado, são barulhentas."],
+["Dogs are fun. And expensive?","That's true. On the other hand, they're expensive.","É verdade. Por outro lado, são caros."],
+["Bikes are cheap. And slow?","That's true. On the other hand, they're slow.","É verdade. Por outro lado, são lentas."],
+["Exams are useful. And stressful?","That's true. On the other hand, they're stressful.","É verdade. Por outro lado, são estressantes."],
+["Group chats are handy. And annoying?","That's true. On the other hand, they're annoying.","É verdade. Por outro lado, são irritantes."],
+["Small towns are quiet. And boring?","That's true. On the other hand, they're boring.","É verdade. Por outro lado, são sem graça."],
+["Online classes are easy to join. And easy to skip?","That's true. On the other hand, they're easy to skip.","É verdade. Por outro lado, é fácil faltar."],
+["Big families are warm. And loud?","That's true. On the other hand, they're loud.","É verdade. Por outro lado, são barulhentas."]
+]
+}
+}
+],
 "sound":{
 "name":"The H disappears",
 "en":"In the middle of a sentence, the h in him, her and his is often silent: tell him sounds like tellim.",
 "pt":"No meio da frase, o h de him, her e his quase some, e a consoante de antes gruda na vogal: tell him vira \"télim\", ask her vira \"ásker\". Não faça aquele h de \"rato\" com força. No começo da frase, o h continua lá.",
-"pairs":[["Tell him now.","Tell them now."],["Ask her.","Ask him."],["Call her back.","Call him back."],["I like her coat.","I like his coat."],["Give him time.","Give them time."],["Did he call?","Did she call?"]],
+"pairs":[
+["Tell him now.","Tell them now."],
+["Ask her.","Ask him."],
+["Call her back.","Call him back."],
+["I like her coat.","I like his coat."],
+["Give him time.","Give them time."],
+["Did he call?","Did she call?"]
+],
 "say":["Tell him.","Ask her now.","Did he call her back?","I told him what her mother said.","If you see her, tell her I gave him his phone."]
 },
 "story":{
@@ -112,11 +313,432 @@
 ["What had Sofía really said?",["She didn't want to see the film without him.","She didn't like movies.","She never wanted to see him again."],"O que a Sofía tinha dito de verdade?"],
 ["What did Andrés do after the message?",["He didn't reply for three weeks.","He called her back at once.","He went to her house."],"O que o Andrés fez depois do recado?"],
 ["What did his sister do at the wedding?",["She gave a speech and denied everything.","She admitted her mistake.","She answered the phone."],"O que a irmã dele fez no casamento?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"at school",
+"title":"You asked me to say no",
+"intro":["After class, Victor talks to his teacher, Mrs. Carter, about a project. Find out what he wants and what she remembers.","Depois da aula, o Victor conversa com a professora Carter sobre um trabalho. Descubra o que ele quer e do que ela se lembra."],
+"people":{"Mrs. Carter":"priya","Victor":"leo"},
+"before":[
+["topic","tema"],
+["hand in","entregar"],
+["reminder","lembrete"],
+["definition","definição"],
+["insist","insistir"]
+],
+"lines":[
+["Victor","Mrs. Carter? Do you have a minute? It's about the project.","Professora Carter? A senhora tem um minutinho? É sobre o trabalho."],
+["Mrs. Carter","The one you have to hand in tomorrow?","Aquele que você tem que entregar amanhã?"],
+["Victor","Yeah, that one. I was wondering if, um, I could have until Monday.","É, esse mesmo. Eu queria saber se, hum, eu podia entregar na segunda."],
+["Mrs. Carter","I see. And what happened?","Entendi. E o que aconteceu?"],
+["Victor","Okay, so, first of all, my computer started making this noise on Friday.","Então, primeiro de tudo, meu computador começou a fazer um barulho na sexta."],
+["Mrs. Carter","What kind of noise?","Que tipo de barulho?"],
+["Victor","Like a small angry animal. Then the screen went blue, then black.","Tipo um bichinho bravo. Aí a tela ficou azul, depois preta."],
+["Victor","So my dad told me to leave it alone. He's an expert, he says.","Aí meu pai me mandou não mexer. Ele é especialista, segundo ele."],
+["Mrs. Carter","And is he?","E é mesmo?"],
+["Victor","He's a baker. Anyway, he opened it, and now we have eleven extra screws.","Ele é padeiro. Enfim, ele abriu o computador, e agora estão sobrando onze parafusos."],
+["Mrs. Carter","Oh, dear.","Minha nossa."],
+["Victor","Besides, my little sister used the keyboard as a plate. There's jelly in it.","Além disso, minha irmãzinha usou o teclado de prato. Tem geleia lá dentro."],
+["Victor","And on the other hand, the hand I use for the mouse, the cat bit it.","E na outra mão, a que eu uso no mouse, o gato me mordeu."],
+["Mrs. Carter","That isn't what on the other hand means.","Não é bem isso que on the other hand quer dizer."],
+["Mrs. Carter","That's quite a weekend, Victor. When did you actually start the project?","Que fim de semana, hein, Victor. Quando foi que você começou o trabalho, de verdade?"],
+["Victor","Start? Well. That depends on your definition of start.","Começar? Bom. Depende da sua definição de começar."],
+["Victor","I mean, I thought about it a lot. I thought about it in the shower.","Quer dizer, eu pensei muito nele. Pensei no banho."],
+["Mrs. Carter","Thinking is good. Is any of it on paper?","Pensar é bom. Alguma coisa disso está no papel?"],
+["Victor","Some. The title. Well, half the title.","Um pouco. O título. Bom, metade do título."],
+["Mrs. Carter","Do you remember last Tuesday? You stayed after class, just like today.","Você se lembra da terça passada? Você ficou depois da aula, igualzinho hoje."],
+["Victor","Did I?","Fiquei?"],
+["Mrs. Carter","You asked me to remind you about the project on Wednesday. I did.","Você me pediu para te lembrar do trabalho na quarta. Eu lembrei."],
+["Mrs. Carter","And you asked me not to give you more time, even if you insisted.","E me pediu para não te dar mais prazo, mesmo que você insistisse."],
+["Victor","I said that? Out loud?","Eu disse isso? Em voz alta?"],
+["Mrs. Carter","You wrote it. Here's the note, with your name on it.","Você escreveu. Aqui está o bilhete, com o seu nome."],
+["Victor","Wow. Last Tuesday me is really strict.","Nossa. O eu da terça passada é bem rigoroso."],
+["Victor","Okay, but last Tuesday me didn't know about the screws.","Tá, mas o eu da terça passada não sabia dos parafusos."],
+["Mrs. Carter","He knew something. He said, next week I'll tell you a long story. Please don't listen.","Alguma coisa ele sabia. Ele disse: semana que vem vou contar uma história comprida. Por favor, não escute."],
+["Victor","And you listened.","E a senhora escutou."],
+["Mrs. Carter","It's a good story. I especially liked the baker.","A história é boa. Gostei principalmente do padeiro."],
+["Mrs. Carter","Last Tuesday you also told me your topic. Excuses through history.","Na terça passada você também me contou o seu tema. Desculpas ao longo da história."],
+["Victor","Oh. Right.","Ah. É mesmo."],
+["Mrs. Carter","So, in the end, you've had a very useful weekend. Write it all down tonight.","Então, no fim das contas, seu fim de semana foi muito útil. Escreva tudo isso hoje à noite."],
+["Victor","Can I say you were my first audience?","Posso dizer que a senhora foi minha primeira plateia?"],
+["Mrs. Carter","You can say I wasn't impressed by the jelly.","Pode dizer que a geleia não me convenceu."],
+["Victor","The screws too?","Os parafusos também?"],
+["Mrs. Carter","Especially the screws. Tomorrow, eight o'clock. That's your reminder.","Principalmente os parafusos. Amanhã, oito horas. Este é o seu lembrete."]
+],
+"gist":[
+["What does Victor want?",["More time to finish a school project","A new topic for a school project","Help to repair his broken computer"],"O que o Victor quer?"],
+["How does Mrs. Carter react?",["She stays calm and doesn't change the date.","She gets angry and gives him a detention.","She feels sorry and gives him until Monday."],"Como a professora Carter reage?"]
+],
+"detail":[
+["When does Victor want to hand in the project?",["On Monday","Tomorrow","On Wednesday"],"Quando o Victor quer entregar o trabalho?",0,3],
+["What did Victor's dad do?",["He opened the computer and had screws left.","He took the computer to an expert.","He told Victor to use another computer."],"O que o pai do Victor fez?",7,10],
+["What did his sister do to the keyboard?",["She put food on it.","She dropped it on the floor.","She pulled the keys off."],"O que a irmã dele fez com o teclado?",11,15],
+["What did Victor ask his teacher to do last week?",["To remind him and not give him extra time","To help him choose a topic on Wednesday","To give him until Monday if he was busy"],"O que o Victor pediu para a professora na semana passada?",19,24],
+["What is the topic of the project?",["Excuses in history","Computers in history","Bread in history"],"Qual é o tema do trabalho?",30,32],
+["What does the teacher suggest he does tonight?",["Use his own story in the project","Repair the computer with his dad","Write her a note to say he's sorry"],"O que a professora sugere que ele faça hoje à noite?",32,36]
+],
+"catch":[
+[2,"could have"],
+[7,"leave it alone"],
+[15,"depends on your"],
+[19,"Do you"],
+[22,"give you"],
+[32,"it all"]
+],
+"fast":[
+[7,"leave it alone","li-vi-ta-lôun","As três palavras saem como uma só, e o t de it entre vogais fica rápido."],
+[21,"asked me to","és-mi-tu","O k de asked costuma sumir no meio de tantas consoantes, até em fala cuidadosa."],
+[1,"have to","héf-ta","Have to vira quase uma palavra, com som de f."]
+],
+"talk":[
+["Do you usually do things early or at the last minute? Give an example.","Você costuma fazer as coisas cedo ou na última hora? Dê um exemplo.","I'm a last-minute person. Last month I had a test on Monday and I started on Sunday night. In the end I passed, but I was so tired that I slept all afternoon.","Sou de deixar para a última hora. No mês passado eu tinha uma prova na segunda e comecei no domingo à noite. No fim passei, mas fiquei tão cansado que dormi a tarde toda."],
+["What's the strangest excuse you've ever heard?","Qual foi a desculpa mais estranha que você já ouviu?","A friend from work told us that he was late because a goat was standing in front of his door. Nobody believed him. Then he showed us a photo. It was a really big goat.","Um amigo do trabalho contou que se atrasou porque tinha um bode parado na frente da porta dele. Ninguém acreditou. Aí ele mostrou uma foto. Era um bode bem grande."]
+]
+},
+{
+"kind":"phone call",
+"title":"But I made his sandwich",
+"intro":["The school secretary, Ms. Evans, calls Mr. Novak about his son Lucas. The father is sure there's a mistake. Find out what really happened.","A secretária da escola, a senhora Evans, liga para o senhor Novak para falar do filho dele, o Lucas. O pai tem certeza de que há um engano. Descubra o que aconteceu de verdade."],
+"people":{"Ms. Evans":"grace","Mr. Novak":"walter"},
+"before":[
+["absence","falta"],
+["detention","castigo depois da aula"],
+["yell","gritar"],
+["calendar","calendário"],
+["strike","greve"]
+],
+"lines":[
+["Ms. Evans","Good morning. Is that Mr. Novak? It's Ms. Evans, from Lucas's school.","Bom dia. É o senhor Novak? Aqui é a senhora Evans, da escola do Lucas."],
+["Mr. Novak","Speaking. Is he all right?","É ele. Está tudo bem com o menino?"],
+["Ms. Evans","He's fine. I'm calling about an absence. Lucas didn't come to class.","Está bem. Estou ligando por causa de uma falta. O Lucas não veio à aula."],
+["Mr. Novak","That's impossible. He left at seven thirty. I made his sandwich.","Impossível. Ele saiu às sete e meia. Fui eu que fiz o sanduíche dele."],
+["Ms. Evans","I'm sure it was a lovely sandwich, but his name isn't on the list.","Com certeza era um belo sanduíche, mas o nome dele não está na lista."],
+["Mr. Novak","Then check again. I watched him. I yelled at him to take his jacket.","Então veja de novo. Eu vi com meus olhos. Gritei para ele levar a jaqueta."],
+["Ms. Evans","There's also the matter of a detention, on Friday, after school.","Tem também a questão de um castigo, na sexta, depois da aula."],
+["Mr. Novak","A detention! For leaving home on time?","Castigo! Por sair de casa na hora?"],
+["Ms. Evans","For missing a test. His math teacher was very disappointed.","Por perder uma prova. O professor de matemática ficou muito decepcionado."],
+["Mr. Novak","What test? He didn't say anything about a test.","Que prova? Ele não falou nada de prova."],
+["Ms. Evans","There was a reminder. We sent it to your phone last week.","Teve um lembrete. Mandamos para o seu celular na semana passada."],
+["Mr. Novak","My phone. Lucas fixed my phone last week.","Meu celular. O Lucas consertou meu celular semana passada."],
+["Ms. Evans","Did he? How helpful of him.","Foi? Que prestativo da parte dele."],
+["Mr. Novak","Look, I don't want to be rude, but I think you have the wrong boy.","Olha, não quero ser grosso, mas acho que a senhora se enganou de menino."],
+["Ms. Evans","Tall, red backpack, says the dog ate things?","Alto, mochila vermelha, diz que o cachorro come tudo?"],
+["Mr. Novak","Okay, that's him. But he left this morning. I saw it.","É, esse é ele. Mas ele saiu hoje de manhã. Eu vi."],
+["Ms. Evans","This morning? Oh, no, Mr. Novak. He's here today. He's in the library.","Hoje de manhã? Ah, não, senhor Novak. Hoje ele está aqui. Está na biblioteca."],
+["Ms. Evans","The absence was yesterday. Monday.","A falta foi ontem. Segunda-feira."],
+["Mr. Novak","Yesterday.","Ontem."],
+["Ms. Evans","Yesterday. Are you still there?","Ontem. O senhor ainda está aí?"],
+["Mr. Novak","Yesterday we were all at the beach. The whole family.","Ontem a gente estava todo mundo na praia. A família inteira."],
+["Mr. Novak","Lucas told us there was a teachers' strike. He asked me not to waste a sunny day.","O Lucas disse que os professores estavam em greve. Pediu para eu não desperdiçar um dia de sol."],
+["Ms. Evans","There was no strike.","Não teve greve nenhuma."],
+["Mr. Novak","I called my boss and asked him to give me the day off.","Liguei para o meu chefe e pedi o dia de folga."],
+["Mr. Novak","My wife closed her shop. His grandmother made a cake!","Minha esposa fechou a loja. A avó dele fez um bolo!"],
+["Ms. Evans","It sounds like a delightful day.","Parece que foi um dia uma delícia."],
+["Mr. Novak","It was! I swam for the first time since August.","Foi! Nadei pela primeira vez desde agosto."],
+["Mr. Novak","But he showed me the school calendar!","Mas ele me mostrou o calendário da escola!"],
+["Ms. Evans","Which year was on it?","De que ano era?"],
+["Mr. Novak","I didn't have my glasses.","Eu estava sem óculos."],
+["Ms. Evans","It was from three years ago. He told me that this morning.","Era de três anos atrás. Ele me contou hoje de manhã."],
+["Mr. Novak","He told you?","Ele contou para a senhora?"],
+["Ms. Evans","He asked me not to call you. That's why I called.","Ele me pediu para não ligar para o senhor. Foi por isso que eu liguei."],
+["Mr. Novak","That boy. He even put sunscreen on me. He was so kind all day.","Esse menino. Até protetor solar ele passou em mim. Foi um amor o dia inteiro."],
+["Mr. Novak","Listen, is there a detention for fathers?","Escuta, existe castigo para pai?"],
+["Ms. Evans","Not officially. But the teacher would like you to come on Friday too.","Oficialmente, não. Mas o professor gostaria que o senhor viesse na sexta também."],
+["Mr. Novak","Can I bring sandwiches?","Posso levar sanduíches?"]
+],
+"gist":[
+["Why is the secretary calling?",["A student missed a day of school.","A student is hurt at school.","A father forgot to pay the school."],"Por que a secretária está ligando?"],
+["How does Mr. Novak feel at the end?",["He knows he was fooled and feels a bit guilty.","He is still sure the school has made a mistake.","He is angry because his son has a detention."],"Como o senhor Novak se sente no final?"]
+],
+"detail":[
+["Why does the father say the absence is impossible?",["He saw his son leave the house.","He drove his son to the school door.","His son phoned him from class."],"Por que o pai diz que a falta é impossível?",0,5],
+["What is the detention for?",["Missing a test","Arriving late","Forgetting a jacket"],"Por que o castigo?",6,12],
+["How does the secretary show she has the right boy?",["She describes him and something he says.","She reads him the family's home address.","She puts the boy on the phone."],"Como a secretária mostra que é o menino certo?",13,15],
+["Where is Lucas now?",["In the school library","At home with a jacket","At the beach again"],"Onde o Lucas está agora?",15,19],
+["Why did the family go to the beach on Monday?",["Lucas said the teachers were on strike.","It was a holiday for the whole city.","The father had a day off for his birthday."],"Por que a família foi à praia na segunda?",20,26],
+["Why didn't the father see the mistake in the calendar?",["He wasn't wearing his glasses.","He didn't look at the calendar.","The calendar was in the library."],"Por que o pai não percebeu o erro no calendário?",27,33]
+],
+"catch":[
+[5,"at him to"],
+[13,"want to be"],
+[15,"saw it"],
+[21,"told us"],
+[28,"was on it"],
+[35,"would like you"]
+],
+"fast":[
+[5,"yelled at him","iél-da-dim","O h de him cai dentro da frase, e tudo se liga."],
+[34,"is there a","iz-dhé-ra","O r de there se liga no a: sai como um bloco só."],
+[13,"want to be","uá-na-bi","Na fala normal americana, want to soa como wanna."]
+],
+"talk":[
+["Did you ever miss class or work for a good reason? What happened?","Você já faltou à aula ou ao trabalho por um bom motivo? O que aconteceu?","Once I missed school because my grandmother arrived from Curitiba. We hadn't seen her for two years. My mom sent a message to the teacher, so I didn't get into trouble.","Uma vez faltei à escola porque minha avó chegou de Curitiba. Fazia dois anos que a gente não a via. Minha mãe mandou mensagem para a professora, então não tive problema."],
+["Should parents get a message every time a student is absent? Why?","Os pais deveriam receber uma mensagem toda vez que o aluno falta? Por quê?","I think so, for children. It's safer. First of all, parents need to know where their kids are. On the other hand, adults in a course don't need it. We can call ourselves.","Acho que sim, no caso de crianças. É mais seguro. Antes de tudo, os pais precisam saber onde os filhos estão. Por outro lado, adultos num curso não precisam disso. A gente mesmo liga."]
+]
+}
+],
+"reading":{
+"kind":"chat",
+"title":"So when is the exam?",
+"voice":"leo",
+"text":[
+["History class, group chat. Twenty-nine members.","Turma de história, grupo de conversa. Vinte e nove membros."],
+["Ben: guys, I missed class. Did Ms. Turner say anything important? My mom asked me what's new at school, and I'd like to have an answer.","Ben: gente, perdi a aula. A professora Turner falou alguma coisa importante? Minha mãe me perguntou o que há de novo na escola, e eu queria ter uma resposta."],
+["Kim: She told us the exam is on Friday now.","Kim: Ela disse que a prova agora é sexta."],
+["Pedro: No, she didn't. She told us NOT to come on Friday. There's a teachers' meeting.","Pedro: Não disse, não. Ela disse para NÃO irmos na sexta. Tem reunião de professores."],
+["Zoe: Both of you are wrong. She asked us to bring a dictionary and a black pen. I didn't hear any date because Carlos was opening a bag of chips.","Zoe: Vocês dois estão errados. Ela pediu para levarmos um dicionário e uma caneta preta. Não ouvi data nenhuma porque o Carlos estava abrindo um saco de salgadinho."],
+["Carlos: They were very good chips.","Carlos: Era um salgadinho muito bom."],
+["Ben: so is it Friday or not?","Ben: então é sexta ou não?"],
+["Maria: Wait, I wrote it down. I always do. \"The exam has moved from Monday to Wednesday. Room fourteen, not our room. Bring a pencil. But the essay is still for Monday, so please hand it in.\"","Maria: Calma, eu anotei. Sempre anoto. \"A prova passou de segunda para quarta. Sala quatorze, não a nossa. Tragam um lápis. Mas a redação continua sendo para segunda, então entreguem.\""],
+["Kim: Wednesday? I heard Friday.","Kim: Quarta? Eu ouvi sexta."],
+["Maria: She said Friday was the last day to ask her questions about it.","Maria: Ela disse que sexta era o último dia para tirar dúvidas com ela sobre a prova."],
+["Pedro: And the teachers' meeting?","Pedro: E a reunião de professores?"],
+["Maria: That's after school. Generally teachers don't ask us to stay away, Pedro. You were dreaming. You also dreamed that the library was closed.","Maria: É depois da aula. Professor em geral não pede para a gente ficar em casa, Pedro. Você estava sonhando. Também sonhou que a biblioteca estava fechada."],
+["Pedro: In my defense, it was a beautiful dream.","Pedro: Em minha defesa, era um sonho lindo."],
+["Zoe: First of all, she definitely said black pen. Besides, I have it in my head very clearly. I can even see her mouth saying it.","Zoe: Primeiro, ela falou caneta preta, com certeza. Além disso, está bem claro na minha cabeça. Consigo até ver a boca dela falando."],
+["Maria: That was for the form for the museum trip.","Maria: Isso era para o formulário do passeio ao museu."],
+["Zoe: Oh.","Zoe: Ah."],
+["Carlos: I recorded the end of the class for my grandma, who likes history. You can hear the teacher quite clearly between the chips.","Carlos: Eu gravei o fim da aula para a minha avó, que gosta de história. Dá para ouvir bem a professora no meio do salgadinho."],
+["Carlos: She says, \"I'm not going to remind you again.\" Then there's a loud noise. Then she says, \"Carlos, put that away.\"","Carlos: Ela diz: \"Não vou lembrar vocês de novo.\" Depois vem um barulhão. Depois ela diz: \"Carlos, guarda isso.\""],
+["Kim: Very useful. Thank you so much.","Kim: Muito útil. Valeu mesmo."],
+["Pedro: Can we vote? I vote for no exam.","Pedro: Podemos votar? Eu voto em não ter prova."],
+["Ben: I'm going to write to her and ask.","Ben: Vou escrever para ela perguntando."],
+["Zoe: DON'T. She told us to check our notes before we write to her. She strongly insisted.","Zoe: NÃO. Ela mandou olhar as anotações antes de escrever para ela. Insistiu muito."],
+["Ben: whose notes? I wasn't there!","Ben: anotações de quem? Eu não estava lá!"],
+["Ms. Turner: Good evening, everyone. You added me to this group in September, for an emergency, and then you forgot. I have been enjoying it very much.","Professora Turner: Boa noite, pessoal. Vocês me colocaram neste grupo em setembro, para uma emergência, e depois esqueceram. Tenho me divertido muito."],
+["Ms. Turner: One of you got it completely right. I'm not going to say who. You've read the whole chat, so you can work it out.","Professora Turner: Uma pessoa entendeu tudo certo. Não vou dizer quem. Vocês leram a conversa toda, então dá para descobrir."],
+["Ms. Turner: Pedro, please don't stay at home. And Carlos, say hello to your grandmother. Tell her the next class has even more history and, I hope, no chips.","Professora Turner: Pedro, por favor, não fique em casa. E Carlos, mande um abraço para a sua avó. Diga a ela que a próxima aula tem ainda mais história e, espero, nenhum salgadinho."],
+["Pedro has left the group.","Pedro saiu do grupo."],
+["Kim has added Pedro.","Kim adicionou Pedro."]
+],
+"before":[
+["exam","prova"],
+["essay","redação"],
+["hand in","entregar"],
+["notes","anotações"],
+["remind","lembrar (alguém)"],
+["record","gravar"]
+],
+"gist":[
+["What problem does the class have?",["They don't agree about what the teacher said.","They don't want to take the exam on Monday.","They can't find the room for their history class."],"Qual é o problema da turma?"],
+["Who most probably has the right information?",["Maria, who took notes","Kim, who wrote first","Zoe, who sounds very sure"],"Quem provavelmente tem a informação certa?"]
+],
+"detail":[
+["Why didn't Zoe hear the date?",["A classmate was making noise with food.","She arrived at the class very late.","The teacher was speaking too quietly."],"Por que a Zoe não ouviu a data?",4],
+["What did the teacher ask the class to do about the essay?",["Give it to her on Monday as planned","Give it to her together with the exam","Forget it until after the teachers' meeting"],"O que a professora pediu sobre a redação?",7],
+["What is Friday really for?",["Asking the teacher about the exam","Taking the exam in another room","Going on a trip to the museum"],"Para que serve a sexta, na verdade?",9],
+["What was the black pen for?",["A document for a visit","The history exam","The essay for Monday"],"Para que era a caneta preta?",14],
+["Why doesn't Carlos's recording help much?",["The important information isn't on it.","His grandmother has already deleted it.","The teacher's voice can't be heard at all."],"Por que a gravação do Carlos não ajuda muito?",17],
+["How is it possible that Ms. Turner can read the chat?",["The students invited her and didn't remember.","A student sent her pictures of the messages.","Teachers can read all the chats of the school."],"Como a professora Turner consegue ler a conversa?",23],
+["Why does Pedro leave the group?",["He is embarrassed that she saw his messages.","He is angry that the exam has been moved.","He wants to stay at home and sleep again."],"Por que o Pedro sai do grupo?",26]
+],
+"truth":[
+["According to Maria, the exam will be in a different room.","Segundo a Maria, a prova vai ser em outra sala.","true","Ela anotou: room fourteen, not our room."],
+["Ben missed class because he was ill.","O Ben perdeu a aula porque estava doente.","not said","Ele só diz que perdeu a aula."],
+["The students have to use a pen in the exam.","Os alunos têm que usar caneta na prova.","false","Para a prova é lápis; a caneta era para o formulário do museu."],
+["Ms. Turner is angry about the chat.","A professora Turner está brava com a conversa.","false","Ela diz que tem se divertido muito."],
+["The exam was on Monday before it was changed.","A prova era na segunda antes de ser mudada.","true","Passou de segunda para quarta."]
+],
+"guess":[
+["insisted",21,["said very firmly","asked very shyly","forgot to say"]],
+["generally",11,["usually","secretly","suddenly"]],
+["definitely",13,["without any doubt","only a little","a long time ago"]],
+["work it out",24,["find the answer by thinking","do your job outside","practice many times"]]
+],
+"talk":[
+["Have you ever gotten a message completely wrong?","Você já entendeu uma mensagem completamente errado?","Yes. My mother asked me to take the chicken out of the freezer, but I heard \"oven\". The oven was empty, so I did nothing. That night, dinner was bread and cheese.","Já. Minha mãe me pediu para tirar o frango do freezer, mas entendi \"do forno\". O forno estava vazio, então não fiz nada. Naquela noite, o jantar foi pão com queijo."],
+["Are group chats useful for school or work?","Grupos de conversa são úteis para a escola ou o trabalho?","They're useful when you need information fast, but there are too many messages. First of all, people answer without reading. On the other hand, somebody usually sends a photo of the board, which saves me.","São úteis quando você precisa de informação rápida, mas há mensagens demais. Primeiro, as pessoas respondem sem ler. Por outro lado, alguém geralmente manda uma foto do quadro, e isso me salva."]
+]
+},
+"writing":{
+"kind":"summary",
+"title":["What you missed in class","O que você perdeu na aula"],
+"situation":["Omar had a cold and missed the online history class. His classmate Rita sends him a summary.","O Omar estava resfriado e perdeu a aula online de história. A colega Rita manda um resumo para ele."],
+"model":[
+["Say what this is and give the topic.","Diga do que se trata e dê o tema.","Hi Omar, hope you're better! Here's what you missed. The topic was how people sent messages before telephones."],
+["Give the main points in order.","Apresente os pontos principais em ordem.","First of all, Mr. Baker talked about drums and smoke. Then he showed us that some armies used pigeons. Those birds were faster than horses. On the other hand, they only flew home, so you couldn't send one anywhere you liked."],
+["Say what the teacher asked you to do.","Diga o que o professor pediu.","He asked us to choose one method and write two hundred words about it. He also told us not to copy from the internet."],
+["Give the deadline clearly.","Informe o prazo com clareza.","The deadline is next Wednesday, May 12th, and we have to hand it in online."],
+["End with an offer or a short comment.","Termine com uma oferta ou um comentário curto.","Call me if you want my notes. I've already picked pigeons, sorry! Rita"]
+],
+"modelPt":"Oi, Omar, espero que você esteja melhor! Aqui vai o que você perdeu. O tema foi como as pessoas mandavam mensagens antes do telefone. Primeiro, o professor Baker falou de tambores e fumaça. Depois, ele mostrou que alguns exércitos usavam pombos. Essas aves eram mais rápidas que cavalos. Por outro lado, elas só voavam para casa, então não dava para mandar uma para onde você quisesse. Ele pediu para a gente escolher um método e escrever duzentas palavras sobre ele. Também disse para não copiar da internet. O prazo é na próxima quarta, 12 de maio, e temos que entregar online. Me ligue se quiser as minhas anotações. Já escolhi os pombos, foi mal! Rita",
+"phrases":[
+["Here's what you missed.","Aqui vai o que você perdeu."],
+["The topic was...","O tema foi..."],
+["First of all, ... Then...","Em primeiro lugar, ... Depois..."],
+["The most important point was that...","O ponto mais importante foi que..."],
+["She asked us to...","Ela pediu para a gente..."],
+["He told us not to...","Ele disse para a gente não..."],
+["We have to hand it in by...","Temos que entregar até..."],
+["In the end, ...","No fim, ..."]
+],
+"correct":[
+["The teacher said us to read chapter two.",["The teacher told us to read chapter two.","The teacher asked us to read chapter two.","The teacher said to read chapter two."],"Said não vem seguido de pessoa. Para ordens, use told ou asked com to."],
+["She told to us not to use our phones.",["She asked us not to use our phones.","She told us not to use our phones.","She asked us to not use our phones.","She told us to not use our phones."],"Told leva a pessoa direto (told us), sem to antes dela."],
+["We have to hand in the homework until Friday.",["We have to hand in the homework by Friday.","We have to hand in the homework on Friday.","We have to hand the homework in by Friday.","We have to hand the homework in on Friday.","We have to hand in the homework before Friday.","We have to hand the homework in before Friday."],"O prazo até um dia é by. Until é para uma ação que continua até aquele momento."],
+["The class was about of pollution.",["The class was about pollution."],"Sobre é about, sem of."],
+["He explained us the rules of the test.",["He explained the rules of the test to us.","He explained the rules of the test.","He explained to us the rules of the test.","He explained the test rules to us.","He told us the rules of the test."],"Explain pede to antes da pessoa: explain something to us."],
+["By one side it is easy, by other side it takes time.",["On the one hand it is easy, on the other hand it takes time.","On one hand it is easy, on the other hand it takes time.","On the one hand it is easy, but on the other hand it takes time.","On the one hand it is easy, on the other it takes time."],"Por um lado, por outro lado: on the one hand, on the other hand."]
+],
+"change":[
+{
+"do":["Report it. Start with: The teacher told us...","Conte o que foi dito. Comece com: The teacher told us..."],
+"items":[
+["\"Be quiet, please.\"",["The teacher told us to be quiet."]],
+["\"Don't be late.\"",["The teacher told us not to be late.","The teacher told us to not be late."]],
+["\"Don't use your phones.\"",["The teacher told us not to use our phones.","The teacher told us to not use our phones."]]
+]
+},
+{
+"do":["Report it. Start with: She asked me...","Conte o que foi pedido. Comece com: She asked me..."],
+"items":[
+["\"Can you close the window, please?\"",["She asked me to close the window."]],
+["\"Could you send me your notes?\"",["She asked me to send her my notes."]],
+["\"Please don't tell anyone.\"",["She asked me not to tell anyone.","She asked me to not tell anyone."]]
+]
+}
+],
+"plan":[
+["What was the class about, in one line?","A aula foi sobre o quê, em uma linha?"],
+["What were the two or three most important points?","Quais foram os dois ou três pontos mais importantes?"],
+["What did the teacher ask or tell you to do?","O que o professor pediu ou mandou fazer?"],
+["When is the deadline, and how do you hand it in?","Qual é o prazo, e como se entrega?"]
+],
+"task":["A classmate missed an online lesson about cooking, photography, science or another subject. Write a summary: the topic, what the teacher asked you to do and the deadline.","Um colega perdeu uma aula online de culinária, fotografia, ciências ou outro assunto. Escreva um resumo: o tema, o que o professor pediu e o prazo."],
+"length":[90,130],
+"use":["The topic","First of all","asked us to","not to","by"],
+"check":[
+["Can your classmate find the topic and the deadline in five seconds?","O colega acha o tema e o prazo em cinco segundos?"],
+["Did you keep only the important points?","Você deixou só os pontos importantes?"],
+["Is it told us, asked us, but said that?","É told us, asked us, mas said that?"],
+["Is not before to in what you shouldn't do?","No que não se deve fazer, o not está antes do to?"],
+["Is it written in your own words?","Está escrito com as suas palavras?"]
+],
+"sample":"Hi Zoe,\n\nHere's what you missed on Tuesday.\n\nThe topic was how to take better photos with a phone. First of all, Ms. Garcia told us to clean the camera, and half the class suddenly had much better phones. Besides, she explained that light from a window is usually nicer than a flash. Finally, she said we shouldn't always put the person in the middle.\n\nShe asked us to take three photos of the same object at different times of day. She told us not to use filters. We have to send them by Sunday night.\n\nIn the end, I spent an hour photographing a banana. Then I ate my model.\n\nPaul",
+"samplePt":"Oi, Zoe,\n\nAqui vai o que você perdeu na terça.\n\nO tema foi como tirar fotos melhores com o celular. Em primeiro lugar, a professora Garcia mandou a gente limpar a câmera, e metade da turma de repente passou a ter um celular muito melhor. Além disso, ela explicou que a luz de uma janela geralmente é mais bonita que o flash. Por fim, disse que não devemos colocar a pessoa sempre no meio.\n\nEla pediu para a gente tirar três fotos do mesmo objeto em horários diferentes do dia. Disse para não usar filtros. Temos que mandar até domingo à noite.\n\nNo fim, passei uma hora fotografando uma banana. Depois comi o meu modelo.\n\nPaul"
+},
+"conversations":[
+{
+"title":["About my grade","Sobre a minha nota"],
+"partner":"priya",
+"name":"Ms. Diaz",
+"place":["You're in your teacher's office. You don't agree with a grade.","Você está na sala da professora e não concorda com uma nota."],
+"goal":["Disagree politely and find out how to do better.","Discorde com educação e descubra como melhorar."],
+"turns":[
+["Come in. You asked to see me. What's it about?","Entre. Você pediu para falar comigo. Sobre o que é?",["Say it's about your grade, politely.","Diga, com educação, que é sobre a sua nota."],"I'd like to talk about my grade, if you've got a minute.","Queria falar sobre a minha nota, se a senhora tiver um minuto."],
+["Of course. You got a six. What did you expect?","Claro. Você tirou seis. Quanto você esperava?",["Say what you expected, politely.","Diga quanto esperava, com educação."],"To be honest, I was expecting an eight.","Para falar a verdade, eu esperava um oito."],
+["I see. Tell me why you think it should be higher.","Entendi. Me diga por que você acha que deveria ser maior.",["Give your first reason.","Dê o primeiro motivo."],"First of all, I answered all the questions and followed the topic.","Em primeiro lugar, respondi a todas as perguntas e segui o tema."],
+["All right. Is there anything else?","Certo. Mais alguma coisa?",["Add a second reason.","Acrescente um segundo motivo."],"Besides, I handed it in on time and used two examples.","Além disso, entreguei no prazo e usei dois exemplos."],
+["Okay, noted. On the other hand, your ending was very short. What happened there?","Certo, anotado. Por outro lado, o final ficou muito curto. O que houve?",["Explain what happened.","Explique o que aconteceu."],"I partly agree. I ran out of time and wrote it in a hurry.","Concordo em parte. Fiquei sem tempo e escrevi correndo."],
+["I can't promise to change the grade, but I'll read it again tonight.","Não posso prometer mudar a nota, mas vou ler de novo hoje à noite.",["Thank her and ask how to improve.","Agradeça e pergunte como melhorar."],"Thank you. What should I do to get better?","Obrigado(a). O que eu devo fazer para melhorar?"],
+["Plan the ending first, and read your work aloud. Could you rewrite the last part?","Planeje o final primeiro e leia o texto em voz alta. Pode reescrever a última parte?",["Accept, and ask about the deadline.","Aceite e pergunte o prazo."],"Sure. When do I have to hand it in?","Claro. Até quando tenho que entregar?"],
+["By Monday. Now, just so there's no confusion, what did I ask you to do?","Até segunda. Agora, para não haver confusão, o que eu pedi para você fazer?",["Repeat what she asked you to do.","Repita o que ela pediu."],"You asked me to rewrite the ending and hand it in by Monday.","A senhora me pediu para reescrever o final e entregar até segunda."]
+],
+"end":["Exactly. And I'm glad you came to talk instead of just being upset.","Exatamente. E que bom que você veio conversar em vez de só se chatear."]
+},
+{
+"title":["A package for next door","Uma encomenda da casa ao lado"],
+"partner":"sam",
+"name":"Sam",
+"place":["The phone rings. It's a delivery man with a package for your neighbor.","O telefone toca. É um entregador com uma encomenda para alguém que mora ao lado."],
+"goal":["Take the instructions and check you've got them right.","Anote as instruções e confira se entendeu."],
+"turns":[
+["Hi, it's Sam, the delivery guy. Your neighbor at number eight gave me your number.","Oi, aqui é o Sam, o entregador. O pessoal do número oito me deu o seu telefone.",["Greet him and ask how you can help.","Cumprimente e pergunte como pode ajudar."],"Oh, hi, Sam. What can I do for you?","Ah, oi, Sam. Em que posso ajudar?"],
+["I've got a big package for number eight, and nobody's there. Are you at home?","Tenho uma encomenda grande para o número oito, e não tem ninguém. Você está em casa?",["Answer and say when you can get to the door.","Responda e diga quando pode ir à porta."],"Yes, I am, but give me two minutes to come down.","Estou, mas me dá dois minutos para descer."],
+["Right. Your neighbor asked me to leave it with you. Is that okay?","Certo. Me pediram para deixar a encomenda com você. Pode ser?",["Agree and ask if there's anything to know.","Aceite e pergunte se há algo que precise saber."],"Sure. Is there anything I should know about it?","Pode. Tem alguma coisa que eu precise saber sobre ela?"],
+["Yes. It says keep it dry and don't put anything on top. Can you manage that?","Tem. Diz para manter seca e não colocar nada em cima. Você consegue?",["Repeat the two instructions.","Repita as duas instruções."],"So I have to keep it dry and put nothing on top of it.","Então tenho que deixar seca e não botar nada em cima."],
+["That's it. Oh, there's a note too. They asked you not to open the door to the cat.","Isso. Ah, tem um recado também. Pediram para você não abrir a porta para o gato.",["Ask him to say it again or explain.","Peça para ele repetir ou explicar."],"Sorry, what cat? Can you say that again?","Desculpa, que gato? Pode repetir?"],
+["Their cat. If it cries at your door, they told me, don't let it in. It steals food.","O gato de lá. Se miar na sua porta, me disseram, não deixe entrar. Ele rouba comida.",["Say you understand and react.","Diga que entendeu e reaja."],"Okay, I get the message. No cat, even if it looks sad.","Tá, entendi o recado. Nada de gato, mesmo com cara de coitado."],
+["Last thing. What time should I tell them to come and get it tonight?","Última coisa. A que horas digo para virem buscar hoje à noite?",["Say what time they can come.","Diga a que horas podem vir."],"Tell them to come after seven.","Diz para virem depois das sete."],
+["Got it. Now I'm in a hurry, so quickly, what are you going to do?","Anotado. Agora estou com pressa, então rapidinho: o que você vai fazer?",["Sum up what you've agreed to do.","Resuma o que você combinou."],"I'll take the package, keep it dry, and keep the cat out.","Vou receber a encomenda, manter seca e deixar o gato de fora."]
+],
+"end":["Perfect. I'm downstairs, by the way. And so is the cat!","Perfeito. Aliás, estou aqui embaixo. E o gato também!"]
+}
+],
+"fluency":{
+"questions":[
+["Which subject did you like more than you expected?","De que matéria você gostou mais do que esperava?","History, because one teacher told it like a soap opera.","História, porque um professor contava como se fosse novela."],
+["How do you remember things you need to do?","Como você se lembra das coisas que precisa fazer?","I write them on my hand, and then I wash my hands.","Escrevo na mão, e depois lavo as mãos."],
+["Do you prefer calling or sending a message?","Você prefere ligar ou mandar mensagem?","A message. When my phone rings, I think something terrible has happened.","Mensagem. Quando o telefone toca, acho que aconteceu uma desgraça."],
+["How many group chats are you in, and which one is the loudest?","Em quantos grupos você está, e qual é o mais barulhento?","Nine. The family one, because my aunts say good morning with pictures.","Nove. O da família, porque minhas tias dão bom dia com figurinha."],
+["Which English word is hard for you to pronounce?","Que palavra em inglês é difícil para você pronunciar?","World. My tongue doesn't know where it's supposed to go.","World. Minha língua não sabe para onde ir."],
+["What did a teacher tell you that you still remember?","O que um professor te disse que você ainda lembra?","She told me to ask the silly question, because somebody else is probably wondering too.","Ela me disse para fazer a pergunta boba, porque alguém mais deve estar com a mesma dúvida."],
+["Have you ever got into trouble at school?","Você já se meteu em encrenca na escola?","Just once. I got detention for laughing, and I couldn't stop there either.","Só uma vez. Fiquei de castigo por rir, e lá também não consegui parar."],
+["What kind of message do you never answer?","Que tipo de mensagem você nunca responde?","Voice messages longer than five minutes. That's not a message, it's a broadcast.","Áudio de mais de cinco minutos. Isso não é recado, é programa de rádio."]
+],
+"talk":{
+"topic":["A message that was completely misunderstood","Uma mensagem que foi totalmente mal entendida"],
+"points":[
+["Who sent what to whom","Quem mandou o quê para quem"],
+["What the other person understood","O que a outra pessoa entendeu"],
+["What happened because of it","O que aconteceu por causa disso"],
+["How you fixed it","Como resolveram"]
+],
+"useful":[
+["I only wanted to say that...","Eu só queria dizer que..."],
+["She thought I was...","Ela achou que eu estava..."],
+["He asked me if...","Ele me perguntou se..."],
+["It got worse when...","Piorou quando..."],
+["Since then, I always...","Desde então, eu sempre..."]
+],
+"model":"My name's Paul, I'm thirty-eight, and I now read my messages twice. One Friday my phone was almost dead, so I wrote to my wife, \"Bring a cake, the boss is coming.\" I meant that our neighbor's dog, which is called Boss, was coming to stay, and he loves her banana cake. She thought my real boss was coming to dinner. She left work early, cleaned the whole house, cooked a fish and bought flowers. Then she asked me to put on a shirt with buttons. My phone was charging, so I had no idea why. At eight the bell rang. In came the dog. My wife looked at the fish, then at me. The dog had a wonderful evening.",
+"modelPt":"Meu nome é Paul, tenho trinta e oito anos e agora leio minhas mensagens duas vezes. Numa sexta meu celular estava quase sem bateria, então escrevi para a minha mulher: \"Traz um bolo, o Boss está vindo.\" Eu queria dizer que o cachorro do vizinho, que se chama Boss, vinha ficar com a gente, e ele adora o bolo de banana dela. Ela achou que o meu chefe de verdade vinha jantar. Saiu mais cedo do trabalho, limpou a casa toda, fez um peixe e comprou flores. Depois me pediu para vestir uma camisa de botão. Meu celular estava carregando, e eu não fazia ideia do porquê. Às oito tocou a campainha. Entrou o cachorro. Minha mulher olhou para o peixe, depois para mim. O cachorro teve uma noite maravilhosa."
+}
+},
 "speak":{
-"teen":{"task":"Your friend missed class today. Tell him or her what the teacher said.","pt":"Seu amigo faltou à aula hoje. Conte o que o professor falou.","ask":["I missed class. What did the teacher say?","Did she mention the test?","Did she ask where I was?"],"model":"She said we would have a test on Friday, and she told us to study unit eight. She also warned us that it was difficult. She mentioned a school trip, but I was a bit confused, because two people were whispering. Yes, she asked if you were sick. I told her you had a cold. Don't get mad, but she said you had to send her an email today."},
-"adult":{"task":"You answered your coworker's phone. Give the message.","pt":"Você atendeu o telefone de um colega. Dê o recado.","ask":["Did anyone call while I was out?","Did she say what she wanted?","Did you tell her anything?"],"model":"Yes, Mrs. Lopes from the bank called. She said she needed some information about your contract, and she asked if you could contact her before five. Apparently something is missing. She reminded me that the office closed early on Fridays. She also complained that you didn't reply to her email. I told her you were in a meeting and that you'd call back this afternoon."},
+"teen":{
+"task":"Your friend missed class today. Tell him or her what the teacher said.",
+"pt":"Seu amigo faltou à aula hoje. Conte o que o professor falou.",
+"ask":["I missed class. What did the teacher say?","Did she mention the test?","Did she ask where I was?"],
+"model":"She said we would have a test on Friday, and she told us to study unit eight. She also warned us that it was difficult. She mentioned a school trip, but I was a bit confused, because two people were whispering. Yes, she asked if you were sick. I told her you had a cold. Don't get mad, but she said you had to send her an email today."
+},
+"adult":{
+"task":"You answered your coworker's phone. Give the message.",
+"pt":"Você atendeu o telefone de um colega. Dê o recado.",
+"ask":["Did anyone call while I was out?","Did she say what she wanted?","Did you tell her anything?"],
+"model":"Yes, Mrs. Lopes from the bank called. She said she needed some information about your contract, and she asked if you could contact her before five. Apparently something is missing. She reminded me that the office closed early on Fridays. She also complained that you didn't reply to her email. I told her you were in a meeting and that you'd call back this afternoon."
+},
 "role":["a person who took a phone message","the person the message was for, who asks for every detail","say who called, what the person said and what the person asked you to do"]
 },
-"write":["Write a note to somebody at home about a phone call.","Escreva um bilhete para alguém da sua casa sobre um telefonema.","Mom, Aunt Carla called at three. She said she'd arrive on Saturday, not on Sunday. She asked if she could sleep in my room, and I said yes. She told me to remind you about the old photos. She also mentioned that she was bringing her dog! I warned her that we have a cat, but she hung up. Can you call her back? Love, Pedro"]
+"write":["Write a note to somebody at home about a phone call.","Escreva um bilhete para alguém da sua casa sobre um telefonema.","Mom, Aunt Carla called at three. She said she'd arrive on Saturday, not on Sunday. She asked if she could sleep in my room, and I said yes. She told me to remind you about the old photos. She also mentioned that she was bringing her dog! I warned her that we have a cat, but she hung up. Can you call her back? Love, Pedro"],
+"book":{
+"book":"Room 9",
+"chapter":"He said, she said",
+"voice":"grace",
+"sofar":["Mr. Carter will see every room on Friday, and Lucas has written that he'll be gone by then. Olivia has told him the truth about college.","O sr. Carter vai ver todos os quartos na sexta, e o Lucas escreveu que até lá já terá ido embora. A Olivia contou a ele a verdade sobre a faculdade."],
+"text":[
+["I told Mrs. Novak that he was leaving. He hadn't asked me to keep it a secret, but he hadn't asked me to tell her either. She was counting eggs. She finished counting them, wrote down the number and said, \"Tell him that he can't go. He's still coughing.\"",""],
+["\"You could tell him,\" I said. \"You've got a key.\" \"If I tell him, he'll hear his mother,\" said Mrs. Novak. So I went up and wrote that his mother said he couldn't go because of his cough. He answered that the cough was much better, and asked me to thank her for her interest.",""],
+["\"He says thank you for your interest,\" I told her. \"My interest!\" She put an egg down so hard that it broke. \"Tell him his room is paid until Sunday, and I don't give money back.\" I told him. He said she could keep it.",""],
+["This went on all weekend. I went up and down those stairs thirty times. I got tired and started mixing things up. I told Mrs. Novak that he wanted more blankets, which was what Mr. Parker wanted, and I told Lucas to stop feeding the birds from the window.",""],
+["On Sunday my own mother called. \"I sent you a box of cookies to the office,\" she said. \"It came back. The man there said he didn't know any Olivia.\" I looked at the wall. \"He's new,\" I said. \"He's very new.\" She asked me if I was sure everything was all right, and I told her not to worry.",""],
+["Oscar watched me go up and down. On Saturday he only raised his eyebrows. On Sunday he asked if I was training for something. On Monday he said that the next time I passed, I might as well carry something, and he gave me a basket of wet laundry.",""],
+["I sat down outside nine on Monday night without any paper. \"I lied to my mother again yesterday,\" I said to the door. \"It's getting worse, exactly as you said. I hope you're happy.\" I didn't expect anything. I heard the floor creak, and then somebody sat down on the other side.",""],
+["\"Not very,\" said a voice. It was rough, because he hadn't used it much. We sat there with a few inches of wood between our backs. I could feel it move when he coughed. I didn't turn around, in case he stopped.",""],
+["\"You saw the newspaper,\" he said. \"Mrs. Lee showed it to me,\" I said. \"Mrs. Lee will be buried with it,\" said Lucas. He was quiet for a long while. \"It says I found him. That's a good word. I found him. I was two feet away. I didn't have to look very far.\"",""],
+["\"We took the snow machine at midnight. He said it was a bad idea. I said don't be a baby.\" I waited. \"I was driving, Olivia. He wasn't driving. I was.\"",""],
+["He told me the rest very fast. He'd run for help. When he got back with two men, Oscar was awake, and before anybody could ask anything, Oscar told them that he'd taken the machine out alone. \"I had a scholarship,\" said Lucas. \"He knew what would happen to it. He looked at me, and I didn't say a word.\"",""],
+["\"He came out of the hospital on crutches in March. I was leaving in April. I packed my bags, and his house was on the way to the bus. I walked past it. I'd like to tell you that I stopped.\"",""],
+["\"You could say it now,\" I said. \"To a man with that leg? What for? So that I can feel better?\" I didn't have an answer. The floor was hard, and my foot had gone to sleep. I moved it, and I looked down the stairs.",""],
+["Oscar was standing at the bottom. He had a bowl of soup on a tray and a spoon and a little pot of honey. He wasn't moving at all. The soup had stopped steaming.",""]
+],
+"words":[
+["blankets","cobertores","thick warm covers for a bed"],
+["rough","rouca, áspera","not soft or smooth"],
+["inches","polegadas","small units of length, about two and a half centimeters each"],
+["buried","enterrado","put into the ground, especially after dying"],
+["scholarship","bolsa de estudos","money that pays for a good student to study"],
+["steaming","soltando vapor","so hot that you can see a little cloud above it"]
+],
+"quiz":[
+["Why doesn't Mrs. Novak talk to Lucas herself?",["She thinks he wouldn't listen to his mother","She has lost the key to the door of room nine","She is too busy with Mr. and Mrs. Parker"],"Por que a sra. Novak não fala ela mesma com o Lucas?",1],
+["What happened to the box of cookies?",["It was returned because nobody knew Olivia","It was eaten by a new man at the office","It arrived at the hotel on Sunday"],"O que aconteceu com a caixa de biscoitos?",4],
+["Who was really driving that night?",["Lucas, who wanted to go out","Oscar, who was the champion","One of the two men who helped"],"Quem estava mesmo dirigindo naquela noite?",9],
+["Why did Oscar say he had been alone?",["To save his friend's chance to study","To get his picture in the newspaper","To hide that he had forgotten it all"],"Por que o Oscar disse que estava sozinho?",10],
+["What does Olivia see at the end?",["Oscar, who may have heard it all","Mrs. Novak with a bowl of soup","Lucas coming out of his room"],"O que a Olivia vê no final?",13]
+],
+"next":["What will Oscar do with what he has heard?","O que o Oscar vai fazer com o que ouviu?"]
+}
 }

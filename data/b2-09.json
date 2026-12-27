@@ -1,33 +1,85 @@
 {
 "id":"b2-09",
-"can":[["negotiate a price or a rent","negociar um preço ou um aluguel"],["set conditions with as long as, unless and in case","colocar condições com as long as, unless e in case"],["talk about saving, spending and owing","falar sobre economizar, gastar e dever"]],
+"voices":{"wa":"george","fm":"leo"},
+"can":[
+["negotiate a price or a rent","negociar um preço ou um aluguel"],
+["set conditions with as long as, unless and in case","colocar condições com as long as, unless e in case"],
+["talk about saving, spending and owing","falar sobre economizar, gastar e dever"]
+],
+"first":26,
 "words":[
-["negotiate","negociar","You can often negotiate the price of a used car.","to discuss until you reach a deal"],
-["compromise","meio-termo; ceder","I wanted the beach and she wanted the mountains, so we made a compromise.","a deal where each side gives up something"],
-["terms","condições (de um acordo)","Read the terms before you sign.","the rules of an agreement"],
-["loan","empréstimo","We took out a loan to buy the van.","money you borrow and pay back"],
-["interest","juros","The bank charges high interest on late payments.","extra money you pay for borrowing"],
-["debt","dívida","After two years, I finally paid off my debt.","money that you owe"],
-["income","renda","Her income goes up in December when the store is busy.","the money you earn"],
-["savings","economias","I used my savings to fix the car.","money you have kept and not spent"],
-["expense","despesa","Rent is our biggest expense every month.","something you spend money on"],
-["invoice","fatura, nota de cobrança","The electrician sent an invoice with the total.","a document asking you to pay"],
-["refund","reembolso","The shirt had a hole, so I asked for a refund.","money you get back"],
-["discount","desconto","Students get a ten percent discount at the movies.","a lower price"],
-["fee","taxa","There's a small fee for changing your ticket.","money you pay for a service"],
-["bargain","pechincha; pechinchar","Three books for five dollars is a real bargain.","something cheap for what it is"],
-["worth every penny","vale cada centavo","The mattress was expensive, but it's worth every penny.","so good that the price is fair"],
-["cut costs","cortar gastos","To cut costs, we cook at home during the week.","to spend less money"],
-["break even","empatar, não ter lucro nem prejuízo","We sold enough tickets to break even.","to earn the same as you spent"],
-["make ends meet","pagar as contas, fechar o mês","With two jobs, he can just make ends meet.","to have barely enough money to live"],
-["rip-off","roubo (preço absurdo)","Ten dollars for a bottle of water is a rip-off.","something that costs far too much"],
-["split the bill","dividir a conta","Let's split the bill. I had dessert too.","each person pays a part"],
-["agree on","chegar a um acordo sobre","We can't agree on a color for the kitchen.","to decide something together"],
-["meet halfway","ceder (cada um um pouco)","You want fifty, I want thirty. Let's meet halfway.","to each give up part of what you want"],
-["final offer","oferta final","Two hundred dollars, and that's my final offer.","the last price you will accept or pay"],
-["value","valor","The old watch has little value in money, but I love it.","how much something is worth"],
-["cash","dinheiro vivo","The market stall only takes cash.","coins and bills"],
-["credit card","cartão de crédito","I paid for the flight with my credit card.","a card that lets you pay later"]
+["negotiate","negociar","You can often negotiate the price of a used car.","to discuss until you reach a deal","Muitas vezes dá para negociar o preço de um carro usado."],
+["compromise","meio-termo; ceder","I wanted the beach and she wanted the mountains, so we made a compromise.","a deal where each side gives up something","Eu queria praia e ela queria montanha, então a gente chegou a um meio-termo."],
+["terms","condições (de um acordo)","Read the terms before you sign.","the rules of an agreement","Leia as condições antes de assinar."],
+["loan","empréstimo","We took out a loan to buy the van.","money you borrow and pay back","A gente fez um empréstimo para comprar a van."],
+["interest","juros","The bank charges high interest on late payments.","extra money you pay for borrowing","O banco cobra juros altos em pagamentos atrasados."],
+["debt","dívida","After two years, I finally paid off my debt.","money that you owe","Depois de dois anos, finalmente quitei a minha dívida."],
+["income","renda","Her income goes up in December when the store is busy.","the money you earn","A renda dela aumenta em dezembro, quando a loja está movimentada."],
+["savings","economias","I used my savings to fix the car.","money you have kept and not spent","Usei as minhas economias para consertar o carro."],
+["expense","despesa","Rent is our biggest expense every month.","something you spend money on","O aluguel é a nossa maior despesa todo mês."],
+["invoice","fatura, nota de cobrança","The electrician sent an invoice with the total.","a document asking you to pay","O eletricista mandou uma fatura com o valor total."],
+["refund","reembolso","The shirt had a hole, so I asked for a refund.","money you get back","A camisa tinha um furo, então pedi um reembolso."],
+["discount","desconto","Students get a ten percent discount at the movies.","a lower price","Estudantes têm dez por cento de desconto no cinema."],
+["fee","taxa","There's a small fee for changing your ticket.","money you pay for a service","Tem uma pequena taxa para trocar a passagem."],
+["bargain","pechincha; pechinchar","Three books for five dollars is a real bargain.","something cheap for what it is","Três livros por cinco dólares é uma verdadeira pechincha."],
+["worth every penny","vale cada centavo","The mattress was expensive, but it's worth every penny.","so good that the price is fair","O colchão foi caro, mas vale cada centavo."],
+["cut costs","cortar gastos","To cut costs, we cook at home during the week.","to spend less money","Para cortar gastos, a gente cozinha em casa durante a semana."],
+["break even","empatar, não ter lucro nem prejuízo","We sold enough tickets to break even.","to earn the same as you spent","A gente vendeu ingressos suficientes para empatar os custos."],
+["make ends meet","pagar as contas, fechar o mês","With two jobs, he can just make ends meet.","to have barely enough money to live","Com dois empregos, ele mal consegue pagar as contas."],
+["rip-off","roubo (preço absurdo)","Ten dollars for a bottle of water is a rip-off.","something that costs far too much","Dez dólares por uma garrafa de água é um roubo."],
+["split the bill","dividir a conta","Let's split the bill. I had dessert too.","each person pays a part","Vamos dividir a conta. Eu também comi sobremesa."],
+["agree on","chegar a um acordo sobre","We can't agree on a color for the kitchen.","to decide something together","A gente não consegue chegar a um acordo sobre a cor da cozinha."],
+["meet halfway","ceder (cada um um pouco)","You want fifty, I want thirty. Let's meet halfway.","to each give up part of what you want","Você quer cinquenta, eu quero trinta. Vamos ceder um pouco cada um."],
+["final offer","oferta final","Two hundred dollars, and that's my final offer.","the last price you will accept or pay","Duzentos dólares, e essa é a minha oferta final."],
+["value","valor","The old watch has little value in money, but I love it.","how much something is worth","O relógio antigo tem pouco valor em dinheiro, mas eu amo ele."],
+["cash","dinheiro vivo","The market stall only takes cash.","coins and bills","A barraca da feira só aceita dinheiro vivo."],
+["credit card","cartão de crédito","I paid for the flight with my credit card.","a card that lets you pay later","Paguei o voo com o meu cartão de crédito."],
+["transfer","transferência","I sent the transfer to the wrong Carlos, and he says thank you.","money moved from one account to another","Mandei a transferência para o Carlos errado, e ele agradece."],
+["counter","balcão","Please put your coins on the counter, not in my hand, they're sticky.","the long flat surface where you pay","Por favor, coloque suas moedas no balcão, não na minha mão, elas estão grudentas."],
+["squeeze","apertar, espremer","If we squeeze all these bags into one suitcase, we won't pay extra.","to press into a small space","Se a gente espremer essas bolsas todas numa mala só, não vai pagar a mais."],
+["absolute","absoluto","Thirty dollars for one candle? That's absolute madness.","complete, total","Trinta dólares numa vela? Isso é uma loucura absoluta."],
+["gear","equipamento","He spent all his savings on camping gear and then stayed home.","the things needed for an activity","Ele gastou todas as economias em equipamento de camping e depois ficou em casa."],
+["harmless","inofensivo","One look at the shoe store is harmless. Leave your card with me.","unable to cause damage","Uma olhadinha na loja de sapatos é inofensiva. Deixe seu cartão comigo."],
+["purchase","compra","Keep the receipt as proof of purchase, in case the kettle explodes.","something bought, or the act of buying","Guarde o recibo como comprovante de compra, caso a chaleira exploda."],
+["dozen","dúzia","I asked for a dozen eggs, and there are eleven and a feather.","a group of twelve","Pedi uma dúzia de ovos, e vieram onze e uma pena."],
+["firm","firma, escritório","My aunt works for a law firm and reads menus like contracts.","a business company","Minha tia trabalha numa firma de advocacia e lê cardápios como se fossem contratos."],
+["instant","instantâneo","It was an instant success: we sold all the lemonade in five minutes.","happening immediately","Foi um sucesso instantâneo: vendemos toda a limonada em cinco minutos."],
+["frame","moldura, porta-retrato","The picture cost two dollars, and the frame cost twenty.","the border around a picture","A foto custou dois dólares, e a moldura custou vinte."],
+["spin","girar","Spin the wheel once: you can win a discount or a rubber chicken.","to turn around quickly","Gire a roleta uma vez: você pode ganhar um desconto ou uma galinha de borracha."],
+["financial","financeiro","My financial plan is to find money in old coat pockets.","connected with money","Meu plano financeiro é achar dinheiro em bolso de casaco velho."],
+["triple","triplicar","The shop near the stadium will triple the price of water on game day.","to multiply by three","A loja perto do estádio costuma triplicar o preço da água em dia de jogo."],
+["commercial","comercial (de TV)","I bought that mop because the dog in the commercial looked so happy.","an advertisement on TV or radio","Comprei aquele esfregão porque o cachorro do comercial parecia tão feliz."],
+["initial","inicial","The initial price is low. Then come the fees.","at the beginning","O preço inicial é baixo. Depois vêm as taxas."],
+["stall","barraca (de feira)","The cheese stall at the market gives away samples, so I shop slowly.","a small open shop at a market","A barraca de queijo da feira dá amostras, então faço compras bem devagar."],
+["lane","faixa, fila (de caixa)","Why do I always choose the slowest lane at the supermarket?","a narrow path or line","Por que eu sempre escolho a fila mais lenta do supermercado?"],
+["range","variedade, linha","This store sells a wide range of phones, from cheap to ridiculous.","a variety of things of one type","Esta loja vende uma grande variedade de celulares, do barato ao ridículo."],
+["bonus","bônus","If I get my bonus this year, we're finally replacing that sofa.","extra money on top of your pay","Se eu receber meu bônus este ano, finalmente vamos trocar aquele sofá."],
+["proper","de verdade, apropriado","That's a snack, not a proper dinner.","real and good enough","Isso é um lanche, não um jantar de verdade."],
+["individual","individual, avulso","It's cheaper to buy the pack than each individual bottle.","single, separate","Sai mais barato comprar o pacote do que cada garrafa individual."],
+["cabinet","armário (com portas)","The bank statements are locked in the metal cabinet, and nobody has the key.","a piece of furniture with shelves and doors","Os extratos estão trancados no armário de metal, e ninguém tem a chave."],
+["image","imagem","The bank wants a friendly image, so there's a puppy on the fee list.","the impression a company gives","O banco quer uma imagem simpática, então tem um filhote na tabela de taxas."],
+["ton","um monte, tonelada","I saved a ton of money by cutting my own hair, and you can tell.","a very large amount","Economizei um monte de dinheiro cortando meu próprio cabelo, e dá para perceber."],
+["district","bairro, distrito","Rents in the business district are so high that even the pigeons have left.","an area of a city","Os aluguéis no distrito comercial são tão altos que até os pombos foram embora."],
+["properly","direito","Count your change properly before you walk away.","in a correct and careful way","Conte o troco direito antes de ir embora."],
+["remote","controle remoto","The TV was a bargain, but the remote is sold separately.","the device that controls a TV from a distance","A TV foi uma pechincha, mas o controle remoto é vendido à parte."],
+["scale","balança","Put the apples on the scale, and take your elbow off it!","a machine that weighs things","Ponha as maçãs na balança, e tire o cotovelo de cima!"],
+["fully","totalmente, completamente","The ticket is fully refundable, except for the part you paid.","completely","O ingresso é totalmente reembolsável, menos a parte que você pagou."],
+["aisle","corredor (de loja)","The cereal's in aisle five, right above the screaming child.","a passage between shelves","O cereal fica no corredor cinco, bem em cima da criança aos berros."],
+["lobby","saguão","The cash machine is in the hotel lobby, behind the giant plant.","the entrance hall of a building","O caixa eletrônico fica no saguão do hotel, atrás da planta gigante."],
+["madam","senhora (formal)","Will that be cash or card, madam?","a very polite way to speak to a woman","Vai ser dinheiro ou cartão, senhora?"],
+["kit","kit","The repair kit costs more than the bike.","a set of tools or things for one purpose","O kit de conserto custa mais que a bicicleta."],
+["constant","constante","The constant emails from that shop make me want to buy nothing, ever.","happening all the time","Os e-mails constantes daquela loja me dão vontade de nunca mais comprar nada."],
+["necessarily","necessariamente","Expensive isn't necessarily better. Look at this five-dollar umbrella!","in every case","Caro não é necessariamente melhor. Olhe este guarda-chuva de cinco dólares!"],
+["combination","combinação","I've forgotten the combination of my own money box.","the series of numbers that opens a lock","Esqueci a combinação do meu próprio cofrinho."],
+["bank statement","extrato bancário","My bank statement says I order pizza twelve times a month.","a list of money in and out of your account","Meu extrato bancário diz que peço pizza doze vezes por mês."],
+["hidden costs","custos escondidos","A free puppy has hidden costs, starting with your shoes.","extra expenses you don't see at first","Um filhote de graça tem custos escondidos, a começar pelos seus sapatos."],
+["pay in installments","pagar em parcelas","Can I pay in installments, or do you want it all today?","to pay a little each month","Posso pagar em parcelas, ou vocês querem tudo hoje?"],
+["price tag","etiqueta de preço","I loved the dress until I turned over the price tag.","the label that shows what something costs","Adorei o vestido até virar a etiqueta de preço."],
+["on a tight budget","com o orçamento apertado","We're on a tight budget, so the wedding cake is one big pancake.","with very little money to spend","Estamos com o orçamento apertado, então o bolo de casamento é uma panqueca gigante."],
+["cost an arm and a leg","custar os olhos da cara","Don't drop my glasses, they cost an arm and a leg!","to be extremely expensive","Não derrube meus óculos, eles custaram os olhos da cara!"],
+["exchange rate","taxa de câmbio","The exchange rate is so bad today that I'll just look at the souvenirs.","how much one currency is worth in another","A taxa de câmbio está tão ruim hoje que só vou olhar as lembrancinhas."],
+["out of pocket","sair do meu bolso","The insurance didn't pay, so I'm two hundred dollars out of pocket.","having lost your own money","O seguro não pagou, então saíram duzentos dólares do meu bolso."],
+["small print","letras miúdas","Read the small print before you sign, or they may keep your sofa.","the details of a contract in tiny letters","Leia as letras miúdas antes de assinar, ou eles podem ficar com o seu sofá."]
 ],
 "chunks":[
 ["Is that your best price?","Esse é o seu melhor preço?"],
@@ -66,12 +118,20 @@
 ["What is Leo up to in this scene?",["Acting as Ms. Reed so Grace can practice","Selling Grace a calculator","Asking for a job at the café"],""],
 ["Why does Grace say no to paying a year in advance?",["She would have to borrow money.","She doesn't have a bank.","She wants to pay by card."],""],
 ["What does Grace ask for in return for ten percent?",["Money for the roof","A new phone","Free muffins"],""]
-]},
+]
+},
 "pattern":{
 "name":"as long as, provided that, unless, in case",
 "en":"As long as and provided that mean only if. Unless means if not. In case is for something that might happen, so you prepare now.",
 "pt":"As long as e provided that são o nosso \"desde que\". Unless é \"a menos que\" e já é negativo, então não coloque not depois sem necessidade. In case é \"caso\" no sentido de prevenção: leve o guarda-chuva caso chova. Depois de todos eles, para falar do futuro, use o presente.",
-"table":[["You can go as long as you're back by ten.","Pode ir desde que volte até as dez."],["I'll pay, provided that you drive.","Eu pago, desde que você dirija."],["We'll close unless we sell more.","Vamos fechar, a menos que a gente venda mais."],["Unless you hurry, you'll miss it.","Se você não correr, vai perder."],["Take cash in case the card fails.","Leve dinheiro caso o cartão falhe."],["I'll save this in case you need it.","Vou guardar isso caso você precise."]],
+"table":[
+["You can go as long as you're back by ten.","Pode ir desde que volte até as dez."],
+["I'll pay, provided that you drive.","Eu pago, desde que você dirija."],
+["We'll close unless we sell more.","Vamos fechar, a menos que a gente venda mais."],
+["Unless you hurry, you'll miss it.","Se você não correr, vai perder."],
+["Take cash in case the card fails.","Leve dinheiro caso o cartão falhe."],
+["I'll save this in case you need it.","Vou guardar isso caso você precise."]
+],
 "traps":[
 ["Unless you don't pay, we'll cancel.","Unless you pay, we'll cancel.","Unless já quer dizer \"se não\". Dois nãos mudam o sentido."],
 ["Take an umbrella in case it will rain.","Take an umbrella in case it rains.","Depois de in case, o futuro vai no presente."],
@@ -88,12 +148,152 @@
 ["As long as it ___ tomorrow, we'll have the picnic.",["doesn't rain","won't rain","not rain"]],
 ["The shop won't give you your money back ___ you have the receipt.",["unless","as long as","in case"]],
 ["Here's my number ___ you want to call.",["in case","unless","as long as not"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I've got little time and a few coins",
+"en":"Use a few and few with things you can count, and a little and little with things you can't. With a, it means some. Without a, it means not enough. Advice, information, money and news are uncountable: a piece of advice, the news is good.",
+"pt":"A few coins são algumas moedas; few coins são poucas, quase nada. A mesma diferença vale para a little e little, que acompanham o que não se conta, como tempo e dinheiro. Cuidado com advice, information e news: em português têm plural, em inglês não. Um conselho é a piece of advice, e a notícia é boa é the news is good. Para falar de uma grande quantidade de algo que não se conta, use a great deal of.",
+"table":[
+["I've got a few coins left.","Ainda tenho algumas moedas."],
+["Few people read the small print.","Pouca gente lê as letras miúdas."],
+["There's a little money in my account.","Tem um dinheirinho na minha conta."],
+["We have very little time.","Temos pouquíssimo tempo."],
+["Can I give you a piece of advice?","Posso te dar um conselho?"],
+["The news is better than we expected.","As notícias são melhores do que a gente esperava."],
+["The majority of customers pay online.","A maioria dos clientes paga pela internet."],
+["It saves a great deal of money.","Isso economiza muito dinheiro."]
+],
+"traps":[
+["The bank gave me an advice.","The bank gave me some advice.","Advice não se conta: some advice ou a piece of advice."],
+["I have few money this month.","I have little money this month.","Money não se conta: little, e não few."],
+["The informations on the bill are wrong.","The information on the bill is wrong.","Information não tem plural, e o verbo fica no singular."]
+],
+"drills":[
+["I can lend you ___ dollars until Friday.",["a few","a little","few of"]],
+["Don't rush. We still have ___ time before the bank closes.",["a little","a few","few"]],
+["I'm broke, and ___ friends can lend me anything. They're all broke too.",["few","little","a little of"]],
+["The news about the rent ___ not good.",["is","are","have"]],
+["She gave me a useful ___ of advice: always count your change.",["piece","unit","one"]],
+["The majority of the stalls ___ cash only.",["take","takes it","taking"]],
+["It takes a great deal of ___ to save that much.",["patience","patiences","patient people"]],
+["A: How much luggage did you take? B: Very ___. Just one backpack.",["little","few","a few"]],
+["How ___ dozens of eggs did the bakery order?",["many","much","more of"]],
+["This ___ is too expensive for such a small kitchen.",["furniture","furnitures","furniture piece of"]],
+["I'd rather you ___ spend all your bonus on the first day.",["didn't","aren't","doesn't"]],
+["You can't make a purchase like that with so ___ money in your account.",["little","few","less of"]]
+],
+"change":[
+{
+"do":["Say it with a few or a little.","Diga com a few ou a little."],
+"items":[
+["I have some coins.",["I have a few coins."]],
+["I have some cash.",["I have a little cash."]],
+["We bought some chairs.",["We bought a few chairs."]]
+]
+},
+{
+"do":["Say it with little or few: not enough. Start with: There is... or There are...","Diga que é pouco, com little ou few. Comece com: There is... ou There are..."],
+"items":[
+["There isn't much hope.",["There is little hope.","There is very little hope."]],
+["There aren't many cheap apartments in this district.",["There are few cheap apartments in this district.","There are very few cheap apartments in this district."]],
+["There isn't much room in the cabinet.",["There is little room in the cabinet.","There is very little room in the cabinet."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Just a few, or Just a little.","Responda: Just a few ou Just a little."],
+"items":[
+["How many coins do you need?","Just a few.","Só algumas."],
+["How much milk do you want?","Just a little.","Só um pouco."],
+["How many bags did you bring?","Just a few.","Só algumas."],
+["How much money did you spend?","Just a little.","Só um pouco."],
+["How many questions do you have?","Just a few.","Só algumas."],
+["How much help do you need?","Just a little.","Só um pouco."],
+["How many stalls did you visit?","Just a few.","Só algumas."],
+["How much sugar do you take?","Just a little.","Só um pouco."]
+]
+}
+},
+{
+"name":"Whatever you offer, the answer is no",
+"en":"Whatever means it doesn't matter what, and whoever, wherever, whenever and whichever work the same way. No matter goes with what, who, where or how. To talk about amounts or qualities, say however much or no matter how expensive.",
+"pt":"É o nosso não importa o que, seja quem for, onde quer que. Em português o verbo vai para o subjuntivo: o que quer que você ofereça. Em inglês ele fica no presente simples comum: whatever you offer. Por mais caro que seja é no matter how expensive it is, com o adjetivo logo depois de how. Whichever é qualquer que seja, entre opções já conhecidas.",
+"table":[
+["Whatever you offer, the answer is no.","Não importa o que você ofereça, a resposta é não."],
+["Whoever broke the frame has to pay.","Quem quer que tenha quebrado a moldura tem que pagar."],
+["Wherever you shop, check the price.","Onde quer que você compre, confira o preço."],
+["Whenever I go there, I spend too much.","Toda vez que vou lá, gasto demais."],
+["Take whichever lane is shorter.","Pegue a fila que estiver menor."],
+["No matter what I say, he buys it.","Não importa o que eu diga, ele compra."],
+["No matter how cheap it is, don't.","Por mais barato que seja, não compre."],
+["However hard I try, I can't save.","Por mais que eu tente, não consigo guardar dinheiro."]
+],
+"traps":[
+["No matter what you do it, the fee stays.","No matter what you do, the fee stays.","O what já é o objeto de do. O it sobra."],
+["No matter how is expensive, she wants it.","No matter how expensive it is, she wants it.","Por mais caro que seja: no matter how, o adjetivo, e depois sujeito e verbo."],
+["Whatever you will choose, it's the same price.","Whatever you choose, it's the same price.","Depois de whatever, o futuro se diz com o presente."]
+],
+"drills":[
+["___ you pay, by card or in cash, keep the receipt.",["However","Who","Whose"]],
+["___ found my wallet in the lobby, thank you!",["Whoever","Whenever","However"]],
+["___ expensive the jacket is, Dad says he got a bargain.",["However","Whatever","Whoever"]],
+["You can have ___ of the two bikes you like.",["whichever","whoever","however"]],
+["No ___ how many times I count it, five dollars are missing.",["matter","problem","care"]],
+["___ you go in this mall, somebody wants to spray perfume on you.",["Wherever","Whoever","Whichever"]],
+["___ my sister gets her allowance, it's gone the same afternoon.",["Whenever","Whatever","Whoever"]],
+["He'll eat ___ you put in front of him, as long as it's free.",["whatever","however","whenever"]],
+["Whatever the seller ___, don't pay more than twenty dollars.",["says","will say","say"]],
+["A: Which day should I call the bank? B: ___ one you like.",["Whichever","However","Whoever"]],
+["No matter ___ carefully I plan, there's always a hidden cost.",["how","what","which"]],
+["I only bought a ___ things, and the bill is already huge.",["few","little","bit of"]]
+],
+"change":[
+{
+"do":["Say it with whatever, whoever or wherever. Start with that word.","Diga com whatever, whoever ou wherever. Comece com essa palavra."],
+"items":[
+["It doesn't matter what he sells. I'm not interested.",["Whatever he sells, I'm not interested."]],
+["It doesn't matter where you park. You have to pay.",["Wherever you park, you have to pay."]],
+["It doesn't matter who calls. Don't give your password.",["Whoever calls, don't give your password."]]
+]
+},
+{
+"do":["Say it with No matter how...","Diga com No matter how..."],
+"items":[
+["It's very cheap, but I don't need it.",["No matter how cheap it is, I don't need it.","I don't need it, no matter how cheap it is."]],
+["You're very tired, but count the money again.",["No matter how tired you are, count the money again.","Count the money again, no matter how tired you are."]],
+["The offer is very good, but read the small print.",["No matter how good the offer is, read the small print.","Read the small print, no matter how good the offer is."]]
+]
+}
+],
+"oral":{
+"do":["Say that you don't mind: Whatever you... is fine.","Diga que tanto faz para você: Whatever you..."],
+"items":[
+["Can I order soup?","Whatever you order is fine.","O que você pedir está ótimo."],
+["Can I wear jeans?","Whatever you wear is fine.","O que você usar está ótimo."],
+["Can I cook pasta?","Whatever you cook is fine.","O que você cozinhar está ótimo."],
+["Can I buy a red frame?","Whatever you buy is fine.","O que você comprar está ótimo."],
+["Can I bring some fruit?","Whatever you bring is fine.","O que você trouxer está ótimo."],
+["Can I pick a movie?","Whatever you pick is fine.","O que você escolher está ótimo."],
+["Can I do something different?","Whatever you do is fine.","O que você fizer está ótimo."],
+["Can I pay with coins?","Whatever you pay with is fine.","O que você usar para pagar está ótimo."]
+]
+}
+}
+],
 "sound":{
 "name":"Thirteen or thirty?",
 "en":"In -teen numbers, stress the end and say a clear t and n. In -ty numbers, stress the start. In thirty, forty, eighty and ninety the t sounds almost like a quick d.",
 "pt":"Em thirTEEN a força vai no fim e o n aparece: encoste a língua. Em THIRty a força vai no começo e o final é curto. Antes de outra palavra, como em thirteen dollars, a força de thirteen pode passar para o começo, então preste atenção no n. Em thirty, forty e eighty esse t soa quase como o r de \"cara\" (em ninety soa como um d leve), mas em fifty e sixty ele continua t. Em inglês dos Estados Unidos, o ponto separa decimais (1.15) e a vírgula separa milhares (2,014), o contrário do Brasil.",
-"pairs":[["a dollar fifteen","a dollar fifty"],["thirteen percent","thirty percent"],["two thousand fourteen","two thousand forty"],["four sixteen","four sixty"],["eighteen dollars","eighty dollars"],["nineteen thousand","ninety thousand"]],
+"pairs":[
+["a dollar fifteen","a dollar fifty"],
+["thirteen percent","thirty percent"],
+["two thousand fourteen","two thousand forty"],
+["four sixteen","four sixty"],
+["eighteen dollars","eighty dollars"],
+["nineteen thousand","ninety thousand"]
+],
 "say":["It's thirty.","No, thirteen.","The bill is eighteen dollars, not eighty.","We offered fifteen percent, but she wanted fifty.","Between two thousand fourteen and two thousand forty, the rent may go up sixty percent."]
 },
 "story":{
@@ -110,11 +310,442 @@
 ["What was Lucía's trick?",["She charged him for living at home.","She washed the dishes herself.","She paid him with a credit card."],""],
 ["What did they agree on in the end?",["Thirty pesos and no rent","Forty pesos and rent","Twenty pesos, as before"],""],
 ["What is Emilio's job now?",["He works for a union.","He sells breakfasts.","He works for his mother."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"ad",
+"title":"The free phone",
+"intro":["On the radio, a cheerful voice advertises a free phone. A second voice has to read the small print. Find out what \"free\" means here.","No rádio, uma voz animada anuncia um celular de graça. Uma segunda voz precisa ler as letras miúdas. Descubra o que \"free\" quer dizer aqui."],
+"people":{"Announcer":"maya","Small Print Voice":"sam"},
+"before":[
+["small print","letras miúdas"],
+["fee","taxa"],
+["contract","contrato"],
+["charger","carregador"],
+["sold separately","vendido separadamente"]
+],
+"lines":[
+["Announcer","Are you tired of your old phone? The cracked screen? The battery that dies at lunchtime?",""],
+["Announcer","This week only, Bright Mobile is giving you a brand new phone, absolutely free! Yes, free!",""],
+["Small Print Voice","Free phone requires a twenty-four month contract at thirty dollars a month, plus an activation fee of twenty-five dollars.",""],
+["Announcer","Wow. Um, that was fast. Anyway! Take amazing pictures of your family, your dog, your lunch!",""],
+["Small Print Voice","Camera is included. Saving your pictures is not. Picture storage, four dollars a month, whether you take pictures or not.",""],
+["Announcer","Whether I... right. Call anyone, any time, anywhere in the country!",""],
+["Small Print Voice","Anywhere means selected districts. Whoever lives outside a selected district should walk toward one.",""],
+["Announcer","Walk toward one?",""],
+["Small Print Voice","Please don't interrupt the small print. Interruptions are billed by the second.",""],
+["Announcer","You can't bill me, I work here. Now, listeners, the best part. Every new customer gets a beautiful leather case!",""],
+["Small Print Voice","The case is also the charger. The case is sold separately. Thirty-nine dollars.",""],
+["Announcer","Hold on. The charger is the case?",""],
+["Small Print Voice","Correct.",""],
+["Announcer","So without the case, you can't charge the free phone.",""],
+["Small Print Voice","The phone arrives with a small amount of battery. Enjoy it fully.",""],
+["Announcer","Can we stop the music for a second? How long is a small amount?",""],
+["Small Print Voice","No matter what you're doing, approximately eleven minutes.",""],
+["Announcer","Eleven minutes! And if somebody wants to give it back?",""],
+["Small Print Voice","Customers may return the phone at any time during the first hour.",""],
+["Announcer","The first hour after what?",""],
+["Small Print Voice","After we mail it.",""],
+["Announcer","It takes five days to get there!",""],
+["Small Print Voice","Seven. We're very busy.",""],
+["Announcer","Okay, I'm doing the math. Thirty times twenty-four is seven hundred and twenty. Plus twenty-five, plus storage, plus the case...",""],
+["Small Print Voice","Eight hundred and eighty dollars. Paper bill, two dollars a month extra. No paper bill, one dollar a month for not receiving it.",""],
+["Announcer","So what does the free phone cost, if you're on a tight budget?",""],
+["Small Print Voice","Nothing.",""],
+["Announcer","Nothing!",""],
+["Small Print Voice","The phone costs nothing. Everything near the phone costs something.",""],
+["Announcer","I can't read this. I really can't. My aunt listens to this station.",""],
+["Small Print Voice","Is your aunt interested in a second line? Family plan, only twenty-eight dollars a month.",""],
+["Announcer","Leave my aunt alone! Do you even have one of these phones yourself?",""],
+["Small Print Voice","...I did.",""],
+["Announcer","Did?",""],
+["Small Print Voice","I signed last March. I didn't read this part. Somebody else was doing this job, and he talked very fast.",""],
+["Announcer","Oh, you poor thing. How many months have you got left?",""],
+["Small Print Voice","Fifteen. And I can't get out early. The cancellation fee is higher than what's left.",""],
+["Announcer","Listeners, I was supposed to say \"Hurry, hurry!\" at this point. Don't. Take it home, read it, sleep on it.",""],
+["Small Print Voice","Listening to the previous advice is not part of this offer.",""],
+["Announcer","Whose side are you on?",""],
+["Small Print Voice","Whoever pays me by the word.",""],
+["Announcer","And the announcer's fee?",""],
+["Small Print Voice","Not included.",""]
+],
+"gist":[
+["How does the announcer deal with the second voice at first?",["She tries to go on sounding cheerful","She agrees with everything he reads out","She asks the listeners not to believe him"],"Como a locutora lida com a segunda voz no começo?"],
+["How does the announcer feel by the end?",["She doesn't want people to rush into it.","She wants to buy the phone for her aunt.","She is proud of how well the offer sounds."],"Como a locutora se sente no final?"]
+],
+"detail":[
+["What do you need to do to get the free phone?",["Sign a two year contract with a monthly price","Pay for the phone in twenty-four small parts","Give your old phone back to the company"],"O que é preciso fazer para ganhar o celular de graça?",0,3],
+["What do you pay for even if you don't use it?",["A place to keep your pictures","Calls to faraway districts","A camera for the new phone"],"Pelo que você paga mesmo sem usar?",4,8],
+["What is the problem with the case?",["You need it to charge the phone, and it costs extra.","It's made for a different model of phone.","It breaks the battery after about eleven minutes."],"Qual é o problema da capinha?",9,16],
+["Why is it almost impossible to return the phone?",["The time to return it ends before it arrives.","The company doesn't open for the first five days.","You have to take it back to a shop far away."],"Por que é quase impossível devolver o celular?",17,22],
+["What do we learn about the two year cost?",["It's far more than zero, with extras still to add.","It's zero if you don't ask for paper bills.","It's lower for people in the same family."],"O que descobrimos sobre o custo em dois anos?",23,28],
+["What does the second voice admit?",["He has one of these contracts and can't get out.","He has never actually seen one of these phones.","He canceled his contract and paid a large fee."],"O que a segunda voz admite?",29,36]
+],
+"catch":[
+[4,"Camera is included"],
+[11,"Hold on"],
+[17,"give it back"],
+[25,"does the free"],
+[34,"I signed"],
+[36,"what's left"]
+],
+"fast":[
+[36,"get out early","gué-dáu-târ-li","O t de get e o de out ficam entre vogais e viram sons rápidos, como o r de caro."],
+[15,"for a second","fâr-a-sé-kând","For e a ficam fracos e ligados antes de second."],
+[17,"give it back","guí-vit-bék","Give it sai junto, e o t de it quase não tem sopro antes do b."]
+],
+"talk":[
+["Have you ever signed up for something free that turned out to cost money?","","Once I signed up for a free month of an exercise app. I forgot about it completely, and they charged me for five months before I noticed it on my bank statement. Now I put a reminder on my phone the same day.",""],
+["Do you read the small print before you accept something?","","To be honest, hardly ever. When an app asks me to accept the terms, I just tap yes. But for anything with a contract or a monthly payment, I make my sister read it with me, because she finds everything.",""]
+]
+},
+{
+"kind":"shopping",
+"title":"The clock and the dog",
+"intro":["At a flea market, Grace finds an old clock. She has a plan for getting a better price. Find out what goes wrong with it.","Numa feira de usados, a Grace encontra um relógio velho. Ela tem um plano para conseguir um preço melhor. Descubra o que dá errado."],
+"people":{"Grace":"grace","Seller":"walter"},
+"before":[
+["flea market","feira de coisas usadas"],
+["bargain","pechinchar"],
+["stall","barraca"],
+["walk away","ir embora"],
+["leash","guia (de cachorro)"]
+],
+"lines":[
+["Grace","Morning. Sorry, how much is the clock? The wooden one, at the back of your stall.",""],
+["Seller","That beauty? Sixty dollars.",""],
+["Grace","Sixty! Duke, did you hear that? Sit. Does it actually work?",""],
+["Seller","It's right twice a day, guaranteed.",""],
+["Grace","So it doesn't work.",""],
+["Seller","It's resting. A little oil, a little love, it'll tick like new.",""],
+["Grace","Right, Duke. Watch me bargain. Rule one, always be ready to walk away.",""],
+["Seller","Are you talking to the dog?",""],
+["Grace","He's my advisor. He's very tough with prices.",""],
+["Grace","It's got a scratch down one side, and the little door's loose. I'll give you fifteen.",""],
+["Seller","Fifteen? Ma'am, the frame alone is worth forty. My own father kept that clock in his front room.",""],
+["Grace","There's a price tag on the bottom from another shop. It says eight dollars.",""],
+["Seller","...My father was a careful shopper.",""],
+["Grace","So your father carefully paid eight dollars?",""],
+["Seller","He carefully left it to me, and I carefully want sixty. This is a flea market, not a museum.",""],
+["Grace","Twenty. And that's me being generous, because I'm on a tight budget this month.",""],
+["Seller","Everybody at this market is on a tight budget. That's why we're standing in a parking lot on a Sunday. Fifty.",""],
+["Grace","Twenty-five. That's all I brought.",""],
+["Seller","Your coat pocket's jingling with coins.",""],
+["Grace","That's for the bus. Fine. Whatever you say, I'm not paying fifty for a sleeping clock. Thank you anyway.",""],
+["Seller","All right. You have a nice day.",""],
+["Grace","I'm going. I'm walking.",""],
+["Seller","I can see that. Watch the cables.",""],
+["Grace","You may not get another offer, you know.",""],
+["Seller","I've had the thing since spring. I'm used to not getting offers. Bye now!",""],
+["Seller","...Ma'am? Ma'am! Come back! Ma'am in the green coat!",""],
+["Grace","Ha! I knew it. Yes? Have you changed your mind?",""],
+["Seller","You forgot somebody.",""],
+["Grace","Oh, no. Duke!",""],
+["Seller","His leash is around my table leg, and his head is in my lunch.",""],
+["Grace","Duke, drop it. Drop it! I'm terribly sorry. What was it?",""],
+["Seller","Chicken sandwich. A very good one. My wife makes it.",""],
+["Grace","Well, obviously I'll pay for the sandwich.",""],
+["Seller","Obviously. Five dollars.",""],
+["Grace","Five dollars, fine. Come on, Duke. Up. Why won't you move?",""],
+["Seller","He likes it here. There may be a second sandwich.",""],
+["Grace","Is there?",""],
+["Seller","There is, and he's staring right at it. Tell you what. Thirty-five for the clock, and I forget about lunch.",""],
+["Grace","Thirty, and you keep the second sandwich safe.",""],
+["Seller","Thirty-five, lunch included, and I'll carry it to your car.",""],
+["Grace","I came on the bus.",""],
+["Seller","Then I'll carry it to the bus stop. You've got your hands full with him.",""],
+["Grace","...Thirty-five. Between you and me, I'd have paid forty at the start.",""],
+["Seller","Between you and me, I'd have taken twenty an hour ago. I still had a sandwich then.",""],
+["Grace","So hunger raises your prices.",""],
+["Seller","Ask your dog. Now, do you want the key for it? The key's extra.",""]
+],
+"gist":[
+["What is Grace's plan?",["To get a lower price by starting to leave","To make the seller feel sorry for the dog","To buy two things for the price of one"],"Qual é o plano da Grace?"],
+["Why does the seller call her back?",["She has left her dog behind.","He has decided to accept her offer.","She has dropped money from her coat."],"Por que o vendedor a chama de volta?"]
+],
+"detail":[
+["What do we find out about the clock?",["It doesn't work at the moment.","It's been repaired with oil.","It loses a few minutes a day."],"O que descobrimos sobre o relógio?",0,7],
+["How does Grace show that the seller's story is doubtful?",["She finds a much lower price on the bottom.","She recognizes the clock from her own family.","She points out that the wood is not real."],"Como a Grace mostra que a história do vendedor é duvidosa?",9,16],
+["How does the seller react when she walks away?",["He calmly says goodbye and lets her go.","He immediately offers her a lower price.","He gets angry because she wasted his time."],"Como o vendedor reage quando ela vai embora?",19,24],
+["What has the dog been doing?",["Eating the seller's lunch","Chewing on a table leg","Guarding the old clock"],"O que o cachorro estava fazendo?",25,31],
+["What does the seller finally offer to do for thirty-five dollars?",["Forget the sandwich and carry the clock","Drive the clock to her house himself","Add a second clock and the sandwich"],"O que o vendedor se oferece para fazer por trinta e cinco dólares?",34,41],
+["What does the seller confess at the end?",["He'd have sold it for less before lunch time.","He'd never owned the clock before that day.","He'd have given her the key for nothing."],"O que o vendedor confessa no final?",42,45]
+],
+"catch":[
+[9,"give you"],
+[17,"all I brought"],
+[22,"Watch the"],
+[30,"terribly sorry"],
+[34,"won't you"],
+[42,"I'd have paid"]
+],
+"fast":[
+[0,"how much is the","ráu-mâ-tchiz-dha","Much is se liga: o som de tch passa para o is."],
+[19,"not paying fifty","nát-pêi-ing-fíf-ti","O t de not fica preso antes do p, sem soltar o ar."],
+[34,"won't you","uôun-tchiu","O t de won't com o y de you vira tch."]
+],
+"talk":[
+["Do you like bargaining, or would you rather pay the price on the tag?","","I'd rather just pay. My mom's amazing at bargaining, and she can get a discount on almost anything, but I feel embarrassed. The one time I tried it, at a street stall, I ended up offering more than the price.",""],
+["What's the best thing you've ever bought second hand?","","I bought a used bike from a neighbor for very little. It was ugly and one brake didn't work, but I had it fixed and I've been riding it to work for two years. It's probably the best money I've ever spent.",""]
+]
+}
+],
+"reading":{
+"kind":"contract",
+"title":"Read this before you sweat",
+"voice":"george",
+"text":[
+["TIDEWATER FITNESS CLUB. Membership Agreement. This agreement is between Tidewater Fitness, called \"the Club\" below, and the person who signs it, called \"the Member.\" Please read all of it, including the parts in small print, before you sign.",""],
+["1. Price. The monthly fee is $39. It is taken from the Member's bank account on the first day of each month. There is also a joining fee of $45, payable once, on the day of signing.",""],
+["2. Equipment fee. In the second month of membership, and every twelve months after that, the Club will take an additional $29 for the care and replacement of equipment. This fee is payable whether or not the Member uses any equipment.",""],
+["3. Minimum term. The Member agrees to remain a member for at least twelve months. After the twelfth month, the agreement continues from month to month until either side ends it.",""],
+["4. How to cancel. The Member must give thirty days' notice in writing, either by hand at the front desk or by mail. Notice given by telephone, by email, in a message to a trainer or by simply not coming will not be accepted. The monthly fee continues to be due during the notice period.",""],
+["5. Leaving early. A Member whose agreement ends before the minimum term is complete must pay an early leaving fee. It is equal to half of the monthly fee for every month that remains after the notice period. The full amount is due on the last day of membership.",""],
+["6. Exceptions. No early leaving fee is charged to a Member who moves more than thirty miles from the Club and provides proof of the new address, or to a Member whose doctor states in writing that exercise is not possible for six months or longer. Losing interest is not an exception. Neither is losing a training partner.",""],
+["7. Freezing the membership. Instead of canceling, the Member may freeze the agreement for up to three months in any year. The fee during a freeze is $8 a month. Frozen months do not count toward the minimum term, so a freeze moves the end date further away. A freeze cannot begin in the middle of a month or be requested after it has begun.",""],
+["8. Changes by the Club. The Club may change its opening hours and class timetable at any time. It may change the monthly fee after the twelfth month, provided that the Member is informed forty days in advance. A closure of fewer than fourteen days for repairs does not entitle the Member to any refund.",""],
+["9. Guests. The Member may bring one guest a month free of charge. The guest must sign a separate form. A guest who visits a second time in the same month pays $12, even if a different Member brought them the first time.",""],
+["10. Property. Lockers are provided for use during a visit only. The Club is not responsible for items that are lost or damaged, whatever their value and however they disappear. Anything left in a locker overnight will be removed and given to charity after two weeks.",""],
+["11. Payments that fail. If a payment is refused by the bank, a charge of $15 is added. The Member will not be admitted until the account is paid, but the monthly fee will continue as usual.",""],
+["12. Complaints. Complaints must be made in writing to the Manager. The Manager aims to reply within twenty working days.",""],
+["I have read, understood and accepted this agreement. Name, signature and date: ______","","I have read, understood and accepted this agreement. Name, signature and date."],
+["Note in pencil at the bottom of the display copy, in different handwriting: \"I joined on January 2nd, full of hope. I handed in my notice on February 28th. Get a calculator and read numbers two and five again. Also, the sauna has been out of order since the summer.\"",""]
+],
+"before":[
+["joining fee","taxa de matrícula"],
+["payable","a pagar"],
+["notice","aviso prévio"],
+["refund","reembolso"],
+["lockers","armários"],
+["charge","cobrança"]
+],
+"gist":[
+["What is this document for?",["To set out what a new member is agreeing to","To advertise a special price for January","To explain how to use the machines safely"],"Para que serve este documento?"],
+["What should a careful reader understand from it?",["Joining is much easier than getting out.","The club can raise its price in any month.","Members can stop paying if they stop going."],"O que um leitor atento deve entender com ele?"]
+],
+"detail":[
+["When does a new member first pay the extra money for equipment?",["In the month after the first one","On the day the agreement is signed","At the end of the first full year"],"Quando um novo membro paga pela primeira vez a taxa de equipamento?",2],
+["Which of these would count as a proper cancellation?",["A letter sent to the club by post","A clear email sent to the manager","A phone call to the front desk"],"Qual destes contaria como um cancelamento válido?",4],
+["A member gives notice on the last day of month two. How is the early leaving fee worked out?",["Half the fee for each of the nine months left after month three","The full fee for each of the ten months left after month two","Half the fee for one month only, to cover the notice period"],"Um membro avisa no último dia do segundo mês. Como se calcula a multa?",5],
+["Who could leave early without the extra fee?",["Someone who has moved far away and can prove it","Someone who has not visited the club for months","Someone whose gym friend has stopped going"],"Quem poderia sair antes sem pagar a multa?",6],
+["What is the hidden effect of freezing a membership?",["The member remains tied to the club for longer.","The member has to pay the joining fee again.","The member loses the right to cancel later."],"Qual é o efeito escondido de congelar o plano?",7],
+["What happens if the club shuts for ten days to repair the roof?",["Members get no money back.","Members get ten free days.","Members can end the agreement."],"O que acontece se a academia fechar dez dias para consertar o telhado?",8],
+["Why does the writer of the note tell readers to get a calculator?",["Leaving turned out to cost far more than they expected.","The monthly fee was different from the one on the contract.","The club had taken the joining fee from them twice."],"Por que quem escreveu o bilhete manda pegar uma calculadora?",14]
+],
+"truth":[
+["The joining fee has to be paid again every year.","","false","It is payable once, on the day of signing."],
+["A member can be charged for equipment without ever touching it.","","true","The fee is payable whether or not the member uses any equipment."],
+["The front desk is open twenty-four hours a day.","","not said","The agreement gives no opening hours."],
+["A guest can come free twice in one month if two different members bring them.","","false","The second visit costs money even if a different member brought them the first time."],
+["The person who wrote the pencil note tried to leave after about two months.","","true","They joined on January 2nd and gave notice on February 28th."]
+],
+"guess":[
+["additional",2,["extra","yearly","smaller"]],
+["remain",3,["stay","pay","return"]],
+["entitle",8,["give the right to","ask politely for","take money from"]],
+["admitted",11,["allowed to come in","asked to confess","charged a second time"]]
+],
+"talk":[
+["Do you usually read the small print before you accept something?","","Honestly, hardly ever. When an app asks me to accept the terms, I just click. But if money's involved, I try to read the part about canceling. I learned that the hard way with a music service. I thought it was free, and it was only free for a month.",""],
+["Is this agreement fair, in your opinion?","","Parts of it are normal, like paying during the notice period. But not accepting an email is ridiculous. They're obviously trying to make it hard to leave. And the equipment fee should just be included in the price. Otherwise the thirty-nine dollars is a bit misleading.",""]
+]
+},
+"writing":{
+"kind":"email",
+"title":["Two charges I never made","Duas cobranças que eu não fiz"],
+"situation":["Paulo Martin finds two strange charges on his bank statement. He writes to his bank to dispute them.","O Paulo Martin encontra duas cobranças estranhas no extrato. Ele escreve ao banco para contestá-las."],
+"model":[
+["Say which account and what the email is about.","Diga qual é a conta e o assunto do e-mail.","Dear Sir or Madam, I am writing to dispute two charges on my account ending in two seven five, which appear on my statement for June."],
+["List the charges with dates and amounts.","Liste as cobranças com datas e valores.","The first is a payment of $48 to a company called Bright Lane on June 6th. The second, on June 9th, is for $96 to the same company."],
+["Explain why they cannot be yours.","Explique por que não podem ser suas.","I do not recognize either of them. I have never bought anything from this firm, and whoever made these payments, it was not me. My card has been with me the whole time, and I have not given its details to anyone, as far as I know."],
+["Say what you have done already.","Diga o que você já fez.","As soon as I noticed the charges, I blocked the card in your app. I also searched my email for receipts and found none."],
+["Make clear requests with a time limit, and close.","Faça pedidos claros com prazo e encerre.","I would be grateful if you could refund the full amount of $144, send me a new card and confirm in writing within ten working days that the case is open. I have attached a copy of the statement with both lines marked. I look forward to hearing from you. Sincerely, Paulo Martin"]
+],
+"modelPt":"",
+"phrases":[
+["I am writing to dispute...","Escrevo para contestar..."],
+["... appear on my statement for...","... aparecem no meu extrato de..."],
+["I do not recognize...","Não reconheço..."],
+["I have never bought anything from...","Nunca comprei nada de..."],
+["As soon as I noticed..., I...","Assim que percebi..., eu..."],
+["I would be grateful if you could refund...","Agradeceria se pudessem devolver..."],
+["Please confirm in writing within... days.","Peço que confirmem por escrito em até... dias."],
+["I look forward to hearing from you.","Aguardo seu retorno."]
+],
+"correct":[
+["I found a strange charge in my bank statement.",["I found a strange charge on my bank statement."],"Num extrato é on a statement."],
+["I never did this purchase.",["I never made this purchase.","I never made that purchase.","I have never made this purchase.","I have never made that purchase."],"Fazer uma compra é make a purchase."],
+["I need some informations about this charge.",["I need some information about this charge.","I need information about this charge."],"Information é incontável e não tem plural."],
+["I want you to devolve my money.",["I want you to return my money.","I want you to refund my money.","I want you to refund me.","I want you to give my money back.","I want you to give me my money back.","I want you to give me back my money.","I want you to send my money back.","I want you to send me my money back."],"Devolver dinheiro é refund, return ou give back. Devolve quer dizer outra coisa: passar poderes adiante."],
+["I look forward to hear from you.",["I look forward to hearing from you."],"Depois de look forward to vem -ing."],
+["The bank charged me with a fee of $10.",["The bank charged me a fee of $10.","The bank charged me a $10 fee.","The bank charged me $10."],"Cobrar algo de alguém é charge someone something, sem with."]
+],
+"change":[
+{
+"do":["Make it a polite request. Start with: I would be grateful if you could...","Transforme num pedido educado. Comece com: I would be grateful if you could..."],
+"items":[
+["Cancel my card.",["I would be grateful if you could cancel my card."]],
+["Refund the fee.",["I would be grateful if you could refund the fee."]],
+["Look into this charge.",["I would be grateful if you could look into this charge.","I would be grateful if you could look into that charge."]]
+]
+},
+{
+"do":["Join them into one sentence. Start with: Whoever... or Whatever...","Junte numa frase só. Comece com: Whoever... ou Whatever..."],
+"items":[
+["It doesn't matter who used my card. It wasn't me.",["Whoever used my card, it wasn't me.","Whoever used my card wasn't me."]],
+["It doesn't matter what the company says. I didn't order anything.",["Whatever the company says, I didn't order anything."]],
+["It doesn't matter who you ask. The answer is the same.",["Whoever you ask, the answer is the same."]]
+]
+}
+],
+"plan":[
+["Which account, which statement and which charges?","Qual conta, qual extrato e quais cobranças?"],
+["Why are you sure they are wrong?","Por que você tem certeza de que estão erradas?"],
+["What have you already done about it?","O que você já fez a respeito?"],
+["What do you want back, and how soon?","O que você quer de volta, e em quanto tempo?"]
+],
+"task":["A phone company, a streaming service or an online store has charged you for something you never ordered or had already canceled. Write a formal email to dispute it.","Uma operadora, um serviço de streaming ou uma loja virtual cobrou de você algo que você não pediu ou já tinha cancelado. Escreva um e-mail formal para contestar."],
+"length":[140,190],
+"use":["I am writing to","On","I would be grateful","refund","attached"],
+"check":[
+["Does every charge have a date and an amount?","Toda cobrança tem data e valor?"],
+["Did you give only the last digits of any account number?","Você deu só os últimos números de qualquer conta?"],
+["Is the reason for the complaint easy to follow?","O motivo da contestação é fácil de acompanhar?"],
+["Is there a clear request and a time limit?","Há um pedido claro e um prazo?"],
+["Is it firm and still polite?","Está firme e ainda assim educado?"]
+],
+"sample":"Dear Customer Service,\n\nI am writing to question two payments taken by your music service after I had canceled my plan.\n\nOn March 10th, I canceled the family plan on your website and received an email saying that it would end on March 31st. However, $16 was charged on April 2nd, and the same amount again on May 2nd. Nobody in my home has used the service since March, as you will be able to see from your own records. I contacted your online chat on May 4th and was told to wait five days. I waited ten.\n\nI would be grateful if you could refund $32 to the card used for the payments, make sure that no further charges are made and send me written confirmation by May 20th. I have attached your cancellation email and a copy of both lines from my card statement. If the matter is not resolved by then, I will ask my bank to reverse the payments.\n\nSincerely,\nLinda Carter",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["At the car rental","Na locadora de carros"],
+"partner":"sam",
+"name":"Agent",
+"place":["You've just landed. You're at a car rental counter, the agent talks very fast and there's a line behind you.","Você acabou de desembarcar. Está no balcão de uma locadora, o atendente fala muito rápido e tem fila atrás de você."],
+"goal":["Find out what the extras cover, refuse some and get a better price.","Descubra o que os extras cobrem, recuse alguns e consiga um preço melhor."],
+"swap":["Welcome them, mention their small car, and offer to add the Total Peace package.","Say it includes windows, wheels, scratches and road assistance for 19 dollars daily, very popular.","Say basic insurance covers damage, but they pay the first 800 dollars.","Offer the Light option, 11 dollars daily, then a GPS device for 8.","Recommend paying for gas in advance: one price, however much they use.","Praise their experience, and offer the Light option again, eleven dollars daily.","Make a final offer of nine dollars a day, so the line moves.","Say everything is on the screen, and ask for questions before they sign.","Say one hour late is free, then it costs a whole day. Ask them to sign."],
+"turns":[
+["Hi there, welcome! I've got your small car. I'll just add our Total Peace package, okay?","",["Stop him and ask what it includes.",""],"Hold on a moment. What exactly does that package cover?",""],
+["Glass, tires, scratches, roadside help, the works. Only nineteen dollars a day. Most people take it.","",["Ask what you're covered for without it.",""],"And if I don't take it, what insurance have I already got with the basic price?",""],
+["Basic covers damage, but you'd pay the first eight hundred dollars out of pocket.","",["Decide which part you want, and ask its price.",""],"I don't need all of it. How much would it cost just to lower that amount?",""],
+["Well, there's our Light option, eleven a day. Now, how about a navigation kit for eight?","",["Refuse, with a reason.",""],"No, thank you. I've got a map on my phone, so that would be a waste of money.",""],
+["Sure. And you'll want to prepay the gas. No matter how much you use, it's one price.","",["Ask a question that shows the catch, or refuse.",""],"So if I bring it back half full, I still pay for a whole tank? I'll fill it up myself.",""],
+["Ha, you've done this before. Still thinking about that Light option? It's eleven a day.","",["Negotiate the price.",""],"Could you do it for less? I'm renting for five days, so there's surely a discount.",""],
+["For you, whatever keeps the line moving. Nine a day. That's my final offer.","",["Accept or not, and ask for the total.",""],"All right. What's the total for five days, with all the fees and taxes?",""],
+["It's all here on the screen. Any last questions before you sign?","",["Ask what happens if you bring the car back late.",""],"Is there any charge in the small print if I bring the car back a little late?",""]
+],
+"end":["One free hour, then it's a full day. Sign here, and drive safe!",""]
+},
+{
+"title":["Our trip, our money","Nossa viagem, nosso dinheiro"],
+"partner":"nina",
+"name":"Nina",
+"place":["You're planning a trip with Nina, a classmate or coworker. She's found a fancy hotel, and you've got less money than she has.","Você está planejando uma viagem com a Nina, que é da sua turma ou do seu trabalho. Ela achou um hotel chique, e você tem menos dinheiro que ela."],
+"goal":["Explain your budget without embarrassment and find a fair deal.","Explique o seu orçamento sem vergonha e achem um acordo justo."],
+"swap":["Announce a beautiful hotel with rooftop pool and breakfast, and ask about booking.","Say it costs 180 a night, but if you both share, it's nothing.","Say sorry, and suggest they repay you later for the three nights.","Agree, and ask the most they want to spend on the whole trip.","Say that is little for a hotel, and ask what they suggest.","Agree, but say you insist on having one elegant dinner.","Ask about common expenses, like taxis and supermarket food.","Agree, then offer to pay one night with your many hotel points.","Accept the deal, and suggest booking before it gets more expensive."],
+"turns":[
+["I've found the most gorgeous hotel! Pool on the roof, breakfast included. Should I book it?","",["Ask what it costs before you agree.",""],"It sounds lovely, but how much is it per night?",""],
+["A hundred and eighty, but we'd split it, so that's nothing, right?","",["Explain that it's too much for you.",""],"It's not nothing for me. I'm on a tight budget this month.",""],
+["Oh. I didn't think. But it's only three nights, and you could pay me back later?","",["Say no to owing money, and why.",""],"I'd rather not. Whatever I borrow now, I'll have to pay back next month.",""],
+["Okay, fair. So what's the most you'd be comfortable spending on the whole trip?","",["Give a limit and say what it has to cover.",""],"About three hundred dollars, and that has to cover the bus, food and a bed.",""],
+["Hmm, that doesn't leave much for a hotel. What would you suggest?","",["Suggest a cheaper place to stay.",""],"There's a nice hostel near the beach, or we could rent a small room with a kitchen.",""],
+["Fine, I can live with that. But honestly, I'm not giving up one fancy dinner.","",["Find a way that's fair to both of you.",""],"You have your dinner, and I'll join you for dessert. We each pay for what we order.",""],
+["And the shared stuff? Taxis, groceries, all that?","",["Propose how to share the costs.",""],"Let's split those equally and write everything down, so nobody has to remember.",""],
+["Deal. Tell you what, I've got a lot of hotel points. What if I used them for one night?","",["React, and say what you'd do in return.",""],"Are you sure? That's really kind. I'll make breakfast every morning, then.",""]
+],
+"end":["You've got yourself a deal. Let's book something before the prices go up.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you check your bank statement or try not to look?","","I look with one eye, and usually a few days late.",""],
+["What would you never buy second-hand?","","A mattress. Whatever the price, no thank you.",""],
+["Are you saving up for anything at the moment?","","A decent camera. At this rate I'll have it in a little over a year.",""],
+["Do you enjoy bargaining?","","Not at all. I offer a lower price and then apologize for it.",""],
+["What do you spend a little too much on?","","Snacks at the bus station. Somehow they don't feel like real money.",""],
+["Should kids get pocket money for doing chores?","","A little, maybe, but some things you do just because you live there.",""],
+["Would you lend money to a friend?","","A small amount that I could afford to forget about.",""],
+["Cash, card or phone?","","Phone for almost everything, and a few coins for the man who sells coconuts.",""]
+],
+"talk":{
+"topic":["The best or the worst thing I ever paid for","A melhor ou a pior compra da minha vida"],
+"points":[
+["What you bought and what it cost","O que comprou e quanto custou"],
+["Why you wanted it","Por que você queria"],
+["What happened to it","O que aconteceu com ela"],
+["Whether you'd buy it again","Se você compraria de novo"]
+],
+"useful":[
+["It cost me an arm and a leg.","Me custou os olhos da cara."],
+["I paid for it in installments.","Paguei parcelado."],
+["The price tag said...","A etiqueta dizia..."],
+["No matter how hard I tried,...","Por mais que eu tentasse,..."],
+["Looking back, it was worth every cent.","Olhando agora, valeu cada centavo."]
+],
+"model":"I'm Jack, a nineteen-year-old from Denver, and I'm still paying for a pair of shoes I don't own anymore. They were white. Extremely white. The price tag said a hundred and sixty dollars, which was most of my month, but the store said I could pay in six installments. It sounded like hardly anything. I wore them to impress a few people at a friend's party. Nobody looked down once. On the way home it poured, I took a shortcut across a soccer field, and by the middle I was in mud up to my ankles. My mom washed them with great care, and they came out gray and a size smaller. My little cousin wears them to do gardening. I've got two payments left. Every time the bank takes the money, I think of her, digging happily in my beautiful shoes.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Ask your parents for a bigger allowance and negotiate until you agree.","pt":"Peça aos seus pais uma mesada maior e negocie até chegarem a um acordo.","ask":["Why should we give you more money?","What will you do in return?","That's too much. What can we agree on?"],"model":"I know money doesn't grow on trees, but my expenses have gone up. The bus costs more, and I want to build up some savings. In return, I'll cook on Fridays, as long as somebody else does the dishes. I won't ask for extra cash unless it's an emergency. If sixty is too much, let's meet halfway. Fifty a week, provided that we talk about it again in June, in case prices change. It's worth every penny to have a happy kid. Do we have a deal?"},
-"adult":{"task":"Negotiate the rent with your landlord, who wants to raise it.","pt":"Negocie o aluguel com o proprietário, que quer aumentar.","ask":["I'm raising the rent by twenty percent. Is that a problem?","Why should I accept less?","What's your final offer?"],"model":"I'm afraid that's a bit steep. My income hasn't changed, and it's already hard to make ends meet. I've paid on time for three years, so there's real value in keeping me as a tenant. An empty apartment is an expense for you too. I could accept eight percent, as long as you fix the shower. I won't sign unless that's in writing. That's my final offer, but I'm open to a compromise on the terms. Shall we talk about it over coffee this week?"},
+"teen":{
+"task":"Ask your parents for a bigger allowance and negotiate until you agree.",
+"pt":"Peça aos seus pais uma mesada maior e negocie até chegarem a um acordo.",
+"ask":["Why should we give you more money?","What will you do in return?","That's too much. What can we agree on?"],
+"model":"I know money doesn't grow on trees, but my expenses have gone up. The bus costs more, and I want to build up some savings. In return, I'll cook on Fridays, as long as somebody else does the dishes. I won't ask for extra cash unless it's an emergency. If sixty is too much, let's meet halfway. Fifty a week, provided that we talk about it again in June, in case prices change. It's worth every penny to have a happy kid. Do we have a deal?"
+},
+"adult":{
+"task":"Negotiate the rent with your landlord, who wants to raise it.",
+"pt":"Negocie o aluguel com o proprietário, que quer aumentar.",
+"ask":["I'm raising the rent by twenty percent. Is that a problem?","Why should I accept less?","What's your final offer?"],
+"model":"I'm afraid that's a bit steep. My income hasn't changed, and it's already hard to make ends meet. I've paid on time for three years, so there's real value in keeping me as a tenant. An empty apartment is an expense for you too. I could accept eight percent, as long as you fix the shower. I won't sign unless that's in writing. That's my final offer, but I'm open to a compromise on the terms. Shall we talk about it over coffee this week?"
+},
 "role":["a customer who wants a better price for a used car","a seller who never wants to give a discount","negotiate the price, set your conditions and agree on a deal or walk away"]
 },
-"write":["Write a message asking for a discount or a refund.","Escreva uma mensagem pedindo um desconto ou um reembolso.","Hello, I paid your invoice for the two-day photography course last week. Unfortunately, the second day was canceled and we were only offered a video. The first class was worth every penny, but I don't think the video has the same value. I'd like a refund of half the fee, to my credit card. I'd also accept a discount on a future course, provided that it has no expiration date. I hope we can agree on a solution. Best regards, Renata"]
+"write":["Write a message asking for a discount or a refund.","Escreva uma mensagem pedindo um desconto ou um reembolso.","Hello, I paid your invoice for the two-day photography course last week. Unfortunately, the second day was canceled and we were only offered a video. The first class was worth every penny, but I don't think the video has the same value. I'd like a refund of half the fee, to my credit card. I'd also accept a discount on a future course, provided that it has no expiration date. I hope we can agree on a solution. Best regards, Renata"],
+"book":{
+"book":"The Weather Station",
+"chapter":"One warm room",
+"voice":"leo",
+"sofar":["At supper the truth came out about the fuel and the chief's eyes. There isn't enough diesel to heat the house until the ship comes in April.","No jantar, veio à tona a verdade sobre o combustível e os olhos da chefe. Não há diesel suficiente para aquecer a casa até o navio chegar, em abril."],
+"text":[
+["On Friday she kept it short. \"Mr. Baker, I can no longer read the instruments.\" It was almost word for word what she'd practiced, and her voice hardly shook. Then she added something that wasn't in the recording. \"A boat was damaged because of it.\"",""],
+["There was no cheerful noise from the other end. He asked how long, and she told him. He asked who else had known, and I said, \"Me.\" He was quiet for a bit and said that we'd talk about that. Marco took the microphone out of her hand and told him about the valve without being asked.",""],
+["Mr. Baker blew his nose for a long time, and I don't think it was only the cold. \"Diana,\" he said, \"you stubborn, stubborn woman. I've known you twenty years. You could have told me.\" \"You would have been very kind,\" said the chief.",""],
+["So nobody was rescuing us, and nobody was being punished yet. Marco asked about his bonus. Mr. Baker said that there was a process, that there were forms, and that he hoped Marco had kept the stick.",""],
+["The Service couldn't send a ship before April. The winter seas were too high, and a helicopter would only fly that far if somebody was dying. So she would stay, as an adviser. I would be in charge of the observations. On paper, Mr. Baker said, and he didn't sound delighted about the paper.",""],
+["We moved into the kitchen. All four mattresses went on the floor around the stove, and we shut every other door and hung blankets over them. The generator ran six hours a day. Marco baked in those hours, I charged the batteries, and Anna washed her hair.",""],
+["We practiced being cold before we needed to. Marco made rules. No open doors. No hot water for faces. No opening the oven to look. Anyone who broke a rule had to read Anna's notebook aloud, which turned out to be mostly numbers and one long complaint about me.",""],
+["You learn things about people from a distance of two feet. Anna talked in her sleep, mainly numbers. The chief warmed her socks on the kettle lid. Marco, who snored, also cried a little after his daughter called, and then asked loudly who'd been at the raisins.",""],
+["I want to tell you it was terrible, and parts of it were. The toilet was in a room where water froze. We argued about one spoon for most of a week. But I remember January mainly as warm and brown and smelling of bread and wet socks.",""],
+["Every morning the chief and I went out to the instruments, she on the rope behind me. I read the figures and she wrote them down on a board with a marker. Then she'd ask about the clouds. She could just see them at the edges, and it wasn't enough for her.",""],
+["\"There's a big gray one,\" I'd say. \"Miller, that is what a child says about an elephant. Where is its bottom?\" I learned to say that it was flat underneath, or torn, or that it had a sort of hat, or ribs like sand after the tide has gone out.",""],
+["And she'd shut her eyes and name it, in Latin, with real pleasure, and tell me what it would do by evening. She was nearly always right. Once I described one so badly that she made me lie down on my back in the snow and look at it until I could do better.",""],
+["\"Why do you care so much how I describe them?\" I asked, from the snow. \"Because I shall want to remember them,\" she said, \"and at present you are all I have.\" Then she told me to get up, because I looked ridiculous. I asked how she could tell. \"I have edges,\" she said.",""],
+["She taught me other things, too. How to feel the pressure falling in an old knee, which I don't have yet. How to hear sleet before it hits the window. She never said good. She said, \"Again,\" and I did it again.",""],
+["In February the days got longer, and Anna got bored. She'd copied the recording from my phone onto her own machine, and one evening, while the others were asleep, she played it very quietly with one earphone in my ear and one in hers. The chief's small voice said, \"Please do not,\" and there was a bang, which was my elbow.",""],
+["\"You never heard the end,\" Anna whispered. \"No.\" \"Aren't you curious? Please don't what? Please don't tell anybody. Please don't send a ship.\" \"Please don't let Miller near the thermometers.\" Anna didn't smile. \"It could be that,\" she said.",""],
+["Anna's face was about a hand's width from mine. Up close she had freckles and smelled of Marco's bread, like the rest of us. \"I'd want to know,\" she said, \"what somebody said about me when she thought she was talking to a box.\"",""],
+["\"He is not going to hear it,\" said the chief from the third mattress, without opening her eyes. \"It was not said to him.\" Anna took back her earphone. In a minute or two they were both asleep, or polite enough to sound it.",""],
+["I lay there. He is ready, please do not. It had been going around my head since November, like a song with the last line missing. I knew something she didn't: the recording was still in the box, because I'd never erased it. All it needed was its battery, a plug and ten seconds without power.",""],
+["At two forty by my watch, which had become a habit, I got up. I put on two sweaters, my boots and the yellow jacket. I took the flashlight from the table, stepped over Marco, and went to look for the blue rope.",""]
+],
+"words":[
+["adviser","consultora","a person who gives advice and help"],
+["mattresses","colchões","the soft thick things that you sleep on"],
+["raisins","uvas-passas","dried grapes"],
+["tide","maré","the sea going up and down twice a day"],
+["whispered","cochichou","spoke very quietly"],
+["ridiculous","ridículo","very silly"]
+],
+"quiz":[
+["What is Jack's new position?",["He is in charge of the observations, on paper","He is the chief of the station, with a new salary","He is Marco's helper with the bread and the fuel"],"Qual é o novo papel do Jack?",4],
+["How do the four save heat?",["They all sleep in the kitchen","They run the generator at night","They burn the old broken boat"],"Como os quatro economizam calor?",5],
+["Why does the chief want good descriptions of the clouds?",["She wants to be able to remember them","She has to send pictures to Mr. Baker","She thinks Jack talks too much at work"],"Por que a chefe quer boas descrições das nuvens?",12],
+["Why won't Dr. Adams let Jack hear the end?",["She says those words were not meant for him","She thinks the box has already been erased","She worries that the battery will run out"],"Por que a Dra. Adams não quer que o Jack ouça o final?",17],
+["Where is Jack going at two forty?",["To listen to the end of the recording","To switch the generator back on again","To read the instruments for the chief"],"Aonde o Jack vai às duas e quarenta?",19]
+],
+"next":["Would you listen to the end of the message? Why?","Você ouviria o final da mensagem? Por quê?"]
+}
 }

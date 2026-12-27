@@ -1,6 +1,12 @@
 {
 "id":"a1-07",
-"can":[["say what you like and love","dizer do que você gosta e o que você adora"],["ask and answer with Do you…?","perguntar e responder com Do you…?"],["say what you want or need to do","dizer o que você quer ou precisa fazer"]],
+"voices":{"eb":"nina","wa":"nina","fm":"priya"},
+"can":[
+["say what you like and love","dizer do que você gosta e o que você adora"],
+["ask and answer with Do you…?","perguntar e responder com Do you…?"],
+["say what you want or need to do","dizer o que você quer ou precisa fazer"]
+],
+"first":29,
 "words":[
 ["like","gostar","I like coffee with milk.","Eu gosto de café com leite."],
 ["love","amar, adorar","I love my little brother.","Eu amo meu irmãozinho."],
@@ -30,7 +36,45 @@
 ["also","também","She plays guitar, and she also reads a lot.","Ela toca violão e também lê muito."],
 ["do","fazer","What do you do on Sunday?","O que você faz no domingo?"],
 ["study","estudar","I study English at night.","Eu estudo inglês à noite."],
-["sport","esporte","Soccer is my favorite sport.","Futebol é meu esporte favorito."]
+["sport","esporte","Soccer is my favorite sport.","Futebol é meu esporte favorito."],
+["football","futebol americano","In American football, you play with your hands.","No futebol americano, você joga com as mãos."],
+["tennis","tênis (esporte)","Two players and one little ball: tennis!","Dois jogadores e uma bolinha: tênis!"],
+["basketball","basquete","I'm too small for basketball, but I love it.","Não tenho altura para o basquete, mas adoro."],
+["baseball","beisebol","I have a bat. We can play baseball!","Eu tenho um taco. A gente pode jogar beisebol!"],
+["golf","golfe","My grandpa plays golf with little balls.","Meu vovô joga golfe com bolinhas."],
+["ski","esquiar","Can you ski? Not in Recife!","Você sabe esquiar? Em Recife, não!"],
+["fishing","pesca, pescaria","My dad is fishing. No, he's just sleeping!","Meu pai está pescando. Não, ele só está dormindo!"],
+["piano","piano","A piano in your small apartment? Really?","Um piano no seu apartamento pequeno? Sério?"],
+["guitar","violão, guitarra","My guitar is under my bed.","Meu violão está debaixo da minha cama."],
+["rock","rock","My favorite music is rock.","Minha música favorita é o rock."],
+["theater","teatro","Do you like movies or the theater?","Você gosta de filmes ou de teatro?"],
+["art","arte","Is this art, or is it just a chair?","Isto é arte ou é só uma cadeira?"],
+["draw","desenhar","Can you draw a horse? Mine looks like a dog.","Você sabe desenhar um cavalo? O meu parece um cachorro."],
+["magazine","revista","I like the pictures in this fashion magazine.","Gosto das fotos desta revista de moda."],
+["newspaper","jornal","Is that today's newspaper at the door?","Aquele na porta é o jornal de hoje?"],
+["internet","internet","No internet? So how can we watch movies?","Sem internet? Então como a gente vai ver filmes?"],
+["article","artigo, matéria","Read this article about our school. So funny!","Leia esta matéria sobre a nossa escola. Que engraçada!"],
+["artist","artista","She can draw very well. She's an artist.","Ela desenha muito bem. Ela é artista."],
+["program","programa","My favorite TV program starts now!","Meu programa de TV favorito começa agora!"],
+["gym","academia","I go to the gym, but just for coffee.","Eu vou à academia, mas só pelo café."],
+["pool","piscina","It's so hot! Come to the pool!","Que calor! Vem para a piscina!"],
+["ball","bola","Where's the ball? The dog has it!","Cadê a bola? Está com o cachorro!"],
+["jump","pular","My dog can jump on my bed!","Meu cachorro consegue pular na minha cama!"],
+["race","corrida","Run! The race starts now!","Corre! A corrida começa agora!"],
+["bike","bike","Take your bike and come with me!","Pegue sua bike e venha comigo!"],
+["fan","fã","I'm a big fan of that band!","Sou muito fã daquela banda!"],
+["match","partida","This tennis match is three hours long!","Esta partida de tênis já dura três horas!"],
+["score","placar","What's the score? Two to one for us!","Qual é o placar? Dois a um para nós!"],
+["winner","vencedor","The winner gets the last cookie!","O vencedor ganha o último biscoito!"],
+["player","jogador","No game today: our best player is in bed.","Sem jogo hoje: nosso melhor jogador está de cama."],
+["bicycle","bicicleta","My bicycle is old, but I love it.","Minha bicicleta é velha, mas eu adoro."],
+["collect","colecionar","I collect old keys. Is that weird?","Eu coleciono chaves velhas. Isso é estranho?"],
+["activity","atividade","Our club has a new activity: night fishing!","O nosso clube tem uma atividade nova: pesca noturna!"],
+["popular","popular","She has a lot of friends. She's popular.","Ela tem um monte de amigos. Ela é popular."],
+["awesome","incrível, demais","You can play two guitars? That's awesome!","Você toca dois violões? Isso é demais!"],
+["free time","tempo livre","What do you do in your free time?","O que você faz no seu tempo livre?"],
+["play cards","jogar cartas","No TV? Then we can play cards.","Sem TV? Então a gente pode jogar cartas."],
+["go for a walk","dar uma volta a pé","The dog wants to go for a walk.","O cachorro quer dar uma volta."]
 ],
 "chunks":[
 ["I like it a lot.","Gosto muito."],
@@ -65,12 +109,20 @@
 ["Why is Leo playing?",["He needs to play on Friday.","He can't study.","He wants Nina to play now."],"Por que o Leo está tocando?"],
 ["What does Leo think about tango?",["He thinks it's from Brazil.","He thinks it's bad.","He thinks it's from England."],"O que o Leo acha do tango?"],
 ["Does Nina want to play on Friday?",["No, never!","Yes, she loves to.","Sometimes."],"A Nina quer tocar na sexta?"]
-]},
+]
+},
 "pattern":{
 "name":"like, want and need + to; Do you…?",
 "en":"After like, want and need, use to plus a verb: I like to read, I need to study. To ask, start with Do you, or Does he and Does she. Answer: Yes, I do. No, I don't.",
 "pt":"Depois de want, need e like, o segundo verbo vem com to: I want to learn, I need to work. Com like, você também vai ouvir o verbo com -ing: I like reading. Para perguntar, o inglês pede um ajudante no começo, do (ou does para he e she). Ele não se traduz. A resposta curta usa o mesmo ajudante: Yes, I do. No, I don't.",
-"table":[["I like to read.","Eu gosto de ler."],["I need to study.","Eu preciso estudar."],["She wants to play.","Ela quer tocar."],["Do you like soccer?","Você gosta de futebol?"],["Yes, I do. No, I don't.","Sim, gosto. Não, não gosto."],["Does he speak English?","Ele fala inglês?"]],
+"table":[
+["I like to read.","Eu gosto de ler."],
+["I need to study.","Eu preciso estudar."],
+["She wants to play.","Ela quer tocar."],
+["Do you like soccer?","Você gosta de futebol?"],
+["Yes, I do. No, I don't.","Sim, gosto. Não, não gosto."],
+["Does he speak English?","Ele fala inglês?"]
+],
 "traps":[
 ["I like of music.","I like music.","Gostar de não vira like of. Depois de like vem direto a coisa."],
 ["Do you like tea? Yes, I like.","Do you like tea? Yes, I do.","A resposta curta repete o do, não o verbo. Para usar like na resposta, diga também a coisa: Yes, I like it."],
@@ -87,12 +139,150 @@
 ["It's Friday, ___ I want to watch a movie.",["so","of","to"]],
 ["I like this game ___ it's fun.",["because","of","to"]],
 ["I ___ eat fish. I don't like it.",["never","always","also"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I love swimming, but I hate running.",
+"en":"After like, love and hate, you can put a verb with -ing: I love reading. He likes playing golf. Join your ideas with and, but, so or because.",
+"pt":"Em português dizemos gosto de ler, com de. Em inglês não existe esse de: depois de like, love ou hate, o verbo ganha -ing, como em I like reading. Quando o verbo termina em e, o e some: dance vira dancing. Para juntar as ideias, use and (e), but (mas), so (por isso) e because (porque). Assim a sua resposta fica com cara de conversa.",
+"table":[
+["I love playing tennis.","Eu adoro jogar tênis."],
+["My dad likes fishing.","Meu pai gosta de pescar."],
+["She doesn't like watching baseball.","Ela não gosta de assistir beisebol."],
+["I like drawing and reading magazines.","Gosto de desenhar e de ler revistas."],
+["I love music, but I don't like playing the piano.","Adoro música, mas não gosto de tocar piano."],
+["He likes art, so he often goes to the theater.","Ele gosta de arte, por isso vai muito ao teatro."],
+["I like skiing because it's fun.","Gosto de esquiar porque é divertido."]
+],
+"traps":[
+["I like of playing golf.","I like playing golf.","Gosto de jogar não leva of em inglês: like + verbo com -ing."],
+["She love reading.","She loves reading.","Com he e she, o verbo leva s: loves, likes, hates."],
+["It's very hot, because I want a cold soda.","It's very hot, so I want a cold soda.","Because apresenta o motivo. Para a consequência, use so."]
+],
+"drills":[
+["My grandma loves ___ the piano.",["playing","play","she plays"]],
+["I hate ___ up on Saturday mornings.",["getting","get","gets"]],
+["Leo likes soccer, ___ he doesn't like playing it.",["but","so","because"]],
+["I'm tired, ___ I don't want to go to the gym.",["so","because of","but to"]],
+["She's in the newspaper ___ she is the winner.",["because","because of","for to"]],
+["A: Do you like ___? B: Yes, I love it.",["fishing","fish on","to fishing"]],
+["My brother ___ watching golf. It's very long.",["hates","hate","is hate"]],
+["I like reading magazines ___ listening to music.",["and","because","so"]],
+["My parents ___ going to the theater.",["love","loves","are love"]],
+["___ your sister like drawing?",["Does","Do","Is"]],
+["A: That bike isn't my bike. B: Is it your sister's? A: Yes, it's ___.",["hers","her","she"]],
+["We ___ play basketball on Sundays.",["often","are often","often are"]]
+],
+"change":[
+{
+"do":["Start with I love.","Comece com I love."],
+"items":[
+["I play tennis. It's awesome!",["I love playing tennis.","I love to play tennis."]],
+["I watch old movies. It's awesome!",["I love watching old movies.","I love to watch old movies."]],
+["I read the newspaper. It's awesome!",["I love reading the newspaper.","I love to read the newspaper."]]
+]
+},
+{
+"do":["Join the two sentences with but.","Junte as duas frases com but."],
+"items":[
+["I like art. I can't draw.",["I like art, but I can't draw."]],
+["He loves soccer. He hates running.",["He loves soccer, but he hates running."]],
+["She likes the pool. She doesn't like swimming.",["She likes the pool, but she doesn't like swimming."]]
+]
+}
+],
+"oral":{
+"do":["Answer with I love or I don't like, and the verb with -ing.","Responda com I love ou I don't like e o verbo com -ing."],
+"items":[
+["Do you like playing golf? No.","No, I don't like playing golf.","Não, não gosto de jogar golfe."],
+["Do you like drawing? Yes, very much.","Yes, I love drawing.","Sim, eu adoro desenhar."],
+["Do you like fishing? No.","No, I don't like fishing.","Não, não gosto de pescar."],
+["Do you like learning English? Yes, very much.","Yes, I love learning English.","Sim, eu adoro aprender inglês."],
+["Do you like watching the game on TV? No.","No, I don't like watching the game on TV.","Não, não gosto de ver o jogo na TV."],
+["Do you like playing cards with your friends? Yes, very much.","Yes, I love playing cards with my friends.","Sim, adoro jogar cartas com meus amigos."],
+["Do you like studying at night? No.","No, I don't like studying at night.","Não, não gosto de estudar à noite."],
+["Do you like playing the guitar? Yes, very much.","Yes, I love playing the guitar.","Sim, eu adoro tocar violão."]
+]
+}
+},
+{
+"name":"How often do you play? What does she do?",
+"en":"Most questions have this order: question word, do or does, person, verb. Use do with I, you, we and they. Use does with he, she and it.",
+"pt":"Em português a pergunta é Onde você joga? Em inglês entra uma peça a mais: o ajudante do ou does. Primeiro a palavra da pergunta (what, where, when, how often), depois do ou does, depois a pessoa e só então o verbo: Where do you play? Com he, she e it é does, e o verbo não leva s. How often quer dizer com que frequência.",
+"table":[
+["How often do you play?","Com que frequência você joga?"],
+["What does she do in her free time?","O que ela faz no tempo livre?"],
+["Where do they play soccer?","Onde eles jogam futebol?"],
+["What time does the match start?","A que horas começa a partida?"],
+["Why do you like golf?","Por que você gosta de golfe?"],
+["What music does he listen to?","Que música ele escuta?"],
+["Who do you play cards with?","Com quem você joga cartas?"]
+],
+"traps":[
+["Where you play?","Where do you play?","Falta o ajudante do entre where e you."],
+["What she does on Sunday?","What does she do on Sunday?","Primeiro does, depois a pessoa: does she do."],
+["How often does he plays?","How often does he play?","Depois de does, o verbo não leva s."]
+],
+"drills":[
+["Where ___ you play tennis?",["do","does","are"]],
+["What ___ your dad do in his free time?",["does","do","is"]],
+["How often ___ to the gym?",["do you go","you go","you do go"]],
+["When does the race ___?",["start","starts","starting"]],
+["A: ___ do you like skiing? B: Because it's awesome!",["Why","When","Because"]],
+["A: How ___ do you go for a walk? B: Every day.",["often","old","many"]],
+["Why ___ your friends like golf?",["do","does","are"]],
+["A: ___ does Nina play with? B: With her roommate.",["Who","Where","When"]],
+["What game does your sister ___?",["play","plays","to play"]],
+["My friend doesn't like ___, so he doesn't go to the pool.",["swimming","swim","he swims"]],
+["What ___ your friends do on Sundays?",["do","does","are"]],
+["___ ball is this? It's my dog's ball!",["Whose","Who","What's"]]
+],
+"change":[
+{
+"do":["Ask the question with Where.","Faça a pergunta com Where."],
+"items":[
+["They play basketball in the park.",["Where do they play basketball?"]],
+["She studies at home.",["Where does she study?"]],
+["He works at the museum.",["Where does he work?"]]
+]
+},
+{
+"do":["Ask the question with How often.","Faça a pergunta com How often."],
+"items":[
+["I play cards every Friday.",["How often do you play cards?"]],
+["He goes fishing once a month.",["How often does he go fishing?"]],
+["She reads the newspaper every day.",["How often does she read the newspaper?"]]
+]
+}
+],
+"oral":{
+"do":["You didn't hear the end. Ask with Where do you or What do you.","Você não ouviu o final. Pergunte com Where do you ou What do you."],
+"items":[
+["I play soccer in the... beep.","Where do you play soccer?","Onde você joga futebol?"],
+["I study art at the... beep.","Where do you study art?","Onde você estuda arte?"],
+["I go fishing in the... beep.","Where do you go fishing?","Onde você vai pescar?"],
+["I work at the... beep.","Where do you work?","Onde você trabalha?"],
+["In my free time, I play... beep.","What do you play in your free time?","O que você joga ou toca no tempo livre?"],
+["On Saturdays, I collect... beep.","What do you collect on Saturdays?","O que você coleciona aos sábados?"],
+["On TV, I often watch... beep.","What do you often watch on TV?","O que você costuma assistir na TV?"],
+["In my bag, I have... beep.","What do you have in your bag?","O que você tem na bolsa?"]
+]
+}
+}
+],
 "sound":{
 "name":"T and D before ee",
 "en":"Touch just behind your top teeth with the tongue tip, then let go cleanly. No sh sound after it: tea, deep.",
 "pt":"Em muitos sotaques do Brasil, \"ti\" e \"di\" viram \"tchi\" e \"dji\". Em inglês isso muda a palavra: tip vira chip. Encoste só a ponta da língua atrás dos dentes de cima, solte de uma vez e vá direto para a vogal, sem chiado. Sorria um pouco, ajuda.",
-"pairs":[["tease","cheese"],["tip","chip"],["tin","chin"],["deep","jeep"],["dean","jean"],["ticks","chicks"]],
+"pairs":[
+["tease","cheese"],
+["tip","chip"],
+["tin","chin"],
+["deep","jeep"],
+["dean","jean"],
+["ticks","chicks"]
+],
 "say":["Tea.","It's deep.","Tina needs tea.","Do you need a ticket to the city?","Dean needs to drink his tea in the tidy kitchen."]
 },
 "story":{
@@ -107,11 +297,379 @@
 ["Why does Mr. Rojas study?",["To talk to Teo","To find a new job","To play soccer"],"Por que o senhor Rojas estuda?"],
 ["What does he do at night?",["He listens to songs and watches movies.","He plays video games.","He talks to his mom."],"O que ele faz à noite?"],
 ["What does Teo love?",["Video games","Soccer","Movies"],"O que o Teo adora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"sports commentary",
+"title":"The great old bicycle race",
+"intro":["Two commentators are watching a race of old bicycles in the park. They are very serious. Find out who wins, and why.","Dois comentaristas assistem a uma corrida de bicicletas antigas no parque. Eles levam muito a sério. Descubra quem ganha e por quê."],
+"people":{"Commentator":"sam","Second commentator":"maya"},
+"before":[
+["race","corrida"],
+["winner","quem vence"],
+["fan","torcedor"],
+["ice cream","sorvete"],
+["stop","parar"]
+],
+"lines":[
+["Commentator","This is the big race! With old bikes.","Começa a grande corrida! Com bicicletas antigas."],
+["Second commentator","What a day, Sam. The fans are here.","Que dia, Sam. A torcida está aqui."],
+["Commentator","All ten fans. And go!","Os dez torcedores. E já!"],
+["Second commentator","Paul Carter is first. He's really good.","Paul Carter está em primeiro. Ele é muito bom."],
+["Commentator","Julia Lee is second on her old bike.","Julia Lee é a segunda, na bicicleta velha."],
+["Second commentator","And the last one is Mrs. Helen Baker.","E em último está a dona Helen Baker."],
+["Commentator","Mrs. Baker is eighty. She likes to go slowly.","A dona Helen tem oitenta anos. Ela gosta de ir devagar."],
+["Second commentator","She's eating a sandwich on her bike!","Ela está comendo um sanduíche na bicicleta!"],
+["Commentator","Now they're in the park. But wait.","Agora estão no parque. Mas espera."],
+["Second commentator","Paul stops! And Julia stops too!","O Paul para! E a Julia para também!"],
+["Commentator","What's the problem? Is it the bikes?","Qual é o problema? São as bicicletas?"],
+["Second commentator","No, it's ice cream. There's an ice cream man!","Não, é sorvete. Tem um sorveteiro!"],
+["Commentator","They all want chocolate. This is very bad.","Todos querem de chocolate. Isso é muito ruim."],
+["Second commentator","Look! Mrs. Baker doesn't stop!","Olha! A dona Helen não para!"],
+["Commentator","She's in front of Julia. And Paul!","Ela está na frente da Julia. E do Paul!"],
+["Second commentator","Mrs. Baker is the winner! I love this sport!","A dona Helen venceu! Eu amo este esporte!"],
+["Commentator","Mrs. Baker! No ice cream for you?","Dona Helen! Não quis sorvete?"],
+["Second commentator","No. Her favorite is banana. It's not here.","Não. O preferido dela é de banana. Não tem."]
+],
+"gist":[
+["What happens in the race?",["Two riders stop for something to eat.","Two riders fall off their bikes.","The fans ride in the race too."],"O que acontece na corrida?"],
+["Why is the winner a surprise?",["She's the last one at first.","She doesn't have a bicycle.","She isn't in the race."],"Por que a vencedora é uma surpresa?"]
+],
+"detail":[
+["What kind of bicycles are in the race?",["Old ones","Very new ones","Children's ones"],"Que tipo de bicicleta está na corrida?",0,2],
+["Who is first at the start?",["Paul","Julia","Mrs. Baker"],"Quem está em primeiro na largada?",3,5],
+["How old is Mrs. Baker?",["Eighty","Eighteen","Seventy"],"Quantos anos tem a dona Helen?",5,7],
+["Why do Paul and Julia stop?",["For ice cream","For a bad bike","For a sandwich"],"Por que o Paul e a Julia param?",8,12],
+["What does Mrs. Baker do then?",["She doesn't stop.","She has chocolate.","She eats her sandwich."],"O que a dona Helen faz então?",13,15],
+["Why doesn't Mrs. Baker want ice cream?",["Her favorite isn't there.","She doesn't like ice cream.","She doesn't have any money."],"Por que a dona Helen não quer sorvete?",16,17]
+],
+"catch":[
+[1,"What a"],
+[4,"on her"],
+[6,"likes to go"],
+[9,"And Julia"],
+[13,"doesn't stop"],
+[15,"is the winner"]
+],
+"fast":[
+[1,"What a","uá-da","No inglês americano, o t de what, antes de a, vira um som rápido, como o r de caro."],
+[6,"likes to go","laiks-ta-gou","To fica fraco: soa como ta."],
+[9,"And Julia","an-dju-lia","And fica curtinho e o d gruda no som de J."]
+],
+"talk":[
+["Do you like to ride a bike? Where?","Você gosta de andar de bicicleta? Onde?","Yes, I love it. I ride my bike in the park on Sunday.","Gosto muito. Ando de bicicleta no parque no domingo."],
+["What sport do you watch? Who do you like?","Que esporte você assiste? Para quem você torce?","I watch soccer on TV. I like the Recife teams, of course.","Assisto futebol na TV. Gosto dos times de Recife, claro."]
+]
+},
+{
+"kind":"radio call-in",
+"title":"What do you do at night?",
+"intro":["Maya has a radio show. People call her and talk about their free time. Find out why one caller is a problem for the neighbors.","A Maya tem um programa de rádio. As pessoas ligam e falam do tempo livre. Descubra por que uma ouvinte é um problema para os vizinhos."],
+"people":{"Maya":"maya","Caller Walter":"walter","Caller Priya":"priya"},
+"before":[
+["free time","tempo livre"],
+["collect","colecionar"],
+["bus ticket","passagem de ônibus"],
+["drums","bateria"],
+["neighbor","vizinho"]
+],
+"lines":[
+["Maya","What do you love doing in your free time?","O que você adora fazer no tempo livre?"],
+["Maya","Call me! Hello, what's your name?","Me liga! Alô, qual é o seu nome?"],
+["Caller Walter","Hi, Maya. It's Walter. I collect bus tickets.","Oi, Maya. Aqui é o Walter. Eu coleciono passagens de ônibus."],
+["Maya","Bus tickets? How many do you have?","Passagens de ônibus? Quantas você tem?"],
+["Caller Walter","Four thousand. I read them in bed.","Quatro mil. Eu leio na cama."],
+["Maya","You read them. Do you have a favorite?","Você lê as passagens. Tem uma favorita?"],
+["Caller Walter","The twelve, of course. It's my bus!","A doze, claro. É o meu ônibus!"],
+["Maya","Thank you, Walter. Next! Who is it?","Obrigada, Walter. Próximo! Quem é?"],
+["Caller Priya","It's Priya. I love playing the drums.","É a Priya. Adoro tocar bateria."],
+["Maya","The drums! That's awesome. When do you play?","Bateria! Que demais. Quando você toca?"],
+["Caller Priya","At night, from eleven to twelve.","À noite, das onze à meia-noite."],
+["Maya","Every night? What about your neighbors?","Toda noite? E os seus vizinhos?"],
+["Caller Priya","They love it! They always listen.","Eles adoram! Sempre escutam."],
+["Maya","One moment, Priya. We have new messages.","Um momento, Priya. Temos mensagens novas."],
+["Maya","Ten messages. Twenty messages!","Dez mensagens. Vinte mensagens!"],
+["Maya","They're from your street.","São da sua rua."],
+["Caller Priya","Oh. Do they want to play too?","Ah. Eles querem tocar também?"],
+["Maya","No, Priya. They want to go to bed.","Não, Priya. Eles querem ir para a cama."]
+],
+"gist":[
+["What do the two callers love?",["Bus tickets and drums","Old buses and the piano","Magazines and drums"],"Do que as duas pessoas que ligam gostam?"],
+["What do Priya's neighbors want?",["To go to bed","To play the drums","To meet Maya"],"O que os vizinhos da Priya querem?"]
+],
+"detail":[
+["What does Walter collect?",["Bus tickets","Old buses","Magazines"],"O que o Walter coleciona?",1,3],
+["How many does he have?",["Four thousand","Forty","Twelve"],"Quantas ele tem?",3,5],
+["Why is number twelve his favorite?",["It's his bus.","It's his age.","It's his house."],"Por que a doze é a favorita?",5,6],
+["What does Priya love doing?",["Playing the drums","Playing the piano","Collecting things"],"O que a Priya adora fazer?",7,9],
+["When does she play?",["At night","In the morning","At noon"],"Quando ela toca?",9,12],
+["Where are the new messages from?",["From Priya's street","From Walter's bus","From Maya's home"],"De onde são as novas mensagens?",13,17]
+],
+"catch":[
+[0,"What do you"],
+[3,"do you have"],
+[4,"read them"],
+[9,"That's awesome"],
+[12,"love it"],
+[15,"from your"]
+],
+"fast":[
+[0,"What do you","uá-da-iu","O t de what e o d de do viram um som rápido só, e do you fica curtinho."],
+[4,"read them","rid-dem","O d de read gruda no th de them."],
+[12,"love it","la-vit","O v de love liga em it."]
+],
+"talk":[
+["What do you love doing in your free time?","O que você adora fazer no tempo livre?","I love playing games with my friends, and I also like reading.","Adoro jogar com meus amigos e também gosto de ler."],
+["Do you collect anything?","Você coleciona alguma coisa?","Yes, I do. I collect old magazines. I have about fifty.","Coleciono, sim. Coleciono revistas antigas. Tenho umas cinquenta."]
+]
+}
+],
+"reading":{
+"kind":"leaflet",
+"title":"Free time at Harbor Center",
+"voice":"maya",
+"text":[
+["HARBOR CENTER. Do you love music, sport or art? Are you bored at home? Come to us!","HARBOR CENTER. Você adora música, esporte ou arte? Está entediado em casa? Venha para cá!"],
+["MONDAY. Soccer for adults, 7:00 to 9:00 in the evening. Free. Bring your shoes, not your excuses.","SEGUNDA. Futebol para adultos, das 19h às 21h. De graça. Traga o tênis, não as desculpas."],
+["TUESDAY. Art for kids, 4:00 to 5:30. They draw animals, people and monsters. $5.","TERÇA. Arte para crianças, das 16h às 17h30. Elas desenham animais, pessoas e monstros. 5 dólares."],
+["WEDNESDAY. Guitar and piano, 6:00 to 8:00. You don't have a guitar? No problem, we have ten. $8.","QUARTA. Violão e piano, das 18h às 20h. Não tem violão? Sem problema, temos dez. 8 dólares."],
+["THURSDAY. Theater for teenagers, 5:00 to 7:00. Do you like talking? This is for you. $4.","QUINTA. Teatro para adolescentes, das 17h às 19h. Gosta de falar? Isto é para você. 4 dólares."],
+["SATURDAY. Walking club, 8:00 in the morning. We go for a walk in the park, and then we have coffee and play cards. Free.","SÁBADO. Clube de caminhada, 8h da manhã. Damos uma caminhada no parque e depois tomamos café e jogamos cartas. De graça."],
+["Our pool is closed this week. A duck is in it. She loves swimming, and she doesn't want to go.","A nossa piscina está fechada esta semana. Tem um pato nela. Ela adora nadar e não quer ir embora."]
+],
+"before":[
+["bored","entediado"],
+["free","de graça"],
+["excuses","desculpas"],
+["monsters","monstros"],
+["club","clube"],
+["swimming","nadar, natação"]
+],
+"gist":[
+["What can you find in this leaflet?",["Things to do in your free time","Jobs for people in the city","Prices of guitars and pianos"],"O que há neste folheto?"],
+["Why can't people use the pool now?",["An animal is in the water.","The water is very cold.","It is only for teenagers."],"Por que ninguém pode usar a piscina agora?"]
+],
+"detail":[
+["Paul is thirty, loves running after a ball and has no money. Which day is good for him?",["Monday","Wednesday","Saturday"],"O Paul tem trinta anos, adora correr atrás de uma bola e não tem dinheiro. Qual dia é bom para ele?",1],
+["Zoe is eight and she likes drawing. What does she pay?",["$5","$4","$8"],"A Zoe tem oito anos e gosta de desenhar. Quanto ela paga?",2],
+["Rosa wants to learn music, but she has no guitar. What can she do?",["Use one from the center","Buy one for eight dollars","Play on Monday night"],"A Rosa quer aprender música, mas não tem violão. O que ela pode fazer?",3],
+["Who is Thursday for?",["Young people who like speaking","Adults who like watching plays","Children who like drawing"],"Para quem é a quinta?",4],
+["How long are the Wednesday classes?",["Two hours","One hour","An hour and a half"],"Quanto duram as aulas de quarta?",3],
+["What does the walking club do after the walk?",["They have coffee and play.","They swim in the pool.","They go home."],"O que o clube de caminhada faz depois de andar?",5],
+["\"She doesn't want to go.\" Who is \"she\"?",["The duck","The teacher","A swimmer"],"\"She doesn't want to go.\" Quem é \"she\"?",6]
+],
+"truth":[
+["Soccer is free.","O futebol é de graça.","true","Está na segunda: Free."],
+["Theater is for adults.","O teatro é para adultos.","false","É para adolescentes: for teenagers."],
+["The walking club has many people.","O clube de caminhada tem muita gente.","not said","O folheto não diz quantas pessoas há."],
+["You need your own guitar on Wednesday.","Na quarta você precisa do seu próprio violão.","false","O centro tem dez violões."],
+["There is nothing on Friday.","Não há nada na sexta.","true","Há segunda, terça, quarta, quinta e sábado."]
+],
+"guess":[
+["draw",2,["desenhar","cantar","correr"]],
+["teenagers",4,["adolescentes","professores","vizinhos"]],
+["walk",5,["caminhada","festa","viagem"]],
+["closed",6,["fechada","cheia","nova"]]
+],
+"talk":[
+["Which activity is good for you? Why?","Qual atividade é boa para você? Por quê?","Guitar, because I love music and I want to play for my friends.","Violão, porque adoro música e quero tocar para os meus amigos."],
+["What do you love doing on Saturdays?","O que você adora fazer no sábado?","I love sleeping, and then I like going for a walk.","Adoro dormir, e depois gosto de dar uma caminhada."]
+]
+},
+"writing":{
+"kind":"application",
+"title":["An application for a club","Uma inscrição em um clube"],
+"situation":["Sofia wants to be in a theater club. She writes a short application to the teacher of the club.","A Sofia quer entrar em um clube de teatro. Ela escreve uma inscrição curta para o professor do clube."],
+"model":[
+["Greet and say what you want.","Cumprimente e diga o que você quer.","Hello, Mr. Novak! My name is Sofia, and I want to be in your theater club."],
+["Say what you love and hate doing.","Diga o que você adora e odeia fazer.","I love reading stories, but I hate speaking in class."],
+["Say why this club is good for you.","Diga por que este clube é bom para você.","That's the problem, so I need your club!"],
+["Say when you are free.","Diga quando você está livre.","I'm free on Thursdays and Saturdays."],
+["Finish politely.","Termine com educação.","Thank you, and see you soon, I hope."]
+],
+"modelPt":"Olá, sr. Novak! Meu nome é Sofia e quero entrar no seu clube de teatro. Adoro ler histórias, mas odeio falar na aula. Esse é o problema, por isso preciso do seu clube! Estou livre às quintas e aos sábados. Obrigada, e espero ver o senhor em breve.",
+"phrases":[
+["I want to be in your... club.","Quero entrar no seu clube de..."],
+["I love playing...","Adoro jogar / tocar..."],
+["I like... very much.","Gosto muito de..."],
+["I hate...","Odeio..."],
+["I'm free on...","Estou livre na / no..."],
+["I'm not very good at it.","Não mando muito bem nisso."],
+["I want to learn.","Quero aprender."],
+["See you soon, I hope.","Espero ver você em breve."]
+],
+"correct":[
+["I like of playing soccer.",["I like playing soccer.","I like to play soccer."],"Depois de like não vem of: like playing ou like to play."],
+["I like very much music.",["I like music very much.","I really like music.","I very much like music.","I like music a lot."],"Very much vem depois da coisa de que você gosta."],
+["I hate run.",["I hate running.","I hate to run."],"Depois de hate, use running ou to run."],
+["I want learn the guitar.",["I want to learn the guitar.","I want to learn guitar."],"Want pede to antes do verbo."],
+["I'm free in Fridays.",["I'm free on Fridays.","I am free on Fridays.","I'm free on Friday."],"Dias da semana levam on."],
+["I love my club because is fun.",["I love my club because it's fun.","I love my club because it is fun."],"Depois de because também é preciso o it."]
+],
+"change":[
+{
+"do":["Make one sentence with but or because.","Faça uma frase só com but ou because."],
+"items":[
+["I love music. I hate dancing.",["I love music, but I hate dancing."]],
+["I like Sundays. I can sleep.",["I like Sundays because I can sleep."]],
+["I play tennis. I'm not very good.",["I play tennis, but I'm not very good.","I play tennis, but I am not very good."]]
+]
+},
+{
+"do":["Ask a question for this answer. Use How often or What.","Faça a pergunta para esta resposta. Use How often ou What."],
+"items":[
+["I play soccer on Mondays.",["How often do you play soccer?","When do you play soccer?","What do you play on Mondays?","What do you do on Mondays?"]],
+["He reads magazines.",["What does he read?","What does he do?"]],
+["She draws animals.",["What does she draw?","What does she do?"]]
+]
+}
+],
+"plan":[
+["What club is it?","Que clube é?"],
+["What do you love doing?","O que você adora fazer?"],
+["What do you hate?","O que você odeia?"],
+["When are you free, and why this club?","Quando você está livre, e por que este clube?"]
+],
+"task":["Your school or neighborhood has a new club: sport, music, movies or art. Write an application to be in it.","A sua escola ou o seu bairro tem um clube novo: de esporte, música, filmes ou arte. Escreva uma inscrição para entrar."],
+"length":[30,50],
+"use":["I want to","I love","I hate","because","I'm free on"],
+"check":[
+["Is there a verb with -ing or to after love and hate?","Depois de love e hate vem um verbo com -ing ou to?"],
+["Is there to after want?","Tem to depois de want?"],
+["Is there on before the days?","Tem on antes dos dias?"],
+["Does the application say why?","A inscrição diz por quê?"],
+["Is there a hello and a polite end?","Há um oi e um fim educado?"]
+],
+"sample":"Hi, Karen!\n\nI want to be in your movie club. I love watching old movies, but I hate watching them alone. My family doesn't watch them with me because I talk during the movie!\n\nI'm free on Friday nights. See you there, I hope.\n\nThank you!",
+"samplePt":"Oi, Karen!\n\nQuero entrar no seu clube de cinema. Adoro ver filmes antigos, mas odeio ver sem companhia. Minha família não vê comigo porque eu falo durante o filme!\n\nEstou livre às sextas à noite. Espero ver você lá.\n\nObrigado(a)!"
+},
+"conversations":[
+{
+"title":["Plans for Saturday","O que fazer no sábado"],
+"partner":"leo",
+"name":"Leo",
+"place":["Your friend Leo calls you about Saturday. You don't like his idea.","Seu amigo Leo liga para falar de sábado. Você não gosta da ideia dele."],
+"goal":["Say no nicely, suggest something you love and agree on a time.","Recuse com jeito, proponha algo que você adora e combinem a hora."],
+"turns":[
+["Hey, it's Leo! Are you free on Saturday?","Ei, é o Leo! Você está livre no sábado?",["Say yes. Ask what he wants to do.","Diga que sim. Pergunte o que ele quer fazer."],"Yes, I am. What do you want to do?","Estou. O que você quer fazer?"],
+["I want to go fishing at five in the morning!","Quero ir pescar às cinco da manhã!",["Say sorry, you hate it, and say why.","Peça desculpa, diga que odeia e por quê."],"Sorry, I hate fishing. It isn't fun.","Foi mal, odeio pescar. Não tem graça."],
+["Oh. Do you like golf?","Ah. E golfe, você gosta?",["Say no, not really.","Diga que não muito."],"No, not really. I don't like golf.","Não muito. Não gosto de golfe."],
+["Okay. So what do you love doing?","Tá. Então o que você adora fazer?",["Say what you love doing.","Diga o que você adora fazer."],"I love playing basketball with friends.","Adoro jogar basquete com os amigos."],
+["Really? How often do you do that?","Sério? E de quanto em quanto tempo?",["Say how often.","Diga com que frequência."],"I usually play on Monday and Saturday.","Normalmente jogo na segunda e no sábado."],
+["Okay, I can do that. Where?","Tá, dá para fazer. Onde?",["Say where.","Diga onde."],"At the park near my house.","No parque perto da minha casa."],
+["Good. What time on Saturday?","Beleza. Que horas no sábado?",["Say a time. Not very early!","Diga um horário. Nada muito cedo!"],"At ten in the morning, please.","Às dez da manhã, por favor."],
+["Nice. Can my guitar come too?","Legal. Meu violão pode ir também?",["Say yes or no, in a nice way.","Diga sim ou não, com jeito."],"Yes, of course. I love music!","Sim, claro. Adoro música!"]
+],
+"end":["Okay! See you on Saturday!","Combinado! Até sábado!"]
+},
+{
+"title":["On the school radio","Na rádio da escola"],
+"partner":"maya",
+"name":"Maya",
+"as":"Diana",
+"place":["Maya interviews you on the school radio. You are live!","A Maya entrevista você na rádio da escola. Está no ar!"],
+"goal":["Talk about your free time, sport and programs.","Fale do seu tempo livre, de esporte e de programas."],
+"turns":[
+["Hello, hello! Who's here with me today?","Olá, olá! Quem está aqui comigo hoje?",["Say hello and your name.","Diga oi e o seu nome."],"Hi, Maya! I'm Diana.","Oi, Maya! Eu sou a Diana."],
+["Nice! What do you do in your free time?","Que bom! O que faz no tempo livre?",["Say one or two things you do.","Diga uma ou duas coisas que você faz."],"I play the piano and I draw.","Toco piano e desenho."],
+["Cool! How often do you do that?","Que massa! Com que frequência?",["Say how often.","Diga com que frequência."],"I usually do it at night.","Normalmente faço isso à noite."],
+["And why do you like it?","E por que você gosta disso?",["Say why. Start with because.","Diga por quê. Comece com because."],"Because it's really fun.","Porque é muito divertido."],
+["And sport? Do you like it?","E esporte? Você gosta?",["Say yes or no. Say something more.","Diga sim ou não. Fale um pouco mais."],"No, I don't, but I love watching soccer.","Não, mas adoro assistir futebol."],
+["What's your favorite program, on TV or online?","Qual é o seu programa favorito, na TV ou online?",["Say your favorite program or video.","Diga o seu programa ou vídeo favorito."],"I love a food program on TV.","Adoro um programa de culinária na TV."],
+["What do people do in it?","O que as pessoas fazem nele?",["Say what people do in it.","Diga o que as pessoas fazem nele."],"People make food, and a chef eats it.","As pessoas fazem comida, e um chef come."],
+["And the last one: do you like Mondays?","E a última: você gosta de segunda-feira?",["Answer and say why.","Responda e diga por quê."],"No! I hate Monday classes.","Não! Odeio as aulas de segunda."]
+],
+"end":["Ha! Thank you. And now, some music!","Ha! Obrigada. E agora, música!"]
+}
+],
+"fluency":{
+"questions":[
+["What sport do you like watching?","Que esporte você gosta de assistir?","I love watching tennis with my dad.","Adoro assistir tênis com meu pai."],
+["Can you play the guitar?","Você sabe tocar violão?","No, but I want to learn.","Não, mas quero aprender."],
+["What music do you like?","De que música você gosta?","Rock, and some old music from Brazil.","Rock e um pouco de música brasileira antiga."],
+["How often do you watch movies?","Com que frequência você vê filmes?","Often, usually on Saturday night.","Bastante, geralmente no sábado à noite."],
+["Do you like drawing?","Você gosta de desenhar?","Yes, but I draw like a baby.","Gosto, mas desenho igual a um bebê."],
+["Do you collect things?","Você coleciona alguma coisa?","Yes, I collect old movie posters.","Sim, coleciono pôsteres de filmes antigos."],
+["Who's your favorite player?","Quem é o seu jogador ou jogadora favorita?","My sister! She's an awesome basketball player.","Minha irmã! Ela arrasa no basquete."],
+["Do you like winning?","Você gosta de ganhar?","Of course! My brother doesn't like that.","Claro! Meu irmão não gosta disso."]
+],
+"talk":{
+"topic":["The thing I love doing most","O que eu mais amo fazer"],
+"points":[
+["What you love doing","O que você ama fazer"],
+["When and where","Quando e onde"],
+["Why you love it","Por que você ama"],
+["Something funny that happens","Uma coisa engraçada que acontece"]
+],
+"useful":[
+["I love...ing...","Eu amo..."],
+["I usually do it on...","Geralmente faço isso no..."],
+["It's great because...","É ótimo porque..."],
+["I'm not very good, but...","Não mando muito bem nisso, mas..."],
+["Sometimes people say...","Às vezes as pessoas dizem..."]
+],
+"model":"My name is Susan, I'm forty-eight, and I love drawing people. I usually do it in a cafe at lunch time. I'm not an artist, but it's fun, and people are all different. Sometimes they look at my pictures. One day a man says, \"Is that me? I'm not that old!\" So now all my people are very young.",
+"modelPt":"Meu nome é Susan, tenho quarenta e oito anos e amo desenhar pessoas. Geralmente desenho num café, na hora do almoço. Não sou artista, mas é divertido, e as pessoas são todas diferentes. Às vezes elas olham meus desenhos. Um dia um homem diz: \"Esse sou eu? Não sou tão velho assim!\" Então agora as pessoas dos meus desenhos são bem novinhas."
+}
+},
 "speak":{
-"teen":{"task":"Make a new friend at school. Talk about what you like.","pt":"Faça um amigo novo na escola. Falem do que vocês gostam.","ask":["What do you like to do after school?","Do you play video games?","What's your favorite music?"],"model":"I like to play soccer, and I love music. Sometimes I watch movies with my sister. My favorite game is chess. What about you?","askPt":["O que você gosta de fazer depois da escola?","Você joga videogame?","Qual é a sua música preferida?"],"modelPt":"Gosto de jogar futebol e adoro música. Às vezes vejo filmes com a minha irmã. Meu jogo preferido é xadrez. E você?"},
-"adult":{"task":"At a party, talk about your free time.","pt":"Numa festa, fale do seu tempo livre.","ask":["What do you do on the weekend?","Do you like sports?","Why do you want to learn English?"],"model":"On Saturday I like to cook, and on Sunday I watch movies. I don't play sports, but I love music. I study English because I need it for work.","askPt":["O que você faz no fim de semana?","Você gosta de esportes?","Por que você quer aprender inglês?"],"modelPt":"No sábado gosto de cozinhar, e no domingo vejo filmes. Não pratico esportes, mas adoro música. Estudo inglês porque preciso dele no trabalho."},
+"teen":{
+"task":"Make a new friend at school. Talk about what you like.",
+"pt":"Faça um amigo novo na escola. Falem do que vocês gostam.",
+"ask":["What do you like to do after school?","Do you play video games?","What's your favorite music?"],
+"model":"I like to play soccer, and I love music. Sometimes I watch movies with my sister. My favorite game is chess. What about you?",
+"askPt":["O que você gosta de fazer depois da escola?","Você joga videogame?","Qual é a sua música preferida?"],
+"modelPt":"Gosto de jogar futebol e adoro música. Às vezes vejo filmes com a minha irmã. Meu jogo preferido é xadrez. E você?"
+},
+"adult":{
+"task":"At a party, talk about your free time.",
+"pt":"Numa festa, fale do seu tempo livre.",
+"ask":["What do you do on the weekend?","Do you like sports?","Why do you want to learn English?"],
+"model":"On Saturday I like to cook, and on Sunday I watch movies. I don't play sports, but I love music. I study English because I need it for work.",
+"askPt":["O que você faz no fim de semana?","Você gosta de esportes?","Por que você quer aprender inglês?"],
+"modelPt":"No sábado gosto de cozinhar, e no domingo vejo filmes. Não pratico esportes, mas adoro música. Estudo inglês porque preciso dele no trabalho."
+},
 "role":["a neighbor who hears music at night","a neighbor who plays guitar","say what you like and need, and invite each other"]
 },
-"write":["Write about three things you like and one you need to do.","Escreva sobre três coisas de que você gosta e uma que precisa fazer.","I like to read in bed, I love my dog, and I like to talk with my friends. But today I need to study.","Gosto de ler na cama, amo meu cachorro e gosto de conversar com os meus amigos. Mas hoje preciso estudar."]
+"write":["Write about three things you like and one you need to do.","Escreva sobre três coisas de que você gosta e uma que precisa fazer.","I like to read in bed, I love my dog, and I like to talk with my friends. But today I need to study.","Gosto de ler na cama, amo meu cachorro e gosto de conversar com os meus amigos. Mas hoje preciso estudar."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Three coffees",
+"voice":"nina",
+"sofar":["Sofia is under Mrs. Stone's desk, because the man with the coffees is her father.","A Sofia está debaixo da escrivaninha da sra. Stone, porque o homem dos cafés é o pai dela."],
+"text":[
+["Victor comes in. Today he has three coffees. \"One for you, one for me, and one for me.\" He sits in my chair.","O Victor entra. Hoje ele tem três cafés. \"Um para você, um para mim, e um para mim.\" Ele se senta na minha cadeira."],
+["\"Do you like your job, Ella?\"","\"Você gosta do seu emprego, Ella?\""],
+["\"Yes, I do.\"","\"Gosto.\""],
+["\"Do you need it? Good. I need that umbrella, and I know some important people.\"","\"Você precisa dele? Ótimo. Eu preciso daquele guarda-chuva, e conheço umas pessoas importantes.\""],
+["\"What do you want with an old umbrella?\"","\"O que o senhor quer com um guarda-chuva velho?\""],
+["\"It's my father's. My father is old, and he wants to do new things. He wants to live far away. At seventy-four! He needs to be at home, with me.\"","\"É do meu pai. Meu pai está velho e quer fazer coisas novas. Quer morar longe. Com setenta e quatro anos! Ele precisa ficar em casa, comigo.\""],
+["Victor has a picture of a girl. \"My daughter. Do you know her?\"","O Victor está com a foto de uma menina. \"Minha filha. Você a conhece?\""],
+["I look at the picture. \"I know some girls,\" I think. But I don't like this man, so I don't talk.","Olho para a foto. \"Conheço algumas meninas\", penso. Mas não gosto desse homem, então não falo nada."],
+["No girl and no umbrella for Victor today. Bye, Victor!","Nada de menina e nada de guarda-chuva para o Victor hoje. Tchau, Victor."],
+["Sofia comes out with an orange peel on her head. \"He wants to sell Grandpa's house. He also has Grandpa's telephone. And at night, Grandpa talks: Key! Umbrella! And Dad is there.\"","A Sofia sai com uma casca de laranja na cabeça. \"Ele quer vender a casa do vovô. E também está com o telefone do vovô. E à noite o vovô fala: Chave! Guarda-chuva! E o papai está lá.\""],
+["\"Where is your grandpa?\"","\"Onde está o seu avô?\""],
+["\"In my bed. His knee is not good, so he can't get up. The sofa is my bed now.\"","\"Na minha cama. O joelho dele não está nada bem, então ele não consegue se levantar. Agora o sofá é a minha cama.\""],
+["\"And what does he want?\"","\"E o que ele quer?\""],
+["\"He doesn't talk a lot, because Dad is always in the room. But last night, in a very small voice: go to the lost-and-found, and find Lena.\"","\"Ele não fala muito, porque o papai está sempre no quarto. Mas ontem à noite, bem baixinho: vá aos achados e perdidos e encontre a Lena.\""],
+["I know Nick, Rosa, Victor and Mrs. Stone. Who is Lena?","Conheço o Nick, a Rosa, o Victor e a sra. Stone. Quem é Lena?"]
+],
+"words":[
+["umbrella","guarda-chuva","a thing that you hold over your head in the rain"],
+["far away","longe","not near"],
+["sell","vender","give something for money"],
+["knee","joelho","the middle of your leg"],
+["three coffees","três cafés","three cups of a hot, dark drink"],
+["lost-and-found","achados e perdidos","the room for things that people lose"]
+],
+"quiz":[
+["How many coffees does Victor have?",["Three","Two","Four"],"Quantos cafés o Victor tem?",0],
+["Why does Victor want the umbrella?",["It is his father's","It is very expensive","It is for his daughter"],"Por que o Victor quer o guarda-chuva?",5],
+["What does Victor want for his father?",["A life at home with him","A new job at the station","A small house far away"],"O que o Victor quer para o pai?",5],
+["Why can't the grandpa get up?",["His knee is not good","He is very hungry","His shoes are too small"],"Por que o avô não consegue se levantar?",11],
+["Who does the grandpa want to find?",["Lena","Rosa","Victor"],"Quem o avô quer encontrar?",13]
+],
+"next":["Who is Lena?","Quem é a Lena?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"b1-01",
-"can":[["talk about your job or your school activities","falar do seu trabalho ou das suas atividades na escola"],["say what you have done so far","dizer o que você já fez até agora"],["say when something happened","dizer quando uma coisa aconteceu"]],
+"voices":{"wa":"grace","fm":"george"},
+"can":[
+["talk about your job or your school activities","falar do seu trabalho ou das suas atividades na escola"],
+["say what you have done so far","dizer o que você já fez até agora"],
+["say when something happened","dizer quando uma coisa aconteceu"]
+],
+"first":26,
 "words":[
 ["company","empresa","My dad works for a big company downtown.","Meu pai trabalha numa empresa grande no centro."],
 ["team","equipe, time","There are five people on our team.","Tem cinco pessoas na nossa equipe."],
@@ -10,7 +16,7 @@
 ["project","projeto","Our science project is about clean water.","Nosso projeto de ciências é sobre água limpa."],
 ["experience","experiência","I have no experience, but I learn fast.","Não tenho experiência, mas aprendo rápido."],
 ["skill","habilidade","Cooking is a useful skill for everybody.","Cozinhar é uma habilidade útil para todo mundo."],
-["interview","entrevista","I have a job interview, so I'm a little nervous.","Tenho uma entrevista de emprego, então estou um pouco nervoso."],
+["interview","entrevista","I have a job interview, so I'm a little nervous.","Tenho uma entrevista de emprego, então estou um pouco nervosa."],
 ["hire","contratar","They want to hire two new drivers.","Eles querem contratar dois motoristas novos."],
 ["join","entrar para (um grupo)","I want to join the school band.","Quero entrar para a banda da escola."],
 ["quit","largar, pedir demissão","She quit her job and opened a bakery.","Ela pediu demissão e abriu uma padaria."],
@@ -27,7 +33,57 @@
 ["so far","até agora","I've read two pages so far.","Li duas páginas até agora."],
 ["position","cargo, vaga","He applied for the position of assistant.","Ele se candidatou à vaga de assistente."],
 ["department","departamento, setor","She works in the sales department of a big store.","Ela trabalha no setor de vendas de uma loja grande."],
-["support","apoiar; apoio","My family always supports me when things are hard.","Minha família sempre me apoia quando as coisas estão difíceis."]
+["support","apoiar; apoio","My family always supports me when things are hard.","Minha família sempre me apoia quando as coisas estão difíceis."],
+["colleague","colega","My colleague in the next chair hums all day. Send help.","Meu colega de trabalho na cadeira ao lado cantarola o dia todo. Socorro."],
+["task","tarefa","Your first task this morning: find out who broke the coffee machine.","Sua primeira tarefa hoje de manhã: descobrir quem quebrou a cafeteira."],
+["strict","rígido","Our boss is so strict that even the plants look nervous.","Nosso chefe é tão rígido que até as plantas parecem nervosas."],
+["day off","dia de folga","It's my day off, so why are you calling me at seven?","É o meu dia de folga, então por que você está me ligando às sete?"],
+["organize","organizar","Can somebody organize this desk? I lost my sandwich in there.","Alguém pode organizar esta mesa? Perdi meu sanduíche aí no meio."],
+["convenient","prático, conveniente","The bus stops right outside the office. That's really convenient!","O ônibus para bem na porta do escritório. Isso é muito prático!"],
+["client","cliente (de um serviço)","Be nice to that client. She pays half of our salaries.","Seja legal com essa cliente. Ela paga metade dos nossos salários."],
+["designer","designer","We need a designer, because this poster looks like a ransom note.","Precisamos de um designer, porque este cartaz parece um bilhete de resgate."],
+["lunch break","intervalo de almoço","I only get a half-hour lunch break, so I eat standing up.","Só tenho meia hora de intervalo de almoço, então como em pé."],
+["advise","aconselhar","I'd advise you not to sit in the chief's chair.","Eu aconselharia você a não sentar na cadeira do chefe."],
+["formal","formal","Is it a formal dinner, or can I wear sneakers?","É um jantar formal, ou posso ir de tênis?"],
+["currently","atualmente","I used to sell shoes, but I'm currently working at a bank.","Eu vendia sapatos, mas atualmente trabalho num banco."],
+["accountant","contador","Ask an accountant why your numbers don't add up.","Pergunte a um contador por que as suas contas não fecham."],
+["payment","pagamento","The payment was due on Friday, and my wallet is still waiting.","O pagamento era para sexta, e minha carteira ainda está esperando."],
+["work overtime","fazer hora extra","If we don't finish by six, we'll have to work overtime again.","Se a gente não terminar até as seis, vai ter que fazer hora extra de novo."],
+["technology","tecnologia","With all this technology, why does nobody know how to print?","Com toda essa tecnologia, por que ninguém sabe imprimir?"],
+["intend","pretender","I intend to ask for a raise, as soon as I stop shaking.","Pretendo pedir um aumento, assim que eu parar de tremer."],
+["ordinary","comum, normal","It looks like an ordinary pen, but it records everything you say.","Parece uma caneta comum, mas grava tudo o que você diz."],
+["presentation","apresentação (de trabalho)","Halfway through my presentation, a pigeon walked into the room.","No meio da minha apresentação, um pombo entrou na sala."],
+["chart","gráfico","Look at this chart: the red line is our sales, falling off a cliff.","Olhe este gráfico: a linha vermelha são nossas vendas, caindo de um penhasco."],
+["work from home","trabalhar de casa","On Fridays I work from home, in a nice shirt and pajama pants.","Às sextas eu trabalho de casa, de camisa bonita e calça de pijama."],
+["annual","anual","The annual party is back, and so is Frank's terrible magic show.","A festa anual está de volta, e o show de mágica horrível do Frank também."],
+["technical","técnico (da parte técnica)","We're having a technical problem. In other words, the screen is on fire.","Estamos com um problema técnico. Em outras palavras, a tela está pegando fogo."],
+["succeed","ter sucesso, conseguir","If you want to succeed here, learn everybody's name, even the dog's.","Se você quer ter sucesso aqui, aprenda o nome de todo mundo, até do cachorro."],
+["salesman","vendedor","The salesman said this car was like new. Then the door fell off.","O vendedor disse que este carro era como novo. Aí a porta caiu."],
+["title","título (do cargo)","My title is Assistant Manager, but mostly I water the plants.","Meu cargo é Gerente Assistente, mas o que eu mais faço é regar as plantas."],
+["mentor","mentor","Ms. Novak was my mentor: she taught me everything about this job.","A sra. Novak foi minha mentora: ela me ensinou tudo sobre este trabalho."],
+["be in charge of","ser responsável por","Who wants to be in charge of the office fish this weekend?","Quem quer ser responsável pelo peixe do escritório neste fim de semana?"],
+["willing","disposto","I'm willing to come in early, but not before the birds.","Estou disposto a chegar cedo, mas não antes dos passarinhos."],
+["previous","anterior","At my previous job, we had to wear a hat shaped like a hot dog.","No meu emprego anterior, a gente tinha que usar um chapéu em forma de cachorro-quente."],
+["chairman","presidente (de empresa ou conselho)","The chairman of the board fell asleep in his own meeting.","O presidente do conselho dormiu na própria reunião."],
+["guidance","orientação","I'm lost with this new system. I could use some guidance.","Estou perdido nesse sistema novo. Uma orientação cairia bem."],
+["make a living","ganhar a vida","Can you really make a living by walking other people's dogs?","Dá mesmo para ganhar a vida passeando com os cachorros dos outros?"],
+["average","média","The average here is five cups of coffee a day. Frank drinks twelve.","A média aqui é de cinco xícaras de café por dia. O Frank toma doze."],
+["issue","problema, questão","Parking is a big issue here: thirty cars and four spaces.","Estacionamento é um grande problema aqui: trinta carros e quatro vagas."],
+["promote","promover","If they promote me, I'll finally get a desk with a window.","Se me promoverem, finalmente vou ganhar uma mesa com janela."],
+["chief","chefe (de um setor)","The fire chief told us all to leave the building right now.","O chefe dos bombeiros mandou todo mundo sair do prédio agora."],
+["learn the ropes","pegar o jeito do trabalho","Give me a week to learn the ropes, and I'll stop calling you.","Me dê uma semana para pegar o jeito do trabalho, e eu paro de te ligar."],
+["production","produção","The machine broke, so production has stopped until Monday.","A máquina quebrou, então a produção parou até segunda."],
+["typical","típico","Ben is late again? That's so typical of him!","O Ben está atrasado de novo? Isso é tão típico dele!"],
+["businessman","empresário","A businessman in a gray suit was running after the train with his suitcase.","Um empresário de terno cinza corria atrás do trem com a mala na mão."],
+["aim","objetivo, meta","Our aim this year is simple: sell more cookies than last year.","Nosso objetivo este ano é simples: vender mais biscoitos que no ano passado."],
+["take notes","fazer anotações","Wait, I didn't take notes! Can you say the password again?","Espere, eu não fiz anotações! Você pode repetir a senha?"],
+["fill in for","substituir (um colega)","Can you fill in for me tonight? My cat ate my keys. Seriously.","Você pode me substituir hoje à noite? Meu gato comeu minhas chaves. É sério."],
+["structure","estrutura","I don't get the company structure: who is the boss of whom?","Não entendo a estrutura da empresa: quem manda em quem?"],
+["purpose","propósito, finalidade","What's the purpose of this meeting? We could've sent an email.","Qual é o propósito desta reunião? Dava para ter mandado um email."],
+["major","importante, grande","We've got a major problem: the cake for two hundred guests is gone.","Temos um problema grande: o bolo para duzentos convidados sumiu."],
+["difficulty","dificuldade","I had some difficulty reading your note. Is that a seven or a fish?","Tive certa dificuldade para ler seu recado. Isso é um sete ou um peixe?"],
+["reality","realidade","I dreamed I got a huge bonus. Then came reality: a free pen.","Sonhei que ganhei um bônus enorme. Aí veio a realidade: uma caneta de brinde."],
+["current","atual","Write your current address on the form, not the one from last year.","Escreva o seu endereço atual no formulário, não o do ano passado."]
 ],
 "chunks":[
 ["How did it go?","E aí, como foi?"],
@@ -64,12 +120,20 @@
 ["What did Nina play by mistake?",["An old weather report","The wrong song","An interview with Grace"],"O que a Nina colocou no ar por engano?"],
 ["What did Leo do on his first day at the bike shop?",["He broke a window.","He quit the job.","He lost a bike."],"O que o Leo fez no primeiro dia na loja de bicicletas?"],
 ["Why is Nina worried about Grace?",["Grace probably heard what Nina said about the coffee.","Grace wants Nina to pay the rent.","Grace is the new manager of the radio."],"Por que a Nina está preocupada com a Grace?"]
-]},
+]
+},
 "pattern":{
 "name":"I've started / I started",
 "en":"Use have + past participle when the time is not finished or not important: I've made two mistakes. Use the past simple when you say or think of a finished time: I started yesterday.",
 "pt":"Em português, \"eu comecei\" serve para quase tudo. Em inglês você escolhe. Se a frase tem um tempo que já acabou (yesterday, at nine, last week), use o passado simples: I started. Se o que importa é o resultado até agora (so far, never, yet), use have ou has com o particípio: I've started. Cuidado: \"I have started yesterday\" está errado.",
-"table":[["I've made two mistakes so far.","Cometi dois erros até agora."],["I made a mistake this morning, at nine.","Cometi um erro hoje de manhã, às nove."],["She's joined the team.","Ela entrou para a equipe."],["She joined the team last month.","Ela entrou para a equipe no mês passado."],["Have you ever had an interview?","Você já fez uma entrevista alguma vez?"],["When did you have the interview?","Quando você fez a entrevista?"]],
+"table":[
+["I've made two mistakes so far.","Cometi dois erros até agora."],
+["I made a mistake this morning, at nine.","Cometi um erro hoje de manhã, às nove."],
+["She's joined the team.","Ela entrou para a equipe."],
+["She joined the team last month.","Ela entrou para a equipe no mês passado."],
+["Have you ever had an interview?","Você já fez uma entrevista alguma vez?"],
+["When did you have the interview?","Quando você fez a entrevista?"]
+],
 "traps":[
 ["I have seen him yesterday.","I saw him yesterday.","Yesterday é um tempo terminado. Com tempo terminado, use o passado simples."],
 ["I work here since Monday.","I've worked here since Monday.","Começou na segunda e continua até agora. Em inglês não se usa o presente aqui: use have + particípio."],
@@ -86,12 +150,150 @@
 ["The printer ___ been broken since Friday.",["has","is","did"]],
 ["A: Have you finished the project? B: No, I haven't finished it ___.",["yet","already","ever"]],
 ["What time ___ you start yesterday?",["did","have","do"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I don't know what to do",
+"en":"After what, where, who, when and how, you can use to plus a verb: what to do, how to get there. It means what I should do or how I can get there, but it's shorter. It's very common after know, ask, tell, show and explain.",
+"pt":"Em português dizemos: não sei o que fazer, me ensina como usar. Repare que o verbo vem direto depois de o que e como. Em inglês, entre a palavra da pergunta e o verbo entra um to: I don't know what to do. Esse to carrega a ideia de devo ou posso: what to wear é o que eu devo vestir. A exceção é why, que não se usa assim.",
+"table":[
+["I don't know what to do.","Não sei o que fazer."],
+["Can you tell me where to sit?","Pode me dizer onde eu me sento?"],
+["Julia showed me how to use the scanner.","A Julia me mostrou como usar o scanner."],
+["Ask your mentor who to call.","Pergunte ao seu mentor para quem ligar."],
+["I never know when to take my lunch break.","Nunca sei quando fazer meu intervalo de almoço."],
+["We can't decide which task to start with.","Não conseguimos decidir por qual tarefa começar."],
+["Do you know how to get to the meeting room?","Você sabe como chegar à sala de reunião?"]
+],
+"traps":[
+["I don't know what do.","I don't know what to do.","Entre what e o verbo falta o to."],
+["Can you explain me how to open this file?","Can you explain to me how to open this file?","Explain não aceita me direto: é explain to me."],
+["She taught me how make the chart.","She taught me how to make the chart.","Depois de how vem to e o verbo: how to make."]
+],
+"drills":[
+["It's my first day and I don't know where ___.",["to go","go","going"]],
+["A: Do you know how ___ this coffee machine? B: Press the red button.",["to use","use","using"]],
+["The client is angry, and Marco doesn't know what ___ to her.",["to say","say","saying"]],
+["I have two invitations to the annual party. I'm not sure who ___.",["to invite","invite","inviting"]],
+["Can somebody show me ___ to send this payment?",["how","what","who"]],
+["A: There are three reports here. B: Yes, I can't decide ___ to read first.",["which one","who","why"]],
+["My new boss didn't tell me what time ___.",["to arrive","arrive","arriving"]],
+["Omar is in charge of the keys, so ask him ___ to find the spare one.",["where","what","who"]],
+["Could you explain ___ me how to fill out this form?",["to","for","at"]],
+["We got the wrong chairs, and we don't know who ___.",["to call","call","calling"]],
+["This dress code is strange. I never know what ___.",["to wear","wear","wearing"]],
+["A: Are you okay? B: No. I have so much work that I don't know where ___.",["to start","start","starting"]]
+],
+"change":[
+{
+"do":["Make one sentence with a question word and to.","Junte em uma frase com a palavra da pergunta e to."],
+"items":[
+["What should I wear? I don't know.",["I don't know what to wear."]],
+["Where should I park? I don't know.",["I don't know where to park."]],
+["Who should I ask? I don't know.",["I don't know who to ask.","I don't know whom to ask."]]
+]
+},
+{
+"do":["Start with Can you show me and use how to.","Comece com Can you show me e use how to."],
+"items":[
+["I can't open this window.",["Can you show me how to open this window?"]],
+["I can't send a voice message.",["Can you show me how to send a voice message?"]],
+["I can't organize these files.",["Can you show me how to organize these files?"]]
+]
+}
+],
+"oral":{
+"do":["You're lost too. Answer: I don't know ... to ... either.","Você também não sabe. Responda: I don't know ... to ... either."],
+"items":[
+["What should we do?","I don't know what to do either.","Eu também não sei o que fazer."],
+["Where should we sit?","I don't know where to sit either.","Eu também não sei onde sentar."],
+["Who should we call?","I don't know who to call either.","Eu também não sei para quem ligar."],
+["What should we say?","I don't know what to say either.","Eu também não sei o que dizer."],
+["When should we leave?","I don't know when to leave either.","Eu também não sei quando ir embora."],
+["How should we start?","I don't know how to start either.","Eu também não sei como começar."],
+["Where should we look?","I don't know where to look either.","Eu também não sei onde procurar."],
+["What should we bring?","I don't know what to bring either.","Eu também não sei o que levar."]
+]
+}
+},
+{
+"name":"I had to, I didn't need to",
+"en":"For a rule or a necessity in the past, use had to. Didn't need to or didn't have to means it wasn't necessary. Was allowed to means you had permission, and wasn't allowed to means it was forbidden.",
+"pt":"Must não tem passado, então para eu tive que ou eu tinha que usamos had to. Atenção a uma diferença importante: didn't have to quer dizer que não precisava, e a pessoa podia fazer se quisesse. Wasn't allowed to quer dizer que era proibido. Para eu podia, no sentido de deixavam, use I was allowed to. Nas perguntas entra o did: Did you have to stay late?",
+"table":[
+["I had to wear a badge.","Eu tinha que usar um crachá."],
+["I didn't need to wear a suit.","Eu não precisava usar terno."],
+["Sofia didn't have to work on Friday.","A Sofia não precisou trabalhar na sexta."],
+["We were allowed to work from home.","A gente podia trabalhar de casa."],
+["The trainees weren't allowed to use that door.","Os estagiários não podiam usar aquela porta."],
+["Did you have to work overtime?","Você teve que fazer hora extra?"],
+["Were you allowed to eat at your desk?","Você podia comer na sua mesa?"]
+],
+"traps":[
+["I didn't had to take notes.","I didn't have to take notes.","Didn't já mostra o passado. Depois dele vem have, sem d."],
+["Yesterday I must stay until eight.","Yesterday I had to stay until eight.","Must não serve para o passado. Use had to."],
+["I wasn't allow to leave early.","I wasn't allowed to leave early.","A forma é be allowed to, com ed no final."]
+],
+"drills":[
+["The bus broke down yesterday, so I ___ walk to the office.",["had to","must to","have to"]],
+["It was Paul's day off, so he ___ get up early. He slept until noon.",["didn't have to","had to","wasn't allowed"]],
+["Phones were forbidden in the factory. We ___ use them there.",["weren't allowed to","didn't need to","didn't have to"]],
+["A: ___ you have to fill in for Rita last week? B: Yes, for three days.",["Did","Were","Have"]],
+["My old boss was nice. On Fridays we ___ to go home at three.",["were allowed","could","had allowed"]],
+["The lunch was free, so I ___ pay for anything.",["didn't need to","didn't need","wasn't need to"]],
+["In her previous job, Helen ___ wear a helmet every day. It was the rule.",["had to","must","has to"]],
+["A: Were you allowed ___ your dog to work? B: Only on Fridays!",["to bring","bring","bringing"]],
+["I didn't ___ to make the presentation. Jack did it for me.",["have","had","has"]],
+["What time ___ you have to start when you worked at the bakery?",["did","were","was"]],
+["I'm new here and I don't know who ___ about my day off.",["to ask","ask","asking"]],
+["The door was open, so we didn't need ___ for the key.",["to ask","asking","asked"]]
+],
+"change":[
+{
+"do":["Put it in the past.","Passe para o passado."],
+"items":[
+["I have to work on Saturday.",["I had to work on Saturday."]],
+["We are allowed to wear jeans.",["We were allowed to wear jeans."]],
+["She doesn't have to take notes.",["She didn't have to take notes.","She did not have to take notes.","She didn't need to take notes."]]
+]
+},
+{
+"do":["Make it a question about the past.","Faça uma pergunta no passado."],
+"items":[
+["You had to wear a tie.",["Did you have to wear a tie?"]],
+["He had to stay late.",["Did he have to stay late?"]],
+["They were allowed to work from home.",["Were they allowed to work from home?"]]
+]
+}
+],
+"oral":{
+"do":["It was different for you. Answer: I didn't have to.","Com você foi diferente. Responda: I didn't have to."],
+"items":[
+["I had to work overtime last week.","I didn't have to work overtime.","Eu não tive que fazer hora extra."],
+["I had to wear a uniform.","I didn't have to wear a uniform.","Eu não tinha que usar uniforme."],
+["I had to make a presentation.","I didn't have to make a presentation.","Eu não tive que fazer uma apresentação."],
+["I had to fill in for Victor.","I didn't have to fill in for Victor.","Eu não tive que substituir o Victor."],
+["I had to get up at five.","I didn't have to get up at five.","Eu não tive que acordar às cinco."],
+["I had to clean the fridge.","I didn't have to clean the fridge.","Eu não tive que limpar a geladeira."],
+["I had to call the client.","I didn't have to call the client.","Eu não tive que ligar para o cliente."],
+["I had to pay for my lunch.","I didn't have to pay for my lunch.","Eu não tive que pagar meu almoço."]
+]
+}
+}
+],
 "sound":{
 "name":"Hear the 've and the 's",
 "en":"The short forms 've and 's are tiny, but they change the meaning.",
 "pt":"O 've é quase só um toque: encoste os dentes de cima no lábio de baixo, bem rápido, e siga para a próxima palavra. Não coloque um \"i\" depois do v (\"aivi\"). O 's soa como \"z\" depois de vogal (she's) e como \"s\" depois de t (it's). Treine juntando tudo: I've-worked.",
-"pairs":[["I worked here.","I've worked here."],["She finished.","She's finished."],["We lived there.","We've lived there."],["They started early.","They've started early."],["You called me.","You've called me."],["He quit.","He's quit."]],
+"pairs":[
+["I worked here.","I've worked here."],
+["She finished.","She's finished."],
+["We lived there.","We've lived there."],
+["They started early.","They've started early."],
+["You called me.","You've called me."],
+["He quit.","He's quit."]
+],
 "say":["I've finished.","It's been a busy week.","We've had a meeting.","She's found a new apartment.","He's quit his job, and they've hired me."]
 },
 "story":{
@@ -111,11 +313,408 @@
 ["Why was it hard to find a new job?",["He had no experience as a cook.","He didn't like interviews.","He wanted a very big desk."],"Por que foi difícil achar um emprego novo?"],
 ["What did he do on his first day?",["He burned the rice.","He quit again.","He hired a new cook."],"O que ele fez no primeiro dia?"],
 ["Who is his manager?",["His daughter","His wife","His old boss"],"Quem é a gerente dele?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"voice message",
+"title":"You're opening the studio tomorrow",
+"intro":["Maya leaves a voice message for the new trainee at Harbor Radio, the night before an early start. Find out: what does the trainee have to do, and how do you get in?","A Maya deixa uma mensagem de voz para a pessoa em treinamento na Harbor Radio, na véspera de começar bem cedo. Descubra: o que essa pessoa tem que fazer e como se entra?"],
+"people":{"Maya":"maya"},
+"before":[
+["take notes","anotar"],
+["switch on","ligar"],
+["heater","aquecedor"],
+["guest","convidado"],
+["code","código, senha"]
+],
+"lines":[
+["Maya","Hi, it's Maya! Sorry, I know it's late. Um, have you got a pen?","Oi, é a Maya! Desculpa, sei que está tarde. Hum, você tem uma caneta aí?"],
+["Maya","Tomorrow my car's going to the shop, so I won't be there until seven.","Amanhã meu carro vai para a oficina, então só chego às sete."],
+["Maya","That means you're opening the studio. On your second day. I know, I know.","Ou seja, quem abre o estúdio é você. No seu segundo dia. Eu sei, eu sei."],
+["Maya","Don't panic. I'll tell you what to do, and you just take notes.","Sem pânico. Eu te digo o que fazer, e você só anota."],
+["Maya","You've watched me do it once. Well, half of it. You were looking for the bathroom.","Você me viu fazer isso uma vez. Bom, metade. Você estava procurando o banheiro."],
+["Maya","Try to be there at six. The front door's locked, so you'll need the code.","Tente chegar às seis. A porta da frente fica trancada, então você vai precisar do código."],
+["Maya","It's four, seven, two, nine. Four, seven, two, nine.","É quatro, sete, dois, nove. Quatro, sete, dois, nove."],
+["Maya","First thing, switch on the heater. Not the lights, the heater! It takes forever.","Primeira coisa: ligue o aquecedor. Não as luzes, o aquecedor! Ele demora uma eternidade."],
+["Maya","Then make the coffee. That isn't really your job, it's just, um, survival.","Depois faça o café. Não é bem a sua função, é só, hum, sobrevivência."],
+["Maya","The machine's old. If it makes a noise like a small dog, that's normal.","A máquina é velha. Se fizer um barulho de cachorrinho, é normal."],
+["Maya","If it stops making the noise, um, that isn't.","Se ela parar de fazer o barulho, hum, aí não é."],
+["Maya","At six thirty, print the news. Two copies, big letters, because I never wear my glasses.","Às seis e meia, imprima as notícias. Duas cópias, letra grande, porque eu nunca uso meus óculos."],
+["Maya","Oh, and our guest is a baker. He's coming at a quarter to seven.","Ah, e o nosso convidado é um padeiro. Ele chega às quinze para as sete."],
+["Maya","Give him a chair and some water, and tell him where to sit.","Dê uma cadeira e água para ele e diga onde sentar."],
+["Maya","He's very nervous, so don't let him leave. Seriously. The last one left.","Ele está muito nervoso, então não deixe ele ir embora. Sério. O último foi embora."],
+["Maya","If you don't know who to ask, ask Walter. He stops in for coffee around six.","Se não souber a quem perguntar, pergunte ao Walter. Ele passa para tomar um café lá pelas seis."],
+["Maya","He doesn't work for us, but somehow he knows where everything is.","Ele não trabalha para a gente, mas de algum jeito sabe onde tudo fica."],
+["Maya","My first week, I didn't know where to start, and he drew me a map.","Na minha primeira semana, eu não sabia por onde começar, e ele me desenhou um mapa."],
+["Maya","What else? You don't need to answer the phone. You really don't need to.","O que mais? Você não precisa atender o telefone. Não precisa mesmo."],
+["Maya","Last week a new guy answered it, and he had to talk about parking for half an hour.","Semana passada um cara novo atendeu e teve que falar sobre estacionamento por meia hora."],
+["Maya","Okay, that's it. Heater, coffee, news, baker. You'll be great. Good night!","Pronto, é isso. Aquecedor, café, notícias, padeiro. Você vai se sair muito bem. Boa noite!"],
+["Maya","And hey, if something goes wrong, call me. I'll be at the repair shop, looking sad.","E olha, se der algum problema, me liga. Vou estar na oficina, com cara de triste."],
+["Maya","Oh, wait, wait! The code! I gave you my bank PIN. Don't use that.","Ah, espera, espera! O código! Eu te passei a senha do banco. Não use essa."],
+["Maya","The door is two, eight, one, five. Two, eight, one, five. And forget the other one. Please.","A da porta é dois, oito, um, cinco. Dois, oito, um, cinco. E esqueça a outra. Por favor."]
+],
+"gist":[
+["Why is Maya calling?",["The trainee has to open the studio without her.","The trainee has to take her car to the shop.","The trainee has to talk on the radio for her."],"Por que a Maya está ligando?"],
+["How does Maya feel about tomorrow?",["a bit worried, but she tries to sound calm","very angry, because her car is broken","completely relaxed, because it's a day off"],"Como a Maya se sente em relação a amanhã?"]
+],
+"detail":[
+["Why won't Maya be there early?",["Her car is going to the shop.","She's picking up the baker.","She has a day off until noon."],"Por que a Maya não vai chegar cedo?",1,3],
+["What should the trainee do first?",["switch on the heater","switch on the lights","make the coffee"],"O que a pessoa deve fazer primeiro?",7,8],
+["Why does the news need big letters?",["Maya doesn't wear her glasses.","The baker can't see very well.","The studio is too dark to read."],"Por que as notícias precisam de letra grande?",11,12],
+["What worries Maya about the guest?",["He may leave before the show.","He may arrive after seven.","He may talk for too long."],"O que preocupa a Maya sobre o convidado?",12,14],
+["Who is Walter, for the studio?",["a man who drops in for coffee","the manager of the studio","the guest who makes bread"],"Quem é o Walter para o estúdio?",15,16],
+["What is the right code for the door?",["two, eight, one, five","four, seven, two, nine","two, five, one, eight"],"Qual é o código certo da porta?",20,23]
+],
+"catch":[
+[0,"have you got"],
+[1,"going to"],
+[3,"what to do"],
+[13,"tell him"],
+[19,"had to"],
+[22,"gave you"]
+],
+"fast":[
+[0,"have you got a","ha-viu-gó-ra","O have fica curtinho, you gruda nele, e got a vira uma palavra só, com o t parecido com o r de caro."],
+[3,"what to do","uó-ta-du","O to é fraco e os dois t viram um só: what to soa como uó-ta."],
+[13,"Give him a","gui-vi-ma","O h de him quase some e tudo gruda: give him a parece uma palavra."]
+],
+"talk":[
+["What did you have to do on your first day at a school, a job or a club?","O que você teve que fazer no seu primeiro dia numa escola, num emprego ou num clube?","On my first day at my swimming club, I had to fill out a form and buy a swim cap. I didn't need to swim, but I did, because I didn't know what to do.","No meu primeiro dia no clube de natação, tive que preencher um formulário e comprar uma touca. Eu não precisava nadar, mas nadei, porque não sabia o que fazer."],
+["When you don't know what to do somewhere new, who do you ask?","Quando você não sabe o que fazer num lugar novo, para quem você pergunta?","I usually look for someone who's been there for a long time. In my building it's the man at the front desk. He isn't the boss, but he knows where everything is.","Geralmente procuro alguém que está ali há muito tempo. No meu prédio é o porteiro. Ele não é o chefe, mas sabe onde tudo fica."]
+]
+},
+{
+"kind":"instructions",
+"title":"Are we allowed to eat that?",
+"intro":["Nick has a summer job in an office, and the office manager is showing him the printer and the kitchen. Find out: what mistake does Nick make?","O Nick arranjou um trabalho de verão num escritório, e a gerente está mostrando a ele a impressora e a cozinha. Descubra: que erro o Nick comete?"],
+"people":{"Office manager":"grace","Nick":"sam"},
+"before":[
+["printer","impressora"],
+["fridge","geladeira"],
+["shelf","prateleira"],
+["label","etiqueta"],
+["chief","chefe"]
+],
+"lines":[
+["Office manager","Right, this is the printer. It's older than you, so please be kind to it.","Bom, esta é a impressora. Ela é mais velha que você, então trate com carinho."],
+["Nick","Got it. Am I allowed to print my own stuff? I study at night.","Entendi. Posso imprimir minhas coisas? Eu estudo à noite."],
+["Office manager","Up to ten pages a week. In black. Color is only for clients.","Até dez páginas por semana. Em preto. Colorido é só para clientes."],
+["Nick","What if it's a really important chart?","E se for um gráfico muito importante?"],
+["Office manager","Then it's a really important chart in black.","Então vai ser um gráfico muito importante em preto."],
+["Nick","Right. Black. And is there a code or something?","Certo. Preto. E tem um código ou alguma coisa?"],
+["Office manager","It's your birthday. Everybody's code is their birthday. Don't tell the accountant I said that.","É a data do seu aniversário. A senha de todo mundo é a data do aniversário. Não conte ao contador que eu disse isso."],
+["Nick","Okay. And if the paper gets stuck, what do I do?","Tá. E se o papel enroscar, o que eu faço?"],
+["Office manager","You don't open anything. You smile, you walk away, and you tell me.","Você não abre nada. Você sorri, sai de fininho e me avisa."],
+["Office manager","The last trainee tried to repair it. He had to buy a new shirt.","O último estagiário tentou consertar. Teve que comprar uma camisa nova."],
+["Nick","Wow. Okay. No repairs.","Uau. Certo. Nada de consertos."],
+["Office manager","Now, the fridge. You can use the bottom two shelves. The top shelf is Mr. Stone's.","Agora, a geladeira. Você pode usar as duas prateleiras de baixo. A de cima é do Sr. Stone."],
+["Nick","Mr. Stone, the chief? He has his own shelf?","O Sr. Stone, o chefe? Ele tem uma prateleira só dele?"],
+["Office manager","He's the chief. He has a shelf, a chair and a mug. Don't touch the mug.","Ele é o chefe. Tem uma prateleira, uma cadeira e uma caneca. Não encoste na caneca."],
+["Nick","What happens if somebody touches the mug?","O que acontece se alguém encostar na caneca?"],
+["Office manager","We don't know. Nobody's been that brave.","Não sabemos. Ninguém teve essa coragem."],
+["Nick","And do I have to put my name on my food?","E eu tenho que colocar meu nome na comida?"],
+["Office manager","Yes, on a label. Food with no name goes in the trash on Friday.","Tem, numa etiqueta. Comida sem nome vai para o lixo na sexta."],
+["Nick","But if there's no name, is anyone allowed to eat it?","Mas, se não tiver nome, qualquer um pode comer?"],
+["Office manager","No! Nobody eats it. We're an office. We aren't a family of bears.","Não! Ninguém come. Isto é um escritório. Não somos uma família de ursos."],
+["Nick","Right. So, um, a small yogurt. Peach. No label. Second shelf from the top.","Certo. Então, hum, um iogurte pequeno. De pêssego. Sem etiqueta. Segunda prateleira de cima para baixo."],
+["Office manager","What about it?","O que tem ele?"],
+["Nick","I didn't have any breakfast, and you were on the phone, and it looked lonely.","Eu não tomei café da manhã, você estava no telefone, e ele parecia tão sozinho."],
+["Office manager","Nick. There are only three shelves. Which one is second from the top?","Nick. São só três prateleiras. Qual é a segunda de cima para baixo?"],
+["Nick","The middle one. That's one of mine, right? You said the bottom two.","A do meio. Essa é uma das minhas, né? Você disse as duas de baixo."],
+["Office manager","It is. But Mr. Stone puts his yogurt there, because he can't reach the top.","É. Mas o Sr. Stone põe o iogurte dele ali, porque não alcança a de cima."],
+["Nick","Oh, wow. Is there a store near here?","Ih, caramba. Tem algum mercado aqui perto?"],
+["Office manager","Two blocks. Run. He has his lunch break in nine minutes.","A duas quadras. Corre. O intervalo de almoço dele é daqui a nove minutos."],
+["Nick","What if they don't have peach?","E se não tiver de pêssego?"],
+["Office manager","Then learn to look very, very sorry.","Então aprenda a fazer uma cara de muito, muito arrependido."]
+],
+"gist":[
+["How does the office manager treat Nick?",["in a friendly but firm way","in a cold and angry way","in a shy and nervous way"],"Como a gerente trata o Nick?"],
+["What is Nick's problem at the end?",["He has eaten the chief's food.","He has broken the chief's mug.","He has lost the chief's chart."],"Qual é o problema do Nick no final?"]
+],
+"detail":[
+["What can Nick print for himself?",["ten black pages a week","ten color pages a week","any chart for his studies"],"O que o Nick pode imprimir para ele?",1,4],
+["What should Nick do if the paper gets stuck?",["tell the manager and leave it","open the printer very carefully","ask the other trainee to help"],"O que o Nick deve fazer se o papel enroscar?",7,10],
+["Which shelf is Mr. Stone's, officially?",["the top one","the middle one","the bottom one"],"Qual é a prateleira oficial do Sr. Stone?",11,13],
+["What happens to food with no name?",["It's thrown away on Friday.","Anyone is allowed to eat it.","It goes to the chief's shelf."],"O que acontece com comida sem nome?",16,19],
+["Why did Nick eat the yogurt?",["He had missed breakfast.","It had his name on it.","The manager offered it."],"Por que o Nick comeu o iogurte?",20,22],
+["Why is the chief's yogurt on the middle shelf?",["He can't reach the top one.","The top shelf is too full.","He shares it with trainees."],"Por que o iogurte do chefe fica na prateleira do meio?",23,27]
+],
+"catch":[
+[1,"Am I allowed"],
+[8,"walk away"],
+[11,"You can"],
+[16,"do I have"],
+[22,"didn't have any"],
+[25,"can't reach"]
+],
+"fast":[
+[1,"Am I allowed to","a-mai-a-LAUD-ta","Am, I e allowed saem grudados, o to fica fraco e o d de allowed encosta no t."],
+[8,"walk away","uó-ka-uei","O k de walk passa para o começo de away. O l de walk não se pronuncia."],
+[21,"What about it","uó-ra-bau-rit","Os t entre vogais viram um som rápido, como o r de caro, e as três palavras ficam juntas."]
+],
+"talk":[
+["What are you allowed to do at home, at school or at work, and what not?","O que você pode fazer em casa, na escola ou no trabalho, e o que não pode?","At work I'm allowed to listen to music if I wear headphones. I'm not allowed to eat at my desk, but everybody does it when the manager's in a meeting.","No trabalho eu posso ouvir música se usar fone. Não posso comer na minha mesa, mas todo mundo come quando a gerente está em reunião."],
+["Has anyone ever eaten or used something of yours without asking?","Alguém já comeu ou usou alguma coisa sua sem pedir?","Yes, my brother. Last week he ate my chocolate and said it didn't have my name on it. So now I write my name on everything, even on the bananas.","Já, meu irmão. Semana passada ele comeu meu chocolate e disse que não tinha meu nome. Agora escrevo meu nome em tudo, até nas bananas."]
+]
+}
+],
+"reading":{
+"kind":"email",
+"title":"Your first day, and a second email",
+"head":[
+["From","Carla Diaz, Paper Lantern Design"],
+["To","Julia Novak"],
+["Subject","Welcome! Your first day, hour by hour"]
+],
+"voice":"grace",
+"text":[
+["Dear Julia, welcome to Paper Lantern! We're very happy that you're joining us as our new design intern. I know the first day can be strange, when you don't know where to go or who to ask. So here is the plan.","Querida Julia, boas-vindas à Paper Lantern! Estamos muito felizes em receber você como nossa nova estagiária de design. Sei que o primeiro dia pode ser estranho, quando a gente não sabe aonde ir nem a quem perguntar. Então, aqui vai o plano."],
+["9:00. Come to the front desk on the second floor. Ben will give you your badge and show you how to open the door with it.","9:00. Vá até a recepção no segundo andar. O Ben vai te entregar o crachá e mostrar como abrir a porta com ele."],
+["9:30. Coffee with your mentor, Helen Parker, who is our senior designer. She'll explain what to do in your first week.","9:30. Café com a sua mentora, Helen Parker, que é nossa designer sênior. Ela vai explicar o que fazer na primeira semana."],
+["11:00. Team meeting. You don't need to say anything. Just listen and take notes.","11:00. Reunião de equipe. Você não precisa dizer nada. Só ouça e faça anotações."],
+["12:30. Lunch break. On your first day, the company pays, so please don't bring a sandwich.","12:30. Intervalo para o almoço. No primeiro dia a empresa paga, então por favor não traga sanduíche."],
+["2:00. A visit to the workshop, where our signs and boxes are produced. It's noisy and the floor is often wet with paint. Ask Laura, our production manager, before you touch anything.","2:00. Visita à oficina, onde nossas placas e caixas são produzidas. É barulhenta e o chão costuma estar molhado de tinta. Pergunte à Laura, nossa gerente de produção, antes de encostar em qualquer coisa."],
+["4:30. Your first small task. Nothing difficult, I promise. We need somebody to organize the photos from last month's party, including the ones where our chief accountant is dancing.","4:30. Sua primeira pequena tarefa. Nada difícil, prometo. Precisamos de alguém para organizar as fotos da festa do mês passado, inclusive aquelas em que o nosso contador-chefe está dançando."],
+["About clothes: we aren't strict, and you don't need to wear anything formal. Jeans and a T-shirt are fine. There's only one rule. Because of the workshop, you have to wear closed shoes. Last year an intern came in sandals and went home with one blue foot.","Sobre roupas: não somos rígidos, e você não precisa usar nada formal. Jeans e camiseta estão ótimos. Só existe uma regra. Por causa da oficina, você tem que usar sapato fechado. No ano passado, uma estagiária veio de sandália e voltou para casa com um pé azul."],
+["See you on Monday! Carla","Até segunda! Carla"],
+["Second email. Monday, 7:12. Subject: A small change","Segundo e-mail. Segunda-feira, 7:12. Assunto: Uma pequena mudança"],
+["Julia, I'm sorry to write so early. Helen is on vacation. She told us months ago, and I forgot to put it on the calendar. She's currently on a boat somewhere without internet, and she'll be back in two weeks.","Julia, desculpe escrever tão cedo. A Helen está de férias. Ela avisou há meses, e eu esqueci de marcar no calendário. No momento ela está num barco em algum lugar sem internet, e volta daqui a duas semanas."],
+["There's something else. A second intern, Victor, is starting today too, at 9:30. Helen was going to be his mentor. Everybody else is busy with the annual report for our biggest client. So, from today, you are Victor's mentor.","Tem mais uma coisa. Um segundo estagiário, o Victor, também começa hoje, às 9:30. A Helen ia ser a mentora dele. Todo mundo está ocupado com o relatório anual do nosso maior cliente. Então, a partir de hoje, você é a mentora do Victor."],
+["I know, I know. You've worked here for zero minutes. But you have read my first email very carefully, I hope, and that's more than Victor has done. He has already written to ask me where to sit, what to wear and whether he has to bring lunch.","Eu sei, eu sei. Você trabalha aqui há zero minutos. Mas você leu meu primeiro e-mail com muita atenção, espero, e isso é mais do que o Victor fez. Ele já me escreveu perguntando onde sentar, o que vestir e se tem que trazer almoço."],
+["I told him to ask his mentor.","Eu disse a ele para perguntar à mentora dele."],
+["Good luck! Carla","Boa sorte! Carla"],
+["P.S. Helen left a page of advice on her desk for new people. It says: \"Be kind, ask questions and never touch the big printer.\" You are now allowed to use it. The advice, I mean. Not the printer.","P.S. A Helen deixou na mesa dela uma página de conselhos para quem é novo. Está escrito: \"Seja gentil, faça perguntas e nunca encoste na impressora grande.\" Agora você tem permissão para usar. O conselho, quero dizer. A impressora, não."]
+],
+"before":[
+["intern","estagiário"],
+["badge","crachá"],
+["mentor","mentor"],
+["workshop","oficina"],
+["lunch break","intervalo do almoço"],
+["closed shoes","sapatos fechados"]
+],
+"gist":[
+["Why does Carla write the second email?",["The plan for Julia has changed a lot.","Julia has to start on a different day.","The company can't pay for the lunch."],"Por que a Carla escreve o segundo e-mail?"],
+["What is surprising about Julia's new job?",["She has to guide someone on day one.","She has to finish the annual report.","She has to work on a boat for weeks."],"O que é surpreendente no novo trabalho da Julia?"]
+],
+"detail":[
+["What will Julia do during the team meeting?",["Listen and write things down","Introduce herself to the team","Explain her first small task"],"O que a Julia vai fazer durante a reunião de equipe?",3],
+["Why shouldn't Julia bring food on Monday?",["Somebody else will pay for her meal.","There is no place to eat in the office.","Food isn't allowed in the workshop."],"Por que a Julia não precisa levar comida na segunda?",4],
+["Why does Carla talk about a blue foot?",["To show why open shoes are a bad idea","To show that blue paint is very expensive","To show that the dress rules are strict"],"Por que a Carla fala de um pé azul?",7],
+["Why isn't Helen in the office?",["She is on a vacation that Carla forgot.","She is sick and can't use her phone.","She is visiting the biggest client."],"Por que a Helen não está no escritório?",10],
+["Why can't the other colleagues help Victor?",["They have an important report to do.","They don't work on Monday mornings.","They have never been mentors before."],"Por que os outros colegas não podem ajudar o Victor?",11],
+["What does Victor's message show about him?",["He hasn't read what he was sent.","He has worked in this office before.","He doesn't want Julia as his mentor."],"O que a mensagem do Victor mostra sobre ele?",12],
+["In the last line, what is Julia allowed to use?",["Helen's advice","Helen's printer","Helen's desk"],"Na última linha, o que a Julia tem permissão para usar?",15]
+],
+"truth":[
+["Julia needs to buy formal clothes for the job.","A Julia precisa comprar roupas formais para o trabalho.","false","O e-mail diz que ela não precisa usar nada formal."],
+["Helen told the company about her vacation a long time ago.","A Helen avisou a empresa sobre as férias há muito tempo.","true","Carla escreve: She told us months ago."],
+["Victor is younger than Julia.","O Victor é mais novo que a Julia.","not said","O texto não fala da idade de nenhum dos dois."],
+["Julia will meet Victor before she has ever worked a full day there.","A Julia vai conhecer o Victor antes de ter trabalhado um dia inteiro lá.","true","Ele começa hoje, no mesmo dia que ela, às 9:30."],
+["Carla is going to be Victor's mentor herself.","A própria Carla vai ser a mentora do Victor.","false","Ela escreve que Julia é a mentora dele."]
+],
+"guess":[
+["front desk",1,["the place where visitors are received","the desk of the company's boss","the first table in a restaurant"]],
+["noisy",5,["full of loud sounds","full of bright light","very far away"]],
+["strict",7,["expecting people to follow many rules","happy to spend a lot of money","slow to answer questions"]],
+["currently",10,["at the moment","by mistake","every year"]]
+],
+"talk":[
+["What did you have to do on your first day at a school, a course or a job?","O que você teve que fazer no seu primeiro dia numa escola, num curso ou num emprego?","On the first day of my English course I had to introduce myself to the class. I didn't need to bring a book, but I brought three. I was so nervous that I forgot my own age.","No primeiro dia do meu curso de inglês, tive que me apresentar para a turma. Eu não precisava levar livro, mas levei três. Bateu um nervosismo tão grande que esqueci até a minha idade."],
+["Would you be a good mentor? Why?","Você daria um bom mentor ou uma boa mentora? Por quê?","I think so, because I'm patient and I remember how it feels to be new. But I don't always know what to say. I'd probably take the new person for a coffee and let them ask everything.","Acho que sim, porque sou paciente e lembro como é estar começando. Mas nem sempre sei o que dizer. Provavelmente eu levaria a pessoa nova para tomar um café e deixaria ela perguntar tudo."]
+]
+},
+"writing":{
+"kind":"email",
+"title":["Three questions before the first day","Três perguntas antes do primeiro dia"],
+"situation":["Marina Costa starts work at a small hotel on Monday. She writes to her new manager, Ms. Parker, to ask about the first day.","A Marina Costa começa a trabalhar num hotel pequeno na segunda-feira. Ela escreve para a nova gerente, a sra. Parker, para perguntar sobre o primeiro dia."],
+"model":[
+["Write a clear subject and greet the person by name.","Escreva um assunto claro e cumprimente a pessoa pelo nome.","Subject: Three questions about Monday. Dear Ms. Parker,"],
+["Say why you are writing, in a positive way.","Diga por que está escrevendo, de um jeito positivo.","Thank you again for offering me the job. I'm really looking forward to starting on Monday, and I have a few practical questions."],
+["Ask about the time and the place.","Pergunte sobre o horário e o lugar.","First, could you tell me what time to arrive and who to ask for? I'm not sure whether to use the main entrance or the staff door."],
+["Ask about clothes and what to bring.","Pergunte sobre a roupa e o que levar.","Second, is there a dress code? At my previous job I had to wear a uniform, so I didn't need to think about clothes. Finally, should I bring any documents or my own lunch?"],
+["Thank the person and sign with your full name.","Agradeça e assine com o nome completo.","Thank you for your time. I look forward to hearing from you. Kind regards, Marina Costa"]
+],
+"modelPt":"Assunto: Três perguntas sobre segunda-feira. Prezada sra. Parker, obrigada mais uma vez por me oferecer a vaga. Estou muito animada para começar na segunda e tenho algumas perguntas práticas. Primeiro, a senhora poderia me dizer a que horas devo chegar e quem devo procurar? Não sei se uso a entrada principal ou a porta dos funcionários. Segundo, existe alguma regra de vestimenta? No meu emprego anterior eu tinha que usar uniforme, então não precisava pensar em roupa. Por último, preciso levar algum documento ou o meu próprio almoço? Obrigada pela atenção. Aguardo o seu retorno. Atenciosamente, Marina Costa",
+"phrases":[
+["Dear Mr. / Ms. ...,","Prezado sr. / Prezada sra. ...,"],
+["Thank you for offering me...","Obrigado(a) por me oferecer..."],
+["I'm looking forward to starting on...","Estou animado(a) para começar na/no..."],
+["Could you tell me what time to...?","Poderia me dizer a que horas devo...?"],
+["I'm not sure whether to...","Não sei se devo..."],
+["Is there anything I need to bring?","Preciso levar alguma coisa?"],
+["I look forward to hearing from you.","Aguardo o seu retorno."],
+["Kind regards,","Atenciosamente,"]
+],
+"correct":[
+["I don't know what wear on Monday.",["I don't know what to wear on Monday.","I don't know what I should wear on Monday.","I don't know what I have to wear on Monday.","I don't know what I'm supposed to wear on Monday."],"Depois de what, use to antes do verbo: what to wear."],
+["I'm looking forward to start on Monday.",["I'm looking forward to starting on Monday.","I look forward to starting on Monday."],"Depois de look forward to, o verbo ganha -ing."],
+["Could you tell me what time do I have to arrive?",["Could you tell me what time I have to arrive?","Could you tell me what time to arrive?","Could you tell me what time I should arrive?","Could you tell me what time I need to arrive?"],"Depois de Could you tell me, a ordem é de afirmação: I have to, sem do."],
+["I didn't had to wear a uniform.",["I didn't have to wear a uniform.","I didn't need to wear a uniform."],"Depois de didn't, o verbo volta à forma normal: have."],
+["Do I need bring any documents?",["Do I need to bring any documents?","Do I need to bring a document?","Do I need to bring any document?","Do I need to bring documents?"],"Depois de need, use to antes do outro verbo: need to bring."],
+["I wait for your answer.",["I look forward to your answer.","I look forward to your reply.","I look forward to hearing from you.","I'm looking forward to your answer.","I'm looking forward to your reply.","I'm looking forward to hearing from you.","I'm waiting for your answer.","I'm waiting for your reply.","I'll wait for your answer.","I'll wait for your reply.","I'll be waiting for your answer.","I'll be waiting for your reply."],"No fim de um e-mail, I wait soa estranho. O mais natural é I look forward to..."]
+],
+"change":[
+{
+"do":["Make it polite. Start with: Could you tell me...","Deixe mais educado. Comece com: Could you tell me..."],
+"items":[
+["Where is the office?",["Could you tell me where the office is?"]],
+["When does the training start?",["Could you tell me when the training starts?","Could you tell me when training starts?"]],
+["Who is my mentor?",["Could you tell me who my mentor is?"]]
+]
+},
+{
+"do":["Make it shorter. Use a question word plus to.","Encurte. Use uma palavra interrogativa mais to."],
+"items":[
+["I don't know where I should go.",["I don't know where to go."]],
+["Please tell me who I should ask.",["Please tell me who to ask.","Please tell me whom to ask."]],
+["I'm not sure what I should bring.",["I'm not sure what to bring."]]
+]
+}
+],
+"plan":[
+["What is the job or course, and when do you start?","Qual é o trabalho ou curso, e quando você começa?"],
+["What do you need to know about the time and the place?","O que você precisa saber sobre o horário e o lugar?"],
+["What are you not sure about: clothes, food, documents?","Sobre o que você tem dúvida: roupa, comida, documentos?"],
+["How did things work at your last job, school or course?","Como as coisas funcionavam no seu último trabalho, escola ou curso?"]
+],
+"task":["You start as a volunteer at an animal shelter on Saturday. Write an email to the coordinator, Mr. Evans, with three practical questions.","Você começa no sábado um trabalho voluntário num abrigo de animais. Escreva um e-mail para o coordenador, o sr. Evans, com três perguntas práticas."],
+"length":[90,130],
+"use":["Dear","Could you tell me","what to","Is there","Kind regards"],
+"check":[
+["Does the subject say what the email is about?","O assunto diz do que se trata o e-mail?"],
+["Can Mr. Evans find your three questions at once?","O sr. Evans consegue achar as suas três perguntas logo de cara?"],
+["After Could you tell me, is the word order normal, without do or does?","Depois de Could you tell me, a ordem está normal, sem do ou does?"],
+["Is it polite from start to end, with no slang and no kisses?","Está educado do começo ao fim, sem gíria e sem beijos?"],
+["Did you sign with your full name?","Você assinou com o nome completo?"]
+],
+"sample":"Subject: My first Saturday at the shelter.\n\nDear Mr. Evans,\n\nThank you for accepting me as a volunteer. I'm looking forward to starting this Saturday. Could you tell me what time to arrive and where to go when I get there? I'd also like to know what to wear. Is it okay if I come in old clothes? I guess the dogs won't complain. Finally, is there anything I need to bring, for example gloves or a water bottle?\n\nAt my last volunteer job, we weren't allowed to use our phones. Am I allowed to take pictures of the animals here?\n\nThank you for your help.\n\nKind regards,\nPedro Lima",
+"samplePt":"Assunto: Meu primeiro sábado no abrigo.\n\nPrezado sr. Evans,\n\nObrigado por me aceitar como voluntário. Estou animado para começar neste sábado. O senhor poderia me dizer a que horas devo chegar e aonde ir quando chegar aí? Eu também gostaria de saber o que vestir. Tem problema se eu for com roupa velha? Acho que os cachorros não vão reclamar. Por último, preciso levar alguma coisa, por exemplo luvas ou uma garrafa de água?\n\nNo meu último trabalho voluntário, a gente não podia usar o celular. Aqui eu posso tirar fotos dos animais?\n\nObrigado pela ajuda.\n\nAtenciosamente,\nPedro Lima"
+},
+"conversations":[
+{
+"title":["The call before the first shift","A ligação antes do primeiro turno"],
+"partner":"maya",
+"name":"Ms. Carter",
+"as":"Julia",
+"place":["You start a job at the aquarium gift shop tomorrow. You call your new boss.","Amanhã você começa a trabalhar na lojinha do aquário. Você liga para a sua nova chefe."],
+"goal":["Find out what to do, where to go and who to ask.","Descubra o que fazer, para onde ir e quem procurar."],
+"turns":[
+["Hello, Carter speaking. Who's this?","Alô, aqui é a Carter. Quem fala?",["Say your name and that you start tomorrow.","Diga o seu nome e que você começa amanhã."],"Hi, Ms. Carter. It's Julia. I'm starting at the shop tomorrow.","Oi, sra. Carter. É a Julia. Eu começo na loja amanhã."],
+["Oh, good, I'm glad you called. What would you like to know?","Ah, que bom que você ligou. O que você quer saber?",["Say you're not sure what time to get there.","Diga que você não sabe bem a que horas chegar."],"Well, I'm not sure what time to get there.","Bom, não sei bem a que horas chegar."],
+["Get here at eight thirty. We open at nine, so we'll have half an hour.","Chegue às oito e meia. A gente abre às nove, então teremos meia hora.",["Repeat the time to check it.","Repita o horário para confirmar."],"Okay, so I need to be there at eight thirty, right?","Certo, então eu tenho que estar aí às oito e meia, né?"],
+["Eight thirty. And use the side door on Green Street. The front one's locked.","Oito e meia. E entre pela porta lateral na Green Street. A da frente fica trancada.",["Ask who to ask for when you get there.","Pergunte quem procurar quando chegar."],"Got it. And who should I ask for when I get there?","Entendi. E quem eu procuro quando chegar?"],
+["Ask for Victor. He'll give you a badge and a green shirt.","Procure o Victor. Ele vai te entregar um crachá e uma camisa verde.",["Ask if you need to bring or wear anything else.","Pergunte se precisa levar ou vestir mais alguma coisa."],"Do I need to bring anything, or wear something special?","Preciso levar alguma coisa ou usar alguma roupa especial?"],
+["Just comfortable shoes. You'll be standing all day. Have you ever worked in a store?","Só um sapato confortável. Você vai ficar em pé o dia todo. Já trabalhou em loja?",["Answer and say something about your experience.","Responda e fale um pouco da sua experiência."],"No, I haven't, but I've helped at my uncle's bakery a few times.","Não, mas já ajudei algumas vezes na padaria do meu tio."],
+["Okay, good to know. Oh, wait. Victor's got the day off tomorrow.","Certo, bom saber. Ah, espera. O Victor está de folga amanhã.",["Ask who to talk to, then.","Pergunte com quem falar, então."],"Oh. So who should I talk to, then?","Ah. Então com quem eu falo?"],
+["Talk to Linda. And come to the front door after all. She'll let you in.","Fale com a Linda. E venha pela porta da frente mesmo. Ela abre para você.",["Repeat the two changes to check them.","Repita as duas mudanças para confirmar."],"Okay, I'll ask for Linda, and I'll go to the front door.","Certo, vou procurar a Linda e vou pela porta da frente."]
+],
+"end":["Perfect. And don't worry, the first day's always a bit crazy. See you!","Perfeito. E não se preocupe, o primeiro dia é sempre meio maluco. Até lá!"]
+},
+{
+"title":["Can you sign for this?","Pode assinar aqui?"],
+"partner":"sam",
+"name":"Sam",
+"as":"Pedro",
+"place":["You're new at the reception desk of a company. A delivery man comes in with a box.","Você acabou de começar na recepção de uma empresa. Chega um entregador com uma caixa."],
+"goal":["Explain that you're new and find a solution.","Explique que você está começando e ache uma solução."],
+"turns":[
+["Hi! I've got a box for this company. Can you sign here, please?","Oi! Tenho uma caixa para esta empresa. Pode assinar aqui, por favor?",["Say you're new and not sure you're allowed to sign.","Diga que está começando e não sabe se pode assinar."],"Sorry, it's my first day, and I don't know if I'm allowed to sign.","Desculpe, é meu primeiro dia e não sei se posso assinar."],
+["Oh, man. I've got thirty more boxes in the van. Isn't anybody else here?","Ah, não. Ainda tenho trinta caixas na van. Não tem mais ninguém aí?",["Explain that the others are all out eating.","Explique que o resto do pessoal saiu para almoçar."],"I'm afraid everybody's on their lunch break right now.","Infelizmente está todo mundo no horário de almoço agora."],
+["Lunch. Of course it is. Can you call somebody? I can wait two minutes.","Almoço. Claro. Você consegue ligar para alguém? Posso esperar dois minutos.",["Say you'll call your manager and ask him to wait.","Diga que vai ligar para a chefia e peça para ele esperar."],"Sure. I'll call my manager. Could you wait here, please?","Claro. Vou ligar para a chefia. Pode esperar aqui, por favor?"],
+["Okay, but hurry. And what's your name? I have to type something in.","Tá, mas rápido. E qual é o seu nome? Preciso digitar alguma coisa.",["Give your name and your job.","Diga o seu nome e a sua função."],"I'm Pedro. I'm the new assistant at the front desk.","Eu sou o Pedro. Sou o novo assistente da recepção."],
+["Thanks. So, any luck on the phone?","Valeu. E aí, deu certo a ligação?",["Say there was no answer. Suggest something.","Diga que ninguém atendeu. Sugira alguma coisa."],"No, there's no answer. I could send a message and ask what to do.","Não, ninguém atende. Posso mandar uma mensagem perguntando o que fazer."],
+["Hmm. The label says Ms. Diaz, third floor. Do you know her?","Hum. Na etiqueta diz sra. Diaz, terceiro andar. Você conhece?",["Answer. Say what you know, or don't know.","Responda. Diga o que você sabe ou não sabe."],"Not yet. I don't even know where to find the elevator!","Ainda não. Não sei nem onde fica o elevador!"],
+["Wait, that woman with the sandwich has a badge that says Diaz! Can you stop her?","Espera, aquela mulher com o sanduíche tem um crachá escrito Diaz! Consegue chamar?",["Call her politely and explain.","Chame com educação e explique."],"Excuse me, Ms. Diaz! There's a box for you, and it needs a signature.","Com licença, sra. Diaz! Chegou uma caixa para a senhora e precisa assinar."],
+["She's signed it. Done! So what are you going to ask your boss this afternoon?","Ela assinou. Pronto! E o que você vai perguntar para a chefia hoje à tarde?",["Say what you're going to ask.","Diga o que você vai perguntar."],"I'm going to ask if I'm allowed to sign for packages.","Vou perguntar se posso assinar as entregas."]
+],
+"end":["Good idea. Gotta run. Enjoy your first day!","Boa ideia. Tenho que correr. Bom primeiro dia!"]
+}
+],
+"fluency":{
+"questions":[
+["What do you do for a living, or what do you want to do?","Com o que você trabalha, ou quer trabalhar?","I'm still at school, but I want to be a game designer.","Ainda estou na escola, mas quero ser designer de jogos."],
+["What's the first thing you do when you start your day of work or study?","O que você faz primeiro quando começa o dia de trabalho ou estudo?","I make coffee, and then I look at my list and pretend it's short.","Faço um café, depois olho minha lista e finjo que é curta."],
+["Would you rather work from home or go to an office?","Você prefere trabalhar de casa ou ir a um escritório?","Home, two days a week. The other days I need to see people.","Em casa duas vezes por semana. Nos outros dias preciso ver gente."],
+["Which rule at school or work would you change tomorrow?","Que regra da escola ou do trabalho você mudaria amanhã?","The one about caps. I don't know who a cap is hurting.","A do boné. Não sei a quem um boné faz mal."],
+["What makes somebody a good colleague?","O que faz de alguém um bom colega?","Somebody who helps you and doesn't tell everybody about it later.","Alguém que te ajuda e não sai contando para todo mundo depois."],
+["Is there a company you'd love to work for?","Tem alguma empresa em que você adoraria trabalhar?","Not really. I'd love to have my own little bakery one day.","Na verdade, não. Adoraria ter minha própria padaria um dia."],
+["What did you use to think a grown-up's job was like?","Como você imaginava que era o trabalho de um adulto?","I thought my mom just signed papers and drank coffee all day.","Eu achava que minha mãe só assinava papéis e tomava café o dia inteiro."],
+["What do you do on a day off?","O que você faz num dia de folga?","I sleep in, and after lunch I go and see my friends.","Durmo até tarde e depois do almoço vou ver meus amigos."]
+],
+"talk":{
+"topic":["A job I'd be good at","Um trabalho em que eu mandaria bem"],
+"points":[
+["The job","O trabalho"],
+["Something you're already good at","Algo que você já faz bem"],
+["A moment that showed you this","Um momento que te mostrou isso"],
+["What would be difficult for you","O que seria difícil para você"]
+],
+"useful":[
+["I think I'd be good at... because...","Acho que eu mandaria bem como... porque..."],
+["People often ask me to...","As pessoas costumam me pedir para..."],
+["Once, I had to...","Uma vez, tive que..."],
+["The hard part would be...","A parte difícil seria..."],
+["I've never done it, but...","Nunca fiz isso, mas..."]
+],
+"model":"I work in a bank, but I think I'd be a great tour guide. I'm forty-one, I live in Belo Horizonte, and I love telling stories about my city. Last year some clients came from Canada, and my boss asked me to show them around for one hour. We stayed out for five. I took them to the market, I explained how to eat cheese bread, and I made nothing up, well, almost nothing. When we got back, they didn't want to talk about the contract. They wanted to talk about the market! My boss wasn't very happy. The difficult part for me would be the time. I never know when to stop. So maybe I'd be a great guide for people who aren't in a hurry.",
+"modelPt":"Trabalho num banco, mas acho que eu daria um ótimo guia de turismo. Tenho quarenta e um anos, moro em Belo Horizonte e adoro contar histórias sobre a minha cidade. Ano passado vieram uns clientes do Canadá, e meu chefe me pediu para passear com eles por uma hora. Ficamos cinco horas na rua. Levei todos ao mercado, expliquei como se come pão de queijo e não inventei nada, bom, quase nada. Quando voltamos, eles não queriam falar do contrato. Queriam falar do mercado! Meu chefe não ficou muito feliz. A parte difícil para mim seria o horário. Nunca sei quando parar. Então talvez eu desse um ótimo guia para quem não está com pressa."
+}
+},
 "speak":{
-"teen":{"task":"You have joined a school club or a team. A friend wants to know how it's going.","pt":"Você entrou num clube ou num time da escola. Um amigo quer saber como está indo.","ask":["Hey, you joined a new group! How's it going so far?","What have you learned there?","What did you do the last time you went?"],"model":"So far, so good! I joined the school radio team in March. The people are very nice and they always support me. I've learned a new skill: I can use the recording machine now. I've also made some mistakes. Last Friday we had a meeting, and I forgot my part of the project. My team laughed, but they explained everything again. I want to improve my voice, because I sound so nervous."},
-"adult":{"task":"You have just started a new job. Somebody at home asks about it.","pt":"Você acabou de começar num emprego novo. Alguém em casa pergunta como está.","ask":["So, how's the new job going so far?","What have you done this week?","How did you get the position?"],"model":"It's going well so far. I've met my team and my manager, and they're very professional. This week I've answered a lot of emails and I've written my first report. On Monday I broke the coffee machine, but it could be worse. I got the position in June. I had two interviews, and I explained my experience with customers. A week later they called me and said they wanted to hire me."},
+"teen":{
+"task":"You have joined a school club or a team. A friend wants to know how it's going.",
+"pt":"Você entrou num clube ou num time da escola. Um amigo quer saber como está indo.",
+"ask":["Hey, you joined a new group! How's it going so far?","What have you learned there?","What did you do the last time you went?"],
+"model":"So far, so good! I joined the school radio team in March. The people are very nice and they always support me. I've learned a new skill: I can use the recording machine now. I've also made some mistakes. Last Friday we had a meeting, and I forgot my part of the project. My team laughed, but they explained everything again. I want to improve my voice, because I sound so nervous."
+},
+"adult":{
+"task":"You have just started a new job. Somebody at home asks about it.",
+"pt":"Você acabou de começar num emprego novo. Alguém em casa pergunta como está.",
+"ask":["So, how's the new job going so far?","What have you done this week?","How did you get the position?"],
+"model":"It's going well so far. I've met my team and my manager, and they're very professional. This week I've answered a lot of emails and I've written my first report. On Monday I broke the coffee machine, but it could be worse. I got the position in June. I had two interviews, and I explained my experience with customers. A week later they called me and said they wanted to hire me."
+},
 "role":["a new assistant after the first day at work","a curious friend who asks a lot of questions","say what you have done so far, tell one mistake and say when it happened"]
 },
-"write":["Write an email to a friend about your first week at a job, a course or a club.","Escreva um e-mail a um amigo sobre a sua primeira semana num emprego, curso ou clube.","Hi, Julia! I've started my new job at a travel company. I've already learned to use their computer system, and I've booked two trips. On Monday my manager explained my schedule, and on Tuesday I had my first meeting. I've made one mistake: I sent an email to the wrong department! My coworkers are great, and we have lunch together every day. Have you found a job yet? Write soon. Bia"]
+"write":["Write an email to a friend about your first week at a job, a course or a club.","Escreva um e-mail a um amigo sobre a sua primeira semana num emprego, curso ou clube.","Hi, Julia! I've started my new job at a travel company. I've already learned to use their computer system, and I've booked two trips. On Monday my manager explained my schedule, and on Tuesday I had my first meeting. I've made one mistake: I sent an email to the wrong department! My coworkers are great, and we have lunch together every day. Have you found a job yet? Write soon. Bia"],
+"book":{
+"book":"Room 9",
+"chapter":"Seven sharp",
+"voice":"grace",
+"sofar":["Olivia, 22, has taken a job for the winter at a small mountain hotel, where one guest is never seen.","Olivia, de 22 anos, arranjou um emprego de inverno num pequeno hotel nas montanhas, onde um dos hóspedes nunca aparece."],
+"text":[
+["The bus dropped me off at the bottom of the hill on the first of December, and the driver wished me luck. I didn't like the way he said it. The High Pines Hotel was at the top, with fourteen windows and a light in only three of them.",""],
+["Mrs. Novak opened the door before I could knock. She was a small woman of about sixty with reading glasses on a string. She looked at my shoes, then at my bag. \"You're Olivia. Can you make a bed?\"",""],
+["\"Sure,\" I said. It was the first of several things that weren't really true. She gave me an apron and a list of tasks. I had to get up at six. I had to serve breakfast and clean the rooms. I didn't need to smile all day, she said, but it helped.",""],
+["Then she showed me around, very fast. There were fourteen rooms, and only five people were sleeping in them. There was a dining room with dead flowers, a wood stove that needed feeding every two hours, and a drawer full of keys that didn't open anything. \"We were full once,\" said Mrs. Novak, and shut the drawer.",""],
+["The kitchen smelled of onions and coffee. A very big man was cutting bread and singing to himself. \"Come down the mountain, my dumpling,\" he sang. He walked to the fridge, and I saw that his left leg didn't work like the right one.",""],
+["\"Isn't it 'my darling'?\" I asked. He stopped. \"Not in this kitchen.\" \"This is Oscar,\" said Mrs. Novak. \"He's the cook. He'll teach you the ropes, if he's in a good mood.\" \"I'm never in a good mood,\" said Oscar, and gave me a piece of warm bread.",""],
+["At seven in the evening he put a tray on the table: soup, chicken, rice and a slice of apple cake. \"Room nine,\" said Mrs. Novak. \"You put it on the floor by the door. You knock twice. You go away. In an hour, you come back for it.\"",""],
+["\"And don't wear that perfume on the second floor,\" she added. \"Is he allergic?\" I asked. \"I'm allergic,\" said Mrs. Novak. \"To questions, mainly.\" It wasn't perfume. It was my cheap shampoo, but I decided not to mention it on my first day.",""],
+["\"What if they want something else?\" I asked. \"He won't,\" she said. \"So it's a man?\" Mrs. Novak took off her glasses. \"The guest in nine pays every Monday, in cash, and doesn't like questions. Neither do I.\" On the desk behind her there was a fat brown envelope. It was Monday.",""],
+["Room nine was at the end of the second floor. The hall was cold, and the old boards complained at every step. I put the tray down and knocked twice. Nothing. I wanted to wait, but I could feel Mrs. Novak waiting for me downstairs, so I left.",""],
+["An hour later the tray was outside the door again. Everything was gone: the soup, the chicken, even the little green leaf that nobody ever eats. The paper napkin was on the empty plate. Somebody had folded it into a small, neat boat.",""],
+["\"Look,\" I said in the kitchen. \"Isn't that cute?\" Oscar looked at the boat for a second. Then he took it in his huge hand. \"I'll throw that out,\" he said. \"Who is he, Oscar?\" I asked. \"Have you seen him?\" \"I cook,\" said Oscar. \"A plate's a plate.\"",""],
+["My room was under the roof. At ten I couldn't sleep, because the pipes were making noises and my mother had sent me a message: \"How was your day at the office?\" I didn't know what to answer. I went downstairs to look for a glass of water.",""],
+["On the second floor I saw a thin line of light under the door of room nine. I know it's wrong to listen at doors. I mean, I really do know. I put my ear against the wood.",""],
+["Water was running. Somebody was washing something, or washing himself. And then a man's voice, very quiet and not very good, began to sing. \"Come down the mountain,\" he sang, \"my dumpling.\"",""]
+],
+"words":[
+["apron","avental","a thing you wear over your clothes so that they stay clean in the kitchen"],
+["tray","bandeja","a flat thing that you use to carry plates and cups"],
+["napkin","guardanapo","a piece of paper or cloth for your mouth and hands at a meal"],
+["envelope","envelope","the paper cover that a letter or money goes in"],
+["boards","tábuas do assoalho","long flat pieces of wood that make a floor"],
+["pipes","canos","long tubes that carry water in a building"]
+],
+"quiz":[
+["What does Olivia have to do with the tray?",["Leave it by the door and go","Take it into the room","Wait until the guest opens"],"O que a Olivia tem que fazer com a bandeja?",6],
+["How does the guest in room nine pay?",["In cash, once a week","By card, at the end","With checks, every month"],"Como o hóspede do quarto nove paga?",8],
+["What comes back on the empty plate?",["A napkin in the shape of a boat","A message for the man who cooks","A green leaf from the soup"],"O que volta no prato vazio?",10],
+["Why can't Olivia sleep?",["Noises and a message from her mother","The cold and a light from the hall","A song that Oscar sings downstairs"],"Por que a Olivia não consegue dormir?",12],
+["What is strange about the voice behind the door?",["It sings the song with Oscar's wrong word","It is a woman's voice, not a man's","It says Olivia's name very quietly"],"O que há de estranho na voz atrás da porta?",14]
+],
+"next":["How can the man in room nine know Oscar's version of the song?","Como o homem do quarto nove pode conhecer a versão do Oscar da música?"]
+}
 }

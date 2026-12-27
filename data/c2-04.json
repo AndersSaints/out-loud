@@ -1,570 +1,753 @@
 {
-  "id": "c2-04",
-  "can": [
-    [
-      "grant a point and then win the argument",
-      "ceder um ponto e depois vencer a discussão"
-    ],
-    [
-      "show why an argument doesn't stand",
-      "mostrar por que um argumento não se sustenta"
-    ],
-    [
-      "use rhetorical questions and contrast stress in a short speech",
-      "usar perguntas retóricas e ênfase de contraste num discurso curto"
-    ]
-  ],
-  "words": [
-    [
-      "refute",
-      "refutar",
-      "She used last year's figures to refute his claim.",
-      "prove that something is wrong"
-    ],
-    [
-      "undermine",
-      "enfraquecer, minar",
-      "One false date can undermine your whole report.",
-      "make something weaker"
-    ],
-    [
-      "substantiate",
-      "comprovar",
-      "Can you substantiate that with a receipt?",
-      "show proof for a claim"
-    ],
-    [
-      "coherent",
-      "coerente",
-      "I was so tired I couldn't give a coherent answer.",
-      "clear, logical and well organized"
-    ],
-    [
-      "fallacy",
-      "falácia",
-      "\"It's old, so it's good\" is a fallacy.",
-      "a mistake in reasoning"
-    ],
-    [
-      "slippery slope",
-      "efeito bola de neve",
-      "He says one late night is a slippery slope to failing school.",
-      "the idea that one step leads to disaster"
-    ],
-    [
-      "anecdotal",
-      "baseado em casos soltos",
-      "My aunt got better, but that's only anecdotal evidence.",
-      "based on personal stories, not research"
-    ],
-    [
-      "burden of proof",
-      "ônus da prova",
-      "If you accuse me, the burden of proof is yours.",
-      "the duty to prove what you say"
-    ],
-    [
-      "beg the question",
-      "partir do que quer provar",
-      "\"He's honest because he says so\" begs the question.",
-      "assume the thing you're trying to prove"
-    ],
-    [
-      "by the same token",
-      "pela mesma lógica",
-      "Dogs need space. By the same token, so do children.",
-      "for the same reason"
-    ],
-    [
-      "moot point",
-      "questão sem efeito",
-      "The game was canceled, so who plays is a moot point.",
-      "something that no longer matters"
-    ],
-    [
-      "rhetoric",
-      "retórica",
-      "Nice rhetoric, but where is the money?",
-      "language meant to persuade"
-    ],
-    [
-      "concede",
-      "admitir, ceder",
-      "I'll concede that your idea is cheaper.",
-      "admit that something is true"
-    ],
-    [
-      "reframe",
-      "mudar o enquadramento",
-      "Let's reframe the problem as a chance to learn.",
-      "present something from a new angle"
-    ],
-    [
-      "the crux of",
-      "o X da questão",
-      "Trust is the crux of the whole disagreement.",
-      "the most important part of"
-    ],
-    [
-      "nitpick",
-      "implicar com detalhes",
-      "Don't nitpick my spelling, read the idea.",
-      "criticize very small things"
-    ],
-    [
-      "cherry-pick",
-      "escolher só o que convém",
-      "The ad cherry-picks the two good reviews.",
-      "choose only the facts that help you"
-    ],
-    [
-      "hold water",
-      "se sustentar",
-      "His theory sounds clever, but will it hold water?",
-      "be logical when tested"
-    ],
-    [
-      "split hairs",
-      "discutir picuinha, brigar por diferença mínima",
-      "Five minutes or six? Let's not split hairs.",
-      "argue about tiny differences"
-    ],
-    [
-      "vested interest",
-      "interesse próprio",
-      "He has a vested interest: he owns the parking lot.",
-      "a personal reason to want a result"
-    ]
-  ],
-  "chunks": [
-    [
-      "That may be true, but...",
-      "Pode até ser, mas..."
-    ],
-    [
-      "I'll give you that, but...",
-      "Nisso você tem razão, mas..."
-    ],
-    [
-      "Who wouldn't want that?",
-      "Quem não ia querer isso?"
-    ],
-    [
-      "Says who?",
-      "Quem disse?"
-    ],
-    [
-      "That doesn't hold water.",
-      "Isso não se sustenta."
-    ],
-    [
-      "Now you're splitting hairs.",
-      "Agora você está implicando à toa."
-    ],
-    [
-      "Let me put it another way.",
-      "Deixa eu dizer de outro jeito."
-    ],
-    [
-      "That's not the point.",
-      "A questão não é essa."
-    ]
-  ],
-  "scene": {
-    "place": "Leo's bike shop, after hours. The public hearing about the harbor is tomorrow, and Leo is wearing a tie over his work shirt to look like the enemy.",
-    "placePt": "A bicicletaria do Leo, depois do expediente. A audiência pública sobre o porto é amanhã, e o Leo está de gravata por cima da camisa de trabalho para parecer o inimigo.",
-    "lines": [
-      [
-        "Leo",
-        "Ms. Nina. You have three minutes. Impress me.",
-        ""
-      ],
-      [
-        "Nina",
-        "The harbor belongs to the people who live here.",
-        ""
-      ],
-      [
-        "Leo",
-        "Says who? Do you have a receipt?",
-        ""
-      ],
-      [
-        "Nina",
-        "Forty small businesses depend on that walkway.",
-        ""
-      ],
-      [
-        "Leo",
-        "Can you substantiate that, or did you count from your window?",
-        ""
-      ],
-      [
-        "Nina",
-        "I counted on foot. Twice. With a clipboard.",
-        ""
-      ],
-      [
-        "Leo",
-        "Wow. Okay. But new buildings mean new customers. Who wouldn't want customers?",
-        ""
-      ],
-      [
-        "Nina",
-        "That may be true, but a customer can't buy bread from a shop that's been knocked down.",
-        ""
-      ],
-      [
-        "Leo",
-        "Slippery slope! Today a building, tomorrow no bread on Earth!",
-        ""
-      ],
-      [
-        "Nina",
-        "That's not a slippery slope. It's page six of their plan.",
-        ""
-      ],
-      [
-        "Leo",
-        "Your story about old Mr. Kim is anecdotal.",
-        ""
-      ],
-      [
-        "Nina",
-        "Sure it is. So are their drawings of happy people with balloons.",
-        ""
-      ],
-      [
-        "Leo",
-        "Objection. You live above a café. Vested interest.",
-        ""
-      ],
-      [
-        "Nina",
-        "I'll concede that. I have one. By the same token, so does the man who drew the balloons.",
-        ""
-      ],
-      [
-        "Leo",
-        "That sounded just like Grace. She's rubbing off on you.",
-        ""
-      ],
-      [
-        "Nina",
-        "Now you're nitpicking. What's the crux of it, Leo? Who is the harbor for?",
-        ""
-      ],
-      [
-        "Leo",
-        "...That's good. Say that last, and then stop talking.",
-        ""
-      ],
-      [
-        "Nina",
-        "You think it holds water?",
-        ""
-      ],
-      [
-        "Leo",
-        "I think I just joined your side, and I was having fun over here.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Leo up to in that tie?",
-        [
-          "Playing her opponent so she can practice",
-          "Trying to stop her from going",
-          "Selling her a bicycle"
-        ],
-        ""
-      ],
-      [
-        "How does Nina answer the point about vested interest?",
-        [
-          "She admits it and shows the other side has one too.",
-          "She denies that she lives there.",
-          "She says it isn't allowed at a hearing."
-        ],
-        ""
-      ],
-      [
-        "What advice does Leo give at the end?",
-        [
-          "End with the question and stop",
-          "Add more numbers at the end",
-          "Tell the story about Mr. Kim twice"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "That may be true, but…; rhetorical questions",
-    "en": "First give the other side something small and true. Then turn with but and give your stronger point. A rhetorical question expects no answer: it pushes the listener to say your point in their own head.",
-    "pt": "Para discutir bem em inglês, ceda primeiro e vença depois: That may be true, but... ou I'll give you that, but... Isso mostra que você ouviu. A pergunta retórica, como Who wouldn't want that?, não espera resposta: ela faz a pessoa concordar em silêncio. Repare que a pergunta já traz a resposta embutida: Who wouldn't pede um \"ninguém\", e Is that really what we want? pede um \"não\". Use uma ou duas, não dez.",
-    "table": [
-      [
-        "That may be true, but it isn't the point.",
-        "Pode até ser, mas a questão não é essa."
-      ],
-      [
-        "I'll grant you it's cheaper, but for how long?",
-        "Admito que é mais barato, mas por quanto tempo?"
-      ],
-      [
-        "You're right about the cost. Even so, we need it.",
-        "Você está certo quanto ao custo. Mesmo assim, precisamos."
-      ],
-      [
-        "Who wouldn't want a safer street?",
-        "Quem não ia querer uma rua mais segura?"
-      ],
-      [
-        "Is that really what we want?",
-        "É isso mesmo que a gente quer?"
-      ],
-      [
-        "Much as I like the idea, I can't support it.",
-        "Por mais que eu goste da ideia, não posso apoiar."
-      ]
-    ],
-    "traps": [
-      [
-        "He maybe right, but the timing is bad.",
-        "He may be right, but the timing is bad.",
-        "Maybe quer dizer \"talvez\" e não faz o papel de verbo. Em \"ele até pode ter razão\", são duas palavras separadas: may be."
-      ],
-      [
-        "Although it's expensive, but it works.",
-        "Although it's expensive, it works.",
-        "Em português também se evita \"embora... mas\". Em inglês, escolha só um: although ou but."
-      ],
-      [
-        "I concede with you about the price.",
-        "I'll concede your point about the price.",
-        "Concede não leva with. Você concede um ponto: I'll concede your point, ou I concede that you're right."
-      ]
-    ],
-    "drills": [
-      [
-        "That ___ be so, but it doesn't help us today.",
-        [
-          "may",
-          "may to",
-          "maybe"
-        ]
-      ],
-      [
-        "___ it's popular, it isn't safe.",
-        [
-          "Although",
-          "Despite",
-          "In spite"
-        ]
-      ],
-      [
-        "Much ___ I respect him, I disagree.",
-        [
-          "as",
-          "that",
-          "like"
-        ]
-      ],
-      [
-        "___ wouldn't want clean water?",
-        [
-          "Who",
-          "Which",
-          "Whom"
-        ]
-      ],
-      [
-        "Cheap it may ___, but it won't last.",
-        [
-          "be",
-          "is",
-          "being"
-        ]
-      ],
-      [
-        "I'll give you ___, but what about the noise?",
-        [
-          "that",
-          "to",
-          "of"
-        ]
-      ],
-      [
-        "Since when ___ a parking lot create a community?",
-        [
-          "does",
-          "is",
-          "has"
-        ]
-      ],
-      [
-        "Fair enough. Even ___, I can't agree.",
-        [
-          "so",
-          "such",
-          "though of"
-        ]
-      ],
-      [
-        "Is a giant hotel really ___ this neighborhood needs?",
-        [
-          "what",
-          "that",
-          "which of"
-        ]
-      ],
-      [
-        "Be that ___ it may, the roof still leaks.",
-        [
-          "as",
-          "like",
-          "so"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Contrast stress",
-    "en": "When you compare two things, hit the word that is different. In a compound noun the first word is strong: a GREENhouse grows plants. In a normal description both words are strong, the second a bit more: a green HOUSE is a house painted green.",
-    "pt": "Num argumento, a força cai na palavra que faz o contraste: not MY house, OUR house. A gente, no Brasil, costuma reforçar o final da frase ou aumentar o volume de tudo. Em inglês, deixe só a palavra do contraste mais alta, mais longa e mais aguda. Em GREENhouse, a força no começo cria uma palavra nova: estufa. Green HOUSE é só uma casa verde.",
-    "pairs": [
-      [
-        "a greenhouse",
-        "a green house"
-      ],
-      [
-        "a blackboard",
-        "a black board"
-      ],
-      [
-        "a darkroom",
-        "a dark room"
-      ],
-      [
-        "a hotdog",
-        "a hot dog"
-      ],
-      [
-        "the White House",
-        "the white house"
-      ],
-      [
-        "a blackbird",
-        "a black bird"
-      ]
-    ],
-    "say": [
-      "Not my house, our house.",
-      "We don't need a bigger harbor, we need a better one.",
-      "She lives in a green house, not in a greenhouse.",
-      "The question isn't whether we can build, it's whether we should.",
-      "I'm not against new homes, I'm against homes that nobody on this street can afford."
-    ],
-    "styles": [
-      "first",
-      "second"
-    ]
-  },
-  "story": {
-    "title": "The other side",
-    "text": [
-      [
-        "Our story of the week is from Samira, who's 15 and on the debate team at her school in Ottawa. Samira hates homework. She hates it with statistics. So when the school announced a public debate on banning it, she signed up before the teacher had finished the sentence.",
-        ""
-      ],
-      [
-        "Then they drew sides out of a lunch box, and hers said AGAINST. She had one week to defend the thing that ruined her evenings. Her plan was to do it badly, but she has a flaw: she can't stand losing, even to herself.",
-        ""
-      ],
-      [
-        "On Monday she started reading. By Wednesday she was saying things at dinner like \"That may be true, but where's your evidence?\" Her father had only said the rice was good. On Friday she walked on stage, conceded that too much homework is harmful, and then asked the hall a question. \"If homework disappears, whose parents will pay for extra practice?\" Her point was that some families would pay for practice and others couldn't.",
-        ""
-      ],
-      [
-        "The hall went quiet. The other team tried to nitpick her numbers, but the numbers held water. The principal, who'd been leaning toward a ban, took notes, and in June he announced that homework would stay, though shorter.",
-        ""
-      ],
-      [
-        "Three hundred students now know exactly who to thank. Samira says she still believes she was wrong. She just hasn't been able to refute herself, and she has a math sheet due tomorrow. Her father, meanwhile, has asked whether she could now debate the other side of washing the dishes.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What did Samira want to do when she signed up?",
-        [
-          "Argue for banning homework",
-          "Argue for more homework",
-          "Judge the debate"
-        ],
-        ""
-      ],
-      [
-        "What was her strongest point?",
-        [
-          "Without homework, only some families could pay for practice",
-          "Students sleep better when they work at night",
-          "Teachers need homework to fill their evenings"
-        ],
-        ""
-      ],
-      [
-        "What happened in June?",
-        [
-          "The principal kept homework but made it shorter",
-          "Homework was banned completely",
-          "The debate team was closed"
-        ],
-        ""
-      ],
-      [
-        "What's funny about how it turned out for her?",
-        [
-          "She won, and now has to do the homework she saved",
-          "She lost, so she has no homework",
-          "She can't remember which side she was on"
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Your school wants to ban phones all day, including breaks. Argue against it, but be fair to the other side.",
-      "pt": "Sua escola quer proibir celular o dia todo, inclusive no intervalo. Argumente contra, mas seja justo com o outro lado.",
-      "ask": [
-        "Why shouldn't we ban phones completely?",
-        "But don't phones distract everyone?",
-        "What would you do instead?"
-      ],
-      "model": "I'll concede one thing first: a phone in class is a problem, and I'm not going to refute that. But the crux of the matter is breaks. Some of us message a parent about the bus, or translate a word for a new classmate. Who wouldn't want them to be able to do that? Someone will say one phone at lunch is a slippery slope, but that doesn't hold water. We already have rules for food in class, and nobody has started cooking in math. So let me reframe the question. It isn't phones or learning. It's when. Keep them away during lessons, trust us at break, and check the results in June. If I'm wrong, I'll admit it in writing."
-    },
-    "adult": {
-      "task": "Your building wants to ban all pets. Speak at the residents' meeting.",
-      "pt": "Seu prédio quer proibir animais de estimação. Fale na reunião de condomínio.",
-      "ask": [
-        "Why are you against the ban?",
-        "What about the neighbors who complain about noise?",
-        "Don't you have a dog yourself?"
-      ],
-      "model": "First of all, I have a dog, so I have a vested interest and I'd rather say it myself. I should add that the gentleman proposing the ban has just bought white carpet for the hall. Nobody disputes that barking at night is a nuisance. It may well be the reason we're here. But is it a reason to remove every goldfish? The complaints concern two apartments, and the story about the dog on the fourth floor is anecdotal until someone writes down the dates. I suggest we substantiate the problem first, then deal with the owners concerned. A total ban punishes thirty families to avoid one difficult conversation. Who wants to live in a building that would rather write a rule than knock on a door?"
-    },
-    "role": [
-      "a citizen with three minutes to speak",
-      "a tough opponent who interrupts",
-      "defend your position, conceding one point and ending with a question"
-    ]
-  },
-  "write": [
-    "Write a short speech for or against closing your street to cars on Sundays.",
-    "Escreva um discurso curto a favor ou contra fechar sua rua para carros aos domingos.",
-    "My neighbors say that closing the street on Sundays will make deliveries harder. That may be true, and I won't split hairs about it: some packages will arrive on Monday. But let's be honest about what we're deciding. For six days a week this street belongs to engines. Is one day too much to ask for the people who live on it? Some say it's only the first step, and by next year we'll all be riding donkeys. Come on. The plan says Sundays, from nine to six, with access for ambulances and residents who can't walk far. I have no vested interest beyond two children and a ball. Try it for three months. Count the complaints, count the chairs on the sidewalk, and then decide."
-  ]
+"id":"c2-04",
+"voices":{"wa":"clara","fm":"leo"},
+"can":[
+["grant a point and then win the argument","ceder um ponto e depois vencer a discussão"],
+["show why an argument doesn't stand","mostrar por que um argumento não se sustenta"],
+["use rhetorical questions and contrast stress in a short speech","usar perguntas retóricas e ênfase de contraste num discurso curto"]
+],
+"first":20,
+"words":[
+["refute","refutar","She used last year's figures to refute his claim.","prove that something is wrong","Ela usou os números do ano passado para refutar a afirmação dele."],
+["undermine","enfraquecer, minar","One false date can undermine your whole report.","make something weaker","Uma única data errada pode enfraquecer o seu relatório inteiro."],
+["substantiate","comprovar","Can you substantiate that with a receipt?","show proof for a claim","Você consegue comprovar isso com um recibo?"],
+["coherent","coerente","I was so tired I couldn't give a coherent answer.","clear, logical and well organized","O cansaço era tanto que eu não conseguia dar uma resposta coerente."],
+["fallacy","falácia","\"It's old, so it's good\" is a fallacy.","a mistake in reasoning","\"É antigo, então é bom\" é uma falácia."],
+["slippery slope","efeito bola de neve","He says one late night is a slippery slope to failing school.","the idea that one step leads to disaster","Ele diz que dormir tarde uma noite vira uma bola de neve até a pessoa repetir de ano."],
+["anecdotal","baseado em casos soltos","My aunt got better, but that's only anecdotal evidence.","based on personal stories, not research","Minha tia melhorou, mas isso é só um caso solto, não é prova."],
+["burden of proof","ônus da prova","If you accuse me, the burden of proof is yours.","the duty to prove what you say","Se você me acusa, o ônus da prova é seu."],
+["beg the question","partir do que quer provar","\"He's honest because he says so\" begs the question.","assume the thing you're trying to prove","\"Ele é honesto porque ele diz que é\" parte justamente do que quer provar."],
+["by the same token","pela mesma lógica","Dogs need space. By the same token, so do children.","for the same reason","Cachorros precisam de espaço. Pela mesma lógica, as crianças também."],
+["moot point","questão sem efeito","The game was canceled, so who plays is a moot point.","something that no longer matters","O jogo foi cancelado, então quem vai jogar é uma questão sem efeito."],
+["rhetoric","retórica","Nice rhetoric, but where is the money?","language meant to persuade","Bela retórica, mas cadê o dinheiro?"],
+["concede","admitir, ceder","I'll concede that your idea is cheaper.","admit that something is true","Eu admito que a sua ideia é mais barata."],
+["reframe","mudar o enquadramento","Let's reframe the problem as a chance to learn.","present something from a new angle","Vamos mudar o enquadramento e ver o problema como uma chance de aprender."],
+["the crux of","o X da questão","Trust is the crux of the whole disagreement.","the most important part of","A confiança é o X de toda essa discordância."],
+["nitpick","implicar com detalhes","Don't nitpick my spelling, read the idea.","criticize very small things","Não fica implicando com a minha ortografia, lê a ideia."],
+["cherry-pick","escolher só o que convém","The ad cherry-picks the two good reviews.","choose only the facts that help you","O anúncio escolhe só o que convém: as duas avaliações boas."],
+["hold water","se sustentar","His theory sounds clever, but will it hold water?","be logical when tested","A teoria dele parece inteligente, mas será que se sustenta?"],
+["split hairs","discutir picuinha, brigar por diferença mínima","Five minutes or six? Let's not split hairs.","argue about tiny differences","Cinco minutos ou seis? Não vamos discutir picuinha."],
+["vested interest","interesse próprio","He has a vested interest: he owns the parking lot.","a personal reason to want a result","Ele tem um interesse próprio: ele é o dono do estacionamento."],
+["civilian","civil (não militar)","The general arrived in civilian clothes, and the guard asked him for a ticket.","not belonging to the army or police","O general chegou em trajes civis, e o guarda pediu o ingresso dele."],
+["congress","congresso","Congress has been debating that road since before my mother was born.","the group that makes a country's laws","O Congresso debate essa estrada desde antes de a minha mãe nascer."],
+["lawsuit","processo judicial","My neighbor is threatening a lawsuit because our lemon tree drops fruit on her car.","a case brought to a court of law","Minha vizinha está ameaçando entrar com um processo judicial porque nosso limoeiro solta limão no carro dela."],
+["mob","multidão enfurecida","When the last concert ticket sold out, the line turned into an angry mob.","a large, violent crowd","Quando o último ingresso do show acabou, a fila virou uma multidão enfurecida."],
+["bribe","subornar","Are you trying to bribe the referee with homemade cookies?","give money or gifts to get a favor","Você está tentando subornar o juiz com biscoito caseiro?"],
+["hear someone out","ouvir até o fim","It's only fair to hear someone out before you start booing.","listen until the person has finished","É justo ouvir a pessoa até o fim antes de começar a vaiar."],
+["justify","justificar","How can you justify three meetings about the color of one bench?","give a good reason for something","Como você consegue justificar três reuniões sobre a cor de um banco?"],
+["senate","senado","The bill passed the lower house, but the Senate has put it in a drawer.","the upper group of lawmakers","O projeto passou na câmara dos deputados, mas o Senado colocou na gaveta."],
+["petty","mesquinho","Counting how many grapes your roommate ate is petty, even by your standards.","caring too much about small things","Contar quantas uvas seu colega de quarto comeu é mesquinho, até para os seus padrões."],
+["classify","classificar","Does the law classify a skateboard as a vehicle or as a toy?","put something into an official group","A lei classifica o skate como veículo ou como brinquedo?"],
+["pact","pacto","The three shopkeepers made a pact never to sell umbrellas cheaper than each other.","a serious agreement or promise","Os três lojistas fizeram um pacto de nunca vender guarda-chuva mais barato que os outros."],
+["for the sake of argument","só para argumentar","Let's say, for the sake of argument, that the pigeons actually own the square.","supposing it is true, to discuss it","Vamos supor, só para argumentar, que os pombos sejam mesmo os donos da praça."],
+["status","status, situação","What's the status of my complaint, or has it retired already?","the situation at this moment","Qual é o status da minha reclamação, ou ela já se aposentou?"],
+["outer","externo","The outer wall belongs to the city, so we're not allowed to paint it purple.","on the outside, far from the center","O muro externo é da prefeitura, então não podemos pintar de roxo."],
+["jurisdiction","jurisdição","The duck is in the city fountain, so it's outside the park guard's jurisdiction.","the area where someone has legal power","O pato está na fonte da cidade, então fica fora da jurisdição do guarda do parque."],
+["convention","convenção","By convention, the oldest member opens the meeting, even if he's asleep.","a custom that most people follow","Por convenção, o membro mais velho abre a reunião, mesmo que esteja dormindo."],
+["violate","violar","Eating on the bus may violate the rules, but have you seen this sandwich?","break a law or a right","Comer no ônibus pode violar as regras, mas você viu este sanduíche?"],
+["meet someone halfway","ceder um pouco","I'm happy to meet someone halfway, but not if they want the whole sidewalk.","accept a compromise","Eu topo ceder um pouco, mas não se a pessoa quiser a calçada inteira."],
+["resolve","solucionar","Two hours of shouting didn't resolve the parking problem; one bucket of paint did.","find an answer to a problem","Duas horas de gritaria não conseguiram solucionar o problema do estacionamento; um balde de tinta conseguiu."],
+["behalf","nome (em nome de)","I'm speaking on behalf of everyone who's ever been bitten by that goose.","as the representative of someone","Estou falando em nome de todos que já foram mordidos por aquele ganso."],
+["legitimate","legítimo","Is \"my dog was lonely\" a legitimate reason to miss a court date?","fair and acceptable","\"Meu cachorro estava se sentindo sozinho\" é um motivo legítimo para faltar a uma audiência?"],
+["chamber","plenário, câmara","The council chamber smells of old wood and of somebody's onion lunch.","a large room for official meetings","O plenário da câmara municipal cheira a madeira velha e ao almoço com cebola de alguém."],
+["consent","consentimento","You can't post my school photo without my consent, especially that one.","permission to do something","Você não pode postar minha foto da escola sem o meu consentimento, principalmente essa."],
+["on the grounds that","alegando que","The club rejected my cat on the grounds that she can't pay the fee.","because of the reason that","O clube recusou minha gata alegando que ela não pode pagar a mensalidade."],
+["entitle","dar direito","Does a season ticket entitle me to a seat, or just to stand near one?","give someone the right to something","O passe da temporada me dá direito a um lugar, ou só a ficar de pé perto de um?"],
+["division","divisão","The vote on pineapple pizza exposed a deep division in our committee.","a serious disagreement inside a group","A votação sobre pizza de abacaxi expôs uma divisão profunda no nosso comitê."],
+["plea","apelo","The librarian's plea for silence was drowned out by a drum lesson upstairs.","an urgent, emotional request","O apelo da bibliotecária por silêncio foi abafado por uma aula de bateria no andar de cima."],
+["voter","eleitor","One undecided voter can get free coffee from every candidate in town.","a person who votes","Um eleitor indeciso consegue café de graça de todos os candidatos da cidade."],
+["amendment","emenda","She proposed an amendment: dogs stay banned, except very small and polite ones.","an official change to a law or text","Ela propôs uma emenda: cachorros continuam proibidos, menos os bem pequenos e educados."],
+["when it comes down to it","no fim das contas","We all love trees, but when it comes down to it, who sweeps the leaves?","when you consider what really matters","Todos nós amamos árvores, mas, no fim das contas, quem varre as folhas?"],
+["legally","legalmente","Legally, the fence is yours; morally, you still owe me a tomato plant.","according to the law","Legalmente, a cerca é sua; moralmente, você ainda me deve um pé de tomate."],
+["slam","bater com força","Please don't slam the gavel so hard, Your Honor; the baby's asleep.","hit or shut something very hard","Por favor, não bata o martelo com tanta força, meritíssimo; o bebê está dormindo."],
+["congressman","deputado","The congressman shook my hand twice and still called me by my sister's name.","a member of Congress","O deputado apertou minha mão duas vezes e ainda me chamou pelo nome da minha irmã."],
+["hostile","hostil","The audience turned hostile as soon as he mentioned closing the skate park.","very unfriendly and aggressive","A plateia ficou hostil assim que ele falou em fechar a pista de skate."],
+["alliance","aliança","The bakers and the cyclists formed an alliance to keep the street closed on Sundays.","a group that agrees to work together","Os padeiros e os ciclistas formaram uma aliança para manter a rua fechada aos domingos."],
+["set a precedent","abrir um precedente","If we let one hamster into class, we'll set a precedent for every pony.","create an example that others will follow","Se deixarmos um hamster entrar na aula, vamos abrir um precedente para todos os pôneis."],
+["vital","vital","It's vital that someone takes notes, and you're the only one with a pen.","absolutely necessary","É vital que alguém anote, e você é a única pessoa com caneta."],
+["burden","fardo, ônus","The new form puts the burden of proof on the person who lost the bike.","a heavy duty or responsibility","O novo formulário joga o ônus da prova em quem perdeu a bicicleta."],
+["attorney","advogado","Don't sign anything until your attorney has read the small print.","a lawyer","Não assine nada antes de o seu advogado ler as letras miúdas."],
+["riot","tumulto, motim","Cancel the free ice cream now and you'll have a riot on your hands.","violent behavior by a crowd","Cancele o sorvete de graça agora e você vai ter um tumulto para resolver."],
+["enforcement","fiscalização","The town has a noise law, but enforcement ends when the officer goes home.","making people obey a law","A cidade tem lei do silêncio, mas a fiscalização acaba quando o guarda vai para casa."],
+["take a stand","se posicionar","It's time to take a stand against the meeting that could have been an email.","say clearly and firmly what you believe","Está na hora de se posicionar contra a reunião que podia ter sido um e-mail."],
+["superior","superior (chefe)","\"I'll have to ask my superior,\" said the clerk, and looked at his mother.","a person of higher rank at work","\"Vou ter que perguntar ao meu superior\", disse o atendente, e olhou para a mãe."],
+["rational","racional","Let's have a rational discussion, so put down the rolled-up newspaper.","based on reason, not on feelings","Vamos ter uma conversa racional, então largue esse jornal enrolado."],
+["counsel","advogado de defesa","Counsel for the defense argued that the puppy had only tasted the document.","a lawyer speaking in court","O advogado de defesa argumentou que o cachorrinho tinha apenas provado o documento."],
+["liberty","liberdade","My little brother says bedtime is an attack on his liberty.","the freedom to live as you choose","Meu irmãozinho diz que a hora de dormir é um ataque à liberdade dele."],
+["conspiracy","conspiração","Three pens vanished from my desk, so obviously it's a conspiracy.","a secret plan by a group to do harm","Três canetas sumiram da minha mesa, então é óbvio que é uma conspiração."],
+["the other side of the coin","o outro lado da moeda","Free buses sound great; the other side of the coin is who pays the driver.","the opposite view of the same matter","Ônibus de graça parece ótimo; o outro lado da moeda é quem paga o motorista."],
+["assault","agressão","Hitting someone with a frozen fish still counts as assault, sir.","a violent physical attack","Bater em alguém com um peixe congelado ainda conta como agressão, senhor."],
+["fall on deaf ears","entrar por um ouvido e sair pelo outro","My complaints about the drums fall on deaf ears, mostly because of the drums.","be ignored completely","Minhas reclamações sobre a bateria entram por um ouvido e saem pelo outro, principalmente por causa da bateria."]
+],
+"chunks":[
+["That may be true, but...","Pode até ser, mas..."],
+["I'll give you that, but...","Nisso você tem razão, mas..."],
+["Who wouldn't want that?","Quem não ia querer isso?"],
+["Says who?","Quem disse?"],
+["That doesn't hold water.","Isso não se sustenta."],
+["Now you're splitting hairs.","Agora você está implicando à toa."],
+["Let me put it another way.","Deixa eu dizer de outro jeito."],
+["That's not the point.","A questão não é essa."]
+],
+"scene":{
+"place":"Leo's bike shop, after hours. The public hearing about the harbor is tomorrow, and Leo is wearing a tie over his work shirt to look like the enemy.",
+"placePt":"A bicicletaria do Leo, depois do expediente. A audiência pública sobre o porto é amanhã, e o Leo está de gravata por cima da camisa de trabalho para parecer o inimigo.",
+"lines":[
+["Leo","Ms. Nina. You have three minutes. Impress me.",""],
+["Nina","The harbor belongs to the people who live here.",""],
+["Leo","Says who? Do you have a receipt?",""],
+["Nina","Forty small businesses depend on that walkway.",""],
+["Leo","Can you substantiate that, or did you count from your window?",""],
+["Nina","I counted on foot. Twice. With a clipboard.",""],
+["Leo","Wow. Okay. But new buildings mean new customers. Who wouldn't want customers?",""],
+["Nina","That may be true, but a customer can't buy bread from a shop that's been knocked down.",""],
+["Leo","Slippery slope! Today a building, tomorrow no bread on Earth!",""],
+["Nina","That's not a slippery slope. It's page six of their plan.",""],
+["Leo","Your story about old Mr. Kim is anecdotal.",""],
+["Nina","Sure it is. So are their drawings of happy people with balloons.",""],
+["Leo","Objection. You live above a café. Vested interest.",""],
+["Nina","I'll concede that. I have one. By the same token, so does the man who drew the balloons.",""],
+["Leo","That sounded just like Grace. She's rubbing off on you.",""],
+["Nina","Now you're nitpicking. What's the crux of it, Leo? Who is the harbor for?",""],
+["Leo","...That's good. Say that last, and then stop talking.",""],
+["Nina","You think it holds water?",""],
+["Leo","I think I just joined your side, and I was having fun over here.",""]
+],
+"quiz":[
+["What is Leo up to in that tie?",["Playing her opponent so she can practice","Trying to stop her from going","Selling her a bicycle"],""],
+["How does Nina answer the point about vested interest?",["She admits it and shows the other side has one too.","She denies that she lives there.","She says it isn't allowed at a hearing."],""],
+["What advice does Leo give at the end?",["End with the question and stop","Add more numbers at the end","Tell the story about Mr. Kim twice"],""]
+]
+},
+"pattern":{
+"name":"That may be true, but…; rhetorical questions",
+"en":"First give the other side something small and true. Then turn with but and give your stronger point. A rhetorical question expects no answer: it pushes the listener to say your point in their own head.",
+"pt":"Para discutir bem em inglês, ceda primeiro e vença depois: That may be true, but... ou I'll give you that, but... Isso mostra que você ouviu. A pergunta retórica, como Who wouldn't want that?, não espera resposta: ela faz a pessoa concordar em silêncio. Repare que a pergunta já traz a resposta embutida: Who wouldn't pede um \"ninguém\", e Is that really what we want? pede um \"não\". Use uma ou duas, não dez.",
+"table":[
+["That may be true, but it isn't the point.","Pode até ser, mas a questão não é essa."],
+["I'll grant you it's cheaper, but for how long?","Admito que é mais barato, mas por quanto tempo?"],
+["You're right about the cost. Even so, we need it.","Você está certo quanto ao custo. Mesmo assim, precisamos."],
+["Who wouldn't want a safer street?","Quem não ia querer uma rua mais segura?"],
+["Is that really what we want?","É isso mesmo que a gente quer?"],
+["Much as I like the idea, I can't support it.","Por mais que eu goste da ideia, não posso apoiar."]
+],
+"traps":[
+["He maybe right, but the timing is bad.","He may be right, but the timing is bad.","Maybe quer dizer \"talvez\" e não faz o papel de verbo. Em \"ele até pode ter razão\", são duas palavras separadas: may be."],
+["Although it's expensive, but it works.","Although it's expensive, it works.","Em português também se evita \"embora... mas\". Em inglês, escolha só um: although ou but."],
+["I concede with you about the price.","I'll concede your point about the price.","Concede não leva with. Você concede um ponto: I'll concede your point, ou I concede that you're right."]
+],
+"drills":[
+["That ___ be so, but it doesn't help us today.",["may","may to","maybe"]],
+["___ it's popular, it isn't safe.",["Although","Despite","In spite"]],
+["Much ___ I respect him, I disagree.",["as","that","like"]],
+["___ wouldn't want clean water?",["Who","Which","Whom"]],
+["Cheap it may ___, but it won't last.",["be","is","being"]],
+["I'll give you ___, but what about the noise?",["that","to","of"]],
+["Since when ___ a parking lot create a community?",["does","is","has"]],
+["Fair enough. Even ___, I can't agree.",["so","such","though of"]],
+["Is a giant hotel really ___ this neighborhood needs?",["what","that","which of"]],
+["Be that ___ it may, the roof still leaks.",["as","like","so"]]
+]
+},
+"grammar":[
+{
+"name":"Much as I'd like to agree",
+"en":"These forms give way and hold firm in one sentence. Much as I'd like to agree means I'd really like to, but I can't. Try as I might means however hard I try. Be that as it may accepts the point and moves past it. Come what may means whatever happens.",
+"pt":"São jeitos de ceder e, na mesma frase, não arredar o pé. Much as I'd like to agree é por mais que eu queira concordar: não se põe but depois. Try as I might é por mais que eu tente. Be that as it may é seja como for, usado para responder a um bom argumento sem se render a ele. Come what may é aconteça o que acontecer. São formas fixas, com um ar de tribunal ou de reunião, ótimas quando você quer soar firme sem levantar a voz.",
+"table":[
+["Much as I'd like to agree, the numbers don't.","Por mais que eu queira concordar, os números não deixam."],
+["Much as I admire the mayor, she's wrong on this.","Por mais que eu admire a prefeita, nisso ela está errada."],
+["Try as I might, I can't see the harm.","Por mais que eu tente, não vejo mal nenhum."],
+["Strange as it may sound, I support the fine.","Por estranho que pareça, eu apoio a multa."],
+["Be that as it may, the law is the law.","Seja como for, lei é lei."],
+["Come what may, we'll be at the hearing.","Aconteça o que acontecer, vamos à audiência."],
+["Whatever the court decides, the park stays open tonight.","Decida o tribunal o que decidir, o parque fica aberto hoje à noite."]
+],
+"traps":[
+["Much as I like him, but I can't vote for him.","Much as I like him, I can't vote for him.","Much as já faz o contraste. O but sobra."],
+["As much I try, I can't follow the argument.","Try as I might, I can't follow the argument.","Por mais que eu tente tem forma fixa: try as I might."],
+["Be that as it might be, we need a vote.","Be that as it may, we need a vote.","A expressão não muda: be that as it may."]
+],
+"drills":[
+["___ as I'd love to stay for the whole debate, my bus leaves at nine.",["Much","Very","More"]],
+["___ as I might, I couldn't find the clause the lawyer was talking about.",["Try","Trying","Tried"]],
+["A: The committee meant well. B: Be that as it ___, it broke its own rules.",["may","can","will be"]],
+["Come what ___, the voters will have their say in May.",["may","might be","happens"]],
+["Unfair ___ it may seem, everyone pays the same fee.",["as","how","so"]],
+["Much as I respect the judge, ___ think she got this one wrong.",["I","but I","yet I"]],
+["Say what you ___, he did return the money.",["like","prefer","enjoy"]],
+["___ hard she argued, the council wouldn't budge.",["However","Whatever","Although"]],
+["___ the outcome, we'll respect the decision.",["Whatever","However","Much as"]],
+["Much ___ it pains me to admit it, Walter has a point.",["as","that","so"]],
+["Like it or ___, the amendment passed.",["not","no","none"]],
+["I've read the report three times, and try as I ___, I can't call it fair.",["might","would be","must have"]]
+],
+"change":[
+{
+"do":["Join them. Begin with: Much as...","Junte as frases. Comece com: Much as..."],
+"items":[
+["I like the plan. I can't pay for it.",["Much as I like the plan, I can't pay for it."]],
+["I hate fines. This one is fair.",["Much as I hate fines, this one is fair."]],
+["We trust the council. We want to see the figures.",["Much as we trust the council, we want to see the figures."]]
+]
+},
+{
+"do":["Say it with: Try as I might...","Diga com: Try as I might..."],
+"items":[
+["I try very hard, but I can't understand the ruling.",["Try as I might, I can't understand the ruling."]],
+["I try very hard, but I can't see her point.",["Try as I might, I can't see her point."]],
+["I try very hard, but I can't remember the article number.",["Try as I might, I can't remember the article number."]]
+]
+}
+],
+"oral":{
+"do":["Say it in one sentence. Begin with: Much as...","Diga numa frase só. Comece com: Much as..."],
+"items":[
+["I like him, but I can't vote for him.","Much as I like him, I can't vote for him.","Por mais que eu goste dele, não posso votar nele."],
+["I can't defend that law, although I love this town.","Much as I love this town, I can't defend that law.","Por mais que eu ame esta cidade, não posso defender essa lei."],
+["I admire her, but I can't support her plan.","Much as I admire her, I can't support her plan.","Por mais que eu a admire, não posso apoiar o plano dela."],
+["I think the council is wrong, although I respect it.","Much as I respect the council, I think it's wrong.","Por mais que eu respeite a câmara, acho que ela está errada."],
+["I enjoy a good debate, but I have to go.","Much as I enjoy a good debate, I have to go.","Por mais que eu goste de um bom debate, tenho que ir."],
+["I'm against the ban, even though I hate noise.","Much as I hate noise, I'm against the ban.","Por mais que eu deteste barulho, sou contra a proibição."],
+["I want to believe you, but I need proof.","Much as I want to believe you, I need proof.","Por mais que eu queira acreditar em você, preciso de provas."],
+["The park has to close at ten, although I sympathize with the skaters.","Much as I sympathize with the skaters, the park has to close at ten.","Por mais que eu entenda os skatistas, o parque tem que fechar às dez."]
+]
+}
+},
+{
+"name":"albeit slowly, lest we forget",
+"en":"These linking words belong to reports, laws and speeches. Albeit means although and takes a few words, not a full sentence. Insofar as means to the degree that. Lest means so that something bad doesn't happen. Whereby means by which, and notwithstanding means despite.",
+"pt":"Você vai encontrar essas palavras em decisões, atas e editorais, e usar numa carta à prefeitura. Albeit é ainda que, mas não vem seguido de sujeito e verbo: diga albeit slowly, nunca albeit it was slow. Lest é para que não, e já é negativo: não ponha not. Insofar as é na medida em que. Whereby é por meio do qual. Notwithstanding é não obstante e pode vir antes ou depois do substantivo. Numa conversa do dia a dia, todas elas soam engraçadas.",
+"table":[
+["The council agreed, albeit slowly.","A câmara concordou, ainda que devagar."],
+["It was a victory, albeit a small one.","Foi uma vitória, ainda que pequena."],
+["We keep the records lest we forget.","Guardamos os registros para não esquecer."],
+["The law applies insofar as the data is stored.","A lei vale na medida em que os dados são armazenados."],
+["They signed a pact whereby both towns share the pool.","Assinaram um pacto pelo qual as duas cidades dividem a piscina."],
+["Notwithstanding the protest, the measure passed.","Apesar do protesto, a medida foi aprovada."],
+["The objections notwithstanding, work begins Monday.","Não obstante as objeções, a obra começa na segunda."]
+],
+"traps":[
+["The plan passed, albeit it was late.","The plan passed, albeit late.","Depois de albeit não vem sujeito com verbo."],
+["Lock the files lest nobody read them.","Lock the files lest anybody read them.","Lest já quer dizer para que não. Com nobody a negação fica dobrada."],
+["Notwithstanding of the cost, we voted yes.","Notwithstanding the cost, we voted yes.","Notwithstanding não pede of."]
+],
+"drills":[
+["The witness answered every question, ___ reluctantly.",["albeit","whereby","lest"]],
+["They checked the lock twice ___ the ballot box be opened overnight.",["lest","albeit","whereby"]],
+["The city has a program ___ old bikes are repaired and given away.",["whereby","albeit","lest"]],
+["The ruling matters only ___ as it sets a precedent.",["insofar","albeit","lest"]],
+["___ the mayor's warning, hundreds of people crowded into the chamber.",["Notwithstanding","Albeit","Insofar"]],
+["It is a right, ___ a limited one.",["albeit","lest","despite of"]],
+["We put up a plaque, ___ future councils forget what happened here.",["lest","unless","albeit"]],
+["The new agreement, ___ tenants may keep one pet, starts in June.",["under which","under that","which under"]],
+["The senator supports the bill ___ far as it protects minors.",["in so","as too","that"]],
+["The high costs ___, the library will stay open.",["notwithstanding","albeit","lest"]],
+["The judge spoke for an hour, ___ without saying anything new.",["albeit","although he","lest"]],
+["Please sit down, ___ the chair think you're leading a riot.",["lest","albeit","whereby"]]
+],
+"change":[
+{
+"do":["Make it formal and shorter with albeit.","Deixe formal e mais curto com albeit."],
+"items":[
+["The mob left, although it left slowly.",["The mob left, albeit slowly."]],
+["He apologized, although he apologized late.",["He apologized, albeit late."]],
+["It's progress, although it's slow progress.",["It's progress, albeit slow progress.","It's progress, albeit slow."]]
+]
+},
+{
+"do":["Replace 'despite' with 'notwithstanding', at the start.","Troque despite por notwithstanding, no começo."],
+"items":[
+["Despite the complaints, the market stays.",["Notwithstanding the complaints, the market stays."]],
+["Despite the lawsuit, the work goes on.",["Notwithstanding the lawsuit, the work goes on."]],
+["Despite her doubts, she signed.",["Notwithstanding her doubts, she signed."]]
+]
+}
+],
+"oral":{
+"do":["Answer yes with albeit, and turn the adjective into an adverb: slow, slowly.","Responda que sim, com ressalva: Yes, albeit... Transforme o adjetivo da frase em advérbio: slow, slowly."],
+"items":[
+["Did they answer? They were terribly slow.","Yes, albeit slowly.","Sim, ainda que devagar."],
+["Did he agree? He sounded reluctant.","Yes, albeit reluctantly.","Sim, ainda que a contragosto."],
+["Did she apologize? It was very brief.","Yes, albeit briefly.","Sim, ainda que rapidamente."],
+["Did the plan work? It was only partial.","Yes, albeit partially.","Sim, ainda que em parte."],
+["Did they pay? It was terribly late.","Yes, albeit late.","Sim, ainda que com atraso."],
+["Did the witness help? It was quite unintentional.","Yes, albeit unintentionally.","Sim, ainda que sem querer."],
+["Did the law change? The change was slight.","Yes, albeit slightly.","Sim, ainda que pouco."],
+["Did the voters accept it? They were very nervous.","Yes, albeit nervously.","Sim, ainda que com receio."]
+]
+}
+}
+],
+"sound":{
+"name":"Contrast stress",
+"en":"When you compare two things, hit the word that is different. In a compound noun the first word is strong: a GREENhouse grows plants. In a normal description both words are strong, the second a bit more: a green HOUSE is a house painted green.",
+"pt":"Num argumento, a força cai na palavra que faz o contraste: not MY house, OUR house. A gente, no Brasil, costuma reforçar o final da frase ou aumentar o volume de tudo. Em inglês, deixe só a palavra do contraste mais alta, mais longa e mais aguda. Em GREENhouse, a força no começo cria uma palavra nova: estufa. Green HOUSE é só uma casa verde.",
+"pairs":[
+["a greenhouse","a green house"],
+["a blackboard","a black board"],
+["a darkroom","a dark room"],
+["a hotdog","a hot dog"],
+["the White House","the white house"],
+["a blackbird","a black bird"]
+],
+"say":["Not my house, our house.","We don't need a bigger harbor, we need a better one.","She lives in a green house, not in a greenhouse.","The question isn't whether we can build, it's whether we should.","I'm not against new homes, I'm against homes that nobody on this street can afford."],
+"styles":["first","second"]
+},
+"story":{
+"title":"The other side",
+"text":[
+["Our story of the week is from Samira, who's 15 and on the debate team at her school in Ottawa. Samira hates homework. She hates it with statistics. So when the school announced a public debate on banning it, she signed up before the teacher had finished the sentence.",""],
+["Then they drew sides out of a lunch box, and hers said AGAINST. She had one week to defend the thing that ruined her evenings. Her plan was to do it badly, but she has a flaw: she can't stand losing, even to herself.",""],
+["On Monday she started reading. By Wednesday she was saying things at dinner like \"That may be true, but where's your evidence?\" Her father had only said the rice was good. On Friday she walked on stage, conceded that too much homework is harmful, and then asked the hall a question. \"If homework disappears, whose parents will pay for extra practice?\" Her point was that some families would pay for practice and others couldn't.",""],
+["The hall went quiet. The other team tried to nitpick her numbers, but the numbers held water. The principal, who'd been leaning toward a ban, took notes, and in June he announced that homework would stay, though shorter.",""],
+["Three hundred students now know exactly who to thank. Samira says she still believes she was wrong. She just hasn't been able to refute herself, and she has a math sheet due tomorrow. Her father, meanwhile, has asked whether she could now debate the other side of washing the dishes.",""]
+],
+"quiz":[
+["What did Samira want to do when she signed up?",["Argue for banning homework","Argue for more homework","Judge the debate"],""],
+["What was her strongest point?",["Without homework, only some families could pay for practice","Students sleep better when they work at night","Teachers need homework to fill their evenings"],""],
+["What happened in June?",["The principal kept homework but made it shorter","Homework was banned completely","The debate team was closed"],""],
+["What's funny about how it turned out for her?",["She won, and now has to do the homework she saved","She lost, so she has no homework","She can't remember which side she was on"],""]
+]
+},
+"listening":[
+{
+"kind":"debate",
+"title":"Who gets to read your file?",
+"intro":["At a public meeting, the city council is discussing whether patients' records may be shared with researchers. A doctor speaks for the plan and a bus driver against it. Find out whether either of them gives ground.","Numa reunião pública, a câmara municipal discute se os prontuários dos pacientes podem ser compartilhados com pesquisadores. Uma médica defende o plano e um motorista de ônibus é contra. Descubra se algum deles cede."],
+"people":{"Moderator":"maya","Dr. Nair":"priya","Mr. Quinn":"walter"},
+"before":[
+["consent","consentimento, autorização"],
+["opt out","pedir para ficar de fora"],
+["on the grounds that","com o argumento de que"],
+["meet him halfway","fazer uma concessão, chegar a um meio-termo"],
+["anonymous","anônimo"]
+],
+"lines":[
+["Moderator","Item four. The proposal would let university researchers study patients' records from the city hospital, with names removed. Everybody's included unless they opt out. Dr. Nair, you're for.",""],
+["Dr. Nair","I am. Every week I give people advice that rests on studies of other people, who were mostly younger, richer and from somewhere else.",""],
+["Dr. Nair","We have thirty years of records sitting in a basement. They could tell us why this neighborhood gets so much more diabetes than the one across the river.",""],
+["Moderator","Mr. Quinn. Against.",""],
+["Mr. Quinn","Very much against. I drive the number twelve. I'm not a lawyer. But I know my knees, my blood pressure and my business are mine.",""],
+["Mr. Quinn","And I object to this 'unless you say no' business. Since when does silence mean yes? If I don't answer a man who wants my car, he doesn't get my car.",""],
+["Dr. Nair","But nobody's taking anything away. You'd still have your records. It's a copy.",""],
+["Mr. Quinn","So if I copy your diary, you've lost nothing?",""],
+["Dr. Nair","A diary has my name on it.",""],
+["Mr. Quinn","Ah, the names. I was waiting for the names. You take off the name and it could be anybody, is that the idea?",""],
+["Dr. Nair","Essentially, yes. It becomes anonymous.",""],
+["Mr. Quinn","A man of sixty-three, drives a city bus, broke his wrist in nineteen ninety-eight, lives near the harbor. How many of those have you got?",""],
+["Moderator","Dr. Nair?",""],
+["Dr. Nair","Well. One, I imagine.",""],
+["Mr. Quinn","Thank you.",""],
+["Dr. Nair","No, let me finish. You're right, and I'd be misleading the room if I said otherwise. I can't promise that nobody could ever work out who you are.",""],
+["Dr. Nair","What I can promise is that trying would be a crime, and that the researchers never see an address or a date of birth.",""],
+["Moderator","Does that change anything, Mr. Quinn?",""],
+["Mr. Quinn","It changes my opinion of her. I didn't expect anybody up here to say I can't. It doesn't change my vote.",""],
+["Moderator","For the sake of argument, suppose it could be made perfectly safe. Would you still object?",""],
+["Mr. Quinn","I would, on the grounds that nobody asked me. It's called consent. Every time somebody wants to look, send me a letter, and I'll say yes or no.",""],
+["Moderator","That sounds like something we could write in. Doctor, can you meet him halfway?",""],
+["Dr. Nair","Much as I'd like to, I can't, and the cost of the stamps is the least of it. The trouble is who writes back.",""],
+["Mr. Quinn","People who care write back.",""],
+["Dr. Nair","People with time write back. Retired teachers. People who keep their papers in folders. Not people who work double shifts and are sick of forms.",""],
+["Mr. Quinn","I work double shifts. I'd answer.",""],
+["Dr. Nair","Would you? Our clinic's sent you a letter about your blood pressure. I can't discuss it, obviously.",""],
+["Mr. Quinn","You're discussing it.",""],
+["Dr. Nair","I'm asking whether you opened it.",""],
+["Moderator","You don't have to answer that.",""],
+["Mr. Quinn","No, it's all right. It's sitting on the kitchen table, where I put it in September. So are the other two.",""],
+["Dr. Nair","Then every study would be about people who open letters, and whatever's wrong with drivers would stay a mystery.",""],
+["Mr. Quinn","Huh.",""],
+["Mr. Quinn","That I hadn't considered. All right. I was wrong about that bit. Asking every time is no good. Ask me once, properly, face to face.",""],
+["Moderator","So you're changing sides?",""],
+["Mr. Quinn","On the letters. Only on the letters. One question, one answer, and it holds until I say different.",""],
+["Dr. Nair","And if you never get the question? If nobody catches you?",""],
+["Mr. Quinn","Then you haven't got me. That's the price. Silence is still not a yes.",""],
+["Dr. Nair","Be that as it may, we'd lose thousands of people that way, and they're the very people I'm trying to help.",""],
+["Mr. Quinn","Then go and find them. Put somebody at the depot with a clipboard and a box of doughnuts. You'll have half of us by lunch.",""],
+["Moderator","Is that an offer?",""],
+["Mr. Quinn","It's a condition. And I want the doctor there herself, albeit half asleep. We start at five.",""],
+["Dr. Nair","Five. In the morning. You might have mentioned that before I started being so reasonable.",""],
+["Mr. Quinn","You wanted shift workers.",""],
+["Dr. Nair","I'll bring the clipboard. And my own blood pressure cuff.",""],
+["Moderator","I'll note for the record that the two sides remain opposed, and that one of them appears to be buying the doughnuts.",""]
+],
+"gist":[
+["How does the debate end?",["Mr. Quinn gives way on one point but not on consent.","Mr. Quinn is persuaded and now supports the whole plan.","Dr. Nair withdraws the plan until it can be made safe."],"Como o debate termina?"],
+["What makes Mr. Quinn listen to the doctor differently?",["She admits that there's something she can't guarantee.","She offers to take his records out of the study.","She shows that the hospital is legally entitled to share."],"O que faz Mr. Quinn ouvir a médica de outro jeito?"]
+],
+"detail":[
+["Why does the doctor want the old records studied?",["Current advice is based on people unlike her patients.","The hospital's basement is running out of space.","The university has offered to pay for the files."],"Por que a médica quer que os prontuários antigos sejam estudados?",0,4],
+["What does Mr. Quinn show with his example?",["That removing a name may not hide a person.","That his diary is more private than his records.","That the hospital has mixed up its patients."],"O que o exemplo do Mr. Quinn demonstra?",9,14],
+["What can the doctor promise?",["That trying to identify someone would be illegal.","That identifying someone would be impossible.","That researchers would only see living patients."],"O que a médica pode prometer?",15,18],
+["What is her problem with writing to people each time?",["Only certain kinds of people would reply.","The letters would cost far too much to send.","The replies would take years to arrive."],"Qual é o problema, para ela, de escrever às pessoas a cada vez?",20,25],
+["What does Mr. Quinn reveal about the clinic's letters?",["He has left all three of them unanswered on his table.","He answered the first one and threw away the others.","He never received the ones about his blood pressure."],"O que Mr. Quinn revela sobre as cartas da clínica?",26,32],
+["What condition does Mr. Quinn set at the end?",["The doctor has to ask the drivers in person at work.","The doctor has to write to the drivers at lunchtime.","The drivers have to be paid for giving their records."],"Que condição Mr. Quinn impõe no final?",37,44]
+],
+"catch":[
+[5,"doesn't get my"],
+[11,"have you got"],
+[15,"I'd be"],
+[22,"I'd like to"],
+[33,"hadn't considered"],
+[39,"have half of"]
+],
+"fast":[
+[6,"taking anything away","têi-kin-é-ni-thing-a-uêi","Anything e away se emendam, e o a de away gruda direto no som final de anything."],
+[26,"about your","a-bau-tchor","O t de about seguido de y vira um tch."],
+[39,"a box of","a-bók-sâv","Box se liga a of, que soa só âv."]
+],
+"talk":[
+["Would you let researchers study your medical records? On what conditions?","","For the sake of argument, let's say the names really are removed. I'd probably agree, since I've benefited from other people's records all my life. My condition would be that nobody sells them. Much as I trust a university, I don't trust whoever buys the university's list. I'd also want to be able to change my mind later, without having to explain why.",""],
+["Is silence ever a fair way of saying yes? Give an example.","","Up to a point. If my roommate says she'll paint the kitchen blue unless I object, and I say nothing for a week, I can hardly complain. But that works because I saw her, I heard her and it's only a wall. With a letter that may never be opened, or something you can't paint over again, I wouldn't count silence at all.",""]
+]
+},
+{
+"kind":"lecture",
+"title":"Five hundred strangers",
+"intro":["A professor gives a lively first-year lecture about juries in ancient Athens and why they were so large. Find out what she thinks the size was good for, and what she does to her own students.","Uma professora dá uma aula animada de primeiro ano sobre os júris da Atenas antiga e por que eles eram tão grandes. Descubra para que, na opinião dela, o tamanho servia, e o que ela faz com os próprios alunos."],
+"people":{"Professor":"grace"},
+"before":[
+["jury","júri"],
+["bribe","subornar, suborno"],
+["mob","multidão descontrolada, turba"],
+["by lot","por sorteio"],
+["verdict","veredito"]
+],
+"lines":[
+["Professor","Right, settle down. Who here has been on a jury? No? One at the back. And how many of you were there? Twelve. Thank you.",""],
+["Professor","Twelve. A nice, manageable number. You can all sit round one table and dislike each other properly.",""],
+["Professor","Now, in Athens, about two and a half thousand years ago, an ordinary jury might be two hundred and one people. Or five hundred and one.",""],
+["Professor","For the really juicy cases, well over a thousand. That isn't a jury. That's a crowd at a football match, all of them with a vote.",""],
+["Professor","Why on earth would anyone do that? Yes? To be more democratic. Lovely answer. Expected, but lovely. Any others?",""],
+["Professor","Bribery. Somebody's been doing the reading. All right, let's say you're being sued, you're rich, and you're not fussy.",""],
+["Professor","To buy a modern jury you need, what, seven people. To buy an Athenian one you need two hundred and fifty-one. And that's not the worst of it.",""],
+["Professor","You don't know who they are. Each year some six thousand citizens put their names down, men only, I'm afraid, and aged over thirty.",""],
+["Professor","And which of them sat on your case was decided by lot, on the very morning. They had a machine for it. A slab of stone with slots.",""],
+["Professor","You slot in little bronze name tags, you let colored balls drop down a tube, and nobody, not even the richest man in town, knows the result in advance.",""],
+["Professor","So whom do you bribe the night before? Your options are everybody or nobody. And everybody is terribly expensive. Brilliant, isn't it?",""],
+["Professor","Albeit not perfect. We're told that a man called Anytus was the first to manage it. Try as they might, they couldn't stop the determined.",""],
+["Professor","Remember his name, by the way. He'll be back.",""],
+["Professor","Now the other side of the coin. No judge to explain the law. No lawyer speaking for you. You stand up and speak for yourself.",""],
+["Professor","Against the clock, too. A water clock. A pot with a hole in it. When the pot's empty, you stop, mid-sentence if need be.",""],
+["Professor","And then, this is my favorite part, they didn't discuss it. Not a word. No retiring to think. They voted straight away.",""],
+["Professor","So picture it. Five hundred men who've been squashed on wooden benches all day. One speaker is clever, the other one's nervous and has a silly voice.",""],
+["Professor","Somebody laughs. Somebody shouts. Your jury is now a mob. Do you honestly think you can stay rational in the middle of that? Harder to buy, yes. Harder to stir?",""],
+["Professor","Which brings me to an old gentleman of seventy, accused of corrupting the young and of not respecting the city's gods.",""],
+["Professor","Socrates. And one of the people accusing him is called Anytus. Most historians think it's the same one. I did warn you.",""],
+["Professor","Socrates was not a tactful defendant. He more or less told the jury that the city ought to be giving him free dinners.",""],
+["Professor","He lost. And according to Plato, if just thirty votes had gone the other way, he'd have walked home.",""],
+["Professor","Thirty, out of about five hundred. So was that a careful verdict or a cross crowd? People have been arguing about it ever since.",""],
+["Professor","Personally, I'd say size is a splendid protection against money and next to no protection against mood. You're entitled to disagree. It's in your interest not to.",""],
+["Professor","Now, before you go, a small vote. Your essay is due on Monday. Who thinks it ought to be moved to Friday? Hands up.",""],
+["Professor","Interesting. I watched you. Two hands went up at the front, then you all looked round, and then there were sixty.",""],
+["Professor","You, with both hands up. Did you even hear the question? No. I thought not. Nor, I suspect, did your friend, who was looking at you the whole time.",""],
+["Professor","The Athenians, you see, voted in secret. They dropped a small bronze disc into a jar, so their neighbors couldn't follow them. We have just managed without that little precaution.",""],
+["Professor","Therefore I'm classifying that as a riot, and the essay is due on Monday. Any appeal will fall on deaf ears.",""]
+],
+"gist":[
+["What is the professor's view of very large juries?",["Good against bribery, but not against the mood of a crowd.","Good against strong feelings, but easy enough to bribe.","Fairer in every way than the small juries of today."],"Qual é a opinião da professora sobre júris enormes?"],
+["What does she show with the vote at the end?",["How quickly people follow one another when they can see.","How carefully students think when a matter affects them.","How hard it is to persuade a large group of strangers."],"O que ela demonstra com a votação no final?"]
+],
+"detail":[
+["What does she say about juries of over a thousand?",["They were for the most exciting cases.","They were used for every serious crime.","They met at the place where games were held."],"O que ela diz sobre júris com mais de mil pessoas?",0,6],
+["Why was it hard to know whom to bribe?",["Jurors were drawn by chance that same morning.","Jurors kept their names secret all year long.","Jurors came from other cities for each case."],"Por que era difícil saber quem subornar?",7,12],
+["What happened as soon as both sides had spoken?",["The jury voted without talking it over.","The jury withdrew to discuss the case.","A judge explained what the law said."],"O que acontecia assim que os dois lados terminavam de falar?",13,17],
+["What does she say about Socrates' defense?",["It was hardly designed to please the jury.","It was spoken for him by a skilled lawyer.","It was cut short when the water ran out."],"O que ela diz sobre a defesa de Sócrates?",18,21],
+["How close was the vote against Socrates, according to Plato?",["Thirty votes would have saved him.","He was one vote short of going free.","Only thirty people voted for him."],"Quão apertada foi a votação, segundo Platão?",21,23],
+["Why does she refuse to move the essay?",["The show of hands was nothing like a secret vote.","Not enough students wanted it moved to Friday.","Most students hadn't turned up for the lecture."],"Por que ela se recusa a adiar o trabalho?",24,28]
+],
+"catch":[
+[4,"would anyone"],
+[10,"whom do you"],
+[14,"a hole in it"],
+[17,"think you can"],
+[21,"he'd have"],
+[25,"looked round"]
+],
+"fast":[
+[7,"put their names","put-dher-nêimz","O t de put fica preso antes do th de their, sem soltar."],
+[14,"a pot with a hole in it","a-pót-ui-dha-hôu-li-nit","A se apoia na palavra seguinte, e hole in it sai numa só emenda."],
+[23,"next to no","nékst-ta-nôu","To fica fraco, ta, e o t de next se funde com o de to."]
+],
+"talk":[
+["Would you rather be judged by twelve people or by five hundred? Why?","","If I were innocent and dull, I'd take twelve. They have to sit down and talk, so somebody can say, hang on, let's look at that again. With five hundred, I'd be relying on my charm, which is a heavy burden to put on it. If I were guilty and charming, on the other hand, bring me the whole stadium.",""],
+["Have you ever voted or agreed to something mainly because others did?","","More often than I'd like to admit. At a class meeting we were asked whether we wanted a trip to a museum of agriculture. The two most popular people put their hands up, and up went everybody's, mine included. We spent six hours looking at plows. Afterwards it turned out that the popular pair had thought the question was about an aquarium.",""]
+]
+}
+],
+"reading":{
+"kind":"report",
+"title":"The wrong Mr. Parker",
+"voice":"george",
+"text":[
+["PORT ELLERY PUBLIC LIBRARY. The use of face recognition at the Main Street branch. A summary prepared for members of the Town Council ahead of the public hearing.",""],
+["Background. Two years ago the library reported a sharp rise in damaged equipment, stolen bags and threats against staff. After a member of the evening team was followed to her car, the Library Board approved what its minutes describe as 'an upgraded camera system.' The system installed that spring did more than record. It compared the face of every person entering the building with a list of those who had been banned from it, and it alerted the front desk when it found a likeness.",""],
+["No sign at the entrance mentioned this. The public was not asked for its consent, and neither was the Council. The Board maintains that the purchase fell within its own jurisdiction. Several members have since stated that they did not understand that faces were being analyzed, although the word 'recognition' appears twice on the invoice.",""],
+["The incident. On the sixth of November, Mr. Daniel Parker, a retired surveyor who has held a library card for thirty-one years, was asked to leave. Staff told him that he was not permitted on the premises. He asked on what grounds. They were unable to say, beyond the fact that the screen said so. Mr. Parker left quietly and returned the next morning with his passport, his birth certificate and an explanation: he has a twin.",""],
+["His brother, Mr. David Parker, had been banned in August for throwing a chair. The two have not spoken in some years. Mr. Daniel Parker has told this office that he found being removed from the library unpleasant, but that being mistaken for David was, in his words, 'the part I'd sue over.' He has not filed a lawsuit. His attorney has sent a letter.",""],
+["The case for keeping the system. The Board and a majority of library staff argue that it has worked. Reported incidents fell from forty-three in the year before installation to twelve in the year after. Two employees who had asked for transfers withdrew their requests. Staff point out that a ban is worthless if the person at the desk cannot be expected to recognize everyone subject to it, particularly new or part-time workers. In their view, the software merely does what a long-serving librarian has always done.",""],
+["They add that no images of visitors who are not on the list are stored; each is compared and discarded within seconds. The error involving Mr. Parker is, so far as anyone knows, the only one. Counsel for the Board further notes that no town ordinance or state law in force at the time forbade the practice. The staff union, speaking on behalf of the evening team, puts it less formally: they are entitled to feel safe at work, and the burden of proving otherwise should not fall on them.",""],
+["The case against. The county Civil Liberties Association and a group of residents calling themselves Read Unwatched argue that a public library is a special kind of place. People go there to look up illnesses, debts, divorces and jobs they do not want their employers to know about. A patron who borrows a book is protected by strict rules of privacy; the same patron's face, they argue, deserves no less. To scan everyone in order to stop a handful is, they say, to treat the whole town as suspects.",""],
+["They question the figures. During the same year the library also added a second guard and moved the front desk so that it faces the door. Which of the three changes brought incidents down cannot be established. They also point out that nobody can say how many people have been wrongly turned away, because a person who is told to go, and goes, leaves no record. Mr. Parker came back with documents. Not everyone would.",""],
+["They have a further objection, and it concerns legitimate authority. The Board is appointed, not elected. A decision of this kind, the residents maintain, should be taken by people whom voters can remove. 'We are not asking anyone to stop protecting librarians,' their spokesperson told a meeting in the lobby. 'We are asking who gave them the right to do it this way.'",""],
+["Where the two sides meet. Both accept that the staff faced real danger and that putting up no notice was wrong. Both accept that a screen should never be the only reason for asking someone to leave. There agreement ends. The Board proposes to put up signs, to require a second person to confirm every alert, and to review the matter after a year. Read Unwatched replies that a sign at the only entrance offers no real choice and wants the system off until the Council votes.",""],
+["Options before the Council. First, to permit the system with the Board's safeguards. Second, to permit it only for a fixed trial, with an independent count of errors. Third, to prohibit face recognition in municipal buildings, by amendment to the town code. A fourth course, to take no action, would leave the system running. Members should be aware that whatever they decide is likely to set a precedent: the school district and the bus depot have both asked the supplier for prices.",""],
+["A note on the hearing. Residents will be given three minutes each. Mr. Daniel Parker has asked to speak. Mr. David Parker, who remains banned from the library but not from Town Hall, has also asked to speak. The clerk has placed them at opposite ends of the list and requests, for the avoidance of doubt, that each bring identification. Members of the public attending the hearing are reminded that the chamber has one entrance, and that no camera there will be comparing them with anything.",""]
+],
+"before":[
+["face recognition","reconhecimento facial"],
+["consent","consentimento"],
+["jurisdiction","competência, jurisdição"],
+["lawsuit","processo judicial"],
+["ban","proibir, banir"],
+["safeguards","salvaguardas, proteções"]
+],
+"gist":[
+["What is the purpose of this report?",["To set out a dispute so that others can decide it","To persuade the Council to remove the cameras","To defend the Board against Mr. Parker's claim"],"Qual é o objetivo deste relatório?"],
+["What brought the matter into the open?",["A man being mistaken for a banned relative","A librarian being followed to her car","A resident reading the invoice for the cameras"],"O que trouxe o assunto à tona?"]
+],
+"detail":[
+["What does the remark about the invoice suggest?",["Board members could easily have known what they bought.","The supplier deliberately hid how the system worked.","The Board paid for the system twice by mistake."],"O que a observação sobre a nota fiscal sugere?",2],
+["What bothered Mr. Daniel Parker most?",["Being taken for his brother","Having to show his passport","Losing his library card"],"O que mais incomodou o sr. Daniel Parker?",4],
+["How do the staff justify the software?",["It does what an experienced employee would do by memory.","It catches offenders that no human could ever notice.","It saves the library the cost of hiring a second guard."],"Como os funcionários justificam o software?",5],
+["Why might Mr. Parker be a misleading example of how rare errors are?",["Others may have left without ever protesting.","He may have been lying about having a twin.","His case happened before the system was installed."],"Por que o caso do sr. Parker pode enganar sobre a raridade dos erros?",8],
+["What is the residents' point about the Board not being elected?",["Voters have no way to punish it for this choice.","Its members lack the training to judge safety.","Its decisions are never valid under state law."],"Qual é o argumento dos moradores sobre o Conselho da biblioteca não ser eleito?",9],
+["Why does Read Unwatched say signs would not be enough?",["Anyone who objects still has to walk in past the cameras.","Most visitors do not bother to read notices at doors.","Signs would tell offenders how to avoid being seen."],"Por que o grupo diz que placas não bastariam?",10],
+["What would happen if the Council did nothing?",["The cameras would go on comparing faces.","The system would be switched off after a year.","The Board would have to ask voters directly."],"O que aconteceria se a Câmara não fizesse nada?",11]
+],
+"truth":[
+["The Town Council voted to buy the camera system.","","false","The Library Board approved it, and the Council was not asked."],
+["Mr. David Parker had damaged a chair in the past year.","","not said","We read that he threw a chair, not whether anything was damaged."],
+["Reported incidents dropped after the system was installed.","","true","They fell from forty-three to twelve."],
+["The opponents believe staff were never really at risk.","","false","Both sides accept that the staff faced real danger."],
+["Other public bodies in town are interested in the technology.","","true","The school district and the bus depot have asked the supplier for prices."]
+],
+"guess":[
+["premises",3,["the building and the land it is on","the list of people who may borrow","the opening hours of a public office"]],
+["discarded",6,["thrown away","copied twice","sent to the police"]],
+["patron",7,["a person who uses a service","a person who pays for a building","a person who guards a door"]],
+["municipal",11,["belonging to the town","open only at night","paid for by a company"]]
+],
+"talk":[
+["On which side would you vote, and what would the other side have to show to change your mind?","","With respect to the librarians, I'd go for the trial and nothing more. Their fear is real, but a scanned face isn't something you can take back. What would move me towards keeping it for good is an independent count showing that it rarely gets people wrong, and some way for those people to complain. Without that, we're simply taking the screen's word for it.",""],
+["Is there a place where you would especially mind being filmed? Why there?","","The doctor's waiting room, I suppose. I don't mind cameras in a bank, because I expect them and there's money lying about. In a waiting room I'm already anxious, and who I'm sitting next to is nobody's business. Much as I understand that staff need protecting, I'd want to be told, clearly, at the door, what's being kept and for how long.",""]
+]
+},
+"writing":{
+"kind":"letter to the city council",
+"title":["Defending an unpopular view","Defender uma opinião impopular"],
+"situation":["Some neighbors want the city to move a brass band out of the local park. Helen Carter, who lives next to it, writes to the council to argue that it should stay.","Alguns vizinhos querem que a prefeitura tire uma banda de metais do parque do bairro. A Helen Carter, que mora ao lado, escreve à câmara municipal defendendo que a banda fique."],
+"model":[
+["Say what you want and be open about your own position.","Diga o que você quer e deixe clara a sua posição no caso.","Dear Council Members, I am writing to ask you not to move the Harbor Street Brass Band out of Miller Park on Thursday evenings. I should declare an interest: I live forty yards from the bandstand, I hear every note, and I can't play any of them."],
+["Give the other side its full due.","Reconheça de verdade o que o outro lado diz.","My neighbors who complain are not inventing anything. The band is loud. It has been working on the same eight bars since October, and the second trombone arrives at the high note by guesswork. A family with a baby, or a nurse who starts at five, has every right to find this hard to bear, and \"you'll get used to it\" is no answer."],
+["Turn, and answer with what would be lost.","Vire o argumento e mostre o que se perderia.","Be that as it may, the proposal would send thirty players, half of them under eighteen, to a parking lot beyond the highway, which no bus serves after seven. In practice, that does not move the band. It ends it. It would also empty the park on the one winter evening when people stay after dark, sit on the benches and notice who hasn't turned up."],
+["Offer to meet halfway and make a precise request.","Proponha um meio-termo e faça um pedido preciso.","I therefore propose a six-month trial: rehearsals to finish at eight thirty rather than nine thirty, the players to face the river instead of the houses, and one named person whom neighbors can call. At the end of it, hear all of us again. If it has failed, I will say so. A town that moves whatever can be heard sets a precedent, and the next complaint may be about something you love. Respectfully, Helen Carter"]
+],
+"modelPt":"",
+"phrases":[
+["I am writing to ask you not to...","Escrevo para pedir que os senhores não..."],
+["I should declare an interest: ...","Devo avisar que tenho interesse no assunto: ..."],
+["Those who object are not inventing anything.","Quem é contra não está inventando nada."],
+["Be that as it may, ...","Seja como for, ..."],
+["In practice, that would mean...","Na prática, isso significaria..."],
+["I therefore propose...","Proponho, portanto, ..."],
+["It would set a precedent for...","Isso abriria um precedente para..."],
+["I urge you to hear... out before deciding.","Peço com insistência que ouçam... até o fim antes de decidir."]
+],
+"correct":[
+["I am agree that the band is loud.",["I agree that the band is loud."],"Agree já é verbo: I agree, sem am."],
+["The most of my neighbors have never attended a rehearsal.",["Most of my neighbors have never attended a rehearsal.","Most neighbors of mine have never attended a rehearsal.","The majority of my neighbors have never attended a rehearsal."],"Most, no sentido de a maioria, não leva the antes."],
+["In despite of the noise, I support the band.",["In spite of the noise, I support the band.","Despite the noise, I support the band."],"É in spite of ou despite, sem misturar os dois."],
+["Much as I understand the complaints, but I cannot accept the solution.",["Much as I understand the complaints, I cannot accept the solution.","I understand the complaints, but I cannot accept the solution."],"Much as já faz o contraste; não junte but."],
+["We need to discuss about the closing time.",["We need to discuss the closing time.","We need to talk about the closing time."],"Discuss não leva about."],
+["The decision will affect in thirty players.",["The decision will affect thirty players."],"Affect vem direto com o complemento, sem in."]
+],
+"change":[
+{
+"do":["Join the two sentences. Start with: Much as...","Junte as duas frases. Comece com: Much as..."],
+"items":[
+["I like quiet. I support the band.",["Much as I like quiet, I support the band."]],
+["I respect my neighbors. I disagree with them.",["Much as I respect my neighbors, I disagree with them."]],
+["I value sleep. I would not move the players.",["Much as I value sleep, I would not move the players."]]
+]
+},
+{
+"do":["Make it more formal and shorter with albeit.","Deixe mais formal e mais curto com albeit."],
+"items":[
+["The plan is sensible, but it is expensive.",["The plan is sensible, albeit expensive."]],
+["The trial was a success, but it was a small one.",["The trial was a success, albeit a small one.","The trial was a success, albeit small."]],
+["The park is open, but only until nine.",["The park is open, albeit only until nine."]]
+]
+}
+],
+"plan":[
+["What exactly do you want the council to do or not to do?","O que exatamente você quer que a câmara faça ou deixe de fazer?"],
+["What is the strongest thing the other side can say?","Qual é o argumento mais forte do outro lado?"],
+["Who would lose what, in real life, if they got their way?","Quem perderia o quê, na vida real, se eles conseguissem o que querem?"],
+["Which halfway solution could you honestly accept?","Que meio-termo você aceitaria de verdade?"]
+],
+"task":["Your town is about to change something that most people are glad to see changed, and you disagree. Write to the council: concede what is fair, answer the rest and propose a way forward.","A sua cidade está prestes a mudar algo que a maioria fica feliz em ver mudar, e você discorda. Escreva à câmara: reconheça o que é justo, responda ao resto e proponha um caminho."],
+"length":[220,300],
+"use":["I am writing","Those who","Be that as it may","propose","would"],
+"check":[
+["Is your request clear in the first two sentences?","O seu pedido fica claro nas duas primeiras frases?"],
+["Would your opponents agree that you described them fairly?","Os seus adversários concordariam que você os descreveu com justiça?"],
+["Do you answer their best point, not their weakest?","Você responde ao melhor argumento deles, e não ao mais fraco?"],
+["Is the compromise concrete: times, places, a date to review it?","O meio-termo é concreto: horários, lugares, uma data para rever?"],
+["Is the tone firm without a single insult?","O tom é firme sem nenhum insulto?"]
+],
+"sample":"Dear Council Members,\n\nI am writing to ask you to keep the two long benches outside the Elm Road library, which you are due to vote on removing next month.\n\nI know this is not a popular request. I have read the petition, and I work at the pharmacy directly opposite. Those who signed it have a point. From four o'clock the benches belong to teenagers. They are noisy, they leave wrappers behind, and an elderly reader told me, quite reasonably, that she does not care to squeeze past a crowd to return a book.\n\nBe that as it may, the children will not evaporate with the furniture. Most of them are waiting for the bus or for a parent who finishes work at six. Take away the seats and they will wait on the steps, on the pharmacy windowsill or in the parking lot, where nobody can see whether they are all right. At present the librarian can, and more than once she has noticed a child who had been left there far too long.\n\nI therefore propose that we move one bench away from the door, add a second trash can and invite the regulars to help decide what else would make the place work. People look after what they have had a say in. Should nothing improve by the summer, take the benches, and I will help carry them.\n\nUntil then, please hear the people who sit on them, none of whom can vote.\n\nRespectfully,\nMaria Evans",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["In defense of homework","Em defesa do dever de casa"],
+"partner":"walter",
+"name":"Walter",
+"place":["At a student council meeting, you want to keep homework, in a new form. Walter, a guest member, is against it.","Numa reunião do conselho estudantil, você quer manter o dever de casa, num formato novo. Walter, membro convidado, é contra."],
+"goal":["Defend an unpopular view, concede what's fair and offer a way forward.","Defenda uma opinião impopular, admita o que for justo e proponha uma saída."],
+"swap":["Challenge them to defend homework, when tired kids fall asleep going home.","Doubt it: your new bus route was just the old one, but worse. Ask what's different.","Say some children have a quiet desk, while others share a kitchen with little brothers.","Ask who runs all this, because teachers already have too much work.","Say the school day is enough. Ask who's to blame if kids need more.","Say students will just copy each other or use a machine.","Suggest stopping homework for one term as a test. Ask if they'd really refuse.","Say time is almost over. Ask for one sentence for those who strongly disagree.","Say you won't vote for or against it, and that's high praise from you."],
+"turns":[
+["So you're the one who wants to keep homework. Brave. I see these kids on the way home, asleep on their backpacks. Explain yourself.","",["State your position: keep it, but in a new form.",""],"Much as I sympathize with the sleepers, I wouldn't scrap it. I'd make it shorter, rarer and actually worth doing.",""],
+["A new form. That's what they said about my bus route, and it was the old route with a worse timetable. What really changes?","",["Give one concrete difference.",""],"Instead of thirty identical exercises every night, there'd be one task a week that you couldn't finish without thinking.",""],
+["Sounds fine on paper. But some of them have a quiet room and a desk. Others have three little brothers and a kitchen table.","",["Acknowledge the point and answer it.",""],"That's a real problem, and I won't wave it away. The library could stay open an extra hour for anyone who needs it.",""],
+["And who does the extra work? Somebody has to run this marvel, and the staff are stretched thin as it is.","",["Answer the objection about cost and time.",""],"Fair. Still, teachers would be marking one piece a week instead of five, which frees up more than an hour.",""],
+["Let's say they swallow that. When it comes down to it, isn't the school day long enough? If it can't be learned by three, whose fault is that?","",["Explain why some learning needs time outside class.",""],"I don't think it's anyone's fault. Some things only stick when you come back to them on your own, a few days later.",""],
+["Tidy answer. But they'll just copy off each other, or get a machine to do it. You know they will.","",["Say how you'd deal with that, or admit the limit.",""],"Some will, whatever we do. If they have to explain their answer out loud afterwards, though, copying gets much less tempting.",""],
+["Here's a thought. Drop it for one term and see what happens. Surely you can't object to an experiment?","",["Meet him halfway, with a condition of your own.",""],"I'd go along with that, on the grounds that we agree beforehand what we're measuring, and test one year group first.",""],
+["Time's nearly up. One sentence for everybody here who'd still like to throw you out of the window.","",["Close your case in one strong sentence.",""],"Try as I might, I can't promise you'll love it, but I can promise it won't waste your evening.",""]
+],
+"end":["Hm. I'm not voting for it. I'm not voting against it either, and from me that's a standing ovation.",""]
+},
+{
+"title":["Three hours on the ground","Três horas parados na pista"],
+"partner":"george",
+"name":"Stranger",
+"place":["Your night flight hasn't moved for three hours. The man in the next seat says passengers have no rights at all.","Seu voo noturno não sai do lugar há três horas. O homem ao lado diz que passageiro não tem direito nenhum."],
+"goal":["Argue back with precision and stay on friendly terms.","Contra-argumente com precisão e continue numa boa com ele."],
+"swap":["Complain about three hours without moving. Say passengers have no rights, only complaints.","Say in theory, but airlines will blame the weather, and nobody can sue that.","Ask how you two could prove it, when only the airline has records.","Joke that they've done this before. Ask if a meal coupon is worth the trouble.","Argue that if everyone claimed, tickets would cost much more for all of you.","Say at least the woman ahead is shouting at the crew for you. Ask if they agree.","Tease: they know the law, but haven't called for even a drink of water.","Offer to sign if they write the complaint. Ask how it should begin.","Praise it, offer a pen after landing, and doubt you'll ever take off."],
+"turns":[
+["Three hours, and not an inch. No use complaining, of course. Passengers haven't any rights. We're merely luggage that can grumble.","",["Disagree politely and precisely.",""],"I wouldn't go that far. As far as I know, airlines owe you food, information and sometimes money after a long delay.",""],
+["On paper, perhaps. But they'll simply blame the weather, and one can't take the weather to court.","",["Separate what the airline controls from what it doesn't.",""],"Up to a point. They can't control a storm, but they can control whether there's a spare crew and whether anyone tells us anything.",""],
+["A fine distinction. And how on earth would you prove it? They have all the records and we have a boarding pass.","",["Say what you'd collect as evidence.",""],"I'd note the times, photograph the board, keep every receipt and ask the crew, nicely, to state the reason.",""],
+["You've either done this before or watched far too many courtroom dramas. Honestly, would you bother for a meal voucher?","",["Say whether it's worth it, and why.",""],"Not for the voucher alone. But if nobody ever bothers, delaying people stays the cheapest option they've got.",""],
+["For the sake of argument, suppose we all claimed. Fares would go through the roof, and we'd all pay for your principles.","",["Answer the argument about cost.",""],"Maybe a little. Then again, if delays got expensive for them, they might find they could avoid rather a lot of them.",""],
+["The lady in front has started shouting at the crew. At least somebody's standing up for us, wouldn't you say?","",["Say where you draw the line.",""],"I'd say she's aiming at the wrong people. You can be firm about your rights without yelling at someone who's stuck here too.",""],
+["Quite. Still, I notice you haven't pressed your call button. All that law, and not so much as a glass of water.","",["Defend yourself with good humor and say what you'll ask for.",""],"I was saving my strength. Watch me: a glass of water, a connecting flight and, if I'm feeling bold, a pillow.",""],
+["Tell you what. You write the complaint and I'll sign it. What goes in the first line?","",["Give a firm, civil opening sentence.",""],"I'd open with, 'We are writing on behalf of the passengers who waited over three hours without a satisfactory explanation.'",""]
+],
+"end":["Splendid. I'll lend you a pen when we land. Assuming we ever take off, on which point I make no claims.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you ever cross the road when the light's red?","","At three in the morning with nothing in sight, yes. In front of a small child, never, I'm a model citizen.",""],
+["Who has the final say about the remote control at home?","","Whoever's holding it. There's no constitution, just possession, and an occasional coup when somebody goes to the bathroom.",""],
+["What's one thing that ought to be free for everybody?","","Public toilets. It's a basic matter of dignity, and you shouldn't have to buy a coffee you'll soon regret.",""],
+["Have you ever complained and actually got somewhere?","","Once. I wrote three very polite emails about a broken streetlight, and it's now the brightest thing in the city.",""],
+["Which is worse, a silly rule or a rule nobody enforces?","","The one nobody enforces. It teaches people that rules are decoration, and then the sensible ones go too.",""],
+["If your building voted on one thing tomorrow, what would it be?","","Quiet hours, inevitably. The man upstairs practices the trumpet and calls it his liberty.",""],
+["Are you any good at changing your mind in public?","","Not very. I tend to say 'up to a point' and then retreat so slowly that nobody notices.",""],
+["When did something last strike you as really unfair?","","A parking fine for a sign hidden behind a tree. I took a photo, and I'm prepared to take a stand.",""]
+],
+"talk":{
+"topic":["A rule most people like and I would change","Uma regra que a maioria gosta e eu mudaria"],
+"points":[
+["The rule and why people like it","A regra e por que as pessoas gostam dela"],
+["What it does to someone in particular","O que ela faz com alguém em particular"],
+["What you'd put in its place","O que você colocaria no lugar"],
+["The best argument against you","O melhor argumento contra você"]
+],
+"useful":[
+["I can see why it's popular.","Entendo por que ela é popular."],
+["Be that as it may...","Seja como for..."],
+["On the grounds that...","Sob o argumento de que..."],
+["The other side of the coin is...","O outro lado da moeda é..."],
+["I'd meet them halfway.","Eu toparia um meio-termo."]
+],
+"model":"My name's Omar, I'm nineteen, and I'm about to lose some friends. Our library's completely silent. People love that. You walk in and there's this holy hush, and somebody glares at you for unzipping a bag. And I get it, I do. Some people haven't got a quiet room anywhere else. But I learn by talking. If I can't explain a thing to somebody, I don't understand it. So four of us used to study on the steps outside, in the cold, whispering like a conspiracy. One evening a woman of about seventy asked if she could join, because nobody inside would help her fill in a form. What's a library for, then? I wouldn't abolish silence. I'm not a monster. I'd keep it upstairs and let the ground floor mutter. People say noise travels. Sure. So does the feeling that you mustn't ask anybody anything, and I think that one does more harm.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Your school wants to ban phones all day, including breaks. Argue against it, but be fair to the other side.",
+"pt":"Sua escola quer proibir celular o dia todo, inclusive no intervalo. Argumente contra, mas seja justo com o outro lado.",
+"ask":["Why shouldn't we ban phones completely?","But don't phones distract everyone?","What would you do instead?"],
+"model":"I'll concede one thing first: a phone in class is a problem, and I'm not going to refute that. But the crux of the matter is breaks. Some of us message a parent about the bus, or translate a word for a new classmate. Who wouldn't want them to be able to do that? Someone will say one phone at lunch is a slippery slope, but that doesn't hold water. We already have rules for food in class, and nobody has started cooking in math. So let me reframe the question. It isn't phones or learning. It's when. Keep them away during lessons, trust us at break, and check the results in June. If I'm wrong, I'll admit it in writing."
+},
+"adult":{
+"task":"Your building wants to ban all pets. Speak at the residents' meeting.",
+"pt":"Seu prédio quer proibir animais de estimação. Fale na reunião de condomínio.",
+"ask":["Why are you against the ban?","What about the neighbors who complain about noise?","Don't you have a dog yourself?"],
+"model":"First of all, I have a dog, so I have a vested interest and I'd rather say it myself. I should add that the gentleman proposing the ban has just bought white carpet for the hall. Nobody disputes that barking at night is a nuisance. It may well be the reason we're here. But is it a reason to remove every goldfish? The complaints concern two apartments, and the story about the dog on the fourth floor is anecdotal until someone writes down the dates. I suggest we substantiate the problem first, then deal with the owners concerned. A total ban punishes thirty families to avoid one difficult conversation. Who wants to live in a building that would rather write a rule than knock on a door?"
+},
+"role":["a citizen with three minutes to speak","a tough opponent who interrupts","defend your position, conceding one point and ending with a question"]
+},
+"write":["Write a short speech for or against closing your street to cars on Sundays.","Escreva um discurso curto a favor ou contra fechar sua rua para carros aos domingos.","My neighbors say that closing the street on Sundays will make deliveries harder. That may be true, and I won't split hairs about it: some packages will arrive on Monday. But let's be honest about what we're deciding. For six days a week this street belongs to engines. Is one day too much to ask for the people who live on it? Some say it's only the first step, and by next year we'll all be riding donkeys. Come on. The plan says Sundays, from nine to six, with access for ambulances and residents who can't walk far. I have no vested interest beyond two children and a ball. Try it for three months. Count the complaints, count the chairs on the sidewalk, and then decide."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"One mil-reis",
+"voice":"nina",
+"sofar":["Anni, across the river, pretends she doesn't speak German, but she knows the old kitchen stove. She told Helena to find out who owned her grandmother's house in 1941.","Anni, do outro lado do rio, finge que não fala alemão, mas conhece o velho fogão da cozinha. Ela mandou Helena descobrir quem era o dono da casa da avó em 1941."],
+"text":[
+["The registry in Porto Alto is on the second floor, above a shop that sells nothing but buckets. It opens at nine. The clerk opens at nine thirty, and by nine forty-five he had still not gotten over seeing us. His name tag said Mr. Nilo. He had a cardigan, a cold, and a stamp that he kept picking up and putting down, as if he were longing to refuse somebody.",""],
+["Rafael had driven me. It turned out that he wanted the same thing I did, or thought he did. Before the company pays for a house, somebody has to show a clean chain of owners, back to the beginning. \"It's just a formality,\" he said in the truck. \"Totally routine. I've done eighty. In sixty of them the owner turns out to be somebody's dead uncle.\"",""],
+["On the way he told me about himself, without being asked. He'd studied geography. He'd wanted to make maps. The company had advertised for someone to \"accompany communities through change,\" and he had pictured himself sitting on porches, being wise. \"Mostly I get bitten,\" he said, and pulled up a pant leg to show me the work of a goose.",""],
+["\"On whose behalf are you asking?\" said Mr. Nilo.",""],
+["\"My own. I'm the granddaughter.\"",""],
+["\"Or do you make that claim merely on the grounds that you say so?\"",""],
+["I had my identity card, my mother's birth certificate and two death certificates. I don't travel without paper. He examined each of them on both sides, including the sides that were blank, and then went away through a door for thirty-five minutes.",""],
+["\"This is a death certificate,\" he said on his return, as though I'd tried to pass him a fish. \"It proves that a person has stopped. It doesn't prove that she started.\" I produced my grandmother's identity card, issued when she was about thirty. Place of birth, unknown. Father, unknown. Mother, unknown. He cheered up slightly. Three unknowns was evidently a thing he could work with.",""],
+["Rafael ate crackers. I looked at the wall, where there was an old map of the valley with the owners' names written inside each piece of land in brown ink. I found the river and followed it up. Becker. Hoffmann. Weiss. Kessler. The Kessler piece was long and fat and ran from the water to the top of the hill, with a little wheel drawn on it to show the mill.",""],
+["My grandmother's house is beside the mill wheel. I stood looking at that for some time.",""],
+["\"Here we are,\" said Mr. Nilo. He laid a book on the counter that was about the size of a paving stone and blew on it, which did neither of us any good. \"Structure one hundred and seventeen. House, mill, outbuildings and thirty-two hectares. Property of Karl Kessler, miller, since 1928.\"",""],
+["\"And my grandmother got it when?\"",""],
+["He licked his thumb. He turned four pages. \"April the eighth, 1942. Sold by the said Karl Kessler and his wife Frieda, with their full consent, to Miss Rosa Silva, aged seventeen, occupation domestic servant.\"",""],
+["Domestic servant. I heard myself repeating it, and then I did what I do when a word won't go down, which is to try it in other languages. It didn't improve in any of them.",""],
+["My grandmother's childhood, as issued to the family, was a cabbage, measles and a goat. When pressed, she would add that she'd \"helped around a house.\" I had imagined a girl with a broom for an afternoon or two. I hadn't imagined an occupation.",""],
+["\"For what price?\" said Rafael, who had stopped eating.",""],
+["Mr. Nilo held the book closer to his nose. \"One mil-reis.\"",""],
+["\"Is that a lot?\"",""],
+["\"In 1942? For a mill and thirty-two hectares?\" It was the first thing that morning that had given him any pleasure. \"Young man, you couldn't have gotten a chicken.\"",""],
+["There was a long pause, during which the bucket shop downstairs dropped a bucket.",""],
+["He wasn't finished with us. There was also, he said, the question of the current heirs, and whether any of them had ever renounced anything, contested anything or been declared dead by mistake. That last one happened more often than you'd think. He had a neighbor in his own apartment building who'd been legally deceased since 2009 and came in every month to complain about it.",""],
+["I knew something about 1942. Everybody down here knows a little, the way you know there's a bad step in your own house. Brazil went to war against Germany that year, and even before that the government had decided that the children and grandchildren of immigrants were going to speak Portuguese whether they liked it or not. German schools were closed. German newspapers stopped. People were arrested for saying good morning in the wrong language, and families with the wrong surname began to worry about their land.",""],
+["So a man might sell his mill to someone called Silva. Silva is the safest name there is. My whole life I'd thought it was rather dull to have the commonest grandmother in the country. It hadn't occurred to me that it might be worth thirty-two hectares.",""],
+["\"It's a paper sale,\" I said.",""],
+["\"It's a sale,\" said Mr. Nilo. \"It's in the book. What people had in their heads when they signed is outside my jurisdiction.\" He turned the book around so that I could see. There was Karl Kessler's signature, tall and pointed. Under it was his wife's. And under that, where the buyer should have written her name, there was an oval purple smudge.",""],
+["A thumb. Somebody had held a girl's thumb, pressed it on an ink pad and rolled it on the page from side to side, so that it should be done properly. I could see the lines in it. I had held that thumb. It had a flat nail, from the truck door, and it used to wipe jam off my face harder than was strictly necessary.",""],
+["In April 1942, then, she couldn't write her own name. In March 1949, someone across the river had heard that she could read. I put those two facts side by side and didn't yet know what to do with them.",""],
+["Outside, Rafael didn't start the truck. He sat with both hands on the wheel. \"I have to ask you something, and I'd rather not,\" he said. \"If it was a pretend sale, if she was supposed to give it back, is there anybody who'd be entitled to it?\"",""],
+["\"Hypothetically?\"",""],
+["\"Because if there's a legitimate claim, I have to report it, and the company freezes the payment. Sometimes for years. Lawyers on both sides. I had one family who started in two thousand and twelve.\"",""],
+["I thought about page four of the form, under the pepper mill, where the heirs declare that they know of no other claim. I thought about a room with a bed, a calendar and a stove standing on a brick. \"I don't know of any claim,\" I said. It was true if you understood \"claim\" in the strictest sense, and I was, at that moment, prepared to be extremely strict.",""],
+["\"Great,\" said Rafael, with enormous relief. \"Then I didn't ask.\"",""],
+["He was so pleased that he bought me lunch at the gas station, rice and beans and a fried egg, and showed me photographs of his mother's dog. I ate the egg and felt like a thief. I kept seeing the page. Aged seventeen. When my daughter was seventeen she couldn't be trusted with a bus pass.",""],
+["I found Cida that afternoon, feeding the hens. I didn't mention the registry. I asked, in a general way, what my grandmother had been like as a girl. Cida hadn't been born, but that has never stopped her. \"My mother said she was a good worker. Never sat down.\"",""],
+["\"Did she go to the village school?\"",""],
+["\"Rosa? To school? When, exactly?\" Cida flung a handful of corn. \"She was in the Kesslers' kitchen from the age of eight. Somebody had to do the potatoes. The little one went to school. Rosa did the potatoes.\"",""],
+["\"Weren't they fond of her?\"",""],
+["\"Oh, they were very fond of her. They told everybody. You never heard of people so fond.\" She shook out her apron. \"Like a daughter, they said. She slept behind the stove.\"",""],
+["I walked back around the fence. It was getting dark, and there was a car in front of the house, a silver one with a long scratch and a pharmacy's name on the door. The kitchen light was on. I'd left the bundles on the floor.",""],
+["Sergio was sitting at the table in his coat, eating my pine nuts. In his other hand he held a yellow sheet of paper upside down. He looked up at me, then at the floor, then back at me, with real interest.",""],
+["\"Old paper,\" said my cousin. \"That's what you told me.\"",""]
+],
+"words":[
+["registry","cartório de registro","the public office that records who owns land and houses"],
+["formality","formalidade","something the rules require, though it may not seem important"],
+["on whose behalf","em nome de quem","for whom you are doing something"],
+["smudge","borrão","a dirty or unclear mark"],
+["jurisdiction","competência, alçada","the area where someone has the official power to decide"],
+["entitled to","com direito a","having the right to get something"]
+],
+"quiz":[
+["Why does the company need to know the house's history?",["It must see a complete list of owners before it pays","It wants to put the old house in a museum","It has to prove that the house isn't damp"],"Por que a empresa precisa saber a história da casa?",1],
+["What was Rosa's position when the sale was made?",["She was a servant in the Kessler household","She was a relative who was visiting the family","She was a pupil at the German school"],"Qual era a situação da Rosa quando a venda foi feita?",12],
+["What does the thumbprint tell Helena?",["Her grandmother couldn't write her name at that time","Her grandmother had hurt her hand in a truck door","Somebody else had bought the house in her place"],"O que a impressão do polegar revela à Helena?",26],
+["Why does Helena say that she knows of no claim?",["A claim would stop the payment, and she isn't ready for that","A claim was rejected by the court many years before","Rafael has explained that there is no legal problem"],"Por que a Helena diz que não sabe de nenhuma reivindicação?",30],
+["What does Cida mean when she talks about the potatoes?",["Rosa worked in the kitchen while the other girl studied","Rosa grew vegetables to pay for her own lessons","Rosa was too fond of cooking to go to class"],"O que a Cida quer dizer quando fala das batatas?",35]
+],
+"next":["Sergio has seen the letters. What would you tell him, and what would you leave out?","Sergio viu as cartas. O que você contaria a ele, e o que deixaria de fora?"]
+}
 }

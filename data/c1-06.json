@@ -1,29 +1,83 @@
 {
 "id":"c1-06",
-"can":[["grant part of an argument and still disagree","reconhecer parte de um argumento e ainda assim discordar"],["weigh the pros and cons of a public question","pesar os prós e contras de uma questão pública"],["argue the other side to test an idea","defender o lado oposto para testar uma ideia"]],
+"voices":{"wa":"george","fm":"nina"},
+"can":[
+["grant part of an argument and still disagree","reconhecer parte de um argumento e ainda assim discordar"],
+["weigh the pros and cons of a public question","pesar os prós e contras de uma questão pública"],
+["argue the other side to test an idea","defender o lado oposto para testar uma ideia"]
+],
+"first":22,
 "words":[
-["having said that","dito isso","The food is slow. Having said that, it's delicious.","even so, after what I just said"],
-["granted","é verdade que, tudo bem que","Granted, the apartment is small, but look at the view.","I accept that this is true"],
-["admittedly","é preciso admitir, é verdade que","Admittedly, I haven't read the whole report.","used to accept something you'd rather not"],
-["nevertheless","mesmo assim","It was raining. Nevertheless, thousands of people came.","in spite of that"],
-["on the contrary","pelo contrário","The exam wasn't easy. On the contrary, it was awful.","the opposite is true"],
-["controversial","polêmico","Closing the street to cars was very controversial.","causing strong disagreement"],
-["preserve","preservar","We should preserve these old photos for our children.","to keep something from being lost"],
-["heritage","patrimônio, herança cultural","The old station is part of the town's heritage.","history and buildings passed down to us"],
-["displace","desalojar, deslocar","The new dam will displace hundreds of families.","to force people to leave their place"],
-["infrastructure","infraestrutura","The city needs better infrastructure: roads, water and buses.","the basic systems a place needs"],
-["sustainable","sustentável","Working fourteen hours a day isn't sustainable.","able to continue without causing damage"],
-["trade-off","troca, perde e ganha","A bigger house means a longer commute. That's the trade-off.","giving up one thing to get another"],
-["weigh up","pesar, avaliar","Weigh up the costs before you choose a university.","to compare the good and bad points"],
-["play devil's advocate","fazer o advogado do diabo","She loves to play devil's advocate in meetings.","to argue the other side on purpose"],
-["see eye to eye","concordar, pensar igual","My dad and I don't see eye to eye about money.","to agree with each other"],
-["agree to disagree","aceitar que cada um pensa de um jeito","We won't change our minds, so let's agree to disagree.","to stop arguing and accept the difference"],
-["valid point","bom argumento","You've made a valid point about the price.","an idea that deserves to be considered"],
-["flawed","falho","The study is flawed: they only asked ten people.","having a mistake or weakness"],
-["counterargument","contra-argumento","Before the debate, prepare a counterargument for each objection.","a reason against another reason"],
-["common ground","pontos em comum","We argued for hours before we found some common ground.","things that both sides agree on"],
-["one-sided","parcial, de um lado só","The article is one-sided; it never quotes the tenants.","showing only one opinion"],
-["thought-provoking","que faz pensar","The documentary was thought-provoking and we talked all night.","making you think seriously"]
+["having said that","dito isso","The food is slow. Having said that, it's delicious.","even so, after what I just said","A comida demora. Dito isso, é uma delícia."],
+["granted","é verdade que, tudo bem que","Granted, the apartment is small, but look at the view.","I accept that this is true","Tudo bem que o apartamento é pequeno, mas olha a vista."],
+["admittedly","é preciso admitir, é verdade que","Admittedly, I haven't read the whole report.","used to accept something you'd rather not","É preciso admitir que eu não li o relatório inteiro."],
+["nevertheless","mesmo assim","It was raining. Nevertheless, thousands of people came.","in spite of that","Estava chovendo. Mesmo assim, milhares de pessoas foram."],
+["on the contrary","pelo contrário","The exam wasn't easy. On the contrary, it was awful.","the opposite is true","A prova não foi fácil. Pelo contrário, foi horrível."],
+["controversial","polêmico","Closing the street to cars was very controversial.","causing strong disagreement","Fechar a rua para os carros foi muito polêmico."],
+["preserve","preservar","We should preserve these old photos for our children.","to keep something from being lost","A gente deveria preservar essas fotos antigas para os nossos filhos."],
+["heritage","patrimônio, herança cultural","The old station is part of the town's heritage.","history and buildings passed down to us","A velha estação faz parte do patrimônio da cidade."],
+["displace","desalojar, deslocar","The new dam will displace hundreds of families.","to force people to leave their place","A nova represa vai desalojar centenas de famílias."],
+["infrastructure","infraestrutura","The city needs better infrastructure: roads, water and buses.","the basic systems a place needs","A cidade precisa de uma infraestrutura melhor: ruas, água e ônibus."],
+["sustainable","sustentável","Working fourteen hours a day isn't sustainable.","able to continue without causing damage","Trabalhar catorze horas por dia não é sustentável."],
+["trade-off","troca, perde e ganha","A bigger house means a longer commute. That's the trade-off.","giving up one thing to get another","Uma casa maior significa um trajeto mais longo até o trabalho. É o perde e ganha."],
+["weigh up","pesar, avaliar","Weigh up the costs before you choose a university.","to compare the good and bad points","Pese os custos antes de escolher uma universidade."],
+["play devil's advocate","fazer o advogado do diabo","She loves to play devil's advocate in meetings.","to argue the other side on purpose","Ela adora fazer o advogado do diabo nas reuniões."],
+["see eye to eye","concordar, pensar igual","My dad and I don't see eye to eye about money.","to agree with each other","Meu pai e eu não pensamos igual quando o assunto é dinheiro."],
+["agree to disagree","aceitar que cada um pensa de um jeito","We won't change our minds, so let's agree to disagree.","to stop arguing and accept the difference","A gente não vai mudar de opinião, então vamos aceitar que cada um pensa de um jeito."],
+["valid point","bom argumento","You've made a valid point about the price.","an idea that deserves to be considered","Você apresentou um bom argumento sobre o preço."],
+["flawed","falho","The study is flawed: they only asked ten people.","having a mistake or weakness","O estudo é falho: eles só perguntaram a dez pessoas."],
+["counterargument","contra-argumento","Before the debate, prepare a counterargument for each objection.","a reason against another reason","Antes do debate, prepare um contra-argumento para cada objeção."],
+["common ground","pontos em comum","We argued for hours before we found some common ground.","things that both sides agree on","A gente discutiu por horas até achar alguns pontos em comum."],
+["one-sided","parcial, de um lado só","The article is one-sided; it never quotes the tenants.","showing only one opinion","A matéria é parcial; ela nunca cita os inquilinos."],
+["thought-provoking","que faz pensar","The documentary was thought-provoking and we talked all night.","making you think seriously","O documentário fazia pensar, e a gente conversou a noite toda."],
+["stand up for","defender","If you don't stand up for the old library, who will?","support or defend","Se você não defender a velha biblioteca, quem vai?"],
+["welfare","bem-estar","The mayor says he cares about the welfare of the ducks in the park.","health and well-being","O prefeito diz que se preocupa com o bem-estar dos patos do parque."],
+["sewer","esgoto","The smell on our street is coming straight from the broken sewer.","a pipe that carries dirty water away","O cheiro na nossa rua vem direto do esgoto quebrado."],
+["agenda","pauta","Item one on tonight's agenda is the pothole that swallowed a bike.","a list of subjects for a meeting","O primeiro item da pauta de hoje é o buraco que engoliu uma bicicleta."],
+["hunger","fome","The food bank fights hunger with soup, bread and very loud volunteers.","the lack of enough food","O banco de alimentos combate a fome com sopa, pão e voluntários muito barulhentos."],
+["toxic","tóxico","Don't swim there, the water by the old factory is toxic.","poisonous","Não nade ali, a água perto da fábrica velha é tóxica."],
+["a show of hands","uma votação levantando a mão","Let's have a show of hands: who wants the bus stop moved?","voting by raising hands","Vamos fazer uma votação levantando a mão: quem quer mudar o ponto de ônibus?"],
+["county","condado","The county fixes the road up to that sign, and then nobody does.","a region with its own local government","O condado conserta a estrada até aquela placa, e depois ninguém."],
+["revolution","revolução","Our doorman calls the new recycling bins a revolution.","a very great change","O nosso porteiro chama as novas lixeiras de reciclagem de revolução."],
+["oppose","opor-se a","Why would anyone oppose a bench? Well, it's right in front of my garage.","be against something","Por que alguém iria se opor a um banco de praça? Bom, ele fica bem na frente da minha garagem."],
+["temple","templo","The old temple on the hill is older than any other building in the city.","a building for worship","O velho templo no morro é mais antigo que qualquer outro prédio da cidade."],
+["decent","decente","All we want is a decent sidewalk, not a golden one.","good enough","Tudo o que queremos é uma calçada decente, não uma de ouro."],
+["in the public interest","de interesse público","Is it really in the public interest to paint the city hall pink?","good for people in general","É mesmo de interesse público pintar a prefeitura de rosa?"],
+["federal","federal","It's a federal building, so the city can't even change a light bulb.","belonging to the national government","É um prédio federal, então a cidade não pode nem trocar uma lâmpada."],
+["motion","moção","I'd like to put forward a motion that meetings end before midnight.","a formal proposal at a meeting","Quero apresentar uma moção para que as reuniões acabem antes da meia-noite."],
+["profession","profissão","Nursing is a hard profession, so give them a place to park.","a job that needs special training","Enfermagem é uma profissão difícil, então deem a eles um lugar para estacionar."],
+["alley","beco","The cats of this narrow alley have run it for twenty years.","a very narrow street between buildings","Os gatos deste beco estreito mandam nele há vinte anos."],
+["estate","propriedade","The old lady left her whole estate, three acres and a tractor, to the city.","land and everything a person owns","A velhinha deixou toda a sua propriedade, três acres e um trator, para a cidade."],
+["a drop in the ocean","uma gota no oceano","Ten dollars for a new hospital is a drop in the ocean.","far too little to matter much","Dez dólares para um hospital novo é uma gota no oceano."],
+["humanity","humanidade","The first person to fix this elevator will be a hero to humanity.","all people","A primeira pessoa que consertar este elevador vai ser um herói para a humanidade."],
+["governor","governador","The governor came to open the bridge and got stuck in the traffic on it.","the head of a state","O governador veio inaugurar a ponte e ficou preso no trânsito em cima dela."],
+["appeal","recorrer","We lost the vote on the playground, but we can still appeal.","ask for a decision to be changed","Perdemos a votação sobre o parquinho, mas ainda podemos recorrer."],
+["employment","emprego (vagas)","The new market promises employment for two hundred local people.","having paid work","O novo mercado promete emprego para duzentas pessoas daqui."],
+["finance","financiar","Who's going to finance the pool, the city or our bake sale?","pay for a project","Quem vai financiar a piscina, a cidade ou a nossa venda de bolos?"],
+["raise concerns","levantar preocupações","Several parents stood up to raise concerns about the trucks near the school.","say that something worries you","Vários pais ficaram de pé para levantar preocupações sobre os caminhões perto da escola."],
+["civil","educado, civilizado","Can we please keep this civil? Put the umbrella down.","polite, even when you disagree","Podemos manter a conversa num tom educado? Abaixe esse guarda-chuva."],
+["constitution","constituição","The right to protest is written in the constitution.","the basic laws of a country","O direito de protestar está escrito na constituição."],
+["justice","justiça","They cut down our mango tree, and we demand justice!","fair treatment","Cortaram a nossa mangueira, e exigimos justiça!"],
+["category","categoria","On this form, a skate ramp falls into the same category as a shed.","a group of similar things","Neste formulário, uma rampa de skate cai na mesma categoria de um galpãozinho."],
+["boom","explosão de crescimento","During the building boom, a new tower appeared every time I blinked.","a time of fast growth","Durante a explosão de crescimento das obras, aparecia um prédio novo toda vez que eu piscava."],
+["have a say","ter voz","Kids use the park the most, so they should have a say.","have a right to give your opinion","As crianças são as que mais usam o parque, então elas deveriam ter voz."],
+["senator","senador","The senator shook my hand and asked my baby brother for his vote.","a member of a senate","O senador apertou a minha mão e pediu o voto do meu irmãozinho bebê."],
+["administration","gestão","The last administration promised a subway and delivered a bench.","the people who run a government","A última gestão prometeu um metrô e entregou um banco de praça."],
+["inevitable","inevitável","With all this rain and no drains, a flood is inevitable.","impossible to avoid","Com toda essa chuva e sem bueiros, uma enchente é inevitável."],
+["destructive","destrutivo","Those machines are more destructive than a puppy in a shoe store.","causing a lot of damage","Aquelas máquinas são mais destrutivas que um filhote de cachorro numa loja de sapatos."],
+["authority","autoridade","Do you have the authority to close this street, or just a whistle?","the official power to decide","Você tem autoridade para fechar esta rua, ou só um apito?"],
+["green space","área verde","Our only green space is a plant in the bank window.","land with grass and trees in a city","Nossa única área verde é uma planta na vitrine do banco."],
+["wildlife corridor","corredor ecológico","The frogs need a wildlife corridor to get from the pond to the woods.","a strip of land that lets animals move","Os sapos precisam de um corredor ecológico para ir do lago até a mata."],
+["eliminate","acabar com","To eliminate rats, the city is considering hiring three hundred cats.","get rid of completely","Para acabar com os ratos, a cidade está pensando em contratar trezentos gatos."],
+["eastern","da zona leste","The eastern neighborhoods always get the sun first and the buses last.","in or from the east","Os bairros da zona leste sempre recebem o sol primeiro e os ônibus por último."],
+["settle","resolver (uma disputa)","Let's settle this argument about the statue before someone paints it again.","end a disagreement","Vamos resolver essa briga sobre a estátua antes que alguém pinte ela de novo."],
+["institution","instituição","That bakery is an institution here; people voted for it to stay.","an old and respected organization or place","Aquela padaria é uma instituição aqui; o povo votou para ela ficar."],
+["put something to a vote","colocar em votação","We've argued for two hours, so can we put something to a vote, anything?","let people vote on it","Já discutimos por duas horas, então podemos colocar em votação alguma coisa, qualquer coisa?"],
+["a done deal","fato consumado","The bulldozers are already here, so it looks like a done deal.","already decided, impossible to change","Os tratores já chegaram, então parece fato consumado."],
+["alter","modificar","You can't alter the front of a listed building, not even the doorbell.","change something a little","Não se pode modificar a fachada de um prédio tombado, nem a campainha."],
+["altogether","de vez","Don't just limit the cars, ban them altogether!","completely","Não limitem só os carros, proíbam de vez!"],
+["occupy","ocupar","Students plan to occupy the square with tents until someone listens.","fill a place and stay there","Os estudantes planejam ocupar a praça com barracas até alguém ouvir."],
+["regard","estima","People here hold the old lighthouse keeper in high regard.","respect and admiration","O povo daqui tem o velho guardião do farol em alta estima."]
 ],
 "chunks":[
 ["Having said that, you have a point.","Dito isso, você tem razão nesse ponto."],
@@ -60,12 +114,20 @@
 ["What is Grace doing in this conversation?",["Testing Leo's position by arguing the other side","Trying to sell Leo an apartment","Defending the pigeons"],""],
 ["What problem do they both take seriously?",["The poor bus service","The color of the balconies","The number of pigeons"],""],
 ["What does Grace discover at the end?",["Leo has been thinking of applying for an apartment.","Leo never made a real sign.","Leo has already moved out."],""]
-]},
+]
+},
 "pattern":{
 "name":"Having said that..., Knowing what we know..., Granted...",
 "en":"Strong speakers give something before they take. Granted accepts a point. Having said that turns around and adds the other side. Knowing what we know now opens a second look at an old decision.",
 "pt":"Granted quer dizer \"tudo bem, isso é verdade\" e vem antes do mas. Having said that é o \"dito isso\" e serve para virar o argumento sem parecer briga. Knowing what we know now é \"sabendo o que a gente sabe hoje\" e costuma vir com would. Repare que a forma é Having said, com o particípio. Essas expressões aparecem em reuniões, debates e textos de opinião.",
-"table":[["Granted, it's expensive, but it lasts.","Tudo bem que é caro, mas dura."],["Having said that, I'd still go.","Dito isso, eu iria mesmo assim."],["Knowing what we know, we'd wait.","Sabendo o que sabemos, a gente esperaria."],["That being said, it isn't perfect.","Dito isso, não é perfeito."],["Admittedly, I was wrong about the bus.","Admito que errei sobre o ônibus."],["Even so, I'm not convinced.","Mesmo assim, não estou convencido."]],
+"table":[
+["Granted, it's expensive, but it lasts.","Tudo bem que é caro, mas dura."],
+["Having said that, I'd still go.","Dito isso, eu iria mesmo assim."],
+["Knowing what we know, we'd wait.","Sabendo o que sabemos, a gente esperaria."],
+["That being said, it isn't perfect.","Dito isso, não é perfeito."],
+["Admittedly, I was wrong about the bus.","Admito que errei sobre o ônibus."],
+["Even so, I'm not convinced.","Mesmo assim, não estou convencido."]
+],
 "traps":[
 ["Said that, I agree.","Having said that, I agree.","\"Dito isso\" não vira Said that. A expressão é Having said that."],
 ["Despite of the high rent, she took the apartment.","Despite the high rent, she took the apartment.","Despite não leva of. Com of, só in spite of."],
@@ -82,12 +144,150 @@
 ["Knowing what we know, I ___ that house.",["wouldn't buy","didn't bought","won't to buy"]],
 ["A: It's a dull town. B: On ___ contrary, I love it.",["the","a","this"]],
 ["I agree with you. I'm just playing devil's ___.",["advocate","lawyer","defender"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The elderly can't wait; a number of residents are worried",
+"en":"The plus an adjective can mean a whole group: the rich, the homeless, the elderly. It's plural and takes no s. A number of people means several people and takes a plural verb. The number of people is a figure and takes a singular verb. Council, team and staff can be singular or, in British English, plural.",
+"pt":"The mais um adjetivo vira o grupo inteiro: the elderly são os idosos, the homeless são as pessoas sem casa. Não leva s e o verbo vai no plural. Para uma pessoa só, diga an elderly man. Cuidado com o par a number of e the number of: a number of residents are é vários moradores estão; the number of residents is é o número de moradores é. Grupos como council e staff pedem singular no inglês americano; os britânicos muitas vezes usam plural.",
+"table":[
+["The elderly need somewhere to sit.","Os idosos precisam de um lugar para sentar."],
+["The homeless have nowhere to go at night.","Os moradores de rua não têm para onde ir à noite."],
+["A number of residents are worried.","Vários moradores estão preocupados."],
+["The number of empty buildings is growing.","O número de prédios vazios está crescendo."],
+["The council is meeting on Monday.","A câmara municipal se reúne na segunda."],
+["The police have closed the alley.","A polícia fechou o beco."],
+["The unemployed are being offered free courses.","Os desempregados estão recebendo cursos gratuitos."]
+],
+"traps":[
+["The elderlies can't climb those steps.","The elderly can't climb those steps.","O adjetivo usado como grupo não leva s."],
+["The people on my street is angry about it.","The people on my street are angry about it.","People é plural: pede are."],
+["A number of neighbors is against the plan.","A number of neighbors are against the plan.","A number of quer dizer vários, e o verbo vai no plural."]
+],
+"drills":[
+["The homeless ___ the first to suffer when shelters close.",["are","is","has been"]],
+["A number of shop owners ___ already signed the petition.",["have","has","is"]],
+["The number of tourists ___ doubled since the port reopened.",["has","have","are"]],
+["The new ramp will make life easier for ___.",["the elderly","the elderlies","elderly"]],
+["The police ___ looking into who painted the old temple wall.",["are","is","was"]],
+["People in this district ___ had their say for years.",["haven't","hasn't","isn't"]],
+["The gap between the rich and the ___ is visible from the ferry.",["poor","poors","poorness"]],
+["A: How many came? B: ___ number of people was higher than we expected.",["The","A","Such"]],
+["She insisted ___ seeing the plans for the green space.",["on","to","in"]],
+["The young ___ always been told to be patient about housing.",["have","has","is"]],
+["The county, ___ you, has promised that before.",["mind","think","believe"]],
+["There's an ___ woman on our street who remembers the river.",["elderly","elder of","eldest of"]]
+],
+"change":[
+{
+"do":["Use the plus an adjective for the group.","Use the mais um adjetivo para o grupo."],
+"items":[
+["Rich people can simply move away.",["The rich can simply move away."]],
+["Young people want cheaper rents.",["The young want cheaper rents."]],
+["Unemployed people need a say in this.",["The unemployed need a say in this."]]
+]
+},
+{
+"do":["Rewrite with A number of.","Reescreva com A number of."],
+"items":[
+["Several parents are opposing the motion.",["A number of parents are opposing the motion."]],
+["Several houses have been demolished.",["A number of houses have been demolished."]],
+["Several people were waiting outside.",["A number of people were waiting outside."]]
+]
+}
+],
+"oral":{
+"do":["Give the figure as a trend: The number of ... is growing.","Diga a tendência: The number of ... is growing."],
+"items":[
+["There are more and more bikes.","The number of bikes is growing.","O número de bicicletas está crescendo."],
+["There are more and more visitors.","The number of visitors is growing.","O número de visitantes está crescendo."],
+["There are more and more complaints.","The number of complaints is growing.","O número de reclamações está crescendo."],
+["There are more and more empty shops.","The number of empty shops is growing.","O número de lojas vazias está crescendo."],
+["There are more and more cafés.","The number of cafés is growing.","O número de cafés está crescendo."],
+["There are more and more stray dogs.","The number of stray dogs is growing.","O número de cachorros de rua está crescendo."],
+["There are more and more scooters.","The number of scooters is growing.","O número de patinetes está crescendo."],
+["There are more and more students.","The number of students is growing.","O número de estudantes está crescendo."]
+]
+}
+},
+{
+"name":"Suppose they build it. Given that the bus stops at eight, how do we get home?",
+"en":"Given that introduces a fact you both accept. Assuming introduces something you take as true for now. Suppose asks people to imagine a case. But for means without and takes a noun: But for the protest, the park would be gone.",
+"pt":"São ferramentas de quem argumenta. Given that é já que ou considerando que, e apresenta um fato. Assuming é partindo do princípio de que. Suppose é digamos que ou e se, e pede para o outro imaginar: com o presente a hipótese soa possível, com o passado soa mais distante. But for é se não fosse, e depois dele vem um substantivo, nunca uma frase com sujeito e verbo. Se você precisa de uma frase inteira, use if: If he hadn't helped us.",
+"table":[
+["Given that the bus stops at eight, how do we get home?","Já que o ônibus para às oito, como voltamos para casa?"],
+["Assuming the money is there, work could start in May.","Se o dinheiro existir mesmo, a obra pode começar em maio."],
+["Suppose they build it. Who will pay for the sewer?","Digamos que construam. Quem vai pagar o esgoto?"],
+["Suppose the river flooded. What would happen to the tunnel?","E se o rio transbordasse? O que aconteceria com o túnel?"],
+["But for the volunteers, the garden would be a parking lot.","Se não fossem os voluntários, a horta seria um estacionamento."],
+["But for one vote, the motion would have passed.","Não fosse por um voto, a proposta teria passado."],
+["Given her experience, she should chair the meeting.","Pela experiência dela, ela deveria presidir a reunião."]
+],
+"traps":[
+["Suppose that will rain on the day of the march.","Suppose it rains on the day of the march.","Depois de suppose use o presente para o futuro, com o sujeito it."],
+["But for he helped us, we'd have lost.","But for his help, we'd have lost.","But for pede um substantivo, não uma frase."],
+["Given of the cost, the plan is a dream.","Given the cost, the plan is a dream.","Given vai direto ao substantivo, sem of."]
+],
+"drills":[
+["___ that nobody uses the alley, why not plant something there?",["Given","Giving","Gave"]],
+["___ for the old trees, this street would be an oven.",["But","Without","Except of"]],
+["___ they say no. What's our next move?",["Suppose","Supposing of","Suppose of"]],
+["Assuming the vote ___ through, the market opens next spring.",["goes","will go","going"]],
+["But for ___, the old cinema would have been demolished.",["her letter","she wrote","that she wrote"]],
+["Given ___ age of the pipes, the repairs can't wait.",["the","of the","that the"]],
+["A: Suppose the county ___ us the land for free. B: It won't.",["gave","would give","will have given"]],
+["The number of families on the waiting list ___ a decent reason to act.",["is","are","have"]],
+["___ that the senator has changed her mind twice, I wouldn't count on her.",["Given","But for","Despite"]],
+["A number of us ___ to raise concerns at the meeting.",["want","wants","is wanting"]],
+["But for the fire, the estate ___ never have been rebuilt.",["would","will","did"]],
+["The elderly ___ asked for benches, not another fountain.",["have","has","is"]]
+],
+"change":[
+{
+"do":["Rewrite with But for.","Reescreva com But for."],
+"items":[
+["Without the rain, the march would have been huge.",["But for the rain, the march would have been huge."]],
+["If it weren't for the ferry, the island would be empty.",["But for the ferry, the island would be empty."]],
+["If it hadn't been for your speech, they would have voted no.",["But for your speech, they would have voted no."]]
+]
+},
+{
+"do":["Join the sentences with Given that.","Junte as frases com Given that."],
+"items":[
+["The building is empty. It should be used.",["Given that the building is empty, it should be used."]],
+["The river is toxic. Nobody should swim in it.",["Given that the river is toxic, nobody should swim in it."]],
+["Rents are rising. We need more homes.",["Given that rents are rising, we need more homes."]]
+]
+}
+],
+"oral":{
+"do":["Challenge the plan: Suppose it doesn't ...","Questione o plano: Suppose it doesn't ..."],
+"items":[
+["The plan will work.","Suppose it doesn't work.","E se não funcionar?"],
+["The money will arrive.","Suppose it doesn't arrive.","E se não chegar?"],
+["The bridge will open on time.","Suppose it doesn't open on time.","E se não abrir a tempo?"],
+["The council will agree.","Suppose it doesn't agree.","E se não concordar?"],
+["The boom will last.","Suppose it doesn't last.","E se não durar?"],
+["The new bus will stop here.","Suppose it doesn't stop here.","E se não parar aqui?"],
+["The motion will pass.","Suppose it doesn't pass.","E se não passar?"],
+["The park will attract families.","Suppose it doesn't attract families.","E se não atrair famílias?"]
+]
+}
+}
+],
 "sound":{
 "name":"The stress moves in the family",
 "en":"Words from the same family often stress different syllables. You say AN-a-lyze but a-NAL-y-sis, and de-MOC-ra-cy but DEM-o-crat. When the stress moves, the other vowels get weak. Some families, like argue and argument, keep it in place.",
 "pt":"Em inglês a sílaba forte pode mudar de lugar quando a palavra ganha um sufixo, e as vogais fracas viram um som curtinho e apagado. Ouça: É-na-laiz, mas a-NÉ-la-sis; di-MÁ-kra-si, mas DÉ-ma-krét. Algumas famílias, como argue e argument, não mudam. Não aplique a sílaba forte do português: \"democrata\" e \"original\" enganam. Bata na mesa na sílaba forte enquanto repete.",
-"pairs":[["politics","political"],["analyze","analysis"],["democrat","democracy"],["origin","original"],["influence","influential"],["benefit","beneficial"]],
+"pairs":[
+["politics","political"],
+["analyze","analysis"],
+["democrat","democracy"],
+["origin","original"],
+["influence","influential"],
+["benefit","beneficial"]
+],
 "say":["That's my argument.","It's a beneficial change.","The original plan was influential.","A careful analysis helps a democracy.","You can argue, but analyze the original argument first."]
 },
 "story":{
@@ -104,11 +304,450 @@
 ["What was the unusual condition?",["Each had to argue for the other side.","Their cousin had to decide.","They had to stop talking for five months."],""],
 ["What changed the mood during Camila's turn?",["A personal memory of her father","A new offer from the supermarket","A mistake in her numbers"],""],
 ["What happened to the building?",["It got a new use and they kept it.","It became a supermarket.","It stayed exactly as before."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"Something else first",
+"intro":["A man is leading a walking tour through the old port district, and one of the visitors disagrees with him. Find out why she is so sure.","Um homem conduz um passeio a pé pelo antigo bairro portuário, e uma das visitantes discorda dele. Descubra por que ela tem tanta certeza."],
+"people":{"Guide":"walter","Visitor":"kate"},
+"before":[
+["warehouse","armazém"],
+["clinic","clínica"],
+["plaque","placa comemorativa"],
+["tear down","demolir"],
+["motion","moção, proposta em votação"]
+],
+"lines":[
+["Guide","Gather round, folks. Watch the curb. My rule for this walk is simple: every building you're going to see was something else first.",""],
+["Guide","If you get lost, look for the red umbrella. That's me. I didn't choose it.",""],
+["Guide","That nice bakery on your left? That was a bank. They keep the flour in the safe.",""],
+["Visitor","No way. In the actual safe?",""],
+["Guide","Go in and ask. The hotel across the street was a church for sailors. The climbing gym was a grain store.",""],
+["Guide","My own favorite is the warehouse at the end. Spent forty years full of bananas, and now it's full of dentists.",""],
+["Guide","And the elementary school on the corner was, for about fifteen years, the city jail. The children are very proud of that.",""],
+["Visitor","I bet they are. What's the little brown one with the blue windows?",""],
+["Guide","Ah. Now we're coming to her. Three floors, very plain, nothing to write home about. Today she's offices, mostly empty.",""],
+["Guide","But before that she was a public health clinic for women and babies, from 1952 until 1979, when the county closed it.",""],
+["Guide","Half the families around here had somebody weighed in that front room. Mind the step.",""],
+["Visitor","Sorry, can I stop you there? When did you say it closed?",""],
+["Guide","1979.",""],
+["Visitor","I don't think it did.",""],
+["Guide","Well, it's on the plaque, young lady. Right there by the door.",""],
+["Visitor","I can see the plaque. Having said that, I'm pretty sure the plaque's wrong.",""],
+["Guide","I drove a bus past this door for twenty years.",""],
+["Visitor","And I don't doubt it. But I was born on the second floor. In 1998.",""],
+["Guide","Born. In there.",""],
+["Visitor","Third window from the left, according to my mum. She and Dad were passing through, and I didn't feel like waiting.",""],
+["Guide","In a taxi?",""],
+["Visitor","Almost. Mum only just made it up the stairs.",""],
+["Guide","Are you sure it wasn't some other brown building? We've got no shortage.",""],
+["Visitor","Look, I've got a photo of it on my phone. There. That's Mum on the steps, holding me. What's behind her?",""],
+["Guide","...Blue windows.",""],
+["Visitor","And the sign?",""],
+["Guide","\"County Clinic. Night entrance.\" Well, I'll be. I've been telling people 1979 since I started.",""],
+["Visitor","Sorry. I didn't mean to ruin your tour.",""],
+["Guide","Ruin it? Miss, do you know what's happening tomorrow night?",""],
+["Visitor","No. I'm only here till the weekend.",""],
+["Guide","The city council's voting on whether to tear her down for a parking lot.",""],
+["Visitor","Tear it down?",""],
+["Guide","Their report says she hasn't served the public since 1979. No recent public use, no protection. That's the whole argument, and they got it from that plaque.",""],
+["Visitor","So if it was still a clinic when I was born...",""],
+["Guide","Then the report's out by about twenty years, and they can't put it to a vote until somebody checks.",""],
+["Guide","They've got a motion on the table and a developer in a very nice suit. I've been along twice to complain, and nobody listens to a bus driver.",""],
+["Visitor","What do you need from me? The photo?",""],
+["Guide","The photo, your birth certificate, and you. Seven o'clock, city hall. Anyone can speak for two minutes.",""],
+["Visitor","In front of all those people? I teach surfing. I don't make speeches.",""],
+["Guide","You'd stand up and say, \"My name is so and so, and I was born in the building you call empty.\" You could sit down right after.",""],
+["Visitor","I was going to go to the aquarium.",""],
+["Guide","The fish will be there Friday.",""],
+["Visitor","...Which bus goes to city hall?",""],
+["Guide","Number twelve. Folks, I want you all to take a good look at this lady. She's the most important thing on the tour.",""]
+],
+"gist":[
+["Why is the visitor so sure about the date?",["She herself was born in the building.","Her mother used to work in the building.","She has read the city council's report."],"Por que a visitante tem tanta certeza sobre a data?"],
+["Why does the date matter so much?",["It may save the building from being knocked down.","It may change the route of the walking tour.","It may give the woman a right to the building."],"Por que a data importa tanto?"]
+],
+"detail":[
+["What did the school on the corner use to be?",["A jail.","A bank.","A church."],"O que a escola da esquina era antes?",0,7],
+["According to the guide, what was the brown building?",["A clinic for mothers and babies.","A hospital for sick sailors.","A government tax office."],"Segundo o guia, o que era o prédio marrom?",8,15],
+["How does the guide first react to the visitor's claim?",["He suggests she may have the wrong building.","He agrees that the plaque has always been wrong.","He asks her to leave the rest of the tour."],"Como o guia reage de início ao que a visitante diz?",16,22],
+["What proves her point?",["A picture showing the clinic's sign.","A paper signed by the county.","A second plaque on the back door."],"O que prova que ela está certa?",23,29],
+["What is the city report's argument?",["The building hasn't served the public for decades.","The building is too damaged to be repaired.","The neighborhood badly needs more houses."],"Qual é o argumento do relatório da cidade?",30,36],
+["What does the guide ask her to do?",["Speak briefly at a meeting at city hall.","Write a letter to the city newspaper.","Lead the next tour and tell her story."],"O que o guia pede para ela fazer?",37,43]
+],
+"catch":[
+[0,"you're going to"],
+[11,"did you say"],
+[15,"Having said that"],
+[26,"I've been telling"],
+[32,"hasn't served the"],
+[38,"I don't make"]
+],
+"fast":[
+[11,"did you say","di-diâ-sei","Did e you se juntam, e o som fica parecido com diâ."],
+[17,"born on the","bó-non-dhâ","O n de born gruda em on, e the é fraco."],
+[28,"Ruin it","ru-â-nit","O n de ruin gruda em it, como se fosse uma palavra só."]
+],
+"talk":[
+["Is there a building in your town that used to be something else?","","There's a gym near my school that used to be a cinema. You can still see the little window where they sold tickets, and the floor slopes down towards the front, so the people on the treadmills are always slightly uphill. My mother saw her first film there. She says it was a sad one and she cried, and now she sweats in exactly the same spot.",""],
+["Would you speak at a public meeting to save a place? Which place?","","I'd be terrified, but yes, for the public library in my neighborhood. It isn't beautiful and half the computers don't work. Even so, it's the only quiet place for a lot of people who live in small apartments with big families. I'd keep it short. I'd tell them that I studied for every important test of my life at the table by the second window.",""]
+]
+},
+{
+"kind":"documentary",
+"title":"The river under Main Street",
+"intro":["This is part of a documentary about a city that dug up a river buried under a road. Find out how the people who were against it feel now.","Este é um trecho de um documentário sobre uma cidade que desenterrou um rio coberto por uma avenida. Descubra como se sentem agora as pessoas que eram contra."],
+"people":{"Narrator":"george","Scientist":"priya"},
+"before":[
+["bury","enterrar"],
+["stream","riacho"],
+["lane","faixa (de rua)"],
+["heron","garça"],
+["petition","abaixo-assinado"]
+],
+"lines":[
+["Narrator","For ninety years, the people of this city drove over a river without knowing it was there.",""],
+["Narrator","In 1931 it was dirty, it smelled, and it flooded. So the authorities did what seemed sensible. They put it in a pipe and built a road on top.",""],
+["Narrator","The decision to bury it was celebrated with speeches and a brass band.",""],
+["Scientist","When I first came here, I'd stand at the traffic lights and you could hear it. Under a metal cover. People thought it was the sewer.",""],
+["Narrator","It had once been a clear stream where children swam. By then, nobody wanted to go near it.",""],
+["Narrator","Dr. Anita Rao studies urban water. She spent six years trying to persuade the administration to open the pipe.",""],
+["Scientist","I had charts. I had costs. Given that the pipe was cracking, we'd have to dig up the road anyway. I just suggested not putting it back.",""],
+["Narrator","The shop owners on Main Street were not impressed. Losing two lanes, they said, would kill them.",""],
+["Scientist","One whole lane each way. In a city where people will drive to the house next door, that's a revolution.",""],
+["Narrator","Frank Baker, who sells paint and tools, told a public meeting that the river would reach daylight over his dead body.",""],
+["Scientist","He brought a petition. Eight hundred names. I remember thinking, well, that's that.",""],
+["Narrator","He also brought the eight hundred people, most of whom had come in their cars.",""],
+["Narrator","The plan passed by a single vote. Work took two years, and for much of that time Main Street was a long, muddy hole.",""],
+["Scientist","It was awful. Some businesses didn't make it, and I don't want to skip over that. A café and a shoe repair shop closed, and they never came back.",""],
+["Scientist","And when we finally let the water in, it was brown, there was hardly a plant in sight, and a man shouted at me, \"Is that it?\"",""],
+["Narrator","Dr. Rao had told the council that fish might return within ten years, assuming everything went well.",""],
+["Narrator","The first one was seen in April, four months after the opening, by a girl of seven.",""],
+["Scientist","I didn't believe her. I said, darling, it's probably a leaf. She said the leaf had eyes.",""],
+["Scientist","I went down there in my office shoes. There were five of them. I stood in the water and couldn't speak.",""],
+["Narrator","Then came ducks, dragonflies and, one morning, a heron, which stood outside the bank until it opened.",""],
+["Narrator","People followed. On summer evenings there are now so many of them on the steps that you can barely get through.",""],
+["Narrator","Which brings us back to Mr. Baker. He has put seven tables outside his shop and started selling ice cream.",""],
+["Scientist","Paint, hammers and ice cream. He's doing very well.",""],
+["Narrator","He declined to say that he'd been wrong. He did, however, show us a new petition.",""],
+["Scientist","You'll like this. He wants the other three hundred meters opened.",""],
+["Narrator","Including the stretch under his own parking space.",""],
+["Narrator","Why open more? His answer was short.",""],
+["Narrator","People who sit by water, he said, buy a second ice cream.",""],
+["Scientist","And now I'm the one saying hang on. Rents on Main Street have gone up by a third. The woman at the laundry can't stay.",""],
+["Scientist","If we open the next part and do nothing else, we'll get a very pretty river and none of the people who live beside it today.",""],
+["Narrator","Mr. Baker says that's a matter for the council. The council says it's on the agenda for spring. The heron has not commented.",""]
+],
+"gist":[
+["How has the main opponent changed his mind?",["He now wants more of the river uncovered.","He now admits in public that he was wrong.","He now wants the road to be built again."],"Como o principal opositor mudou de ideia?"],
+["What worries the scientist now?",["The people nearby may be unable to afford to stay.","The fish may disappear because of the crowds.","The council may cancel the work for lack of money."],"O que preocupa a cientista agora?"]
+],
+"detail":[
+["Why was the river covered in the first place?",["It was dirty and it used to flood.","It had almost completely dried up.","The city needed land to build shops."],"Por que o rio foi coberto, para começo de conversa?",0,4],
+["What made the scientist's proposal reasonable?",["The road would have to be opened up in any case.","The road was hardly used by anyone any more.","The work would cost the city nothing at all."],"O que tornava a proposta da cientista razoável?",5,10],
+["What does she admit about the two years of work?",["Some businesses closed because of it.","The work was much cheaper than planned.","Most shop owners soon changed sides."],"O que ela reconhece sobre os dois anos de obra?",11,14],
+["What was surprising about the fish?",["They came back far sooner than she had said.","They were a kind nobody had seen before.","They were found by the man who had shouted."],"O que foi surpreendente sobre os peixes?",15,19],
+["What is Mr. Baker doing now?",["Selling ice cream at tables by his shop.","Selling his shop because of the rents.","Running for a seat on the city council."],"O que o sr. Baker está fazendo agora?",20,27],
+["What is the situation at the end?",["The council has not dealt with the matter yet.","The council has voted to protect the laundry.","The council has refused to open more river."],"Qual é a situação no final?",28,30]
+],
+"catch":[
+[3,"I'd stand at"],
+[6,"we'd have to"],
+[13,"didn't make it"],
+[18,"went down there"],
+[23,"he'd been wrong"],
+[28,"have gone up"]
+],
+"fast":[
+[13,"didn't make it","di-dant-mei-kit","O t de didn't quase some antes do m, e o k de make gruda em it."],
+[18,"stood in the water","stu-din-dhâ-uó-rer","O d de stood gruda em in, e o t de water vira um r rápido."],
+[28,"gone up by a third","gó-nâp-bai-â-thârd","O n de gone gruda em up."]
+],
+"talk":[
+["What would you change in your city if you could change one street?","","I'd close the avenue next to our beach to cars on weekends. At the moment you have to wait ages to cross, and the noise is so loud that you can't hear the sea. Suppose it were quiet: people could sell food, kids could skate, and old people could walk without being afraid. Drivers would complain for a month, and then they'd come with their families.",""],
+["When a neighborhood gets nicer, who wins and who loses?","","The owners usually win, because their property is suddenly worth much more. People who like walking and visitors with money win too. The ones who lose are often the tenants, who put up with the bad years and then can't afford the good ones. I don't think that's a reason to leave things ugly. But the city ought to protect the rents before it plants the trees.",""]
+]
+}
+],
+"reading":{
+"kind":"city report",
+"title":"The Pier Street warehouse: three futures",
+"voice":"walter",
+"text":[
+["REPORT TO THE CITY COUNCIL. Prepared by the Office of Property and Planning. Subject: future use of the former federal warehouse at 40 Pier Street. For discussion at the public meeting of March 12.",""],
+["1. Background. The warehouse was built in 1931 to hold coffee and sugar waiting for inspection. The federal government stopped using it eleven years ago and has now offered it to the city for one dollar, on condition that the city puts it to public use within five years. If we miss that date, the building returns to the federal government, together with any money we have spent on it.",""],
+["2. Condition. The brick walls and timber floors are sound. The roof is not. It lets in water in at least nine places and must be replaced under any plan that keeps the building, at a cost of about 2 million dollars. The elevator stopped between the second and third floors and has stayed there with admirable consistency. All figures below include both repairs where needed.",""],
+["A note on the contents. The building still holds 340 empty sacks, a set of scales taller than a man and a filing cabinet full of inspection slips, the last of which reads \"Coffee, damp, hold until further notice.\" The city historian has asked to keep the scales and the slips whichever option is chosen. The Office sees no difficulty. Nobody has asked for the sacks.",""],
+["3. Money available. The city's building fund can set aside up to 12 million dollars for this site. Anything above that would have to be borrowed, or taken from other projects, the most likely being the repairs to the sewers in the North End.",""],
+["4. Option A: housing. Eighty-four apartments, half of them at rents that a bus driver or a nursing assistant could afford. Cost: 26 million dollars. State and county grants could cover 15 million, leaving 11 million for the city. Rents would pay for running the building. The waiting list for city housing currently holds 2,300 households, so no difficulty in filling it is expected.","","4. Option A: housing. Eighty-four apartments, half of them at rents that a bus driver or a nursing assistant could afford. Cost: 26 million dollars. State and county grants could cover 15 million, leaving 11 million for the city. Rents would pay for running the building. The waiting list for city housing currently holds two thousand three hundred households, so no difficulty in filling it is expected."],
+["5. Option B: market. About sixty stalls for food sellers and craftspeople on two floors, with the top floor rented out as offices. Cost: 9 million dollars, with little hope of grants. A consultant predicts 140 new jobs and a yearly profit from the third year. Readers should note that the same consultant predicted a profit for the Fifth Street market, which closed in its second.",""],
+["6. Option C: park. Demolish the building and create a green space running down to the water. Demolition would cost 4 million dollars and the park 3 million. Upkeep would be about 300,000 dollars a year, with no income. This option is popular with residents of the new towers nearby, who would gain a view. It is less popular with those who consider the warehouse part of the city's history.",""],
+["7. Public comment. We received 612 written comments. Roughly four in ten favor the park, three in ten housing and two in ten the market. The rest propose other things, including an ice rink, a museum of sugar and \"leave it alone.\" We would point out that a number of the park comments use identical sentences, and that leaving it alone is the one choice that is not available.",""],
+["8. Recommendation. We propose a combination: a market on the ground floor, open to the street, with fifty-two apartments above it. Total cost: 23 million dollars. With expected grants of 12 million, the city's share would be 11 million, just within the building fund. The market would bring life to Pier Street during the day, and the residents would keep it alive at night.",""],
+["We did not arrive at this by counting comments. A park, though popular, would cost money every year and house no one. Housing alone would leave a long blank wall along the street. A market alone depends too heavily on a forecast we cannot confirm. The combination shares the risk between two uses, and it lets each group of supporters recognize at least part of what it asked for.",""],
+["9. Green space. The Office agrees that the neighborhood needs a park. The loading yard behind the warehouse could be planted with trees at a later stage, when funds permit. No date or budget is proposed at this time.",""],
+["10. Risks. Grants are competitive and may be smaller than expected. Construction prices have risen in each of the last four years. Given that the city's margin is only 1 million dollars, a modest delay could use it up. In that case the Office would recommend reducing the number of low-rent apartments first, as they are the part of the plan that earns least.",""],
+["11. Next steps. If the council approves the combined plan in March, grant applications would go out in June and work could begin the following spring. Stallholders and future tenants would be consulted on the design. The Office asks council members to vote on the plan as a whole and not floor by floor.",""],
+["Appendix C, note 14. Staff visiting at night in January counted thirty-one people sleeping in the loading yard and in the doorways on its north side. Several have done so for more than two years. All three options, and the recommendation, require the yard to be cleared before work begins. Where these people would go is a matter for another department and falls outside the scope of this report.",""]
+],
+"before":[
+["grant","subsídio, verba"],
+["timber","madeira de construção"],
+["stall","banca"],
+["upkeep","manutenção"],
+["tenants","inquilinos"],
+["loading yard","pátio de carga"]
+],
+"gist":[
+["What does the report finally propose?",["A building that is partly shops and partly homes","A park that runs from the street to the water","A large block of homes with nothing else in it"],"O que o relatório acaba propondo?"],
+["What is the most serious thing the report avoids dealing with?",["The future of people who now sleep at the site","The condition of the roof and the old elevator","The number of comments in favor of a museum"],"Qual é a questão mais séria que o relatório evita?"]
+],
+"detail":[
+["What happens if the city takes too long?",["It loses both the building and what it has invested.","It has to pay much more than one dollar for it.","It can only turn the building into a park."],"O que acontece se a prefeitura demorar demais?",1],
+["What is the attitude in the remark about the elevator?",["The writer is joking about how long it has been broken.","The writer is praising how well it was originally built.","The writer is complaining about the cost of new ones."],"Qual é o tom da observação sobre o elevador?",2],
+["Why might spending over 12 million worry people in the North End?",["Work on their sewers might lose its money.","Their homes might be needed for the project.","Their rents might go up to pay for the loan."],"Por que gastar mais de 12 milhões preocuparia o North End?",4],
+["How much does the report trust the consultant's forecast?",["Not much, given an earlier mistake","Completely, since it uses real figures","Fairly well, apart from the job numbers"],"Quanto o relatório confia na previsão do consultor?",6],
+["What does the report suggest about some comments for the park?",["They may be part of an organized campaign.","They were sent in after the closing date.","They come from people outside the city."],"O que o relatório sugere sobre alguns comentários a favor do parque?",8],
+["How serious is the promise of trees in the yard?",["It is vague and may never happen.","It is firm but will happen slowly.","It depends on a vote of the residents."],"Quão séria é a promessa das árvores no pátio?",11],
+["If money ran short, what would be cut first?",["Some of the cheaper homes","The market on the ground floor","The repairs to the roof"],"Se faltasse dinheiro, o que seria cortado primeiro?",12]
+],
+"truth":[
+["The city would pay almost nothing to receive the building.","","true","The federal government has offered it for one dollar."],
+["Most of the written comments support the park.","","false","About four in ten favor it, which is less than half."],
+["The Fifth Street market was in the same neighborhood.","","not said","Its location is never given."],
+["The combined plan leaves very little room for extra costs.","","true","The city's margin is only 1 million dollars."],
+["The people in the yard would be offered some of the new apartments.","","not said","The report only says that where they would go is a matter for another department."]
+],
+"guess":[
+["sound",2,["in good condition","very noisy","recently painted"]],
+["set aside",4,["keep for a particular use","refuse to discuss","borrow from a bank"]],
+["craftspeople",6,["people who make things by hand","people who sail small boats","people who work in offices"]],
+["use it up",12,["leave none of it","make it useful","save part of it"]]
+],
+"talk":[
+["Which of the three futures would you choose for your own town?","","I'd probably go for the mix, but I'd change the order of the cuts. Where I live, there are already places to buy things and hardly anywhere cheap to rent. So if money got short, I'd shrink the market and keep the apartments. I understand why people want a park, especially by the water, but knocking down a sound building from 1931 seems a waste when you can plant trees in the yard.",""],
+["What should the council ask before it votes?","","The first question should be about those thirty-one people. It's strange to put something like that in note fourteen of an appendix, as if it were a detail about pipes. I'd want to know who is going to talk to them, where they can sleep and who pays for it. After that I'd ask what happens to the plan if the grants don't arrive, because the margin looks far too small to me.",""]
+]
+},
+"writing":{
+"kind":"report",
+"title":["A report on a survey","Um relatório sobre uma pesquisa"],
+"situation":["A residents' association writes to the city about the lights at a neighborhood sports court.","Uma associação de moradores escreve para a prefeitura sobre a iluminação de uma quadra do bairro."],
+"model":[
+["State the purpose and how the information was collected.","Diga o objetivo e como as informações foram coletadas.","This report presents the results of a survey on the lights at the Rosewood Square sports court, which currently go off at eight. We questioned sixty-four residents over two weekends in November."],
+["Give the main findings with figures.","Apresente os principais resultados com números.","A large number of those asked, forty-five, use the court or have a child who does. Most of them would like it to be lit until eleven, arguing that in summer it is too hot to play before dark."],
+["Describe the group that disagrees.","Descreva o grupo que discorda.","The people living opposite see things differently. Of the nineteen we spoke to, fourteen oppose any change. Several mentioned the noise of the ball against the metal fence, and two elderly residents said that they already have trouble sleeping. It should be added that very few object to the games themselves."],
+["Analyze what is behind the disagreement.","Analise o que está por trás da discordância.","Given that the complaints are mainly about noise rather than light, simply turning the lamps off earlier may miss the point. The fence could be fitted with rubber strips, which, according to the sports department, would cost far less than a new wall."],
+["Recommend a step that can be tested.","Recomende um passo que possa ser testado.","We therefore recommend keeping the lights on until ten on Fridays and Saturdays for a trial period of three months, after the strips have been installed. Residents on both sides should then be surveyed again before anything is made permanent."]
+],
+"modelPt":"",
+"phrases":[
+["This report presents the results of a survey on...","Este relatório apresenta os resultados de uma pesquisa sobre..."],
+["A large number of those asked...","Grande parte dos entrevistados..."],
+["..., arguing that...","..., argumentando que..."],
+["Opinions differ on...","As opiniões divergem sobre..."],
+["It should be added that...","Vale acrescentar que..."],
+["Given that...,...","Considerando que..., ..."],
+["Assuming this is typical,...","Partindo do princípio de que isso é o normal, ..."],
+["We therefore recommend...","Recomendamos, portanto, ..."]
+],
+"correct":[
+["The people on our street is worried.",["The people on our street are worried.","People on our street are worried."],"People é plural: the people are."],
+["The elderlies cannot sleep with the noise.",["The elderly cannot sleep with the noise.","Elderly people cannot sleep with the noise.","The elderly people cannot sleep with the noise."],"The elderly já fala do grupo todo e nunca leva s."],
+["We did a research with sixty people.",["We did research with sixty people.","We did a survey with sixty people.","We did a survey of sixty people.","We did a study with sixty people.","We did some research with sixty people.","We carried out research with sixty people.","We conducted research with sixty people."],"Research não se conta: sem a. Ou use a survey."],
+["Most of residents use the court.",["Most of the residents use the court.","Most residents use the court."],"Ou most of the, ou só most."],
+["The informations came from parents.",["The information came from parents."],"Information não tem plural em inglês."],
+["We suggest to close the gate at ten.",["We suggest closing the gate at ten.","We suggest that the gate be closed at ten.","We suggest that the gate should be closed at ten.","We suggest we close the gate at ten.","We suggest that we close the gate at ten."],"Suggest não aceita to: use -ing ou that."]
+],
+"change":[
+{
+"do":["Join the two ideas, starting with Given that.","Junte as duas ideias começando com Given that."],
+"items":[
+["The bus stops at eight, so we can't stay late.",["Given that the bus stops at eight, we can't stay late."]],
+["It is very hot in summer, so children play at night.",["Given that it is very hot in summer, children play at night."]],
+["The court is small, so only ten can play.",["Given that the court is small, only ten can play."]]
+]
+},
+{
+"do":["Name the group with the and an adjective.","Nomeie o grupo com the e um adjetivo."],
+"items":[
+["Old people need quiet.",["The elderly need quiet.","The old need quiet."]],
+["People without a home sleep near the court.",["The homeless sleep near the court."]],
+["People without a job can train in the morning.",["The unemployed can train in the morning.","The jobless can train in the morning."]]
+]
+}
+],
+"plan":[
+["What problem did you look into, and why does it matter?","Que problema você investigou, e por que ele importa?"],
+["Who did you ask, how many and when?","Quem você ouviu, quantas pessoas e quando?"],
+["Which two groups disagree, and what does each one want?","Quais dois grupos discordam, e o que cada um quer?"],
+["What would you recommend, and how could it be tested?","O que você recomendaria, e como daria para testar?"]
+],
+"task":["Write a short report on a survey about a problem at your school, work or neighborhood: findings, two groups who disagree and a recommendation.","Escreva um relatório curto sobre uma pesquisa a respeito de um problema na sua escola, no trabalho ou no bairro: resultados, dois grupos que discordam e uma recomendação."],
+"length":[180,250],
+"use":["survey","a number of","oppose","Assuming","We recommend"],
+"check":[
+["Is the purpose clear in the first sentence?","O objetivo fica claro na primeira frase?"],
+["Are there figures, and do they add up?","Tem números, e as contas fecham?"],
+["Do both groups get a fair hearing?","Os dois grupos são ouvidos com justiça?"],
+["Is the style impersonal, without jokes or exclamations?","O estilo é impessoal, sem piadas nem exclamações?"],
+["Does the recommendation follow from the findings?","A recomendação sai dos resultados?"]
+],
+"sample":"The purpose of this report is to present the results of a survey on lunch at our school, where the line has been a sore point all year.\n\nWe asked one hundred and twenty students and eight staff members. The main finding will surprise nobody: the average wait is eighteen minutes out of a forty-minute break. A number of younger students said that they sometimes give up and eat crackers from their bags.\n\nOpinions differ on the cure. Most older students want two lunch times, so that each group has the room to itself. The kitchen staff oppose this, since it would mean serving for twice as long with the same number of people. A smaller group suggests allowing orders by phone, although not every student can be assumed to own one.\n\nInterestingly, we timed the line on three days and found that paying took longer than serving. Assuming this is typical, the real problem is the single card machine, which has to be restarted about once a day.\n\nWe recommend that the school add a second machine for one month and measure the wait again. Splitting the break should only be considered if the line has not become noticeably shorter by then.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Five minutes with the planner","Cinco minutos com o urbanista"],
+"partner":"george",
+"name":"Planner",
+"place":["At a public meeting about a new city plan, you reach the planner's table just before closing.","Numa consulta pública sobre um plano da cidade, você chega à mesa do urbanista quase na hora de fechar."],
+"goal":["Find out what happens to the skate area and get one firm promise.","Descubra o que vai acontecer com a pista de skate e arranque uma promessa."],
+"swap":["Say you are closing in five minutes, and invite their question.","Say the plan probably moves the skate area next to the sewage plant.","Accept the worry, but argue that the new place would be larger.","Say keeping it there means losing new houses. Ask about people without homes.","Say neighbors, especially older people, will complain about skate noise. Ask their plan.","Warn that money is limited and the council disagrees, so you cannot promise much.","Admit the houses come first, and the rest might take years.","Offer a written recommendation, and ask what they will do for you.","Ask them to bring chairs, and say you are noting their condition."],
+"turns":[
+["We close in five minutes, so fire away. What would you like to know?","",["Ask what will happen to the skate area.",""],"I'm worried about the skate area. What exactly happens to it under this plan?",""],
+["It's on the agenda. The rough idea is to move it to a space beside the sewage plant.","",["React and say why that's a problem.",""],"Beside the sewage plant? Given that there's no bus out there, a lot of young people won't be able to get to it.",""],
+["That's a fair concern. But the new site would be bigger. Surely that counts for something?","",["Say what you think about that.",""],"Having said that, bigger isn't much use if nobody goes. A number of kids can only walk there.",""],
+["Suppose we keep it where it is. Then we lose the new homes. What would you tell the homeless?","",["Acknowledge the problem and suggest a way out.",""],"Granted, people need somewhere to live. Couldn't you build around it and leave the skate area in the middle?",""],
+["Maybe. But wherever the homes go, people will complain about the skating noise. The elderly in particular. Have you thought of that?","",["Offer a solution for the noise.",""],"We could agree on closing hours, say nine at night, and plant some trees as a screen.",""],
+["Hmm. All of that costs money. I can't promise much, because budgets are budgets and the council is divided.","",["Ask what gets built first if the money runs out.",""],"Assuming the money runs out halfway, what gets built first, the homes or the new skate area?",""],
+["Honestly? The homes. The rest would have to wait. It could be years.","",["Ask for one firm promise.",""],"Then can you promise the old one won't be torn down until the new one is open?",""],
+["I can put that in writing as a recommendation. Is there anything you'll do in return?","",["Say how you'll help.",""],"Yes. I'll get people to the next meeting, so you can hear directly from the ones who use it.",""]
+],
+"end":["Then bring chairs. We never have enough. Right, I'm writing your condition down now.",""]
+},
+{
+"title":["The view from the ferry","A vista da balsa"],
+"partner":"kate",
+"name":"Kate",
+"place":["You're on a ferry with Kate, passing a big new resort. You've heard what locals say about it.","Você está numa balsa com a Kate, passando por um resort novo. Você ouviu o que o pessoal dali diz dele."],
+"goal":["Weigh jobs against the beach and look for common ground.","Compare os empregos com a praia e procure um meio-termo."],
+"swap":["Admire the new resort with three pools and a surf school. Ask if it is beautiful.","Ask why, because you expected the village people to be very happy.","Say you did not know that, but surely it created many jobs.","Say any work helps, and ask what young locals would do without the resort.","Ask if tourists would even discover the village if nothing had been built.","Say you teach surfing and could work there. Ask if that makes you bad.","Say that is good, but ask about the beach. The resort cannot move.","Ask for a final position: yes, no, or halfway on the resort.","Accept, then tell them to quit being serious and see the turtle."],
+"turns":[
+["Look at that resort! Three pools and its own surf school. Isn't it gorgeous?","",["Show you're not so sure.",""],"It looks impressive, I'll give you that. But people in the village aren't exactly celebrating.",""],
+["Really? How come? I'd have thought they'd be over the moon.","",["Say what the locals complain about.",""],"Apparently the beach in front of it is practically closed to them now, and the fishermen had to move.",""],
+["Oh. I didn't know that. Still, it must have created loads of jobs, right?","",["Weigh the jobs against the problem.",""],"Granted, some people got work. Having said that, a lot of those jobs only last for the summer.",""],
+["Any job's better than nothing, though. Without the resort, what would the young people do there?","",["Answer with another possibility.",""],"They could support smaller places, like family guesthouses, so the money stays in the village.",""],
+["Maybe. But suppose no one had built anything. Would tourists even find the place?","",["Say what you think would happen.",""],"Probably fewer of them would. But given that the beach is the attraction, you can't afford to ruin it.",""],
+["I teach surfing, remember. A surf school like that could give me a job. Am I the bad guy?","",["Reassure Kate and add a condition.",""],"Of course not. It's just that I'd want the school to train local people too, not only bring in outsiders.",""],
+["Good to hear. What about the beach, though? You can't move a whole resort.","",["Propose a fair rule.",""],"No, but there could be a public path, and part of the beach open to everyone, by law.",""],
+["So where do we end up? Resort yes, resort no, or something in the middle?","",["Sum up where you both stand.",""],"Somewhere in the middle. It can stay, as long as the village has a say in what happens next.",""]
+],
+"end":["I can live with that. Now stop being sensible and look, there's a turtle!",""]
+}
+],
+"fluency":{
+"questions":[
+["What would a visitor to your town get completely wrong?","","They'd think there's nothing to do. There's plenty, you just have to know whose garage to knock on.",""],
+["Which public place do you use the most?","","The square by the pharmacy. I don't do anything special there, I just end up on the same bench.",""],
+["Is there a building near you that you'd happily knock down?","","The old parking garage. It's gray, it smells, and given that it's always half empty, who'd miss it?",""],
+["Have you ever signed a petition or gone to a public meeting?","","I signed one to save a mango tree. The tree's still there, so I like to take some of the credit.",""],
+["Where do you go when you need a bit of nature?","","To a small park behind the hospital. It's nothing special, but the noise drops as soon as you're inside.",""],
+["Do you know who your local representatives are?","","I could name the mayor and that's about it, which is a bit embarrassing, considering how much I complain.",""],
+["What's one thing your city does well?","","The Sunday street market. Say what you like about the buses, but nobody organizes fruit better.",""],
+["If you were given money to fix one street, what would you do first?","","Fix the sidewalk. A number of elderly people round here walk in the road because it's safer.",""]
+],
+"talk":{
+"topic":["One place in my town that should never change, or must change","Um lugar da minha cidade que nunca deveria mudar, ou precisa mudar"],
+"points":[
+["What the place is like","Como é o lugar"],
+["Who uses it and for what","Quem usa e para quê"],
+["What threatens it or what's wrong with it","O que o ameaça ou o que há de errado"],
+["What you'd like to happen","O que você gostaria que acontecesse"]
+],
+"useful":[
+["It doesn't look like much, but...","Não parece grande coisa, mas..."],
+["A number of people...","Várias pessoas..."],
+["Given that...,","Já que...,"],
+["Suppose they...","Imagine que eles..."],
+["But for that place,...","Se não fosse aquele lugar,..."]
+],
+"model":"I'm Julia, I'm fourteen, and I live in Salvador. At the end of my street there are three stone tables where old men play dominoes. It doesn't look like much. The tables are cracked, and one of them rocks. But the elderly have been meeting there since before my mother was born, and they shout so loudly that you'd think someone was being murdered. My grandfather is one of them. After my grandmother died, he didn't speak much for months. But for those tables, I don't think he'd have left the house at all. Now there's a plan to put a parking lot there. A number of neighbors are in favor, and I see why, given that you can't park anywhere. Having said that, a car doesn't get lonely. So I've collected ninety signatures. The domino players signed twice, which I had to explain isn't how it works.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Your school wants to ban phones all day. Give your opinion, granting the other side something.","pt":"Sua escola quer proibir o celular o dia inteiro. Dê sua opinião, reconhecendo algo do outro lado.","ask":["Are you for or against the ban?","Surely you agree that phones distract people in class?","Is there any common ground between students and teachers?"],"model":"I'm mostly against it. Granted, phones are a problem in class. I've watched a whole row miss the point of a lesson because of one video. Admittedly, I've been in that row. Having said that, a total ban seems flawed to me. Some students need to call home, and we use phones for photos of the board. I can see it's a trade-off. Teachers get attention and we lose some freedom. Let me play devil's advocate against myself: if we had phones at lunch, would we talk to each other? Probably less. So here's some common ground. No phones in class, period, but allowed at lunch on three days. And knowing what we know now, we should help to write the new rule ourselves."},
-"adult":{"task":"Your town wants to close the main street to cars. Argue your view at a neighbors' meeting.","pt":"Sua cidade quer fechar a rua principal para carros. Defenda sua opinião numa reunião de vizinhos.","ask":["Where do you stand on closing the street?","But won't the shop owners lose their customers?","What compromise could both sides accept?"],"model":"I'm in favor, though I didn't start there. Admittedly, I drive, and I like parking outside the bakery. Having said that, the street is noisy and dangerous, and children can't cross it alone. As for the shops, it's a valid point and we shouldn't ignore it. Some may suffer in the first months. Nevertheless, in many places people stay longer when they can walk, so the argument that trade always falls seems one-sided. Granted, we'd need the infrastructure first: a bus stop at each end and somewhere for deliveries. My suggestion is to close it only on weekends for six months and then weigh up the results together. If it doesn't work, we open it again, and nobody has lost much."},
+"teen":{
+"task":"Your school wants to ban phones all day. Give your opinion, granting the other side something.",
+"pt":"Sua escola quer proibir o celular o dia inteiro. Dê sua opinião, reconhecendo algo do outro lado.",
+"ask":["Are you for or against the ban?","Surely you agree that phones distract people in class?","Is there any common ground between students and teachers?"],
+"model":"I'm mostly against it. Granted, phones are a problem in class. I've watched a whole row miss the point of a lesson because of one video. Admittedly, I've been in that row. Having said that, a total ban seems flawed to me. Some students need to call home, and we use phones for photos of the board. I can see it's a trade-off. Teachers get attention and we lose some freedom. Let me play devil's advocate against myself: if we had phones at lunch, would we talk to each other? Probably less. So here's some common ground. No phones in class, period, but allowed at lunch on three days. And knowing what we know now, we should help to write the new rule ourselves."
+},
+"adult":{
+"task":"Your town wants to close the main street to cars. Argue your view at a neighbors' meeting.",
+"pt":"Sua cidade quer fechar a rua principal para carros. Defenda sua opinião numa reunião de vizinhos.",
+"ask":["Where do you stand on closing the street?","But won't the shop owners lose their customers?","What compromise could both sides accept?"],
+"model":"I'm in favor, though I didn't start there. Admittedly, I drive, and I like parking outside the bakery. Having said that, the street is noisy and dangerous, and children can't cross it alone. As for the shops, it's a valid point and we shouldn't ignore it. Some may suffer in the first months. Nevertheless, in many places people stay longer when they can walk, so the argument that trade always falls seems one-sided. Granted, we'd need the infrastructure first: a bus stop at each end and somewhere for deliveries. My suggestion is to close it only on weekends for six months and then weigh up the results together. If it doesn't work, we open it again, and nobody has lost much."
+},
 "role":["a resident with a clear opinion","a neighbor who argues the opposite","defend your view and find some common ground"]
 },
-"write":["Write an opinion post about a change planned in your city.","Escreva um texto de opinião sobre uma mudança planejada na sua cidade.","The council wants to replace our old market hall with a parking garage, and I think that would be a mistake. Granted, parking downtown is terrible. I've circled the same block for twenty minutes, and nobody enjoys that. Admittedly, the hall is also in bad shape: the roof leaks and half the stalls are empty. Having said that, it is the one place where farmers, students and retired people still meet. Knowing what we know about other towns, once a market goes, it rarely comes back. There is common ground here. We could repair the hall and build the garage behind the bus station. It costs more, and that's the trade-off. I believe it's worth it."]
+"write":["Write an opinion post about a change planned in your city.","Escreva um texto de opinião sobre uma mudança planejada na sua cidade.","The council wants to replace our old market hall with a parking garage, and I think that would be a mistake. Granted, parking downtown is terrible. I've circled the same block for twenty minutes, and nobody enjoys that. Admittedly, the hall is also in bad shape: the roof leaks and half the stalls are empty. Having said that, it is the one place where farmers, students and retired people still meet. Knowing what we know about other towns, once a market goes, it rarely comes back. There is common ground here. We could repair the hall and build the garage behind the bus station. It costs more, and that's the trade-off. I believe it's worth it."],
+"book":{
+"book":"The Understudy",
+"chapter":"Sick or missing",
+"voice":"grace",
+"sofar":["Ruth has found a voice clinic card in Conrad's coat. He has been losing his voice, and Dot knows it.","A Ruth achou no casaco do Conrad um cartão de uma clínica de voz. Ele estava perdendo a voz, e a Dot sabe."],
+"text":[
+["Dot wouldn't talk in the box office. She said it had thin walls. On Sunday evening, our day off, she had Gus drop the two of us at a diner on the county road, three miles from anyone who knew us, and she didn't say a word until she'd ordered pancakes.",""],
+["It was the sort of place where the menu is printed on the table mats and the waitress calls everyone \"hon.\" A radio was playing behind the counter. Halfway through our coffee it announced that there was still no sign of the actor Conrad Vail. Dot listened politely to the end, with her head on one side, and then asked for more cream.",""],
+["\"I object to being looked at like that,\" she said.",""],
+["\"Like what?\"",""],
+["\"As if I'd put him in a trunk.\" She poured syrup in a slow circle. \"He's perfectly all right. Well. He's not perfectly all right. He's got a thing on his vocal cords, he's had it since the summer, and on the twenty-third they're going to take it off. After that he mustn't speak for weeks. After that, nobody knows.\"",""],
+["\"Where is he?\"",""],
+["\"Somewhere with a bed and someone who makes soup.\"",""],
+["\"Is he frightened?\" It was not the question I'd prepared. Dot looked out of the window at the parking lot for quite a while. \"He made me check that his sister had a spare key,\" she said. \"Twice. Draw your own conclusions.\"",""],
+["\"And the police?\"",""],
+["\"I told the sergeant on Wednesday, outside, by the trash cans. A grown man is allowed to go for a walk as long as he likes. She wasn't thrilled about the scarf.\"",""],
+["\"Why didn't you just say he was ill?\"",""],
+["Dot put down the syrup. She unfolded a paper from her bag, soft from being opened many times, and turned it round to face me. It was our contract with the halls. She had marked one sentence in yellow. Should Mr. Vail be indisposed, the venue may cancel the performance without payment.",""],
+["\"Now find me the bit about missing,\" she said.",""],
+["I read the whole page. There wasn't one.",""],
+["\"In terms of the law,\" said Dot, with some satisfaction, \"indisposed is a cold. Indisposed is a bad oyster. Nobody drawing up that sentence had a man disappearing in mind.\" The pancakes arrived. She didn't look at them. \"Do you know what a sick old actor sells, Ruth? I've seen it. About thirty seats. Do you know what a missing one sells?\"",""],
+["\"Four hundred,\" I said.",""],
+["\"Four hundred,\" said Dot.",""],
+["\"So it was your idea,\" I said.",""],
+["\"It was not. It was his.\" She said it quickly, and then, more slowly, \"I didn't say no.\" He'd come to her in September with it all worked out. She had thought it was crazy. Then she'd looked at the figures for the autumn and thought it was slightly less crazy. What she hadn't known was the day. He wouldn't tell her the day, so that she could be surprised properly.",""],
+["I could picture it. He'd have done it sitting in her motel room, very reasonably, with the lid of the tin going click, click. He likes to arrange a scene. He'd have told her where she would stand and what she would feel, and he would certainly have thought about the lighting.",""],
+["\"You didn't look surprised on Tuesday,\" I said.",""],
+["\"I'm not an actress,\" said Dot.",""],
+["Then she explained what would happen if it got out, and she used her fingers. The halls would say they'd been tricked and want their money back. The newspapers would be delighted. There'd be no spring tour, so Gus would be out of a job at fifty, with a bus he didn't own. Margo, who has no pension worth the name, would be sixty-eight and finished.",""],
+["\"And you,\" said Dot, holding up her last finger, \"would never say the captain's lines again.\"",""],
+["I noticed that she'd saved that one. I also noticed that she didn't need to have read any notebook to know where to put it. I should have got up. I ate a pancake instead, and it was cold, and I ate all of it.",""],
+["\"I'm thinking of you,\" she said. She may even have meant it. \"How long have you been waiting? Three years? He comes back, you go back in your corner. Until then you've got the best part you'll ever get. Is that such a terrible thing to keep quiet about?\"",""],
+["\"Not a word, then,\" said Dot.",""],
+["\"Not a word,\" said the captain.",""],
+["When we got back, it was nearly ten and the motel was dark except for one window and the soda machine. Margo was sitting on the bench beside the machine in her coat, with her pillow on her knees. She patted the place next to her. \"I can't sleep,\" she said. \"Sit down. No, this side.\" It was her right.",""],
+["For some time we watched a moth go round the light over the soda machine. She told me about the first time she played the widow, in a tent, during a hailstorm. She told me that Conrad in those days had a voice you could hear across a harbor, and that he wasted it on everything, on waiters. I'd never heard her say a nice thing about him that didn't have a hook in it.",""],
+["She had one egg left. She peeled it on her knee, in a single long spiral of shell, which is a thing she's proud of, and offered me half. I took it. It's very difficult to deceive someone while eating her last egg, and I want it noted that I managed.",""],
+["\"How come he took it off?\" she said suddenly.",""],
+["\"Took what off?\"",""],
+["\"The scarf. He wears that scarf in August. He wore it in the hospital with his appendix. If he'd gone into the water, he'd have gone in wearing it. So why is it on a bench? Either he wanted it found or somebody else put it there.\" Her hands were working at the corner of the pillow. \"I've been round and round it. I'm too old to be going round things at night.\"",""],
+["I could have told her. It would have taken three words. He's alive, Margo. Or two. Voice clinic. I had the card in my pocket, and I could feel its corner against my leg.",""],
+["\"Look at me,\" said Margo.",""],
+["I knew what came next. I'd seen it done, from the side, two hundred times. When the captain has to say something he doesn't believe, he doesn't hurry and he doesn't stare. He lets his eyes drop to her hands, he breathes out, and he brings them up again.",""],
+["I looked. Without the stage paint she was just a tired woman with very pale eyelashes, who had once, according to a page I wasn't supposed to have read, been engaged to him for five weeks. Not to be used, he'd written, and drawn two lines under it.",""],
+["\"Is he dead, Ruth?\"",""],
+["I thought of Gus and his bus. I thought of her pension. Those are the reasons I'd like to give. But I also saw the coat, the way it would hang on a door in Hadley on Tuesday night, with no one in it unless I got in.",""],
+["\"I don't know,\" I said.",""],
+["It was a very good reading. I let my voice drop at the end. Margo searched my face for a long moment, then nodded, patted my knee and thanked me for being honest.",""]
+],
+"words":[
+["indisposed","indisposto","too ill to do something, a formal word"],
+["venue","local do espetáculo","the place where an event happens"],
+["satisfaction","satisfação","the pleasure of being right or of having done well"],
+["pension","aposentadoria","money you receive regularly after you stop working"],
+["moth","mariposa","an insect like a butterfly that flies at night"],
+["drawing up","redigindo","writing a document such as a contract"]
+],
+"quiz":[
+["Why is it better for the company if Conrad is missing and not sick?",["The contract only lets halls cancel if he is ill","The police will pay for the lost performances","A sick actor has to be paid much more money"],"Por que é melhor para a companhia que o Conrad esteja sumido, e não doente?",11],
+["Who had the idea of disappearing?",["Conrad himself","Dot, the manager","Sergeant Moss"],"De quem foi a ideia de desaparecer?",18],
+["Which reason to keep quiet does Dot save for the end?",["Ruth would lose the part of the captain","Gus would lose his job and the bus","Margo would be left without a pension"],"Que motivo para ficar calada a Dot deixa por último?",24],
+["Why does Margo think the scarf is strange?",["Conrad would never have taken it off","Conrad had given it away long before","Conrad's real scarf was a different color"],"Por que a Margo acha o cachecol estranho?",33],
+["What is the truth about Ruth's answer to Margo?",["It is a lie, and she acts it well","It is true, because Dot told nothing","It is a joke that Margo understands"],"Qual é a verdade sobre a resposta da Ruth à Margo?",40]
+],
+"next":["Would you have told Margo? What would you have lost?","Você teria contado à Margo? O que você teria perdido?"]
+}
 }

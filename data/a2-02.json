@@ -1,6 +1,12 @@
 {
 "id":"a2-02",
-"can":[["ask questions about the past","fazer perguntas sobre o passado"],["talk about your night and your morning","falar sobre a sua noite e a sua manhã"],["describe a noise and guess what it was","descrever um barulho e arriscar o que era"]],
+"voices":{"wa":"grace","fm":"leo"},
+"can":[
+["ask questions about the past","fazer perguntas sobre o passado"],
+["talk about your night and your morning","falar sobre a sua noite e a sua manhã"],
+["describe a noise and guess what it was","descrever um barulho e arriscar o que era"]
+],
+"first":27,
 "words":[
 ["noise","barulho","What's that noise? Is it the TV?","Que barulho é esse? É a TV?"],
 ["upstairs","no andar de cima","My room is upstairs, above the kitchen.","Meu quarto fica no andar de cima, em cima da cozinha."],
@@ -28,7 +34,52 @@
 ["turn off","desligar, apagar","Turn off your phone and go to bed.","Desligue o celular e vá para a cama."],
 ["probably","provavelmente","It's Sunday, so he's probably at home.","É domingo, então ele provavelmente está em casa."],
 ["shower","banho de chuveiro","I take a shower every morning.","Eu tomo banho toda manhã."],
-["somewhere","em algum lugar","My glasses are somewhere in the house.","Meus óculos estão em algum lugar da casa."]
+["somewhere","em algum lugar","My glasses are somewhere in the house.","Meus óculos estão em algum lugar da casa."],
+["fridge","geladeira","Put the milk back in the fridge, please!","Ponha o leite de volta na geladeira, por favor!"],
+["couch","sofá","Grandpa is sleeping on the couch with the TV on.","O vovô está dormindo no sofá com a TV ligada."],
+["sink","pia","Wash your hands in the sink before dinner.","Lave as mãos na pia antes do jantar."],
+["toothbrush","escova de dentes","I can't brush my teeth without a toothbrush.","Não dá para escovar os dentes sem escova de dentes."],
+["yard","quintal","The kids are playing in the yard behind the house.","As crianças estão brincando no quintal atrás da casa."],
+["ant","formiga","Look! An ant is taking my cookie!","Olha! Uma formiga está levando meu biscoito!"],
+["oven","forno","The pizza is still in the oven!","A pizza ainda está no forno!"],
+["closet","guarda-roupa","All my shirts are in the closet.","Todas as minhas camisas estão no guarda-roupa."],
+["laundry","roupa para lavar","I have nothing clean to wear. I have to do laundry.","Não tenho nada limpo para vestir. Preciso lavar roupa."],
+["alarm","alarme, despertador","My alarm starts at six every morning.","Meu despertador toca às seis toda manhã."],
+["spoon","colher","I can't eat soup without a spoon!","Não consigo tomar sopa sem colher!"],
+["rat","rato (grande), ratazana","A big old rat ran out of the trash!","Um ratão velho saiu correndo do lixo!"],
+["lamp","abajur, luminária","Turn on the lamp next to your bed.","Ligue o abajur do lado da sua cama."],
+["blanket","cobertor","It's cold tonight. Do you want another blanket?","Está frio hoje à noite. Quer mais um cobertor?"],
+["garbage","lixo (de casa)","Please take the garbage out to the street.","Por favor, leve o lixo para a rua."],
+["awake","acordado","It's three in the morning. Why are you awake?","São três da manhã. Por que você está acordado?"],
+["jar","pote de vidro","I can't open this jar. Help me!","Não consigo abrir este pote. Me ajude!"],
+["bat","morcego","A bat is flying around my room!","Um morcego está voando pelo meu quarto!"],
+["electric","elétrico","It's an electric shower. Don't touch the wires!","É um chuveiro elétrico. Não toque nos fios!"],
+["sheet","lençol","I changed the sheet on your bed.","Troquei o lençol da sua cama."],
+["asleep","dormindo, adormecido","Don't make noise. The baby is finally asleep.","Não faça barulho. O bebê finalmente está dormindo."],
+["basket","cesto, cesta","Don't leave your clothes on the floor. Use the basket!","Não deixe as roupas no chão. Use o cesto!"],
+["fork","garfo","Do you eat pizza with a knife and fork?","Você come pizza com garfo e faca?"],
+["hole","buraco","There's a big hole in my old sock.","Tem um buracão na minha meia velha."],
+["dining","de jantar","We only eat in the dining room on Sundays.","A gente só come na sala de jantar aos domingos."],
+["cleaner","faxineiro, faxineira","The cleaner comes on Fridays, so tidy your room.","A faxineira vem às sextas, então arrume seu quarto."],
+["sleepy","com sono","I'm so sleepy. I need a coffee now.","Estou com tanto sono. Preciso de um café agora."],
+["mess","bagunça","What a mess! Who cooked here?","Que bagunça! Quem cozinhou aqui?"],
+["sixth","sexto","We live on the sixth floor, above the fifth.","A gente mora no sexto andar, acima do quinto."],
+["mysterious","misterioso","A mysterious noise comes from the empty apartment.","Um barulho misterioso vem do apartamento vazio."],
+["trash","lixo (para jogar fora)","This old box is trash. Put it outside.","Essa caixa velha é lixo. Ponha lá fora."],
+["nap","cochilo","I'm going to take a nap after lunch.","Vou tirar um cochilo depois do almoço."],
+["seventh","sétimo","Saturday is the seventh day of the week.","O sábado é o sétimo dia da semana."],
+["routine","rotina","Coffee first, then shower: that's my morning routine.","Primeiro café, depois banho: essa é a minha rotina de manhã."],
+["frighten","assustar","Don't shout like that. You'll frighten the baby!","Não grite assim. Você vai assustar o bebê!"],
+["hiya","oi (bem informal)","Hiya! Long time no see!","Oi! Quanto tempo!"],
+["eighth","oitavo","August is the eighth month of the year.","Agosto é o oitavo mês do ano."],
+["deep","fundo, profundo","Be careful! The water is very deep here.","Cuidado! A água é muito funda aqui."],
+["roll","enrolar, rolar","Watch the baby roll across the floor!","Olha o bebê rolar pelo chão!"],
+["pack","arrumar (mala, mochila)","Your bus leaves soon, and you didn't pack!","Seu ônibus sai daqui a pouco, e você não arrumou a mala!"],
+["ours","o nosso, a nossa","That isn't your cat. It's ours!","Esse gato não é seu. É nosso!"],
+["make the bed","arrumar a cama","Get up and make the bed, please.","Levante e arrume a cama, por favor."],
+["do the dishes","lavar a louça","You cooked, so I'll do the dishes.","Você cozinhou, então eu lavo a louça."],
+["stay up late","ficar acordado até tarde","Can I stay up late? There's no school tomorrow.","Posso ficar acordado até tarde? Amanhã não tem aula."],
+["tidy up","arrumar, organizar","Let's tidy up before Mom sees this room.","Vamos arrumar antes que a mamãe veja este quarto."]
 ],
 "chunks":[
 ["How did you sleep?","Como você dormiu?"],
@@ -64,12 +115,20 @@
 ["Where was the noise?",["Upstairs","Downstairs","In the café"],"Onde foi o barulho?"],
 ["What did they find?",["An open window and a cat","A broken chair","A new neighbor"],"O que eles encontraram?"],
 ["What color was the paint?",["Blue","Red","Black"],"De que cor era a tinta?"]
-]},
+]
+},
 "pattern":{
 "name":"Did you…? What did…? Who called?",
 "en":"For past questions, put did before the person and use the normal verb: Did you sleep? What did you hear? When who is the person doing the action, don't use did: Who called? With was or were, don't use did: Were you at home?",
 "pt":"Para perguntar sobre o passado, coloque did antes da pessoa e deixe o verbo na forma normal: Did you sleep well? Com what, where e when, a ordem é a mesma: What did you hear? Em português basta mudar a entonação, mas em inglês a pergunta no passado normalmente precisa do did (menos com was e were: Were you at home?). Quando who é quem fez a ação, não use did: Who opened the window? Na resposta curta, diga Yes, I did ou No, I didn't.",
-"table":[["Did you call your mom?","Você ligou para a sua mãe?"],["Yes, I did.","Liguei, sim."],["What did you hear?","O que você ouviu?"],["Where did he go?","Aonde ele foi?"],["Who opened the window?","Quem abriu a janela?"],["What happened last night?","O que aconteceu ontem à noite?"]],
+"table":[
+["Did you call your mom?","Você ligou para a sua mãe?"],
+["Yes, I did.","Liguei, sim."],
+["What did you hear?","O que você ouviu?"],
+["Where did he go?","Aonde ele foi?"],
+["Who opened the window?","Quem abriu a janela?"],
+["What happened last night?","O que aconteceu ontem à noite?"]
+],
 "traps":[
 ["What you watched on TV?","What did you watch on TV?","Em português dá para dizer \"O que você viu na TV?\" sem nada a mais. Em inglês, o did vem antes de you e o verbo fica na forma normal."],
 ["What did you saw?","What did you see?","O did já está no passado. O verbo depois dele fica na forma normal."],
@@ -86,12 +145,151 @@
 ["A: Did he knock? B: No, he ___.",["didn't","wasn't","doesn't knocked"]],
 ["When did you ___ home?",["get","got","getting"]],
 ["A: What ___ you see upstairs? B: An open window.",["did","was","were"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Who did you stay with?",
+"en":"In English, the small word goes to the end of the question: Where are you from? Who did you go with? What is this for? In very short questions, say: Who with? What for? Where from? What about me?",
+"pt":"Em português a palavrinha vem na frente: com quem, de onde, para quê. Em inglês a pergunta começa com who, what ou where, e with, from, for ou about vão lá para o final. Parece que sobrou uma palavra, mas é assim que todo mundo fala. Nas reações curtas as duas andam juntas: Who with?, What for? E What about you? é o nosso e você?",
+"table":[
+["Who do you live with?","Com quem você mora?"],
+["Where is your roommate from?","De onde é a pessoa que divide a casa com você?"],
+["What is this jar for?","Para que serve este pote?"],
+["What were you talking about?","Vocês estavam falando de quê?"],
+["Who did you stay with?","Você ficou na casa de quem?"],
+["I need the fork. What for?","Preciso do garfo. Para quê?"],
+["I'm awake. What about you?","Estou acordada. E você?"]
+],
+"traps":[
+["With who do you live?","Who do you live with?","O with vai para o final da pergunta."],
+["From where are you?","Where are you from?","De onde vira where no começo e from no fim."],
+["For what is this big spoon?","What is this big spoon for?","Para que é what no começo e for no final."]
+],
+"drills":[
+["What do you use this old basket ___? For the laundry?",["for","from","about"]],
+["A: I'm going to the movies tonight. B: Nice! Who ___?",["with","from","of"]],
+["Where is your new neighbor ___? She speaks Greek on the phone.",["from","with","for"]],
+["A: That book was great. B: Really? What is it ___?",["about","to","with"]],
+["Who did you make that sandwich ___? For your mom?",["for","about","from"]],
+["A: Can I have your blanket? B: What ___? It isn't cold!",["for","from","with"]],
+["I'm not sleepy at all. What ___ you?",["about","for","with"]],
+["___ did you share your room with at camp?",["Who","Where","About who"]],
+["What are you looking ___ under the couch? My other sock!",["for","from","with"]],
+["A: There was a party downstairs. B: ___ there a lot of noise?",["Was","Were","Did"]],
+["Who was your sister talking ___ at two in the morning?",["to","of","from"]],
+["A: I got a text last night. B: Who ___? Your boss?",["from","about","of"]]
+],
+"change":[
+{
+"do":["Ask about the part with the person's name. Start with Who.","Pergunte sobre o nome da pessoa. Comece com Who."],
+"items":[
+["You live with Marco.",["Who do you live with?"]],
+["She cooked for Olivia.",["Who did she cook for?"]],
+["They stayed with Oscar.",["Who did they stay with?"]]
+]
+},
+{
+"do":["Make the question. Start with Where or What.","Faça a pergunta. Comece com Where ou What."],
+"items":[
+["Kim is from Salvador.",["Where is Kim from?"]],
+["The movie was about a ghost.",["What was the movie about?"]],
+["This alarm is for the medicine.",["What is this alarm for?"]]
+]
+}
+],
+"oral":{
+"do":["React with a short question: Who with? Who from? What for? Where from? What about me?","Reaja com uma pergunta curta: Who with? Who from? What for? Where from? What about me?"],
+"items":[
+["I had dinner out last night.","Who with?","Com quem?"],
+["I need your toothbrush.","What for?","Para quê?"],
+["A big box arrived for Nina.","Who from?","De quem?"],
+["Everyone has a blanket.","What about me?","E eu?"],
+["Our new roommate isn't from here.","Where from?","De onde?"],
+["I set an alarm for three in the morning.","What for?","Para quê?"],
+["We're going to share a bedroom.","Who with?","Com quem?"],
+["Mom made breakfast for Tom and Ben.","What about me?","E eu?"]
+]
+}
+},
+{
+"name":"There's something in the closet.",
+"en":"Use some- in yes sentences and any- in questions and after not. No- words already mean not, so the verb stays positive: I saw nothing. Some- and any- words for people end in one or body.",
+"pt":"Something é alguma coisa, someone é alguém e somewhere é algum lugar. Em pergunta e depois de not, eles costumam virar anything, anyone e anywhere. Em português a gente diz não vi nada, com duas negativas. Em inglês só pode uma: I didn't see anything ou I saw nothing. E everything é tudo, com o verbo no singular: Everything is clean.",
+"table":[
+["There's something under the couch.","Tem alguma coisa embaixo do sofá."],
+["I didn't hear anything last night.","Não ouvi nada ontem à noite."],
+["Is there anything in the fridge?","Tem alguma coisa na geladeira?"],
+["There's nothing in the oven.","Não tem nada no forno."],
+["Someone left the light on.","Alguém deixou a luz acesa."],
+["Did anyone take out the garbage?","Alguém levou o lixo para fora?"],
+["My keys are somewhere in this mess.","Minhas chaves estão em algum lugar nesta bagunça."],
+["Everything is clean now.","Agora está tudo limpo."]
+],
+"traps":[
+["I didn't see nothing.","I didn't see anything.","Com didn't, use anything. Duas negativas não podem."],
+["Everything are in the closet.","Everything is in the closet.","Everything é tratado como uma coisa só: is."],
+["There's anything in my shoe.","There's something in my shoe.","Numa afirmação, alguma coisa é something."]
+],
+"drills":[
+["Listen! There's ___ in the yard.",["someone","anyone","everywhere"]],
+["The house was dark, and I couldn't see ___.",["anything","nothing","something"]],
+["I opened the fridge, and there was ___ there. Only the light!",["nothing","anything","something"]],
+["A: Is there ___ to eat? B: Yes, some soup.",["anything","anyone","anywhere"]],
+["I can't sleep. There's a bat ___ in my room.",["somewhere","anywhere","nowhere"]],
+["The kids tidied up, and now ___ is in the right place.",["everything","every","all things"]],
+["Don't tell ___ about the hole in the wall.",["anyone","no one","nobody"]],
+["A: Who did you talk to? B: ___. I was asleep.",["Nobody","Anybody","Somebody"]],
+["There are ants ___: in the sink, on the table and in my bed!",["everywhere","anywhere","nowhere"]],
+["I did the dishes, but nobody ___ me.",["helped","didn't help","not helped"]],
+["Everything ___ ready for breakfast.",["is","are","have"]],
+["Where ___ you from? I don't know that accent.",["are","do","did"]]
+],
+"change":[
+{
+"do":["Say it with not and any-.","Diga com not e any-."],
+"items":[
+["I saw nothing.",["I didn't see anything.","I did not see anything."]],
+["She told no one.",["She didn't tell anyone.","She did not tell anyone.","She didn't tell anybody.","She did not tell anybody."]],
+["We went nowhere.",["We didn't go anywhere.","We did not go anywhere."]]
+]
+},
+{
+"do":["Make it a question with any-.","Transforme em pergunta com any-."],
+"items":[
+["Someone called.",["Did anyone call?","Did anybody call?"]],
+["There's something in the oven.",["Is there anything in the oven?"]],
+["You lost something.",["Did you lose anything?"]]
+]
+}
+],
+"oral":{
+"do":["Answer No with anything, anyone or anywhere.","Responda que não com anything, anyone ou anywhere."],
+"items":[
+["Did you hear something?","No, I didn't hear anything.","Não, não ouvi nada."],
+["Did you see someone on the stairs?","No, I didn't see anyone.","Não, não vi ninguém."],
+["Did you go somewhere last night?","No, I didn't go anywhere.","Não, não fui a lugar nenhum."],
+["Did you eat something this morning?","No, I didn't eat anything.","Não, não comi nada."],
+["Did you call someone?","No, I didn't call anyone.","Não, não liguei para ninguém."],
+["Did you find something under the bed?","No, I didn't find anything.","Não, não achei nada."],
+["Did you tell someone?","No, I didn't tell anyone.","Não, não contei para ninguém."],
+["Did you buy something for the kitchen?","No, I didn't buy anything.","Não, não comprei nada."]
+]
+}
+}
+],
 "sound":{
 "name":"Did you sounds like didja",
 "en":"In fast speech, did you sounds like didja. Listen for it to know the question is about the past.",
 "pt":"Quando o d de did encontra o y de you, os dois viram um som só, parecido com o \"dj\" de \"Djalma\": \"didja\". Na fala rápida, não separe as duas palavras. Compare com do you, que também pode virar um som bem curto, \"djâ\". O did you tem um pedaço a mais na frente, \"di-djâ\". É esse pedaço que mostra que a pergunta é sobre o passado.",
-"pairs":[["Do you like it?","Did you like it?"],["Do you live here?","Did you live here?"],["Do you know him?","Did you know him?"],["What do you want?","What did you want?"],["Where do you sleep?","Where did you sleep?"],["Do you need help?","Did you need help?"]],
+"pairs":[
+["Do you like it?","Did you like it?"],
+["Do you live here?","Did you live here?"],
+["Do you know him?","Did you know him?"],
+["What do you want?","What did you want?"],
+["Where do you sleep?","Where did you sleep?"],
+["Do you need help?","Did you need help?"]
+],
 "say":["Did you go?","Did you wake up early?","What did you say to Dad?","Where did you go last night?","Did you hear that noise upstairs, or did you sleep?"]
 },
 "story":{
@@ -109,11 +307,414 @@
 ["Who did she call?",["Her neighbor","The police","A little girl"],"Para quem ela ligou?"],
 ["What knocked on the door?",["A turtle","A neighbor","A cat"],"O que estava batendo na porta?"],
 ["What does Camila do on Fridays now?",["She leaves fruit outside.","She sleeps at her neighbor's house.","She turns on every light."],"O que a Camila faz às sextas agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"video call",
+"title":"Show me your room",
+"intro":["Victor is at college now. His mother calls him on video and wants to see his new room. Find out what is in the laundry basket.","O Victor agora está na faculdade. A mãe dele liga por vídeo e quer ver o quarto novo. Descubra o que há no cesto de roupa suja."],
+"people":{"Mom":"priya","Victor":"sam"},
+"before":[
+["rabbit","coelho"],
+["roommate","colega de quarto"],
+["camera","câmera"],
+["ears","orelhas"],
+["teeth","dentes"]
+],
+"lines":[
+["Victor","Hiya, Mom! You're up late.","Oi, mãe! Acordada até tarde."],
+["Mom","I couldn't sleep. Show me your room.","Não consegui dormir. Me mostra o seu quarto."],
+["Victor","Now? Okay. This is my lamp.","Agora? Tá. Este é o meu abajur."],
+["Mom","Very nice. What's that behind the lamp?","Muito bonito. O que é aquilo atrás do abajur?"],
+["Victor","Nothing! And this is the window.","Nada! E esta é a janela."],
+["Mom","Victor, there's something on your bed. Is that a pizza box?","Victor, tem alguma coisa na sua cama. É uma caixa de pizza?"],
+["Victor","Look, a plant! I have a plant, Mom.","Olha, uma planta! Eu tenho uma planta, mãe."],
+["Mom","The plant is dead. Show me the bed.","A planta está morta. Me mostra a cama."],
+["Victor","The bed is fine. There's a clean sheet and a blanket.","A cama está ótima. Tem um lençol limpo e um cobertor."],
+["Mom","Clean? Really?","Limpo? Sério?"],
+["Victor","Well, it was clean last month.","Bom, estava limpo no mês passado."],
+["Mom","And who do you live with there?","E com quem você mora aí?"],
+["Victor","With my roommate, Omar. He's in my class.","Com o meu colega de quarto, o Omar. Ele é da minha turma."],
+["Mom","Is there anyone else in there now?","Tem mais alguém aí agora?"],
+["Victor","No, nobody. Omar's doing laundry. I'm alone.","Não, ninguém. O Omar está lavando roupa. Estou sozinho."],
+["Mom","So why is your laundry basket moving?","Então por que o seu cesto de roupa está se mexendo?"],
+["Victor","It isn't moving. It's the camera.","Não está se mexendo. É a câmera."],
+["Mom","Victor! Something jumped! Is it a rat?","Victor! Alguma coisa pulou! É um rato?"],
+["Victor","It's not a rat. Look at the ears.","Não é um rato. Olha as orelhas."],
+["Mom","A rabbit? Where did it come from?","Um coelho? De onde ele veio?"],
+["Victor","It's Omar's. It sleeps on my dirty T-shirts. It likes them.","É do Omar. Ele dorme nas minhas camisetas sujas. Ele gosta."],
+["Mom","Somebody has to like them.","Alguém tem que gostar."],
+["Mom","Wait. What's it eating?","Espera. O que ele está comendo?"],
+["Victor","Oh! That's my toothbrush!","Ah! É a minha escova de dentes!"],
+["Mom","Your toothbrush was in the laundry basket?","Sua escova de dentes estava no cesto de roupa?"],
+["Victor","I couldn't find it anywhere. For three days!","Eu não achava em lugar nenhum. Há três dias!"],
+["Mom","Three days? What did you brush your teeth with?","Três dias? Com o que você escovou os dentes?"],
+["Victor","Sorry, Mom, I can't hear you. Bye!","Desculpa, mãe, não estou te ouvindo. Tchau!"]
+],
+"gist":[
+["What does Victor try to do?",["Hide the mess from his mother","Show his mother the new rabbit","Get his mother to visit him"],"O que o Victor tenta fazer?"],
+["What moves in the basket?",["A pet rabbit","A small rat","His roommate"],"O que se mexe no cesto?"]
+],
+"detail":[
+["What does Victor show first?",["A lamp","A window","A plant"],"O que o Victor mostra primeiro?",2,4],
+["What is wrong with the plant?",["It's dead.","It's too big.","It isn't his."],"O que há de errado com a planta?",5,10],
+["Where is Omar?",["Doing laundry","In a class","In the kitchen"],"Onde está o Omar?",11,14],
+["Where does the rabbit sleep?",["On Victor's dirty T-shirts","On Victor's clean sheet","In the pizza box"],"Onde o coelho dorme?",15,21],
+["What is the rabbit eating?",["Victor's toothbrush","A piece of pizza","A leaf from the plant"],"O que o coelho está comendo?",22,25],
+["Why does Victor say goodbye?",["He doesn't want to answer.","His phone has no battery.","Omar is back in the room."],"Por que o Victor se despede?",26,27]
+],
+"catch":[
+[1,"couldn't sleep"],
+[3,"What's that"],
+[11,"do you live"],
+[13,"anyone else"],
+[19,"did it come"],
+[26,"did you brush"]
+],
+"fast":[
+[11,"do you","du-ia","Em pergunta, do you sai curto e junto, com o you fraco."],
+[19,"did it","di-dit","O d do fim de did liga em it."],
+[22,"What's it eating","uat-si-tí-rin","O s de what's liga em it, e o t fica rápido, como o r de caro."]
+],
+"talk":[
+["Is there anything strange in your room?","Tem alguma coisa estranha no seu quarto?","There's an old box under my bed. Nobody opens it. I think there's something from my school in it. Maybe it's my old toys.","Tem uma caixa velha embaixo da minha cama. Ninguém abre. Acho que tem alguma coisa da escola nela. Talvez sejam meus brinquedos antigos."],
+["Who do you live with?","Com quem você mora?","I live with my mother and my sister. We have a small dog, too, and it sleeps on my couch.","Moro com minha mãe e minha irmã. Temos um cachorrinho também, e ele dorme no meu sofá."]
+]
+},
+{
+"kind":"podcast",
+"title":"Four alarms and one fridge",
+"intro":["Kate and Maya have a small podcast. Listen to today's show. Find out why there is something strange in Maya's fridge.","A Kate e a Maya têm um pequeno podcast. Ouça o programa de hoje. Descubra por que há uma coisa estranha na geladeira da Maya."],
+"people":{"Kate":"kate","Maya":"maya"},
+"before":[
+["alarm","despertador"],
+["sun","sol"],
+["believe","acreditar"],
+["horrible","horrível"],
+["ring","tocar (telefone)"]
+],
+"lines":[
+["Maya","Hi, everyone! Today's question is, how do you get up?","Oi, pessoal! A pergunta de hoje é: como vocês levantam?"],
+["Kate","Easy. I open my eyes and I get up.","Fácil. Eu abro os olhos e levanto."],
+["Maya","With no alarm? Nothing?","Sem despertador? Nada?"],
+["Kate","Nothing. I sleep with the window open. The sun does it.","Nada. Eu durmo com a janela aberta. O sol resolve."],
+["Maya","I don't believe you. I have four alarms.","Não acredito. Eu tenho quatro despertadores."],
+["Kate","Four? Where are they?","Quatro? Onde eles ficam?"],
+["Maya","One is next to my bed. That one's at five.","Um fica ao lado da cama. Esse é às cinco."],
+["Kate","And you get up at five?","E você levanta às cinco?"],
+["Maya","No! I turn it off and go back to sleep.","Não! Eu desligo e volto a dormir."],
+["Maya","The next one is under my couch, at five ten.","O próximo fica embaixo do sofá, às cinco e dez."],
+["Kate","Under the couch? What's that for?","Embaixo do sofá? Para quê?"],
+["Maya","I have to get on the floor. It's horrible.","Eu tenho que me deitar no chão. É horrível."],
+["Kate","And number three?","E o número três?"],
+["Maya","Number three calls a friend.","O número três liga para uma amiga."],
+["Kate","And the last one?","E o último?"],
+["Maya","It's in the fridge.","Fica na geladeira."],
+["Kate","In the fridge! With the eggs?","Na geladeira! Junto com os ovos?"],
+["Maya","With the milk. I open the door, the cold wakes me up,","Junto com o leite. Abro a porta, o frio me acorda,"],
+["Maya","and then there's the milk, so I make coffee.","e aí o leite está ali, então faço café."],
+["Kate","Wow. And I only look at the sun.","Uau. E eu só olho para o sol."],
+["Maya","Really? Nothing else wakes you up? No noise?","Sério? Nada mais te acorda? Nenhum barulho?"],
+["Kate","Well, there's one thing. My phone rings at five twenty.","Bem, tem uma coisa. Meu telefone toca às cinco e vinte."],
+["Maya","Who calls you at five twenty?","Quem te liga às cinco e vinte?"],
+["Kate","You do, Maya. Every single day.","Você, Maya. Todo santo dia."],
+["Maya","At five twenty? Me?","Às cinco e vinte? Eu?"],
+["Kate","Yes. You say good morning, and you go back to sleep.","É. Você diz bom dia e volta a dormir."],
+["Maya","Oh. So you're the friend.","Ah. Então a amiga é você."],
+["Kate","I'm your number three.","Eu sou o seu número três."]
+],
+"gist":[
+["What are Kate and Maya talking about?",["How they wake up","What they eat for breakfast","Where they buy their things"],"Sobre o que a Kate e a Maya conversam?"],
+["What is the surprise at the end?",["Maya's alarm wakes Kate up every day.","Kate has five alarms in her bedroom.","Maya never goes to bed at night."],"Qual é a surpresa no final?"]
+],
+"detail":[
+["What does Kate say wakes her up, at first?",["The sun","A noise","The cold"],"No começo, o que a Kate diz que a acorda?",1,4],
+["What does Maya do at five?",["She goes back to sleep.","She gets out of bed.","She calls a friend."],"O que a Maya faz às cinco?",6,8],
+["Where is the second alarm?",["Under the couch","Next to the bed","In the fridge"],"Onde fica o segundo despertador?",9,11],
+["What does the third alarm do?",["It calls a friend.","It makes coffee.","It turns on a lamp."],"O que faz o terceiro despertador?",12,15],
+["Why does Maya make coffee?",["She sees the milk.","Kate asks for it.","She wants to wake Kate up."],"Por que a Maya faz café?",16,19],
+["What happens to Kate at five twenty?",["Her phone rings.","Her neighbor knocks.","The sun comes in."],"O que acontece com a Kate às cinco e vinte?",20,27]
+],
+"catch":[
+[2,"With no"],
+[8,"turn it off"],
+[10,"What's that for"],
+[11,"get on the"],
+[17,"wakes me up"],
+[23,"You do"]
+],
+"fast":[
+[1,"get up","gué-dap","O t entre vogais fica rápido, como o r de caro, e get gruda em up."],
+[8,"turn it off","târ-ni-tóf","As três palavras se juntam: o n vai para it e o t para off."],
+[18,"and then there's","an-den-derz","And perde força e o d quase não se ouve."]
+],
+"talk":[
+["How do you wake up in the morning?","Como você acorda de manhã?","I have one alarm on my phone. I turn it off, sleep five minutes, and then my mother knocks. I can't turn her off.","Tenho um despertador no celular. Desligo, durmo cinco minutos e aí minha mãe bate na porta. Essa eu não consigo desligar."],
+["What do you get up early for?","Para que você levanta cedo?","I get up early for school and for work. On Sundays I don't get up for anything. Those days are for my bed.","Levanto cedo para a escola e para o trabalho. Aos domingos não levanto para nada. Esses dias são da minha cama."]
+]
+}
+],
+"reading":{
+"kind":"chat",
+"title":"Who did it?",
+"voice":"nina",
+"text":[
+["Kim: Good morning. Why is the garbage still in the kitchen? Today is Thursday!","Kim: Bom dia. Por que o lixo ainda está na cozinha? Hoje é quinta!"],
+["Diana: Not me! My day is Monday. Look at the list on the fridge door.","Diana: Não fui eu! O meu dia é segunda. Olhe a lista na porta da geladeira."],
+["Kim: Mine is Friday. So who had Wednesday? Omar? Are you awake?","Kim: O meu é sexta. Então quem ficou com a quarta? Omar? Está acordado?"],
+["Omar: Now I am. Sorry! I got home very late and I was really sleepy.","Omar: Agora estou. Desculpem! Cheguei em casa muito tarde e estava com muito sono."],
+["Kim: Late? Who were you with?","Kim: Tarde? Você estava com quem?"],
+["Omar: With my chess club. We finished at eleven thirty.","Omar: Com o meu clube de xadrez. Terminamos às onze e meia."],
+["Kim: OK. Next problem. There is no milk. There was a big bottle at ten last night.","Kim: Certo. Próximo problema. Não tem leite. Havia uma garrafa grande ontem às dez da noite."],
+["Diana: I went to bed at nine. And I never drink milk.","Diana: Fui dormir às nove. E eu nunca tomo leite."],
+["Omar: Hmm. I was hungry when I came in. There wasn't anything in the fridge, only milk. So I had cereal.","Omar: Hum. Cheguei com fome. Não tinha nada na geladeira, só leite. Aí comi cereal."],
+["Kim: A whole bottle?","Kim: Uma garrafa inteira?"],
+["Omar: Three bowls. I can buy more today.","Omar: Três tigelas. Posso comprar mais hoje."],
+["Diana: Good. Can somebody explain something else? There is a sock in the freezer.","Diana: Ótimo. Alguém pode explicar outra coisa? Tem uma meia no congelador."],
+["Kim: A small sock? With a little star on it? That's my sock!","Kim: Uma meia pequena? Com uma estrelinha? É a minha meia!"],
+["Omar: Is there something in it?","Omar: Tem alguma coisa dentro?"],
+["Diana: Yes. It's heavy. There's rice in it!","Diana: Tem. Está pesada. Tem arroz dentro!"],
+["Omar: Rice? That's my rice! What is my rice doing in Kim's sock?","Omar: Arroz? É o meu arroz! O que o meu arroz está fazendo na meia da Kim?"],
+["Kim: Sorry! It was so hot last night, and I couldn't sleep. A cold sock full of rice under my neck is wonderful.","Kim: Desculpem! Estava tão quente ontem à noite, e eu não conseguia dormir. Uma meia gelada cheia de arroz embaixo da nuca é uma maravilha."],
+["Diana: Does it really work?","Diana: Funciona mesmo?"],
+["Kim: I slept like a baby. Do you want one?","Kim: Dormi como um bebê. Quer uma?"],
+["Diana: Yes, please. But not with that sock.","Diana: Quero, por favor. Mas não com essa meia."],
+["Kim: Great. I can make two. Now, the garbage is still here. Omar?","Kim: Ótimo. Posso fazer duas. Agora, o lixo continua aqui. Omar?"],
+["Omar: I'm asleep.","Omar: Estou dormindo."]
+],
+"before":[
+["chess","xadrez"],
+["bottle","garrafa"],
+["bowls","tigelas"],
+["freezer","congelador"],
+["rice","arroz"],
+["explain","explicar"]
+],
+"gist":[
+["What are the three people doing in this chat?",["Asking about strange things at home","Planning a dinner for some friends","Writing a new list of house jobs"],"O que as três pessoas estão fazendo nesta conversa?"],
+["How does the chat end?",["One friend wants to try another's idea.","Two friends want to move to a new home.","One friend gets angry with the others."],"Como a conversa termina?"]
+],
+"detail":[
+["Who didn't do a job on Wednesday?",["Omar","Kim","Diana"],"Quem não fez uma tarefa na quarta?",3],
+["Why did the trash stay in the kitchen?",["Omar came home late and sleepy.","Omar didn't see the list.","Omar was away all week."],"Por que o lixo ficou na cozinha?",3],
+["What did Omar do before he came home?",["He played a game with a group.","He had dinner with his family.","He worked late at a store."],"O que o Omar fez antes de chegar em casa?",5],
+["Who drank all the milk?",["The person who played chess","The person who went to bed early","The person with the blue sock"],"Quem acabou com o leite?",8],
+["Diana can't be the milk person. Why?",["She was in bed and doesn't drink it.","She was at the club until very late.","She only drinks it on Monday mornings."],"Por que a Diana não pode ter sido a pessoa do leite?",7],
+["What was the sock in the freezer for?",["To help Kim with the heat","To keep Omar's rice fresh","To help Kim's bad foot"],"Para que servia a meia no congelador?",16],
+["\"Do you want one?\" What is \"one\"?",["A cold sock with rice","A bowl of cold cereal","A bottle of cold milk"],"\"Do you want one?\" O que é \"one\"?",18]
+],
+"truth":[
+["Kim takes out the trash on Fridays.","A Kim tira o lixo às sextas.","true","Ela escreve: Mine is Friday."],
+["Omar says he can buy more milk.","O Omar diz que pode comprar mais leite.","true","Ele diz: I can buy more today."],
+["Diana made the cold sock.","A Diana fez a meia gelada.","false","Foi a Kim: I couldn't sleep."],
+["Omar won at chess last night.","O Omar ganhou no xadrez ontem.","not said","A conversa diz que eles jogaram, mas não quem ganhou."],
+["Kim slept badly with the sock.","A Kim dormiu mal com a meia.","false","Ela dormiu muito bem: I slept like a baby."]
+],
+"guess":[
+["garbage",0,["lixo","café","jornal"]],
+["sleepy",3,["com sono","com frio","com pressa"]],
+["heavy",14,["pesada","molhada","suja"]],
+["wonderful",16,["uma maravilha","uma confusão","um perigo"]]
+],
+"talk":[
+["Which job at home do you hate? Why?","Que tarefa de casa você detesta? Por quê?","I hate taking out the garbage, because it smells bad and it's always heavy.","Detesto tirar o lixo, porque cheira mal e é sempre pesado."],
+["What do you do when you can't sleep?","O que você faz quando não consegue dormir?","I get up, drink some water and read something boring until I'm sleepy.","Eu levanto, bebo água e leio alguma coisa chata até dar sono."]
+]
+},
+"writing":{
+"kind":"list",
+"title":["House rules and jobs","Regras e tarefas da casa"],
+"situation":["Julia shares an apartment with Pedro and Sofia. She writes the rules and the jobs for the week and puts them on the fridge.","A Julia divide um apartamento com o Pedro e a Sofia. Ela escreve as regras e as tarefas da semana e prega na geladeira."],
+"model":[
+["Give the list a title.","Dê um título à lista.","OUR HOME, THIS WEEK"],
+["Say who does what, and on which day.","Diga quem faz o quê, e em que dia.","Monday: Pedro takes out the garbage. Wednesday: Sofia does the laundry. Friday: Julia cleans the kitchen and the bathroom. Sunday: everybody tidies up the living room."],
+["Write two or three rules.","Escreva duas ou três regras.","Please don't leave anything in the sink. Do your own dishes. After eleven at night, no loud music. Is something in the fridge not yours? Don't eat it!"],
+["End with a friendly line.","Termine com uma frase simpática.","Thank you, team. A clean home is a happy home, and there is cake on Sunday."]
+],
+"modelPt":"NOSSA CASA, ESTA SEMANA. Segunda: o Pedro tira o lixo. Quarta: a Sofia lava a roupa. Sexta: a Julia limpa a cozinha e o banheiro. Domingo: todo mundo arruma a sala. Por favor, não deixem nada na pia. Cada um lava a sua louça. Depois das onze da noite, nada de música alta. Tem alguma coisa na geladeira que não é sua? Não coma! Obrigada, equipe. Casa limpa é casa feliz, e domingo tem bolo.",
+"phrases":[
+["On Monday,... takes out the garbage.","Na segunda,... tira o lixo."],
+["... does the laundry / the dishes.","... lava a roupa / a louça."],
+["... makes the beds.","... arruma as camas."],
+["Everybody tidies up...","Todo mundo arruma..."],
+["Please don't leave anything...","Por favor, não deixe nada..."],
+["Don't forget to...","Não esqueça de..."],
+["No... after... at night.","Nada de... depois das... da noite."],
+["Thank you, team!","Valeu, pessoal!"]
+],
+"correct":[
+["Don't leave nothing in the sink.",["Don't leave anything in the sink.","Leave nothing in the sink.","Don't leave things in the sink."],"Em inglês é uma negação só: don't... anything."],
+["Who does take out the trash today?",["Who takes out the trash today?","Who takes the trash out today?","Who is taking out the trash today?","Who is taking the trash out today?"],"Quando who é o sujeito, a pergunta não leva do nem does."],
+["With who do you cook on Sunday?",["Who do you cook with on Sunday?","Who do you cook with on Sundays?","With whom do you cook on Sunday?","With whom do you cook on Sundays?"],"A palavra pequena vai para o fim: Who... with?"],
+["Please arrange your bed every day.",["Please make your bed every day.","Please make the bed every day.","Please tidy your bed every day.","Please tidy up your bed every day."],"Arrumar a cama é make the bed."],
+["Everybody in our house like pancakes.",["Everybody in our house likes pancakes."],"Everybody pede o verbo no singular: likes."],
+["Sofia makes the laundry on Wednesday.",["Sofia does the laundry on Wednesday.","Sofia does the laundry on Wednesdays.","Sofia does the wash on Wednesday.","Sofia does laundry on Wednesday.","Sofia does laundry on Wednesdays.","Sofia does her laundry on Wednesday."],"Lavar roupa é do the laundry, com do."]
+],
+"change":[
+{
+"do":["Ask about the part in capital letters.","Pergunte sobre a parte em maiúsculas."],
+"items":[
+["Pedro lives with HIS COUSIN.",["Who does Pedro live with?","With whom does Pedro live?"]],
+["This spoon is FOR SOUP.",["What is this spoon for?","What's this spoon for?"]],
+["Sofia is FROM CURITIBA.",["Where is Sofia from?","Where's Sofia from?"]]
+]
+},
+{
+"do":["Say it with anything or anybody.","Diga com anything ou anybody."],
+"items":[
+["There is nothing in the fridge.",["There isn't anything in the fridge."]],
+["There is nobody in the kitchen.",["There isn't anybody in the kitchen.","There isn't anyone in the kitchen."]],
+["I have nothing for dinner.",["I don't have anything for dinner.","I haven't got anything for dinner."]]
+]
+}
+],
+"plan":[
+["Who lives in the home?","Quem mora na casa?"],
+["Which jobs are there every week?","Que tarefas existem toda semana?"],
+["What makes people angry there?","O que irrita as pessoas lá?"],
+["What nice thing can you write at the end?","Que coisa simpática você pode escrever no fim?"]
+],
+"task":["You and three friends have a beach house for one week. Write the list: who does what, on which day, two rules and a friendly last line.","Você e três amigos têm uma casa de praia por uma semana. Escreva a lista: quem faz o quê, em que dia, duas regras e uma frase simpática no fim."],
+"length":[50,80],
+"use":["Monday","everybody","Please","Don't","Thank you"],
+"check":[
+["Does every job have a name and a day?","Cada tarefa tem um nome e um dia?"],
+["Does the verb have an s after one person?","O verbo tem s depois de uma pessoa só?"],
+["Are the rules short and polite?","As regras são curtas e educadas?"],
+["Is there only one negative word in each sentence?","Há só uma palavra negativa em cada frase?"],
+["Is the last line friendly?","A última frase é simpática?"]
+],
+"sample":"BEACH HOUSE RULES.\n\nMonday: Lucas cooks and Rosa does the dishes.\nTuesday: Omar buys bread and fruit, and Kim cleans the bathroom.\nWednesday: everybody tidies up the yard.\n\nPlease don't bring anything with sand into the bedrooms. Don't use all the hot water. Is somebody taking a nap? Then be quiet, please!\n\nThank you, everybody, and see you on the beach.",
+"samplePt":"REGRAS DA CASA DE PRAIA.\n\nSegunda: o Lucas cozinha e a Rosa lava a louça.\nTerça: o Omar compra pão e frutas, e a Kim limpa o banheiro.\nQuarta: todo mundo arruma o quintal.\n\nPor favor, não levem nada com areia para os quartos. Não gastem toda a água quente. Tem alguém cochilando? Então silêncio, por favor!\n\nValeu, pessoal, e até a praia."
+},
+"conversations":[
+{
+"title":["Ants in the kitchen","Formigas na cozinha"],
+"partner":"grace",
+"name":"Landlady",
+"as":"Laura",
+"place":["You are at home, on the phone with your landlady. She is in a big hurry.","Você está em casa, ao telefone com a dona do apartamento. Ela está com muita pressa."],
+"goal":["Report the problems and agree on a day for somebody to come.","Conte os problemas e combine um dia para alguém ir aí."],
+"turns":[
+["Hello? Oh, hi! I'm in a hurry. What's up?","Alô? Ah, oi! Estou com pressa. O que foi?",["Say who you are and that there are ants in the kitchen.","Diga quem você é e que há formigas na cozinha."],"Hi, it's Laura. There are ants in my kitchen.","Oi, é a Laura. Tem formiga na minha cozinha."],
+["Ants! Oh, no. Where are they, exactly?","Formigas! Ah, não. Onde elas estão, exatamente?",["Say where the ants are.","Diga onde estão as formigas."],"They're everywhere! On the table and in the sugar jar.","Estão em todo lugar! Na mesa e no pote de açúcar."],
+["Since when? Yesterday? Last week?","Desde quando? Ontem? Semana passada?",["Say when it started.","Diga quando começou."],"They came on Monday, I think.","Elas apareceram na segunda, acho."],
+["And what did you do? Did you try anything?","E o que você fez? Tentou alguma coisa?",["Say what you tried.","Diga o que você tentou."],"I cleaned everything, but they came back.","Limpei tudo, mas elas voltaram."],
+["I see. Anything else? Quick, my bus is coming!","Sei. Mais alguma coisa? Rápido, meu ônibus está chegando!",["Say there is a hole under the sink.","Diga que há um buraco embaixo da pia."],"Yes, there's a hole in the wall under the sink.","Tem, sim. Há um buraco na parede embaixo da pia."],
+["A hole! Is it big? Is there anything in there?","Um buraco! É grande? Tem alguma coisa lá dentro?",["Answer about the hole.","Responda sobre o buraco."],"It's not very big, but it's very dark in there.","Não é muito grande, mas lá dentro é bem escuro."],
+["Right. A man can come on Friday morning at eight. Okay?","Certo. Um homem pode ir na sexta de manhã, às oito. Pode ser?",["You can't on Friday morning. Say so and give another time.","Sexta de manhã você não pode. Explique e sugira outro horário."],"Sorry, I have class then. Can he come at five?","Desculpe, tenho aula nesse horário. Ele pode vir às cinco?"],
+["Hmm, wait. Now he says only Saturday. Morning or afternoon?","Hum, espera. Agora ele diz que só pode no sábado. De manhã ou à tarde?",["Choose one and say a time.","Escolha um período e diga um horário."],"Saturday afternoon is fine. At three, please.","Sábado à tarde está ótimo. Às três, por favor."]
+],
+"end":["Great. Don't leave any food on the table! Bye!","Ótimo. Não deixe comida em cima da mesa! Tchau!"]
+},
+{
+"title":["The first breakfast","O primeiro café da manhã"],
+"partner":"kate",
+"name":"Kate",
+"place":["You are abroad, at your host family's home. It is your first morning.","Você está no exterior, na casa da família que vai hospedar você. É a primeira manhã."],
+"goal":["Talk about your night and find out where things are.","Conte como foi a noite e descubra onde ficam as coisas."],
+"turns":[
+["Morning! How was your first night? Did you sleep well?","Bom dia! Como foi a primeira noite? Dormiu bem?",["Say how you slept. Say the room was a bit cold.","Diga como dormiu. Diga que o quarto estava um pouco frio."],"Morning! I slept well, but I was a bit cold.","Bom dia! Dormi bem, mas senti um pouco de frio."],
+["Yeah, this old house gets cold at night.","Pois é, esta casa velha fica fria à noite.",["Ask for another blanket.","Peça mais um cobertor."],"Can I have another blanket, please?","Posso pegar mais um cobertor, por favor?"],
+["Of course! There are lots in the closet upstairs.","Claro! Tem um monte no armário lá em cima.",["Say thanks. Ask where the cups are.","Agradeça. Pergunte onde ficam as xícaras."],"Thank you! And where are the cups?","Obrigado! E onde ficam as xícaras?"],
+["Over the sink. And the spoons are in the blue jar.","Em cima da pia. E as colheres estão no pote azul.",["You have dirty clothes. Ask where the laundry is.","Você tem roupa suja. Pergunte onde fica a lavanderia."],"I have some dirty clothes. Where's the laundry?","Tenho umas roupas sujas. Onde fica a lavanderia?"],
+["Downstairs, next to the yard. It's really loud, though.","Lá embaixo, do lado do quintal. Mas faz um barulhão.",["Ask what day or time you can use it.","Pergunte em que dia ou hora pode usar."],"Okay. When can I use it?","Certo. Quando posso usar?"],
+["Any day, but not late. Do you need anything else?","Qualquer dia, mas não tarde. Você precisa de mais alguma coisa?",["Ask about one more thing you need.","Pergunte sobre mais uma coisa de que você precisa."],"Yes, one thing. Is there a key for me?","Sim, uma coisa. Tem uma chave para mim?"],
+["Okay, good. Now sit down. Tea or coffee?","Certo, ótimo. Agora sente-se. Chá ou café?",["Choose a drink and offer to help.","Escolha a bebida e ofereça ajuda."],"Coffee, please. Can I help you with something?","Café, por favor. Posso ajudar com alguma coisa?"],
+["So, who does the dishes today, you or me?","E então, quem lava a louça hoje, você ou eu?",["Answer.","Responda."],"I can do them. You made breakfast.","Eu lavo. Você fez o café."]
+],
+"end":["I like you already. Now eat, your bread's getting cold.","Já gostei de você. Agora coma, seu pão está esfriando."]
+}
+],
+"fluency":{
+"questions":[
+["Which room do you like best at home?","De que cômodo da casa você mais gosta?","The kitchen. There's always somebody there to talk to.","Da cozinha. Sempre tem alguém para conversar."],
+["What's the first thing you do in the morning?","Qual é a primeira coisa que você faz de manhã?","I look at my phone. I know, I know!","Olho o celular. Eu sei, eu sei!"],
+["Do you make your bed every day?","Você arruma a cama todo dia?","Only when somebody's coming to see me.","Só quando alguém vai me visitar."],
+["Who does the dishes at your home?","Quem lava a louça na sua casa?","My dad and I take turns, more or less.","Meu pai e eu revezamos, mais ou menos."],
+["Do you usually take a nap in the afternoon?","Você costuma tirar um cochilo à tarde?","I want to, but I never have the time.","Bem que eu queria, mas nunca tenho tempo."],
+["What's in your fridge right now?","O que tem na sua geladeira agora?","Some eggs, milk and a very old lemon.","Uns ovos, leite e um limão bem velho."],
+["What do you never want to clean?","O que você nunca quer limpar?","The bathroom. Anything but that, please.","O banheiro. Qualquer coisa menos isso."],
+["How late do you stay up on Fridays?","Até que horas você fica de pé na sexta?","Until one or two, watching videos in bed.","Até uma ou duas, vendo vídeos na cama."]
+],
+"talk":{
+"topic":["My worst morning","Minha pior manhã"],
+"points":[
+["When you woke up and why it was late","A que horas você acordou e por que atrasou"],
+["What went wrong in the house","O que deu errado em casa"],
+["How you got out the door","Como você conseguiu sair de casa"],
+["What happened after that","O que aconteceu depois"]
+],
+"useful":[
+["My alarm didn't...","Meu despertador não..."],
+["There was somebody in...","Tinha alguém no..."],
+["I couldn't find...","Não consegui achar..."],
+["I didn't have time to...","Não tive tempo de..."],
+["And then, at...","E aí, na..."]
+],
+"model":"Hi, I'm Pedro from Curitiba. On my worst morning, my alarm didn't ring, and I woke up at seven fifteen. My class is at seven thirty! My sister was in the shower, so I used the kitchen sink. There was no bread, and I couldn't find my other sneaker. It was in the dog's bed. I didn't eat anything. I ran to school and I arrived on time. I was so happy. Then the teacher said, \"Nice pajama top, Pedro.\"",
+"modelPt":"Oi, sou o Pedro, de Curitiba. Na minha pior manhã, o despertador não tocou e acordei às sete e quinze. Minha aula é às sete e meia! Minha irmã estava no chuveiro, então usei a pia da cozinha. Não tinha pão, e eu não achava o outro tênis. Estava na cama do cachorro. Não comi nada. Fui correndo para a escola e cheguei na hora. Fiquei todo feliz. Aí o professor disse: \"Bonita a blusa do pijama, Pedro.\""
+}
+},
 "speak":{
-"teen":{"task":"You are tired at school. A friend asks about your night.","pt":"Você está cansado na escola. Um amigo pergunta como foi a sua noite.","ask":["You look tired. Did you sleep well?","What time did you go to bed?","What did you do before that?"],"model":"No, not really. I went to bed late, probably at one. I played a game and watched videos in my room. Then my mom knocked on the door and turned off the light. I had a strange dream and woke up early. How about you?","askPt":["Você parece cansado. Dormiu bem?","Que horas você foi dormir?","O que você fez antes disso?"],"modelPt":"Não muito. Fui dormir tarde, provavelmente à uma. Joguei um pouco e vi vídeos no meu quarto. Aí minha mãe bateu na porta e apagou a luz. Tive um sonho estranho e acordei cedo. E você?"},
-"adult":{"task":"There was a loud noise in your building last night. Talk to a neighbor about it.","pt":"Teve um barulho alto no seu prédio ontem à noite. Converse com um vizinho sobre isso.","ask":["Good morning. Did you hear that noise last night?","What time did you hear it?","What did you do then?"],"model":"Yes, I did! It was very loud, and it woke me up. I think it was about two o'clock. I turned on the light and checked the windows. I was alone, so I was a little afraid. It came from upstairs. Did the neighbor on your floor hear it too?","askPt":["Bom dia. Você ouviu aquele barulho ontem à noite?","Que horas você ouviu?","E o que você fez?"],"modelPt":"Ouvi, sim! Foi muito alto e me acordou. Acho que eram umas duas horas. Acendi a luz e conferi as janelas. Eu estava sozinho, então fiquei com um pouco de medo. Veio do andar de cima. O vizinho do seu andar também ouviu?"},
+"teen":{
+"task":"You are tired at school. A friend asks about your night.",
+"pt":"Você está cansado na escola. Um amigo pergunta como foi a sua noite.",
+"ask":["You look tired. Did you sleep well?","What time did you go to bed?","What did you do before that?"],
+"model":"No, not really. I went to bed late, probably at one. I played a game and watched videos in my room. Then my mom knocked on the door and turned off the light. I had a strange dream and woke up early. How about you?",
+"askPt":["Você parece cansado. Dormiu bem?","Que horas você foi dormir?","O que você fez antes disso?"],
+"modelPt":"Não muito. Fui dormir tarde, provavelmente à uma. Joguei um pouco e vi vídeos no meu quarto. Aí minha mãe bateu na porta e apagou a luz. Tive um sonho estranho e acordei cedo. E você?"
+},
+"adult":{
+"task":"There was a loud noise in your building last night. Talk to a neighbor about it.",
+"pt":"Teve um barulho alto no seu prédio ontem à noite. Converse com um vizinho sobre isso.",
+"ask":["Good morning. Did you hear that noise last night?","What time did you hear it?","What did you do then?"],
+"model":"Yes, I did! It was very loud, and it woke me up. I think it was about two o'clock. I turned on the light and checked the windows. I was alone, so I was a little afraid. It came from upstairs. Did the neighbor on your floor hear it too?",
+"askPt":["Bom dia. Você ouviu aquele barulho ontem à noite?","Que horas você ouviu?","E o que você fez?"],
+"modelPt":"Ouvi, sim! Foi muito alto e me acordou. Acho que eram umas duas horas. Acendi a luz e conferi as janelas. Eu estava sozinho, então fiquei com um pouco de medo. Veio do andar de cima. O vizinho do seu andar também ouviu?"
+},
 "role":["a person who didn't sleep well","a curious neighbor","ask about the noise, say what you heard and guess what it was"]
 },
-"write":["Write a message to a neighbor about a noise last night.","Escreva uma mensagem para um vizinho sobre um barulho de ontem à noite.","Good morning! Did your dog hear something last night? Mine did! There was a noise downstairs, by the front door. I think it was somebody with a lot of keys. I went down, but I didn't see anybody. Did you get home late?","Bom dia! O seu cachorro ouviu alguma coisa ontem à noite? O meu ouviu! Teve um barulho no andar de baixo, perto da porta da frente. Acho que era alguém com muitas chaves. Desci, mas não vi ninguém. Você chegou tarde em casa?"]
+"write":["Write a message to a neighbor about a noise last night.","Escreva uma mensagem para um vizinho sobre um barulho de ontem à noite.","Good morning! Did your dog hear something last night? Mine did! There was a noise downstairs, by the front door. I think it was somebody with a lot of keys. I went down, but I didn't see anybody. Did you get home late?","Bom dia! O seu cachorro ouviu alguma coisa ontem à noite? O meu ouviu! Teve um barulho no andar de baixo, perto da porta da frente. Acho que era alguém com muitas chaves. Desci, mas não vi ninguém. Você chegou tarde em casa?"],
+"book":{
+"book":"The Night Baker",
+"chapter":"The man in the closet",
+"voice":"leo",
+"sofar":["Omar works at night in Mrs. Carter's bakery. Somebody drew in the flour while the door was locked.","O Omar trabalha à noite na padaria da sra. Carter. Alguém desenhou na farinha com a porta trancada."],
+"text":[
+["I had a new routine. I got home before four, slept all morning and had breakfast at lunch time. My little sister, Zoe, loved this.","Eu tinha uma rotina nova. Chegava em casa antes das quatro, dormia a manhã toda e tomava café da manhã na hora do almoço. Minha irmã caçula, Zoe, adorava isso."],
+["\"Who do you work with?\" she asked.","\"Com quem você trabalha?\", ela perguntou."],
+["\"Nobody.\"","\"Com ninguém.\""],
+["\"Who do you talk to?\"","\"Com quem você conversa?\""],
+["\"The dough.\"","\"Com a massa.\""],
+["\"What does it say?\"","\"E o que ela diz?\""],
+["\"Nothing, Zoe. Eat your eggs.\"","\"Nada, Zoe. Come os seus ovos.\""],
+["I went home at three, and Mrs. Carter came down at five. For five days, I didn't know what she found on my table. Was there a new picture every morning? I couldn't sleep because of that question. So on the sixth night, I made a plan.","Eu ia para casa às três, e a sra. Carter descia às cinco. Por cinco dias, não soube o que ela encontrava na minha mesa. Tinha um desenho novo toda manhã? Eu não conseguia dormir por causa dessa pergunta. Então, na sexta noite, fiz um plano."],
+["At three, I put the flour on the table. I turned off the lights and locked the door, but I stayed inside. There was a closet next to the oven, with brooms, old blankets and a basket of clean towels. I got in and left the door open a little.","Às três, coloquei a farinha na mesa. Apaguei as luzes e tranquei a porta, mas fiquei do lado de dentro. Havia um armário ao lado do forno, com vassouras, cobertores velhos e um cesto de panos limpos. Entrei e deixei a porta um pouco aberta."],
+["I was ready. I had my phone in my pocket, with a very quiet alarm for three thirty, four and four thirty. I had a big spoon too. I don't know what I wanted to do with the spoon.","Eu estava pronto. Tinha o celular no bolso, com um alarme bem baixinho para três e meia, quatro e quatro e meia. Tinha também uma colher grande. Não sei o que eu queria fazer com a colher."],
+["The closet was warm. The blankets were soft. Somewhere upstairs, something went tick, tick, tick. I listened to it very carefully. I was very, very awake.","O armário estava quentinho. Os cobertores eram macios. Em algum lugar lá em cima, alguma coisa fazia tique, tique, tique. Escutei com muita atenção. Eu estava muito, muito acordado."],
+["When I opened my eyes, it was ten after four.","Quando abri os olhos, eram quatro e dez."],
+["I got out of the closet. My neck was not happy. The room was dark and quiet, and the two doors were still locked. I turned on the light.","Saí do armário. Meu pescoço não estava nada feliz. A sala estava escura e silenciosa, e as duas portas ainda estavam trancadas. Acendi a luz."],
+["There was a new picture on the table. It was a closet with the door open a little. Inside, there was a boy on a pile of blankets. He had a big spoon in his hand. His mouth was open.","Havia um desenho novo na mesa. Era um armário com a porta um pouco aberta. Dentro, um garoto em cima de uma pilha de cobertores. Ele tinha uma colher grande na mão. A boca estava aberta."],
+["It was a very good picture. That was the worst part. Somebody stood here, or sat here, and looked at me for a long time. They drew my big ears. They drew the little hole in my left sock. My alarm rang at three thirty and again at four, and I didn't hear it.","Era um desenho muito bom. Essa era a pior parte. Alguém ficou aqui, em pé ou sentado, e olhou para mim por muito tempo. Desenhou as minhas orelhas grandes. Desenhou o furinho na minha meia esquerda. Meu alarme tocou às três e meia e de novo às quatro, e eu não ouvi."],
+["\"Hello?\" I said. My voice was very small. Nobody answered. Then something fell on my hand. It was flour. I looked at the table, and then, slowly, I looked up.","\"Olá?\", eu disse. Minha voz saiu fininha. Ninguém respondeu. Então uma coisa caiu na minha mão. Era farinha. Olhei para a mesa e depois, devagar, olhei para cima."]
+],
+"words":[
+["routine","rotina","the things that you do every day"],
+["closet","armário","a very small room or a tall cupboard for things"],
+["broom","vassoura","you clean the floor with it"],
+["towel","pano, toalha","you dry things with it"],
+["voice","voz","the sound that you make when you speak"],
+["dough","massa","flour and water before it is bread"]
+],
+"quiz":[
+["What did Omar do on the sixth night?",["He stayed in the locked bakery","He went home before three","He asked Mrs. Carter to stay"],"O que o Omar fez na sexta noite?",8],
+["What happened in the closet?",["He went to sleep","He heard a voice","He lost his phone"],"O que aconteceu no armário?",11],
+["What was on the table this time?",["A picture of Omar asleep","A picture of Zoe eating","A picture of a big spoon"],"O que havia na mesa desta vez?",13],
+["What was the worst part for Omar?",["Somebody looked at him for a long time","Somebody took the spoon from his hand","Somebody opened one of the two doors"],"Qual foi a pior parte para o Omar?",14],
+["What fell on Omar's hand?",["Some flour","Some snow","Some water"],"O que caiu na mão do Omar?",15]
+],
+"next":["You are Omar. Do you open the little door or go home?","Você é o Omar. Abre a portinha ou vai para casa?"]
+}
 }

@@ -1,33 +1,90 @@
 {
 "id":"b2-08",
-"can":[["say what you will be doing at a future time","dizer o que você estará fazendo num momento futuro"],["say what you will have finished by a date","dizer o que você terá terminado até certa data"],["talk about goals and plans","falar sobre metas e planos"]],
+"voices":{"wa":"nina","fm":"walter"},
+"can":[
+["say what you will be doing at a future time","dizer o que você estará fazendo num momento futuro"],
+["say what you will have finished by a date","dizer o que você terá terminado até certa data"],
+["talk about goals and plans","falar sobre metas e planos"]
+],
+"first":26,
 "words":[
-["milestone","marco","Getting my first apartment was a big milestone.","an important moment in your life"],
-["long-term","de longo prazo","My long-term plan is to learn Japanese really well.","lasting or happening over many years"],
-["short-term","de curto prazo","It's only a short-term job, just for the summer.","lasting a short time"],
-["priority","prioridade","Sleep is my priority this week.","the thing that matters most now"],
-["progress","progresso","I can see real progress in your drawing.","the way something gets better"],
-["set a goal","definir uma meta","If you set a goal, write it down with a date.","to decide what you want to achieve"],
-["keep up","acompanhar, manter o ritmo","You walk so fast that I can't keep up.","to go at the same speed as others"],
-["catch up","pôr em dia, alcançar","I missed two classes, so I need to catch up.","to get to the same level again"],
-["fall behind","ficar para trás","If you skip the homework, you'll fall behind.","to be slower than others or than planned"],
-["achieve","alcançar, conquistar","She worked for years to achieve her dream.","to succeed in doing something"],
-["expand","expandir, ampliar","The bakery wants to expand and open a second shop.","to become bigger"],
-["degree","diploma, curso superior","He has a degree in history but works as a chef.","what you get when you finish university"],
-["graduate","se formar","My sister will graduate from nursing school in July.","to finish school or university"],
-["promotion","promoção (no trabalho)","She got a promotion and now leads the team.","a move to a higher job"],
-["freelance","autônomo, freelancer","I work freelance, so I choose my own hours.","working for different clients, not one boss"],
-["work-life balance","equilíbrio entre trabalho e vida","Answering emails at midnight is bad for your work-life balance.","time for both your job and your own life"],
-["burn out","se esgotar","If you never rest, you're going to burn out.","to become exhausted from too much work"],
-["plan ahead","planejar com antecedência","Plane tickets are cheaper if you plan ahead.","to organize things early"],
-["put off","adiar","Stop putting off the dentist. Call today.","to leave something for later"],
-["stick to","se manter firme em","It's hard to stick to a diet at a birthday party.","to continue doing what you decided"],
-["carry out","realizar, executar","The students will carry out the experiment on Monday.","to do a plan or a task"],
-["by then","até lá","The store closes at eight, and by then I'll be home.","before that time in the future"],
-["in the meantime","enquanto isso","The pizza takes an hour. In the meantime, let's set the table.","while you wait for something"],
-["down the road","mais para frente","Down the road, I might open my own business.","at some time in the future"],
-["college","faculdade","My cousin is going to college to study design.","a place to study after high school"],
-["focus","foco; focar","Turn off the TV. I can't focus.","to give all your attention"]
+["milestone","marco","Getting my first apartment was a big milestone.","an important moment in your life","Conseguir o meu primeiro apartamento foi um grande marco."],
+["long-term","de longo prazo","My long-term plan is to learn Japanese really well.","lasting or happening over many years","Meu plano de longo prazo é aprender japonês muito bem."],
+["short-term","de curto prazo","It's only a short-term job, just for the summer.","lasting a short time","É só um emprego de curto prazo, só para o verão."],
+["priority","prioridade","Sleep is my priority this week.","the thing that matters most now","Dormir é a minha prioridade nesta semana."],
+["progress","progresso","I can see real progress in your drawing.","the way something gets better","Dá para ver um progresso de verdade no seu desenho."],
+["set a goal","definir uma meta","If you set a goal, write it down with a date.","to decide what you want to achieve","Se você definir uma meta, anote com uma data."],
+["keep up","acompanhar, manter o ritmo","You walk so fast that I can't keep up.","to go at the same speed as others","Você anda tão rápido que eu não consigo acompanhar."],
+["catch up","pôr em dia, alcançar","I missed two classes, so I need to catch up.","to get to the same level again","Perdi duas aulas, então preciso pôr a matéria em dia."],
+["fall behind","ficar para trás","If you skip the homework, you'll fall behind.","to be slower than others or than planned","Se você não fizer a lição de casa, vai ficar para trás."],
+["achieve","alcançar, conquistar","She worked for years to achieve her dream.","to succeed in doing something","Ela trabalhou durante anos para conquistar o sonho dela."],
+["expand","expandir, ampliar","The bakery wants to expand and open a second shop.","to become bigger","A padaria quer expandir e abrir uma segunda loja."],
+["degree","diploma, curso superior","He has a degree in history but works as a chef.","what you get when you finish university","Ele tem diploma em história, mas trabalha como chef."],
+["graduate","se formar","My sister will graduate from nursing school in July.","to finish school or university","Minha irmã vai se formar na faculdade de enfermagem em julho."],
+["promotion","promoção (no trabalho)","She got a promotion and now leads the team.","a move to a higher job","Ela ganhou uma promoção e agora lidera a equipe."],
+["freelance","autônomo, freelancer","I work freelance, so I choose my own hours.","working for different clients, not one boss","Eu trabalho como freelancer, então escolho os meus próprios horários."],
+["work-life balance","equilíbrio entre trabalho e vida","Answering emails at midnight is bad for your work-life balance.","time for both your job and your own life","Responder e-mails à meia-noite é ruim para o seu equilíbrio entre trabalho e vida pessoal."],
+["burn out","se esgotar","If you never rest, you're going to burn out.","to become exhausted from too much work","Se você nunca descansar, vai acabar se esgotando."],
+["plan ahead","planejar com antecedência","Plane tickets are cheaper if you plan ahead.","to organize things early","As passagens de avião são mais baratas se você planejar com antecedência."],
+["put off","adiar","Stop putting off the dentist. Call today.","to leave something for later","Pare de adiar o dentista. Ligue hoje."],
+["stick to","se manter firme em","It's hard to stick to a diet at a birthday party.","to continue doing what you decided","É difícil se manter firme na dieta em uma festa de aniversário."],
+["carry out","realizar, executar","The students will carry out the experiment on Monday.","to do a plan or a task","Os alunos vão realizar o experimento na segunda."],
+["by then","até lá","The store closes at eight, and by then I'll be home.","before that time in the future","A loja fecha às oito, e até lá eu já vou estar em casa."],
+["in the meantime","enquanto isso","The pizza takes an hour. In the meantime, let's set the table.","while you wait for something","A pizza demora uma hora. Enquanto isso, vamos pôr a mesa."],
+["down the road","mais para frente","Down the road, I might open my own business.","at some time in the future","Mais para frente, talvez eu abra o meu próprio negócio."],
+["college","faculdade","My cousin is going to college to study design.","a place to study after high school","Meu primo vai para a faculdade estudar design."],
+["focus","foco; focar","Turn off the TV. I can't focus.","to give all your attention","Desligue a TV. Não consigo focar."],
+["sweat","suar","I sweat so much in spin class that the floor needs a warning sign.","to lose water through your skin when hot","Eu suo tanto na aula de spinning que o chão precisa de placa de aviso."],
+["clinic","clínica","The clinic opens at eight, but the line starts at six.","a place where people get medical care","A clínica abre às oito, mas a fila começa às seis."],
+["massage","massagem","After moving all those boxes, I'd pay anything for a back massage.","pressing the body with hands to relax it","Depois de carregar aquelas caixas todas, eu pagaria qualquer coisa por uma massagem nas costas."],
+["dizzy","tonto","Stop spinning the chair, you're making me dizzy!","feeling that everything is moving around","Pare de girar a cadeira, está me dando tontura!"],
+["balance","equilíbrio","Try to keep your balance on one foot while you brush your teeth.","being able to stay steady without falling","Tente manter o equilíbrio num pé só enquanto escova os dentes."],
+["assignment","trabalho (escolar)","The assignment is due at midnight, and it's eleven fifty.","a piece of work you're given to do","O trabalho é para entregar à meia-noite, e são onze e cinquenta."],
+["symptom","sintoma","Sneezing near homework is a common symptom in my son.","a sign that you have an illness","Espirrar perto da lição é um sintoma comum no meu filho."],
+["surgeon","cirurgião","The surgeon who fixed my knee draws a smiley face on every patient.","a doctor who does operations","O cirurgião que operou meu joelho desenha uma carinha feliz em cada paciente."],
+["wheelchair","cadeira de rodas","There's a ramp by the side door for anyone in a wheelchair.","a seat on wheels for someone who can't walk","Há uma rampa na porta lateral para quem usa cadeira de rodas."],
+["ankle","tornozelo","I twisted my ankle stepping off the curb while waving at a friend.","the joint between your foot and your leg","Torci o tornozelo descendo da calçada enquanto acenava para um amigo."],
+["campus","campus","The campus is so big that freshmen take a bus to lunch.","the land and buildings of a university","O campus é tão grande que os calouros pegam ônibus para almoçar."],
+["graduation","formatura","My neighbor wore her wedding hat to my graduation.","the day you receive your degree","Minha vizinha usou o chapéu do casamento na minha formatura."],
+["lung","pulmão","The nurse told me to fill each lung and blow as hard as I could.","one of the two organs you breathe with","A enfermeira me mandou encher cada pulmão e soprar o mais forte que pudesse."],
+["treatment","tratamento","The treatment takes six weeks, and no soccer the whole time.","what a doctor does to make you better","O tratamento leva seis semanas, e nada de futebol durante esse tempo todo."],
+["infection","infecção","Keep that cut clean, or you'll get an infection.","an illness caused by germs","Mantenha esse corte limpo, ou você vai pegar uma infecção."],
+["wrist","pulso","My smartwatch says I ran ten miles, but I only shook my wrist.","the joint between your hand and your arm","Meu relógio inteligente diz que corri dez milhas, mas só sacudi o pulso."],
+["dorm","alojamento estudantil","In my dorm, one microwave is shared by forty hungry people.","a building where students sleep","No meu alojamento, um micro-ondas é dividido entre quarenta pessoas famintas."],
+["qualify","classificar-se, qualificar-se","If we win on Saturday, we qualify for the national finals.","to earn the right to go further","Se ganharmos no sábado, nós nos classificamos para a final nacional."],
+["cancer","câncer","Sunscreen helps protect you from skin cancer, even on cloudy days.","a serious disease where cells grow out of control","O protetor solar ajuda a proteger contra o câncer de pele, mesmo em dias nublados."],
+["medication","medicação, remédios","Are you taking any medication at the moment? Vitamins count.","medicine that you take for a health problem","Você está tomando alguma medicação no momento? Vitaminas contam."],
+["sore","dolorido","I did fifty squats, and now my legs are too sore for stairs.","painful, especially after effort","Fiz cinquenta agachamentos, e agora minhas pernas estão doloridas demais para subir escada."],
+["hip","quadril","Grandpa had a new hip put in, and now he dances better than me.","the joint where your leg meets your body","O vovô colocou um quadril novo, e agora dança melhor que eu."],
+["principal","diretor (de escola)","The principal wants to see you, and she's holding your paper airplane.","the head of a school","A diretora quer ver você, e está segurando o seu avião de papel."],
+["tend","ter tendência a","I tend to fall asleep as soon as I open a textbook.","to usually do something","Eu tenho tendência a dormir assim que abro um livro didático."],
+["chest","peito","The cough is stuck in my chest, and I sound like an old truck.","the front of your body above the stomach","A tosse está presa no meu peito, e pareço um caminhão velho."],
+["physical","físico","Gardening is good physical exercise, and you get tomatoes too.","connected with the body","Jardinagem é um bom exercício físico, e você ainda ganha tomates."],
+["aspirin","aspirina","Ask the pharmacist before you take an aspirin with other pills.","a common pill against pain","Pergunte ao farmacêutico antes de tomar uma aspirina junto com outros comprimidos."],
+["belly","barriga","The cat is asleep on his back with his belly in the sun.","the front part of the body around the stomach","O gato está dormindo de costas, com a barriga no sol."],
+["attend","frequentar, comparecer","Students must attend at least three classes, not send their cousin.","to be present at something","Os alunos devem frequentar pelo menos três aulas, e não mandar o primo."],
+["bleed","sangrar","Gums that bleed every morning are worth showing to a dentist.","to lose blood","Gengivas que sangram toda manhã merecem uma visita ao dentista."],
+["gene","gene","I blame one gene from my father for this enormous sneeze.","a part of a cell passed from parents to children","Eu culpo um gene do meu pai por este espirro enorme."],
+["physically","fisicamente","I'm physically in class, but my mind is still in bed.","with your body","Estou fisicamente na aula, mas minha cabeça ainda está na cama."],
+["pale","pálido","You look pale. Sit down before you faint.","with less color in your face than usual","Você está pálido. Sente antes que desmaie."],
+["thumb","polegar","I've scrolled so much that my thumb hurts.","the short thick finger on your hand","Rolei tanto a tela que meu polegar está doendo."],
+["mental","mental","A walk without your phone does wonders for your mental health.","connected with the mind","Uma caminhada sem o celular faz maravilhas pela saúde mental."],
+["monitor","monitorar, acompanhar","The nurses will monitor your heart all night, so try not to watch scary films.","to check something carefully over time","As enfermeiras vão monitorar seu coração a noite toda, então tente não ver filme de terror."],
+["spa","spa","My idea of a good weekend is a spa, a robe and cucumber on my eyes.","a place for health and beauty treatments","Minha ideia de um bom fim de semana é um spa, um roupão e pepino nos olhos."],
+["maintain","manter","It's easy to start a healthy routine and hard to maintain it.","to keep something going","É fácil começar uma rotina saudável e difícil de manter."],
+["scan","tomografia, exame de imagem","The scan showed no broken bones, just a very dramatic patient.","a picture of the inside of the body","A tomografia não mostrou nenhum osso quebrado, só um paciente muito dramático."],
+["log","registrar, anotar","My app asks me to log every meal, so I had to confess the donuts.","to write down information as a record","Meu aplicativo pede para registrar toda refeição, então tive que confessar os donuts."],
+["needle","agulha","I'm not scared of anything, except a needle. Don't let go of my hand!","the thin sharp tool used for shots","Não tenho medo de nada, a não ser de agulha. Não solte a minha mão!"],
+["sickness","enjoo, mal-estar","These pills stop travel sickness, so you can read in the car.","an ill feeling, often in the stomach","Estes comprimidos evitam enjoo de viagem, então você pode ler no carro."],
+["gap year","ano sabático","I took a gap year to see the world and mostly saw my parents' couch.","a year off between school and university","Tirei um ano sabático para ver o mundo e vi principalmente o sofá dos meus pais."],
+["all-nighter","noite em claro","I pulled an all-nighter for the test and slept through it.","a whole night without sleep to work","Passei a noite em claro por causa da prova e dormi durante ela."],
+["one day at a time","um dia de cada vez","Don't think about the whole semester. Take it one day at a time.","without worrying about the future","Não pense no semestre inteiro. Viva um dia de cada vez."],
+["in no time","rapidinho","Drink this soup, and you'll be back on your feet in no time.","very soon","Tome esta sopa, e você vai estar de pé rapidinho."],
+["up in the air","em aberto, indefinido","Our summer trip is still up in the air until Dad gets his dates.","not decided yet","Nossa viagem de verão ainda está em aberto até meu pai saber as datas."],
+["have what it takes","ter o que é preciso","Do you have what it takes to study medicine and still sleep?","to have the qualities needed","Você tem o que é preciso para estudar medicina e ainda dormir?"],
+["the sky's the limit","não há limites","Learn to code and cook, and the sky's the limit!","there's no end to what you can achieve","Aprenda a programar e cozinhar, e não há limites!"],
+["recharge your batteries","recarregar as energias","Take the weekend off and recharge your batteries.","to rest and get your energy back","Tire o fim de semana de folga e recarregue as energias."],
+["check-up","check-up (exame de rotina)","When did you last have a check-up? Before the pandemic doesn't count.","a routine visit to a doctor","Quando foi seu último check-up? Antes da pandemia não vale."]
 ],
 "chunks":[
 ["Where do you see yourself?","Onde você se vê?"],
@@ -66,12 +123,20 @@
 ["When does Nina's program end?",["In June","Next week","At Christmas"],""],
 ["What is Nina's goal?",["To have her own radio series","To open a café","To buy a dishwasher"],""],
 ["What shows that Grace cares if Nina leaves?",["She puts salt in the sugar.","She dries the cups.","She asks her to leave now."],""]
-]},
+]
+},
 "pattern":{
 "name":"I'll be working, I'll have finished",
 "en":"Use will be + -ing for something in progress at a future time: At eight I'll be working. Use will have + past participle for something finished before then: By June I'll have finished.",
 "pt":"I'll be working é \"vou estar trabalhando\": uma ação em andamento num momento do futuro. I'll have finished é \"já terei terminado\": algo pronto antes daquele momento. By quer dizer \"até\" e costuma acompanhar a segunda forma. No português falado a gente diz \"já vou ter terminado\", e é a mesma ideia.",
-"table":[["This time tomorrow I'll be flying.","Amanhã a esta hora vou estar voando."],["Don't call at nine. I'll be sleeping.","Não ligue às nove. Vou estar dormindo."],["By June I'll have finished.","Até junho já terei terminado."],["She'll have graduated by then.","Até lá ela já vai ter se formado."],["Will you be using the car tonight?","Você vai usar o carro hoje à noite?"],["We won't have saved enough by May.","Até maio não vamos ter juntado o suficiente."]],
+"table":[
+["This time tomorrow I'll be flying.","Amanhã a esta hora vou estar voando."],
+["Don't call at nine. I'll be sleeping.","Não ligue às nove. Vou estar dormindo."],
+["By June I'll have finished.","Até junho já terei terminado."],
+["She'll have graduated by then.","Até lá ela já vai ter se formado."],
+["Will you be using the car tonight?","Você vai usar o carro hoje à noite?"],
+["We won't have saved enough by May.","Até maio não vamos ter juntado o suficiente."]
+],
 "traps":[
 ["At noon I will driving to the airport.","At noon I'll be driving to the airport.","Falta o be. Depois de will, o -ing precisa dele."],
 ["Until Friday I'll have paid it off.","By Friday I'll have paid it off.","\"Até sexta\" no sentido de prazo é by. Until é para algo que continua até lá."],
@@ -88,12 +153,152 @@
 ["When I ___ there, I'll send you a message.",["get","will get","will have getting"]],
 ["In an hour the guests will have ___.",["arrived","arrive","arriving"]],
 ["At midnight he'll still ___ for the test.",["be studying","studying","have study"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I can't put up with another all-nighter",
+"en":"Some verbs come in three parts: a verb and two small words. The three stay together and in the same order, and the object comes after them: put up with it. If a verb follows, it takes -ing: I'm looking forward to seeing you.",
+"pt":"São verbos de três pedaços, e o sentido é do conjunto: put up with é aguentar, cut down on é diminuir, sign up for é se inscrever, come down with é pegar uma doença, drop out of é largar o curso. Os três andam juntos e o objeto vai no fim, mesmo sendo it ou them. E atenção: se depois vem um verbo, ele leva -ing, inclusive em looking forward to seeing you.",
+"table":[
+["I can't put up with this noise.","Não aguento esse barulho."],
+["You should cut down on coffee.","Você devia diminuir o café."],
+["She's signed up for a dance class.","Ela se inscreveu numa aula de dança."],
+["I think I'm coming down with something.","Acho que estou pegando alguma coisa."],
+["He nearly dropped out of college.","Ele quase largou a faculdade."],
+["We've run out of aspirin.","A aspirina acabou."],
+["I'm looking forward to seeing you.","Não vejo a hora de te ver."],
+["It's hard to keep up with her.","É difícil acompanhar o ritmo dela."]
+],
+"traps":[
+["I signed for a yoga course.","I signed up for a yoga course.","Sign for é assinar o recebimento. Se inscrever é sign up for."],
+["I'm looking forward to see you.","I'm looking forward to seeing you.","Aqui o to faz parte do verbo de três partes, e depois vem -ing."],
+["This headache is awful. I can't put up it with.","This headache is awful. I can't put up with it.","Os três pedaços não se separam: put up with it."]
+],
+"drills":[
+["The doctor told me to cut ___ on sugar.",["down","off of","out from"]],
+["Half the dorm has come down ___ the flu.",["with","of","in"]],
+["If you want the free check-up, you have to sign ___ it by Friday.",["up for","up of","on of"]],
+["My roommate sings at three in the morning. How long can I put ___ it?",["up with","on with","up to"]],
+["He dropped out ___ medical school and became a cook.",["of","from to","off"]],
+["I'm looking forward to ___ my grandparents at graduation.",["seeing","see","have seen"]],
+["We've run ___ of bandages, and the pharmacy is closed.",["out","off","down"]],
+["You walk so fast! I can't keep up ___ you.",["with","of","on"]],
+["A: Why are you in bed? B: I've come down with a cold. I wish I ___ gone out in that rain.",["hadn't","haven't","didn't"]],
+["She can't get ___ with her sleep, however early she goes to bed on Sunday.",["caught up","catch up","catching up"]],
+["It's time to get rid ___ those old pills in the cabinet.",["of","from","off"]],
+["The pool was too cold, so Grandpa gave ___ swimming and took up chess.",["up","out of","off from"]]
+],
+"change":[
+{
+"do":["Use the three‑part verb in brackets.","Use o verbo de três partes indicado."],
+"items":[
+["I can't stand this heat. Use: put up with.",["I can't put up with this heat.","I cannot put up with this heat."]],
+["Eat less salt. Use: cut down on.",["Cut down on salt.","Cut down on the salt."]],
+["He left his course. Use: drop out of.",["He dropped out of his course.","He dropped out of the course."]]
+]
+},
+{
+"do":["Start with: I'm looking forward to...","Comece com: I'm looking forward to..."],
+"items":[
+["I really want to meet your family.",["I'm looking forward to meeting your family.","I am looking forward to meeting your family."]],
+["I really want to sleep in on Saturday.",["I'm looking forward to sleeping in on Saturday.","I am looking forward to sleeping in on Saturday."]],
+["I really want to take this bandage off.",["I'm looking forward to taking this bandage off.","I'm looking forward to taking off this bandage.","I am looking forward to taking this bandage off.","I am looking forward to taking off this bandage."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Yes, I've signed up for it. Follow the model.","Responda que sim, usando o mesmo verbo de três partes."],
+"items":[
+["Have you signed up for the race?","Yes, I've signed up for it.","Sim, já me inscrevi."],
+["Do you put up with the noise?","Yes, I put up with it.","Sim, eu aguento."],
+["Have you run out of medication?","Yes, I've run out of it.","Sim, acabou."],
+["Did you drop out of the course?","Yes, I dropped out of it.","Sim, eu larguei."],
+["Are you looking forward to the trip?","Yes, I'm looking forward to it.","Sim, não vejo a hora."],
+["Have you caught up with your assignments?","Yes, I've caught up with them.","Sim, já coloquei em dia."],
+["Did you come down with the flu?","Yes, I came down with it.","Sim, eu peguei."],
+["Have you gotten rid of your cough?","Yes, I've gotten rid of it.","Sim, me livrei dela."]
+]
+}
+},
+{
+"name":"make progress, take a break, catch a cold",
+"en":"Some words simply go together, and you have to learn them as pairs. We make progress, an effort, a mistake and an appointment, but we do exercise, homework and our best. We take a break and catch a cold, and rain is heavy.",
+"pt":"São palavras que andam em par, e traduzir ao pé da letra quase sempre dá errado. Fazer vira make ou do: make para o que se produz, como um esforço, um erro, uma consulta marcada; do para tarefas e atividades, como lição e exercício. Há exceções, então aprenda o par inteiro. Chuva forte é heavy rain, café forte é strong coffee, e sono pesado é deep sleep.",
+"table":[
+["You're making real progress.","Você está fazendo um progresso de verdade."],
+["Let's take a break.","Vamos fazer uma pausa."],
+["I caught a cold on campus.","Peguei um resfriado no campus."],
+["Do some exercise every day.","Faça um pouco de exercício todo dia."],
+["Please make an effort.","Faça um esforço, por favor."],
+["I need to make an appointment.","Preciso marcar uma consulta."],
+["There was heavy rain all night.","Choveu forte a noite toda."],
+["Did you have a good night's sleep?","Você dormiu bem?"]
+],
+"traps":[
+["I'm doing progress with my knee.","I'm making progress with my knee.","Progresso se faz com make."],
+["You should make more exercise.","You should do more exercise.","Fazer exercício é do exercise."],
+["We had a strong rain on graduation day.","We had a heavy rain on graduation day.","Chuva forte é heavy rain. Strong é para café e vento."]
+],
+"drills":[
+["Your ankle looks better. You're ___ good progress.",["making","doing","taking"]],
+["You've been studying for four hours. ___ a break.",["Take","Do","Rest"]],
+["Dress warmly or you'll ___ a cold.",["catch","grab","make"]],
+["I ___ an appointment with the surgeon for Tuesday.",["made","did","took up"]],
+["The traffic was slow because of the ___ rain.",["heavy","strong","hardly"]],
+["I can't promise I'll pass, but I'll ___ my best.",["do","make","take"]],
+["A: Have you ___ your assignment? B: I'm looking forward to starting it.",["done","made","worked"]],
+["After an all-nighter I need a really ___ coffee.",["strong","heavy","hard"]],
+["Everybody ___ mistakes on their first night shift.",["makes","does","takes up"]],
+["He never ___ any attention when the nurse explains things.",["pays","gives up","makes"]],
+["My physical therapist is very strict. She ___ me do twenty more.",["makes","does","obliges"]],
+["Try to ___ a balance between work and sleep.",["find","catch","make up"]]
+],
+"change":[
+{
+"do":["Say it with make, do or take. Start as shown.","Diga com make, do ou take. Comece como está indicado."],
+"items":[
+["I exercised this morning. Start with: I did...",["I did some exercise this morning.","I did exercise this morning.","I did some exercises this morning."]],
+["We rested for a few minutes. Start with: We took...",["We took a break for a few minutes.","We took a rest for a few minutes.","We took a few minutes' break.","We took a few minutes' rest."]],
+["She improved a lot. Start with She made, and use progress.",["She made a lot of progress.","She made lots of progress.","She made great progress."]]
+]
+},
+{
+"do":["Say it with the adjective that goes with the noun.","Diga com o adjetivo que combina com o substantivo. Comece com: There was... ou: I drank..."],
+"items":[
+["It rained a lot. Start with: There was...",["There was heavy rain.","There was a heavy rain."]],
+["It snowed a lot. Start with: There was...",["There was heavy snow.","There was a heavy snow."]],
+["The coffee I drank wasn't weak at all. Start with: I drank...",["I drank strong coffee.","I drank a strong coffee.","I drank some strong coffee.","I drank very strong coffee."]]
+]
+}
+],
+"oral":{
+"do":["Answer yes with the right verb: Yes, I made one.","Responda que sim com o verbo certo do par."],
+"items":[
+["Did you make a mistake?","Yes, I made one.","Sim, cometi um."],
+["Did you take a break?","Yes, I took one.","Sim, fiz uma."],
+["Did you catch a cold?","Yes, I caught one.","Sim, peguei um."],
+["Did you make any progress?","Yes, I made some.","Sim, fiz um pouco."],
+["Did you do your homework?","Yes, I did it.","Sim, fiz."],
+["Did you make your appointments?","Yes, I made them.","Sim, marquei."],
+["Did you take your medication?","Yes, I took it.","Sim, tomei."],
+["Did you do your exercises?","Yes, I did them.","Sim, fiz."]
+]
+}
+}
+],
 "sound":{
 "name":"'ll be and 'll have",
 "en":"Will shrinks to a dark l: I'll. In I'll have, the word have is weak, like uv.",
 "pt":"O 'll é um L escuro: encoste a ponta da língua logo atrás dos dentes de cima e levante também o fundo da língua. Não troque esse L por \"u\", como a gente faz em \"Brasil\": I'll be não é \"áiu bi\". Junte com a palavra seguinte, sem pausa. Em I'll have, o have vira um \"av\" bem fraco.",
-"pairs":[["I'll be working.","I'd be working."],["She'll be there.","She'd be there."],["We'll have left.","We have left."],["He'll be sleeping.","He'd be sleeping."],["They'll have finished.","They have finished."],["I'll have time.","I have time."]],
+"pairs":[
+["I'll be working.","I'd be working."],
+["She'll be there.","She'd be there."],
+["We'll have left.","We have left."],
+["He'll be sleeping.","He'd be sleeping."],
+["They'll have finished.","They have finished."],
+["I'll have time.","I have time."]
+],
 "say":["I'll be there.","We'll be waiting.","She'll have finished by five.","This time next year I'll be living by the sea.","By the time you call, I'll have eaten and I'll be falling asleep."]
 },
 "story":{
@@ -110,11 +315,448 @@
 ["Who helped him with math?",["A teenage neighbor","His granddaughter","A teacher from work"],""],
 ["Why couldn't Salma watch from the front row?",["She was graduating too.","She had an exam.","She arrived late."],""],
 ["What does he like to tell people?",["His grade was higher than hers.","He will start a second course.","She helped him pass."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"at the doctor's",
+"title":"Just sign here, doctor",
+"intro":["Walter, a bus driver, is at Dr. Nair's clinic. He says he only needs one thing from her. Find out what he hasn't told anyone.","O Walter, motorista de ônibus, está na clínica da Dra. Nair. Ele diz que só precisa de uma coisa dela. Descubra o que ele não contou para ninguém."],
+"people":{"Dr. Nair":"priya","Walter":"walter"},
+"before":[
+["check-up","exame de rotina"],
+["license","carteira de motorista"],
+["dizzy","tonto"],
+["put up with","aguentar, tolerar"],
+["cut down on","reduzir"]
+],
+"lines":[
+["Dr. Nair","Mr. Quinn! I haven't seen you in... let me look. Six years.",""],
+["Walter","That's how healthy I am. I just need your name on this paper. It's for my license.",""],
+["Dr. Nair","It says here, \"after a full check-up.\"",""],
+["Walter","You can check me from there. Two arms, two legs, nice smile.",""],
+["Dr. Nair","Roll up your sleeve, please. When's the deadline?",""],
+["Walter","Friday. No signature, no bus. So, you know, no pressure.",""],
+["Dr. Nair","Any symptoms? Headaches, pain in your chest, trouble with your eyes?",""],
+["Walter","My only symptom is a doctor asking questions.",""],
+["Dr. Nair","Very good. Why do you stay away from check-ups, Walter?",""],
+["Walter","Because you people always find something. A man walks in feeling fine and walks out with three kinds of medication.",""],
+["Dr. Nair","Is that what happened to someone you know?",""],
+["Walter","My brother. Went in for a sore wrist, came out with a diet.",""],
+["Dr. Nair","And how is he?",""],
+["Walter","Annoying. Still alive. Runs around a lake.",""],
+["Dr. Nair","Terrible. Now stand up for me. Quickly, please.",""],
+["Walter","Sure, I can... whoa.",""],
+["Dr. Nair","Sit. Sit down. You've gone pale. Has this happened before?",""],
+["Walter","It's the chair. Low chair.",""],
+["Dr. Nair","Walter.",""],
+["Walter","...On the stairs. I live on the third floor. Some mornings I get to the second one and I go dizzy.",""],
+["Dr. Nair","How long has this been going on?",""],
+["Walter","Since August. I hold the rail, I count to ten, it goes away. I can put up with it.",""],
+["Dr. Nair","Has it ever happened while you were driving?",""],
+["Walter","No. Never. If it had, I'd have stopped that bus and walked home. I've got forty people behind me.",""],
+["Dr. Nair","I believe you. But I can't sign this today.",""],
+["Walter","There it is. That's why people don't tell you things.",""],
+["Dr. Nair","I said today. I want a blood test and a look at your heart. What do you drink during a shift?",""],
+["Walter","Coffee at six.",""],
+["Dr. Nair","And after that?",""],
+["Walter","Nothing until I get home. There hasn't been a restroom at the end of the line since the kiosk closed. So I cut down on water.",""],
+["Dr. Nair","For how many hours?",""],
+["Walter","Nine. Ten if there's traffic.",""],
+["Dr. Nair","When did the kiosk close?",""],
+["Walter","July. Huh. July, August...",""],
+["Dr. Nair","It may not be the whole story, so you're still getting the tests. But I'd bet it's a big part of it.",""],
+["Walter","So it's not my heart. It's the kiosk.",""],
+["Dr. Nair","Don't celebrate yet. No driving until we know. Come back on Thursday at eight. Don't eat anything, and drink two glasses of water first.",""],
+["Walter","And then you'll sign?",""],
+["Dr. Nair","If the results are good, yes. And I'll write to the bus company. You can't be the only driver with that problem.",""],
+["Walter","Doc, leave my name out of it. They'll call me Old Thirsty till I retire.",""],
+["Dr. Nair","No names. See you Thursday. And take the elevator.",""],
+["Walter","There isn't one.",""],
+["Dr. Nair","Then take your time.",""]
+],
+"gist":[
+["Why has Walter come to the clinic?",["He needs a signature to keep driving.","He felt dizzy while driving the bus.","His brother asked him to have a check-up."],"Por que o Walter foi à clínica?"],
+["What is Dr. Nair's decision?",["She'll decide after some tests on Thursday.","She'll sign now if he drinks more water.","She says he has to stop driving for good."],"O que a Dra. Nair decide?"]
+],
+"detail":[
+["Why is Friday important for Walter?",["Without the signature, he can't drive his bus.","His license photo has to be taken that day.","It's the only day the doctor can see him."],"Por que sexta-feira é importante para o Walter?",0,7],
+["Why has Walter stayed away from check-ups?",["He thinks doctors always find something.","He thinks he's too old for them to help.","He thinks a check-up costs too much money."],"Por que o Walter tem evitado os exames?",8,13],
+["What happens when Walter stands up?",["He goes pale and has to sit down again.","He feels a sharp pain in his chest.","He hurts his wrist on the low chair."],"O que acontece quando o Walter se levanta?",14,18],
+["Where has Walter been feeling dizzy?",["On the stairs of his building","At the wheel of his bus","At the end of the bus line"],"Onde o Walter tem sentido tontura?",19,26],
+["Why does Walter drink so little at work?",["There's no restroom since a kiosk closed.","A doctor once told him to drink only coffee.","The bus company doesn't allow any bottles."],"Por que o Walter bebe tão pouco no trabalho?",27,34],
+["What does Walter ask her not to do?",["Mention his name to the bus company","Tell the company about the closed kiosk","Ask him to come before eight o'clock"],"O que o Walter pede para ela não fazer?",35,42]
+],
+"catch":[
+[2,"after a full"],
+[16,"You've gone"],
+[20,"has this been going"],
+[23,"I'd have stopped"],
+[34,"I'd bet it's"],
+[38,"write to the"]
+],
+"fast":[
+[21,"put up with it","pú-dâ-puí-dhit","O t de put fica entre vogais e soa como um r de caro. As quatro palavras saem ligadas."],
+[23,"I'd have stopped","ái-dav-stápt","Have vira um av fraquinho preso em I'd."],
+[4,"Roll up your sleeve","rôu-lâp-iar-slív","O l de roll se liga em up, e your fica fraco."]
+],
+"talk":[
+["Do you go for check-ups, or do you wait until something hurts?","","I'm afraid I tend to wait. I only went to the clinic last year because my mom made an appointment and drove me there. Everything was fine, apart from my eyes. Now I wear glasses and I can't believe how much I'd been missing.",""],
+["What's one healthy habit you find hard to keep?","","Sleeping enough. I always tell myself I'll go to bed early, and then I start one more episode or answer one more message. The next day I put up with a headache and promise to do better. It usually lasts about two nights.",""]
+]
+},
+{
+"kind":"debate",
+"title":"Exercise in a pill?",
+"intro":["On Harbor Radio, Maya has two guests: Dr. Nair, a doctor who follows the research, and Kate, a coach. They argue about a new kind of pill. Find out who changes their mind.","Na Harbor Radio, a Maya recebe duas convidadas: a Dra. Nair, médica que acompanha as pesquisas, e a Kate, treinadora. Elas discutem um novo tipo de pílula. Descubra quem muda de ideia."],
+"people":{"Maya":"maya","Dr. Nair":"priya","Kate":"kate"},
+"before":[
+["pill","pílula, comprimido"],
+["muscle","músculo"],
+["lungs","pulmões"],
+["balance","equilíbrio"],
+["treatment","tratamento"]
+],
+"lines":[
+["Maya","Good morning. Imagine a pill that does some of the work of a run. My guests are Dr. Priya Nair and coach Kate Murray. Doctor, is this real?",""],
+["Dr. Nair","It's early. In mice, some substances tell the muscles that they've been exercising, even when they haven't.",""],
+["Kate","Lazy mice. Love it.",""],
+["Dr. Nair","In a few years there may be a version for people. Not for the whole effect. Just part of it, mainly in the muscles.",""],
+["Maya","So will we still need to exercise? Kate?",""],
+["Kate","Course we will! I reckon it's a terrible idea. People already look for any excuse not to move.",""],
+["Dr. Nair","People also look for any excuse not to eat vegetables, and we haven't banned vitamins.",""],
+["Kate","That's not the same. When you surf, your lungs work, your balance works, your head gets a rest...",""],
+["Dr. Nair","I agree. And the pill won't...",""],
+["Kate","...and you meet people! You can't swallow a friend from the swimming club.",""],
+["Dr. Nair","May I finish? The pill won't do any of that. Nobody in my field says it will.",""],
+["Maya","But the advertisements will.",""],
+["Kate","Thank you! \"Stay on the sofa, get fit.\"",""],
+["Dr. Nair","Then let's argue about the advertisements. I'm talking about a treatment.",""],
+["Kate","For who, though? For my mate Dave, who drives to the corner shop?",""],
+["Maya","Hold that thought, because we've got a message. It's from a listener called Oscar.",""],
+["Maya","He writes: \"I had a bad accident two years ago. I use a wheelchair, and I can't move my legs.\"",""],
+["Maya","\"The muscles are getting weaker every month. I used to play tennis. Would your coach tell me to make an effort?\"",""],
+["Dr. Nair","...That's exactly the kind of patient we have in mind.",""],
+["Kate","Yeah. Okay. Um, that one's different.",""],
+["Maya","Different how?",""],
+["Kate","If it keeps his muscles strong, I'd give it to him tomorrow. I wasn't thinking about him at all. Sorry, Oscar.",""],
+["Maya","So you've changed your mind?",""],
+["Kate","About him, completely. I still don't want it sold next to the chewing gum.",""],
+["Dr. Nair","Nor do I. It should come from a doctor, after a proper examination.",""],
+["Kate","Hang on. We agree? That's no good for your show, Maya.",""],
+["Maya","It's awful. Quick, find something to fight about.",""],
+["Dr. Nair","All right. Kate says people who get the pill will stop moving. I think some will move more.",""],
+["Kate","Oh, come on. Why?",""],
+["Dr. Nair","Because when you're weak, the first walk is the worst. If your legs are a bit stronger, you might actually go out.",""],
+["Kate","Or you might think, great, job done, pass the remote.",""],
+["Dr. Nair","Some will. We don't know yet. That's why we need to study people, and not only mice.",""],
+["Maya","Last question. If there were a pill that was completely safe, would either of you take it instead of exercising?",""],
+["Kate","Never. I'd miss the water too much.",""],
+["Dr. Nair","Um... on Mondays?",""],
+["Kate","Doctor!",""],
+["Dr. Nair","I work twelve hours on Mondays. I'm only being honest.",""],
+["Maya","Well, I've been sitting in this chair since six, so I'd probably take two.",""],
+["Kate","No pill for you, Maya. Get up. We're doing squats during the news.",""],
+["Maya","Ow. Okay. Here... is... the news.",""]
+],
+"gist":[
+["What is the mood of the debate?",["They argue hard but listen to each other","They agree politely about everything","They get angry and stop listening"],"Qual é o clima do debate?"],
+["Who changes their mind, and about what?",["Kate, about people who can't exercise","Dr. Nair, about selling the pill in shops","Maya, about doing exercise at the studio"],"Quem muda de ideia, e sobre o quê?"]
+],
+"detail":[
+["What does Dr. Nair say about the research?",["It's still early and has worked in mice.","It has already been tested on athletes.","It will soon replace all kinds of exercise."],"O que a Dra. Nair diz sobre a pesquisa?",0,4],
+["What is Kate's first objection?",["People will have one more excuse not to move.","The pill will be far too expensive for most people.","The pill hasn't been tested on enough animals."],"Qual é a primeira objeção da Kate?",5,10],
+["What does Oscar tell them?",["He can't move his legs and his muscles are weaker.","He stopped playing tennis because he got lazy.","He has tried the pill and it helped his muscles."],"O que o Oscar conta para elas?",14,21],
+["What do Kate and Dr. Nair agree on?",["The pill shouldn't be sold like candy.","The pill should be free for everybody.","The pill won't help anyone to walk more."],"Em que a Kate e a Dra. Nair concordam?",21,26],
+["Why does Dr. Nair think some people might move more?",["Stronger legs could make it easier to go out.","Paying for pills would make them try harder.","Doctors would check on them every single week."],"Por que a Dra. Nair acha que algumas pessoas podem se mexer mais?",27,31],
+["What does Dr. Nair admit at the end?",["She might take the pill on very long days.","She never does any exercise during the week.","She has already taken a pill like that herself."],"O que a Dra. Nair admite no final?",32,39]
+],
+"catch":[
+[3,"may be a"],
+[10,"May I"],
+[21,"give it to him"],
+[23,"want it sold"],
+[32,"would either of you"],
+[37,"I've been sitting"]
+],
+"fast":[
+[10,"any of that","é-ni-av-dhét","Of fica fraco e se liga em any."],
+[21,"If it keeps","i-fit-kíps","If e it saem como uma palavra só antes de keeps."],
+[23,"want it sold","uân-it-sôuld","O t de want some ou fica muito leve, e it se gruda em want."]
+],
+"talk":[
+["Would you take a pill that did part of your exercise for you?","","I don't think so, at least not now. I'm not very sporty, but I like riding my bike to class because it's the only time of day when nobody sends me anything. A pill couldn't give me that. If I broke my leg, maybe.",""],
+["What keeps you physically and mentally in balance during a busy week?","","On Saturdays I play soccer with some people from work. I'm not good at it, to be honest, but after an hour of running around I've forgotten every problem I had. I also try to switch off my phone before I go to sleep.",""]
+]
+}
+],
+"reading":{
+"kind":"FAQ",
+"title":"New from abroad? Start here",
+"voice":"nina",
+"text":[
+["NORTHGATE UNIVERSITY, International Student Office. These are the questions that new students ask us most often. Please read them before you pack, and definitely before you get on a plane.",""],
+["Questions are grouped from the things you need to do first to the things you will probably wonder about later. If the answer is not here, ask us. Somebody else is certainly wondering the same thing.",""],
+["When do I have to apply for a dorm room?",""],
+["Applications close on June 1st for the fall term. Rooms are offered in the order in which complete applications arrive. A form without your passport page or your admission letter is not complete, and it does not hold your place in line. After June 1st you may still apply, but you are likely to end up on the waiting list.",""],
+["What is in the room?",""],
+["A bed, a desk, a chair, a closet and a small fridge. You share a kitchen with five other students and a bathroom with one. Sheets and pans are not included. Every August, at least one student tries to make pasta in an electric kettle. Please don't be this year's.",""],
+["I use a wheelchair. Can I live on campus?",""],
+["Yes. Twelve rooms on the ground floor of Maple Hall have wide doors, low counters and accessible bathrooms. All teaching buildings have ramps or elevators. The exception is the old library, whose elevator is out of order about once a month. When that happens, staff will bring books down to you within an hour.",""],
+["Tell us what you need on your application. You do not have to explain your medical history, only what would make your daily life work.",""],
+["What should I do if I get sick?",""],
+["The health clinic is next to the sports center and is open on weekdays from 8:30 to 6:00. Visits are covered by the student insurance. Bring enough of any medication you take for at least one month, together with a letter from your doctor that gives the name of the medicine, not just the brand.",""],
+["At night or on weekends, call the campus security number printed on the back of your student card. In an emergency, call the emergency number first. Do not wait until Monday with a high fever.",""],
+["I don't feel sick. I just feel terrible. Is that something for the clinic?",""],
+["It is. Many students come down with homesickness around the sixth week, when everything has stopped being new and nothing feels familiar yet. You can see a counselor without an appointment on Wednesday afternoons. You don't need to have what you would call a real problem.",""],
+["Can I work while I study?",""],
+["Usually up to twenty hours a week on campus, but this depends on your visa. Check before you accept anything. \"My friend does it\" has never worked as an explanation.",""],
+["How much money do I need?",""],
+["More than the fees. Count on rent, food, books and local transportation, plus something for the first month, when you will buy a great many small things that you had forgotten about, such as hangers. Don't bring large amounts of cash. Once you have your student card, a bank on campus can open an account for you in about a week.",""],
+["Will anyone meet me at the airport?",""],
+["If you send us your flight details two weeks ahead, a student volunteer will meet you and show you how to get to campus. Look for a person in a green shirt holding a sign. If your flight is delayed, send a message. Volunteers are patient, but they do have classes.",""],
+["What happens if I miss an assignment deadline?",""],
+["Ask for an extension before the deadline, not after it. Teachers here tend to be generous on Monday and much less generous the following Friday.",""],
+["May I bring my tortoise?",""],
+["We are asked this more often than you would think. No pets are allowed in the dorms, and this includes quiet ones. A tortoise can live for eighty years, crossing borders with one requires special documents, and it may not be allowed back home.",""],
+["There is also the matter of Professor. He is the tortoise who has lived in the garden behind Maple Hall since before most of our staff were born, and he does not put up with competition. Students may sign up to feed him for a week at a time. The list for this term is full. The waiting list is longer than the one for rooms.",""],
+["Still have questions?",""],
+["Write to us or drop in at room one oh six. Please allow three working days for an answer, or five if your question is about Professor.",""]
+],
+"before":[
+["dorm","alojamento"],
+["waiting list","lista de espera"],
+["ramps","rampas"],
+["counselor","psicólogo(a), orientador(a)"],
+["extension","prorrogação de prazo"],
+["tortoise","jabuti"]
+],
+"gist":[
+["Who is this page written for?",["Students who are about to come from another country","Local students who are looking for a part-time job","Parents who want to visit their children on campus"],"Para quem esta página foi escrita?"],
+["How would you describe the way it is written?",["Helpful and clear, with some gentle humor","Very strict, with many threats and warnings","Extremely formal and hard to follow"],"Como você descreveria o jeito como está escrita?"]
+],
+"detail":[
+["What could stop an early application from keeping its place in line?",["A missing document","A very short letter","A request for a ground floor room"],"O que poderia impedir um pedido adiantado de guardar o lugar na fila?",3],
+["What does the writer mean by \"Please don't be this year's\"?",["Don't be the next person to misuse the kettle.","Don't be the last student to buy your pans.","Don't cook for the other people in your kitchen."],"O que o autor quer dizer com \"não seja o deste ano\"?",5],
+["What happens when the library elevator is broken?",["Someone brings the books to the student.","The student is carried up the stairs.","The books can be read in Maple Hall."],"O que acontece quando o elevador da biblioteca quebra?",7],
+["Why should a doctor's letter give the name of the medicine itself?",["The brand may be different or unknown in another country.","The insurance only pays for medicines without a brand.","The clinic does not allow students to bring any brands."],"Por que a carta do médico deve dar o nome do remédio em si?",10],
+["According to the page, when do many students start to miss home badly?",["After the first excitement has worn off","On the very first night in the dorm","Just before their final exams"],"Segundo a página, quando muitos estudantes começam a sentir muita falta de casa?",13],
+["What does the answer about deadlines advise?",["Speak up early if you need more time.","Hand in unfinished work on the day.","Wait until Friday, when teachers relax."],"O que a resposta sobre prazos aconselha?",21],
+["Why is the waiting list to feed Professor mentioned?",["To show how popular the old tortoise is","To show that he does not get enough food","To show that new students may keep pets"],"Por que a lista de espera para alimentar o Professor é mencionada?",24]
+],
+"truth":[
+["Each student in the dorms has a private bathroom.","","false","A bathroom is shared with one other person."],
+["Students must pay extra every time they visit the clinic.","","false","Visits are covered by the student insurance."],
+["Maple Hall is the newest building on campus.","","not said","The page never says when it was built."],
+["A counselor can be seen on certain days without booking.","","true","On Wednesday afternoons, without an appointment."],
+["Professor has been at the university longer than most of the people who work there have been alive.","","true","He has lived there since before most staff were born."]
+],
+"guess":[
+["is out of order",7,["is not working","is being cleaned","is kept for staff"]],
+["homesickness",13,["sadness from missing your home","an illness caught in a house","worry about passing exams"]],
+["generous",21,["willing to give you more","quick to lose patience","careful about small mistakes"]],
+["drop in",26,["visit without arranging it","leave a written form","call after office hours"]]
+],
+"talk":[
+["Which question would you add to this page?","","I'd ask whether I can cook food from home in the shared kitchen, especially things with a strong smell. I don't want to upset five people in my first week. I'd also want to know where you can buy good beans, because I don't think I could put up with a year without them.",""],
+["Do you think you'd get homesick if you studied abroad?","","Probably, yes. I'd be fine at the beginning because everything would be exciting. But after a month or two I'd miss my family's noise and my own bed. I suppose I'd sign up for some activity, so that I wouldn't spend every evening alone in my room.",""]
+]
+},
+"writing":{
+"kind":"application",
+"title":["A room near campus","Um quarto perto do campus"],
+"situation":["Beatriz, 19, has been accepted to study nursing in another city. She applies for a room in a student residence, where there are more applicants than rooms.","A Beatriz, de 19 anos, passou em enfermagem em outra cidade. Ela se candidata a um quarto numa residência estudantil, onde há mais candidatos do que quartos."],
+"model":[
+["Say what you are applying for.","Diga para que você está se candidatando.","Dear Admissions Team, I would like to apply for a single room at Riverside House from August."],
+["Introduce yourself with useful facts.","Apresente-se com informações úteis.","My name is Beatriz Garcia, I am nineteen, and I have just been accepted into the nursing program at the university. I come from a small town six hours away, so I cannot travel in every day."],
+["Describe your plans for the next few years.","Conte seus planos para os próximos anos.","I expect to be studying here for four years. By the end of the second year, I will have started my clinical training at the hospital, and I hope to specialize in children's care after graduation."],
+["Say what kind of neighbor you will be.","Diga que tipo de vizinho você vai ser.","I am likely to stay for the whole course, as the residence is a ten-minute walk from both the campus and the hospital. At home I share a room with my younger sister, so I am used to noise, lists on the fridge and waiting for the shower. I also cook a decent bean stew and do not mind cooking for more than one."],
+["Close politely and offer more information.","Encerre com educação e ofereça mais informações.","I would be happy to send references or to have an interview by video. Thank you for considering my application. Sincerely, Beatriz Garcia"]
+],
+"modelPt":"",
+"phrases":[
+["I would like to apply for...","Gostaria de me candidatar a..."],
+["I have just been accepted into...","Acabo de ser aceito(a) em..."],
+["I expect to be studying / working here for...","Espero estar estudando / trabalhando aqui por..."],
+["By the end of..., I will have...","Até o fim de..., já terei..."],
+["I am likely to stay because...","É provável que eu fique porque..."],
+["I am used to...ing","Estou acostumado(a) a..."],
+["I would be happy to send references.","Terei prazer em enviar referências."],
+["Thank you for considering my application.","Agradeço por considerarem minha candidatura."]
+],
+"correct":[
+["I would like to apply to a room in your residence.",["I would like to apply for a room in your residence."],"Candidatar-se a uma vaga é apply for. Apply to é para a instituição ou pessoa."],
+["I have nineteen years old.",["I am nineteen years old.","I am nineteen."],"Idade em inglês vai com o verbo be."],
+["I pretend to stay for three years.",["I intend to stay for three years.","I am planning to stay for three years.","I am planning to stay three years.","I plan to stay for three years.","I intend to stay three years.","I plan to stay three years.","I expect to stay for three years.","I expect to stay three years."],"Pretend é fingir. Pretender é intend ou plan."],
+["Next year at this time I will studying medicine.",["Next year at this time I will be studying medicine."],"A ação em andamento no futuro é will be + -ing."],
+["I will have finished my course until 2030.",["I will have finished my course by 2030.","I will have finished my course before 2030."],"O prazo até uma data é by."],
+["I am a responsible person and I get along good with people.",["I am a responsible person and I get along well with people."],"Para dizer como você se dá com os outros, use o advérbio well."]
+],
+"change":[
+{
+"do":["Say it will be finished by then. Use will have.","Diga que até lá estará concluído. Use will have."],
+"items":[
+["I plan to finish the course before 2030.",["I will have finished the course by 2030.","By 2030, I will have finished the course.","I will have finished the course before 2030.","Before 2030, I will have finished the course."]],
+["I plan to save the money before March.",["I will have saved the money by March.","By March, I will have saved the money.","I will have saved the money before March.","Before March, I will have saved the money."]],
+["I plan to pass the exam before June.",["I will have passed the exam by June.","By June, I will have passed the exam.","I will have passed the exam before June.","Before June, I will have passed the exam."]]
+]
+},
+{
+"do":["Make it more formal. Start with: I would like to...","Deixe mais formal. Comece com: I would like to..."],
+"items":[
+["I want a room from August.",["I would like to have a room from August.","I would like a room from August.","I would like to request a room from August.","I would like to book a room from August.","I would like to reserve a room from August."]],
+["Can I visit the building?",["I would like to visit the building."]],
+["I want to know the monthly fee.",["I would like to know the monthly fee."]]
+]
+}
+],
+"plan":[
+["What are you applying for, and from when?","Para que você está se candidatando, e a partir de quando?"],
+["Which facts about you matter to this reader?","Que informações sobre você importam para quem vai ler?"],
+["Where do you expect to be in two or four years?","Onde você espera estar daqui a dois ou quatro anos?"],
+["What shows that you are easy to live with?","O que mostra que é fácil conviver com você?"]
+],
+"task":["Apply for a place in a shared house for people on a one-year program in sport, music, technology or volunteer work. Say who you are, your plans and why you are likely to stay.","Candidate-se a uma vaga numa casa compartilhada para quem está num programa de um ano de esporte, música, tecnologia ou voluntariado. Diga quem você é, seus planos e por que é provável que fique."],
+"length":[140,190],
+"use":["I would like to apply","By the end","likely to","used to","Thank you"],
+"check":[
+["Is it clear in the first line what you want?","Fica claro já na primeira linha o que você quer?"],
+["Did you give facts, such as ages, dates and places?","Você deu fatos, como idade, datas e lugares?"],
+["Is there a plan with a time: by June, in two years?","Há um plano com prazo: by June, in two years?"],
+["Did you show what you are like instead of only saying \"I'm nice\"?","Você mostrou como é, em vez de só dizer \"I'm nice\"?"],
+["Is it polite and free of slang?","Está educado e sem gíria?"]
+],
+"sample":"Dear Ms. Turner,\n\nI would like to apply for a place in the orchestra house from February. My name is Ivan Baker, I am seventeen, and I have been offered a place in your one-year program for young musicians.\n\nI have played the cello since I was eight. At the moment I practice about two hours a day, usually after school. By the end of the year, I will have prepared for the university entrance exam in music, and I hope to be studying performance the following March. I am likely to stay for the full program, since my family lives nine hundred kilometers away and this is the training I have been working toward.\n\nI am used to sharing space: I have two brothers and one bathroom. I know when to close a door, and I can practice with a mute after nine o'clock. I am also reasonably good at fixing bicycles.\n\nI can send a recording and a letter from my teacher. Thank you for reading my application.\n\nSincerely,\nIvan Baker",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Three weeks on the bench","Três semanas no banco"],
+"partner":"kate",
+"name":"Physio",
+"place":["You've hurt your ankle. You're at the physio desk at school or at the company gym, and you've got a game or an event soon.","Você machucou o tornozelo. Está na sala de fisioterapia da escola ou da academia da empresa, e tem um jogo ou evento em breve."],
+"goal":["Describe the pain honestly and agree on a safe plan.","Descreva a dor com sinceridade e combine um plano seguro."],
+"swap":["Greet them, joke they walk like a pirate, and ask about their ankle.","Ask how the ankle feels now, and tell them not to act tough.","Order three weeks of rest, with no sports or running.","Say you understand, and ask what happens if they push it too hard.","Warn it could mean months. Ask what they will reduce this week.","Ask if they will really use ice and raise the foot.","Offer a check on Thursday: without improvement, they don't play. Ask if they agree.","Say if better, they can play with tape until it hurts. Ask who'll stop them.","Say great, see you Thursday, and tell them to use the elevator, not stairs."],
+"turns":[
+["G'day! You're walking like a pirate. What've you done to that ankle?","",["Say how you hurt it.",""],"I twisted it on the stairs yesterday. I was rushing and I missed a step.",""],
+["Ouch. Tell me how it feels right now, and don't be brave about it.","",["Describe the pain honestly.",""],"It's pretty sore, especially when I put weight on it, and it was swollen this morning.",""],
+["Right. I want you to rest it for three weeks. No sport, no running, no heroics.","",["Explain why that's a problem.",""],"Three weeks? I've got something really important next Saturday, and I can't miss it.",""],
+["I hear you. But if you go too hard on it now, what d'you reckon happens?","",["Admit the risk.",""],"I'd probably make it worse, and then I might be out for months.",""],
+["Thing is, it could cost you months. So what are you willing to cut down on this week?","",["Offer something you can give up.",""],"I can give up running and take the bus instead of walking everywhere.",""],
+["Right. And what about ice and keeping that foot up? Will you actually do it?","",["Say honestly when you can do it.",""],"I'll do it every evening. In the daytime it's harder, but I'll try to take breaks.",""],
+["Here's an offer. We check it on Thursday. If it's no better, you sit out. Deal?","",["Accept, or suggest a change.",""],"Deal. But if it's much better, can I join in for at least a little while?",""],
+["If it's better, you can play a bit, strapped up, but you stop when it hurts. Who'll make you stop?","",["Name someone who'll keep an eye on you.",""],"I'll ask a friend to watch me. She'll make me stop if I start limping.",""]
+],
+"end":["Ripper. See you Thursday, and take the lift, not the stairs.",""]
+},
+{
+"title":["Can I still fly?","Ainda posso viajar de avião?"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["You got sick on a trip. You're on a video call with a clinic, and your flight home is soon.","Você ficou doente numa viagem. Está numa chamada de vídeo com uma clínica, e o seu voo de volta é em breve."],
+"goal":["Explain your symptoms, check the instructions and ask if it's safe to fly.","Explique os sintomas, confira as instruções e pergunte se é seguro viajar de avião."],
+"swap":["Introduce yourself as Dr. Nair, say they look pale, and ask what's wrong.","Show sympathy, and ask when it began and if it's worse now.","Ask about chest pain or difficulty breathing.","Ask if they take medicine, including anything for this problem.","Say it seems a mild infection with some dehydration. Tell them to drink and rest.","Recommend staying inside. Short walks are okay, but avoid swimming and sunshine.","Say a pharmacist has mild medicine. Follow the box and never take extra.","Say yes, if there's no fever; otherwise call first. Ask if there's anything else.","Name the danger signs: high fever, chest pain, trouble breathing. Then say goodbye."],
+"turns":[
+["Hello, this is Dr. Nair. You look a little pale. What's been going on?","",["Describe two or three symptoms.",""],"I've had a sore throat and a headache, and I feel dizzy when I stand up.",""],
+["I'm sorry to hear that. When did it start, and has it been getting worse?","",["Say when it began and how it's changed.",""],"It started two days ago, after a boat trip, and last night it got worse.",""],
+["Any pain in your chest, or trouble breathing?","",["Answer clearly.",""],"No, my chest is fine and I can breathe normally. I'm just really tired.",""],
+["Good. Are you on any medication, or have you taken anything for this?","",["Say what you've taken, if anything.",""],"I only took an aspirin this morning. I don't normally take anything.",""],
+["It sounds like a mild infection, and you're probably a bit dehydrated. Drink plenty and rest today.","",["Check you've understood the instructions.",""],"So just water and rest today? Should I stay in bed, or can I go out?",""],
+["Stay in if you can. A short walk is fine, but no swimming and no sun.","",["Ask about medicine for the pain.",""],"Okay. What can I take for the sore throat, and how often?",""],
+["The pharmacist can give you something mild. Follow the directions on the box, and don't double up.","",["Say when your flight is and ask if you can go.",""],"My flight's on Friday and it's eleven hours long. Is it safe for me to fly?",""],
+["If you've got no fever by then, yes. If you have, call me first. Anything else?","",["Ask what warning signs to watch for.",""],"Which symptoms would mean I need to see somebody straight away?",""]
+],
+"end":["A high fever, pain in the chest or trouble breathing. Otherwise, you should be fine. Feel better!",""]
+}
+],
+"fluency":{
+"questions":[
+["What healthy habit do you actually manage to keep up?","","I drink a big glass of water when I wake up. That's the whole list.",""],
+["When did you last pull an all-nighter?","","Before an exam last year. I came down with a cold two days later.",""],
+["Would you take a test that told you which illnesses you might get?","","Only if there was something I could do about them. Otherwise I'd just worry.",""],
+["How do you recharge your batteries?","","A nap with the window open. I don't need a spa.",""],
+["Do you put off going to the doctor or the dentist?","","The dentist, until something hurts. Then I'm the most eager patient in town.",""],
+["Where do you hope to be living in ten years?","","Close to my family, but not so close that they can see my laundry.",""],
+["Would you like to live to be a hundred and twenty?","","If my knees agree, and if some of my friends come along.",""],
+["Is there a course you'd love to sign up for?","","First aid. I'd like to be useful instead of standing there saying \"oh\".",""]
+],
+"talk":{
+"topic":["How daily life will be different in twenty years","Como o dia a dia vai ser diferente daqui a vinte anos"],
+"points":[
+["One thing you do now that may disappear","Uma coisa que você faz hoje e pode sumir"],
+["What will probably replace it","O que deve substituir"],
+["What you'll miss or won't miss","Do que vai sentir falta ou não"],
+["Something that won't change","Algo que não vai mudar"]
+],
+"useful":[
+["In twenty years, we'll probably be...","Daqui a vinte anos, provavelmente estaremos..."],
+["I doubt we'll still be...","Duvido que a gente ainda..."],
+["By then,... will have disappeared.","Até lá,... já vai ter sumido."],
+["People are bound to...","Com certeza as pessoas vão..."],
+["Some things won't change.","Certas coisas não vão mudar."]
+],
+"model":"I carried letters for thirty-two years in a small town in Croatia, so people ask me about the future as if I were its first victim. In twenty years I don't think there'll be any letters. Bills will pay themselves, medicine will come by drone, and your watch will tell you to see a doctor before you feel sick. That's probably good. But I'll tell you something. There was an old man on my route who never got anything except junk mail. He waited for me at the gate every morning anyway. We talked about his tomatoes for two minutes. No scan and no monitor will show that he needed those two minutes. So my guess is this. In twenty years we'll have wonderful machines, and somebody will still be standing at a gate, pretending to check the mailbox.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Talk about your life this time next year and in five years.","pt":"Fale sobre a sua vida daqui a um ano e daqui a cinco anos.","ask":["What will you be doing this time next year?","What will you have achieved by the time you're twenty?","What's your priority right now?"],"model":"This time next year I'll probably be studying for my final exams, and I'll be trying not to fall behind in math. By the time I'm twenty, I hope I'll have passed my driving test and started college. My long-term goal is to work with games. In the meantime, my priority is to focus on school. I set a goal to practice drawing three times a week. It's hard to stick to it, but I can see progress. By June I'll have filled a whole notebook."},
-"adult":{"task":"A colleague asks about your career plans. Answer honestly.","pt":"Um colega pergunta sobre seus planos de carreira. Responda com sinceridade.","ask":["Where do you see yourself in five years?","What will you have done by then?","How do you keep a good work-life balance?"],"model":"In five years I'll be working freelance, I hope, or I'll have gotten a promotion here. By then I'll have finished my degree, which I put off for too long. In the meantime, my short-term priority is to improve my English. Down the road I'd like to expand the business and have my own small team. As for balance, I try to plan ahead and switch off my phone at seven. I nearly burned out two years ago, so now I stick to that rule, even when work gets busy."},
+"teen":{
+"task":"Talk about your life this time next year and in five years.",
+"pt":"Fale sobre a sua vida daqui a um ano e daqui a cinco anos.",
+"ask":["What will you be doing this time next year?","What will you have achieved by the time you're twenty?","What's your priority right now?"],
+"model":"This time next year I'll probably be studying for my final exams, and I'll be trying not to fall behind in math. By the time I'm twenty, I hope I'll have passed my driving test and started college. My long-term goal is to work with games. In the meantime, my priority is to focus on school. I set a goal to practice drawing three times a week. It's hard to stick to it, but I can see progress. By June I'll have filled a whole notebook."
+},
+"adult":{
+"task":"A colleague asks about your career plans. Answer honestly.",
+"pt":"Um colega pergunta sobre seus planos de carreira. Responda com sinceridade.",
+"ask":["Where do you see yourself in five years?","What will you have done by then?","How do you keep a good work-life balance?"],
+"model":"In five years I'll be working freelance, I hope, or I'll have gotten a promotion here. By then I'll have finished my degree, which I put off for too long. In the meantime, my short-term priority is to improve my English. Down the road I'd like to expand the business and have my own small team. As for balance, I try to plan ahead and switch off my phone at seven. I nearly burned out two years ago, so now I stick to that rule, even when work gets busy."
+},
 "role":["someone whose contract ends soon","a friend or boss who wants to know the plan","say what you will be doing, what you will have finished and what still worries you"]
 },
-"write":["Write a letter to yourself to open in one year.","Escreva uma carta para você mesmo abrir daqui a um ano.","Hi, future me. When you read this, you'll probably be sitting on the same old sofa. I hope you'll have fixed the bathroom door you keep complaining about. By then you'll have saved enough for a short trip, if you stick to the plan. Will you still be working at the store, or will you have found something new? My priority for now is to sleep more and focus on one thing at a time. Don't worry if you fell behind. Some progress is still progress."]
+"write":["Write a letter to yourself to open in one year.","Escreva uma carta para você mesmo abrir daqui a um ano.","Hi, future me. When you read this, you'll probably be sitting on the same old sofa. I hope you'll have fixed the bathroom door you keep complaining about. By then you'll have saved enough for a short trip, if you stick to the plan. Will you still be working at the store, or will you have found something new? My priority for now is to sleep more and focus on one thing at a time. Don't worry if you fell behind. Some progress is still progress."],
+"book":{
+"book":"The Weather Station",
+"chapter":"Not deaf",
+"voice":"leo",
+"sofar":["Dr. Adams misread the barometer, and a fishing boat barely got home. She told Jack to write down everything that had happened.","A Dra. Adams leu o barômetro errado, e um barco de pesca quase não voltou. Ela mandou o Jack anotar tudo o que tinha acontecido."],
+"text":[
+["I wrote until supper. She dictated her part without any excuses in it. She had been unable to see the needle. She had known for seven months that such a thing might occur. When I tried to add that it was also my noon, she said that I could put that in my own paragraph.",""],
+["So I did. I put in that I'd been on the far side of the balloon shed, hiding from a woman who counts birds. I put in the box, and page six. It's an odd feeling, writing down how stupid you've been in a neat hand, with the date at the top.",""],
+["She stopped me once. \"You have written that the error was understandable,\" she said. \"It was,\" I said. \"Cross it out,\" said the chief. \"The captain did not understand it.\" I drew a line through it. She held the page close to one ear, as if that helped, and asked whether the line was straight.",""],
+["At supper nobody had anything to say about the soup. The wind was still going. Marco sliced the bread, and the chief sat with the sheets of paper beside her plate. Anna had read them; she'd insisted. Marco hadn't, and he kept looking at them sideways.",""],
+["\"There's one thing I still don't get,\" said Anna. \"The box talks when the power fails. Fine. The twelfth was the storm. But Jack says it talked again on a calm night, and the house is freezing every morning. Why does our power fail?\"",""],
+["\"Old windows,\" said Marco. \"Windows don't stop generators,\" said Anna. Marco laughed, on his own, for too long. Anna looked at him, and then at me. I looked at my spoon. I could feel my ears.",""],
+["\"And who,\" said the chief, \"has been writing 'no interruptions' in my log? Miller has read it to me so often.\" Marco stopped chewing. \"That's me,\" he said. \"Every night,\" said the chief. \"Well, there weren't any,\" said Marco. \"There was one, Mr. Silva, at two forty, and it lasted until half past five.\"",""],
+["The knife lay on the board between them. Marco's face went a dark red, then a sort of gray. \"You knew?\" he asked. \"I count steps at night,\" she said. \"I hear things stop.\" She turned her head, to see him from the side. \"I am going blind, Mr. Silva. I am not going deaf.\"",""],
+["Marco picked up the bread knife, looked at it as though he didn't know how it had got there, and put it down again. \"I can explain,\" he said. \"I told Jack I had a very good explanation.\" \"You said you didn't have it yet,\" I said. \"Thanks, Jack,\" said Marco.",""],
+["Then it all came out: the valve, the phone call, the gravel, the five hundred gallons, Laura. He told it very badly, starting in the middle and going back. Twice he got up as if he meant to leave, and there was nowhere to go except outdoors, so he sat down again.",""],
+["\"Did you know about this?\" Anna asked me, across the table. \"Since last week,\" I said. She shut her eyes. \"So I've been sharing a house with three locked boxes.\" \"Four,\" said the chief. \"You did not mention that you had guessed about me.\" That kept Anna quiet for almost a minute.",""],
+["\"You let me think my heater was broken,\" Anna told Marco. \"You let me think I was going crazy, wearing gloves in bed.\" \"I gave you my blanket,\" said Marco. \"You gave me your blanket!\" She was close to tears, and it made her furious. \"That's what makes it so annoying!\"",""],
+["I turned to the chief. \"If you heard it every night, why didn't you say something?\" She took a long time. \"Because in the dark,\" she said, \"nobody at this table could see any better than I could.\" She moved her plate an inch. \"And a person who asks questions may be asked some.\"",""],
+["Marco stared at her. \"So we've both been counting on people not looking.\" \"It appears so,\" she said. She held out her hand toward him, a little to the left. He didn't know what she wanted, and neither did I. \"The bread, Mr. Silva,\" she said.",""],
+["Later she asked Anna, in a low voice, to describe his expression, because that was in the part she'd missed. Anna considered it professionally. \"Like a wet dog that has eaten something,\" she said. The chief nodded. \"Thank you. That is very clear.\"",""],
+["Anna turned to me while I was washing the plates. \"I'm not sorry I thought it was you,\" she said. \"You were an excellent suspect.\" \"Thanks,\" I said. \"You'd rebuilt the coffee machine,\" she said. I couldn't argue with that. She picked up a towel and dried, which was a first.",""],
+["I wasn't quite ready to forgive anybody either, including me. But it's hard to stay angry in a kitchen that small, when somebody keeps having to ask you to move so that he can get at the oven.",""],
+["By the end it was the first meal in months at which I didn't have to watch every word. I can't say it felt good. It felt like taking off wet boots and finding out what your feet look like.",""],
+["The chief said that she would call Mr. Baker on Friday herself. Anna, who had said Sunday, looked at the pages and said that Friday would do. Then Marco went out with a stick to measure the tank. He came back with snow in his beard and laid the wet stick on the table, on top of my report.",""],
+["\"If we heat the house the normal way,\" he said, \"and run the lights and the instruments, we're fine until the middle of February.\" Anna did the sum before any of us. \"The ship comes in April,\" she said. Nobody had anything to add to that, and outside something metal blew across the yard.",""]
+],
+"words":[
+["dictated","ditou","said words for another person to write down"],
+["excuses","desculpas, justificativas","reasons you give to explain a mistake"],
+["sideways","de lado","to one side and not straight in front"],
+["suspect","suspeito","a person who people think did something wrong"],
+["furious","furiosa","very angry"],
+["sum","conta","adding or counting with numbers"]
+],
+"quiz":[
+["What does Anna still not understand at supper?",["Why the power fails when the weather is calm","Why the chief recorded a message in August","Why the captain did not look at the sky"],"O que a Anna ainda não entende no jantar?",4],
+["How did Dr. Adams know about the generator?",["She heard it stop while walking at night","She saw the lights go off from her bed","Jack wrote it down in his long report"],"Como a Dra. Adams sabia do gerador?",7],
+["Why didn't she say anything about it?",["The dark helped to hide her own problem","She wanted to see what Marco would do next","She was also saving fuel for the winter"],"Por que ela não disse nada sobre isso?",12],
+["How does Anna feel about having suspected Jack?",["She thinks she had good reasons","She is ashamed and wants to hide","She says it was Marco's idea"],"Como a Anna se sente por ter suspeitado do Jack?",15],
+["What is the problem with the fuel?",["It will run out before the ship arrives","It is mixed with water from the gravel","It is enough for the house but not the radio"],"Qual é o problema com o combustível?",19]
+],
+"next":["How can four people get through the winter with so little fuel?","Como quatro pessoas podem atravessar o inverno com tão pouco combustível?"]
+}
 }

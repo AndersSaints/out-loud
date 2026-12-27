@@ -1,575 +1,786 @@
 {
-  "id": "c2-03",
-  "can": [
-    [
-      "spot a tired phrase and replace it with a fresh one",
-      "reconhecer uma frase batida e trocar por uma nova"
-    ],
-    [
-      "make metaphors and similes from things you have really seen",
-      "criar metáforas e comparações a partir do que você viu de verdade"
-    ],
-    [
-      "read your own writing aloud in clear groups of words",
-      "ler seu texto em voz alta em grupos claros de palavras"
-    ]
-  ],
-  "words": [
-    [
-      "vivid",
-      "vívido, nítido",
-      "I still have a vivid memory of my first snow.",
-      "so clear it feels real"
-    ],
-    [
-      "evocative",
-      "que traz lembranças",
-      "The smell of chalk is so evocative of school.",
-      "bringing feelings or memories to mind"
-    ],
-    [
-      "weave",
-      "entrelaçar",
-      "She can weave three family stories into one.",
-      "join different things into a whole"
-    ],
-    [
-      "unravel",
-      "desvendar, desfiar",
-      "It took years to unravel the family mystery.",
-      "solve something tangled, or come apart"
-    ],
-    [
-      "echo",
-      "ecoar",
-      "Her warning still echoes in my head.",
-      "repeat, or keep being heard"
-    ],
-    [
-      "shed light on",
-      "esclarecer",
-      "These old bills shed light on how they lived.",
-      "help explain something"
-    ],
-    [
-      "paint a picture",
-      "pintar um quadro (descrever)",
-      "His numbers paint a picture of a tired town.",
-      "describe so that others can imagine"
-    ],
-    [
-      "drown in",
-      "afundar-se em",
-      "New parents often drown in advice.",
-      "have far too much of something"
-    ],
-    [
-      "spark",
-      "despertar, acender",
-      "One photo can spark a long conversation.",
-      "start something suddenly"
-    ],
-    [
-      "thread",
-      "fio condutor",
-      "I lost the thread of his speech halfway.",
-      "the idea that connects the parts"
-    ],
-    [
-      "eloquent",
-      "eloquente",
-      "Her two-word answer was more eloquent than a speech.",
-      "expressing something powerfully and well"
-    ],
-    [
-      "turn of phrase",
-      "jeito de dizer",
-      "Grandpa had a lovely turn of phrase.",
-      "a way of putting words together"
-    ],
-    [
-      "cliché",
-      "clichê",
-      "\"Every cloud has a silver lining\" is a cliché.",
-      "a phrase used so much it feels empty"
-    ],
-    [
-      "connotation",
-      "conotação",
-      "\"Cheap\" has a bad connotation, so we say \"affordable.\"",
-      "the feeling a word carries"
-    ],
-    [
-      "imagery",
-      "imagens (do texto)",
-      "The poem's imagery is all salt, rope and fog.",
-      "the pictures that words create"
-    ],
-    [
-      "hit a nerve",
-      "tocar na ferida",
-      "My question about his father hit a nerve.",
-      "upset someone by touching a sensitive point"
-    ],
-    [
-      "food for thought",
-      "algo para pensar",
-      "The doctor's comment gave me food for thought.",
-      "something worth thinking about"
-    ],
-    [
-      "double-edged sword",
-      "faca de dois gumes",
-      "Fame is a double-edged sword.",
-      "something with good and bad sides"
-    ],
-    [
-      "tip of the iceberg",
-      "ponta do iceberg",
-      "These complaints are just the tip of the iceberg.",
-      "a small visible part of a bigger problem"
-    ],
-    [
-      "cut to the chase",
-      "ir direto ao ponto",
-      "I'm busy, so cut to the chase.",
-      "get to the important part"
-    ]
-  ],
-  "chunks": [
-    [
-      "Show me, don't tell me.",
-      "Me mostre, não me conte."
-    ],
-    [
-      "What does it actually look like?",
-      "Como é que isso é, na real?"
-    ],
-    [
-      "I've heard that one before.",
-      "Essa eu já ouvi."
-    ],
-    [
-      "It's like trying to fold fog.",
-      "É como tentar dobrar neblina."
-    ],
-    [
-      "That hit a nerve.",
-      "Isso mexeu comigo."
-    ],
-    [
-      "You've lost the thread.",
-      "Você perdeu o fio da meada."
-    ],
-    [
-      "Say what you saw.",
-      "Diga o que você viu."
-    ],
-    [
-      "Now I can see it.",
-      "Agora eu consigo ver."
-    ]
-  ],
-  "scene": {
-    "place": "A corner table in the café. Grace has the first page of Nina's podcast script and a red pen.",
-    "placePt": "Uma mesa de canto no café. A Grace está com a primeira página do roteiro do podcast da Nina e uma caneta vermelha.",
-    "lines": [
-      [
-        "Nina",
-        "Be honest. But also be kind. But mostly honest.",
-        ""
-      ],
-      [
-        "Grace",
-        "\"The tape was a window into the past.\"",
-        ""
-      ],
-      [
-        "Nina",
-        "Good, right?",
-        ""
-      ],
-      [
-        "Grace",
-        "It's a cliché with its shoes off. Gone.",
-        ""
-      ],
-      [
-        "Nina",
-        "\"Memories flooded back like a river.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Whose memories? You weren't born. And why is everyone always drowning in them?",
-        ""
-      ],
-      [
-        "Nina",
-        "Okay, what about \"the silence was deafening\"?",
-        ""
-      ],
-      [
-        "Grace",
-        "If it's deafening, nobody'll hear your podcast.",
-        ""
-      ],
-      [
-        "Nina",
-        "You've crossed out the whole page.",
-        ""
-      ],
-      [
-        "Grace",
-        "Not the whole page. I left your name.",
-        ""
-      ],
-      [
-        "Nina",
-        "Then you do it. Paint a picture of Arthur's voice. Cut to the chase.",
-        ""
-      ],
-      [
-        "Grace",
-        "Fine. His voice was... like warm honey.",
-        ""
-      ],
-      [
-        "Nina",
-        "Oh, Grace.",
-        ""
-      ],
-      [
-        "Grace",
-        "Don't. That slipped out.",
-        ""
-      ],
-      [
-        "Nina",
-        "What did it actually sound like? To you, the first time.",
-        ""
-      ],
-      [
-        "Grace",
-        "Like a man reading a letter he'd left out in the rain. Some words had gone soft.",
-        ""
-      ],
-      [
-        "Nina",
-        "...That's so vivid. Can I steal it?",
-        ""
-      ],
-      [
-        "Grace",
-        "You may borrow it. I'll want it back.",
-        ""
-      ],
-      [
-        "Nina",
-        "That's a lovely turn of phrase. I bet page one is only the tip of the iceberg.",
-        ""
-      ],
-      [
-        "Grace",
-        "Of rubbish? Probably. Put the kettle on and we'll pick page two apart.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why does Grace cross out Nina's lines?",
-        [
-          "They are worn-out phrases.",
-          "They are too short.",
-          "They say false things about Arthur."
-        ],
-        ""
-      ],
-      [
-        "What happens when Grace tries to describe the voice?",
-        [
-          "Her first try is a cliché too.",
-          "She refuses to try at all.",
-          "Her first try is perfect."
-        ],
-        ""
-      ],
-      [
-        "What helps Grace find a fresh image?",
-        [
-          "Being asked what it sounded like to her",
-          "Reading Nina's page again",
-          "Listening to the radio"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Fresh metaphor and simile",
-    "en": "A simile says one thing is like another: a voice like a radio between stations. A metaphor says it is that thing: the meeting was a swamp. Build both from something you have really seen, and check that the picture makes sense.",
-    "pt": "Símile compara usando like ou as if. Metáfora afirma direto: The meeting was a swamp. Em português a gente faz o mesmo, mas cuidado ao traduzir imagem pronta, porque muitas soam estranhas em inglês. Like vem antes de um nome, e as if antes de uma frase com sujeito e verbo. Na conversa muita gente usa like nos dois casos, mas na escrita cuidadosa prefira as if. Imagem boa sai de algo que você viu de verdade.",
-    "table": [
-      [
-        "Her voice was like a radio between stations.",
-        "A voz dela era como um rádio fora de sintonia."
-      ],
-      [
-        "He folded himself into the seat like a deck chair.",
-        "Ele se dobrou no banco como uma cadeira de praia."
-      ],
-      [
-        "The meeting was a swamp.",
-        "A reunião foi um pântano."
-      ],
-      [
-        "My inbox is a second sink.",
-        "Minha caixa de entrada é uma segunda pia."
-      ],
-      [
-        "She smiled as if it cost money.",
-        "Ela sorriu como se sorriso custasse dinheiro."
-      ],
-      [
-        "The news moved through the street like the smell of frying.",
-        "A notícia correu a rua como cheiro de fritura."
-      ]
-    ],
-    "traps": [
-      [
-        "He sings like if nobody was there.",
-        "He sings as if nobody were there.",
-        "\"Como se\" é as if. Like if copia o português e não é inglês padrão."
-      ],
-      [
-        "She's quiet as like a cat.",
-        "She's as quiet as a cat.",
-        "Para \"tão... quanto\", coloque as antes e depois do adjetivo: as quiet as. Não misture com like."
-      ],
-      [
-        "He's as strong as a bull, how my father says.",
-        "He's as strong as a bull, as my father says.",
-        "\"Como meu pai diz\" é as my father says. How pergunta o modo, não cita ninguém."
-      ]
-    ],
-    "drills": [
-      [
-        "The old sofa sighed ___ a tired dog.",
-        [
-          "like",
-          "as if",
-          "how"
-        ]
-      ],
-      [
-        "He talks ___ he were paid by the word.",
-        [
-          "as if",
-          "like of",
-          "as like"
-        ]
-      ],
-      [
-        "Her hands were as cold ___ coins.",
-        [
-          "as",
-          "like",
-          "than"
-        ]
-      ],
-      [
-        "The classroom was a ___ before the teacher arrived.",
-        [
-          "zoo",
-          "like zoo",
-          "as zoo"
-        ]
-      ],
-      [
-        "The town looked as if someone ___ it in gray.",
-        [
-          "had painted",
-          "has paint",
-          "painting"
-        ]
-      ],
-      [
-        "It was like ___ to read in a washing machine.",
-        [
-          "trying",
-          "try",
-          "tried"
-        ]
-      ],
-      [
-        "She held the letter as ___ it might bite.",
-        [
-          "though",
-          "like",
-          "how"
-        ]
-      ],
-      [
-        "His laugh sounded like a truck ___ to start.",
-        [
-          "refusing",
-          "refuse",
-          "is refusing"
-        ]
-      ],
-      [
-        "___ my grandmother used to say, a full house is a warm house.",
-        [
-          "As",
-          "How",
-          "Like as"
-        ]
-      ],
-      [
-        "The bus was so full it was ___ a can of sardines.",
-        [
-          "like",
-          "as",
-          "how"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Reading aloud: groups of words",
-    "en": "Read in groups that belong together, not word by word. Pause between groups, not inside them. Each group has one strong word. The place of the pause can change the meaning.",
-    "pt": "Ao ler em voz alta, a gente costuma parar onde o fôlego acaba, ou em cada palavra difícil. Marque o texto antes, com um risco onde termina cada ideia. Dentro do grupo, emende as palavras. Em cada grupo, deixe uma palavra mais forte e mais longa. A pausa no lugar errado muda o sentido.",
-    "pairs": [
-      [
-        "The students who passed were happy.",
-        "The students, who passed, were happy."
-      ],
-      [
-        "Nina, said Grace, is tired.",
-        "Nina said Grace is tired."
-      ],
-      [
-        "What's that in the road ahead?",
-        "What's that in the road, a head?"
-      ],
-      [
-        "I left my brother, Davi, a note.",
-        "I left my brother Davi a note."
-      ],
-      [
-        "No more coffee.",
-        "No, more coffee."
-      ],
-      [
-        "Let's ask Leo.",
-        "Let's ask, Leo."
-      ]
-    ],
-    "say": [
-      "In the morning, the street is gray.",
-      "When the tape ends, nobody moves.",
-      "His voice, she said, was like a letter left in the rain.",
-      "If you listen closely, under the noise of the cups, you can hear him breathe.",
-      "Some words had gone soft, some had disappeared, and one, the one that mattered, was perfectly clear."
-    ],
-    "styles": [
-      "pause",
-      "pause"
-    ]
-  },
-  "story": {
-    "title": "Not like a postcard",
-    "text": [
-      [
-        "This week's story comes from Lucía, who is 29 and lives in Valparaíso, in Chile. Her neighbor Rosa, who is 66, has been blind since she was born. On Sundays the two of them walk down to the port, and Lucía tells Rosa what's there.",
-        ""
-      ],
-      [
-        "For a long time she thought she was good at it. The sea was like a mirror. The houses were like a box of crayons. The sunset was like a postcard. One afternoon Rosa stopped on the stairs and said, quite calmly, \"I have never seen a mirror, a crayon or a postcard. I've held a postcard. It was flat and it smelled of drawer.\"",
-        ""
-      ],
-      [
-        "Lucía says it hit a nerve. She'd been handing her friend other people's sentences, all of them worn smooth. So she started again, with things Rosa knew. The sea today was a sheet shaken out, over and over. The yellow house was the warm side of bread. The fog was a wet dog that wouldn't leave the room.",
-        ""
-      ],
-      [
-        "Some of these failed badly. Rosa said the color blue could not possibly be a cold spoon, and they argued about it for two bus stops. But she began to ask for more. She corrected Lucía, added her own imagery, and announced that the city hall sounded smug.",
-        ""
-      ],
-      [
-        "In June, Lucía had the flu and lay in bed with her eyes shut. Rosa came with soup and offered to describe the weather. \"It's like a postcard,\" she said, and waited. Lucía says she has never been so insulted, or laughed so much with a fever.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What was wrong with Lucía's first descriptions?",
-        [
-          "They used things Rosa had never seen.",
-          "They were too long for the walk.",
-          "They were in a language Rosa didn't speak."
-        ],
-        ""
-      ],
-      [
-        "What did Lucía do after Rosa stopped her?",
-        [
-          "She built images from things Rosa knew",
-          "She stopped describing the port",
-          "She bought Rosa a postcard"
-        ],
-        ""
-      ],
-      [
-        "How did Rosa react to the new descriptions?",
-        [
-          "She asked for more and argued with some",
-          "She accepted every one quietly",
-          "She found them all insulting"
-        ],
-        ""
-      ],
-      [
-        "Why did Rosa say her line about a postcard in June?",
-        [
-          "To tease Lucía about her old habit",
-          "Because she had finally seen one",
-          "Because she had run out of words"
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Describe your first day at a new school or club without using any tired phrases.",
-      "pt": "Descreva seu primeiro dia numa escola ou num grupo novo sem usar frases batidas.",
-      "ask": [
-        "What did the place sound like?",
-        "How did you feel when you walked in?",
-        "Who do you remember most, and why?"
-      ],
-      "model": "The first thing I remember is the noise. It was like a drawer full of spoons falling down the stairs. I walked in holding my bag in front of me, as if it were a shield, and then I thought, no, that's a cliché. I was holding it like a hot dish I had to put down somewhere. When I try to paint a picture of the room, all I get is shoes, because I was looking down. The person I remember most is a girl with green laces. She didn't say much, but the way she moved her backpack off the chair was more eloquent than any welcome speech. That little thing sparked our whole friendship. I can still see those laces."
-    },
-    "adult": {
-      "task": "Describe your job to someone so that they can see, hear and smell it.",
-      "pt": "Descreva seu trabalho para alguém de um jeito que a pessoa veja, ouça e sinta o cheiro.",
-      "ask": [
-        "What do you see when you arrive at work?",
-        "What's the hardest part, in one image?",
-        "What would surprise me about it?"
-      ],
-      "model": "I run the front desk at a clinic, so the day starts with the smell of hand gel and wet umbrellas. At eight the phone wakes up like a hungry baby and doesn't sleep again until noon. The hardest part is Monday. I drown in forms, and every one has a blank where the phone number should be. What would surprise you is the quiet people. A man once sat for an hour turning his hat around, and that hat told me more than his file. I try to weave these small things into my notes, but my boss says cut to the chase. He's a man of few words, and most of them are about the printer. I've started to hear him in my sleep, like a dripping faucet."
-    },
-    "role": [
-      "a writer with a page full of clichés",
-      "a strict but friendly editor",
-      "turn three tired phrases into images from real life"
-    ]
-  },
-  "write": [
-    "Describe a place you know well using one simile and one metaphor of your own.",
-    "Descreva um lugar que você conhece bem usando uma comparação e uma metáfora suas.",
-    "My aunt's kitchen is a radio station that never closes. The blender does the traffic report, the pressure cooker gives urgent news, and my aunt talks over both of them. The table has a short leg, so every glass of juice leans toward my uncle as if it liked him better. In the afternoon the light comes through the lace curtain and lies on the floor like spilled flour. I have vivid memories of sitting under that table, listening. I learned there who had a new boyfriend, who owed whom, and which cousin had dyed the dog. It smells of garlic, coffee and the plastic of the tablecloth, and no perfume in the world is more evocative."
-  ]
+"id":"c2-03",
+"voices":{"wa":"arthur","fm":"priya"},
+"can":[
+["spot a tired phrase and replace it with a fresh one","reconhecer uma frase batida e trocar por uma nova"],
+["make metaphors and similes from things you have really seen","criar metáforas e comparações a partir do que você viu de verdade"],
+["read your own writing aloud in clear groups of words","ler seu texto em voz alta em grupos claros de palavras"]
+],
+"first":20,
+"words":[
+["vivid","vívido, nítido","I still have a vivid memory of my first snow.","so clear it feels real","Eu ainda tenho uma lembrança vívida da primeira vez que vi neve."],
+["evocative","que traz lembranças","The smell of chalk is so evocative of school.","bringing feelings or memories to mind","O cheiro de giz traz tantas lembranças da escola."],
+["weave","entrelaçar","She can weave three family stories into one.","join different things into a whole","Ela consegue entrelaçar três histórias de família em uma só."],
+["unravel","desvendar, desfiar","It took years to unravel the family mystery.","solve something tangled, or come apart","Levou anos para desvendar o mistério da família."],
+["echo","ecoar","Her warning still echoes in my head.","repeat, or keep being heard","O aviso dela ainda ecoa na minha cabeça."],
+["shed light on","esclarecer","These old bills shed light on how they lived.","help explain something","Essas contas antigas esclarecem como eles viviam."],
+["paint a picture","pintar um quadro (descrever)","His numbers paint a picture of a tired town.","describe so that others can imagine","Os números dele pintam o quadro de uma cidade cansada."],
+["drown in","afundar-se em","New parents often drown in advice.","have far too much of something","Pais de primeira viagem muitas vezes se afogam em conselhos."],
+["spark","despertar, acender","One photo can spark a long conversation.","start something suddenly","Uma foto pode despertar uma longa conversa."],
+["thread","fio condutor","I lost the thread of his speech halfway.","the idea that connects the parts","Perdi o fio condutor do discurso dele no meio."],
+["eloquent","eloquente","Her two-word answer was more eloquent than a speech.","expressing something powerfully and well","A resposta dela, de duas palavras, foi mais eloquente que um discurso."],
+["turn of phrase","jeito de dizer","Grandpa had a lovely turn of phrase.","a way of putting words together","O vovô tinha um jeito lindo de dizer as coisas."],
+["cliché","clichê","\"Every cloud has a silver lining\" is a cliché.","a phrase used so much it feels empty","\"Depois da tempestade vem a bonança\" é um clichê."],
+["connotation","conotação","\"Cheap\" has a bad connotation, so we say \"affordable.\"","the feeling a word carries","\"Barato\" tem uma conotação ruim, então a gente diz \"acessível\"."],
+["imagery","imagens (do texto)","The poem's imagery is all salt, rope and fog.","the pictures that words create","As imagens do poema são só sal, corda e neblina."],
+["hit a nerve","tocar na ferida","My question about his father hit a nerve.","upset someone by touching a sensitive point","Minha pergunta sobre o pai dele tocou na ferida."],
+["food for thought","algo para pensar","The doctor's comment gave me food for thought.","something worth thinking about","O comentário do médico me deu algo para pensar."],
+["double-edged sword","faca de dois gumes","Fame is a double-edged sword.","something with good and bad sides","A fama é uma faca de dois gumes."],
+["tip of the iceberg","ponta do iceberg","These complaints are just the tip of the iceberg.","a small visible part of a bigger problem","Essas reclamações são só a ponta do iceberg."],
+["cut to the chase","ir direto ao ponto","I'm busy, so cut to the chase.","get to the important part","Estou sem tempo, então vá direto ao ponto."],
+["crystal","cristal","The lake is so clear it looks like crystal, until my brother jumps in.","a very clear, shiny glass or stone","O lago é tão limpo que parece cristal, até o meu irmão pular."],
+["pier","píer","Meet me at the end of the pier, where the old men pretend to fish.","a long platform built out over water","Me encontre no fim do píer, onde os velhinhos fingem que pescam."],
+["vein","veia","When Grandpa shouts at the radio, a vein stands out on his forehead.","a thin tube that carries blood","Quando o vovô grita com o rádio, uma veia salta na testa dele."],
+["mill","moinho","The old mill still turns, although nobody has brought it any wheat since 1970.","a building where grain is ground","O velho moinho ainda gira, embora ninguém leve trigo para ele desde 1970."],
+["madly","loucamente","The dog ran madly along the beach, barking at every wave as if it owed him money.","in a wild way","O cachorro corria loucamente pela praia, latindo para cada onda como se ela lhe devesse dinheiro."],
+["beyond words","indescritível","The color of that sky was beyond words, so naturally you wrote three pages about it.","too great to describe","A cor daquele céu era indescritível, então naturalmente você escreveu três páginas sobre ela."],
+["anchor","âncora","Drop the anchor here, unless you want to have lunch in another country.","a heavy object that holds a boat","Jogue a âncora aqui, a não ser que você queira almoçar em outro país."],
+["summit","cume","We reached the summit at noon and saw absolutely nothing but cloud.","the top of a mountain","Chegamos ao cume ao meio-dia e não vimos absolutamente nada além de nuvem."],
+["brass","latão","Polish the brass bell until you can see your own nose in it.","a shiny yellow metal","Lustre o sino de latão até conseguir ver o próprio nariz nele."],
+["sting","ferroar","Don't wave your arms; the wasp will only sting you if you argue.","hurt with a sharp point, like a bee","Não sacuda os braços; a vespa só vai ferroar você se você discutir."],
+["clearing","clareira","We came out of the woods into a clearing full of blue butterflies.","an open space in a forest","Saímos do mato numa clareira cheia de borboletas azuis."],
+["take your breath away","tirar o fôlego","The view from the cliff will take your breath away, and so will the stairs.","amaze you with beauty","A vista do penhasco vai tirar o seu fôlego, e a escada também."],
+["tide","maré","Move the towels up, the tide is coming in fast!","the regular rise and fall of the sea","Puxe as toalhas para cima, a maré está subindo rápido!"],
+["overboard","no mar (para fora do barco)","My hat went overboard, and a seagull inspected it before I could.","over the side of a boat into the water","Meu chapéu caiu no mar, e uma gaivota foi conferir antes de mim."],
+["blade","lâmina","The blade of this knife is so dull that it just squashes the tomatoes.","the flat part of a tool or grass","A lâmina desta faca está tão cega que só amassa os tomates."],
+["swell","ondulação do mar","The boat rose and fell on a heavy swell, and Victor turned a soft green.","the slow up and down movement of the sea","O barco subia e descia numa ondulação forte do mar, e o Victor ficou de um verde suave."],
+["fluid","fluido","Watch how the dancer's arms move: so fluid, like water finding its way.","smooth and flowing","Veja como os braços da dançarina se movem: tão fluidos, como água procurando caminho."],
+["the calm before the storm","a calmaria antes da tempestade","The kids are drawing quietly, which I suspect is the calm before the storm.","a quiet time just before trouble","As crianças estão desenhando em silêncio, o que eu suspeito ser a calmaria antes da tempestade."],
+["vessel","embarcação","The captain calls it a vessel; to me it's a bathtub with a flag.","a formal word for a ship or boat","O capitão chama de embarcação; para mim é uma banheira com uma bandeira."],
+["pearl","pérola","She found a tiny pearl in her oyster and very nearly swallowed it.","a round white jewel from a shell","Ela achou uma pérola minúscula na ostra e por muito pouco não engoliu."],
+["stem","caule","Cut the stem at an angle, and the rose will last a week.","the long thin part that holds a flower","Corte o caule na diagonal, e a rosa vai durar uma semana."],
+["haven","refúgio","For tired birds, this little marsh is a haven between two highways.","a safe, peaceful place","Para pássaros cansados, este pantaninho é um refúgio entre duas rodovias."],
+["knot","nó","Who tied this knot? We'll be in this harbor until spring.","a place where rope is tied","Quem deu este nó? Vamos ficar neste porto até a primavera."],
+["a sea of faces","um mar de rostos","From the stage I saw a sea of faces, and one of them was asleep.","a very large crowd of people","Do palco eu vi um mar de rostos, e um deles estava dormindo."],
+["drift","ficar à deriva","Without a motor we just drift, so pass me the cookies and enjoy.","be carried slowly by water or air","Sem motor a gente só fica à deriva, então me passe os biscoitos e aproveite."],
+["realm","reino (mundo)","Below ten meters you enter a silent realm where even talkative people shut up.","a world or area of its own","Abaixo de dez metros você entra num reino silencioso onde até os tagarelas se calam."],
+["ruthless","implacável","The seagull is a ruthless thief: it took my fries and looked me in the eye.","without any pity","A gaivota é uma ladra implacável: levou minhas batatas e me olhou nos olhos."],
+["bare","pelado, sem nada","In winter the trees are bare, and you can finally see the neighbors' pool.","not covered by anything","No inverno as árvores ficam peladas, e dá finalmente para ver a piscina dos vizinhos."],
+["shaft","feixe de luz","A single shaft of sunlight fell on a flat rock, right where the crab sat.","a narrow beam of light","Um único feixe de luz do sol caiu sobre uma pedra chata, bem onde estava o caranguejo."],
+["as far as the eye can see","até onde a vista alcança","Sunflowers as far as the eye can see, and not one place to sit.","all the way to the horizon","Girassóis até onde a vista alcança, e nenhum lugar para sentar."],
+["dock","atracar","We can't dock yet; a sea lion is sleeping in our space.","bring a boat to a stop at land","Ainda não podemos atracar; tem um leão-marinho dormindo na nossa vaga."],
+["exquisite","primoroso","Look at the exquisite lace of frost on the window before it melts.","very beautiful and delicate","Olhe a renda primorosa de gelo na janela antes que derreta."],
+["perfection","perfeição","The peach was perfection, so I ate it over the sink with my eyes closed.","the state of having no faults","O pêssego era a perfeição, então comi em cima da pia de olhos fechados."],
+["wreck","navio naufragado","Fish now live in the wreck, and one of them uses the captain's chair.","a destroyed ship","Agora os peixes moram no navio naufragado, e um deles usa a cadeira do capitão."],
+["flick","peteleco, movimento rápido","With one flick of its tail, the fish I'd waited two hours for was gone.","a quick, light movement","Com um movimento rápido da cauda, o peixe que eu tinha esperado por duas horas sumiu."],
+["bring something to life","dar vida a algo","Add one strange detail to bring something to life, like a sandal on the sand.","make something seem real or exciting","Acrescente um detalhe estranho para dar vida a algo, como uma sandália na areia."],
+["aboard","a bordo","Welcome aboard! Life jackets are under your seat, and the snacks are under the captain.","on a ship, plane or train","Bem-vindos a bordo! Os coletes estão embaixo do assento, e os lanches estão embaixo do capitão."],
+["blend","misturar-se","At dusk the gray boats blend into the gray water and simply disappear.","mix so well that you cannot separate them","Ao anoitecer, os barcos cinzentos se misturam à água cinzenta e simplesmente somem."],
+["existence","existência","I didn't suspect the existence of pink dolphins until one splashed me.","the fact of being real","Eu nem suspeitava da existência de botos cor-de-rosa até um me molhar."],
+["mighty","poderoso, imenso","Behold the mighty waterfall, currently a thin trickle because of the dry season.","very large and powerful","Contemplem a poderosa cachoeira, no momento um fiozinho por causa da seca."],
+["eternity","eternidade","We waited an eternity for the sunset, then blinked and missed it.","a time that seems never to end","Esperamos uma eternidade pelo pôr do sol, aí piscamos e perdemos."],
+["at a snail's pace","a passo de tartaruga","The ferry crossed the bay at a snail's pace, and two swimmers overtook us.","extremely slowly","A balsa atravessou a baía a passo de tartaruga, e dois nadadores nos ultrapassaram."],
+["marine","marinho","Kate wants to study marine life, starting with whatever just touched her foot.","connected with the sea","A Kate quer estudar a vida marinha, começando pelo que acabou de encostar no pé dela."],
+["thus","assim, desse modo","The path was flooded; thus, with great dignity, we took off our shoes.","a formal word for as a result","A trilha estava alagada; assim, com muita dignidade, tiramos os sapatos."],
+["leap","dar um salto","Did you see that whale leap right out of the water? Nobody's going to believe us.","jump high or far","Você viu aquela baleia dar um salto para fora da água? Ninguém vai acreditar na gente."],
+["hay","feno","The barn smells of fresh hay and, less poetically, of cow.","dried grass used to feed animals","O celeiro cheira a feno fresco e, menos poeticamente, a vaca."],
+["in full bloom","em plena floração","The cherry trees are in full bloom, and so are my allergies.","with all the flowers open","As cerejeiras estão em plena floração, e minhas alergias também."],
+["leave a lasting impression","deixar uma marca duradoura","A good last line should leave a lasting impression, not a long explanation.","be remembered for a long time","Uma boa última frase deve deixar uma marca duradoura, não uma longa explicação."]
+],
+"chunks":[
+["Show me, don't tell me.","Me mostre, não me conte."],
+["What does it actually look like?","Como é que isso é, na real?"],
+["I've heard that one before.","Essa eu já ouvi."],
+["It's like trying to fold fog.","É como tentar dobrar neblina."],
+["That hit a nerve.","Isso mexeu comigo."],
+["You've lost the thread.","Você perdeu o fio da meada."],
+["Say what you saw.","Diga o que você viu."],
+["Now I can see it.","Agora eu consigo ver."]
+],
+"scene":{
+"place":"A corner table in the café. Grace has the first page of Nina's podcast script and a red pen.",
+"placePt":"Uma mesa de canto no café. A Grace está com a primeira página do roteiro do podcast da Nina e uma caneta vermelha.",
+"lines":[
+["Nina","Be honest. But also be kind. But mostly honest.",""],
+["Grace","\"The tape was a window into the past.\"",""],
+["Nina","Good, right?",""],
+["Grace","It's a cliché with its shoes off. Gone.",""],
+["Nina","\"Memories flooded back like a river.\"",""],
+["Grace","Whose memories? You weren't born. And why is everyone always drowning in them?",""],
+["Nina","Okay, what about \"the silence was deafening\"?",""],
+["Grace","If it's deafening, nobody'll hear your podcast.",""],
+["Nina","You've crossed out the whole page.",""],
+["Grace","Not the whole page. I left your name.",""],
+["Nina","Then you do it. Paint a picture of Arthur's voice. Cut to the chase.",""],
+["Grace","Fine. His voice was... like warm honey.",""],
+["Nina","Oh, Grace.",""],
+["Grace","Don't. That slipped out.",""],
+["Nina","What did it actually sound like? To you, the first time.",""],
+["Grace","Like a man reading a letter he'd left out in the rain. Some words had gone soft.",""],
+["Nina","...That's so vivid. Can I steal it?",""],
+["Grace","You may borrow it. I'll want it back.",""],
+["Nina","That's a lovely turn of phrase. I bet page one is only the tip of the iceberg.",""],
+["Grace","Of rubbish? Probably. Put the kettle on and we'll pick page two apart.",""]
+],
+"quiz":[
+["Why does Grace cross out Nina's lines?",["They are worn-out phrases.","They are too short.","They say false things about Arthur."],""],
+["What happens when Grace tries to describe the voice?",["Her first try is a cliché too.","She refuses to try at all.","Her first try is perfect."],""],
+["What helps Grace find a fresh image?",["Being asked what it sounded like to her","Reading Nina's page again","Listening to the radio"],""]
+]
+},
+"pattern":{
+"name":"Fresh metaphor and simile",
+"en":"A simile says one thing is like another: a voice like a radio between stations. A metaphor says it is that thing: the meeting was a swamp. Build both from something you have really seen, and check that the picture makes sense.",
+"pt":"Símile compara usando like ou as if. Metáfora afirma direto: The meeting was a swamp. Em português a gente faz o mesmo, mas cuidado ao traduzir imagem pronta, porque muitas soam estranhas em inglês. Like vem antes de um nome, e as if antes de uma frase com sujeito e verbo. Na conversa muita gente usa like nos dois casos, mas na escrita cuidadosa prefira as if. Imagem boa sai de algo que você viu de verdade.",
+"table":[
+["Her voice was like a radio between stations.","A voz dela era como um rádio fora de sintonia."],
+["He folded himself into the seat like a deck chair.","Ele se dobrou no banco como uma cadeira de praia."],
+["The meeting was a swamp.","A reunião foi um pântano."],
+["My inbox is a second sink.","Minha caixa de entrada é uma segunda pia."],
+["She smiled as if it cost money.","Ela sorriu como se sorriso custasse dinheiro."],
+["The news moved through the street like the smell of frying.","A notícia correu a rua como cheiro de fritura."]
+],
+"traps":[
+["He sings like if nobody was there.","He sings as if nobody were there.","\"Como se\" é as if. Like if copia o português e não é inglês padrão."],
+["She's quiet as like a cat.","She's as quiet as a cat.","Para \"tão... quanto\", coloque as antes e depois do adjetivo: as quiet as. Não misture com like."],
+["He's as strong as a bull, how my father says.","He's as strong as a bull, as my father says.","\"Como meu pai diz\" é as my father says. How pergunta o modo, não cita ninguém."]
+],
+"drills":[
+["The old sofa sighed ___ a tired dog.",["like","as if","how"]],
+["He talks ___ he were paid by the word.",["as if","like of","as like"]],
+["Her hands were as cold ___ coins.",["as","like","than"]],
+["The classroom was a ___ before the teacher arrived.",["zoo","like zoo","as zoo"]],
+["The town looked as if someone ___ it in gray.",["had painted","has paint","painting"]],
+["It was like ___ to read in a washing machine.",["trying","try","tried"]],
+["She held the letter as ___ it might bite.",["though","like","how"]],
+["His laugh sounded like a truck ___ to start.",["refusing","refuse","is refusing"]],
+["___ my grandmother used to say, a full house is a warm house.",["As","How","Like as"]],
+["The bus was so full it was ___ a can of sardines.",["like","as","how"]]
+]
+},
+"grammar":[
+{
+"name":"The fog swallowed the pier",
+"en":"An ordinary verb can paint a picture that a long phrase can't. Say the fog swallowed the pier, not the fog made the pier disappear completely. Prices creep up, a plan falls apart, light pours in. Choose the verb that shows how it happens.",
+"pt":"Em português a gente muitas vezes empilha verbo fraco e advérbio: fez o píer sumir totalmente. O inglês prefere um verbo só, concreto, que já mostra o movimento: swallowed. Cada verbo tem seu jeito: creep é devagar e quase escondido, pour é muito e sem parar, fall apart é em pedaços. Não precisa ser poético: take off para uma ideia que deu certo se ouve todo dia. Só não misture duas imagens na mesma frase.",
+"table":[
+["The fog swallowed the pier.","A neblina engoliu o píer."],
+["The light poured into the gallery.","A luz invadiu a galeria."],
+["Ticket prices crept up all summer.","O preço dos ingressos foi subindo de mansinho o verão inteiro."],
+["The plan fell apart on the dock.","O plano desmoronou no cais."],
+["Her little podcast took off.","O podcastzinho dela decolou."],
+["A heron stitched its way across the mud.","Uma garça foi costurando caminho pela lama."],
+["The news sank in slowly.","A ficha caiu devagar."]
+],
+"traps":[
+["The idea took of after the first week.","The idea took off after the first week.","Decolar é take off, com dois efes. Take of não existe."],
+["Prices have been creeping upper all year.","Prices have been creeping up all year.","Subir de mansinho é creep up. Upper quer dizer de cima, superior."],
+["The news finally sank into.","The news finally sank in.","A ficha caiu é sank in, sem to no final."]
+],
+"drills":[
+["The tide ___ up the beach so quietly that we didn't notice until our shoes were wet.",["crept","exploded","rattled"]],
+["At noon the sun ___ through the skylight and filled the whole studio.",["poured","leaked out","dripped away"]],
+["Without its captain, the whole expedition fell ___.",["apart","aside","along"]],
+["One clip on TV, and her paintings really took ___.",["off","of","out from"]],
+["A single gull ___ the silence with a screech.",["shattered","melted","poured"]],
+["The mountain ___ over the village, and by four o'clock it blocked the sun.",["loomed","trickled","dripped"]],
+["I read the letter twice before the meaning sank ___.",["in","at","to"]],
+["The visitors ___ out of the museum in ones and twos, too slowly to make a crowd.",["trickled","stormed","flooded"]],
+["The waves ___ at the old wooden pier year after year until a whole corner was gone.",["gnawed","sipped","tiptoed"]],
+["When the curtain rose, a hush ___ over the hall.",["fell","broke","boiled"]],
+["A: Did you see the line for the exhibit? B: It ___ all the way around the block.",["snaked","pooled","dripped"]],
+["The smell of wet hay ___ me straight back to my grandfather's farm.",["carried","took off","swelled"]]
+],
+"change":[
+{
+"do":["Replace the weak words with one verb: poured.","Troque as palavras fracas por um verbo só: poured."],
+"items":[
+["The rain came down very hard all night.",["The rain poured down all night.","The rain poured all night.","It poured all night.","It poured down all night."]],
+["The light came strongly into the room.",["The light poured into the room.","Light poured into the room."]],
+["The fans came out of the stadium in large numbers.",["The fans poured out of the stadium.","Fans poured out of the stadium."]]
+]
+},
+{
+"do":["Use one verb with a picture: swallowed.","Use um verbo que mostra a cena: swallowed."],
+"items":[
+["The night made the boat disappear.",["The night swallowed the boat.","The night swallowed the boat up.","The night swallowed up the boat."]],
+["The crowd made Grace disappear.",["The crowd swallowed Grace.","The crowd swallowed Grace up.","The crowd swallowed up Grace."]],
+["The snow made the path disappear.",["The snow swallowed the path.","The snow swallowed the path up.","The snow swallowed up the path."]]
+]
+}
+],
+"oral":{
+"do":["Make it vivid with one verb: swallowed, poured, crept up, took off, fell apart.","Deixe a frase viva com um verbo só: swallowed, poured, crept up, took off, fell apart."],
+"items":[
+["The fog made the lighthouse disappear.","The fog swallowed the lighthouse.","A neblina engoliu o farol."],
+["Prices went up slowly and quietly.","Prices crept up.","Os preços foram subindo de mansinho."],
+["The sand made my ring disappear.","The sand swallowed my ring.","A areia engoliu meu anel."],
+["Her idea became a success very fast.","Her idea took off.","A ideia dela decolou."],
+["The forest made the road disappear.","The forest swallowed the road.","A floresta engoliu a estrada."],
+["The plan stopped working, piece by piece.","The plan fell apart.","O plano desmoronou."],
+["The mist made the hills disappear.","The mist swallowed the hills.","A névoa engoliu os morros."],
+["The light came strongly into the kitchen.","The light poured into the kitchen.","A luz invadiu a cozinha."]
+]
+}
+},
+{
+"name":"At the end of the dock stood a single chair",
+"en":"The end of an English sentence is where the listener expects the news. Put the place or the background first and keep the surprise for last. After a place phrase, verbs like stand, sit, lie or hang can come before the subject. This works for descriptions and stories, rarely for daily chat.",
+"pt":"O fim da frase em inglês é o palco: o que vem por último é o que fica na cabeça. Por isso dá para começar pelo lugar e deixar a surpresa para o final: At the end of the dock stood a single chair. Note que o verbo vem antes do sujeito, coisa que em português é comum (no fim do cais havia uma cadeira) mas em inglês só acontece em casos como esse, depois de um lugar, com verbos como stand, sit, lie, hang. Com pronome não há inversão: Down the hill it ran.",
+"table":[
+["At the end of the dock stood a single chair.","No fim do cais havia uma única cadeira."],
+["Beneath the pier lay the wreck of a small boat.","Embaixo do píer estavam os destroços de um barquinho."],
+["Above the fireplace hung an empty frame.","Acima da lareira havia uma moldura vazia."],
+["In the middle of the clearing sat an old piano.","No meio da clareira estava um piano velho."],
+["Out of the mist came the ferry.","Do meio da névoa surgiu a balsa."],
+["What she painted all winter was one blade of grass.","O que ela pintou o inverno inteiro foi uma folhinha de grama."],
+["On the highest branch it sat.","No galho mais alto ele estava pousado."]
+],
+"traps":[
+["On the wall hung it.","On the wall it hung.","Com pronome como sujeito não há inversão."],
+["In the corner did stand a harp.","In the corner stood a harp.","Essa inversão não usa did: o próprio verbo passa para antes do sujeito."],
+["At the top of the stairs was stood a clock.","At the top of the stairs stood a clock.","Stood sozinho já basta. Was stood não é a forma padrão."]
+],
+"drills":[
+["On the deck ___ three coils of rope and a single wet shoe.",["lay","was lying","has lain it"]],
+["Over the door ___ a brass bell that nobody ever rang.",["hung","hung it","did hang"]],
+["At the far end of the gallery ___ two enormous statues.",["stood","was standing","has stood"]],
+["Out of the fog ___ a voice calling our names.",["came","did come","it came"]],
+["Inside the hollow tree ___ a family of owls.",["lived","did they live","living"]],
+["Down the slope ___ rolled, faster and faster.",["it","did it","was it"]],
+["In the window of the shop ___ the painting I had dreamed about.",["sat","sat it","did sat"]],
+["What stayed with me long after the storm was ___.",["the silence","that the silence","of silence it"]],
+["Beyond the last house ___ nothing but water.",["lay","lay it","it lay"]],
+["Between the two cliffs ___ a bridge no wider than a door.",["stretched","stretching","to stretch"]],
+["A: And then what did you see? B: There, on my own doorstep, ___.",["sat a pelican","did sit a pelican","a pelican did sat"]],
+["Right in front of us, as calm as you like, ___ the biggest ship I have ever seen.",["was","were","being"]]
+],
+"change":[
+{
+"do":["Start with the place and keep the surprise for the end.","Comece pelo lugar e deixe a surpresa para o fim."],
+"items":[
+["A red boat lay under the bridge.",["Under the bridge lay a red boat."]],
+["A tall clock stood in the hall.",["In the hall stood a tall clock."]],
+["A torn flag hung from the mast.",["From the mast hung a torn flag."]]
+]
+},
+{
+"do":["Put the key idea last. Begin with: What surprised me was...","Deixe a ideia principal no fim. Comece com: What surprised me was..."],
+"items":[
+["The silence surprised me.",["What surprised me was the silence."]],
+["The color of the sea surprised me.",["What surprised me was the color of the sea."]],
+["The size of the whale surprised me.",["What surprised me was the size of the whale."]]
+]
+}
+],
+"oral":{
+"do":["Paint it again, starting with the place.","Descreva de novo começando pelo lugar."],
+"items":[
+["A lantern hung above the gate.","Above the gate hung a lantern.","Acima do portão havia uma lanterna."],
+["An old anchor lay on the sand.","On the sand lay an old anchor.","Na areia estava uma âncora velha."],
+["A windmill stood on the hill.","On the hill stood a windmill.","No morro havia um moinho de vento."],
+["A fat seal sat on the steps.","On the steps sat a fat seal.","Nos degraus estava sentada uma foca gorda."],
+["A wooden mask hung beside the door.","Beside the door hung a wooden mask.","Ao lado da porta havia uma máscara de madeira."],
+["A silver key lay inside the shell.","Inside the shell lay a silver key.","Dentro da concha estava uma chave prateada."],
+["A lighthouse stood at the end of the road.","At the end of the road stood a lighthouse.","No fim da estrada havia um farol."],
+["A small girl sat under the piano.","Under the piano sat a small girl.","Embaixo do piano estava sentada uma menininha."]
+]
+}
+}
+],
+"sound":{
+"name":"Reading aloud: groups of words",
+"en":"Read in groups that belong together, not word by word. Pause between groups, not inside them. Each group has one strong word. The place of the pause can change the meaning.",
+"pt":"Ao ler em voz alta, a gente costuma parar onde o fôlego acaba, ou em cada palavra difícil. Marque o texto antes, com um risco onde termina cada ideia. Dentro do grupo, emende as palavras. Em cada grupo, deixe uma palavra mais forte e mais longa. A pausa no lugar errado muda o sentido.",
+"pairs":[
+["The students who passed were happy.","The students, who passed, were happy."],
+["Tom, said Kate, is tired.","Tom said Kate is tired."],
+["What's that in the road ahead?","What's that in the road, a head?"],
+["I left my brother, Davi, a note.","I left my brother Davi a note."],
+["No more coffee.","No, more coffee."],
+["Let's ask Leo.","Let's ask, Leo."]
+],
+"say":["In the morning, the street is gray.","When the tape ends, nobody moves.","His voice, she said, was like a letter left in the rain.","If you listen closely, under the noise of the cups, you can hear him breathe.","Some words had gone soft, some had disappeared, and one, the one that mattered, was perfectly clear."],
+"styles":["pause","pause"]
+},
+"story":{
+"title":"Not like a postcard",
+"text":[
+["This week's story comes from Lucía, who is 29 and lives in Valparaíso, in Chile. Her neighbor Rosa, who is 66, has been blind since she was born. On Sundays the two of them walk down to the port, and Lucía tells Rosa what's there.",""],
+["For a long time she thought she was good at it. The sea was like a mirror. The houses were like a box of crayons. The sunset was like a postcard. One afternoon Rosa stopped on the stairs and said, quite calmly, \"I have never seen a mirror, a crayon or a postcard. I've held a postcard. It was flat and it smelled of drawer.\"",""],
+["Lucía says it hit a nerve. She'd been handing her friend other people's sentences, all of them worn smooth. So she started again, with things Rosa knew. The sea today was a sheet shaken out, over and over. The yellow house was the warm side of bread. The fog was a wet dog that wouldn't leave the room.",""],
+["Some of these failed badly. Rosa said the color blue could not possibly be a cold spoon, and they argued about it for two bus stops. But she began to ask for more. She corrected Lucía, added her own imagery, and announced that the city hall sounded smug.",""],
+["In June, Lucía had the flu and lay in bed with her eyes shut. Rosa came with soup and offered to describe the weather. \"It's like a postcard,\" she said, and waited. Lucía says she has never been so insulted, or laughed so much with a fever.",""]
+],
+"quiz":[
+["What was wrong with Lucía's first descriptions?",["They used things Rosa had never seen.","They were too long for the walk.","They were in a language Rosa didn't speak."],""],
+["What did Lucía do after Rosa stopped her?",["She built images from things Rosa knew","She stopped describing the port","She bought Rosa a postcard"],""],
+["How did Rosa react to the new descriptions?",["She asked for more and argued with some","She accepted every one quietly","She found them all insulting"],""],
+["Why did Rosa say her line about a postcard in June?",["To tease Lucía about her old habit","Because she had finally seen one","Because she had run out of words"],""]
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"The boat in the corner",
+"intro":["A guide in a small art gallery is showing one visitor a painting of a harbor at low tide. The visitor sees something in it that he doesn't. Find out what it is, and whether he changes his mind.","Um guia numa pequena galeria de arte mostra a uma visitante um quadro de um porto na maré baixa. Ela vê no quadro algo que ele não vê. Descubra o que é e se ele muda de ideia."],
+"people":{"Guide":"leo","Visitor":"priya"},
+"before":[
+["low tide","maré baixa"],
+["vessel","embarcação"],
+["anchor","âncora"],
+["pier","píer"],
+["heron","garça"]
+],
+"lines":[
+["Guide","And this one's our pride and joy. Harbor, Early Morning, eighteen ninety-two. Come a bit closer. Take a moment. Let your eye wander.",""],
+["Visitor","Oh. Oh, that's lovely. The mud's shining. You can almost smell it, can't you? Salt and old rope.",""],
+["Guide","Isn't it? Low tide. The water's drawn back, the boats are resting on their sides like tired dogs, and nothing at all is happening.",""],
+["Guide","That's the genius of it. He's painted patience. Look at the heron on the post over there, he hasn't moved in over a century.",""],
+["Visitor","What about the little boat?",""],
+["Guide","Which one? There are seven.",""],
+["Visitor","Bottom right, behind the pier. The green one. It's sinking.",""],
+["Guide","Ha. No, no, it's just sitting lower than the others. It's a smaller vessel, you see. The big ones stick up more.",""],
+["Visitor","Smaller things don't sit lower. They sit smaller. That one's got water up to here.",""],
+["Guide","Please don't point quite so close. The alarm's very sensitive and so is my manager.",""],
+["Visitor","I'm not going to touch it. I'm a very careful person.",""],
+["Guide","That's what the gentleman said last spring, right before he touched it.",""],
+["Visitor","Sorry. But look. All the others are lying on the mud with their anchors showing, and this one's still floating. Or trying to.",""],
+["Guide","Well, there's a channel there. A deeper bit, running alongside the pier. That's where the last of the water goes.",""],
+["Visitor","All right. Then why's it tipping backwards?",""],
+["Guide","It's the perspective.",""],
+["Visitor","With respect, I'm not sure perspective fills a boat.",""],
+["Guide","I've been giving this tour for three years. Twice a day, three times on Saturdays. I think I'd have noticed a shipwreck.",""],
+["Visitor","Would you? Where do you usually stand?",""],
+["Guide","Here. On the left, so people can see.",""],
+["Visitor","So you're between us and the green boat. Come and stand over here.",""],
+["Guide","Huh. All right, from here the back of it is rather low. Lower than I remembered.",""],
+["Visitor","And what's that pale dot next to it?",""],
+["Guide","A highlight. A flick of white paint to catch the light.",""],
+["Visitor","It's got a handle.",""],
+["Guide","It's got a what?",""],
+["Visitor","A tiny curved line on top. It's a bucket. It's floating away.",""],
+["Guide","Oh, no. It is a bucket. Somebody was bailing.",""],
+["Visitor","Bailing?",""],
+["Guide","Scooping water out. You don't do that for fun at six in the morning.",""],
+["Visitor","So where's he gone? The somebody.",""],
+["Guide","There's a man on the steps, here, by the fish baskets. I always call him the sleepy fisherman. He's having a good stretch.",""],
+["Visitor","Both arms straight up, at this hour, facing the houses, with his mouth open? He isn't stretching. He's shouting.",""],
+["Guide","Don't. You're ruining him. That man's been yawning happily since eighteen ninety-two.",""],
+["Visitor","And the heron isn't being patient either. It's looking straight at the boat.",""],
+["Guide","Right, hang on. Give me a second. If he's shouting, then the whole picture changes. It isn't about stillness at all.",""],
+["Visitor","It's about the one minute before everybody wakes up and comes running.",""],
+["Guide","That's good. That's annoyingly good. Do you do this for a living?",""],
+["Visitor","I'm a doctor. I spend my days being told that everything's perfectly fine.",""],
+["Guide","Still, why would a painter hide the whole story in one corner, the size of a thumbnail, and put a heron in the middle?",""],
+["Visitor","Maybe because he was the one on the steps, and he couldn't bear to make it any bigger.",""],
+["Guide","He did keep a boat. I usually tell people that at the very end. He kept a small boat, and one summer he gave up painting it.",""],
+["Visitor","Gave up painting the boat, or painting the actual boat?",""],
+["Guide","I, um. I've always taken it to mean pictures of it. The note just says, never painted her again.",""],
+["Visitor","Never painted her. So there's a her.",""],
+["Guide","Sailors call boats she. It's probably the boat. Probably.",""],
+["Visitor","What color was she?",""],
+["Guide","I don't know. I have honestly no idea.",""],
+["Visitor","So it might not be sinking.",""],
+["Guide","Oh, now you've changed your mind? You can't do that. I've only just changed mine.",""],
+["Visitor","I haven't changed it. I'm saying you can't prove it went down.",""],
+["Guide","Nor that it stayed up. I've got a school group coming at two, and I don't know what I'm going to tell them.",""],
+["Visitor","Tell them to stand on the right.",""]
+],
+"gist":[
+["What does the visitor see that changes the meaning of the painting?",["A small boat in trouble and someone calling for help.","A second painting hidden under the mud of the harbor.","A fisherman asleep in a boat while the tide comes in."],"O que a visitante vê que muda o sentido do quadro?"],
+["How does the guide feel by the end?",["Unsure, because what he has always said may be wrong.","Annoyed, because the visitor keeps setting off the alarm.","Relieved, because he has proved the boat was safe."],"Como o guia se sente no final?"]
+],
+"detail":[
+["What does the guide say the painting is about?",["Patience, with nothing going on.","Danger, with a storm on the way.","Work, with a harbor waking up."],"Sobre o que o guia diz que é o quadro?",0,5],
+["How does the guide first explain the low green boat?",["It's smaller, and it's in a deeper part.","It's older, and its wood is very heavy.","It's closer, so it only seems to be lower."],"Como o guia explica primeiro o barco verde mais baixo?",6,13],
+["Why may the guide never have noticed the problem?",["From where he stands, he blocks that part himself.","The corner of the picture is badly lit at that hour.","He has only been doing the tour for a few weeks."],"Por que o guia talvez nunca tenha notado o problema?",16,21],
+["What does the pale dot turn out to be?",["A bucket drifting away.","A bird sitting on the water.","A mistake made with white paint."],"O que é, afinal, o ponto claro?",22,29],
+["According to the visitor, what is the man on the steps doing?",["Shouting towards the houses.","Stretching after a long night.","Waving at the painter's boat."],"Segundo a visitante, o que o homem nos degraus está fazendo?",32,37],
+["What don't they know about the painter's own boat?",["What color it was.","Whether he had one.","Whether it was small."],"O que eles não sabem sobre o barco do próprio pintor?",41,47]
+],
+"catch":[
+[3,"he hasn't moved"],
+[14,"why's it"],
+[17,"I'd have noticed"],
+[30,"where's he gone"],
+[42,"Gave up painting"],
+[51,"what I'm going to"]
+],
+"fast":[
+[8,"got water up","gót-uá-rer-âp","O t de water soa como um r rápido, e o r final se liga a up."],
+[9,"quite so close","quáit-sôu-clôus","O t de quite fica preso, sem ar, antes do s de so."],
+[25,"got a what","gó-ra-uât","O t de got entre vogais vira um r rápido, e a é só um sonzinho."]
+],
+"talk":[
+["Is there a picture or a place that you saw differently after someone pointed something out?","","There's a family photo from my uncle's wedding that hung in our hall for years. I always saw a happy crowd on the church steps. Then a friend asked why my grandmother was clutching her shoe. Now that's all I can see: everyone beaming, and in the middle of them a small, furious woman standing on one leg. The whole day has fallen apart for me.",""],
+["Do you prefer to be told what a painting means, or to look first? Why?","","I'd rather look first, much as I enjoy a good guide. Once somebody's said the word patience, your eye goes hunting for it and walks right past the bucket. If I look on my own for a few minutes, I may get it completely wrong, but at least the mistake is mine, and then the explanation has something to argue with.",""]
+]
+},
+{
+"kind":"nature documentary",
+"title":"Six hours without the sea",
+"intro":["The narrator of a nature film follows one small pool among the rocks from the moment the sea leaves it until it comes back. Find out who is in danger, and who has been there all along.","O narrador de um filme sobre a natureza acompanha uma pequena poça entre as rochas desde que o mar a deixa até a sua volta. Descubra quem está em perigo e quem esteve ali o tempo todo."],
+"people":{"Narrator":"george"},
+"before":[
+["tide pool","poça de maré"],
+["jellyfish","água-viva"],
+["stranded","encalhado, preso"],
+["shrimp","camarão"],
+["gull","gaivota"]
+],
+"lines":[
+["Narrator","Twenty past six, on a northern shore. The sea is leaving. It goes without any fuss, each wave falling a little short of the last.",""],
+["Narrator","Behind it, in a narrow crack between two black rocks, it forgets something: a tide pool no bigger than a bathtub.",""],
+["Narrator","For the next six hours, this is the whole world. No one can get in. More to the point, no one can get out.",""],
+["Narrator","The first to take stock is a crab. He measures the place sideways, claws raised, like a landlord who strongly suspects damage.",""],
+["Narrator","Under the weed, shrimp hang like slivers of glass. You can see straight through them. So, unfortunately, can almost nobody else, which is the idea.",""],
+["Narrator","Along one wall sits a row of limpets. They have clamped themselves to the rock with all their might, and there they intend to stay.",""],
+["Narrator","In the middle lies a flat brown stone. It is, as far as anyone can tell, a stone.",""],
+["Narrator","It is not an especially handsome stone. Our cameraman sets his spare battery down beside it and thinks no more about it.",""],
+["Narrator","And over here, turning slowly on itself, is a moon jellyfish, about the width of your hand.",""],
+["Narrator","She did not choose this. A jellyfish does not choose much. She drifts where the water takes her, and this morning she drifted an hour too long.",""],
+["Narrator","Nine o'clock. The sun has cleared the cliff, and the pool has begun to shrink.",""],
+["Narrator","It happens far too slowly to watch. You simply notice, now and then, that a rock which was wet is now pale and dry.",""],
+["Narrator","The water grows warmer. As it warms, it holds less air. The shrimp crowd into the one patch of shade.",""],
+["Narrator","The crab, being a practical soul, walks under a ledge and shuts up shop.",""],
+["Narrator","The jellyfish, stranded in the open, has nowhere to walk and nothing to walk with.",""],
+["Narrator","Then a shadow falls across the water. A gull.",""],
+["Narrator","He peers in. The pool holds its breath. He looks at the jellyfish, which is mostly water, and therefore hardly worth his while.",""],
+["Narrator","He looks at the crab's ledge. He taps the brown stone twice with his beak. Nothing. He flies off to bother a family with sandwiches.",""],
+["Narrator","The stone, we should report, has moved roughly the width of a finger. At the time, we put this down to the camera.",""],
+["Narrator","Half past eleven. This is the worst of it. The water is barely deep enough to cover her.",""],
+["Narrator","Her rim, which beat so steadily at dawn, now lifts once, waits, and lifts again.",""],
+["Narrator","We could move her. A cup of water, a few dozen steps to the sea. The camera crew have been arguing about it in whispers for some minutes.",""],
+["Narrator","Our rule is that we do not interfere. Our sound engineer would like it noted that she thinks the rule is stupid.",""],
+["Narrator","Five to twelve. The rim has stopped.",""],
+["Narrator","Far down the beach, something is whispering. A thin white line, moving this way.",""],
+["Narrator","It does not hurry. It has no idea that anyone is waiting.",""],
+["Narrator","On the beach, a small boy asks his father whether it is time to go home. The father says five more minutes.",""],
+["Narrator","The first wave reaches the lower rocks and falls back. The second gets as far as the lip of the pool.",""],
+["Narrator","The third pours in. Cold, bright, full of air. The shrimp shoot out of the shade. The crab opens for business.",""],
+["Narrator","And the jellyfish? She rolls over. She sinks. For a long moment she is only a shape on the bottom.",""],
+["Narrator","And then, there. Once. Twice. She opens like an umbrella in a doorway, and she is away.",""],
+["Narrator","Out over the edge with the next wave, without a backward glance. She has, to be fair, not much to glance with.",""],
+["Narrator","We would like to say that she looked happy. She is a jellyfish. We looked happy enough for both of us.",""],
+["Narrator","Which leaves the brown stone. All day it has sat there. It has been pecked. It has been walked over by the crab.",""],
+["Narrator","Now, as the water closes over it, the stone turns red, unfolds eight arms, and looks directly at us.",""],
+["Narrator","An octopus. Within a yard of our lens for six hours, and not one of us had the faintest idea.",""],
+["Narrator","Our sound engineer says that if we can miss that, we have no business making rules.",""]
+],
+"gist":[
+["What happens to the jellyfish in the end?",["It recovers when the water comes back and swims away.","It's carried to the sea by one of the camera crew.","It's eaten by a gull shortly before the tide returns."],"O que acontece com a água-viva no final?"],
+["What is the big surprise at the end?",["Something they took for a rock was a living animal.","Something they took for dead was only a shadow.","Something in the pool had escaped during the day."],"Qual é a grande surpresa no final?"]
+],
+"detail":[
+["Why is the jellyfish in the pool?",["It stayed too long as it drifted.","It came in to hide from a gull.","It was thrown there by a big wave."],"Por que a água-viva está na poça?",2,9],
+["What changes as the morning goes on?",["The water gets warmer and has less air in it.","The water gets saltier and full of weed.","The water gets colder in the shade of the cliff."],"O que muda ao longo da manhã?",10,14],
+["Why doesn't the gull take the jellyfish?",["It hardly contains anything to eat.","It is hidden under a rocky ledge.","The camera crew frighten him away."],"Por que a gaivota não leva a água-viva?",15,17],
+["What does the crew disagree about?",["Whether they should carry the jellyfish to the sea.","Whether they should go on filming until the evening.","Whether the jellyfish is already dead or only still."],"Sobre o que a equipe discorda?",19,22],
+["How many waves does it take to fill the pool again?",["The third one finally gets in.","The first one is already enough.","The second one covers the rocks."],"Quantas ondas são necessárias para encher a poça de novo?",24,31],
+["What does the sound engineer conclude?",["People who miss so much shouldn't be making rules.","People who film animals should never touch them.","The rule was sensible, since it all ended well."],"A que conclusão a engenheira de som chega?",33,36]
+],
+"catch":[
+[3,"take stock"],
+[5,"they intend to"],
+[11,"which was wet"],
+[21,"have been arguing"],
+[30,"she is away"],
+[36,"if we can"]
+],
+"fast":[
+[1,"bigger than a bathtub","bí-ga-dhen-a-báth-tâb","Than e a saem fraquinhos e grudados em bigger: o peso fica em bigger e bathtub."],
+[16,"worth his while","uâ-thiz-uáil","O h de his costuma sumir, e worth se liga direto em is."],
+[21,"a cup of water","a-câ-pa-uó-ta","Of vira só um a, ligado a cup. Em water, o George, que é britânico, diz um t claro e não pronuncia o r do final."]
+],
+"talk":[
+["Should people who film animals ever step in to help them? Why?","","I'm with the sound engineer, up to a point. If a creature's in trouble because of us, a net or a plastic bag, then of course you help. A tide is a different matter. It was taking water from pools long before anyone had a camera. Still, I doubt I could stand there with a cup in my hand and simply watch.",""],
+["Describe something small that you once watched for a long time. What did you see?","","During a power cut I watched ants carrying a dead beetle up the kitchen wall. It was enormous to them. They'd heave it a few inches, lose their grip, and down it went, and not one of them seemed discouraged. After half an hour I was cheering under my breath. When the lights came back, I honestly resented it.",""]
+]
+}
+],
+"reading":{
+"kind":"literary text",
+"title":"The count",
+"voice":"nina",
+"text":[
+["Ella counted ships. She had done it since she was five, from the round window halfway up the tower, where the stairs paused to catch their breath. A tanker was one. A fishing boat was one. The white ferry that stitched the islands together every morning counted only once, however often it crossed, because it was the same ferry and she was strict about such things.",""],
+["Her father had taught her. 'A keeper doesn't look,' he said. 'Anybody can look. A keeper counts.' He said it the way he said most things, with a knot between his fingers, not raising his eyes. On clear evenings the sea lay flat as a pewter plate as far as the eye could see, and she would call the number down the stairwell, and it would drop to him, turn by turn, and land in the kitchen.",""],
+["This morning he had taken the small boat to the mainland. Lamp oil, flour, a new blade for the saw, and something for her mother that was not to be mentioned. He had kissed the top of Ella's head on the pier and stepped down among the empty crates. 'Back on the afternoon tide,' he said. 'Count me.' She had promised to, though one small boat was hardly worth a number.",""],
+["The afternoon tide came in at its own pace. It climbed the green steps of the dock one at a time, like an old woman with a basket. It covered the third step, then the fourth. Ella, whose count had reached seventeen, ate an apple and counted a barge, a yacht with a brass rail that flashed at her, and two vessels so far out that they were barely pencil marks. Twenty-one.",""],
+["Her mother came out to take in the washing although it was not yet dry. She stood with a wet shirt over her arm and looked south, toward the mainland, and went on looking. Then she pegged the shirt up again. 'What's your number?' she called. It was not a question she had ever asked before. Ella told her. 'And how many of them are little ones?' 'None,' said Ella.",""],
+["The west turned first yellow and then the color of a bruised plum. The gulls, which quarreled all day, stopped quarreling and sat in a row on the roof of the oil shed, every one of them facing the same way. There was no wind at all. The flag hung like a forgotten sock. Far off, under a sky that seemed to have been lowered an inch, the water had begun to breathe, long and slow, lifting the weed and putting it down.",""],
+["'The tide's turned,' said Ella. Her mother, who was cutting bread, said that it had, and continued to cut. She cut the whole loaf. She set two bowls on the table and then a third, and filled the third, and put a plate over it to hold the warmth in. She wound the clock, which had been wound that morning. Twice she opened the door to see about the cat. The cat was under the stove.",""],
+["When the first drops struck the window, her mother dried her hands, one finger after another, and climbed the stairs. Ella had not often seen her do that. They stood together in the lamp room among the great curved lenses, each one as clear and heavy as a block of ice. 'You know how he does it,' her mother said. It was not quite a question. Ella knew. She had watched it done perhaps two thousand times and had never once been allowed to touch.",""],
+["Pump first. Twelve strokes, the handle warm in the place where his hand went. Open the brass tap a quarter turn. Wait, counting, while the oil rose up its narrow vein. Then the match. The first one broke. The second went out. The third caught, and a small blue flower stood up in the dark, trembled, and became all at once a light so fierce that her mother threw up her arm against it.",""],
+["The clockwork took hold. The great lens began to walk its circle, and out went the beam, a long white oar that dipped into the rain and pulled. It passed over the pier, the empty ring where a rope belonged, the backs of the swells coming in one behind another like sheep through a gate. Every twelve seconds it came round. Ella found that she was no longer counting ships.",""],
+["At some hour her mother fell asleep sitting against the wall, still wearing her apron, her mouth a little open. She looked like a stranger, and very young. Ella watched the glass. Outside there was only the roar and the hiss, and the sweep of the light finding water, water, a black rock she had known all her life and did not now recognize, water. Twelve seconds could be an eternity. She discovered that there were five of them in every minute, and that none could be hurried.",""],
+["Toward morning the rain thinned to a gauze. The sea, having shouted itself hoarse, lay heaving and muttering. The sky paled from the bottom upward, pearl over slate. The beam, which had ruled the whole night like a king, grew faint and faintly foolish, a lamp left on in a bright room. She knew that she ought to put it out. Her father always put it out at sunrise, to save the oil.",""],
+["She left it burning. Down in the kitchen the third bowl sat under its plate. The gulls rose from the shed one by one and remembered their quarrel. And at the edge of things, where the night was being folded away, something dark lifted on a swell and was gone, and lifted again, lower and nearer than any tanker, with a thin stroke beside it that flashed and vanished and flashed. Ella put her forehead against the cold pane. She did not call down a number. 'One,' she whispered, and waited to be sure.",""]
+],
+"before":[
+["keeper","faroleiro, guardião"],
+["tide","maré"],
+["pier","píer"],
+["vessel","embarcação"],
+["beam","facho de luz"],
+["swell","ondulação, vaga"]
+],
+"gist":[
+["What is really happening during this day and night?",["A girl and her mother are waiting for a late boat.","A girl is taking an exam to become a keeper.","A mother and daughter are preparing to leave the island."],"O que está realmente acontecendo durante esse dia e essa noite?"],
+["How does the text mostly tell us that the mother is worried?",["Through small things she does and repeats","Through long speeches about the danger","Through the neighbors who come to help"],"Como o texto mostra, principalmente, que a mãe está preocupada?"]
+],
+"detail":[
+["Why does the ferry count only once?",["Ella insists that each ship be counted one time.","The father says ferries are not real ships.","It is too small to be seen on most trips."],"Por que a balsa conta só uma vez?",0],
+["What does the mother mean by asking about 'little ones'?",["She wants to know if his boat has been sighted.","She wants to know if any children are sailing.","She wants to test how well Ella can count."],"O que a mãe quer saber ao perguntar pelos 'pequenos'?",4],
+["Why is it strange that the mother opens the door to look for the cat?",["The cat is indoors, so she is looking for someone else.","The cat never goes out when the weather is bad.","The door has been locked since early that morning."],"Por que é estranho a mãe abrir a porta para procurar o gato?",6],
+["What makes lighting the lamp a turning point for Ella?",["She does for the first time what only her father did.","She learns that her mother had lit it every night.","She finds that the lamp has been broken for months."],"Por que acender a lâmpada é um momento decisivo para Ella?",7],
+["In the ninth paragraph, what is the 'small blue flower'?",["The first flame of the lamp","A painted mark on the lens","A plant growing in the window"],"No nono parágrafo, o que é a 'pequena flor azul'?",8],
+["Why does Ella leave the lamp burning after sunrise?",["She is not ready to stop guiding her father home.","She does not know how the lamp is turned off.","Her mother told her the oil no longer mattered."],"Por que Ella deixa a lâmpada acesa depois do nascer do sol?",12],
+["What has probably happened when Ella says 'One'?",["She has seen what may be her father rowing back.","She has started a new count of the large ships.","She has noticed the ferry making its first trip."],"O que provavelmente aconteceu quando Ella diz 'Um'?",12]
+],
+"truth":[
+["The father said he would return in the afternoon.","","true","He said he would be back on the afternoon tide."],
+["Ella had lit the lamp by herself many times before.","","false","She had watched it done but had never been allowed to touch it."],
+["The father has been late from the mainland before.","","not said","The text never tells us whether this has happened on other days."],
+["The first match was enough to light the lamp.","","false","The first broke, the second went out and the third caught."],
+["The mother fell asleep upstairs during the night.","","true","She fell asleep sitting against the wall of the lamp room."]
+],
+"guess":[
+["pewter",1,["a dull gray metal","a soft green cloth","a kind of rough wood"]],
+["pegged",4,["fastened on a line","folded into a basket","thrown to the ground"]],
+["hoarse",11,["with a rough, tired voice","completely calm and silent","as big as it could become"]],
+["pane",12,["a sheet of window glass","a rail beside the stairs","a part of the oil pump"]]
+],
+"talk":[
+["Which image in the text stayed with you, and what did it tell you?","","For me it's the third bowl with a plate over it. Nobody says 'I'm scared' anywhere, yet that bowl says it better than any speech could. The mother is behaving as if he's merely a bit late for supper, and as long as the food stays warm, that version is still true. I found it much more moving than the storm itself, which is odd.",""],
+["Have you ever waited for someone who was very late? What did you do with yourself?","","Yes, my sister once, coming home on a night bus with a dead phone. I didn't do anything heroic. I cleaned a kitchen that was already clean, and I kept opening the window as though that would bring the bus. What I remember is being angry with her in advance, so that I'd have something to feel besides worry. When she walked in, the anger vanished completely.",""]
+]
+},
+"writing":{
+"kind":"museum label and description",
+"title":["A label that makes visitors look twice","Uma legenda que faz o visitante olhar de novo"],
+"situation":["Nina is helping with a small photo show at a community center. She writes the label and the short text that will hang beside one photograph.","A Nina está ajudando numa pequena exposição de fotos num centro comunitário. Ela escreve a legenda e o texto curto que vão ficar ao lado de uma das fotografias."],
+"model":[
+["Give the label facts: title, maker, year, material.","Dê os dados da legenda: título, autor, ano, material.","Washing Day, Salvador. Photograph by an unknown neighbor, about 1987. Color print, lent by the Garcia family."],
+["Say what everyone sees first.","Diga o que todo mundo vê primeiro.","At first this is a picture of laundry. White sheets hang on lines strung across a steep street, and they take up nearly everything. The afternoon pours in from the left and turns them the color of the inside of a shell. A yellow wall, a blue door and half a bicycle are all that the sheets allow us. You can almost hear them snap in the wind and smell the soap, and most visitors, satisfied, move on to the next frame."],
+["Lead the eye to the detail that changes the picture.","Leve o olhar até o detalhe que muda a foto.","Now look along the bottom edge. Under the third sheet stand two bare feet, up on their toes. Whoever owns them is very small and, one suspects, convinced of being completely hidden. A few steps up the hill, a woman's hand holds a clothespin. The hand has stopped in midair. She has noticed. Her wrist is wet to the elbow, and the basket beside it is still half full. This, evidently, is not the moment she would have chosen."],
+["Say what you cannot see, and end by giving the visitor something to do.","Diga o que não se vê e termine dando ao visitante algo para fazer.","We never see either face. We can't say whether she is about to laugh or to shout about muddy fingers. The family disagrees: one daughter remembers a game, her brother remembers trouble. The photograph takes neither side. It holds the last quiet second, the one before somebody moves and a clean sheet, very possibly, ends up on the ground. Stand in front of it a little longer than you meant to, and decide which it will be."]
+],
+"modelPt":"",
+"phrases":[
+["At first this is a picture of...","À primeira vista, esta é uma imagem de..."],
+["Now look at...","Agora olhe para..."],
+["In the foreground, ...","Em primeiro plano, ..."],
+["Just out of sight, ...","Fora do nosso campo de visão, ..."],
+["The light pours in from...","A luz entra em cheio por..."],
+["One suspects that...","Desconfia-se que..."],
+["We never learn whether...","Nunca ficamos sabendo se..."],
+["Lent by...","Emprestado por..."]
+],
+"correct":[
+["In the first plan, we see two bare feet.",["In the foreground, we see two bare feet.","In the foreground, we can see two bare feet."],"Primeiro plano é foreground. First plan quer dizer primeiro projeto."],
+["The photograph was taken by an unknown neighbor in about the year of 1987.",["The photograph was taken by an unknown neighbor in about the year 1987.","The photograph was taken by an unknown neighbor in about 1987.","The photograph was taken by an unknown neighbor in around 1987.","The photograph was taken by an unknown neighbor around 1987.","The photograph was taken by an unknown neighbor about 1987.","The photograph was taken by an unknown neighbor around the year 1987.","The photograph was taken by an unknown neighbor about the year 1987.","The photograph was taken by an unknown neighbor in around the year 1987."],"Não se usa of entre year e o número."],
+["The woman seems be surprised.",["The woman seems to be surprised.","The woman seems surprised."],"Depois de seem vem to be ou direto o adjetivo."],
+["Have a blue door behind the sheets.",["There is a blue door behind the sheets.","There's a blue door behind the sheets.","It has a blue door behind the sheets."],"Para dizer que há algo, use there is; o nosso tem não vira have sem sujeito."],
+["The more you look, more you see.",["The more you look, the more you see."],"As duas partes levam the: the more..., the more..."],
+["The light makes the sheets to look like shells.",["The light makes the sheets look like shells."],"Depois de make com objeto vem o verbo sem to."]
+],
+"change":[
+{
+"do":["Put the important thing last. Start with the place.","Coloque o mais importante no fim. Comece pelo lugar."],
+"items":[
+["A small child stands behind the sheet.",["Behind the sheet stands a small child."]],
+["An empty chair waits in the doorway.",["In the doorway waits an empty chair."]],
+["A single boat lies at the bottom of the hill.",["At the bottom of the hill lies a single boat."]]
+]
+},
+{
+"do":["Use one strong verb instead of the weak phrase. Use: pours, swallows, climbs.","Use um verbo forte no lugar da expressão fraca. Use: pours, swallows, climbs."],
+"items":[
+["The light comes strongly through the window.",["The light pours through the window.","The light pours in through the window."]],
+["The fog makes the church disappear completely.",["The fog swallows the church.","The fog swallows up the church."]],
+["The street goes steeply up the hill.",["The street climbs the hill.","The street climbs up the hill.","The street climbs steeply up the hill.","The street climbs the hill steeply."]]
+]
+}
+],
+"plan":[
+["What is the title, who made it, and when?","Qual é o título, quem fez e quando?"],
+["What does a visitor see in the first second?","O que o visitante vê no primeiro segundo?"],
+["Which small detail changes the meaning of the whole picture?","Que detalhe pequeno muda o sentido da imagem inteira?"],
+["What happened just before, or what is about to happen?","O que aconteceu logo antes, ou o que está para acontecer?"]
+],
+"task":["Choose a photo or a painting you know well, perhaps from your own home. Write a museum label and a short description that will make a visitor look twice.","Escolha uma foto ou um quadro que você conhece bem, talvez da sua própria casa. Escreva uma legenda de museu e uma descrição curta que façam o visitante olhar de novo."],
+"length":[220,300],
+"use":["At first","look","light","whether","We"],
+"check":[
+["Does the label give title, maker, year and material?","A legenda traz título, autor, ano e material?"],
+["Do you move from the obvious to the detail?","Você vai do óbvio até o detalhe?"],
+["Are there strong verbs instead of a pile of adjectives?","Há verbos fortes em vez de uma pilha de adjetivos?"],
+["Is there one fresh image of your own, not a tired one?","Há uma imagem sua, nova, e não um clichê?"],
+["Does the ending leave the visitor something to decide?","O final deixa algo para o visitante decidir?"]
+],
+"sample":"The Kite, Curitiba.\nPhotograph by Rosa Lee, 2009.\nDigital print, from the artist's kitchen wall.\n\nAt first there seems to be nothing to look at. A boy of six or seven stands in the middle of a flat green field, leaning backward, both fists clenched against his chest. The sky takes up three quarters of the print and is perfectly empty. Visitors often ask whether something has been cut off. Nothing has.\n\nLook at the grass around his shoes, all of it pressed flat in one direction, and at the hair standing straight up on his head. Then find the string. It is so thin that the light catches only a short piece of it, rising from his hands at a steep angle, and a little higher it is gone. Somewhere far above the frame, something is pulling hard.\n\nHis mother says she could have stepped back and fitted the kite in. She decided against it. We therefore have to take its existence on trust, from the set of his mouth and the heels digging into the earth. It may be red. It may have a tail made from an old shirt. The boy, who is now grown up and works as a dentist, insists that it was enormous, and that it got away a minute later.\n\nBefore you move on, look once more at his hands, and ask yourself what you were holding as tightly as that when you were seven.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["A knot on a hook","Um nó num gancho"],
+"partner":"priya",
+"name":"Priya",
+"place":["On a trip, you and Priya stop in front of a sculpture: a huge knot of old rope on a brass hook.","Numa viagem, você e Priya param diante de uma escultura: um nó enorme de corda velha num gancho de latão."],
+"goal":["Explain exactly what the piece does to you and why, even if she disagrees.","Explique exatamente o que a obra provoca em você e por quê, mesmo que ela discorde."],
+"swap":["Point at the giant rope knot, doubt it means eternity, and ask their honest reaction.","Say it looks like something on a dock. Ask them to show what they mean.","Ask if the room creates the effect, since in a shed nobody would notice it.","Praise their argument. Mock the museum card, which calls it a questioning of tension.","Accept that, but say art needs skill. Your uncle, an onion seller, could tie it.","Ask what it's for if it isn't pretty. Say you couldn't have it at home.","Call them over to see a shadow like a bent person. Ask if that changes anything.","Refuse to buy it, but admit staying far longer than planned. Ask what that shows.","Forbid them to look happy. Promise to win the argument about a soup painting downstairs."],
+"turns":[
+["Now look at this. A great big knot of rope. Somebody's about to tell me it's about eternity. What does it do to you, honestly?","",["Say honestly what it makes you feel.",""],"To be honest, it makes me a bit tense. It looks like something that was pulled and pulled until it gave up.",""],
+["Hm. I see a thing I'd trip over on a dock. Where exactly are you getting all that from? Show me.","",["Point to a detail that gives you that impression.",""],"Look near the top, where the fibers are fraying. That's where all the weight goes, and you can almost hear it creak.",""],
+["All right, I'm looking. But isn't that just the room? Leave it in a shed and you'd walk straight past it.","",["Say whether the setting matters, and why.",""],"Maybe I would, and that's rather the point. Being alone against a white wall gives me permission to stare at it.",""],
+["That's a better argument than the little card makes. Have you read it? 'An interrogation of tension.' Honestly.","",["Say what you'd write on the card instead.",""],"I'd just put, 'Think of the last thing you couldn't untie.' People can do the interrogating themselves.",""],
+["Hm. I could live with that. Still, art ought to take some skill. My uncle could've tied that, and he sold onions.","",["Grant her something and hold your ground on the rest.",""],"Granted, he could probably tie it. But he didn't think of hanging it where it'd make two people argue.",""],
+["Very well. Try this, then. If it isn't beautiful, what's it for? I couldn't bear it in my house.","",["Say whether art has to be beautiful or easy to live with.",""],"I wouldn't want it in my bedroom either. Still, some things are worth meeting once without having to live with them.",""],
+["Oh. Come round this side. From here the shadow on the wall looks like somebody bent over. That changes things, doesn't it?","",["Say how the shadow affects your reading of the piece.",""],"It does, a lot. From the front it was effort. Now it looks like what's left of a person after the effort.",""],
+["I still wouldn't buy it. Yet I've been standing here ten minutes, which is ten more than I intended. What does that tell you?","",["Answer with tact and without gloating.",""],"It tells me you're a generous viewer. You complain the whole way, but you don't actually leave.",""]
+],
+"end":["Don't you dare look pleased. There's a painting of a soup bowl downstairs, and I intend to win that one.",""]
+},
+{
+"title":["Be my eyes","Seja os meus olhos"],
+"partner":"nina",
+"name":"Nina",
+"place":["You've reached a mountain top. Nina's at home with a sprained ankle, on the phone. It's getting dark.","Você chegou ao alto de uma montanha. Nina está em casa com o tornozelo torcido, no telefone. Está escurecendo."],
+"goal":["Make her see the view before the battery and the light run out.","Faça com que ela veja a paisagem antes que acabem a bateria e a luz."],
+"swap":["Say you're on the sofa with ice. Ask what they see first from the top.","Love it. Ask how far the view goes, with something to compare it to.","Ask for colors now, and threaten to hang up if you only hear blue and green.","Say the call is breaking up. Ask quickly what is moving out there.","Ask about sounds. Say you only hear wind and their heavy breathing.","Ask quickly how the fading light is changing everything right now.","Say you'll draw this later. Ask for something small near their feet.","Warn that their phone is beeping. Ask how it feels, in just one sentence.","Say you've got it all. Tell them to get down before dark, as the call drops."],
+"turns":[
+["I've got you, barely! You're up there and I'm on the sofa with an ice pack. So start talking. What's the very first thing you see?","",["Say what hits you first.",""],"Clouds, but underneath me. There's a whole floor of them, and two dark peaks poking through like knees in a bath.",""],
+["Ooh, I love it already. Now I want the size. How far does it go? Give me something to measure it with.","",["Show the distance with a comparison.",""],"The town down there is no bigger than a handful of rice, and the land carries on long after it's gone.",""],
+["Okay, I'm getting there. Colors now, and please don't just tell me blue and green, or I'll hang up.","",["Describe the colors precisely.",""],"The far hills are the color of a faded work shirt, and the sky's gone like the inside of a peach.",""],
+["Lovely. Hang on, you're breaking up. Tell me quickly what's moving. Something must be moving.","",["Describe movement with strong verbs.",""],"A hawk's just sliding sideways on the wind, and the cloud is spilling over the ridge like milk boiling over.",""],
+["And the sound? All I can hear is wind and you puffing like an old accordion.","",["Describe what you hear, or the silence.",""],"If you take away the puffing, there's almost nothing. One dog, very far down, barking at the whole valley.",""],
+["The light's going, isn't it? What's it doing to everything right this second? Paint fast.","",["Describe how the light is changing.",""],"It's climbing. The valleys have already filled with shadow, and only the very tips are still lit, one going out after another.",""],
+["I'm going to draw this later, so I need something in the foreground. Something small, right by your feet.","",["Pick one small thing close to you and describe it.",""],"There's a tiny yellow flower wedged in a crack, shaking madly and clearly refusing to be impressed by any of this.",""],
+["Your phone's beeping, so this is the last one. How does it feel, in a single sentence? Make it count.","",["Sum up the feeling in one memorable sentence.",""],"It feels like being let in on something that goes on every evening without caring whether anyone turns up.",""]
+],
+"end":["Got it, I've got all of it. Now get down from there before dark, and watch your... Hello? Hello?",""]
+}
+],
+"fluency":{
+"questions":[
+["Are you a sea person or a mountain person?","","Sea, though mostly from the edge. I like something enormous to look at as long as it doesn't come any closer.",""],
+["What's the sky doing where you are?","","Sulking. It's that flat, pale gray that can't make up its mind, so you take an umbrella and resent it all day.",""],
+["Is there a painting or picture you keep going back to?","","A cheap print of a yellow boat in my dentist's waiting room. I've studied it in real terror for years.",""],
+["Which smell takes you straight back to childhood?","","Wet cement. The sidewalk outside our house was always being fixed, and one whiff and I'm five, wanting to put my hand in it.",""],
+["Do you take photos of sunsets?","","Every single time, and every single time it comes out like a fried egg. I never learn.",""],
+["What kind of weather suits your mood best?","","The half hour before a storm, when the wind picks up and everyone's running to get the washing in.",""],
+["If you could hang anything on your wall, what would it be?","","A huge old map with the sea monsters still on it. I like a map that admits it doesn't know.",""],
+["What's the most beautiful ugly thing you know?","","The cranes at the port at night. By day they're just machinery, but lit up they look like patient animals.",""]
+],
+"talk":{
+"topic":["A view I'll never be able to photograph properly","Uma vista que eu nunca vou conseguir fotografar direito"],
+"points":[
+["Where you see it from","De onde você a vê"],
+["What's in it, in a few sharp details","O que aparece nela, em poucos detalhes precisos"],
+["What the camera always misses","O que a câmera sempre perde"],
+["Why it matters to you","Por que ela importa para você"]
+],
+"useful":[
+["As far as the eye can see...","Até onde a vista alcança..."],
+["The light does something odd.","A luz faz uma coisa estranha."],
+["It comes out looking like...","Na foto fica parecendo..."],
+["What you can't capture is...","O que não dá para captar é..."],
+["It gets me every time.","Me pega toda vez."]
+],
+"model":"From the back window of the laundry where I work, you can see about a hundred roofs going down to the river. I'm Rosa, I'm forty-three, and I've tried to photograph it, oh, dozens of times. It's nothing special. Water tanks, washing lines, one mango tree shoving its way up between two walls. But around half past five the sun gets in under the clouds, and every tank turns gold, one after another, like somebody going round switching them on. A man three roofs down flies a red kite. I don't know him. In the photos he's a dot and the gold looks like rust. What the phone can't get is that it's moving, and that I've got about four minutes before the machines beep. That's probably the whole secret. If I could sit and stare at it all afternoon, I expect I'd find it rather dull. I've stopped taking the pictures, mostly.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Describe your first day at a new school or club without using any tired phrases.",
+"pt":"Descreva seu primeiro dia numa escola ou num grupo novo sem usar frases batidas.",
+"ask":["What did the place sound like?","How did you feel when you walked in?","Who do you remember most, and why?"],
+"model":"The first thing I remember is the noise. It was like a drawer full of spoons falling down the stairs. I walked in holding my bag in front of me, as if it were a shield, and then I thought, no, that's a cliché. I was holding it like a hot dish I had to put down somewhere. When I try to paint a picture of the room, all I get is shoes, because I was looking down. The person I remember most is a girl with green laces. She didn't say much, but the way she moved her backpack off the chair was more eloquent than any welcome speech. That little thing sparked our whole friendship. I can still see those laces."
+},
+"adult":{
+"task":"Describe your job to someone so that they can see, hear and smell it.",
+"pt":"Descreva seu trabalho para alguém de um jeito que a pessoa veja, ouça e sinta o cheiro.",
+"ask":["What do you see when you arrive at work?","What's the hardest part, in one image?","What would surprise me about it?"],
+"model":"I run the front desk at a clinic, so the day starts with the smell of hand gel and wet umbrellas. At eight the phone wakes up like a hungry baby and doesn't sleep again until noon. The hardest part is Monday. I drown in forms, and every one has a blank where the phone number should be. What would surprise you is the quiet people. A man once sat for an hour turning his hat around, and that hat told me more than his file. I try to weave these small things into my notes, but my boss says cut to the chase. He's a man of few words, and most of them are about the printer. I've started to hear him in my sleep, like a dripping faucet."
+},
+"role":["a writer with a page full of clichés","a strict but friendly editor","turn three tired phrases into images from real life"]
+},
+"write":["Describe a place you know well using one simile and one metaphor of your own.","Descreva um lugar que você conhece bem usando uma comparação e uma metáfora suas.","My aunt's kitchen is a radio station that never closes. The blender does the traffic report, the pressure cooker gives urgent news, and my aunt talks over both of them. The table has a short leg, so every glass of juice leans toward my uncle as if it liked him better. In the afternoon the light comes through the lace curtain and lies on the floor like spilled flour. I have vivid memories of sitting under that table, listening. I learned there who had a new boyfriend, who owed whom, and which cousin had dyed the dog. It smells of garlic, coffee and the plastic of the tablecloth, and no perfume in the world is more evocative."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"The other bank",
+"voice":"nina",
+"sofar":["The two hundred and six letters come from Anni, an old woman across the river, and a neighbor secretly carried them for seventy years. One of them says: I will never forgive you for what you did.","As duzentas e seis cartas são de Anni, uma velha senhora do outro lado do rio, e uma vizinha as levou em segredo por setenta anos. Uma delas diz: nunca vou te perdoar pelo que você fez."],
+"text":[
+["I spent Friday night reading with a plan. I wanted a full name, an age and a motive before I knocked on anybody's door. What I got was Anni, once, in 1962, at the bottom of a complaint about mice. I got the date of her mother's death, 1990, followed by three months with no letters at all. I got the fact that she kept bees, lost them and blamed my grandfather's truck. About the thing that couldn't be forgiven I got nothing, except that she returned to it every few years, the way your tongue goes back to a bad tooth.",""],
+["Once there had been a ferry, then there had been Cida's canoe, and now there was Rafael's motorboat, which belonged to the company and had the blue shape of the future lake painted on its side. He agreed to take me across on Saturday, on condition that I didn't tell his supervisor, who believed that boats were for measuring.",""],
+["\"Are you visiting structure two hundred and nine?\" he asked, pulling the cord.",""],
+["\"I'm visiting a person.\"",""],
+["\"She told me she was dead.\"",""],
+["\"Did you believe her?\"",""],
+["\"I left a brochure.\"",""],
+["The river was brown and fast, and the fog was coming off it in long rags. From the middle I could see both banks at once, which I hadn't done since I was a child. On our side, the village: the chapel with its tin roof, the school that was already boarded up, the old mill wheel lying in the weeds, my grandmother's blue shutters. On the other side, only the pines, black and flat on top, holding up the sky like a row of waiters with trays.",""],
+["Somewhere under us, in eleven weeks, a heron would be looking for the sandbar it stood on, and there'd be no sandbar. I looked for something sensible to think instead.",""],
+["\"My grandmother came from a town like that,\" said Rafael over the motor. \"Also flooded. A different company.\"",""],
+["\"Does she miss it?\"",""],
+["\"She says she does. When she lived there, she said it was a hole.\" He wiped the spray off his tablet with his scarf, tenderly. \"In the low season you can see the top of the church. She makes us drive five hours to look at it, and then she stays in the car.\"",""],
+["\"What happens to her house?\" I asked. \"If she's dead.\"",""],
+["\"Nothing. That's the funny part. The water stops forty meters below her porch. She isn't getting a cent. She's getting a lake view.\"",""],
+["The path up was steep and red and smelled of crushed leaves. Halfway, I rehearsed. I wanted my German to be good. It is good; people have paid for it. I prepared a greeting, an introduction and a delicate reference to the letters, with a subjunctive in it.",""],
+["A brown dog lay across the top step like a sack of rice. He looked at me, decided that getting up would set a precedent, and went back to sleep. Behind him, in a chair, sat a very small woman in a very large man's cardigan, shelling beans into a bowl in her lap. She must have watched us all the way over. She didn't look up.",""],
+["I delivered my greeting. I delivered the introduction. I was approaching the subjunctive when she said, in Portuguese, \"I don't speak that.\"",""],
+["\"You write it beautifully.\"",""],
+["\"I don't know what you mean.\"",""],
+["\"Two hundred and six times.\"",""],
+["Her hands stopped. It was only for a second, and then another bean went into the bowl. \"You're Rosa's girl's girl,\" she said. \"You've got her chin. It's not a chin I was fond of.\"",""],
+["\"I'm Helena.\"",""],
+["\"You scream.\"",""],
+["\"Not since 1973.\"",""],
+["It was strange to hear my grandmother's kind of Portuguese coming out of another face. She had the same flat, unhurried way of putting a sentence down, like somebody laying a plate on a table. She swallowed the ends of the same words. If I had shut my eyes, I'd have thought I was being told off at home.",""],
+["Something happened at the side of her mouth. She didn't allow it to go any further. \"Sit down if you're going to sit,\" she said. \"Not there. That's Minister's.\" Minister was the dog.",""],
+["I sat on an upturned crate. From her porch the view took my breath away, and I resented it, having come up with other plans for my breath. You could see the whole bend of the river, silver where the sun had got at it, and every roof in the village, and very clearly, dead center, my grandmother's kitchen window. You could have counted the panes. There were six.",""],
+["She didn't offer coffee. In this valley that is as good as a declaration of war; people here would give coffee to a burglar and ask him if he'd eaten. I had brought a jar of plum jam from my grandmother's top shelf, the last one, with a label in her capitals. I'd meant it as a clever move. I set it on the floor between us.",""],
+["Anni read the label. She read it for much longer than one word takes. Then she pushed the jar back toward me with her foot, without any hurry, until it touched my shoe. \"Three winters old,\" she said. \"She always boiled it too long.\"",""],
+["\"You flashed your lamp,\" I said. \"The night I came.\"",""],
+["\"My electricity is bad.\"",""],
+["\"Twice?\"",""],
+["\"It's very bad.\" She shook the beans level in the bowl. \"I thought it was somebody else. I'm old. At night you think things.\"",""],
+["There was nothing to say to that, so we listened to the dog. Through the open door behind her I could see a neat, poor room: a bed with a crocheted cover, a calendar from a seed store, a shelf of jars, a small black wood stove that had lost a leg and stood on a brick. No photographs anywhere. On the floor beside the bed was a hat box tied with string.",""],
+["\"I haven't come to upset you,\" I said.",""],
+["\"Then you're doing it for free.\"",""],
+["\"I want to know who you are. She told us she had no sister.\"",""],
+["\"She hadn't.\"",""],
+["\"You called her that.\"",""],
+["\"I was a child. Children call things. I called a chicken Frederick.\" She picked out a bad bean and threw it over the rail with real violence.",""],
+["I tried a different door. I'm told it's a gift of mine, finding the second word when the first one won't serve. \"Did you hate her?\"",""],
+["Anni thought about this much longer than I liked. A boat horn sounded below; Rafael, getting cold. \"Hate is a lot of work,\" she said at last. \"Yes. I did it.\"",""],
+["\"Because of what she did?\"",""],
+["\"What do you know about what she did?\"",""],
+["\"Only that you won't forgive it.\"",""],
+["\"That's right. I won't.\" She said it comfortably, the way you'd say that you don't eat liver. \"And she never asked me to. You can write that down, since you're a writer.\"",""],
+["\"A translator.\"",""],
+["\"Worse.\"",""],
+["I have been insulted by clients, by an ex-husband and by a judge. None of them did it with such evident enjoyment. I found, to my surprise, that I didn't want to leave.",""],
+["\"And these?\" I had one with me, the 1951 one, in a clear plastic sleeve, the way I'd carry a client's birth certificate. I held it where she could see it. It was, I thought, rather like showing a warrant.",""],
+["She didn't take it. She looked at the four squares, at the two places where the pen had gone through, and her mouth worked. For that moment she wasn't ninety-five. She was twenty-one, with a sore hand and a candle, and very angry. It lasted as long as a match. \"That's a private paper,\" she said. \"You've no business carrying it around in a bag.\"",""],
+["\"So you can read it.\"",""],
+["\"I can see it's private. Anybody could. Look at the holes.\"",""],
+["I stood up. The horn went again. At the top of the path her voice came after me, and for the first time there was something in it that wasn't armor. \"The stove,\" she said. \"Is it still there?\"",""],
+["\"In the kitchen? Of course it is. Green door and all.\"",""],
+["\"Does it still smoke, if you forget the handle on the pipe?\"",""],
+["I stopped with my foot in the air. My grandmother never let a visitor past the kitchen table, and she never let anyone touch that handle. \"How do you know about the handle?\"",""],
+["Anni bent over her bowl. The beans were all shelled, but she went on moving her fingers through them. \"You've been to school,\" she said. \"You've had all those lessons. Don't ask me. Go to the registry in Porto Alto and ask who owned your house in 1941.\"",""],
+["\"My family did. It's been ours for generations.\"",""],
+["For the first time that morning she laughed. It was a dry, high sound, and it woke the dog. She was still laughing when I reached the trees, and I could hear it, or thought I could, when Rafael pulled the cord.",""]
+],
+"words":[
+["rehearsed","ensaiei","practiced something before doing it for real"],
+["subjunctive","subjuntivo","a verb form used for wishes and imagined situations"],
+["set a precedent","abrir um precedente","do something once so that people expect it again"],
+["crate","caixote","a wooden box for carrying things"],
+["panes","vidraças","the separate pieces of glass in a window"],
+["registry","cartório de registro","the public office that records who owns land and houses"]
+],
+"quiz":[
+["Why won't Anni get any money from the company?",["The water won't reach her house","She has told them that she died","Her house belongs to another family"],"Por que a Anni não vai receber dinheiro da empresa?",13],
+["How does Anni react to Helena's careful German?",["She claims that she doesn't speak the language","She praises the accent and corrects the grammar","She answers politely with a subjunctive of her own"],"Como a Anni reage ao alemão caprichado da Helena?",16],
+["What does Helena see clearly from Anni's porch?",["Her grandmother's kitchen window","The place where the dam is being built","The road that leads to Porto Alto"],"O que a Helena vê claramente da varanda da Anni?",26],
+["How does Anni say she felt about Helena's grandmother?",["She admits that she went to the effort of hating her","She insists that she never thought about her at all","She says that she missed her from the first day"],"Como a Anni diz que se sentia em relação à avó da Helena?",41],
+["Why is Helena shocked by the question about the handle?",["Only somebody who knew that kitchen well could ask it","She has never noticed that the stove has a handle","Rafael had warned her not to talk about the stove"],"Por que a Helena fica espantada com a pergunta sobre a alavanca do cano?",56]
+],
+"next":["What do you think Helena will find at the registry?","O que você acha que a Helena vai encontrar no cartório?"]
+}
 }

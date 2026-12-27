@@ -1,29 +1,84 @@
 {
 "id":"c1-03",
-"can":[["give honest feedback without hurting anyone","dar uma opinião sincera sem magoar"],["sound less direct when you disagree or criticize","soar menos direto ao discordar ou criticar"],["say that something is approximate or not certain","dizer que algo é aproximado ou incerto"]],
+"voices":{"wa":"priya","fm":"priya"},
+"can":[
+["give honest feedback without hurting anyone","dar uma opinião sincera sem magoar"],
+["sound less direct when you disagree or criticize","soar menos direto ao discordar ou criticar"],
+["say that something is approximate or not certain","dizer que algo é aproximado ou incerto"]
+],
+"first":22,
 "words":[
-["kind of","meio que, um pouco","I'm kind of tired, so I'll stay home.","a little, in some way"],
-["sort of","tipo, mais ou menos, meio que","It's a sort of soup, but you eat it cold.","something like, in a way"],
-["somewhat","um tanto, um pouco","The second test was somewhat easier than the first.","to some degree"],
-["fairly","razoavelmente","The hotel was fairly clean, but not perfect.","more than a little, less than very"],
-["slightly","ligeiramente, um pouco","Can you move slightly to the left?","just a little"],
-["roughly","aproximadamente, mais ou menos","The trip takes roughly two hours.","about, not exactly"],
-["more or less","mais ou menos","The work is more or less finished.","almost, or about"],
-["or something","ou coisa assim","Let's get a sandwich or something.","or a similar thing"],
-["and so on","e assim por diante","Bring your documents: passport, tickets and so on.","and other similar things"],
-["tend to","ter a tendência de","I tend to talk too fast when I'm nervous.","to usually do something"],
-["as far as I know","até onde eu sei","The store is still open, as far as I know.","I think so, but I'm not certain"],
-["arguably","pode-se dizer que","She's arguably the best player on the team.","many people could defend this idea"],
-["presumably","presumivelmente, imagino que","His car is gone, so presumably he left.","probably, judging by what we know"],
-["constructive","construtivo","My teacher's comments were constructive, so I knew what to fix.","helpful for making something better"],
-["feedback","retorno, opinião","Can I have some feedback on my presentation?","comments on how good something is"],
-["tone down","suavizar, pegar mais leve","You should tone down that email before you send it.","to make something less strong"],
-["sugarcoat","dourar a pílula","I can take it, so please don't sugarcoat the bad news.","to make bad news sound nicer"],
-["spare someone's feelings","poupar os sentimentos de alguém","I said I liked the gift to spare her feelings.","to avoid hurting someone"],
-["give or take","com uma margem pra mais ou pra menos","He's forty, give or take a year.","approximately"],
-["it could use","ficaria melhor com","The bike still works, but it could use new tires.","it would be better with"],
-["room for improvement","espaço para melhorar","Your writing is clear, but there's still room for improvement.","it can get better"],
-["fair enough","justo, tá certo","You want to leave early? Fair enough.","I accept that reason"]
+["kind of","meio que, um pouco","I'm kind of tired, so I'll stay home.","a little, in some way","Tô meio cansado, então vou ficar em casa."],
+["sort of","tipo, mais ou menos, meio que","It's a sort of soup, but you eat it cold.","something like, in a way","É tipo uma sopa, mas se come fria."],
+["somewhat","um tanto, um pouco","The second test was somewhat easier than the first.","to some degree","A segunda prova foi um tanto mais fácil que a primeira."],
+["fairly","razoavelmente","The hotel was fairly clean, but not perfect.","more than a little, less than very","O hotel era razoavelmente limpo, mas não perfeito."],
+["slightly","ligeiramente, um pouco","Can you move slightly to the left?","just a little","Você pode ir ligeiramente para a esquerda?"],
+["roughly","aproximadamente, mais ou menos","The trip takes roughly two hours.","about, not exactly","A viagem leva aproximadamente duas horas."],
+["more or less","mais ou menos","The work is more or less finished.","almost, or about","O trabalho está mais ou menos pronto."],
+["or something","ou coisa assim","Let's get a sandwich or something.","or a similar thing","Vamos comer um sanduíche ou coisa assim."],
+["and so on","e assim por diante","Bring your documents: passport, tickets and so on.","and other similar things","Traga seus documentos: passaporte, passagens e assim por diante."],
+["tend to","ter a tendência de","I tend to talk too fast when I'm nervous.","to usually do something","Eu tenho a tendência de falar rápido demais quando bate o nervosismo."],
+["as far as I know","até onde eu sei","The store is still open, as far as I know.","I think so, but I'm not certain","A loja ainda está aberta, até onde eu sei."],
+["arguably","pode-se dizer que","She's arguably the best player on the team.","many people could defend this idea","Pode-se dizer que ela é a melhor jogadora do time."],
+["presumably","presumivelmente, imagino que","His car is gone, so presumably he left.","probably, judging by what we know","O carro dele não está lá, então, presumivelmente, ele foi embora."],
+["constructive","construtivo","My teacher's comments were constructive, so I knew what to fix.","helpful for making something better","Os comentários da minha professora foram construtivos, então eu soube o que corrigir."],
+["feedback","retorno, opinião","Can I have some feedback on my presentation?","comments on how good something is","Você pode me dar um retorno sobre a minha apresentação?"],
+["tone down","suavizar, pegar mais leve","You should tone down that email before you send it.","to make something less strong","É melhor você suavizar esse e-mail antes de mandar."],
+["sugarcoat","dourar a pílula","I can take it, so please don't sugarcoat the bad news.","to make bad news sound nicer","Eu aguento, então, por favor, não doure a pílula sobre a má notícia."],
+["spare someone's feelings","poupar os sentimentos de alguém","I said I liked the gift to spare her feelings.","to avoid hurting someone","Eu disse que gostei do presente para poupar os sentimentos dela."],
+["give or take","com uma margem pra mais ou pra menos","He's forty, give or take a year.","approximately","Ele tem quarenta anos, um ano a mais ou a menos."],
+["it could use","ficaria melhor com","The bike still works, but it could use new tires.","it would be better with","A bicicleta ainda funciona, mas ficaria melhor com pneus novos."],
+["room for improvement","espaço para melhorar","Your writing is clear, but there's still room for improvement.","it can get better","Seu texto é claro, mas ainda tem espaço para melhorar."],
+["fair enough","justo, tá certo","You want to leave early? Fair enough.","I accept that reason","Você quer sair mais cedo? Justo."],
+["each to their own","gosto é gosto","You put ketchup on your pancakes? Well, each to their own.","people like different things","Você põe ketchup na panqueca? Bom, gosto é gosto."],
+["rusty","enferrujado","My drawing's a bit rusty, so the horse looks like a table.","not as good as before because you stopped practicing","Meu desenho está um pouco enferrujado, por isso o cavalo parece uma mesa."],
+["mustard","mostarda","You've got mustard on your nose, and the photographer's here.","a yellow, sharp-tasting sauce","Você está com mostarda no nariz, e o fotógrafo chegou."],
+["gladly","com todo o prazer","I'd gladly try your soup again, as soon as my tongue recovers.","with pleasure","Eu experimentaria sua sopa de novo com todo o prazer, assim que minha língua se recuperar."],
+["vision","visão artística","The artist had a clear vision: one red chair and seventy rubber ducks.","an idea of what something should become","O artista tinha uma visão artística clara: uma cadeira vermelha e setenta patinhos de borracha."],
+["barely","mal","I can barely see the fish on this enormous plate.","almost not","Eu mal consigo ver o peixe neste prato enorme."],
+["my two cents","minha humilde opinião","Here's my two cents: the sofa is great, the leopard curtains are not.","my own modest opinion","Aqui vai minha humilde opinião: o sofá é ótimo, as cortinas de oncinha não."],
+["exhibit","peça exposta","Please don't sit on that, sir, it's an exhibit.","an object shown in a museum","Por favor, não sente aí, senhor, é uma peça exposta."],
+["dough","massa de pão","The dough has doubled in size and is now climbing out of the bowl!","a soft mix of flour and water before baking","A massa de pão dobrou de tamanho e agora está saindo da tigela!"],
+["adorable","uma graça","Look at this tiny cup with ears on it. It's adorable!","very cute","Olha essa xicarazinha com orelhas. É uma graça!"],
+["thorough","minucioso","The food critic was so thorough that he counted the peas.","very careful about every detail","O crítico gastronômico foi tão minucioso que contou as ervilhas."],
+["over the top","exagerado","Fireworks on a birthday cupcake? Isn't that a bit over the top?","far more than necessary","Fogos de artifício num bolinho de aniversário? Não é um pouco exagerado?"],
+["hit the spot","vir a calhar","After that long hike, a cold lemonade really hit the spot.","be exactly what you needed","Depois daquela trilha longa, uma limonada gelada veio a calhar."],
+["cheesy","brega","The card says \"You're the cheese to my macaroni\", which is wonderfully cheesy.","silly and too romantic, in bad taste","O cartão diz \"Você é o queijo do meu macarrão\", o que é maravilhosamente brega."],
+["herb","erva aromática","Which herb is this? It smells like a pine forest and goes on potatoes.","a plant used to give food flavor","Que erva aromática é essa? Tem cheiro de floresta de pinheiros e vai bem na batata."],
+["ink","tinta de caneta","Don't touch the poster, the ink is still wet!","the liquid in a pen or printer","Não encoste no cartaz, a tinta de caneta ainda está molhada!"],
+["observe","observar","Sit quietly and observe how the potter shapes the neck of the vase.","watch carefully","Sente em silêncio e observe como o oleiro modela o pescoço do vaso."],
+["awfully","extremamente","You're awfully quiet. Is it the fish or the painting?","very","Você está extremamente calado. É o peixe ou o quadro?"],
+["an acquired taste","um gosto adquirido","Grandpa's fig and garlic jam is an acquired taste, and nobody has acquired it.","something you only like after trying it often","A geleia de figo com alho do vovô é um gosto adquirido, e ninguém adquiriu."],
+["visual","visual","The show is a real visual treat, so bring your glasses.","connected with seeing","O espetáculo é um verdadeiro banquete visual, então leve os óculos."],
+["bold","ousado","Orange walls, pink doors and a green ceiling? That's a bold choice.","brave and very noticeable","Paredes laranja, portas rosa e teto verde? Que escolha ousada."],
+["squash","abóbora","This squash is so heavy that we brought it home in a stroller.","a large vegetable like a pumpkin","Essa abóbora é tão pesada que a trouxemos para casa num carrinho de bebê."],
+["observation","observação","May I make one small observation? Your statue has two left hands.","a remark about something you noticed","Posso fazer uma pequena observação? Sua estátua tem duas mãos esquerdas."],
+["miserable","péssimo","The poor man looked miserable as he chewed his third raw onion.","very unhappy","O coitado estava com uma cara péssima mastigando a terceira cebola crua."],
+["nothing to write home about","nada de mais","The view was lovely, but the sandwich was nothing to write home about.","not special at all","A vista era linda, mas o sanduíche não era nada de mais."],
+["essence","essência","In three lines, the drawing captures the essence of a sleeping cat.","the most important quality of something","Em três linhas, o desenho capta a essência de um gato dormindo."],
+["mild","suave","Don't worry, it's a mild curry; even my baby cousin had some.","not strong or spicy","Não se preocupe, é um curry suave; até meu priminho bebê comeu."],
+["latte","latte (café com leite)","One large latte, please, and could you draw a whale in the foam?","coffee with a lot of hot milk","Um latte grande, por favor, e você pode desenhar uma baleia na espuma?"],
+["substance","substância","What's this green substance on the plate, and is it supposed to move?","a kind of material","O que é essa substância verde no prato, e ela deveria se mexer?"],
+["practically","praticamente","I've practically lived at this museum since they opened the café.","almost","Eu praticamente moro neste museu desde que abriram o café."],
+["go down well","ser bem recebido","Did your coconut cake go down well, or is it all still there?","be liked by people","Seu bolo de coco foi bem recebido ou ainda está todo lá?"],
+["cosmetic","superficial","The damage is only cosmetic; one drop of glue and the angel gets his nose back.","affecting only the appearance","O estrago é só superficial; uma gota de cola e o anjo recupera o nariz."],
+["exotic","exótico","To my Canadian guest, a ripe cashew fruit is wildly exotic.","unusual and from far away","Para o meu hóspede canadense, um caju maduro é muitíssimo exótico."],
+["olive","azeitona","Who took the last olive? I was saving it!","a small green or black fruit with a pit","Quem pegou a última azeitona? Eu estava guardando!"],
+["charm","charme","The crooked little teapot has a charm that the perfect one doesn't.","a quality that makes you like something","O bulezinho torto tem um charme que o perfeito não tem."],
+["definite","nítido","There's a definite smell of burning, and you're still reading the recipe.","clear and certain","Há um nítido cheiro de queimado, e você ainda está lendo a receita."],
+["grow on someone","conquistar aos poucos","How long does it take for an ugly lamp like that to grow on someone?","become liked little by little","Quanto tempo leva para um abajur feio assim conquistar aos poucos uma pessoa?"],
+["sophisticated","sofisticado","He holds his cup like a very sophisticated man, with his little finger out.","having refined, elegant taste","Ele segura a xícara como um homem muito sofisticado, com o dedinho para fora."],
+["sponge","bolo fofo (pão de ló)","My sponge sank in the middle, so I filled the hole with strawberries.","a light, soft cake","Meu pão de ló afundou no meio, então enchi o buraco de morangos."],
+["hum","cantarolar","You always hum when you don't like the food. Just say it!","sing with your lips closed","Você sempre cantarola quando não gosta da comida. Fale logo!"],
+["manner","maneira","The chef tasted it in a serious manner, then ran for water.","the way something is done","O chef provou de uma maneira séria e depois correu atrás de água."],
+["literally","literalmente","The paint is literally still dripping onto my shoes.","really, in the exact sense of the word","A tinta ainda está literalmente pingando nos meus sapatos."],
+["a work in progress","uma obra em andamento","Don't laugh at the mural yet, it's a work in progress.","something that is not finished","Não ria do mural ainda, é uma obra em andamento."],
+["acid","ácido","Lemon juice is an acid, so don't leave it on the marble table.","a sour liquid that can damage things","O suco de limão é um ácido, então não o deixe na mesa de mármore."],
+["lobster","lagosta","Don't look the lobster in the eye if you want to eat it.","a large sea animal with claws","Não olhe a lagosta nos olhos se quiser comê-la."],
+["illusion","ilusão","The floor looks like a deep hole, but it's only an illusion.","something that seems real but isn't","O chão parece um buraco fundo, mas é só uma ilusão."],
+["dimension","dimensão","The music adds a whole new dimension to the photos of potatoes.","a new side that makes something richer","A música acrescenta uma dimensão totalmente nova às fotos de batatas."],
+["clay","argila","She's covered in clay up to the elbows and can't answer the phone.","soft earth used to make pots","Ela está coberta de argila até os cotovelos e não pode atender o telefone."],
+["miss the mark","errar o alvo","The poster was meant to be funny, but I think it'll miss the mark.","fail to have the effect you wanted","O cartaz era para ser engraçado, mas acho que vai errar o alvo."]
 ],
 "chunks":[
 ["It's kind of nice.","É até legal."],
@@ -61,12 +116,20 @@
 ["How do Nina and Grace feel about the song?",["It isn't very good, but they try to be kind.","It's excellent and ready to perform.","It's too short to judge."],""],
 ["Which part does Grace really like?",["The first minute","The part where the toaster speaks","The ending"],""],
 ["Who may have heard everything they said?",["Leo's grandmother","A neighbor at the door","The man who fixes the coffee machine"],""]
-]},
+]
+},
 "pattern":{
 "name":"a bit, kind of, not exactly, it could use...",
 "en":"Small words make criticism softer: it's a bit long, it's not exactly easy, it could use some salt. Native speakers do this all the time. A very direct sentence can sound rude even when your grammar is perfect.",
 "pt":"Para suavizar, coloque a bit, kind of, slightly ou somewhat antes do adjetivo: It's a bit long. Outra saída é negar o oposto: not exactly cheap quer dizer caro. It could use + substantivo ou verbo com -ing significa \"ficaria melhor com\". Em português a gente suaviza com diminutivo (\"tá compridinho\"); em inglês quem faz esse papel são essas palavrinhas.",
-"table":[["It's a bit long.","Está um pouco comprido."],["It's kind of strange.","É meio estranho."],["It's not exactly cheap.","Não é bem barato."],["It could use some salt.","Ficaria melhor com um pouco de sal."],["I'm not sure it works.","Não sei se funciona."],["You might want to check it.","Talvez seja bom você conferir."]],
+"table":[
+["It's a bit long.","Está um pouco comprido."],
+["It's kind of strange.","É meio estranho."],
+["It's not exactly cheap.","Não é bem barato."],
+["It could use some salt.","Ficaria melhor com um pouco de sal."],
+["I'm not sure it works.","Não sei se funciona."],
+["You might want to check it.","Talvez seja bom você conferir."]
+],
 "traps":[
 ["It's a little bit of strange.","It's a little strange.","Antes de adjetivo não vai of: a little strange, a bit strange."],
 ["The text could use of a title.","The text could use a title.","Depois de could use vem direto o substantivo, sem of."],
@@ -83,12 +146,150 @@
 ["It's ___ expensive, but we can manage.",["slightly","slight","a few"]],
 ["A: Be honest. B: Well, there's ___ for improvement.",["room","place","a space"]],
 ["You might ___ to check the spelling.",["want","wanting","wanted"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Frankly, I expected more. Admittedly, I was hungry.",
+"en":"One word can show your attitude to the whole sentence. Frankly means I'm being honest. Apparently means I heard it but I'm not sure. Presumably means I suppose so. Admittedly means I accept a point against me. They usually go first, with a comma, or before the main verb.",
+"pt":"São palavras que avisam com que cara você diz a frase. Frankly é sinceramente, apparently é pelo visto ou dizem que, presumably é imagino que, e admittedly é é verdade que, quando você concede um ponto. No começo da frase levam vírgula. No meio, vêm antes do verbo principal e depois do be: He apparently left; she is apparently ill. Atenção: actually quer dizer na verdade, nunca atualmente, e sincerely quase só aparece no fim de carta.",
+"table":[
+["Frankly, I expected more.","Sinceramente, eu esperava mais."],
+["Admittedly, I was starving.","É verdade que eu estava morrendo de fome."],
+["The chef is apparently only nineteen.","Pelo visto, o chef só tem dezenove anos."],
+["You've presumably tried the soup.","Imagino que você já tenha provado a sopa."],
+["Actually, it's mustard, not butter.","Na verdade é mostarda, não manteiga."],
+["Obviously, taste is a personal thing.","É claro que gosto é algo pessoal."],
+["Surprisingly, the olive cake went down well.","Por incrível que pareça, o bolo de azeitona fez sucesso."]
+],
+"traps":[
+["Sincerely, I didn't like the exhibit.","Frankly, I didn't like the exhibit.","Para dar a opinião com franqueza use frankly ou honestly. Sincerely fecha carta."],
+["The actual mayor took office in May.","The current mayor took office in May.","Atual é current. Actual quer dizer real, verdadeiro."],
+["He left apparently the dough in the car.","He apparently left the dough in the car.","A palavra de atitude não separa o verbo do objeto."]
+],
+"drills":[
+["___, I've never understood modern sculpture, and I'm not going to pretend.",["Frankly","Frank","Franking"]],
+["The gallery is ___ closing next month. That's what the man at the door said.",["apparently","apparent","admitting"]],
+["___, my cake looks like a brick, but it tastes lovely.",["Admittedly","Admitting that","Admitted"]],
+["You're holding the menu, so ___ you've had time to choose.",["presumably","hardly","lately"]],
+["A: You're a vegetarian, right? B: ___, no. I love a good lobster.",["Actually","Actual","In actual"]],
+["The painter used to work with oil, but she works with clay ___.",["these days","those days","one day"]],
+["___, the child's drawing sold for more than the professional's.",["Amazingly","Amazing","Amazement"]],
+["He ___ ink all over the tablecloth, or so his sister tells me.",["apparently spilled","spilled apparently","apparent spilled"]],
+["The only thing I ___ to say is that it's a bit salty.",["meant","meaning","mean it"]],
+["___, I wouldn't serve that to my worst enemy.",["Honestly","Honest","Honesty"]],
+["How come the critic ___ liked it? She hates everything.",["actually","nowadays","yet"]],
+["___, the café was empty, but it was only ten in the morning.",["Admittedly","Admiring","Admit"]]
+],
+"change":[
+{
+"do":["Say the same with one word at the start, followed by a comma.","Diga o mesmo com uma palavra no começo, seguida de vírgula."],
+"items":[
+["I heard that the chef has left.",["Apparently, the chef has left."]],
+["I suppose you've seen the price.",["Presumably, you've seen the price.","Presumably, you have seen the price."]],
+["To be frank, the sauce is dull.",["Frankly, the sauce is dull.","Honestly, the sauce is dull."]]
+]
+},
+{
+"do":["Move the attitude word before the main verb.","Passe a palavra de atitude para antes do verbo principal."],
+"items":[
+["Apparently, she paints at night.",["She apparently paints at night."]],
+["Frankly, I expected a bigger portion.",["I frankly expected a bigger portion."]],
+["Presumably, they forgot the yeast.",["They presumably forgot the yeast."]]
+]
+}
+],
+"oral":{
+"do":["Admit it and defend yourself: Admittedly, it's dark, but I like it.","Admita e defenda: Admittedly, it's dark, but I like it."],
+"items":[
+["That painting is very dark.","Admittedly, it's dark, but I like it.","É verdade que é escuro, mas eu gosto."],
+["That song is really cheesy.","Admittedly, it's cheesy, but I like it.","É verdade que é brega, mas eu gosto."],
+["That chair is a bit strange.","Admittedly, it's strange, but I like it.","É verdade que é estranha, mas eu gosto."],
+["That mustard is awfully strong.","Admittedly, it's strong, but I like it.","É verdade que é forte, mas eu gosto."],
+["Those colors are very bold.","Admittedly, they're bold, but I like them.","É verdade que são fortes, mas eu gosto."],
+["Those boots are over the top.","Admittedly, they're over the top, but I like them.","É verdade que são exageradas, mas eu gosto."],
+["Those olives are rather salty.","Admittedly, they're salty, but I like them.","É verdade que são salgadas, mas eu gosto."],
+["Your drawing is a work in progress.","Admittedly, it's a work in progress, but I like it.","É verdade que ainda não está pronto, mas eu gosto."]
+]
+}
+},
+{
+"name":"Have a taste: it's nowhere near as good as the first one",
+"en":"Nowhere near as good as means far less good. Every bit as good as means just as good. If anything adds that the opposite is slightly true: It isn't worse; if anything, it's better. To offer or suggest a quick try, use a noun with have, give or take: have a taste, give it a try, take a guess.",
+"pt":"Para comparar com força: nowhere near as ... as é nem de longe tão, e every bit as ... as é tão ... quanto, sem tirar nem pôr. If anything é se duvidar, até o contrário. As good as new é novo em folha. Para oferecer, o inglês gosta de verbo leve com substantivo: have a look (dá uma olhada), have a taste (prova), give it a try (experimenta), take a guess (chuta). Não diga more better: better sozinho já quer dizer melhor.",
+"table":[
+["It's nowhere near as good as the first one.","Não chega nem perto do primeiro."],
+["The cheap ink is every bit as good as the expensive one.","A tinta barata é tão boa quanto a cara, sem tirar nem pôr."],
+["It isn't worse. If anything, it's better.","Não é pior. Se duvidar, é até melhor."],
+["Clean it up, and it'll look as good as new.","Limpe e vai ficar novo em folha."],
+["Have a look at this vase.","Dá uma olhada neste vaso."],
+["Give the herb bread a try.","Experimenta o pão de ervas."],
+["Take a guess what's in the sauce.","Adivinha o que tem no molho."]
+],
+"traps":[
+["This version is more better than the last.","This version is much better than the last.","Better já é o comparativo. Para reforçar, use much."],
+["It's nowhere near so good like my mom's.","It's nowhere near as good as my mom's.","A estrutura é as mais adjetivo mais as. Like não entra."],
+["Do a look at this sketch.","Have a look at this sketch.","Em inglês se diz have a look, nunca do a look."]
+],
+"drills":[
+["This copy is nowhere near ___ impressive as the original.",["as","so much","more"]],
+["The student show was every bit as exciting ___ the one at the big museum.",["as","than","like"]],
+["The sauce isn't too mild. If ___, it's too strong.",["anything","something","nothing"]],
+["I glued the handle back on, and the cup is as good as ___.",["new","newly","the new"]],
+["A: I've never had squid ink. B: Go on, ___ it a try.",["give","do","make"]],
+["___ a guess how long she spent on that sponge cake.",["Take","Do","Get"]],
+["Your second poster is ___ more sophisticated than your first.",["far","very","too"]],
+["___ a taste of this and tell me what's missing.",["Have","Do","Make"]],
+["The longer I look at it, the ___ I like it.",["more","most","much"]],
+["The new logo is nowhere ___ as clear as the old one.",["near","nearby","next"]],
+["The film wasn't boring. If anything, it was too ___.",["intense","intensely","intensity"]],
+["Such ___ are an acquired taste.",["flavors","flavor","a flavor"]]
+],
+"change":[
+{
+"do":["Rewrite with nowhere near as ... as.","Reescreva com nowhere near as ... as."],
+"items":[
+["The copy is far less beautiful than the original.",["The copy is nowhere near as beautiful as the original."]],
+["My bread is far less soft than yours.",["My bread is nowhere near as soft as yours."]],
+["This gallery is far less crowded than the museum.",["This gallery is nowhere near as crowded as the museum."]]
+]
+},
+{
+"do":["Rewrite with every bit as ... as.","Reescreva com every bit as ... as."],
+"items":[
+["The sequel is just as funny as the first film.",["The sequel is every bit as funny as the first film."]],
+["Her soup is just as good as a restaurant's.",["Her soup is every bit as good as a restaurant's."]],
+["Clay is just as difficult as stone.",["Clay is every bit as difficult as stone."]]
+]
+}
+],
+"oral":{
+"do":["Disagree with Nowhere near as ... as the last one.","Discorde com Nowhere near as ... as the last one."],
+"items":[
+["Is this cake good?","Nowhere near as good as the last one.","Nem de longe tão bom quanto o último."],
+["Is this song catchy?","Nowhere near as catchy as the last one.","Nem de longe tão grudenta quanto a última."],
+["Is this show bold?","Nowhere near as bold as the last one.","Nem de longe tão ousado quanto o último."],
+["Is this soup spicy?","Nowhere near as spicy as the last one.","Nem de longe tão apimentada quanto a última."],
+["Is this poster striking?","Nowhere near as striking as the last one.","Nem de longe tão marcante quanto o último."],
+["Is this sculpture strange?","Nowhere near as strange as the last one.","Nem de longe tão estranha quanto a última."],
+["Is this sponge light?","Nowhere near as light as the last one.","Nem de longe tão leve quanto o último."],
+["Is this review harsh?","Nowhere near as harsh as the last one.","Nem de longe tão dura quanto a última."]
+]
+}
+}
+],
 "sound":{
 "name":"kinda, sorta, outta, dunno, gimme",
 "en":"In relaxed speech, kind of becomes kinda, sort of becomes sorta, out of becomes outta, don't know becomes dunno and give me becomes gimme. Understand them first. Use them when speaking, but don't write them in formal texts.",
 "pt":"Essas formas aparecem o tempo todo em séries e conversas. Kinda soa \"káinda\" e sorta soa \"sór-da\", com o t fraquinho como o r de \"caro\". Em gimme, o v some e os dois m viram um só. Não leia o of como \"ófi\": em kinda, sorta e outta ele vira um \"a\" bem curto e apagado. Em textos de trabalho, escreva a forma completa.",
-"pairs":[["It's kinda old.","It's sorta old."],["Gimme a pen.","Get me a pen."],["I dunno why.","I know why."],["Get outta my chair.","Get off my chair."],["He's sorta tall.","He's so tall."],["I kinda like it.","I don't like it."]],
+"pairs":[
+["It's kinda old.","It's sorta old."],
+["Gimme a pen.","Get me a pen."],
+["I dunno why.","I know why."],
+["Get outta my chair.","Get off my chair."],
+["He's sorta tall.","He's so tall."],
+["I kinda like it.","I don't like it."]
+],
 "say":["I dunno.","Gimme a second.","It's kinda cool.","Let's get outta here before it rains.","I sorta like it, but I dunno if she will."]
 },
 "story":{
@@ -104,11 +305,452 @@
 ["What was special about the customer's feedback?",["It was harsh but useful.","It was kind but vague.","It was mostly about the price."],""],
 ["What happened during that year?",["The bakery became much more popular.","The man stopped eating bread.","Emre's wife took over the baking."],""],
 ["What is surprising about the old man?",["He was never a baker.","He didn't really like cheese.","He owned another bakery."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"recipe",
+"title":"The yellow bread",
+"intro":["A cooking teacher is on a video call with Sam, taking him through a herb bread. Find out why the dough behaves so strangely.","Uma professora de culinária está numa chamada de vídeo com o Sam, ensinando um pão de ervas. Descubra por que a massa se comporta de um jeito tão estranho."],
+"people":{"Teacher":"grace","Sam":"sam"},
+"before":[
+["dough","massa (de pão)"],
+["yeast","fermento biológico"],
+["mustard powder","mostarda em pó"],
+["rise","crescer (a massa)"],
+["knead","sovar"]
+],
+"lines":[
+["Teacher","Right, Sam, have you got everything in front of you? Flour, salt, warm water, olive oil, your herbs and the yeast.",""],
+["Sam","All here. And my mom's coming for dinner at seven, so no pressure.",""],
+["Teacher","What's she like, your mom? Is she hard to please?",""],
+["Sam","She once sent a birthday cake back. At my aunt's house.",""],
+["Teacher","Right, let's not waste any time, then. In goes the flour, then the salt, then one whole spoonful of yeast.",""],
+["Sam","Done. Is yeast supposed to be that yellow?",""],
+["Teacher","Some of them are a sort of sandy color. Don't worry about it. Now the water, and mix.",""],
+["Sam","Whoa. Okay, the whole thing's going yellow.",""],
+["Teacher","That'll be your olive oil.",""],
+["Sam","I haven't put the oil in.",""],
+["Teacher","Well, frankly, don't judge it yet. Get your hands in there and knead. Push, fold, turn. How does it feel?",""],
+["Sam","Like modeling clay. Really old modeling clay. And it smells like a hot dog stand.",""],
+["Teacher","That's the rosemary. Some people find rosemary very strong.",""],
+["Sam","My eyes are watering.",""],
+["Teacher","Then it's a bold rosemary. Keep going for ten minutes, I'll keep you company.",""],
+["Sam","It's sticking to everything. It's on my phone. It's on the cat.",""],
+["Teacher","Every dough is sticky at first. Flour your hands, and leave the cat for later.",""],
+["Sam","Does it get easier?",""],
+["Teacher","It gets different. Tell me when it starts to feel smooth, like a baby's cheek.",""],
+["Sam","It feels like a heel.",""],
+["Teacher","Bread's like some people. It grows on you. Speaking of which, cover it with a cloth and put it somewhere warm. It should double in size.",""],
+["Sam","And then we wait?",""],
+["Teacher","Then we wait. Go and set the table.",""],
+["Sam","Okay, I'm back. It's been an hour.",""],
+["Sam","I put it on top of the washing machine. It's warm there.",""],
+["Teacher","Clever. That's exactly what I'd have done.",""],
+["Teacher","Lovely. Lift the cloth and show me.",""],
+["Sam","I don't think it's moved. I think it may actually have got smaller.",""],
+["Teacher","Ah. Well. It's not exactly huge, no. But it's got a lovely shine. You should be proud of that shine.",""],
+["Sam","My aunt told me you'd be honest.",""],
+["Teacher","I am being honest. It's every bit as shiny as a good one.",""],
+["Sam","Is it going to be edible?",""],
+["Teacher","Let's call it a work in progress. Sam, love, could you do me a tiny favor? Show me the jar you took the yeast from.",""],
+["Sam","Sure. It's this one. Little jar, red lid.",""],
+["Teacher","Now turn it round. Slowly. And read me the label.",""],
+["Sam","Mustard powder.",""],
+["Teacher","...Right.",""],
+["Sam","I put a whole spoon of mustard in the bread.",""],
+["Teacher","You did, Sam, and you kneaded it beautifully. Honestly, I've rarely seen such commitment.",""],
+["Sam","You're being so nice. That's how I know it's really bad.",""],
+["Sam","It's a sort of disaster, isn't it? You can say it.",""],
+["Teacher","I'd say it's an unusual afternoon.",""],
+["Teacher","It's six o'clock. Is there time to start again? No. So we don't. Roll it out as thin as you possibly can.",""],
+["Sam","Like a pizza?",""],
+["Teacher","Thinner. Brush it with oil, a pinch of salt, and into a very hot oven for eight minutes. It won't rise, so we'll stop asking it to.",""],
+["Sam","And what do I tell her it is?",""],
+["Teacher","Mustard and rosemary crackers. Say it as if you meant it.",""],
+["Sam","Okay, they're out. They're crispy. Hang on, I'm trying one.",""],
+["Teacher","And?",""],
+["Sam","Huh. It's sharp. It's kind of amazing, actually. It really hits the spot.",""],
+["Teacher","Don't just say that.",""],
+["Sam","I'm not. I've had four.",""],
+["Teacher","How much did you put in, exactly? One spoon? Was it a big spoon or a small one? Hang on, I'm getting a pen.",""],
+["Sam","Are you writing down my mistake?",""],
+["Teacher","I'm developing a recipe. There's the doorbell, off you go. And Sam, don't tell a soul whose idea it was.",""]
+],
+"gist":[
+["What went wrong with the bread?",["Sam used the wrong thing from a jar.","Sam forgot to add the olive oil.","Sam left it too long in the oven."],"O que deu errado no pão?"],
+["What happens to the teacher's tone as things get worse?",["It gets gentler and more encouraging.","It gets sharper and more impatient.","It stays as cheerful as at the start."],"O que acontece com o tom da professora conforme as coisas pioram?"]
+],
+"detail":[
+["Why is Sam a bit worried about time?",["His mother is coming to dinner at seven.","His lesson has to finish at seven.","His shift at work starts at seven."],"Por que o Sam está um pouco preocupado com o horário?",0,6],
+["What does Sam compare the dough to?",["Old clay that children play with.","A wet sponge from the sink.","A sticky sort of pancake mix."],"A que o Sam compara a massa?",7,14],
+["What has happened to the dough after an hour?",["It seems to be even smaller than before.","It has grown to twice its first size.","It has gone dry and lost its shine."],"O que aconteceu com a massa depois de uma hora?",23,30],
+["What does the jar turn out to contain?",["Mustard powder.","Very old yeast.","Dried rosemary."],"O que havia no pote, afinal?",32,39],
+["What is the teacher's solution?",["To make very thin crackers out of it.","To start a new dough right away.","To buy bread and hide the dough."],"Qual é a solução da professora?",42,48],
+["Why does the teacher go to get a pen?",["She wants to use his mistake as a recipe.","She wants to note down what not to buy.","She wants to write a message to his mother."],"Por que a professora vai buscar uma caneta?",49,54]
+],
+"catch":[
+[0,"have you got"],
+[20,"grows on you"],
+[27,"may actually have"],
+[39,"That's how I"],
+[51,"I've had four"],
+[53,"Are you writing"]
+],
+"fast":[
+[20,"grows on you","grou-zó-niu","O s de grows gruda em on, e o n gruda em you."],
+[27,"I think it may","ai-thin-kit-mei","O k de think gruda em it, e o t quase não solta antes do m."],
+[42,"Roll it out","rôu-li-taut","Roll, it e out se juntam. Na fala britânica o t de it continua um t e passa para out."]
+],
+"talk":[
+["Have you ever made a mistake in the kitchen that turned out well?","","Once, sort of. I was making a carrot cake and I left out most of the sugar because I got distracted by a message. It came out dense and not very sweet, nothing to write home about as a cake. But my grandfather, who isn't allowed much sugar, had two slices and asked for it on his birthday. Now it's known as his cake, and I pretend I planned it.",""],
+["Is there a food you didn't like at first and love now?","","Olives. When I was little I thought they were a trick that adults played on children, salty and bitter at the same time. I used to take them off my pizza and give them to my uncle. Then, when I was about fifteen, I was really hungry at a party and there was nothing else. It's an acquired taste, I suppose. Now I'm the one who finishes the bowl.",""]
+]
+},
+{
+"kind":"audio guide",
+"title":"Room four",
+"intro":["You are in a small museum, listening to the audio guide in front of a strange sculpture. Find out what you are really looking at.","Você está num pequeno museu, ouvindo o audioguia diante de uma escultura estranha. Descubra o que você está vendo de verdade."],
+"people":{"Guide":"george"},
+"before":[
+["clay","argila"],
+["sculpture","escultura"],
+["bucket","balde"],
+["plinth","pedestal"],
+["gift shop","lojinha do museu"]
+],
+"lines":[
+["Guide","Welcome to room four. You're standing in front of our newest arrival, and if you've stopped dead in your tracks, you're not alone.",""],
+["Guide","This is \"Waiting\", a sculpture in unfired clay by a young local artist, Emma Novak. Do take a moment. Walk around it slowly.",""],
+["Guide","At first glance you may see very little. A gray column, about waist high, with something round balanced on top. Frankly, that's the point.",""],
+["Guide","Novak refuses to flatter us. The surface is rough, almost angry. You can still see where her thumbs went in.",""],
+["Guide","Now bend down, if your knees allow it, and look at the left side. There's a hollow. A dark, quiet space.",""],
+["Guide","This is what I like to call the hidden dimension of the piece. What is it for? What's missing? What have we, all of us, failed to put there?",""],
+["Guide","Admittedly, not everyone is convinced. One visitor wrote in our book, \"My nephew could do that.\" I'd love to meet the nephew.",""],
+["Guide","To my eye, there's nothing else in this building with such a sense of patience. It's nowhere near as loud as the paintings next door, and it doesn't need to be.",""],
+["Guide","Press seven to hear the artist talk about her influences. Or stay here, and simply let it grow on you.",""],
+["Guide","When you've finished, do visit our gift shop, where a small copy of \"Waiting\" can be yours for eighteen dollars.",""],
+["Guide","Um. Hello. It's me again. This is an update to the recording for room four, added on a Friday afternoon, in something of a hurry.",""],
+["Guide","It has been brought to my attention, by Mrs. Silva, who cleans the building, that the object in the middle of the room is not \"Waiting\".",""],
+["Guide","\"Waiting\" has been in the storeroom since Tuesday, because of a small crack. What you've been admiring is the stand for her bucket.",""],
+["Guide","The round thing on top is, apparently, a sponge.",""],
+["Guide","Now, I could ask you to move along. I could blame the lighting. I'd rather be honest with you: I said all of that about a bucket stand.",""],
+["Guide","And in my defense, someone had put it on a plinth, under a lamp, with a little rope around it. Who does that?",""],
+["Guide","I've since asked. Mrs. Silva does that. She put the rope up so that nobody would trip over her things while the floor was wet.",""],
+["Guide","I also asked her opinion of the hollow on the left side. She says that's where the handle goes.",""],
+["Guide","Our director has asked me to say that the museum stands by its audio guide. I've asked him not to.",""],
+["Guide","The museum had intended to remove the stand this weekend. However, something rather odd has happened.",""],
+["Guide","Since Tuesday, visitors have voted it their favorite object in the collection. Attendance in room four has tripled.",""],
+["Guide","Three people have asked whether it's for sale, and one has made what I can only describe as a serious offer.",""],
+["Guide","So it's staying, until the end of the month. The label now reads \"Bucket stand. Artist unknown. Lent by Mrs. Silva.\"",""],
+["Guide","The gift shop has sold out of the little copies, and is now being asked for little buckets.",""],
+["Guide","Mrs. Silva would like it back on the thirty-first, as she has floors to do.",""],
+["Guide","As for \"Waiting\", the real one, it's been repaired and you'll find it in the corridor outside, next to the restrooms.",""],
+["Guide","I'm told it's very good. I'm not going to say anything about it at all. Press seven if you must.",""]
+],
+"gist":[
+["What does the update reveal?",["The guide praised the wrong object.","The sculpture was damaged by a visitor.","The artist copied an ordinary object."],"O que a atualização revela?"],
+["How does the guide deal with the situation?",["He admits it, with some embarrassment.","He insists that he was right all along.","He puts all the blame on the artist."],"Como o guia lida com a situação?"]
+],
+"detail":[
+["What does the guide suggest the visitor do at first?",["Walk around the object without hurrying.","Touch the surface where the thumbs went in.","Look at the paintings next door first."],"O que o guia sugere que o visitante faça no começo?",0,3],
+["What does the guide think of the visitor who mentioned a nephew?",["He disagrees, and makes a little joke.","He agrees that the work looks childish.","He invites the nephew to the museum's school."],"O que o guia acha do visitante que falou do sobrinho?",4,9],
+["Why was the real sculpture not in the room?",["It had a crack and was put away.","It had been lent to another museum.","It had been moved out to be cleaned."],"Por que a escultura verdadeira não estava na sala?",10,13],
+["Why was there a rope around the stand?",["To stop people tripping while the floor was wet.","To stop people touching a valuable piece.","To keep visitors in a line in the busy room."],"Por que havia uma corda em volta do suporte?",14,18],
+["Why hasn't the museum removed the stand?",["Visitors like it more than anything else.","The cleaner refuses to take it away.","Somebody has already paid for it."],"Por que o museu não tirou o suporte dali?",19,24],
+["Where is \"Waiting\" now?",["In the corridor near the restrooms.","In the storeroom, still broken.","In room four, next to the stand."],"Onde está \"Waiting\" agora?",25,26]
+],
+"catch":[
+[0,"you've stopped dead"],
+[5,"What is it for"],
+[7,"nowhere near as"],
+[14,"I'd rather be"],
+[20,"voted it their"],
+[26,"if you must"]
+],
+"fast":[
+[5,"What is it for","uó-ti-zit-fó","Na fala britânica o t de what continua um t e passa para is, e is gruda em it. O r de for não soa."],
+[8,"grow on you","grou-ó-niu","Grow e on se ligam com um som de u, e o n gruda em you."],
+[14,"all of that","ó-lâv-dhét","O l de all gruda em of, que é só um âv."]
+],
+"talk":[
+["Have you ever pretended to understand a work of art, a song or a film?","","Definitely. My friends took me to see a film that had practically no dialogue, just a woman looking at the sea for what felt like a week. When we came out, they all said how powerful it was, and I said something about the use of silence. In fact I'd fallen asleep twice. Later one of them confessed she'd slept too, and we laughed all the way home.",""],
+["Is there an ordinary object in your home that you think is beautiful?","","My grandmother's clay water filter. It's nothing to write home about if you see it in a shop: brown, round, with a little tap. But it's been in the same corner of her kitchen since before my mother was born, and the water from it tastes cold even in January. If a museum asked for it, she'd say no, and I'd completely agree with her.",""]
+]
+}
+],
+"reading":{
+"kind":"review",
+"title":"Eat the soup, argue with the walls",
+"voice":"grace",
+"text":[
+["AT THE TABLE AND ON THE WALL. This week: The Long Wall, 18 Cooper Lane. Open Wednesday to Sunday. Lunch for one, about $28. Paintings from $40.",""],
+["I should explain that I did not choose to go. My editor, who likes to see me suffer in new places, left the address on my desk with a note that said, in full, \"You'll hate it.\" I have rarely been so keen to prove somebody right. It is raining as I write this, and I am sorry to say that I have failed.",""],
+["Admittedly, I arrived in a poor mood. A café that lists its pictures on the same menu as its food sounds like an idea dreamed up late at night by two friends who should have slept on it. Number three is tomato soup. Number four is a canvas called \"Tuesday.\" You are invited to order either, and I spent some minutes wondering what would happen if I sent number four back.",""],
+["The two friends turn out to be a brother and sister. Paul Novak cooks. Sofia Novak paints, and also carries plates, takes money and watches your face with an interest she does a thorough job of hiding, or believes she does.",""],
+["The room holds eight tables, none of them related. There are school chairs, a church pew without the church and one armchair that customers fight over with great politeness. Over the counter hangs a blackboard with the day's dishes and, underneath, in smaller chalk, a request not to touch the paintings with soup on your fingers. This suggests experience.",""],
+["First, the soup, since it is the reason you should put this newspaper down and go. It is roasted squash with a spoonful of sharp green herb paste, and it manages to be mild and bold at once. I have eaten fancier things this year in rooms with much better chairs. I have eaten nothing that hit the spot so precisely. If they sold it in buckets, I would own a bucket.",""],
+["The bread that comes with it is every bit as good. The olive cake that follows is nowhere near. It has the texture of a new sponge, the kind you buy for washing the car, and a sweetness that seems to have been added afterwards, by somebody feeling guilty.",""],
+["Then there is the fish sandwich with mustard and pickled onion. Some will call it over the top. The first bite is certainly an event. By the fourth I had decided it was an acquired taste that I was, against my will, acquiring.",""],
+["Now to the walls. Ms. Novak's small kitchen pictures are a delight. A painting of a dented kettle, barely larger than my hand, has more life in it than whole exhibitions I have been paid to admire. She observes ordinary objects with patience and, one suspects, affection. The kettle costs $60. It is worth considerably more, and she should be told so by somebody she trusts.",""],
+["The large canvases are another matter. \"Tuesday\" is two meters of brown, crossed by a yellow line. A printed card explains that it explores the essence of waiting. I waited in front of it for a while and can report that the card is accurate in that one respect. These works are sophisticated in the way a borrowed coat is sophisticated. The painter of the kettle is nowhere to be seen in them.",""],
+["I said as much, rather more gently, when Ms. Novak asked. \"Frankly,\" she replied, \"I painted the big ones because people told me small things don't sell.\" Apparently the people were mistaken. There are red dots, meaning \"sold,\" beside eleven of the small pictures and beside none of the large ones.",""],
+["I watched a small boy stand before \"Tuesday\" for a full minute and then ask his father whether it was finished. It is a question I have wanted to put to several famous museums. His father said it probably was. The boy did not look convinced, and returned to his sandwich, where at least you can tell how far you have got.",""],
+["The service deserves a sentence, and here it is: it is slow, friendly and slightly confused, as if everyone had agreed to learn the job together and the lesson was still going on.",""],
+["Should you go? Each to their own. If you want a quiet lunch where the walls stay politely in the background, this is not your place. If you like the feeling that somebody is still working things out in front of you, and occasionally getting them gloriously right, you will forgive the cake.",""],
+["The Long Wall is a work in progress. I would not normally say that as praise, and I am not entirely sure that I am doing so now. I will only mention two facts. I left my umbrella there on Friday, and I have not asked them to send it on. And the kettle, I discovered on my way out, did not yet have a red dot. It does now.",""]
+],
+"before":[
+["canvas","tela, quadro"],
+["paste","pasta"],
+["dented","amassado"],
+["kettle","chaleira"],
+["pickled","em conserva"],
+["forgive","perdoar"]
+],
+"gist":[
+["What is the critic's overall opinion of The Long Wall?",["It is uneven, but she has been won over.","It is a clever idea that fails in every way.","It is excellent and needs no changes at all."],"Qual é a opinião geral da crítica sobre o lugar?"],
+["What does the critic think about the two kinds of paintings?",["The modest ones are far more honest and alive.","The huge ones show how much the artist has grown.","Both kinds are pleasant but easy to forget."],"O que ela pensa dos dois tipos de pintura?"]
+],
+"detail":[
+["Why was the critic in a bad mood at first?",["The idea behind the café seemed silly to her.","The soup she had ordered was taking too long.","A painting had been brought to her by mistake."],"Por que a crítica chegou de mau humor?",2],
+["What does the critic suggest about Sofia?",["She cares a lot about what customers think.","She would prefer to be working in the kitchen.","She is too busy to notice who likes her art."],"O que a crítica sugere sobre a Sofia?",3],
+["What is the problem with the olive cake?",["It feels spongy and its sweetness seems wrong.","It is so sour that it is hard to swallow.","It is the same dish as last week, only colder."],"Qual é o problema do bolo de azeitona?",6],
+["How does her view of the sandwich change?",["She starts to like it despite herself.","She finds it worse with every bite.","She decides it is too plain after all."],"Como muda a opinião dela sobre o sanduíche?",7],
+["What is she really saying about the card next to \"Tuesday\"?",["The painting mostly made her feel that time was passing.","The painting helped her understand why people wait.","The card was more beautiful than the painting itself."],"O que ela quer dizer sobre o cartão ao lado de \"Tuesday\"?",9],
+["Why did Sofia paint the large pictures?",["She had been told that they would be easier to sell.","She wanted to fill the empty walls of the café.","Her brother asked for something more modern."],"Por que a Sofia pintou os quadros grandes?",10],
+["Who most likely bought the kettle?",["The critic herself","The chef","A stranger at lunch"],"Quem provavelmente comprou o quadro da chaleira?",14]
+],
+"truth":[
+["The critic recommends the soup very strongly.","","true","She says it is the reason you should put the newspaper down and go."],
+["Brother and sister disagree about how the café should look.","","not said","No argument between them is mentioned."],
+["Several of the large paintings have found buyers.","","false","There are no red dots beside any of the large ones."],
+["The waiting staff are unfriendly.","","false","The service is described as slow, friendly and slightly confused."],
+["The Long Wall is closed on Mondays.","","true","It opens Wednesday to Sunday."]
+],
+"guess":[
+["slept on it",2,["waited a day before deciding","gone home before closing time","dreamed about it for weeks"]],
+["hit the spot",5,["was exactly what she wanted","left a mark on the table","cost more than she expected"]],
+["a delight",8,["a great pleasure","a small mistake","a heavy load"]],
+["another matter",9,["a different and worse case","a new kind of material","a subject for next week"]]
+],
+"talk":[
+["Would you like to eat at a place where the art is on the menu?","","I think I would, at least once. It gives you something to talk about while you're waiting, and it might help an unknown artist more than a gallery, where hardly anyone I know ever goes. On the other hand, I'd feel awkward if the painter were serving me and I didn't like her work. I can't hide my face very well. I'd probably praise the soup far too loudly.",""],
+["Do you think critics should be completely frank with beginners?","","Honest, yes, but the way this one does it matters. She doesn't just say the big paintings are bad. She shows what the artist does well and suggests where she lost it. That gives the person somewhere to go. If someone only told me my work was boring, I'd either give up or stop listening. Having said that, empty praise is worse, because you end up painting two meters of brown.",""]
+]
+},
+"writing":{
+"kind":"review",
+"title":["A review of a school play","Uma resenha de uma peça da escola"],
+"situation":["A mother reviews the drama club's new play for the school magazine, honestly but kindly.","Uma mãe resenha a nova peça do grupo de teatro para a revista da escola, com sinceridade e gentileza."],
+"model":[
+["Open with your verdict in a lively way.","Abra com o seu veredito de um jeito animado.","If you think a school play means two hours of forgotten lines, you should have been in our hall last Friday. The drama club's Murder on the Night Train is bold, noisy and, for the most part, very good."],
+["Praise something specific and show how it works.","Elogie algo específico e mostre como funciona.","The biggest triumph is the set. With three rows of old classroom chairs and a flashing lamp, the crew create a moving train so convincing that I caught myself leaning into the curves. Julia Stone's detective is every bit as sharp as her magnifying glass, and she never rushes a joke."],
+["Say what does not work, fairly and precisely.","Diga o que não funciona, com justiça e precisão.","Admittedly, not everything works. The songs are nowhere near as strong as the dialogue, and the one about railway timetables goes on for what feels like the whole journey. The villain, played with enormous enthusiasm, is so over the top that you know he did it before he has taken off his hat."],
+["Put the weak points in their place.","Coloque os pontos fracos no devido lugar.","Still, these are small complaints. The ending, which I won't give away, caught even the teachers off guard, and my husband, who had come reluctantly, spent the drive home arguing about clues."],
+["Say who would enjoy it.","Diga quem iria gostar.","If you enjoy a puzzle and don't mind a few flat notes, go on Saturday. Those who come for the music may be happier at home. Frankly, I'd see it again, if only to watch the chairs."]
+],
+"modelPt":"",
+"phrases":[
+["For the most part,... is...","Na maior parte, ... é..."],
+["The biggest triumph is...","O maior acerto é..."],
+["... is every bit as... as...","... é tão... quanto..., sem dever nada"],
+["Admittedly, not everything works.","É verdade que nem tudo funciona."],
+["... is nowhere near as... as...","... não chega nem perto de ser tão... quanto..."],
+["Still, these are small complaints.","Mesmo assim, são queixas pequenas."],
+["It grew on me when...","Passei a gostar mais quando..."],
+["If you enjoy... and don't mind..., ...","Se você gosta de... e não se importa com..., ..."]
+],
+"correct":[
+["The actors played their characters very good.",["The actors played their characters very well.","The actors played their characters really well.","The actors played their characters well."],"Para dizer como alguém faz algo, use o advérbio well."],
+["It's a history about a missing ring.",["It's a story about a missing ring."],"History é a disciplina ou o passado. Uma trama é story."],
+["I recommend you to see it.",["I recommend that you see it.","I recommend you see it.","I recommend seeing it.","I recommend you should see it.","I recommend that you should see it."],"Recommend não aceita pessoa mais to: use recommend seeing ou recommend that you see."],
+["The second act is more better than the first.",["The second act is better than the first.","The second act is much better than the first."],"Better já é comparativo, não leva more. Para reforçar, use much."],
+["Frankly, the ending let me disappointed.",["Frankly, the ending left me disappointed.","Frankly, the ending disappointed me.","Frankly, the ending let me down."],"Deixar alguém de um jeito é leave, não let."],
+["The songs are not as good like the jokes.",["The songs are not as good as the jokes.","The songs are not so good as the jokes."],"A comparação de igualdade é as... as, nunca as... like."]
+],
+"change":[
+{
+"do":["Say the same with nowhere near as... as.","Diga o mesmo com nowhere near as... as."],
+"items":[
+["The songs are much weaker than the dialogue.",["The songs are nowhere near as strong as the dialogue.","The songs are nowhere near as good as the dialogue."]],
+["The sequel is much less funny than the first game.",["The sequel is nowhere near as funny as the first game."]],
+["The new album is much shorter than the old one.",["The new album is nowhere near as long as the old one."]]
+]
+},
+{
+"do":["Replace the first words with Frankly, Admittedly or Apparently.","Troque as primeiras palavras por Frankly, Admittedly ou Apparently."],
+"items":[
+["To be honest, I fell asleep.",["Frankly, I fell asleep."]],
+["I have to admit that the set is lovely.",["Admittedly, the set is lovely."]],
+["From what I've heard, the second night was better.",["Apparently, the second night was better."]]
+]
+}
+],
+"plan":[
+["What are you reviewing, and what is your verdict in one sentence?","O que você vai resenhar, e qual é o seu veredito em uma frase?"],
+["What works really well? Give one detail only you would notice.","O que funciona muito bem? Dê um detalhe que só você notaria."],
+["What is weaker, and why?","O que é mais fraco, e por quê?"],
+["Who would enjoy it, and who wouldn't?","Quem iria gostar, e quem não?"]
+],
+"task":["Write a balanced review of an exhibition, an album, a game or a show: what works, what is nowhere near as good and who would enjoy it.","Escreva uma resenha equilibrada de uma exposição, um álbum, um jogo ou um espetáculo: o que funciona, o que não chega perto e quem iria gostar."],
+"length":[180,250],
+"use":["every bit as","nowhere near","However","worth","If you"],
+"check":[
+["Can the reader tell your verdict after the first paragraph?","Dá para saber o seu veredito depois do primeiro parágrafo?"],
+["Does every opinion come with an example?","Toda opinião vem com um exemplo?"],
+["Is there both praise and criticism, with neither one empty?","Tem elogio e crítica, e nenhum dos dois é vazio?"],
+["Did you keep the ending or the surprise to yourself?","Você guardou o final ou a surpresa?"],
+["Do you say who it is for?","Você diz para quem é?"]
+],
+"sample":"I bought the game Salt and Lamp expecting to be bored. Looking after a lighthouse sounded about as exciting as watching paint dry, but it has grown on me so much that I now check the weather before going to bed.\n\nThe idea is simple. You light the lamp, mend what the storms break and row out to anyone in trouble. The drawings look like old sea charts, and the sound is every bit as good as the pictures, with gulls, rain on glass and a radio full of gossip from passing boats.\n\nIt isn't perfect. The rowing is nowhere near as enjoyable as the rest, and if anything it gets more tiring as you improve, because the sea gets rougher. The only cat in the game also has the annoying habit of sleeping on the button you need most. Presumably this is meant to be charming.\n\nPeople who want battles and high scores will find it dull. However, if you like slow stories and small surprises, such as a letter in a bottle from your own future, it is well worth the price. My two cents: play it with headphones, at night, and leave the cat alone.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The dish with a queue behind it","O prato com fila atrás"],
+"partner":"kate",
+"name":"Kate",
+"place":["At a night market on a trip, you try an unusual dish. The cook is new and there's a line.","Numa feira noturna em viagem, você prova um prato diferente. Quem cozinha é novato e tem fila."],
+"goal":["Give an honest, specific and kind opinion in under a minute.","Dê uma opinião sincera, específica e gentil em menos de um minuto."],
+"swap":["Serve your squash, mango and mustard. Say you are new, and ask their opinion.","Joke: is that praise, or do you need a doctor? Ask for the truth.","Say their face shows that something in the dish is wrong.","Say your friend had doubts too. Ask which is wrong, sauce or squash.","Ask if they would spend six dollars on it, with customers in line listening.","Ask them to tell the next customer, who doubts you, if it is spicy.","Praise their selling skills. Ask for a name, since your sign only says Food.","Say you must serve the line. Ask for a final message for a worried cook.","Agree, and invite them back before closing to taste the new one first."],
+"turns":[
+["Here you go: grilled squash with mango and mustard. It's only my third night. What do you reckon?","",["Give your first reaction, gently.",""],"Wow, that's bold. It's kind of surprising at first, but it's definitely growing on me.",""],
+["Hmm. Is that a good reaction or a call-a-doctor reaction? Come on, I can take it.","",["Say what works in the dish.",""],"Good, definitely. The squash is lovely and soft, and you've got a really nice smoky taste on it.",""],
+["Sweet as. But something's off, isn't it? I can see it on your face.","",["Say what you'd change, as softly as you can.",""],"Admittedly, the mustard's a bit much. It could use a little less, so the mango gets a chance.",""],
+["Good to know. My mate had a few doubts too. Help me out, though. Is the problem the sauce or the squash?","",["Choose one, or say you can't tell.",""],"I'd say it's the sauce. It's nowhere near as good as the rest, if I'm honest.",""],
+["Fair enough. Would you pay six dollars for it, though? There's a queue listening, so no pressure.","",["Say if you'd pay for it, and on what condition.",""],"As it is, I'm not sure. With a milder sauce, I'd gladly pay six and come back for more.",""],
+["The person behind you wants to know if it's spicy. You tell them. They don't believe me.","",["Describe the taste to a stranger in one go.",""],"It's not exactly spicy. It's more sweet and sharp, with a warm kick at the end.",""],
+["You're better at selling this than I am. What would you call it? My sign just says Food.","",["Suggest a name or a sign.",""],"Frankly, anything's better than Food. How about Sunset Squash? It sounds every bit as good as it looks.",""],
+["Right, I've got to serve these people. Any last words for a nervous cook?","",["Encourage the cook honestly.",""],"Just keep going. It's a work in progress, but it's a really promising one. Just try it with less mustard.",""]
+],
+"end":["Will do. Come back before we close, and I'll try the next batch on you first.",""]
+},
+{
+"title":["The potato logo","O logotipo batata"],
+"partner":"leo",
+"name":"Leo",
+"place":["On a video call, Leo shows you the logo he drew for your team. It looks like a potato.","Numa chamada de vídeo, o Leo mostra o logotipo que desenhou para o seu time. Parece uma batata."],
+"goal":["Get him to change it and keep him happy to help.","Faça ele mudar o desenho sem perder a vontade de ajudar."],
+"swap":["Show your new logo proudly, say you worked until two, and ask what they see.","Protest that it is a flying eagle, and ask them to look once more.","Say your sister saw a rock. Ask if they like any part of it.","Say that is something, but people must recognize your team from far away.","Ask unhappily if four hours of drawing feathers must go in the trash.","Ask why they do not draw it, since they have such definite ideas.","Say their praise worked. Ask for the deadline, and hope it is next month.","Agree to try. Ask what they will say if it looks like a carrot.","Give up, and say a sad, sweet goodbye to your potato."],
+"turns":[
+["Okay, sharing my screen. Ta-da! I was up till two on this. Be honest. What do you see?","",["Say what you see, very carefully.",""],"Oh, you've really put work into it. I might be wrong, but is that, kind of, a potato?",""],
+["It's meant to be a soaring eagle! Look again. Can't you see it?","",["Explain why it doesn't look like an eagle to you.",""],"I can see it now that you say it. But the wings are so small that they sort of disappear.",""],
+["Hmm. My sister said it was a rock. Is there anything you actually like about it?","",["Praise something specific.",""],"Definitely. The colors are great, and the lettering is every bit as good as a professional one.",""],
+["Well, that's something. The thing is, people have to know it's us from across the street.","",["Agree and suggest one change.",""],"Exactly. If anything, I'd make it simpler. Just one big wing and the name underneath.",""],
+["Change it? So you want me to throw away four hours of feathers?","",["Say it gently and say what can be saved.",""],"Not all of them. We could keep a few on the edge. It's just that less would be bolder.",""],
+["I guess. Couldn't you draw it yourself, if you've got such clear ideas?","",["Say why you'd like him to do it.",""],"Trust me, you don't want that. I'm nowhere near as good as you are. That's why we asked you.",""],
+["Flattery. It's working. When do you need it? Please say next month.","",["Give him a realistic deadline.",""],"Apparently the shirts get printed on Friday, so could you have a look at it by Wednesday?",""],
+["Right, I'll make it work somehow. And if the new one looks like a carrot, what will you say?","",["Answer with humor and thank him.",""],"I'll say it's a very sporty carrot. Seriously, thanks for doing this. We really appreciate it.",""]
+],
+"end":["All right, all right. Goodbye, potato. You were beautiful to me.",""]
+}
+],
+"fluency":{
+"questions":[
+["Is there a smell most people can't stand that you actually like?","","Wet dog, as long as it's my own. Everyone else opens a window, and I bury my nose in his neck.",""],
+["Do you say what you really think when someone shows you their new haircut?","","It depends whether it can be fixed. If it can't, I find one thing I like and stick to it.",""],
+["What's on the wall in your bedroom?","","A map with a coffee stain, and a drawing of me by a friend that looks nothing like me.",""],
+["Is there a song everyone loves that leaves you cold?","","Frankly, most wedding songs. Everybody rushes to dance, and I suddenly become very interested in the food.",""],
+["Which color would you never wear, and why?","","Mustard yellow. On other people it looks sophisticated, but on me it looks as if I need a doctor.",""],
+["Have you ever made something with your own hands that you were proud of?","","A clay mug. It leaks and the handle's crooked, but I made it, so I use it for pens.",""],
+["How do you react when someone criticizes something you made?","","I nod politely, feel miserable for an hour, and then, annoyingly, I usually change exactly what they said.",""],
+["What's the most over the top thing you've seen lately?","","A birthday cake for a dog, with three layers. The dog barely looked at it and chewed a kitchen sponge instead.",""]
+],
+"talk":{
+"topic":["Something I did not like at first and love now","Algo que não me agradou no começo e hoje adoro"],
+"points":[
+["What it was and your first reaction","O que era e a sua primeira reação"],
+["Why you couldn't get away from it","Por que você não conseguia escapar dele"],
+["The moment your opinion changed","O momento em que a opinião mudou"],
+["What you see in it now","O que você vê nisso hoje"]
+],
+"useful":[
+["Frankly, I thought it was...","Sinceramente, achei que era..."],
+["It was nowhere near as... as...","Não chegava nem perto de ser tão... quanto..."],
+["Little by little it grew on me.","Aos poucos fui gostando."],
+["It was only when... that...","Foi só quando... que..."],
+["Now, if anything,...","Hoje, se duvidar,..."]
+],
+"model":"I'm Rosa, I'm forty-eight, and I work at a bank in Belo Horizonte. Five years ago our manager hung an enormous painting opposite my desk. It was mostly brown, with one orange square. Frankly, I thought someone had spilled lunch on it. I complained for weeks. My colleagues said it was sophisticated, which made it worse. There was nowhere to hide from it, so during boring phone calls I stared at it. And I began to notice things. The brown wasn't just one brown. There were dozens, like the fields behind my grandmother's house after the rain. The orange square looked every bit like her kitchen window at night. I didn't tell a soul. Then, last month, they announced that the painting was being sold. I was the only one who objected. I made a speech! Admittedly, it was a short one. It's still there, and now everyone calls it Rosa's lunch.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Your friend shows you a video they made. It's not great. Give kind, honest feedback.","pt":"Seu amigo te mostra um vídeo que fez. Não está muito bom. Dê uma opinião sincera e gentil.","ask":["Okay, so what did you think of my video?","Be honest, was any part of it boring?","If you were me, what would you change first?"],"model":"I kind of loved the beginning, with your dog looking straight into the camera. That was really funny. The middle is somewhat slow, though. It's roughly two minutes of you walking, and I tend to lose interest when nothing happens. Don't take it the wrong way, it's not exactly boring, it just could use a cut or something. The music is slightly loud too, so I couldn't hear your jokes. If I were you, I'd tone down the music and start with the dog. As far as I know, you can do all of that on your phone. There's some room for improvement, but the idea is fairly original, and I'd watch part two."},
-"adult":{"task":"A colleague asks what you think of a presentation that needs a lot of work. Answer tactfully.","pt":"Um colega pergunta o que você achou de uma apresentação que precisa melhorar muito. Responda com tato.","ask":["So, how did you find my presentation?","Did you feel it was too long?","What's one thing I should fix before Friday?"],"model":"Thanks for asking me. I think the idea is strong, arguably the best one we've had this year. The slides, on the other hand, are kind of crowded. I tend to stop listening when I'm trying to read, and I presume other people do too. As for the length, it was slightly long, yes. It ran about thirty minutes, give or take, and the client only has twenty. Before Friday it could use a shorter opening: the history of the company, the old logo and so on could all go. I won't sugarcoat this, because it matters: the price appears much too late. Move it up and you'll be more or less there. I can help you with that tomorrow, if you like."},
+"teen":{
+"task":"Your friend shows you a video they made. It's not great. Give kind, honest feedback.",
+"pt":"Seu amigo te mostra um vídeo que fez. Não está muito bom. Dê uma opinião sincera e gentil.",
+"ask":["Okay, so what did you think of my video?","Be honest, was any part of it boring?","If you were me, what would you change first?"],
+"model":"I kind of loved the beginning, with your dog looking straight into the camera. That was really funny. The middle is somewhat slow, though. It's roughly two minutes of you walking, and I tend to lose interest when nothing happens. Don't take it the wrong way, it's not exactly boring, it just could use a cut or something. The music is slightly loud too, so I couldn't hear your jokes. If I were you, I'd tone down the music and start with the dog. As far as I know, you can do all of that on your phone. There's some room for improvement, but the idea is fairly original, and I'd watch part two."
+},
+"adult":{
+"task":"A colleague asks what you think of a presentation that needs a lot of work. Answer tactfully.",
+"pt":"Um colega pergunta o que você achou de uma apresentação que precisa melhorar muito. Responda com tato.",
+"ask":["So, how did you find my presentation?","Did you feel it was too long?","What's one thing I should fix before Friday?"],
+"model":"Thanks for asking me. I think the idea is strong, arguably the best one we've had this year. The slides, on the other hand, are kind of crowded. I tend to stop listening when I'm trying to read, and I presume other people do too. As for the length, it was slightly long, yes. It ran about thirty minutes, give or take, and the client only has twenty. Before Friday it could use a shorter opening: the history of the company, the old logo and so on could all go. I won't sugarcoat this, because it matters: the price appears much too late. Move it up and you'll be more or less there. I can help you with that tomorrow, if you like."
+},
 "role":["a friend asked for an opinion","someone who is very proud of their work","give useful criticism without hurting their feelings"]
 },
-"write":["Write feedback on a friend's short story that needs some work.","Escreva um retorno sobre um conto de um amigo que precisa de ajustes.","Hi Bea, I've read your story twice, and I really like it. The grandmother is a fairly memorable character, and the scene in the kitchen is arguably the best thing you've written. You asked me not to sugarcoat it, so here goes. The beginning drags a bit: it takes three pages or so for anything to happen. The dialogue could use some trimming, because your characters tend to explain how they feel. The ending surprised me, maybe slightly too much, since as far as I can tell there's no dog until the last line. None of this is serious. There's room for improvement, as there always is, but the hard part is already done. Want to talk it over on Sunday?"]
+"write":["Write feedback on a friend's short story that needs some work.","Escreva um retorno sobre um conto de um amigo que precisa de ajustes.","Hi Bea, I've read your story twice, and I really like it. The grandmother is a fairly memorable character, and the scene in the kitchen is arguably the best thing you've written. You asked me not to sugarcoat it, so here goes. The beginning drags a bit: it takes three pages or so for anything to happen. The dialogue could use some trimming, because your characters tend to explain how they feel. The ending surprised me, maybe slightly too much, since as far as I can tell there's no dog until the last line. None of this is serious. There's room for improvement, as there always is, but the hard part is already done. Want to talk it over on Sunday?"],
+"book":{
+"book":"The Understudy",
+"chapter":"A message from the dentist",
+"voice":"grace",
+"sofar":["Ruth played the captain in Conrad's place, with some help from his notebook. Afterwards a police officer asked if he had left anything behind.","A Ruth fez o capitão no lugar do Conrad, com uma ajudinha do caderno dele. Depois uma policial perguntou se ele tinha deixado alguma coisa."],
+"text":[
+["\"No,\" I said. \"Nothing.\"",""],
+["It's strange how easy it was. I didn't blush, I didn't look at the bag. Sergeant Moss wrote something very short and put the cap back on her pen. If Benny had told that lie, he'd have told it with both hands round a cup, and anyone who'd read his page would have known. I had read his page at about midnight.",""],
+["I hadn't meant to. I'd meant to look for a clue, a phone number, a sentence beginning \"If you're reading this.\" There was nothing of the kind. There were five pages about five people, a folded one about me, and dates. He'd been at it since May.",""],
+["Benny. Good only when he believes that somebody who matters is watching. Holds his cup in both hands when he lies. Cried on the bus on June third and said it was hay fever.",""],
+["Gus. Ask how the basil is before you ask for anything else. He will then give you the bus.",""],
+["Pilar. Can't be flattered. Don't try. Give her a problem and go away.",""],
+["It was all like that. No insults, mind you. No praise either. It read like the instructions for a set of rather delicate machines, written by someone who'd spent a whole summer observing them over the top of a teacup.",""],
+["Under Dot's page, in another color, he'd added: Counts when she's frightened. Under Margo's, a date and the words, Said left, meant right, furious. I turned the notebook over in my hands for a long time. My paper clip was the ordinary silver kind. It would have taken one second. I put the rubber band back, slid the whole thing under my pillow and lay awake on top of it.",""],
+["In the morning Sergeant Moss was back at our guesthouse with the plastic bag. Inside was a long gray scarf. A man walking his dog had found it on the bench at the top of the ferry steps, neatly folded.",""],
+["Margo sat down on the stairs. \"Folded,\" she said. She didn't say anything else for some time, and Margo is not a person who runs out of things to say.",""],
+["\"It doesn't necessarily mean what you're thinking, ma'am,\" said the sergeant. \"Given that the tide was out, he'd have had a long walk to get wet.\"",""],
+["\"Is that supposed to cheer me up?\"",""],
+["\"It's supposed to be information.\"",""],
+["She asked us one at a time whether he'd seemed low. Margo said he'd seemed quiet. Pilar said he'd lost weight, two inches at the waist, and she had the pins to prove it. Gus said Conrad had asked him on Saturday how long it takes to drive to the city. I said he'd seemed like himself, and then I wasn't sure which self I meant.",""],
+["The thing that bothered me wasn't the scarf. It was Dot. Dot, who once made us all get out and search a parking lot for a single earring, because it belonged to the costume budget. She looked at her missing star's scarf, said, \"Oh dear,\" and asked the sergeant whether she could have a quiet word outside. When they came back, the sergeant was no longer in any hurry whatsoever.",""],
+["By nine o'clock the news was out. The man with the dog had a cousin at the local radio station. TV Detective Vanishes, said the first headline I saw. By ten it was Missing Screen Legend's Scarf Found Near Sea. One website already had him as a retired crime show star turned seaside mystery man. Conrad would have had a few things to say about \"retired.\"",""],
+["Benny, naturally, had made a video. He was standing on the ferry steps with his collar turned up. \"I was the last person he spoke to,\" he said, with deep emotion. He wasn't. The last thing Conrad said to Benny was \"Move your feet.\"",""],
+["\"Three hundred thousand views,\" said Benny at breakfast. He was holding his coffee in one hand, so I suppose he believed it.",""],
+["\"Take it down,\" said Margo.",""],
+["\"Why? It's out of love. It's also very good for my profile.\"",""],
+["\"You're a little vulture,\" she said.",""],
+["Our landlady brought more toast and stayed to look. She'd seen Conrad come down to breakfast on Tuesday, she told us, and she'd had a feeling then. What kind of feeling? A feeling that he didn't want an egg. She has since repeated this to two newspapers.",""],
+["\"Lovely,\" said Dot, who wasn't listening. Her phone had not stopped ringing. She walked round the breakfast table with it, between the cereal and the toast, and I heard the same words again and again. Yes, the tour continues. No, we have no news. Yes, there are still a few seats.",""],
+["We loaded the bus at eleven. Loading is one of the things I'm good at. The ferry rail goes in first, then the fog machine, then the trunks, then Margo's pillow, which travels on a seat of its own. Gus was up in the driver's seat, pinching the dead leaves off the basil.",""],
+["Conrad's seat is the second on the right. No one had told anybody to leave it empty, and yet there it was, with his cushion on it and a crossword half done. Benny started to put his bag there. Margo looked at him, only looked, and he took it somewhere else.",""],
+["\"How's the basil today?\" I asked Gus. I swear I wasn't after anything.",""],
+["He considered the question seriously. \"Perked up since we started packing,\" he said. \"Never cared for the sea air.\" Then he got down, took the heaviest trunk out of my hands and told me that if I ever needed to be driven anywhere, anywhere at all, I only had to say.",""],
+["I stood on the sidewalk feeling slightly sick. It had worked. It wasn't even a trick. I really did like the basil.",""],
+["Pilar had watched all this with her arms full of hats. \"How's the basil,\" she said to me, without any question in it, and climbed aboard.",""],
+["The road to Cutter's Ferry follows the river for two hours. Margo slept, or lay with her eyes closed. Pilar was sewing my sleeves shorter, which I noticed and didn't mention, since shorter sleeves meant she expected there to be another night. Benny was counting his views.",""],
+["I had the crossword on my knee. He fills them in with the same small square capitals. He'd stopped at seven across, the day he disappeared or the day before: To be given back, four letters. I couldn't get it. Or I didn't want to. I folded the paper and looked at the river.",""],
+["Halfway there Dot stood up, holding on to the luggage rack. \"Listen, everybody. I've just had Cutter's Ferry on the phone.\" She tried to look solemn. \"It's a full house. All four hundred seats. They want to know if we can bring the understudy.\"",""],
+["We had never had a full house. We'd had a full front row once, when it was raining and there was nowhere else to go. Benny cheered. Gus honked. Margo opened one eye. \"They're coming to stare,\" she said.",""],
+["\"Staring costs fourteen dollars,\" said Dot, and went off to the little restroom at the back with a happy step, leaving her phone on the seat next to mine.",""],
+["It buzzed. I didn't intend to look. I'd like that to be clear. But it lay there with its face up, glowing, and the message was only four words long, and you can't unread four words.",""],
+["The sender was saved as Dentist.",""],
+["Is she any good?",""]
+],
+"words":[
+["clue","pista","something that helps you find the answer to a mystery"],
+["delicate","delicadas, frágeis","easy to damage, needing care"],
+["observing","observando","watching someone carefully"],
+["tide","maré","the regular movement of the sea up and down the beach"],
+["vanishes","desaparece","disappears suddenly"],
+["solemn","solene, sério","very serious, with no smile"]
+],
+"quiz":[
+["What does Ruth tell Sergeant Moss?",["That Conrad left nothing behind","That Conrad left her a notebook","That Conrad left a note for Dot"],"O que a Ruth diz à sargento Moss?",0],
+["What is strange about Dot's reaction to the scarf?",["She is far too calm about it","She starts to cry in public","She wants to keep it for the costumes"],"O que há de estranho na reação da Dot ao cachecol?",14],
+["What is not true in Benny's video?",["That Conrad spoke to him last","That Conrad had gone missing","That Conrad was an actor"],"O que não é verdade no vídeo do Benny?",16],
+["Why does Ruth feel sick after talking to Gus?",["The advice in the notebook worked on him","The bus smelled of the sea and old fish","Gus refused to help her with the trunk"],"Por que a Ruth se sente mal depois de falar com o Gus?",27],
+["What does Dot's happy news tell us?",["The disappearance is selling tickets","Conrad has been found safe","The company is getting a new actor"],"O que a boa notícia da Dot nos mostra?",31]
+],
+"next":["Who do you think the dentist really is?","Quem você acha que é o dentista de verdade?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"a1-08",
-"can":[["ask where a place is","perguntar onde fica um lugar"],["follow simple directions","entender uma explicação simples de caminho"],["say what there is near you","dizer o que há perto de você"]],
+"voices":{"wa":"walter","fm":"walter"},
+"can":[
+["ask where a place is","perguntar onde fica um lugar"],
+["follow simple directions","entender uma explicação simples de caminho"],
+["say what there is near you","dizer o que há perto de você"]
+],
+"first":29,
 "words":[
 ["there","lá; there is = há","There is a park near my house.","Tem um parque perto da minha casa."],
 ["street","rua","My friend lives on this street.","Meu amigo mora nesta rua."],
@@ -17,7 +23,7 @@
 ["left","esquerda","Turn left at the bank.","Vire à esquerda no banco."],
 ["right","direita; certo","The bathroom is on your right.","O banheiro fica à sua direita."],
 ["straight","reto, em frente","Go straight for two blocks.","Siga reto por dois quarteirões."],
-["near","perto","Leo and Nina live near Grace.","O Leo e a Nina moram perto da Grace."],
+["near","perto","Nina and I live near Grace.","A Nina e eu moramos perto da Grace."],
 ["far","longe","It's not far. We can walk.","Não é longe. A gente pode ir a pé."],
 ["behind","atrás de","The cat is behind the door.","O gato está atrás da porta."],
 ["between","entre","The café is between two stores.","A cafeteria fica entre duas lojas."],
@@ -30,7 +36,43 @@
 ["around","ao redor, em volta","There are many people around us.","Tem muita gente em volta de nós."],
 ["corner","esquina, canto","There's a café on the corner.","Tem uma cafeteria na esquina."],
 ["way","caminho, jeito","Excuse me, is this the way to the hotel?","Com licença, este é o caminho para o hotel?"],
-["which","qual","Which street is your house on?","Em qual rua fica a sua casa?"]
+["which","qual","Which street is your house on?","Em qual rua fica a sua casa?"],
+["shop","loja pequena","This little shop has a thousand caps.","Esta lojinha tem mil bonés."],
+["mall","shopping center","Ten movies, fifty stores: I love this mall!","Dez filmes, cinquenta lojas: eu amo este shopping!"],
+["market","feira, mercado","Get your eggs at the Saturday market.","Compre seus ovos na feira de sábado."],
+["museum","museu","This old chair is in a museum now!","Esta cadeira velha agora está em um museu!"],
+["church","igreja","We go to church on Sunday morning.","Nós vamos à igreja no domingo de manhã."],
+["library","biblioteca","You can't talk in the library!","Não pode falar na biblioteca!"],
+["village","vilarejo","My grandma's village has one street.","O vilarejo da minha avó tem uma rua."],
+["downtown","no centro da cidade","I work downtown, near the big bank.","Eu trabalho no centro da cidade, perto do banco grande."],
+["center","centro (meio)","Put the table in the center of the room.","Coloque a mesa no centro da sala."],
+["square","praça","Children play in the square near my house.","As crianças brincam na praça perto da minha casa."],
+["circle","círculo","Sit in a circle and listen, please.","Sentem em círculo e escutem, por favor."],
+["hill","morro, colina","Walk up the hill? With this big bag?","Subir o morro a pé? Com esta bolsa enorme?"],
+["taxi","táxi","It's really late! Can you call a taxi?","Está muito tarde! Você pode chamar um táxi?"],
+["van","van","Ten friends in one van! Let's go!","Dez amigos em uma van! Vamos nessa!"],
+["parking","estacionamento, vaga","No parking here! Move your car, please.","É proibido estacionar aqui! Tire o carro, por favor."],
+["mail","correio, correspondência","Is there some mail for me today?","Tem alguma correspondência para mim hoje?"],
+["elevator","elevador","No elevator? Oh, no! My big bag!","Não tem elevador? Ah, não! Minha bolsa enorme!"],
+["main","principal","Use the main door, not the back door.","Use a porta principal, não a dos fundos."],
+["opposite","em frente a","The bank is opposite the park, not next to it.","O banco fica em frente ao parque, não ao lado."],
+["across","do outro lado de","Walk across the street, but look first.","Atravesse a rua, mas olhe primeiro."],
+["pass","passar (por)","You pass the school, then you turn left.","Você passa pela escola e depois vira à esquerda."],
+["off","fora (descer)","Get off the bus at the next stop.","Desça do ônibus no próximo ponto."],
+["everywhere","em toda parte","My shoes are everywhere: here, there, on the TV!","Meus sapatos estão em toda parte: aqui, ali, na TV!"],
+["anywhere","em lugar nenhum, em qualquer lugar","I can't find my keys anywhere!","Não acho minhas chaves em lugar nenhum!"],
+["wide","largo","This street is very wide. Six cars!","Esta rua é muito larga. Cabem seis carros!"],
+["cent","centavo","One more cent, and you have a dollar.","Mais um centavo, e você tem um dólar."],
+["pound","libra (dinheiro)","A pound is British. A dollar is American.","A libra é britânica. O dólar é americano."],
+["bar","barra","A chocolate bar for the walk home!","Uma barra de chocolate para a volta a pé para casa!"],
+["bus stop","ponto de ônibus","Wait for me at the bus stop.","Me espere no ponto de ônibus."],
+["moment","momento","Just a moment! I need my bag.","Só um momento! Preciso da minha bolsa."],
+["somebody","alguém","Somebody is at the door. Can you open it?","Alguém está na porta. Você pode abrir?"],
+["favor","favor","Can you do me a favor? Get some milk!","Você pode me fazer um favor? Traga um leite!"],
+["post office","agência dos correios","Take your box to the post office.","Leve sua caixa à agência dos correios."],
+["bus station","rodoviária","The bus to Rio is at the bus station.","O ônibus para o Rio está na rodoviária."],
+["turn around","dar meia-volta","Stop! Wrong way! Turn around and go back.","Pare! Caminho errado! Dê meia-volta e volte."],
+["return","devolver, voltar","Please return my book on Friday.","Por favor, devolva meu livro na sexta."]
 ],
 "chunks":[
 ["Excuse me, where is the station?","Com licença, onde fica a estação?"],
@@ -66,12 +108,20 @@
 ["What does Nina need to find?",["A store with old things","A bank","A hospital"],"O que a Nina precisa achar?"],
 ["Where does she turn left?",["At the bank","At the school","At the park"],"Onde ela vira à esquerda?"],
 ["What time does the store close?",["At five","At four thirty","At six"],"A que horas a loja fecha?"]
-]},
+]
+},
 "pattern":{
 "name":"There is, there are; next to, behind, between",
 "en":"Use there is for one thing and there are for two or more. To ask, say Is there...? or Are there...? Then say where: next to, behind, between, on the corner.",
 "pt":"Para dizer \"tem\" ou \"há\", o inglês usa there is (um) e there are (mais de um). Na fala, there is vira there's. Na pergunta, inverta: Is there a bank? Não use have para isso. Next to é ao lado, behind é atrás e between é entre duas coisas.",
-"table":[["There is a park.","Tem um parque."],["There are two banks.","Tem dois bancos."],["Is there a store near your house?","Tem alguma loja perto da sua casa?"],["It's next to the school.","Fica ao lado da escola."],["It's behind the store.","Fica atrás da loja."],["It's between the bank and the park.","Fica entre o banco e o parque."]],
+"table":[
+["There is a park.","Tem um parque."],
+["There are two banks.","Tem dois bancos."],
+["Is there a store near your house?","Tem alguma loja perto da sua casa?"],
+["It's next to the school.","Fica ao lado da escola."],
+["It's behind the store.","Fica atrás da loja."],
+["It's between the bank and the park.","Fica entre o banco e o parque."]
+],
 "traps":[
 ["Have a hotel on my street.","There is a hotel on my street.","O \"tem um hotel\" do português não é have. Para dizer que existe, use there is."],
 ["The store is in the corner of this street.","The store is on the corner of this street.","Na esquina da rua é on the corner. In the corner é no canto de uma sala."],
@@ -88,12 +138,150 @@
 ["Don't turn here. Walk ___ to the station.",["straight","between","behind"]],
 ["___ there many people in the park?",["Are","Is","Have"]],
 ["My dog is ___ the door. I can't see him.",["behind","straight","way"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"the end of the street, the bank's door",
+"en":"For a person who owns something, use 's: Nina's bag. For a part of a place or a thing, use of: the end of the street. For shops and banks, both can work: the bank's door, the door of the bank.",
+"pt":"Em português tudo leva de: a bolsa da Nina, o fim da rua. Em inglês, para pessoas e animais, o dono vem primeiro, com 's: Nina's bag. Para partes de lugares e coisas, use of, na ordem do português: the end of the street, the top of the hill. Com bancos, lojas e museus, você vai ouvir as duas formas.",
+"table":[
+["This is Nina's bag.","Esta é a bolsa da Nina."],
+["My brother's shop is downtown.","A loja do meu irmão fica no centro."],
+["The dog's name is Max.","O nome do cachorro é Max."],
+["My parents' house is in a village.","A casa dos meus pais fica num vilarejo."],
+["Turn left at the end of the street.","Vire à esquerda no fim da rua."],
+["The church's door is very big.","A porta da igreja é muito grande."],
+["We live in the center of the city.","Moramos no centro da cidade."]
+],
+"traps":[
+["The car of my sister is blue.","My sister's car is blue.","Para o dono que é uma pessoa, use 's: my sister's car."],
+["Wait at the end from the street.","Wait at the end of the street.","Em fim da rua, o da vira of: the end of the street. From quer dizer de no sentido de vir de um lugar."],
+["This is the van of Tom.","This is Tom's van.","Com nome de pessoa, o natural é Tom's."]
+],
+"drills":[
+["That's ___ taxi.",["Walter's","of Walter","Walters"]],
+["The mail van is at the end ___ the street.",["of","from","to"]],
+["My ___ name is Rosa.",["mom's","moms","mom of"]],
+["The museum is in the center ___ the village.",["of","to","from"]],
+["Is that the ___ bike?",["boy's","of boy","boy of"]],
+["A: Where's the elevator? B: In the center ___ the mall.",["of","to","from"]],
+["___ shop is next to the post office.",["My friend's","The friend of my","My friend of"]],
+["Her ___ house is opposite the market.",["parents'","parents of","of parents"]],
+["How ___ do you and your friends go to the mall?",["often","old","many"]],
+["My ___ shop has beautiful things for your house and your car.",["brother's","brother of","of brother"]],
+["A: Is that your bag in the elevator? B: No, it's ___ bag.",["Kate's","of Kate","Kates"]],
+["My family usually goes to the park on Sunday with my ___ big dog.",["dad's","dads","dad of"]]
+],
+"change":[
+{
+"do":["Use 's.","Use 's."],
+"items":[
+["The car of my father is old.",["My father's car is old."]],
+["The house of Grace is near the church.",["Grace's house is near the church."]],
+["The room of the baby is small.",["The baby's room is small."]]
+]
+},
+{
+"do":["Put the two parts together with of.","Junte as duas partes com of."],
+"items":[
+["The end. The road.",["The end of the road."]],
+["The center. The city.",["The center of the city."]],
+["The top. The stairs.",["The top of the stairs."]]
+]
+}
+],
+"oral":{
+"do":["Say who it belongs to, with 's.","Diga de quem é, com 's."],
+"items":[
+["Leo has a bike. Whose bike is that?","It's Leo's bike.","É a bicicleta do Leo."],
+["Priya has a car. Whose car is that?","It's Priya's car.","É o carro da Priya."],
+["Sam has a van. Whose van is that?","It's Sam's van.","É a van do Sam."],
+["Maya has a shop. Whose shop is that?","It's Maya's shop.","É a loja da Maya."],
+["My friend has a big dog. Whose dog is that?","It's your friend's dog.","É o cachorro do seu amigo."],
+["My sister has a little house. Whose house is that?","It's your sister's house.","É a casa da sua irmã."],
+["My dad has a new taxi. Whose taxi is that?","It's your dad's taxi.","É o táxi do seu pai."],
+["George has a beautiful picture. Whose picture is that?","It's George's picture.","É o quadro do George."]
+]
+}
+},
+{
+"name":"How far is it? How long by bus?",
+"en":"How far asks about distance. How long asks about time. Answer with It's: It's two miles. It's ten minutes by bus. Say by bus, by car, by train, but on foot.",
+"pt":"How far is it? é qual é a distância, ou é muito longe? How long? é quanto tempo leva. Nas duas respostas comece com It's: It's not far, It's five minutes on foot. Em português o verbo é levar ou ficar, mas no inglês simples basta o It's. O meio de transporte vem com by: by bus, by taxi. A pé é on foot.",
+"table":[
+["How far is the museum from here?","O museu fica muito longe daqui?"],
+["It isn't far. You can walk there.","Não é longe. Dá para ir a pé."],
+["How long is it by bus?","Quanto tempo é de ônibus?"],
+["It's twenty minutes by bus.","São vinte minutos de ônibus."],
+["It's five minutes on foot.","São cinco minutos a pé."],
+["It's one mile to the train station.","É uma milha até a estação de trem."],
+["It's a long way from my house.","É bem longe da minha casa."]
+],
+"traps":[
+["Is far.","It's far.","Em inglês a frase precisa do it: It's far."],
+["How much time is it by car?","How long is it by car?","Quanto tempo leva se pergunta com How long."],
+["It's ten minutes of bus.","It's ten minutes by bus.","De ônibus é by bus."]
+],
+"drills":[
+["A: How ___ is the mall from your house? B: It's very near.",["far","long","often"]],
+["A: How ___ is it by train? B: Half an hour.",["long","old","many"]],
+["___ ten minutes from here to the hotel.",["It's","Is","There"]],
+["The museum is very far. Don't walk, go there ___ bus.",["by","of","with"]],
+["The station is very near. You can walk there in two minutes. It isn't ___.",["far","long way","distance"]],
+["A: How far is ___ to the library? B: Not very far.",["it","there","he"]],
+["A: Is the church far from here? B: No, it ___.",["isn't","doesn't","don't"]],
+["How long ___ it from your house to your school?",["is","does","do"]],
+["It's a long way, so we ___ go by car.",["usually","are usually","usually are"]],
+["My ___ house is only five minutes from here.",["friend's","friends","friend of"]],
+["The hotel isn't far. Go to the end ___ the street and turn left.",["of","from","to"]],
+["A: Excuse me, ___ is the post office? B: It's across the square.",["where","how far","whose"]]
+],
+"change":[
+{
+"do":["Ask with How far or How long.","Pergunte com How far ou How long."],
+"items":[
+["The park is three miles from here.",["How far is the park from here?","How far is the park?","How far is it to the park?","How far is it from here to the park?","How far is it to the park from here?"]],
+["It's an hour by train.",["How long is it by train?","How long does it take by train?"]],
+["The hotel is two miles from here.",["How far is the hotel from here?","How far is the hotel?","How far is it to the hotel?","How far is it from here to the hotel?","How far is it to the hotel from here?"]]
+]
+},
+{
+"do":["Answer with It's.","Responda começando com It's."],
+"items":[
+["How far is it? One mile.",["It's one mile."]],
+["How long is it on foot? Ten minutes.",["It's ten minutes on foot.","It's ten minutes."]],
+["How long is it by bus? Half an hour.",["It's half an hour by bus.","It's half an hour."]]
+]
+}
+],
+"oral":{
+"do":["Ask How far is the...? or answer with It's.","Pergunte How far is the...? ou responda com It's."],
+"items":[
+["I need to go to the mall.","How far is the mall?","O shopping fica muito longe?"],
+["How long is it from here? Ten minutes.","It's ten minutes from here.","São dez minutos daqui."],
+["I want to go to the park.","How far is the park?","O parque fica muito longe?"],
+["How long is it on foot? Five minutes.","It's five minutes on foot.","São cinco minutos a pé."],
+["I need to go to the bank.","How far is the bank?","O banco fica muito longe?"],
+["How long is it by bus? Twenty minutes.","It's twenty minutes by bus.","São vinte minutos de ônibus."],
+["I want to see the museum.","How far is the museum?","O museu fica muito longe?"],
+["How long is it by car? Half an hour.","It's half an hour by car.","É meia hora de carro."]
+]
+}
+}
+],
 "sound":{
 "name":"Start with S: street, stop",
 "en":"Start straight on the s, like a snake: ssstreet. No vowel before it.",
 "pt":"Em português, palavra com S mais consoante ganha um \"i\" na frente: \"istop\", \"istreet\". Em inglês isso pode virar outra palavra. Comece direto no S. Treine soltando um \"sssss\" comprido e só depois junte o resto, sem parar e sem usar a voz no começo.",
-"pairs":[["state","estate"],["sleep","asleep"],["steam","esteem"],["He's at school.", "He's at a school."],["specially","especially"],["I need space.", "I need a space."]],
+"pairs":[
+["state","estate"],
+["sleep","asleep"],
+["steam","esteem"],
+["He's at school.","He's at a school."],
+["specially","especially"],
+["I need space.","I need a space."]
+],
 "say":["Stop.","The street.","Stop at the school.","Sam's store is on State Street.","Seven students from Spain stop at the station to sleep."]
 },
 "story":{
@@ -108,11 +296,380 @@
 ["Where is he from?",["Mexico","Portugal","Brazil"],"De onde ele é?"],
 ["Which way do people tell him to go?",["Left","Right","Straight to a train"],"Para que lado as pessoas mandam ele ir?"],
 ["Where does Carlos find the bank?",["Behind the first man","Next to a school","Very far away"],"Onde o Carlos encontra o banco?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"directions",
+"title":"The way to the museum",
+"intro":["A tourist stops a bus driver, Walter, and asks the way to the museum. Walter knows the city very well. Find out where the museum is.","Uma turista para um motorista de ônibus, o Walter, e pergunta o caminho para o museu. O Walter conhece muito bem a cidade. Descubra onde fica o museu."],
+"people":{"Tourist":"kate","Walter":"walter"},
+"before":[
+["museum","museu"],
+["square","praça"],
+["pass","passar por"],
+["church","igreja"],
+["opposite","em frente a"]
+],
+"lines":[
+["Tourist","Excuse me! Where's the city museum?","Com licença! Onde fica o museu da cidade?"],
+["Walter","Oh, the museum! Do you have five minutes?","Ah, o museu! Você tem cinco minutos?"],
+["Tourist","Yes. Is it far?","Tenho. É longe?"],
+["Walter","Okay, listen. Walk straight on this street.","Bom, escute. Siga reto nesta rua."],
+["Walter","At the bank, turn left.","No banco, vire à esquerda."],
+["Tourist","Left at the bank. Okay.","Esquerda no banco. Certo."],
+["Walter","Pass the post office and the old market.","Passe o correio e o mercado velho."],
+["Walter","The market has great bread, by the way.","O mercado tem um pão ótimo, aliás."],
+["Tourist","Great. And then?","Ótimo. E depois?"],
+["Walter","You see a church. It's really old.","Você vê uma igreja. É bem antiga."],
+["Tourist","Nice. Is the museum next to the church?","Que bonito. O museu é ao lado da igreja?"],
+["Walter","No, no. Go across the main square.","Não, não. Atravesse a praça principal."],
+["Walter","Walk around the circle, up the hill.","Contorne a rotatória e suba o morro."],
+["Tourist","Up the hill. How long is that?","Subir o morro. Quanto tempo leva?"],
+["Walter","To walk? About forty minutes.","A pé? Uns quarenta minutos."],
+["Walter","And there it is, opposite my bus stop.","E lá está ele, em frente ao meu ponto."],
+["Tourist","And where's your bus stop?","E onde fica o seu ponto?"],
+["Walter","Right here. We're standing at it.","Bem aqui. Estamos parados nele."],
+["Walter","Turn around.","Vire para trás."],
+["Tourist","Oh! That big house? Is that it?","Ah! Aquela casona? É ali?"],
+["Walter","That's it! Good museum. It's closed on Monday.","É ali mesmo! Bom museu. Fecha na segunda."],
+["Tourist","Today is Monday.","Hoje é segunda."]
+],
+"gist":[
+["What kind of directions does Walter give?",["Very long ones, for a very near place","Very short ones, for a very far place","Wrong ones, to a different museum"],"Que tipo de explicação o Walter dá?"],
+["Where is the museum?",["Right behind the tourist","Very far, on a hill","Next to the church"],"Onde fica o museu?"]
+],
+"detail":[
+["Where does the tourist turn left?",["At the bank","At the church","At the market"],"Onde a turista deve virar à esquerda?",3,5],
+["What is good at the market?",["The bread","The coffee","The cheese"],"O que é bom no mercado?",6,8],
+["What does Walter say about the church?",["It's really old.","It's next to the museum.","It's closed on Monday."],"O que o Walter conta sobre a igreja?",9,11],
+["How long is the walk?",["About forty minutes","About five minutes","About four hours"],"Quanto tempo dá a pé?",12,15],
+["Where is the museum, really?",["Opposite the bus stop, behind her","Behind the post office","Up the hill, very far away"],"Onde fica o museu de verdade?",15,19],
+["What is bad about today?",["The museum is closed.","The bus is very late.","The tourist is very tired."],"O que há de ruim no dia de hoje?",20,21]
+],
+"catch":[
+[0,"Where's the"],
+[4,"At the"],
+[11,"across the"],
+[13,"How long is"],
+[17,"at it"],
+[20,"closed on"]
+],
+"fast":[
+[4,"At the","at-dâ","The é fraco, e o t de at quase se junta ao th."],
+[12,"up the hill","âp-dâ-hil","The sai bem fraco entre up e hill."],
+[17,"at it","a-dit","No inglês americano, esse t entre vogais vira um som rápido, como o r de caro."]
+],
+"talk":[
+["What is near your home?","O que tem perto da sua casa?","There's a market near my home, and a bus stop opposite it.","Tem um mercado perto da minha casa e um ponto de ônibus em frente."],
+["How do you get to school or work?","Como você chega à escola ou ao trabalho?","I walk to the bus stop, and the bus takes about twenty minutes.","Vou a pé até o ponto, e o ônibus leva uns vinte minutos."]
+]
+},
+{
+"kind":"post office",
+"title":"Something in the box",
+"intro":["Leo is at the post office. He wants to send a small box. Find out what is inside and what goes wrong.","O Leo está no correio. Ele quer mandar uma caixa pequena. Descubra o que tem dentro e o que dá errado."],
+"people":{"Worker":"priya","Leo":"leo"},
+"before":[
+["mail","mandar pelo correio"],
+["box","caixa"],
+["grandma","vovó"],
+["village","povoado"],
+["cake","bolo"]
+],
+"lines":[
+["Worker","Good morning. Next, please!","Bom dia. O próximo, por favor!"],
+["Leo","I want to mail this box, please.","Quero mandar esta caixa, por favor."],
+["Worker","Okay. Where does it go?","Certo. Para onde vai?"],
+["Leo","To my grandma, in a little village. In Canada.","Para a minha avó, num povoado pequeno. No Canadá."],
+["Worker","And what's in it?","E o que tem dentro?"],
+["Leo","It's a present. It's her birthday.","É um presente. É o aniversário dela."],
+["Worker","Yes, but what is it?","Sim, mas o que é?"],
+["Leo","A chocolate cake. It's from my kitchen!","Um bolo de chocolate. Feito na minha cozinha!"],
+["Worker","A cake. To Canada.","Um bolo. Para o Canadá."],
+["Leo","Is that a problem? How long to Canada?","Tem problema? Quanto tempo até o Canadá?"],
+["Worker","About ten days by van and airplane.","Uns dez dias, de van e de avião."],
+["Leo","Ten days! Her birthday's on Friday.","Dez dias! O aniversário dela é na sexta."],
+["Worker","And there's something on my table.","E tem alguma coisa na minha mesa."],
+["Worker","It's coming from your box.","Está saindo da sua caixa."],
+["Leo","Oh, no. That's the cream.","Ah, não. É o creme."],
+["Worker","Is it good?","É bom?"],
+["Leo","It's really good.","É muito bom."],
+["Worker","I have an idea. I have two forks.","Tenho uma ideia. Tenho dois garfos."],
+["Leo","And Grandma?","E a vovó?"],
+["Worker","Take a picture for her.","Tire uma foto para ela."],
+["Leo","Okay. Smile, cake!","Tá. Sorria, bolo!"]
+],
+"gist":[
+["What is the problem with Leo's plan?",["The box is too slow for the birthday.","The post office is closed for the day.","Leo has no money for the box."],"Qual é o problema no plano do Leo?"],
+["What is the worker's idea?",["To eat the cake","To use a new box","To go by airplane"],"Qual é a ideia da atendente?"]
+],
+"detail":[
+["Where does the box go?",["To a village in Canada","To a city in Britain","To a house near the post office"],"Para onde vai a caixa?",1,3],
+["What is in the box?",["A chocolate cake","A brown sweater","A picture"],"O que há na caixa?",4,8],
+["How long does the box take?",["About ten days","About two days","About a month"],"Quanto tempo a caixa leva?",9,10],
+["When is the birthday?",["On Friday","In ten days","On Monday"],"Quando é o aniversário?",11,11],
+["What is on the table?",["Cream from the cake","Coffee from a cup","Water from the van"],"O que há na mesa?",12,16],
+["What does the grandma get?",["A picture","The cake","A fork"],"O que a avó vai receber?",17,20]
+],
+"catch":[
+[2,"does it go"],
+[4,"what's in it"],
+[5,"It's her"],
+[7,"from my"],
+[9,"Is that a"],
+[17,"have an idea"]
+],
+"fast":[
+[4,"what's in it","uót-si-nit","Tudo se liga: o s passa para in e o n para it."],
+[9,"Is that a","iz-dé-da","No inglês americano, esse t vira um som rápido e gruda no a."],
+[17,"have an idea","ha-va-nai-di-a","Tudo se liga: o v e o n passam para a palavra seguinte."]
+],
+"talk":[
+["What do you send or give for a birthday?","O que você manda ou dá de aniversário?","I usually give a book or chocolate, and I write a nice message.","Geralmente dou um livro ou chocolate e escrevo uma mensagem legal."],
+["Can you make a cake? Who is it for?","Você sabe fazer bolo? Para quem?","Yes, I can make a banana cake. It's for my mom on Sunday.","Sim, sei fazer bolo de banana. É para minha mãe no domingo."]
+]
+}
+],
+"reading":{
+"kind":"sign",
+"title":"Five signs in Mill Square",
+"voice":"george",
+"text":[
+["TOWN MUSEUM. Open Tuesday to Sunday, from 10:00 to 5:00. Closed on Mondays. Adults $6, children $2. Please don't eat or drink in the museum.","MUSEU DA CIDADE. Aberto de terça a domingo, das 10h às 17h. Fechado às segundas. Adultos 6 dólares, crianças 2 dólares. Por favor, não coma nem beba no museu."],
+["NO PARKING in front of the museum on Saturdays. It is market day, and the square is full. Please park behind the church, near the bus station.","PROIBIDO ESTACIONAR em frente ao museu aos sábados. É dia de feira, e a praça fica cheia. Estacione atrás da igreja, perto da rodoviária."],
+["LOST AND FOUND: one big bag, two keys, a child's shoe and a wedding dress. (Please, somebody, come and get the dress!) Ask in the library, opposite the bank.","ACHADOS E PERDIDOS: uma bolsa grande, duas chaves, um sapato de criança e um vestido de noiva. (Alguém, por favor, venha buscar o vestido.) Pergunte na biblioteca, em frente ao banco.","LOST AND FOUND: one big bag, two keys, a child's shoe and a wedding dress. Please, somebody, come and get the dress! Ask in the library, opposite the bank."],
+["ELEVATOR OUT OF ORDER. The stairs are on your left. The coffee bar is on the third floor. Sorry. The coffee is very good.","ELEVADOR COM DEFEITO. A escada fica à sua esquerda. O café fica no terceiro andar. Desculpe. O café é muito bom."],
+["PEDRO ADAMS, mail worker, lived in this house from 1921 to 1979. In forty years he never lost a letter. His dog lost two.","PEDRO ADAMS, carteiro, morou nesta casa de 1921 a 1979. Em quarenta anos, nunca perdeu uma carta. O cachorro dele perdeu duas."]
+],
+"before":[
+["parking","estacionamento"],
+["wedding dress","vestido de noiva"],
+["out of order","com defeito, quebrado"],
+["third floor","terceiro andar"],
+["lived","morou"],
+["lost","perdido, perdeu"]
+],
+"gist":[
+["Where can you read these things?",["In a town center","In a school book","In a family chat"],"Onde se leem estas coisas?"],
+["Who is Pedro Adams?",["A man from the past","The boss of the museum","A new mail worker"],"Quem é Pedro Adams?"]
+],
+"detail":[
+["It is Monday. What can't you do?",["Visit the museum","Go to the library","See the old house"],"É segunda. O que você não pode fazer?",0],
+["Two adults and one child go to the museum. How much do they pay?",["$14","$12","$8"],"Dois adultos e uma criança vão ao museu. Quanto pagam?",0],
+["On Saturday you have a car. Where can you leave it?",["Behind the church","In front of the museum","Next to the library"],"No sábado você está de carro. Onde pode deixá-lo?",1],
+["Why is there no parking on that day?",["Because of the market","Because of a wedding","Because of the church"],"Por que não se pode estacionar nesse dia?",1],
+["Your keys aren't in your pocket. Where do you go?",["To the library","To the bank","To the museum"],"Suas chaves não estão no bolso. Aonde você vai?",2],
+["How can you get to the coffee today?",["On foot, up the stairs","In the elevator","By bus from the square"],"Como se chega ao café hoje?",3],
+["What did Pedro Adams do in his job?",["He took letters to people.","He sold dogs.","He worked in a bank."],"O que Pedro Adams fazia no trabalho?",4]
+],
+"truth":[
+["The museum is open on Sunday.","O museu abre no domingo.","true","Abre de terça a domingo."],
+["The owner of the wedding dress has it now.","A dona do vestido de noiva já está com ele.","false","O vestido ainda está nos achados e perdidos: somebody, come and get the dress."],
+["The coffee in the bar is cheap.","O café do bar é barato.","not said","A placa diz que o café é bom, mas não diz o preço."],
+["The library is opposite the bank.","A biblioteca fica em frente ao banco.","true","Está na placa de achados e perdidos."],
+["Pedro's dog was better than Pedro with letters.","O cachorro do Pedro era melhor que ele com cartas.","false","Pedro nunca perdeu uma carta; o cachorro perdeu duas."]
+],
+"guess":[
+["behind",1,["atrás de","em frente a","longe de"]],
+["church",1,["igreja","escola","feira"]],
+["stairs",3,["escadas","portas","ruas"]],
+["letter",4,["carta","chave","moeda"]]
+],
+"talk":[
+["What is opposite your house?","O que fica em frente à sua casa?","There's a small market opposite my house, and a church next to it.","Tem um mercadinho em frente à minha casa e uma igreja ao lado."],
+["What is a good place to visit in your town?","Qual é um bom lugar para visitar na sua cidade?","The old market downtown is great. The food there is cheap and good.","O mercado antigo do centro é ótimo. A comida lá é barata e boa."]
+]
+},
+"writing":{
+"kind":"instructions",
+"title":["Directions to my door","Como chegar à minha porta"],
+"situation":["A man is going to take a big box to Oscar's house, but the house is hard to find. Oscar writes the way from the main square.","Um entregador vai levar uma caixa grande à casa do Oscar, mas a casa é difícil de achar. O Oscar escreve o caminho a partir da praça principal."],
+"model":[
+["Say where to start.","Diga de onde sair.","Hi! Start at the main square, opposite the church."],
+["Give the way, step by step.","Dê o caminho, passo a passo.","Go straight and pass the market. Turn left at the bank. Walk up the hill."],
+["Say how far it is.","Diga a distância.","It's about five minutes on foot."],
+["Describe the place.","Descreva o lugar.","My house is the yellow one, opposite the library. There's a big van next to the door."],
+["Warn about one thing.","Avise sobre uma coisa.","Don't ring the bell at the other door. The dog there is very big!"]
+],
+"modelPt":"Oi! Saia da praça principal, em frente à igreja. Siga reto e passe pelo mercado. Vire à esquerda no banco. Suba o morro. São uns cinco minutos a pé. Minha casa é a amarela, em frente à biblioteca. Tem uma van grande ao lado da porta. Não toque a campainha da outra porta. O cachorro de lá é muito grande!",
+"phrases":[
+["Start at...","Comece em..."],
+["Go straight and pass...","Siga reto e passe por..."],
+["Turn left / right at...","Vire à esquerda / direita em..."],
+["It's about ... minutes on foot.","São uns ... minutos a pé."],
+["It's opposite...","Fica em frente a..."],
+["It's next to...","Fica ao lado de..."],
+["My house is the yellow one.","Minha casa é a amarela."],
+["Don't ring the bell at...","Não toque a campainha da..."]
+],
+"correct":[
+["Turn to left at the bank.",["Turn left at the bank.","Turn to the left at the bank."],"O natural é turn left, sem to. Turn to the left também está certo."],
+["It's five minutes of foot.",["It's five minutes on foot.","It is five minutes on foot."],"A pé é on foot, e não of foot."],
+["It's in front the school.",["It's in front of the school.","It is in front of the school."],"In front of leva of."],
+["The house of my neighbor is blue.",["My neighbor's house is blue."],"Para coisas de pessoas, use 's."],
+["How much far is it?",["How far is it?"],"Distância se pergunta com how far."],
+["Go to straight until the square.",["Go straight to the square.","Go straight until the square.","Go straight up to the square.","Go straight on until the square."],"Siga reto é go straight, sem to antes de straight."]
+],
+"change":[
+{
+"do":["Join the two ideas with 's.","Junte as duas ideias usando 's."],
+"items":[
+["My sister has a house. It's blue.",["My sister's house is blue."]],
+["Paul has a van. It's old.",["Paul's van is old."]],
+["The teacher has a bag. It's red.",["The teacher's bag is red."]]
+]
+},
+{
+"do":["Tell the person not to do it.","Diga para a pessoa não fazer isso."],
+"items":[
+["Turn right.",["Don't turn right.","Do not turn right."]],
+["Stop at the market.",["Don't stop at the market.","Do not stop at the market."]],
+["Take the elevator.",["Don't take the elevator.","Do not take the elevator."]]
+]
+}
+],
+"plan":[
+["Where does the person start?","De onde a pessoa sai?"],
+["What does the person pass?","Por onde a pessoa passa?"],
+["How far is it?","Qual é a distância?"],
+["What color is your door or house?","De que cor é a sua porta ou casa?"]
+],
+"task":["A new friend is coming to your place from the bus station or a bus stop. Write the way to your door.","Um amigo novo vai à sua casa saindo da rodoviária ou de um ponto de ônibus. Escreva o caminho até a sua porta."],
+"length":[30,50],
+"use":["Go straight","Turn","minutes","next to","Don't"],
+"check":[
+["Is there a clear start?","Há um ponto de partida claro?"],
+["Is each step a short sentence with a verb?","Cada passo é uma frase curta com verbo?"],
+["Is it left and right with no to?","Left e right estão sem to?"],
+["Does the reader know how far it is?","Quem lê sabe a distância?"],
+["Can the person find the right door?","A pessoa consegue achar a porta certa?"]
+],
+"sample":"Hi, Rita!\n\nGet off at the bus stop on Park Street. Go straight and turn right at the coffee shop. My apartment is next to the post office. It's two minutes on foot.\n\nThe elevator is very old, so take the stairs. Don't buy food. We have pizza!",
+"samplePt":"Oi, Rita!\n\nDesça no ponto de ônibus da rua do Parque. Siga reto e vire à direita na cafeteria. Meu apartamento fica ao lado do correio. São dois minutos a pé.\n\nO elevador é muito velho, então vá de escada. Não compre comida. Temos pizza!"
+},
+"conversations":[
+{
+"title":["Where's a taxi?","Onde tem um táxi?"],
+"partner":"george",
+"name":"George",
+"place":["You are on a street near your hotel. A man with a big map is lost.","Você está numa rua perto do seu hotel. Um homem com um mapa enorme está perdido."],
+"goal":["Tell him the way to a taxi and how far it is.","Explique o caminho até um táxi e diga se é longe."],
+"turns":[
+["Excuse me! I'm new here. Can you help me?","Com licença! Não conheço nada aqui. Pode me ajudar?",["Say yes, of course.","Diga que sim, claro."],"Yes, of course. What's the problem?","Claro. Qual é o problema?"],
+["I need a taxi. Is there one near here?","Preciso de um táxi. Tem algum perto?",["Say yes, in the main square.","Diga que sim, na praça principal."],"Yes, there is, in the main square.","Tem, sim, na praça principal."],
+["The main square! Which way is it?","A praça principal! Para que lado fica?",["Tell him the way.","Explique o caminho."],"Go straight and turn right at the bank.","Siga em frente e vire à direita no banco."],
+["Sorry? Left? Right? Where?","Como? Esquerda? Direita? Onde?",["Say the way again, slowly.","Repita o caminho, devagar."],"Straight, and right at the bank.","Em frente e depois à direita no banco."],
+["Okay. Is it far?","Certo. É longe?",["Say how far it is.","Diga se é longe ou perto."],"No, it's five minutes.","Não, são cinco minutos."],
+["Is there a bus stop near here?","Tem um ponto de ônibus aqui perto?",["Answer. Say where it is, or say no.","Responda. Diga onde fica, ou diga que não."],"Yes, there is. It's across the street.","Tem, sim. É do outro lado da rua."],
+["So, do I walk or take the bus?","Então, vou a pé ou pego o ônibus?",["Say what is good for him, and why.","Diga o que é melhor para ele, e por quê."],"Walk. It's near, and the bus is always full.","Vá a pé. É perto, e o ônibus vive cheio."],
+["Thank you! Wait, where's my bag?","Obrigado! Espera, cadê a minha mala?",["His bag is next to him. Tell him.","A mala está do lado dele. Avise."],"It's right there, next to you!","Está bem aí, do seu lado!"]
+],
+"end":["Oh! So it is. Thank you. Bye!","Ah! É mesmo. Obrigado. Tchau!"]
+},
+{
+"title":["An umbrella and a T-shirt","Um guarda-chuva e uma camiseta"],
+"partner":"grace",
+"name":"Shop assistant",
+"place":["You are on a trip. You are in a small shop near your hotel.","Você está viajando. Entrou numa lojinha perto do hotel."],
+"goal":["Buy an umbrella and a T-shirt and find the way back.","Compre um guarda-chuva e uma camiseta e descubra o caminho de volta."],
+"turns":[
+["Hello! Oh, look at that rain!","Olá! Nossa, olha essa chuva!",["Say hello. Say you need an umbrella.","Diga oi. Diga que precisa de um guarda-chuva."],"Hi! Yes, I need an umbrella.","Oi! Pois é, preciso de um guarda-chuva."],
+["We have big ones and little ones.","Temos grandes e pequenos.",["Choose one and ask the price.","Escolha um e pergunte o preço."],"A big one, please. How much is it?","Um grande, por favor. Quanto é?"],
+["It's eight dollars. Do you want something else?","São oito dólares. Quer mais alguma coisa?",["Say you want a T-shirt too.","Diga que também quer uma camiseta."],"Yes, I want a T-shirt too.","Sim, quero uma camiseta também."],
+["Okay. Is a small one good?","Certo. Uma pequena serve?",["Say no and ask for a big one.","Diga que não e peça uma grande."],"No, a big one, please.","Não, uma grande, por favor."],
+["And do you want blue or red?","E qual você prefere, azul ou vermelha?",["Say the color. Ask how much it is.","Diga a cor. Pergunte quanto é."],"Blue, please. How much is it?","Azul, por favor. Quanto é?"],
+["The T-shirt is ten. That's eighteen dollars.","A camiseta é dez. Ficou em dezoito dólares.",["Give her the money.","Entregue o dinheiro."],"Okay. Here you are.","Certo. Aqui está."],
+["Thank you! Do you want a bag?","Obrigada! Quer uma sacola?",["Say no, thank you. Ask the way to Park Hotel.","Diga que não, agradeça e pergunte o caminho para o Park Hotel."],"No, thanks. Where's the Park Hotel?","Não, obrigado(a). Onde fica o Park Hotel?"],
+["Go straight and turn left at the church.","Siga em frente e vire à esquerda na igreja.",["Say the way again to check it.","Repita o caminho para conferir."],"Straight, and left at the church?","Em frente e depois à esquerda na igreja?"]
+],
+"end":["Yes! And don't forget your new umbrella!","Isso! E não esqueça o guarda-chuva novo!"]
+}
+],
+"fluency":{
+"questions":[
+["What's near your home?","O que tem perto da sua casa?","There's a market and a little church.","Tem um mercado e uma igrejinha."],
+["How do you usually go downtown?","Como você costuma ir ao centro?","By bus. It's very slow!","De ônibus. É muito lento!"],
+["How far is your work or school?","A que distância fica o seu trabalho ou escola?","It's about two miles from my home.","Fica a umas duas milhas de casa."],
+["Where do you buy your bread?","Onde você compra pão?","At a little shop across the street.","Numa lojinha do outro lado da rua."],
+["What's a nice place in your city?","Qual é um lugar gostoso da sua cidade?","The old market. The food is delicious.","O mercado antigo. A comida é uma delícia."],
+["Is there a museum in your city?","Tem museu na sua cidade?","Yes, there is, but it's very small.","Tem, sim, mas é bem pequeno."],
+["Where do people meet in your city?","Onde as pessoas se encontram na sua cidade?","At the mall, next to the movie theater.","No shopping, ao lado do cinema."],
+["Is there a library near your house?","Tem biblioteca perto da sua casa?","No, there isn't. The library is downtown.","Não tem. A biblioteca fica no centro."]
+],
+"talk":{
+"topic":["A walk from my home to a place I like","O caminho da minha casa até um lugar de que gosto"],
+"points":[
+["The place you like","O lugar de que você gosta"],
+["The way there","O caminho até lá"],
+["How long it takes","Quanto tempo leva"],
+["What or who you see on the way","O que ou quem você vê no caminho"]
+],
+"useful":[
+["I love walking to...","Adoro ir a pé até..."],
+["I turn left at...","Eu viro à esquerda na..."],
+["I pass the...","Eu passo pela..."],
+["It's across from...","Fica em frente à..."],
+["It's five minutes, but...","São cinco minutos, mas..."]
+],
+"model":"I'm Oscar, I'm sixty-eight, and I love walking to the market. From my door, I go straight, pass the church and turn left at the bank. It's only five minutes. But for me, it's an hour! I say hello to the woman at the bus stop, to the man at the mail van, to every dog. My wife says, \"Where's the bread?\" Oh! The bread!",
+"modelPt":"Eu sou o Oscar, tenho sessenta e oito anos e adoro ir a pé até o mercado. Da minha porta, sigo em frente, passo pela igreja e viro à esquerda no banco. São só cinco minutos. Mas, para mim, é uma hora! Cumprimento a mulher no ponto de ônibus, o homem da van do correio, todos os cachorros. Minha esposa diz: \"Cadê o pão?\" Ah! O pão!"
+}
+},
 "speak":{
-"teen":{"task":"A new student asks the way to places near your school.","pt":"Um aluno novo pergunta o caminho para lugares perto da sua escola.","ask":["Excuse me, is there a park near the school?","Where is the bus stop?","Is it far?"],"model":"Yes, there is. Go straight and turn right at the corner. The park is next to the bank. It's not far. You can walk there.","askPt":["Com licença, tem um parque perto da escola?","Onde fica o ponto de ônibus?","É longe?"],"modelPt":"Tem, sim. Siga reto e vire à direita na esquina. O parque fica ao lado do banco. Não é longe. Dá para ir a pé."},
-"adult":{"task":"A tourist stops you on your street and asks for help.","pt":"Um turista te para na sua rua e pede ajuda.","ask":["Excuse me, is there a bank near here?","How do I get to the station?","Which bus do I need?"],"model":"Sure. There is a bank on the next corner, between a store and a hotel. For the station, turn left and go straight. You don't need a bus.","askPt":["Com licença, tem um banco aqui perto?","Como eu chego à estação?","Qual ônibus eu preciso pegar?"],"modelPt":"Claro. Tem um banco na próxima esquina, entre uma loja e um hotel. Para a estação, vire à esquerda e siga reto. Você não precisa de ônibus."},
+"teen":{
+"task":"A new student asks the way to places near your school.",
+"pt":"Um aluno novo pergunta o caminho para lugares perto da sua escola.",
+"ask":["Excuse me, is there a park near the school?","Where is the bus stop?","Is it far?"],
+"model":"Yes, there is. Go straight and turn right at the corner. The park is next to the bank. It's not far. You can walk there.",
+"askPt":["Com licença, tem um parque perto da escola?","Onde fica o ponto de ônibus?","É longe?"],
+"modelPt":"Tem, sim. Siga reto e vire à direita na esquina. O parque fica ao lado do banco. Não é longe. Dá para ir a pé."
+},
+"adult":{
+"task":"A tourist stops you on your street and asks for help.",
+"pt":"Um turista te para na sua rua e pede ajuda.",
+"ask":["Excuse me, is there a bank near here?","How do I get to the station?","Which bus do I need?"],
+"model":"Sure. There is a bank on the next corner, between a store and a hotel. For the station, turn left and go straight. You don't need a bus.",
+"askPt":["Com licença, tem um banco aqui perto?","Como eu chego à estação?","Qual ônibus eu preciso pegar?"],
+"modelPt":"Claro. Tem um banco na próxima esquina, entre uma loja e um hotel. Para a estação, vire à esquerda e siga reto. Você não precisa de ônibus."
+},
 "role":["a person who is lost","a person who knows the street well","ask where a place is and repeat the directions"]
 },
-"write":["Tell a friend the way from the bus stop to your house.","Explique a um amigo o caminho do ponto de ônibus até a sua casa.","Walk straight and turn left at the school. There is a little park. My house is behind the park, next to a big store.","Ande reto e vire à esquerda na escola. Tem um parque pequeno. Minha casa fica atrás do parque, ao lado de uma loja grande."]
+"write":["Tell a friend the way from the bus stop to your house.","Explique a um amigo o caminho do ponto de ônibus até a sua casa.","Walk straight and turn left at the school. There is a little park. My house is behind the park, next to a big store.","Ande reto e vire à esquerda na escola. Tem um parque pequeno. Minha casa fica atrás do parque, ao lado de uma loja grande."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Locker seventeen",
+"voice":"nina",
+"sofar":["Sofia's grandpa is in bed at her house with a bad knee. He has one message: find Lena.","O avô da Sofia está na casa dela com o joelho machucado. Ele tem um recado: encontrem a Lena."],
+"text":[
+["It's Monday. Mrs. Stone is at the bank, and I have the little key in my pocket. Where is locker seventeen?","É segunda. A sra. Stone está no banco, e eu estou com a chavinha no bolso. Onde fica o armário dezessete?"],
+["I walk around the station. There are ticket windows, stores, a coffee bar and bathrooms. Behind window three, next to the stairs, there are old lockers. Fifteen, sixteen, seventeen.","Eu ando pela rodoviária. Há guichês, lojas, uma lanchonete e banheiros. Atrás do guichê três, ao lado da escada, há uns armários antigos. Quinze, dezesseis, dezessete."],
+["I stop. This isn't my key. This isn't my locker. Mrs. Stone is not going to like this.","Eu paro. Essa chave não é minha. Esse armário não é meu. A sra. Stone não vai gostar nada disso."],
+["I open it.","Eu abro."],
+["There's a suitcase in it. On the suitcase, there's a postcard of the sea. I know that sea! It's the sea in the picture in our office.","Há uma mala lá dentro. Em cima da mala há um cartão-postal do mar. Eu conheço esse mar! É o mar do quadro do nosso escritório."],
+["Under the postcard, there are two bus tickets to Salt Bay. Saturday, June thirteen, seven ten in the morning. Saturday!","Debaixo do cartão há duas passagens de ônibus para Salt Bay. Sábado, treze de junho, sete e dez da manhã. Sábado!"],
+["\"Salt Bay!\"","\"Salt Bay!\""],
+["Rosa is right behind me, with her pot. She is so happy!","A Rosa está bem atrás de mim, com a panela dela. Ela está tão feliz!"],
+["\"My Paul! I take him soup, and he always eats it. And now, the sea!\"","\"Meu Paul! Eu levo sopa para ele, e ele sempre toma. E agora, o mar!\""],
+["\"Rosa, there's no name on the tickets.\"","\"Rosa, não há nome nas passagens.\""],
+["\"There are two tickets. One is for Paul. And who is the other one for? His cat?\"","\"Há duas passagens. Uma é do Paul. Para quem é a outra? Para o gato dele?\""],
+["She wants the two tickets, but I close the locker. Rosa is happy. I'm not. Why is our sea in his suitcase?","Ela quer as duas passagens, mas eu fecho o armário. A Rosa está feliz. Eu não. Por que o nosso mar está na mala dele?"]
+],
+"words":[
+["lockers","armários","small metal boxes with keys for your bags"],
+["stairs","escada","you walk up or down on them"],
+["suitcase","mala","a big bag for a trip"],
+["postcard","cartão-postal","a picture that you send from a trip"],
+["tickets","passagens","papers that you buy to go by bus"],
+["pot","panela","you cook soup in it"]
+],
+"quiz":[
+["Where are the old lockers?",["Behind window three","In front of the bank","In Mrs. Stone's office"],"Onde ficam os armários antigos?",1],
+["What is on the suitcase?",["A postcard of the sea","A photo of Paul","A small bag of oranges"],"O que há em cima da mala?",4],
+["How many bus tickets are there?",["Two","One","Three"],"Quantas passagens há?",5],
+["What does Rosa think?",["The second ticket is for her","The suitcase is for Victor","The soup is for Mrs. Stone"],"O que a Rosa pensa?",10],
+["Why does Ella know the sea?",["It's in the office picture","It's next to her home","It's on Nick's coffee cups"],"Por que a Ella conhece aquele mar?",4]
+],
+"next":["Who is the second ticket for? What do you think?","Para quem é a segunda passagem? O que você acha?"]
+}
 }

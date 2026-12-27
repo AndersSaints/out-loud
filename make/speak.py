@@ -1,6 +1,7 @@
 """How to read the texts. The voice only gets plain spelling, so names and words with two readings are respelled for it ("Resseefee").
 The sounds tell the checker (listen.py) what it must hear. Signs: A=ay, I=eye, O=oh, W=ow, Y=oy, T=American tap, ʤ=j, ʧ=ch."""
 import re
+from lines import LINES
 
 # name: (sounds, spelling for the voice). No spelling: the voice reads the name well as it is.
 NAMES = {
@@ -17,10 +18,17 @@ NAMES = {
  'Samira': ('səmˈɪɹə', ''), 'Sato': ('sˈɑtO', ''), 'Siobhan': ('ʃɪvˈɔn', 'Shivawn'), 'Tico': ('tˈikO', ''), 'Theo': ('θˈiO', ''), 'Nina': ('nˈinə', ''), 'Tomate': ('tOmˈɑʧi', 'Toh-mah-chee'), 'Delroy': ('dˈɛlɹY', ''), 'Rosario': ('ɹOzˈɑɹiO', ''), 'Kenji': ('kˈɛnʤi', ''), 'Meera': ('mˈɪɹə', ''), 'Bram': ('bɹˈɑm', 'Brahm'), 'Brisbane': ('bɹˈɪzbən', '|Brizbun'),
  'Que saudade dessa cara feia': ('ki sWdˈɑʤi dˈɛsə kˈɑɹə fˈAə', 'Kee sow-dodgy dessa kahra fay-a|Kee sahw-dah-jee dessa kahra faya|Kee saow-dah-jee dessa kahra fay-uh'), 'Depois a gente dá um jeitinho': ('depˈYs ə ʒˈAnʧi dˈɑ un ʒAʧˈinju', 'Deh-poyce ah zhainchy dah oon zhaycheenyoo'), 'Está dormindo': ('ɪstˈɑ dɔɹmˈindu', 'Istah dormeen-doo'), 'seu teimoso': ('sˈAu tAmˈOzu', 'say-oo tay-mozoo'), 'bom apetite': ('bˈOn ˌɑpəʧˈiʧi', 'bone appacheechy'), 'Então': ('ɛntˈWn', 'Entown'),
  'saudade': ('sWdˈɑʤi', 'sow-dodgy|sahw-dah-jee|saow-dah-jee|sah-oo-dah-jee|sou-dah-jee'), 'Saudade': ('sWdˈɑʤi', 'Sow-dodgy|Sahw-dah-jee|Saow-dah-jee|Sah-oo-dah-jee|Sou-dah-jee'), 'Sow-dah-gee': ('sWdˈɑʤi', 'Sow-dodgy|Sahw-dah-jee|Saow-dah-jee|Sah-oo-dah-jee|Sou-dah-jee'), 'cafuné': ('kˌɑfunˈA', 'kah-foo-nay'), 'jeitinho': ('ʤAʧˈinju', 'zhay-cheen-yoo'), 'magro': ('mˈɑɡɹu', 'mah-groo'), 'brigadeiro': ('bɹˌiɡədˈAɹu', 'briga-day-roo'), 'parentes': ('pɑɹˈɛnʧɪs', 'pah-ren-cheese|parenchis|pah-rent-chis|pa-ren-chees'), 'querida': ('kAɹˈidə', 'kay-ree-dah'),
- 'Whaddaya': ('wˌʌTəjˈə', '|Wuddaya|Whadda ya|Wudda-yuh'), "I'mma": ('ˈImə', ''), 'Lemme': ('lˈɛmi', 'Lemmee'), 'Gimme': ('ɡˈɪmi', ''), 'dunno': ('dənˈO', ''), 'wanna': ('wˈɑnə', ''), 'gonna': ('ɡˈʌnə', ''), 'kinda': ('kˈIndə', ''), 'sorta': ('sˈɔɹTə', ''), 'outta': ('ˈWTə', ''), 'gotta': ('ɡˈɑTə', ''), 'Gotcha': ('ɡˈɑʧə', '')}
+ 'Whaddaya': ('wˌʌTəjˈə', '|Wuddaya|Whadda ya|Wudda-yuh'), "I'mma": ('ˈImə', ''), 'Lemme': ('lˈɛmi', 'Lemmee'), 'Gimme': ('ɡˈɪmi', ''), 'dunno': ('dənˈO', ''), 'wanna': ('wˈɑnə', ''), 'gonna': ('ɡˈʌnə', ''), 'kinda': ('kˈIndə', ''), 'sorta': ('sˈɔɹTə', ''), 'outta': ('ˈWTə', ''), 'gotta': ('ɡˈɑTə', ''), 'Gotcha': ('ɡˈɑʧə', ''),
+ # names and phrases of the longer lessons
+ 'craic': ('kɹˈæk', 'crack'),
+ 'Porto Alegre': ('pˈɔɹTO əlˈɛɡɹi', 'Porto Allegree'), 'Alves': ('ˈɑlvəs', 'Ahlvess'), 'Amaral': ('ˌɑməɹˈɑl', 'Ahma-rahl'), 'Amari': ('əmˈɑɹi', ''), 'Aomori': ('Wmˈɔɹi', 'Ow-mori'), 'Beto': ('bˈɛtO', 'Betto'), 'Hola. Buenos días': ('ˈOlə bwˈAnOs dˈiəs', 'Ola. Bwenos deeas'), 'Hola': ('ˈOlə', 'Ola'), 'Brasília': ('bɹəzˈiliə', 'Brazeelia'), 'Ceará': ('sˌAəɹˈɑ', 'Say-ah-rah'), 'Chapada Diamantina': ('ʃəpˈɑdə diəmɑntˈinə', 'Shapahda Deeaman-teena'), 'Couto': ('kˈOtO', 'Koto'), 'Curupira': ('kˌuɹupˈiɹə', 'Kooroo-peera'), 'Dalva': ('dˈɑlvə', 'Dahlva'), 'Diaz': ('dˈiəz', 'Dee-az'),
+ 'Espírito Santo': ('ɪspˈɪɹitu sˈɑntu', 'Espeeritoo Sahntoo'), 'Festa Junina': ('fˈɛstə ʒunˈinə', 'Festa Zhooneena'), 'Fontes': ('fˈɑntɛs', 'Fontess'), 'Frieda': ('fɹˈidə', 'Freeda'), 'Graça': ('ɡɹˈɑsə', 'Grah-sa'), 'Jetibá': ('ʒˌɛʧibˈɑ', 'Zhetchee-bah'), 'Joaquim': ('ʒwɑkˈim', 'Zhwah-keem'), 'Zhwah-keem': ('ʒwˈɑkˈim', ''), 'Joe-a-kim': ('ʤˈOəkˈɪm', ''), 'Sigh-oh-ban': ('sˈIObˈæn', ''), 'shiv-awn': ('ʃˈɪvˈɔn', ''), 'Xanthe': ('zˈænθi', 'Zan-thee'), 'Zan-thee': ('zˈænθˈi', ''), 'Jorge': ('hˈɔɹhA', 'Hor-hay'), 'Klug': ('klˈuɡ', 'Kloog'), 'Lençóis': ('lɛnsˈYs', 'Len-soyce'), 'Lur-des': ('lˈʊɹʤˈis', 'Loor-jeece'), 'Vó Lurdes': ('vˈɔ lˈʊɹʤis', 'Vaw Loor-jeece'), 'Vô Tonico': ('vˈO tOnˈikO', 'Voh Toneeko'), 'São Luís': ('sˈW luˈis', 'Sao Loo-eece'),
+ 'Manaus': ('mənˈWs', 'Manouse'), 'Moraes': ('mɔɹˈIs', 'Mo-rice'), 'Moreira': ('mɔɹˈAɹə', 'Mo-ray-ra'), 'Murray': ('mˈɜɹi', ''), 'mutirão': ('mˌuʧiɹˈWn', 'moo-chee-rown'), 'Nazaré': ('nˌɑzəɹˈA', 'Nahza-ray'), 'Nilo': ('nˈilO', 'Neelo'), 'Nunes': ('nˈunɪs', 'Nooness'), 'Odete': ('OdˈɛT', 'Oh-dett'), 'Ouro Preto': ('ˈOɹu pɹˈAtu', 'Oroo Praytoo'), 'Pernambuco': ('pˌɜɹnəmbˈukO', 'Pernam-booko'), 'Pilar': ('pɪlˈɑɹ', 'Pee-lar'), 'roça': ('hˈɔsə', 'haw-sah'), 'Semmelweis': ('zˈɛməlvˌIs', 'Zemmel-vice'), 'Senhora': ('sənjˈɔɹə', 'Senyora'), 'Sergio': ('sˈɛɹʤiO', 'Sairzhio'), 'Socorro': ('sOkˈOhO', 'So-koho'), 'Sofia': ('sOfˈiə', ''), 'Souza': ('sˈOzə', 'Soza'), 'Thais': ('tɑˈis', 'Tah-eece'), 'Tiago': ('tiˈɑɡO', ''), 'Zé': ('zˈA', 'Zay'),
+ 'Ich bin, du bist': ('ˈɪk bˈɪn dˈu bˈɪst', 'Ick bin, doo bist'), 'Hör uff': ('hˈɜɹ ˈʊf', 'Hur oof'), 'Isch wars': ('ˈɪʃ vˈɑɹs', 'Ish varss'), 'Hör auf': ('hˈɜɹ ˈWf', 'Hur owf'), 'Ich war es': ('ˈɪk vˈɑɹ ˈɛs', 'Ick var ess'), 'Isch saa nix': ('ˈɪʃ zˈɑ nˈɪks', 'Ish zah nix'), 'Liebe Schwester': ('lˈibə ʃvˈɛstəɹ', 'Leeba shvester'), 'Eft! Ide': ('ˈɛft ˈId', 'Eft! Eyed'),
+ 'Mm-hm': ('ˌʌmhˈʌm', 'Mm-hmm|Um-hum'), 'Mm': ('ˈʌm', 'Mmm'), 'Hm': ('hˈʌm', 'Hmm'), 'Shh': ('ʃ', 'Shhh'), 'Ow': ('ˈW', '')}
 
 # A word on its own: which reading is meant. index.py takes the phonetic spelling on the page from here too; SPELL is what the voice gets.
-ALONE = {'and': 'ˈænd', 'than': 'ðˈæn', "you'll": 'jˈul', 'unless': 'ʌnlˈɛs', 'live': 'lˈɪv', 'close': 'klˈOz', 'use': 'jˈuz', 'read': 'ɹˈid', 'invite': 'ɪnvˈIt', 'graduate': 'ɡɹˈæʤʊˌAt', 'suspect': 'sˈʌspˌɛkt', 'progress': 'pɹˈɑɡɹəs', 'articulate': 'ɑɹtˈɪkjələt'}
+ALONE = {'and': 'ˈænd', 'than': 'ðˈæn', "you'll": 'jˈul', 'unless': 'ʌnlˈɛs', 'live': 'lˈɪv', 'close': 'klˈOz', 'use': 'jˈuz', 'read': 'ɹˈid', 'invite': 'ɪnvˈIt', 'graduate': 'ɡɹˈæʤʊˌAt', 'suspect': 'sˈʌspˌɛkt', 'progress': 'pɹˈɑɡɹəs', 'articulate': 'ɑɹtˈɪkjələt', 'separate': 'sˈɛpəɹˌAt', 'increase': 'ɪnkɹˈis', 'transport': 'tɹænspˈɔɹt', 'convict': 'kənvˈɪkt', 'conduct': 'kəndˈʌkt', 'intimate': 'ˈɪntəmət', 'elaborate': 'ɪlˈæbəɹət'}
 SPELL = {'live': 'liv', 'close': 'cloze', 'use': 'yooz', 'read': 'reed', "you'll": 'yule', "we'll": 'weel', 'tear': 'teer', 'the': 'thuh', 'to': 'too', 'I': 'eye', 'articulate': 'articulet', 'nitpick': 'knitpick', 'island': 'eyeland'}
 HEARD = {'nitpick': 'nˈɪtpɪk', 'island': 'ˈIlənd', 'the': 'ðˈə', 'to': 'tˈu', 'a': 'ə', 'or': 'ˈɔɹ', 'for': 'fˈɔɹ', 'at': 'ˈæt', 'us': 'ˈʌs', 'I': 'ˈI', 'project': 'pɹˈɑʤɛkt', 'projects': 'pɹˈɑʤɛkts', 'permit': 'pˈɜɹmɪt', 'contract': 'kˈɑntɹækt', 'refund': 'ɹˈifʌnd', 'discount': 'dˈɪskWnt', 'desert': 'dˈɛzəɹt', 'refuse': 'ɹəfjˈuz', 'address': 'ˈædɹɛs', 'perfect': 'pˈɜɹfɪkt', 'estimate': 'ˈɛstəmət', 'wind': 'wˈɪnd', 'tear': 'tˈɪɹ', 'minute': 'mˈɪnɪt', 'loose': 'lˈus', 'soot': 'sˈʊt', 'wooed': 'wˈud', 'shooed': 'ʃˈud', "we'll": 'wˈil'}
 
@@ -55,7 +63,7 @@ STRESS = ['Did you eat it? | Me? No! Well... one banana.', 'Listen to this. | "P
  'Look! What is that? | a green *house*', 'Look! What is that? | a black *board*', 'Look! What is that? | a dark *room*', 'Look! What is that? | a hot *dog*', 'Look! What is that? | the white *house*', 'Look! What is that? | a black *bird*']
 STRESSED, LEAD = {}, {}
 for line in STRESS: lead, bar, rest = line.rpartition(' | '); STRESSED[rest.replace('*', '')] = rest; LEAD[rest.replace('*', '')] = lead
-SHOUT = re.compile(r"\b(?!TV\b|OK\b|ID\b|CD\b|UK\b|US\b|USA\b)[A-Z]{2,}\b")
+SHOUT = re.compile(r"\b(?!(?:TV|OK|ID|CD|UK|US|USA|DNA|CEO|DIY)\b)[A-Z]{2,}\b(?:'[A-Z]+\b)?|(?<=[A-Z] )A(?= [A-Z]{2})")
 
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(); TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def number(n):
@@ -79,9 +87,9 @@ def written(text):
 def plain(text):
     """Digits, letters and capitals as a person reads them"""
     t = figures(text.replace('’', "'").replace('…', '...')); t = re.sub(r'(\d+)([A-Z])\b', r'\1 \2', t); t = re.sub(r'\d+', lambda m: number(int(m[0])), t)
-    t = t.replace('"th"', 'T H'); t = re.sub(r'\b([A-Z])\., ', r'\1, ', t); t = re.sub(r'(?<!(?i:side) )(?<!(?i:plan) )\b([A-HJ-Z])\. (?=[A-Z][a-z])', r'\1 ', t)
+    t = t.replace('"th"', 'T H').replace(' = ', ' equals ').replace('_', ' '); t = re.sub(r'\b(?=\w*[a-z][A-Z])(?!YouTube|iPhone|Mc)\w+', lambda m: re.sub('(?<=[a-z])(?=[A-Z])', ' ', m[0]), t); t = re.sub(r'\b([A-Z])\., ', r'\1, ', t); t = re.sub(r'(?<!(?i:side) )(?<!(?i:plan) )\b([A-HJ-Z])\. (?=[A-Z][a-z])', r'\1 ', t)
     return SHOUT.sub(lambda m: m[0].capitalize() if m.start() == 0 or t[m.start() - 2:m.start()] in ('. ', '! ', '? ') else m[0].lower(), t)
-for a, b in {'"Clara, 1987."': '"Clara, nineteen eighty-seven."', '"C., 1987." Nina': '"C, nineteen eighty-seven." Nina', 'since 2016.': 'since twenty sixteen.', 'to 300 people': 'to three hundred people', 'flat 3B sticking': 'flat three B sticking', 'da Aurora, 214.': 'da Aurora, two fourteen.', 'A. Hale.': 'A Hale.', 'So do I. Bring it.': 'So do I. Bring it.', 'We need a plan B. Now!': 'We need a plan B. Now!', 'Plan B. Turn to side B. Then stop.': 'Plan B. Turn to side B. Then stop.', 'drum. BOOM!': 'drum. Boom!', 'your ON button': 'your on button', 'Side B. Is it': 'Side B. Is it', 'on the TV': 'on the TV',
+for a, b in {'"Clara, 1987."': '"Clara, nineteen eighty-seven."', '"C., 1987." Nina': '"C, nineteen eighty-seven." Nina', 'since 2016.': 'since twenty sixteen.', 'to 300 people': 'to three hundred people', 'flat 3B sticking': 'flat three B sticking', 'da Aurora, 214.': 'da Aurora, two fourteen.', 'A. Hale.': 'A Hale.', 'So do I. Bring it.': 'So do I. Bring it.', 'We need a plan B. Now!': 'We need a plan B. Now!', 'Plan B. Turn to side B. Then stop.': 'Plan B. Turn to side B. Then stop.', 'drum. BOOM!': 'drum. Boom!', 'your ON button': 'your on button', 'He wrote: IT ISN\'T A PLAN.': "He wrote: it isn't a plan.", 'A DNA test': 'A DNA test', 'DIY_Diego: NightOwl = me': 'DIY Diego: Night Owl equals me', 'Side B. Is it': 'Side B. Is it', 'on the TV': 'on the TV',
              'It is $1.50.': 'It is a dollar fifty.', '$18, please': 'eighteen dollars, please', '$2.05 or $1': 'two oh five or one dollar', 'at 9:05': 'at nine oh five', 'At 7:00.': "At seven o'clock.", 'At 7:00 p.m. we eat': 'At seven P M we eat', 'It opens at 9 a.m.': 'It opens at nine A M.',
              '1,000 dollars': 'one thousand dollars', '50% off': 'fifty percent off', '2.5 miles': 'two point five miles', 'the 21st, the 2nd, the 30th': 'the twenty-first, the second, the thirtieth', '2,500,000': 'two million five hundred thousand'}.items(): assert plain(a) == b, (a, plain(a))
 for a, b in {'$1.15': 'a dollar fifteen', '$18.': 'eighteen dollars.', '19,000': 'nineteen thousand', '2014': 'two thousand fourteen', '4:16': 'four sixteen', '3000': 'three thousand'}.items(): assert b in written(a), (a, written(a))
@@ -111,18 +119,18 @@ def groups(text, most=45):
 
 def rules(name, text, who):
     """What needs help in this line: [(pattern, sounds, spelling, flags)]"""
-    unit, _, clip = name.partition('/'); r = [(rf"(?<![\w-]){re.escape(w)}(?![\w-])", p, s, 0) for w, (p, s) in NAMES.items() if w in text] + [(a, p, s, 0) for a, p, s in READ if a and p]
+    unit, _, clip = name.partition('/'); r = [(a, p, s, re.I) for a, p, s, names in LINES if name in names] + [(rf"(?<![\w-]){re.escape(w)}(?![\w-])", p, s, 0) for w, (p, s) in NAMES.items() if w in text] + [(a, p, s, 0) for a, p, s in READ if a and p]
     if unit in FAST_UNITS and clip[:1] in 'ps': r = [(rf"(?<![\w'])" + a + r"(?![\w'])", p, s, re.I) for a, p, s in FAST] + r
     if unit[:2] in ('k-', 'a1', 'a2'): r += [(r'\b[Gg]oing to(?= [a-z])', 'ɡˈOɪŋ tə', '|going too', 0), (r'\b[Ww]ant to(?= [a-z])', 'wˈɑnt tə', '|want too', 0)]      # beginners hear "going to", later "gonna" is fine
-    r += [(rf'\b{w}\b', p, '', re.I) for w, p in ({**EVERYWHERE, **({} if who == 'grace' else AMERICAN)}).items()]
+    r += [(rf'\b{w}\b', p, '', re.I) for w, p in ({**EVERYWHERE, **({} if who in UK else AMERICAN)}).items()]
     return r
-BRITISH = [(r'\b[Ss]chedule\b', 'ʃˈɛdjul', '', 0)]
+UK = ('grace', 'george', 'kate', 'british'); BRITISH = [(r'\b[Ss]chedule\b', 'ʃˈɛdjul', '', 0)]
 def split(name, text, who):
     """[(piece, sounds, spellings, star)]: what the lists above say about each piece of the line. No sounds: an ordinary piece. Star: this word must win."""
     word = re.sub(r'[.!?]$', '', text)
-    if word in {**ALONE, **HEARD} or word.lower() in ALONE and ' ' not in word: return [(word, {**HEARD, **ALONE}.get(word) or ALONE[word.lower()], SPELL.get(word, ''), False)]
+    if not any(name in names for *_, names in LINES) and (word in {**ALONE, **HEARD} or word.lower() in ALONE and ' ' not in word): return [(word, {**HEARD, **ALONE}.get(word) or ALONE[word.lower()], SPELL.get(word, ''), False)]
     t = plain(STRESSED.get(text, text)); found = []
-    for pattern, sounds, spelling, flags in [(r'\*[^*]+\*', '', '', 0)] + (BRITISH if who == 'grace' else []) + rules(name, t, who):
+    for pattern, sounds, spelling, flags in [(r'\*[^*]+\*', '', '', 0)] + (BRITISH if who in UK else []) + rules(name, t, who):
         for m in re.finditer(pattern, t, flags):
             if all(m.end() <= a or m.start() >= b for a, b, *_ in found): found.append((m.start(), m.end(), sounds, spelling))
     out, at = [], 0

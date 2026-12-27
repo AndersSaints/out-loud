@@ -1,31 +1,88 @@
 {
 "id":"b2-04",
-"can":[["ask for repairs and services","pedir consertos e serviços"],["say that somebody else does a job for you","dizer que outra pessoa faz um serviço para você"],["decide what to do yourself and what to pay for","decidir o que fazer você mesmo e o que pagar para fazer"]],
+"voices":{"wa":"sam","fm":"george"},
+"can":[
+["ask for repairs and services","pedir consertos e serviços"],
+["say that somebody else does a job for you","dizer que outra pessoa faz um serviço para você"],
+["decide what to do yourself and what to pay for","decidir o que fazer você mesmo e o que pagar para fazer"]
+],
+"first":24,
 "words":[
-["repair","consertar; conserto","The man says he can repair the washing machine today.","to fix something broken"],
-["renovate","reformar","We're going to renovate the old bathroom this summer.","to make an old building like new"],
-["install","instalar","It took two hours to install the new shower.","to put equipment in place so it works"],
-["replace","substituir, trocar","The screen is cracked, so they'll replace it.","to put a new thing instead of the old one"],
-["deliver","entregar","The store will deliver the fridge on Monday morning.","to bring something to your address"],
-["measure","medir","Measure the wall before you buy the shelves.","to find the size of something"],
-["leak","vazamento; vazar","There's a leak under the sink and the floor is wet.","a hole where water gets out"],
-["ceiling","teto","The room has a high ceiling, so it feels huge.","the inside top part of a room"],
-["roof","telhado","The cat is sitting on the roof of our house.","the outside top part of a building"],
-["pipe","cano","A pipe broke and there was water everywhere.","a tube that carries water or gas"],
-["electricity","eletricidade, energia","We had no electricity, so we couldn't charge our phones.","the power for lights and machines"],
-["messy","bagunçado, que faz sujeira","Painting with a three-year-old is very messy.","not clean or organized"],
-["quality","qualidade","These shoes are good quality. They'll last for years.","how good something is"],
-["standard","padrão","The work isn't up to standard. Please do it again.","the level that is expected or normal"],
-["rough","áspero; bruto","My hands feel rough after working in the garden.","not flat or soft when you touch it"],
-["smooth","liso, suave","Rub the wood until it feels smooth.","flat and soft, with no bumps"],
-["tight","apertado","This lid is so tight that I can't open it.","closed or fixed very firmly; too small"],
-["loose","frouxo, solto","One leg of the chair is loose. Don't sit on it.","not firmly fixed"],
-["wrap up","encerrar, finalizar","Let's wrap up the meeting. It's almost six.","to finish something"],
-["run into","dar de cara com (um problema); encontrar por acaso","We ran into a problem when we opened the wall.","to meet something or someone without expecting it"],
-["cut corners","fazer as coisas nas coxas","Don't cut corners with the brakes. Pay for good ones.","to do something badly to save time or money"],
-["from scratch","do zero","The website was so old that we built it from scratch.","from the very beginning"],
-["in good shape","em bom estado","The car is old, but it's still in good shape.","in good condition"],
-["estimate","orçamento, estimativa","Ask for an estimate before they start the work.","a guess of what something will cost"]
+["repair","consertar; conserto","The man says he can repair the washing machine today.","to fix something broken","O homem diz que consegue consertar a máquina de lavar hoje."],
+["renovate","reformar","We're going to renovate the old bathroom this summer.","to make an old building like new","A gente vai reformar o banheiro antigo neste verão."],
+["install","instalar","It took two hours to install the new shower.","to put equipment in place so it works","Levou duas horas para instalar o chuveiro novo."],
+["replace","substituir, trocar","The screen is cracked, so they'll replace it.","to put a new thing instead of the old one","A tela está trincada, então eles vão trocar."],
+["deliver","entregar","The store will deliver the fridge on Monday morning.","to bring something to your address","A loja vai entregar a geladeira na segunda de manhã."],
+["measure","medir","Measure the wall before you buy the shelves.","to find the size of something","Meça a parede antes de comprar as prateleiras."],
+["leak","vazamento; vazar","There's a leak under the sink and the floor is wet.","a hole where water gets out","Tem um vazamento embaixo da pia e o chão está molhado."],
+["ceiling","teto","The room has a high ceiling, so it feels huge.","the inside top part of a room","O cômodo tem o teto alto, então parece enorme."],
+["roof","telhado","The cat is sitting on the roof of our house.","the outside top part of a building","O gato está sentado no telhado da nossa casa."],
+["pipe","cano","A pipe broke and there was water everywhere.","a tube that carries water or gas","Um cano estourou e ficou água para todo lado."],
+["electricity","eletricidade, energia","We had no electricity, so we couldn't charge our phones.","the power for lights and machines","A gente ficou sem eletricidade, então não deu para carregar os celulares."],
+["messy","bagunçado, que faz sujeira","Painting with a three-year-old is very messy.","not clean or organized","Pintar com uma criança de três anos faz muita sujeira."],
+["quality","qualidade","These shoes are good quality. They'll last for years.","how good something is","Esses sapatos são de boa qualidade. Vão durar anos."],
+["standard","padrão","The work isn't up to standard. Please do it again.","the level that is expected or normal","O trabalho não está dentro do padrão. Por favor, faça de novo."],
+["rough","áspero; bruto","My hands feel rough after working in the garden.","not flat or soft when you touch it","Minhas mãos ficam ásperas depois de mexer no jardim."],
+["smooth","liso, suave","Rub the wood until it feels smooth.","flat and soft, with no bumps","Lixe a madeira até ela ficar lisa."],
+["tight","apertado","This lid is so tight that I can't open it.","closed or fixed very firmly; too small","Essa tampa está tão apertada que não consigo abrir."],
+["loose","frouxo, solto","One leg of the chair is loose. Don't sit on it.","not firmly fixed","Uma perna da cadeira está solta. Não sente nela."],
+["wrap up","encerrar, finalizar","Let's wrap up the meeting. It's almost six.","to finish something","Vamos encerrar a reunião. Já são quase seis."],
+["run into","dar de cara com (um problema); encontrar por acaso","We ran into a problem when we opened the wall.","to meet something or someone without expecting it","A gente deu de cara com um problema quando abriu a parede."],
+["cut corners","fazer as coisas nas coxas","Don't cut corners with the brakes. Pay for good ones.","to do something badly to save time or money","Não faça as coisas nas coxas com os freios. Pague por uns bons."],
+["from scratch","do zero","The website was so old that we built it from scratch.","from the very beginning","O site era tão antigo que a gente refez do zero."],
+["in good shape","em bom estado","The car is old, but it's still in good shape.","in good condition","O carro é velho, mas ainda está em bom estado."],
+["estimate","orçamento, estimativa","Ask for an estimate before they start the work.","a guess of what something will cost","Peça um orçamento antes de começarem o serviço."],
+["spare","reserva, sobressalente","Do we have a spare key? Mine's inside, having a nice time.","an extra one, in case you need it","Temos uma chave reserva? A minha está lá dentro, numa boa."],
+["cabin","cabana, chalé","We rented a log cabin in the woods, and a bear rented the porch.","a small wooden house","Alugamos uma cabana de troncos na mata, e um urso alugou a varanda."],
+["tap","torneira","Who left the tap running? There's a duck in the kitchen!","the thing you turn to get water","Quem deixou a torneira aberta? Tem um pato na cozinha!"],
+["scratch","arranhão","There's a long scratch on the table, and the cat looks very innocent.","a thin mark cut into a surface","Tem um arranhão comprido na mesa, e o gato está com uma cara muito inocente."],
+["sweep","varrer","You broke the flower pot, so you can sweep up the pieces.","to clean the floor with a broom","Você quebrou o vaso de flor, então pode varrer os cacos."],
+["hammer","martelo","Hand me the hammer, and hold the nail. No, trust me!","a tool for hitting nails","Me passe o martelo e segure o prego. Não, confie em mim!"],
+["wire","fio, arame","Don't touch that loose wire until the power's off!","a thin metal thread that carries electricity","Não encoste nesse fio solto até a energia estar desligada!"],
+["attic","sótão","It's boiling up in the attic, right under the roof.","the room under the roof","Está um forno lá no sótão, bem debaixo do telhado."],
+["spoil","estragar","A leaking freezer can spoil two weeks of food overnight.","to make something bad or useless","Um freezer vazando pode estragar duas semanas de comida numa noite só."],
+["pump","bomba (de água)","The pump is so old that it coughs before it gets the water up.","a machine that pushes water or air","A bomba está tão velha que tosse antes de puxar a água."],
+["tank","caixa-d'água, tanque","There's no hot water because Leo's shower emptied the whole tank.","a large container for liquid or gas","Não tem água quente porque o banho do Leo esvaziou a caixa inteira."],
+["ladder","escada de mão","Hold the ladder, please! I can't see my feet from up here.","steps you can carry and lean on a wall","Segure a escada, por favor! Não consigo ver meus pés daqui de cima."],
+["swing","balanço","The kids want a swing on that branch, right over the pond. No way.","a seat on ropes that moves back and forth","As crianças querem um balanço naquele galho, bem em cima do lago. Nem pensar."],
+["pin","alfinete","I fixed my torn pants with a safety pin, and it just opened.","a small sharp metal stick for holding things","Consertei minha calça rasgada com um alfinete de segurança, e ele acabou de abrir."],
+["pour","despejar","Pour the paint slowly into the tray, not into your shoe.","to make a liquid flow out of a container","Despeje a tinta devagar na bandeja, não no seu sapato."],
+["dust","pó, poeira","I wrote my name in the dust on the TV, and it's still there.","fine dry dirt that settles on things","Escrevi meu nome na poeira da TV, e ele continua lá."],
+["barn","celeiro","Twenty cows and a mountain of hay fit inside our barn.","a large farm building for animals or hay","Vinte vacas e uma montanha de feno cabem no nosso celeiro."],
+["shed","galpão, barracão","The lawn mower lives in a tiny shed at the bottom of the garden.","a small simple building for tools","O cortador de grama mora num galpãozinho no fundo do jardim."],
+["basement","porão","When it rains, our basement turns into a swimming pool.","the floor of a house that is under the ground","Quando chove, nosso porão vira uma piscina."],
+["dirt","sujeira, terra","The dog came in covered in dirt and jumped straight onto the white sofa.","soil or anything that makes things unclean","O cachorro entrou coberto de terra e pulou direto no sofá branco."],
+["wipe","limpar com pano","Wipe your mouth! You've got sauce up to your ears.","to clean or dry with a cloth","Limpe a boca! Tem molho até as orelhas."],
+["cable","cabo","I tripped over the charger cable and took the lamp with me.","a thick covered wire","Tropecei no cabo do carregador e levei o abajur junto."],
+["pile","pilha, monte","There's a pile of laundry on the chair, and I think it's breathing.","a lot of things on top of one another","Tem uma pilha de roupa na cadeira, e acho que ela está respirando."],
+["steel","aço","The new sink is made of steel, so go ahead, drop your pots.","a very strong metal made from iron","A pia nova é de aço, então pode deixar as panelas caírem."],
+["construction","obra, construção","The construction next door starts at seven and never seems to build anything.","the work of building something","A obra do vizinho começa às sete e parece que nunca constrói nada."],
+["upper","de cima, superior","The upper shelf is out of my reach, so that's where Mom hides the chocolate.","higher, at the top part","A prateleira de cima está fora do meu alcance, então é lá que a mamãe esconde o chocolate."],
+["rug","tapete","We put a rug over the stain and never spoke of it again.","a piece of thick cloth for part of the floor","Colocamos um tapete em cima da mancha e nunca mais falamos disso."],
+["bend","entortar, dobrar","If you bend that pipe any more, it'll break.","to make something straight become curved","Se você entortar esse cano mais um pouco, ele vai quebrar."],
+["bucket","balde","Put a bucket under the drip before it ruins the floor.","an open container with a handle","Coloque um balde embaixo da goteira antes que ela estrague o piso."],
+["handy","habilidoso (com consertos)","Is your dad handy? Our door just fell off.","good at repairing things","Seu pai é habilidoso? Nossa porta acabou de cair."],
+["surface","superfície","Sand the surface until it's smooth, then paint it.","the outside or top part of something","Lixe a superfície até ficar lisa, depois pinte."],
+["neat","arrumado, caprichado","His tool wall is so neat that every screwdriver has a name tag.","tidy and in good order","A parede de ferramentas dele é tão arrumada que cada chave de fenda tem crachá."],
+["collapse","desabar","Don't sit on that chair! It's going to collapse.","to fall down suddenly","Não sente nessa cadeira! Ela vai desabar."],
+["tub","banheira","The dog hates water, but he naps in the empty tub.","a large container you sit in to wash","O cachorro odeia água, mas cochila na banheira vazia."],
+["crew","equipe (de trabalhadores)","The roofing crew ate all our cookies and left before the rain.","a team of people who work together","A equipe do telhado comeu todos os nossos biscoitos e foi embora antes da chuva."],
+["creature","criatura, bicho","Some furry creature is snoring behind the washing machine.","any living animal, often a strange one","Algum bicho peludo está roncando atrás da máquina de lavar."],
+["crawl","rastejar, engatinhar","I had to crawl under the sink to find my ring.","to move on your hands and knees","Tive que engatinhar para debaixo da pia para achar meu anel."],
+["nasty","nojento, horrível","What's that nasty smell coming from the fridge?","very unpleasant","O que é esse cheiro horrível vindo da geladeira?"],
+["underneath","por baixo","The floor looked fine, but underneath, the wood was completely rotten.","under something, where you can't see","O piso parecia bom, mas por baixo a madeira estava completamente podre."],
+["bush","arbusto, moita","I threw the key to my brother, and now it's somewhere in that bush.","a low plant with many branches","Joguei a chave para o meu irmão, e agora ela está em algum lugar daquele arbusto."],
+["junk","tralha","You call it a collection, and I call it junk.","old things with little value","Você chama de coleção, e eu chamo de tralha."],
+["bang","estrondo","There was a loud bang, and then the toaster stopped talking to us.","a sudden very loud noise","Teve um estrondo, e aí a torradeira parou de falar com a gente."],
+["do-it-yourself","faça você mesmo","Dad's do-it-yourself shelf stayed up for almost a whole hour.","made or repaired without paying a professional","A prateleira 'faça você mesmo' do meu pai ficou de pé por quase uma hora inteira."],
+["wear and tear","desgaste natural","The landlord can't charge you for normal wear and tear on the carpet.","damage that comes from ordinary use","O proprietário não pode cobrar pelo desgaste natural do carpete."],
+["fuse box","caixa de fusíveis","The lights went out. Where's the fuse box in this house?","the box that controls the electric circuits","As luzes apagaram. Onde fica a caixa de fusíveis nesta casa?"],
+["blow a fuse","queimar um fusível","If you use the iron and the heater together, you'll blow a fuse.","to overload the electricity so it stops","Se usar o ferro e o aquecedor juntos, você vai queimar um fusível."],
+["clogged drain","ralo entupido","A clogged drain again! Whose hair is this?","a pipe where water can't get through","Ralo entupido de novo! De quem é este cabelo?"],
+["elbow grease","força no braço","That oven doesn't need a new product, just some elbow grease.","hard physical work, especially rubbing","Esse forno não precisa de produto novo, só de muita força no braço."],
+["patch up","remendar","We can patch up the hole in the tent with tape and hope.","to repair quickly and roughly","Dá para remendar o furo da barraca com fita e fé."],
+["call in a professional","chamar um profissional","After the third flood, we decided to call in a professional.","to ask an expert to do the job","Depois da terceira inundação, decidimos chamar um profissional."],
+["power outlet","tomada","Is there a power outlet near the bed? My phone's at two percent.","the place in the wall where you plug things in","Tem tomada perto da cama? Meu celular está com dois por cento."]
 ],
 "chunks":[
 ["Can you take a look at it?","Você pode dar uma olhada?"],
@@ -64,12 +121,20 @@
 ["What will a professional do?",["Fix the roof","Paint the walls","Sand the walls"],""],
 ["Why doesn't Grace want Leo to install the light?",["He caused a problem last time.","He is too busy at the shop.","The light is too expensive."],""],
 ["What is Leo's job in the deal?",["To make the walls smooth","To replace the pipe","To get another estimate"],""]
-]},
+]
+},
 "pattern":{
 "name":"have it done, get it fixed",
 "en":"Use have or get + thing + past participle when somebody else does the job for you: I had my hair cut. I need to get my phone fixed. Get is a little more informal.",
 "pt":"Em português a gente diz \"cortei o cabelo\" mesmo quando foi o cabeleireiro. Em inglês isso pode dar a entender que você mesmo cortou. Quando outra pessoa faz o serviço, use have ou get, depois a coisa, depois o particípio: I had my car washed. A ordem é importante: a coisa vem antes do particípio.",
-"table":[["I had my hair cut.","Cortei o cabelo (no salão)."],["We're having the roof repaired.","Vão consertar o nosso telhado."],["We got the heater fixed in one afternoon.","Consertaram o nosso aquecedor em uma tarde."],["She got her nails done.","Ela fez as unhas (no salão)."],["Have you had the car checked?","Você mandou revisar o carro?"],["We painted the walls ourselves.","A gente mesmo pintou as paredes."]],
+"table":[
+["I had my hair cut.","Cortei o cabelo (no salão)."],
+["We're having the roof repaired.","Vão consertar o nosso telhado."],
+["We got the heater fixed in one afternoon.","Consertaram o nosso aquecedor em uma tarde."],
+["She got her nails done.","Ela fez as unhas (no salão)."],
+["Have you had the car checked?","Você mandou revisar o carro?"],
+["We painted the walls ourselves.","A gente mesmo pintou as paredes."]
+],
 "traps":[
 ["I cut my hair with a new hairdresser yesterday.","I had my hair cut by a new hairdresser yesterday.","Quem cortou foi o cabeleireiro. Use had, a coisa e o particípio. \"I cut my hair with\" soa como se vocês dois tivessem cortado juntos."],
 ["I had repaired my bike by a mechanic.","I had my bike repaired by a mechanic.","A coisa vem antes do particípio: had my bike repaired. Na outra ordem, quem consertou foi você, e o by a mechanic não encaixa."],
@@ -86,12 +151,150 @@
 ["He had ___ at a shop downtown.",["his suit cleaned","cleaned by his suit","his suit clean up it"]],
 ["The wall is ugly, so we're going to paint it ___.",["ourselves","us","our"]],
 ["We need to have the windows ___ before winter.",["replaced","replace","replacing"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The pipe got damaged and the water got cut off",
+"en":"Get plus the past participle is the everyday way to say that something happened to somebody or something, often something sudden or unlucky. It's more casual than be. In the past it's got, and questions and negatives use did: Did it get broken?",
+"pt":"É a voz passiva da conversa, o jeito informal de dizer que alguém ou alguma coisa sofreu uma ação: got broken, got stolen, got paid. Serve para aquilo que aconteceu com a gente, quase sempre de repente ou por azar. Em português a gente diz roubaram a minha escada, e o inglês diz my ladder got stolen. Me perdi não é I lost myself, é I got lost. E na pergunta entra o did: did you get hurt?",
+"table":[
+["The window got broken during the storm.","A janela quebrou durante a tempestade."],
+["My ladder got stolen last night.","Roubaram a minha escada ontem à noite."],
+["The rug got soaked.","O tapete ficou encharcado."],
+["We got locked out of the cabin.","Ficamos trancados do lado de fora da cabana."],
+["Did anybody get hurt?","Alguém se machucou?"],
+["The wall didn't get painted.","A parede não foi pintada."],
+["Somebody's going to get electrocuted!","Alguém vai levar um choque!"]
+],
+"traps":[
+["My bike was stole from the shed.","My bike got stolen from the shed.","Precisa do particípio: stolen. Stole é só o passado ativo."],
+["I lost myself on the way to the hardware store.","I got lost on the way to the hardware store.","Me perdi é got lost. I lost myself é filosofia."],
+["How did the sink get break?","How did the sink get broken?","Depois de get vem o particípio: broken."]
+],
+"drills":[
+["The basement ___ flooded again, so bring your boots.",["got","did","was getting to"]],
+["Our tools got ___ while the crew was having lunch.",["stolen","stole","steal"]],
+["A: ___ the camera get damaged when the shelf fell? B: No, it's fine.",["Did","Was","Has"]],
+["Be careful on those stairs, or you'll ___ hurt.",["get","make","become to"]],
+["Walter got ___ in the attic for an hour because the wind shut the door.",["stuck","stick","sticking"]],
+["The cat got ___ in the old cable and couldn't move.",["caught","catch","catching"]],
+["We didn't ___ paid for fixing the roof, only fed.",["get","got","gotten"]],
+["The workers got ___ in the middle of the job, and nobody else knows where the pipes are.",["fired","fire","firing"]],
+["I took one wrong turn after the barn and ___ lost.",["got","lost","made"]],
+["My sleeve got ___ on a nail while I was climbing down.",["torn","tore","tear"]],
+["The heater needs ___. It's been making that noise all week.",["checking","to check","check"]],
+["The pan's on fire and Dad's asleep. Somebody's going to ___ burned!",["get","be getting to","have"]]
+],
+"change":[
+{
+"do":["Say it with got. Start with the thing or the person.","Diga com got. Comece pela coisa ou pela pessoa."],
+"items":[
+["The wind blew the shed away.",["The shed got blown away.","The shed got blown away by the wind."]],
+["Somebody scratched the new table.",["The new table got scratched.","The table got scratched."]],
+["The rain ruined our cushions.",["Our cushions got ruined.","Our cushions got ruined by the rain."]]
+]
+},
+{
+"do":["Make it a question with Did.","Faça a pergunta com Did."],
+"items":[
+["The pipe got blocked.",["Did the pipe get blocked?"]],
+["The dog got locked in the shed.",["Did the dog get locked in the shed?"]],
+["Your phone got wet.",["Did your phone get wet?","Did my phone get wet?"]]
+]
+}
+],
+"oral":{
+"do":["Answer yes with got and the same verb.","Responda que sim usando got e o mesmo verbo."],
+"items":[
+["Did somebody break the window?","Yes, it got broken.","Sim, ela quebrou."],
+["Did somebody steal the hammer?","Yes, it got stolen.","Sim, roubaram."],
+["Did the coffee stain the rug?","Yes, it got stained.","Sim, ficou manchado."],
+["Did the traffic delay the plumber?","Yes, he got delayed.","Sim, ele se atrasou."],
+["Did somebody cut the wires?","Yes, they got cut.","Sim, foram cortados."],
+["Did the frost damage the tank?","Yes, it got damaged.","Sim, ficou danificado."],
+["Did somebody throw away the old chairs?","Yes, they got thrown away.","Sim, foram jogadas fora."],
+["Did the fall bend Kate's key?","Yes, it got bent.","Sim, entortou."]
+]
+}
+},
+{
+"name":"a two-day job, a three-year-old heater",
+"en":"A number and a noun can work together as one adjective before another noun. Join them with hyphens and leave the noun singular: a two-day job. After the verb it's normal again: the job takes two days.",
+"pt":"Onde o português diz um serviço de dois dias, o inglês junta tudo antes do nome: a two-day job. Essa parte funciona como adjetivo, e adjetivo em inglês não tem plural: por isso é two-day, e não two-days. A idade é igual: a three-year-old heater, um aquecedor de três anos. Quando vem depois do verbo, o plural volta: the heater is three years old.",
+"table":[
+["It's a two-day job.","É um serviço de dois dias."],
+["We have a three-year-old heater.","Temos um aquecedor de três anos."],
+["I need a ten-foot ladder.","Preciso de uma escada de dez pés."],
+["They live in a five-story building.","Eles moram num prédio de cinco andares."],
+["He charged a sixty-dollar fee.","Ele cobrou uma taxa de sessenta dólares."],
+["Take a twenty-minute break.","Faça uma pausa de vinte minutos."],
+["The house is ninety years old.","A casa tem noventa anos."]
+],
+"traps":[
+["We have a three-years-old washing machine.","We have a three-year-old washing machine.","Antes do nome, year fica no singular."],
+["It's a job of two days.","It's a two-day job.","Um serviço de dois dias: o número vai na frente, sem of."],
+["The cabin is ninety-year-old.","The cabin is ninety years old.","Depois do verbo, sem outro nome, é plural e sem hífen."]
+],
+"drills":[
+["Painting the attic is a ___ job.",["three-day","three-days","three day's"]],
+["Our neighbors have a ___ son who loves hammering things at six in the morning.",["four-year-old","four-years-old","four year's old"]],
+["The shed door is almost three ___ wide.",["feet","foots","feet of"]],
+["The plumber left a ___ hole in the kitchen wall.",["ten-inch","ten-inches","ten inches of"]],
+["A: How old is this boiler? B: It's eighteen ___.",["years old","year old","years of age old"]],
+["We can't move it. It's a ___ steel tank.",["two-hundred-pound","two-hundred-pounds","two-hundred-pound's"]],
+["He showed up after a ___ delay and asked for coffee.",["five-hour","five-hours","five hour's"]],
+["I found a ___ bill inside the old sofa.",["twenty-dollar","twenty-dollars","twenty dollars'"]],
+["The job should take two ___, maybe less.",["weeks","week","weeks long of"]],
+["They rented a ___ cabin with no hot water.",["one-room","one-rooms","one room's"]],
+["The bathroom got ___ while we were away.",["flooded","flood","flooding"]],
+["It's only a ___ walk to the hardware store.",["ten-minute","ten-minutes","ten minute's"]]
+],
+"change":[
+{
+"do":["Put the number before the noun. Start with: It's a...","Coloque o número antes do nome. Comece com: It's a..."],
+"items":[
+["The repair takes four hours. What kind of repair is it?",["It's a four-hour repair."]],
+["The guarantee lasts two years. What kind of guarantee is it?",["It's a two-year guarantee."]],
+["The pipe is six feet long. What kind of pipe is it?",["It's a six-foot pipe.","It's a six-foot-long pipe."]]
+]
+},
+{
+"do":["Now say it after the verb.","Agora diga depois do verbo."],
+"items":[
+["It's a forty-year-old roof.",["The roof is forty years old.","The roof is forty years old now.","It is forty years old."]],
+["It's a twelve-year-old dryer.",["The dryer is twelve years old.","The dryer is twelve years old now."]],
+["It's a thirty-meter cable.",["The cable is thirty meters long."]]
+]
+}
+],
+"oral":{
+"do":["Say it the short way: It's a ... one.","Diga do jeito curto: It's a ... one."],
+"items":[
+["Is the ladder eight feet long?","Yes, it's an eight-foot one.","Sim, é uma de oito pés."],
+["Is the fridge ten years old?","Yes, it's a ten-year-old one.","Sim, é uma de dez anos."],
+["Does the course last three weeks?","Yes, it's a three-week one.","Sim, é um de três semanas."],
+["Does the bucket hold five gallons?","Yes, it's a five-gallon one.","Sim, é um de cinco galões."],
+["Is the bill for fifty dollars?","Yes, it's a fifty-dollar one.","Sim, é uma de cinquenta dólares."],
+["Does the trip take two hours?","Yes, it's a two-hour one.","Sim, é uma de duas horas."],
+["Is the screw two inches long?","Yes, it's a two-inch one.","Sim, é um de duas polegadas."],
+["Does the door have six panels?","Yes, it's a six-panel one.","Sim, é uma de seis painéis."]
+]
+}
+}
+],
 "sound":{
 "name":"Two sounds, one long sound",
 "en":"When one word ends with the sound that starts the next, say it once and hold it a little: bus stop, hot tea.",
 "pt":"Em \"hot tea\" não diga \"róti tí\". Encoste a língua para o t, segure um instante e solte só uma vez. O mesmo com s, m e f: alongue o som. E não coloque um \"i\" entre as duas palavras.",
-"pairs":[["great time","gray time"],["white tie","why tie"],["some mother","some other"],["bus stop","bus top"],["six sticks","six ticks"],["big gate","big eight"]],
+"pairs":[
+["great time","gray time"],
+["white tie","why tie"],
+["some mother","some other"],
+["bus stop","bus top"],
+["six sticks","six ticks"],
+["big gate","big eight"]
+],
 "say":["Hot tea.","It's a great day.","Wait at the bus stop.","I want to get the roof fixed tomorrow.","My black cat sat down by the big gate to take a nap."]
 },
 "story":{
@@ -108,11 +311,441 @@
 ["How did they discover the problem?",["A neighbor had water in her home.","The tap broke off.","The insurance company called."],""],
 ["What did the workers find?",["Gold coins","A second leak","A lost cat"],""],
 ["What does the neighbor think of Diego now?",["She is happy with him.","She wants him to pay more.","She won't open the door."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"instructions by video",
+"title":"Water all over the cabin",
+"intro":["Kate is renting a cabin for the weekend, and there's water spreading across the kitchen floor. She calls a plumber on video. Find out: where is the water coming from?","Kate alugou uma cabana para o fim de semana, e tem água se espalhando pelo chão da cozinha. Ela liga para um encanador por vídeo. Descubra: de onde vem a água?"],
+"people":{"Plumber":"walter","Kate":"kate"},
+"before":[
+["plumber","encanador"],
+["main tap","registro geral"],
+["cupboard","armário"],
+["leak","vazamento"],
+["drain","ralo, cano de esgoto"]
+],
+"lines":[
+["Kate","Hi, is this the plumber? Can you see this? It's my kitchen. Well, it was my kitchen.",""],
+["Plumber","I see a lake. Okay, stay calm. Where's it coming from?",""],
+["Kate","No idea! I came in from a walk and my socks got soaked. There's a rug floating.",""],
+["Kate","It's a rented cabin. I've had it for exactly three hours.",""],
+["Plumber","Before anything else, is there a power outlet near the floor?",""],
+["Kate","Um... two. Yes. Two.",""],
+["Plumber","Then don't touch them, and don't stand in that water. If your hands and feet are dry, go to the fuse box and switch off the kitchen.",""],
+["Kate","Done. It's gone dark. I've got my phone light.",""],
+["Plumber","Good. Now we turn off the water. Find the main tap. It's usually down in the basement or under the stairs.",""],
+["Kate","Found a cupboard under the stairs. There's junk, a bucket, a broken chair... and a red handle.",""],
+["Plumber","Red? Hang on, is the pipe yellow?",""],
+["Kate","Yellow-ish. I've turned it. All the way!",""],
+["Plumber","Kate, that's your gas.",""],
+["Kate","Oh. Is that bad?",""],
+["Plumber","It's not bad. It just won't stop any water. Leave it off, and we'll get the gas company to check it later.",""],
+["Kate","So I've got no lights, no stove, and it's still pouring. Brilliant.",""],
+["Plumber","Look for a blue one. Small, round, like a little steering wheel.",""],
+["Kate","Behind the pile of paint cans. Got it. It's really stiff.",""],
+["Plumber","To the right. Use a cloth and some elbow grease.",""],
+["Kate","Come on, you nasty little... There! It moved.",""],
+["Plumber","Don't swear at it. Just keep turning.",""],
+["Plumber","Nice. Now open the kitchen tap. Anything?",""],
+["Kate","A cough, a dribble... nothing. It's off.",""],
+["Plumber","Then the floor should stop getting worse. Is it?",""],
+["Kate","No. It's getting worse. How is that even possible?",""],
+["Plumber","Huh. Sometimes there's water left in the pipes, but not that much. That's a serious leak.",""],
+["Plumber","Then it isn't your water. Get down and look underneath the sink. Is the wall wet?",""],
+["Kate","The wall's dripping. But high up, near the shelf. It's coming through.",""],
+["Plumber","What's on the other side of that wall?",""],
+["Kate","The neighbor. It's one of those two-family cabins.",""],
+["Kate","I haven't met him. There's a truck outside and a light on.",""],
+["Plumber","Go and knock. Hard.",""],
+["Kate","Hello? Hello! It's next door! Open up!",""],
+["Kate","He's opened the door in a towel. Sir, your water's in my kitchen.",""],
+["Kate","He says it can't be. He put in a new tub himself this morning, and it's filling beautifully.",""],
+["Plumber","Ask him if he connected the drain.",""],
+["Kate","He's asking, what drain?",""],
+["Plumber","Oh, boy. Tell him to shut off his water, and then tell him to call in a professional.",""],
+["Kate","He wants to know if you're free.",""],
+["Plumber","Me? I've got a two-week waiting list and a sudden headache.",""],
+["Kate","And what about my floor? The owner's getting here at seven.",""],
+["Plumber","Mop, towels, windows open. And Kate? Tell the owner about the rug before he steps on it.",""],
+["Kate","Before or after I tell him about the gas?",""],
+["Plumber","One surprise at a time.",""]
+],
+"gist":[
+["How does the plumber sound for most of the call?",["Calm, and careful about her safety","Angry, because she made a mistake","Bored, and in a hurry to hang up"],"Que tom o encanador tem na maior parte da ligação?"],
+["Whose mistake caused the water?",["The man next door's","The cabin owner's","Kate's"],"De quem é o erro que causou a água?"]
+],
+"detail":[
+["What does the plumber want her to do first?",["Deal with the electricity","Lift the rug off the floor","Fill a bucket from the sink"],"O que o encanador quer que ela faça primeiro?",1,7],
+["What has Kate turned off by mistake?",["The gas","The heating","The hot water"],"O que a Kate fechou por engano?",8,14],
+["What is hard about the blue tap?",["It doesn't turn easily","It's too high to reach","It's in the next cabin"],"Qual é a dificuldade com o registro azul?",15,22],
+["How do they know the water isn't Kate's?",["It keeps coming after her supply is off","It's much hotter than her own water","It's coming up from under the floor"],"Como eles sabem que a água não é da Kate?",23,30],
+["What did the neighbor do that morning?",["Installed a bathtub","Painted the wall","Repaired his sink"],"O que o vizinho fez de manhã?",31,36],
+["Why does the plumber say no to the neighbor?",["He says he has too much work","He says the cabin is too far away","He says the job is too dangerous"],"Por que o encanador diz não ao vizinho?",37,43]
+],
+"catch":[
+[7,"It's gone"],
+[14,"get the gas"],
+[18,"some elbow"],
+[32,"Open up"],
+[37,"call in a"],
+[39,"I've got a"]
+],
+"fast":[
+[10,"Hang on","han-gon","O ng de hang gruda em on."],
+[17,"Got it","gâ-dit","O t de got vira um som rápido, como o r de caro, e gruda em it."],
+[37,"call in a","kó-li-na","As três palavras saem como uma só: o l passa para in e o n para o a."]
+],
+"talk":[
+["Has anything ever got broken or flooded at your home? What did you do?","","Our washing machine pipe came off once while we were at lunch, and the whole laundry area got flooded. I didn't know where the main tap was, so I just threw towels at it. My mom turned it off and then showed me where it is.",""],
+["What can you repair yourself, and when do you call in a professional?","","I can deal with a clogged drain or change a light bulb, and I've patched up a few holes in the wall. But anything with gas or electricity, I leave to someone who knows. A cheap do-it-yourself job can get very expensive.",""]
+]
+},
+{
+"kind":"voice message",
+"title":"Something is walking upstairs",
+"intro":["Leo is looking after Priya's house while she's away. He leaves her a voice message about a noise in the attic, and keeps talking as he goes up. Find out: what is up there?","Leo está cuidando da casa da Priya enquanto ela viaja. Ele deixa um áudio para ela sobre um barulho no sótão e continua falando enquanto sobe. Descubra: o que tem lá em cima?"],
+"people":{"Leo":"leo"},
+"before":[
+["attic","sótão"],
+["ladder","escada de mão"],
+["to crawl","rastejar"],
+["ladle","concha de sopa"],
+["nest","ninho"]
+],
+"lines":[
+["Leo","Hey, Priya, it's Leo. The house is fine. I want to say that first. The house is completely fine.",""],
+["Leo","Your plants got watered, the mail got picked up, everything's neat. Um. There's just one small thing.",""],
+["Leo","Something's walking around in your attic. It started last night around three. Scratch, scratch, bang.",""],
+["Leo","At first I thought it was the water tank, but water tanks don't drag things.",""],
+["Leo","So I'm going up. I've got your ladder, a flashlight and, don't laugh, your big soup ladle.",""],
+["Leo","It was the only thing with a long handle. I looked for your hammer, but I'm not sure I could actually hit anything.",""],
+["Leo","Okay, I'm on the ladder. It's a bit wobbly. Did you know it's a bit wobbly? Third step's loose.",""],
+["Leo","If I fall, tell people it was something brave. Don't mention the ladle.",""],
+["Leo","I'm pushing the little door. It's stuck. Come on... there. Oh, wow. Dust. So much dust.",""],
+["Leo","There's a rolled-up rug, a pile of boxes, some Christmas lights in a huge knot...",""],
+["Leo","Wait. It moved. Behind the boxes. I heard it.",""],
+["Leo","Hello? I'm armed. It's a ladle, but I'm armed.",""],
+["Leo","Okay, I'm crawling in. There's a box marked \"Grandpa, do not throw out.\" On top of it, a hat. A tall black one, very fancy.",""],
+["Leo","And the hat is squeaking.",""],
+["Leo","Hats don't squeak. I'm pretty sure hats don't squeak.",""],
+["Leo","Priya. There are five baby birds in your grandfather's hat.",""],
+["Leo","They've made a whole nest. Bits of string, leaves, and what looks like one of my socks. How did they get my sock?",""],
+["Leo","Ow! Hey! Okay, that's the mother. She's back, and she is not happy to see me.",""],
+["Leo","I'm going, I'm going! I'm a guest!",""],
+["Leo","Right. I'm downstairs. I got attacked by a very small bird, but I'll live.",""],
+["Leo","She pecked my ear. I want that on record. I've got a scratch.",""],
+["Leo","So, how they got in. The attic window's open. The one with the broken catch.",""],
+["Leo","Which is strange, because I'm fairly sure you told me never to open it.",""],
+["Leo","And last month, when I came over for dinner, it was really hot up there, and I, well... You can see where this is going.",""],
+["Leo","I looked it up, and we shouldn't move a nest with babies in it. They'll probably leave on their own, but it can take three weeks.",""],
+["Leo","Three weeks. You're only away for one, so you'll get to meet them.",""],
+["Leo","So the window stays open. The parents have to get in and out.",""],
+["Leo","The only problem is, they say it's going to pour all weekend. So I've put your salad bowl under it.",""],
+["Leo","Oh, and about the hat. I don't think you want the hat back.",""],
+["Leo","Call me when you land. Oh, and where do you keep the spare socks?",""]
+],
+"gist":[
+["How does Leo try to sound at the start?",["Calm, so that Priya will not worry","Annoyed, because he cannot sleep","Proud, because he has fixed something"],"Que tom o Leo tenta passar no começo?"],
+["Who is partly to blame for the visitors?",["Leo himself","Priya's grandfather","A neighbor"],"De quem é em parte a culpa pelos visitantes?"]
+],
+"detail":[
+["What did Leo first think the noise was?",["The water tank","A loose window","The neighbor"],"O que o Leo achou primeiro que era o barulho?",2,3],
+["Why is he carrying a soup ladle?",["It has a long handle","He was cooking supper","Priya told him to use it"],"Por que ele está levando uma concha?",4,5],
+["What does he say about the ladder?",["It doesn't feel very steady","It's too short for the door","It has a step missing"],"O que ele diz sobre a escada?",6,9],
+["Where are the birds?",["In an old hat on a box","In a box of Christmas lights","Inside the rolled-up rug"],"Onde estão os passarinhos?",10,16],
+["How did the birds get in?",["Through a window Leo had opened","Through a hole next to the tank","Through the little door to the attic"],"Como os pássaros entraram?",21,23],
+["What has Leo done about the rain?",["Put a bowl under the window","Closed the window halfway","Moved the nest to a dry box"],"O que o Leo fez por causa da chuva?",26,29]
+],
+"catch":[
+[1,"got picked up"],
+[8,"It's stuck"],
+[12,"do not throw"],
+[19,"I got attacked"],
+[24,"on their own"],
+[27,"going to pour"]
+],
+"fast":[
+[1,"picked up","pik-tap","O ed de picked soa como t e gruda em up."],
+[18,"I'm a","ai-ma","O m de I'm passa para o a."],
+[28,"want the hat","uân-da-rét","O t de want quase some, e o th de the sai fraco, quase um d."]
+],
+"talk":[
+["What's the strangest noise you've heard at home? What was it in the end?","","Once I heard knocking in the middle of the night, again and again. I was sure someone was at the door, and I grabbed my brother's hockey stick. It was our dog scratching herself against the wardrobe. I never told him why his stick was in my bed.",""],
+["Would you have gone up into that attic? Why or why not?","","No way, not alone and not at night. I'd have waited until morning and asked a neighbor to hold the ladder. Some creatures can be nasty when they get frightened, and a ladle isn't going to protect anybody. Leo got lucky, I think.",""]
+]
+}
+],
+"reading":{
+"kind":"comment thread",
+"title":"Something is knocking in my wall",
+"voice":"sam",
+"text":[
+["THE FIX-IT CORNER. Question posted by Ben, third floor: For four evenings in a row, something has been knocking inside my bedroom wall. Three or four knocks, a pause, then two more. It starts around eight and stops before ten. The building is old. I rent. Should I be worried?",""],
+["PipeDreams: Relax. It's water hammer. When a tap or a washing machine shuts off suddenly, the water stops with a bang and the pipe jumps. Very common in old buildings. A plumber can fit a small device, and it will cost you almost nothing.",""],
+["Ben: There's no pipe in that wall. I think.",""],
+["PipeDreams: You think.",""],
+["NightOwl: That's an animal. We had exactly this. It was a raccoon that had got into the attic and climbed down between the walls. Call in a professional TODAY, before she has babies. Ours got stuck and we lost half a ceiling.",""],
+["GrandmaLinda: Mice. Put your ear to the wall at night. If you hear scratching, it's mice. Also, do not use poison, because they die where you can't get them out, and you will know.",""],
+["Ben: No scratching. Just knocking. Very regular. Almost polite.",""],
+["SparkyNotAnElectrician: Regular knocking = electrical. Turn everything off at the fuse box and see if it stops. If your power outlet feels warm, get out.",""],
+["VoltagePro, verified electrician. Please don't listen to the person whose name says he isn't one. Loose wires buzz or smell. They don't knock three times and wait.",""],
+["Ben: I turned everything off and sat in the dark for an hour. Knock, knock, knock. So it isn't electricity, unless the electricity has its own supply.",""],
+["SparkyNotAnElectrician: Then it's something alive.",""],
+["DIY_Diego: Honestly? Open the wall. I did it last summer. All you need is a hammer, a saw and a free weekend. You'll be able to see what's there, and patching it up is just a bit of elbow grease.",""],
+["GrandmaLinda: HE RENTS, Diego.",""],
+["DIY_Diego: A small hole, then.",""],
+["Ben: I bought a hammer.",""],
+["VoltagePro: Ben, put the hammer down. You could hit a cable, you could flood the apartment below, and your landlord would keep your deposit for both. Before you damage anything, write down when it happens and ask the neighbors whether they hear it too.",""],
+["NightOwl: Neighbors can't hear a raccoon that's in YOUR wall.",""],
+["Ben: My downstairs neighbor hears nothing. He also has headphones on from morning to night, so I'm not sure that counts. I haven't been upstairs yet. I don't know who lives there now, and it feels strange to ring a bell and say, hello, do you knock?",""],
+["OldHouseOwen: I don't want to frighten anyone, but my grandfather heard three knocks for a whole winter and the chimney collapsed in April. Sleep in another room.",""],
+["NightOwl: See? Raccoon.",""],
+["OldHouseOwen: I didn't say raccoon.",""],
+["Ben: UPDATE. Thank you all. I slept on the sofa, I made a chart of the knocks, and I recorded them. Tonight I took the chart upstairs to ask the woman there if she had heard anything. She opened the door holding a hammer.",""],
+["Ben: She moved in last week. She has forty-two framed pictures, and she can only hang them after work. She measures, knocks in a nail, steps back, decides it's crooked, pulls it out and tries again. That's the pause. The knocks travel down the wall into my bedroom.",""],
+["Ben: For the record, I went up there quite ready to be angry. I had practiced a speech on the stairs. It had the words respect and working people in it, and I never got past hello.",""],
+["Ben: She was very sorry. She had been wondering why someone below kept hitting the ceiling with a broom. We've hung twenty-nine pictures together. I'm holding the level and she's doing the nails, since I have already proved that I panic. There's lasagna afterwards.",""],
+["DIY_Diego: So you did get to use the hammer?",""],
+["Ben: No. She won't let me.",""],
+["PipeDreams: Still could be a bit of water hammer.",""]
+],
+"before":[
+["plumber","encanador"],
+["raccoon","guaxinim"],
+["scratching","arranhões"],
+["deposit","depósito-caução"],
+["chimney","chaminé"],
+["crooked","torto"]
+],
+"gist":[
+["Why did Ben post his question?",["To find out whether a noise at home was a danger","To complain about a neighbor who was too loud","To learn how to open a wall without damaging it"],"Por que o Ben fez a pergunta?"],
+["What can we say about the advice he got?",["People were very sure and disagreed with each other.","People mostly agreed that an animal was to blame.","People refused to guess without seeing the building."],"O que podemos dizer sobre os conselhos que ele recebeu?"]
+],
+"detail":[
+["Why does Ben doubt what PipeDreams says?",["He doesn't think there is a pipe inside that wall.","He has already had the pipe checked by a plumber.","He hears the noise when nobody is using water."],"Por que o Ben duvida do que o PipeDreams diz?",2],
+["What is GrandmaLinda's reason for not using poison?",["Dead mice could stay hidden inside and smell.","It could hurt the neighbors' cats and dogs.","The landlord would not give permission for it."],"Qual é o motivo da GrandmaLinda para não usar veneno?",5],
+["What does VoltagePro say about an electrical problem?",["It would not sound like this.","It is the most likely cause.","It can only be found at the fuse box."],"O que o VoltagePro diz sobre um problema elétrico?",8],
+["Why does GrandmaLinda write part of her message in capital letters?",["Ben has no right to make holes in a wall that isn't his.","She is excited that Diego has found a solution.","Diego has already asked the same thing twice."],"Por que a GrandmaLinda escreve parte da mensagem em maiúsculas?",12],
+["What does VoltagePro advise Ben to do first?",["Collect information before touching the wall","Ask the landlord to send an electrician","Leave the apartment until the noise stops"],"O que o VoltagePro aconselha o Ben a fazer primeiro?",15],
+["What causes the silence between the knocks?",["The woman is checking whether a picture is straight.","The woman is waiting for Ben to stop hitting his ceiling.","The woman is walking to another room to get a nail."],"O que causa o silêncio entre as batidas?",22],
+["Why had the woman upstairs been puzzled?",["Someone under her floor seemed to be answering with a broom.","Someone had been recording her through the wall.","Her pictures kept falling down during the night."],"Por que a vizinha de cima estava intrigada?",24]
+],
+"truth":[
+["The noise was heard at roughly the same time each night.","","true","It starts around eight and stops before ten."],
+["Ben is the owner of his apartment.","","false","He says that he rents."],
+["DIY_Diego works as a builder.","","not said","He only says that he opened a wall last summer."],
+["The woman had been living upstairs for many years.","","false","She moved in last week."],
+["Ben now spends some of his evenings helping her.","","true","They have hung twenty-nine pictures together."]
+],
+"guess":[
+["in a row",0,["one after another","very late at night","in different rooms"]],
+["device",1,["small piece of equipment","piece of friendly advice","special kind of bill"]],
+["got stuck",4,["could not move or get out","became very angry","started to make noise"]],
+["level",24,["tool that shows if something is straight","ladder with only a few steps","box for keeping nails"]]
+],
+"talk":[
+["Have you ever heard a strange noise at home? What was it?","","Once I kept hearing a beep in the middle of the night. I got up three times and I couldn't find it. I thought the fridge was broken. In the end, it was an old watch in a drawer that must have been set to four a.m. by somebody. I never found out who.",""],
+["Would you try to repair something yourself or call a professional?","","It depends on what it is. I'd happily paint a wall or tighten a chair, because nothing terrible can happen. But I wouldn't touch wires or water pipes. My uncle tried to fix a shower once, and we ended up paying twice as much to patch up the damage.",""]
+]
+},
+"writing":{
+"kind":"instructions",
+"title":["When the lights go out","Quando a luz acaba"],
+"situation":["Nick is going away for a week. He leaves a note for Omar, his new roommate, about the two things that often go wrong in their old apartment.","O Nick vai viajar por uma semana. Ele deixa um bilhete para o Omar, o novo colega de apartamento, sobre as duas coisas que vivem dando problema no apartamento antigo."],
+"model":[
+["Welcome the reader and say what the note is for.","Dê as boas-vindas e diga para que serve o bilhete.","Hi Omar, welcome! This apartment is charming, which means things break. Here's what to do while I'm away."],
+["Give the steps for the first problem, in order.","Dê os passos do primeiro problema, em ordem.","POWER CUT. First, look out the window. If the whole street is dark, just wait. If it's only us, we've probably blown a fuse. The fuse box is behind the kitchen door. Unplug the heater, then find the switch that's pointing down and push it back up."],
+["Give the steps for the second problem.","Dê os passos do segundo problema.","BLOCKED DRAIN. If the shower water stays around your ankles, take out the little metal cover and pull out the hair. Yes, it's disgusting. Then pour in a kettle of hot water, not boiling, or the old pipe may get damaged."],
+["Warn clearly about what never to do.","Avise claramente o que nunca fazer.","Never touch the fuse box with wet hands, and never pour chemicals down the drain. The last roommate did, and we got charged $90."],
+["Say who to call and end kindly.","Diga a quem ligar e termine com simpatia.","If the switch trips again, leave it and call Mrs. Novak, the landlady. Her number is on the fridge. She answers faster if you mention smoke, but please only mention it if there is some. Nick"]
+],
+"modelPt":"",
+"phrases":[
+["Here's what to do if...","Veja o que fazer se..."],
+["First, check whether...","Primeiro, veja se..."],
+["If that doesn't work, ...","Se isso não funcionar, ..."],
+["Make sure you... before you...","Não deixe de... antes de..."],
+["Never..., even if...","Nunca..., mesmo que..."],
+["You'll find it behind / under...","Você vai encontrar atrás de / embaixo de..."],
+["Don't try to fix it yourself.","Não tente consertar por conta própria."],
+["If in doubt, call...","Na dúvida, ligue para..."]
+],
+"correct":[
+["If the light will go off, check the fuse box.",["If the light goes off, check the fuse box.","If the lights go off, check the fuse box.","If the light goes out, check the fuse box.","If the lights go out, check the fuse box."],"Em instruções com if, o verbo fica no presente."],
+["Turn off the water before to open the pipe.",["Turn off the water before opening the pipe.","Turn off the water before you open the pipe.","Turn the water off before opening the pipe.","Turn the water off before you open the pipe."],"Depois de before vem -ing ou sujeito e verbo, nunca to."],
+["Don't forget close the tap.",["Don't forget to close the tap."],"Forget com uma tarefa a fazer pede to."],
+["The informations are on the fridge.",["The information is on the fridge.","All the information is on the fridge."],"Information não tem plural em inglês."],
+["Call to the plumber if the water keeps coming.",["Call the plumber if the water keeps coming."],"Ligar para alguém é call someone, sem to."],
+["It's a ten-minutes job.",["It's a ten-minute job.","It's a ten minute job."],"Número e palavra juntos antes de um substantivo não têm plural."]
+],
+"change":[
+{
+"do":["Join number and noun before the other noun.","Junte o número e a palavra antes do outro substantivo."],
+"items":[
+["a job that takes two days",["a two-day job","a two day job"]],
+["a ladder that is three meters long",["a three-meter ladder","a three meter ladder","a three-meter-long ladder","a three meter long ladder"]],
+["a heater that is ten years old",["a ten-year-old heater","a ten year old heater"]]
+]
+},
+{
+"do":["Make it a clear warning. Start with: Never...","Transforme em aviso claro. Comece com: Never..."],
+"items":[
+["You shouldn't leave the iron on.",["Never leave the iron on."]],
+["It's a bad idea to pull the cable.",["Never pull the cable."]],
+["Please don't stand on that chair.",["Never stand on that chair."]]
+]
+}
+],
+"plan":[
+["Which two things are most likely to go wrong?","Quais são as duas coisas com mais chance de dar problema?"],
+["What should the reader do first, second and third?","O que a pessoa deve fazer primeiro, depois e por fim?"],
+["What could be dangerous or expensive to try?","O que seria perigoso ou caro tentar?"],
+["Who should they call, and where is the number?","Para quem ligar, e onde está o número?"]
+],
+"task":["Someone is going to look after your home and your pet for a weekend. Write a note: what to do when two things go wrong, what never to try and who to call.","Alguém vai cuidar da sua casa e do seu bicho num fim de semana. Escreva um bilhete: o que fazer quando duas coisas derem problema, o que nunca tentar e quem chamar."],
+"length":[140,190],
+"use":["First","If","Never","call","until"],
+"check":[
+["Could someone follow it in a hurry, in the dark?","Alguém conseguiria seguir com pressa e no escuro?"],
+["Is each problem easy to find on the page?","Cada problema é fácil de achar na página?"],
+["Are the steps in the right order, one action at a time?","Os passos estão na ordem certa, uma ação de cada vez?"],
+["Did you say where things are?","Você disse onde as coisas estão?"],
+["Is there a clear warning and a person to call?","Há um aviso claro e alguém para chamar?"]
+],
+"sample":"Hi Rita,\n\nThank you for looking after the house and Biscuit this weekend! Most of the time nothing happens. Here's what to do if it does.\n\nTHE BACK DOOR STICKS.\nAfter rain, the wood swells. First, lift the handle and push with your shoulder. If it still won't move, use the front door and leave it until Sunday. Never kick it, because the glass is loose.\n\nBISCUIT GETS OUT.\nHe can squeeze under the fence near the shed. Don't run after him, or he'll think it's a game. Shake his box of treats and call his name in a silly high voice. You'll feel ridiculous, but it works. If he hasn't come back after an hour, call Mr. Parker next door. Biscuit is usually in his kitchen, being fed.\n\nOne more thing: never give him cheese, whatever his face says. My number is on the board by the phone. If the door gets completely stuck with you inside, call me first and laugh later.\n\nKaren",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The broken shower","O chuveiro quebrado"],
+"partner":"george",
+"name":"Mr. Ellis",
+"place":["It's late at night on a trip. The shower in your vacation rental was already broken when you arrived, and you call the owner.","É tarde da noite, numa viagem. O chuveiro do imóvel alugado já estava quebrado quando você chegou, e você liga para o dono."],
+"goal":["Explain that it wasn't you, and get a repair or money back for one night.","Explique que não foi você e consiga um conserto ou o dinheiro de uma noite."],
+"swap":["Answer as Ellis, mention the late hour, and ask if the house has a problem.","Say the shower worked on Sunday, and ask what they did to it.","Ask them to tell you exactly which part is damaged.","Ask if they can prove they did not cause it.","Say a plumber at this hour would be far too expensive.","Offer to try fixing it yourself tomorrow, maybe around lunch.","Say your home is two hours away, so you might be late. Ask what they want.","Say a full night's refund is too much for just a shower.","Agree at last, promise to solve it in the morning, and wish them good sleep."],
+"turns":[
+["Hello? Ellis speaking. It's rather late. Is something the matter at the house?","",["Apologize for calling late and say what's wrong.",""],"Sorry to call so late, but the shower's broken and there's water all over the bathroom floor.",""],
+["Broken? It was perfectly fine on Sunday. What exactly did you do to it?","",["Make clear that it was like that when you arrived.",""],"I didn't do anything. It was already like this when I got here, and the hose was cracked.",""],
+["I see. And can you tell me exactly what's damaged?","",["Describe the damage.",""],"The pipe under the shower head got bent, and water sprays out of the side when you turn the tap.",""],
+["Hmm. Have you got anything to show it wasn't you?","",["Say what proof you have, or why it couldn't be you.",""],"I took a photo five minutes after I arrived, and you can see the damage in it.",""],
+["Right. Well, I can't get a plumber out at this hour. It'd cost a fortune.","",["Say that you need it early tomorrow, and by what time.",""],"I understand, but I need a shower in the morning. Could someone come before nine?",""],
+["I could try to patch it up myself tomorrow. Around lunchtime, say.","",["Say why that doesn't work and propose something else.",""],"I'll be out all day by then. Is there another bathroom I could use, or could you come at eight?",""],
+["Mind you, I live two hours away, so it might not be early at all. What would you have me do?","",["Ask for a refund of one night.",""],"In that case, I think it's fair to refund one night, since we can't use the shower.",""],
+["A whole night? That's a bit steep. It's only the shower.","",["Insist politely or offer a deal.",""],"A shower is pretty basic. But I'd accept half a night if it gets fixed tomorrow.",""]
+],
+"end":["Oh, very well. We'll sort it out in the morning. Try to get some sleep.",""]
+},
+{
+"title":["The thing without a name","A peça sem nome"],
+"partner":"leo",
+"name":"Shop assistant",
+"place":["A hardware store closes in five minutes. You need a small part and you don't know what it's called.","A loja de ferragens fecha em cinco minutos. Você precisa de uma pecinha e não sabe o nome dela."],
+"goal":["Describe the part until the shop assistant finds the right one.","Descreva a peça até o vendedor achar a certa."],
+"swap":["Say the store closes in five minutes, and ask quickly what they need.","Say that is normal here, and ask what is broken.","Ask what the unknown part looks like.","Ask where the part fits: inside, around or under something.","Say you have a drawer full of those, and ask about its size.","Say it might be one of these. Ask for the old part or a photo.","Suggest buying two sizes and returning the extra one. Ask if that is okay.","Say it is very cheap and needs a wrench. Ask their first step before opening it.","Agree that water goes off first. Say you must close now, and wish luck."],
+"turns":[
+["Hey there. We close in five minutes, so tell me fast. What are you after?","",["Say you need a part but don't know its name.",""],"I need a part to fix something at home, but I've no idea what it's called.",""],
+["No problem, happens all day. What's broken?","",["Say what broke and how.",""],"The kitchen tap won't stop dripping. I think something inside got worn out.",""],
+["Gotcha. So what does this mystery thing look like?","",["Describe its shape, size or material.",""],"It's small and round, like a ring, and it's soft, sort of like rubber.",""],
+["Okay, and where does it go? Inside something, around something, underneath?","",["Say where it goes and what it does.",""],"It goes inside the top part, and it stops the water from getting out.",""],
+["I've got a whole drawer of little things like that. How big are we talking?","",["Compare the size with something.",""],"It's about as wide as a small coin, but thinner than my finger.",""],
+["Could be one of these. Did you bring the old one, or a picture?","",["Answer, and say what you can show him.",""],"I didn't bring it, but I've got a photo. You can see it next to my thumb.",""],
+["Well, I'd take two sizes to be safe. You can bring back the one you don't use. Sound good?","",["Agree or not, and ask about the price or a tool.",""],"Sounds good. How much are they, and will I need any special tool?",""],
+["They cost pennies, and all you need is a wrench. Do you know what to do first, before you open it up?","",["Say what you'll do first, or ask him.",""],"I should turn off the water at the main tap, right? Otherwise the kitchen will flood.",""]
+],
+"end":["Water off first, always. Now go, I've got to lock up. Good luck!",""]
+}
+],
+"fluency":{
+"questions":[
+["When something breaks, do you try to fix it or call someone?","","I try first, make it worse, and then call someone and pretend it arrived like that.",""],
+["Which tool can you actually use well?","","A screwdriver. With a hammer I'm a danger to my own thumb.",""],
+["What's been broken at your place for ages?","","A drawer handle. We've all got so used to it that guests are the only ones who complain.",""],
+["What did you break as a child and try to hide?","","My grandpa's glasses. I put them under a rug, which was a terrible place.",""],
+["Which cleaning job would you happily never do again?","","Wiping the top of the fridge. Nobody can see it, but I know.",""],
+["Is there any noise at home that drives you crazy?","","A tap dripping at night. I end up counting the drops.",""],
+["Would you rather have a basement, an attic or a shed?","","An attic. Old boxes up there always feel like they're hiding something.",""],
+["Who's the handy person in your life?","","My neighbor. She can patch up anything, and she pays herself in coffee.",""]
+],
+"talk":{
+"topic":["A repair that went wrong at home","Um conserto em casa que deu errado"],
+"points":[
+["What needed fixing","O que precisava de conserto"],
+["Why you did it yourself","Por que você mesmo(a) resolveu fazer"],
+["What went wrong","O que deu errado"],
+["How it ended","Como terminou"]
+],
+"useful":[
+["How hard can it be?","Qual a dificuldade?"],
+["It only took a bit of elbow grease.","Só precisou de um pouco de força no braço."],
+["The whole thing collapsed.","O negócio todo desabou."],
+["In the end we got it...","No fim, a gente conseguiu..."],
+["I should've called a professional.","Eu devia ter chamado um profissional."]
+],
+"model":"Last spring I wanted to be a hero. I'm Nick, I'm forty-one, and I live in Melbourne. My daughter asked for a swing, and we've got a big old tree. I bought a plank, some steel hooks and a very long rope. The shop offered to send someone to check the branch. I laughed. How hard can it be? I climbed the ladder, tied everything up and, to prove it was safe, sat on it myself. It was lovely for about four seconds. Then there was a bang, and I was on the ground with the branch across my legs and a bird shouting at me. The branch had been dead inside for years. My daughter looked at me, looked at the tree and asked if the swing was finished. It hangs from a metal frame now, which a very nice man put up. She tells everyone that I helped. I held the screws.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"You and a friend want to renovate your bedroom or a club room. Decide what you can do and what needs a professional.","pt":"Você e um amigo querem reformar seu quarto ou uma sala do clube. Decidam o que dá para fazer e o que precisa de um profissional.","ask":["What needs to be done in the room?","What can we do ourselves?","What should we get somebody else to do?"],"model":"The room isn't in good shape. The door sticks, the old carpet smells and the window doesn't close. I think we can take out the carpet ourselves and put up some shelves. We just have to measure the walls first so we buy the right ones. The new lamp isn't a job for us, so I'll get my uncle to install it. And we should have the window repaired by a professional. Even if we don't cut corners, we can easily wrap everything up in two weekends. It'll look great."},
-"adult":{"task":"Call a company about a problem at home. Explain it and ask for an estimate.","pt":"Ligue para uma empresa sobre um problema em casa. Explique e peça um orçamento.","ask":["Good morning, how can I help you?","Where exactly is the water coming from?","When would you like us to come?"],"model":"Good morning. I need to get a leak fixed in my apartment. There's water under the kitchen sink, and it's getting worse. I think it comes from a pipe behind the wall. The last owner said he'd had it replaced, but I doubt the quality of the work. Could you send somebody to look at it and repair it? I'd like an estimate before you start. If possible, tomorrow morning would be great, because the floor is already a mess and I don't want the water to reach the electricity."},
+"teen":{
+"task":"You and a friend want to renovate your bedroom or a club room. Decide what you can do and what needs a professional.",
+"pt":"Você e um amigo querem reformar seu quarto ou uma sala do clube. Decidam o que dá para fazer e o que precisa de um profissional.",
+"ask":["What needs to be done in the room?","What can we do ourselves?","What should we get somebody else to do?"],
+"model":"The room isn't in good shape. The door sticks, the old carpet smells and the window doesn't close. I think we can take out the carpet ourselves and put up some shelves. We just have to measure the walls first so we buy the right ones. The new lamp isn't a job for us, so I'll get my uncle to install it. And we should have the window repaired by a professional. Even if we don't cut corners, we can easily wrap everything up in two weekends. It'll look great."
+},
+"adult":{
+"task":"Call a company about a problem at home. Explain it and ask for an estimate.",
+"pt":"Ligue para uma empresa sobre um problema em casa. Explique e peça um orçamento.",
+"ask":["Good morning, how can I help you?","Where exactly is the water coming from?","When would you like us to come?"],
+"model":"Good morning. I need to get a leak fixed in my apartment. There's water under the kitchen sink, and it's getting worse. I think it comes from a pipe behind the wall. The last owner said he'd had it replaced, but I doubt the quality of the work. Could you send somebody to look at it and repair it? I'd like an estimate before you start. If possible, tomorrow morning would be great, because the floor is already a mess and I don't want the water to reach the electricity."
+},
 "role":["a person whose roof is leaking","a repair worker who is very busy and likes to add extra jobs","explain the problem, ask for an estimate and agree on what will be done and when"]
 },
-"write":["Write an email to a company asking for a repair.","Escreva um e-mail para uma empresa pedindo um conserto.","Hello, my name is Carla Souza and I live at 45 Lime Street. There is a leak in our roof, and water is coming through the bedroom ceiling. We need to have it repaired as soon as possible. Some tiles also look loose. Could you come and take a look this week? Please send us an estimate before you start. We would also like to know if the damaged part of the ceiling can be replaced by your team. Thank you, and I look forward to your reply."]
+"write":["Write an email to a company asking for a repair.","Escreva um e-mail para uma empresa pedindo um conserto.","Hello, my name is Carla Souza and I live at 45 Lime Street. There is a leak in our roof, and water is coming through the bedroom ceiling. We need to have it repaired as soon as possible. Some tiles also look loose. Could you come and take a look this week? Please send us an estimate before you start. We would also like to know if the damaged part of the ceiling can be replaced by your team. Thank you, and I look forward to your reply."],
+"book":{
+"book":"The Weather Station",
+"chapter":"Page nine",
+"voice":"leo",
+"sofar":["Anna heard summer birds behind the voice, so the recording is months old. In August she saw Dr. Adams walk to the boathouse in the dark.","A Anna ouviu pássaros de verão atrás da voz, então a gravação tem meses. Em agosto, ela viu a Dra. Adams ir até a casa de barcos no escuro."],
+"text":[
+["A hundred and thirty steps led down from the house to the boathouse, cut into the rock, with a blue rope running beside them. Since the work in May I'd used the rope twice. I went down the next day at noon, while Marco was busy with the bread and the chief was supposed to be resting.",""],
+["The steps were worse than I remembered. They were green and slippery, and at the bottom the sea got under the floor of the boathouse and made it boom. I kept one hand on the blue rope all the way, and felt a bit silly doing it in broad daylight.",""],
+["The boathouse smelled of old paint and wet wood. There was the broken boat, upside down. There were the cans, a fishing net that somebody must have meant to repair before I was born, and, on the shelf under the window, my orange transmitter with its little green light.",""],
+["I wasn't expecting anything from it. I'd fixed it, I knew it. It was a box for calling for help, with a speaker, one big switch and a red button that you held down to talk. Next to the green light, though, there was another one, small and yellow. I'd never seen it on.",""],
+["The manual was still in its plastic bag, nailed to the wall. When I repaired the thing, I'd read as far as page six, which is where it started to work. I've always felt that once something works, the rest of the manual is just the company talking to itself.",""],
+["I sat down on the boat and read page seven. Page eight was in French. Page nine said, \"The red button records your message. In case of power failure, the unit will send the last recorded message once on the emergency channel.\" I read it three times, and each time it got worse.",""],
+["The box was plugged into the station's electricity. When the generator stopped, the box woke up on its own battery and started talking. Our radio in the house, which also had a battery, was bound to hear it. At night we turned that radio right down, and behind a shut door you'd hardly notice it. There was no ghost, no trick and no enemy with a computer.",""],
+["For about a minute I felt wonderful, because I'd solved it. Then I saw who the villain was.",""],
+["It was me. I'd done it myself, in May, to get a compliment. I must have spent three whole evenings down there, with a screwdriver in my mouth, building the machine that would scare everyone half to death and get my key taken away. If Anna found out, she'd write it down twice.",""],
+["I could see the whole thing as if it were a film. Our clever young man, fed up with being ignored, gets out his tools. He whistles. He nails the manual to the wall without finishing it. In his imagination the old lady climbs all those steps just to thank him, weeping. What an idiot.",""],
+["Worse, I couldn't even keep it to myself for long. Anna was going to ask where I'd been. Marco would ask why I had green mud on my knees. And the chief would ask, because she asked about everything, and I'm a man whose ears turn red.",""],
+["And there were still two questions. Why had a woman who never wasted a word sat here in August and recorded that? And why was our power failing at two forty on a perfectly calm night?",""],
+["I could answer neither of them. I could, however, hear something. Somebody was coming down the steps, slowly, counting out loud. \"Ninety-one,\" said the voice. \"Ninety-two. Ninety-three.\" It was Dr. Adams.",""],
+["There's only one door. I could have stood up and said hello like an adult, holding the manual, and explained page nine. Instead I froze where I was, sitting on the boat in the middle of the floor, with the daylight from the window falling right on me.",""],
+["\"One hundred and twenty-nine. One hundred and thirty.\" The rope creaked. She stepped in, wearing her old red coat, and stood there getting her breath back. Then she looked straight at me. I opened my mouth, with a really stupid smile, and waited to be shouted at.",""],
+["Nothing happened. Her eyes were on my face, or a little to one side of it. She didn't blink or frown. She took off her hat, shook the water off it and walked past me, so close that her coat brushed my knee. I didn't dare breathe.",""],
+["She went to the shelf. She didn't look for the box. She put out her hand and walked her fingers along the edge of the wood until they met it. Then they moved over the top, found the switch, found the red button and stopped there.",""],
+["I'd seen her do that with the bread. I'd seen her do it with the log, and with the door of the instrument box, and with her own mug. Every single time I'd put it down to being exact. It's funny how long you can watch something and not look at it.",""],
+["\"Let me try it once more,\" she said quietly, to nobody. She cleared her throat. \"Gannet Island, this is Adams.\" Her thumb wasn't pressing anything. She was just saying it, the way you practice a speech in the bathroom. \"From today,\" she said, and her voice shook, and she stopped.",""],
+["I had never wanted so much to be somewhere else. She stood with her head down and both hands on the shelf. The sea slapped around under the floor. I decided to stay like that until spring if necessary, and at that moment my left leg went to sleep and kicked a can of paint.",""],
+["She turned around very fast. \"Who is that?\" I was six feet away from her, in full daylight, in a yellow jacket that could be seen from space. She moved her head from side to side, searching. Then she lifted her chin and sniffed. \"Miller?\" she said. \"Is that your soap?\"",""]
+],
+"words":[
+["nailed","pregado","fixed to something with a nail"],
+["compliment","elogio","something nice that you say about somebody"],
+["screwdriver","chave de fenda","a tool for turning screws"],
+["froze","fiquei paralisado","suddenly stopped moving"],
+["brushed","roçou","touched something lightly while passing"],
+["sniffed","farejou","took in air through the nose to smell something"]
+],
+"quiz":[
+["What does page nine of the manual explain?",["The box sends its recording when the power fails","The box records everything that is said near it","The box has to be switched off every single night"],"O que a página nove do manual explica?",5],
+["Who is responsible for the message being on the radio?",["Jack, who repaired the box without reading it all","Anna, who plugged the box into the generator","Marco, who pressed the red button by accident"],"Quem é responsável pela mensagem ter ido para o rádio?",8],
+["Which questions does Jack still have?",["Why she recorded it and why the power fails","Who fixed the box and where the manual was","When the birds left and who counted them"],"Que perguntas o Jack ainda tem?",11],
+["How does Dr. Adams find the box on the shelf?",["By feeling along the wood with her fingers","By shining a flashlight along the whole wall","By following the yellow light next to it"],"Como a Dra. Adams encontra a caixa na prateleira?",16],
+["How does she know that Jack is there?",["She can smell him","She can see his jacket","She hears him talking"],"Como ela sabe que o Jack está lá?",20]
+],
+"next":["Why doesn't Dr. Adams see Jack in full daylight?","Por que a Dra. Adams não vê o Jack em plena luz do dia?"]
+}
 }

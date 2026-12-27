@@ -1,13 +1,19 @@
 {
 "id":"a2-09",
-"can":[["complain in a polite way","reclamar de um jeito educado"],["say how you feel","dizer como você está se sentindo"],["use too, enough and so","usar too, enough e so"]],
+"voices":{"wa":"maya","fm":"priya"},
+"can":[
+["complain in a polite way","reclamar de um jeito educado"],
+["say how you feel","dizer como você está se sentindo"],
+["use too, enough and so","usar too, enough e so"]
+],
+"first":28,
 "words":[
 ["angry","bravo, com raiva","Dad is angry because I broke his phone.","O papai está bravo porque quebrei o celular dele."],
 ["upset","chateado","She's upset because her friend didn't invite her.","Ela está chateada porque a amiga não a convidou."],
-["nervous","nervoso, ansioso","I have a test today. I'm so nervous.","Tenho prova hoje. Estou muito nervoso."],
+["nervous","nervoso, ansioso","I have a test today. I'm so nervous.","Tenho prova hoje. Estou muito nervosa."],
 ["scared","assustado, com medo","I'm scared of the dark. Leave the light on.","Tenho medo do escuro. Deixe a luz acesa."],
 ["excited","animado, empolgado","The kids are excited about the trip tomorrow.","As crianças estão animadas com a viagem de amanhã."],
-["bored","entediado","I'm bored. There's nothing to do here.","Estou entediado. Não tem nada para fazer aqui."],
+["bored","entediado","I'm bored. There's nothing to do here.","Estou entediada. Não tem nada para fazer aqui."],
 ["surprised","surpreso","I was surprised to see snow in April.","Fiquei surpreso de ver neve em abril."],
 ["calm","calmo","Stay calm and breathe. It's only a small cut.","Fique calmo e respire. É só um cortezinho."],
 ["kind","gentil, bondoso","The nurse was very kind to my grandma.","A enfermeira foi muito gentil com a minha avó."],
@@ -22,14 +28,57 @@
 ["pretty","bonito; bem, bastante","Those flowers are very pretty.","Essas flores são muito bonitas."],
 ["quite","bem, bastante","The test was quite hard, but I did okay.","A prova foi bem difícil, mas fui mais ou menos bem."],
 ["hate","odiar","I hate getting up early on Sunday.","Odeio acordar cedo no domingo."],
-["laugh","rir; risada","Don't laugh! I cut my hair myself.","Não ria! Eu mesmo cortei o meu cabelo."],
+["laugh","rir; risada","Don't laugh! I cut my hair myself.","Não ria! Eu mesma cortei o meu cabelo."],
 ["cry","chorar","Babies cry when they're hungry.","Os bebês choram quando estão com fome."],
 ["smile","sorrir; sorriso","Look at the camera and smile!","Olhe para a câmera e sorria!"],
 ["shout","gritar","You don't have to shout. I can hear you.","Não precisa gritar. Estou te ouvindo."],
 ["feeling","sentimento, sensação","I have a feeling it's going to rain.","Tenho a sensação de que vai chover."],
 ["mind","importar-se","Do you mind if I open the window?","Você se importa se eu abrir a janela?"],
 ["stupid","bobo, burro","I made a stupid mistake on my test.","Cometi um erro bobo na prova."],
-["though","mas, apesar disso","It's very cold. It's a nice day, though.","Está muito frio. Mas o dia está bonito."]
+["though","mas, apesar disso","It's very cold. It's a nice day, though.","Está muito frio. Mas o dia está bonito."],
+["cartoon","desenho animado","In this cartoon, a cat always runs after a mouse.","Neste desenho animado, um gato sempre corre atrás de um rato."],
+["chess","xadrez","In chess, the king moves only one square.","No xadrez, o rei anda só uma casa."],
+["stage","palco","Ten thousand people, and the singer isn't on stage yet!","Dez mil pessoas, e o cantor ainda não está no palco!"],
+["personality","personalidade","My two cats look the same, but their personality is very different.","Meus dois gatos são iguais por fora, mas a personalidade é bem diferente."],
+["annoying","irritante, chato","That noise is so annoying! Please stop!","Esse barulho é tão irritante! Para, por favor!"],
+["imagination","imaginação","A box is a plane. Kids have so much imagination!","Uma caixa vira avião. Criança tem tanta imaginação!"],
+["comedy","comédia","We saw a comedy and laughed all night.","Vimos uma comédia e rimos a noite toda."],
+["opera","ópera","In the opera, she sang for ten minutes before dying.","Na ópera, ela cantou por dez minutos antes de morrer."],
+["painting","quadro, pintura","Is that painting on the wall the right way up?","Aquele quadro na parede está na posição certa?"],
+["selfish","egoísta","You ate all the pizza? That's so selfish!","Você comeu a pizza toda? Que egoísta!"],
+["argument","discussão (briga)","They had an argument about money and stopped talking.","Eles tiveram uma discussão por dinheiro e pararam de se falar."],
+["brilliant","brilhante, genial","A sandwich for breakfast in bed? Brilliant idea!","Sanduíche de café da manhã na cama? Ideia genial!"],
+["album","álbum","Their new album has twelve songs.","O álbum novo deles tem doze músicas."],
+["performance","apresentação, atuação","After her performance, people stood up for ten minutes.","Depois da apresentação dela, o público ficou dez minutos de pé."],
+["behave","comportar-se","Grandma is coming, so please behave at the table!","A vovó vem, então se comporte à mesa!"],
+["thought","pensamento","I just had a thought: what if we walk?","Acabei de ter um pensamento: e se a gente for a pé?"],
+["happiness","felicidade","Happiness is a sunny Saturday with no homework.","Felicidade é um sábado de sol sem dever de casa."],
+["comment","comentário","Somebody wrote a rude comment under my photo.","Alguém escreveu um comentário grosso embaixo da minha foto."],
+["drama","drama","My mom likes comedies, but I prefer a serious drama.","Minha mãe gosta de comédias, mas eu prefiro um drama sério."],
+["episode","episódio","Just one more episode, and then I'll sleep.","Só mais um episódio, e depois eu durmo."],
+["behavior","comportamento","The teacher isn't happy with my behavior in class.","O professor não está contente com meu comportamento na aula."],
+["silent","calado, em silêncio","Why are you so silent? Say something!","Por que você está tão calado? Fale alguma coisa!"],
+["rap","rap","He talks so quickly that he's great at rap.","Ele fala tão rápido que manda muito bem no rap."],
+["competition","competição","Fifty bands are in the music competition.","Cinquenta bandas estão na competição de música."],
+["pretend","fingir","Close your eyes and pretend you're asleep!","Feche os olhos e finja que está dormindo!"],
+["cheat","trapacear, colar","You have two cards in your shoe. Don't cheat!","Você tem duas cartas no sapato. Não trapaceie!"],
+["block","quarteirão","The bakery is just one block from here.","A padaria fica a só um quarteirão daqui."],
+["knowledge","conhecimento","His knowledge of soccer is amazing. He remembers every game.","O conhecimento dele sobre futebol é incrível. Lembra todos os jogos."],
+["trick","truque","My dog knows one trick: he can sit.","Meu cachorro sabe um truque: ele sabe sentar."],
+["social","social","She's very social. She talks to everybody on the bus.","Ela é muito social. Conversa com todo mundo no ônibus."],
+["enemy","inimigo","The hero finds out his enemy is his own brother.","O herói descobre que seu inimigo é o próprio irmão."],
+["studio","estúdio","They record their music in a small studio.","Eles gravam as músicas em um estúdio pequeno."],
+["particularly","particularmente, especialmente","I like all music, particularly the old songs.","Gosto de todo tipo de música, especialmente as antigas."],
+["oops","ops","Oops! I sat on your sandwich!","Ops! Sentei no seu sanduíche!"],
+["freedom","liberdade","No school for two months! Freedom!","Dois meses sem escola! Liberdade!"],
+["itself","sozinho (coisa)","Look, the door opened by itself!","Olha, a porta abriu sozinha!"],
+["complicated","complicado","This game is so complicated that nobody can play it.","Este jogo é tão complicado que ninguém consegue jogar."],
+["appearance","aparência","He changed his appearance: black glasses and a hat.","Ele mudou a aparência: óculos pretos e chapéu."],
+["mixed","misto, variado","The movie got mixed reviews: some loved it, some hated it.","O filme teve avaliações mistas: uns amaram, outros odiaram."],
+["show off","se exibir","He drives with one hand just to show off.","Ele dirige com uma mão só para se exibir."],
+["make fun of","zoar, tirar sarro de","Don't make fun of my haircut!","Não zoe o meu corte de cabelo!"],
+["get on my nerves","me dar nos nervos","His loud music really starts to get on my nerves.","A música alta dele começa a me dar nos nervos."],
+["take turns","revezar","We have one game, so let's take turns.","Temos um jogo só, então vamos revezar."]
 ],
 "chunks":[
 ["Do you mind if I sit here?","Você se importa se eu sentar aqui?"],
@@ -65,12 +114,20 @@
 ["Why does Grace knock on Leo's door?",["The music is too loud.","She wants to learn the song.","It's her birthday."],"Por que a Grace bate na porta do Leo?"],
 ["How does Leo feel about Friday?",["Nervous","Bored","Angry"],"Como o Leo está se sentindo em relação à sexta?"],
 ["What is the problem at the end?",["The concert starts at midnight.","Leo doesn't want Grace there.","The concert is on Sunday."],"Qual é o problema no final?"]
-]},
+]
+},
 "pattern":{
 "name":"too, enough, so, not very",
 "en":"Too means more than is good: too loud. Enough goes after words like loud or old (loud enough), but before things (enough time). So makes it stronger, and you can add that. Not very is a soft way to say something bad.",
 "pt":"Too é \"demais\" e quase sempre indica um problema: too hot, quente demais. Enough é \"o bastante\" e vem depois da qualidade (old enough), mas antes da coisa (enough money). So é \"tão\": so loud that I can't sleep. Para criticar sem ser grosso, o inglês usa muito not very: it's not very good.",
-"table":[["It's too loud.","Está alto demais."],["You're good enough.","Você é bom o bastante."],["We don't have enough time.","Não temos tempo suficiente."],["I'm so tired!","Estou tão cansado!"],["It's so cold that I can't walk.","Está tão frio que não consigo andar."],["He's not very polite.","Ele não é muito educado."]],
+"table":[
+["It's too loud.","Está alto demais."],
+["You're good enough.","Você é bom o bastante."],
+["We don't have enough time.","Não temos tempo suficiente."],
+["I'm so tired!","Estou tão cansado!"],
+["It's so cold that I can't walk.","Está tão frio que não consigo andar."],
+["He's not very polite.","Ele não é muito educado."]
+],
 "traps":[
 ["It's too much hot.","It's too hot.","Too much vai antes de coisa (too much noise). Antes de qualidade, use só too: too hot."],
 ["He isn't enough old.","He isn't old enough.","Com qualidades, enough vem depois: old enough."],
@@ -87,12 +144,153 @@
 ["Wow, you sing ___ well!",["so","too much","enough"]],
 ["I'm ___ tired to go out tonight.",["too","enough","so much"]],
 ["Your dress is ___ pretty!",["so","enough","such"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The movie was boring, so I was bored.",
+"en":"The -ed form says how somebody feels: I'm bored. The -ing form says what causes the feeling: The play is boring. A person can be boring too, if other people fall asleep near that person.",
+"pt":"Bored é entediado, o que você sente. Boring é chato, aquilo que causa o tédio. O erro clássico é dizer I am boring querendo dizer estou entediado, e aí você acaba de avisar que é uma pessoa chata. A mesma dupla vale para excited e exciting, interested e interesting, surprised e surprising. Pergunte: a pessoa sente ou a coisa causa?",
+"table":[
+["I'm bored. Let's play chess.","Estou entediada. Vamos jogar xadrez."],
+["This episode is boring.","Este episódio está chato."],
+["We were very excited about the performance.","A gente estava muito animado com a apresentação."],
+["The end was very exciting.","O final foi muito emocionante."],
+["Are you interested in painting?","Você se interessa por pintura?"],
+["It's a really interesting comedy.","É uma comédia bem interessante."],
+["My parents were surprised by my drawing.","Meus pais ficaram surpresos com o meu desenho."],
+["The end of the album was surprising.","O final do álbum foi surpreendente."]
+],
+"traps":[
+["I am boring in this class.","I am bored in this class.","O que você sente é bored. Boring quer dizer que você é chato."],
+["The game was very excited.","The game was very exciting.","O jogo causa a emoção: exciting."],
+["Are you interesting in art?","Are you interested in art?","Ter interesse é be interested."],
+["We had a lot of funny at the party.","We had a lot of fun at the party.","Diversão é fun, e se divertir é have fun. Funny é engraçado."]
+],
+"drills":[
+["Nothing happens in this drama. I'm so ___!",["bored","boring","bore"]],
+["The clown was so ___ that two children fell asleep.",["boring","bored","bore"]],
+["Nina is very ___. It's her first time on stage tonight.",["excited","exciting","excite"]],
+["A: How was the opera? B: Very ___! I didn't want it to end.",["exciting","excited","bored"]],
+["I read a ___ book about the history of cartoons. I learned a lot.",["interesting","interested","interest"]],
+["My brother is only ___ in chess. He doesn't want to do anything else.",["interested","interesting","interest"]],
+["I was ___ when my quiet grandpa started to rap.",["surprised","surprising","surprise"]],
+["Stop it! That noise is very ___.",["annoying","annoyed","annoy"]],
+["Sam looks ___. Somebody ate his dessert.",["annoyed","annoying","annoy"]],
+["The end of the movie was so ___ that I said oops and dropped the popcorn.",["surprising","surprised","surprise"]],
+["I don't understand this game. It's very ___.",["confusing","confused","confuse"]],
+["The lights were off, and I was ___ to open the studio door.",["scared","scary","scare"]]
+],
+"change":[
+{
+"do":["Say how the person feels. Use -ed.","Diga como a pessoa se sente. Use -ed."],
+"items":[
+["The movie bores me.",["I'm bored by the movie.","I'm bored with the movie.","I am bored by the movie.","I am bored with the movie.","I'm bored.","I am bored."]],
+["The trip excited Pedro.",["Pedro was excited about the trip.","Pedro was excited by the trip.","Pedro was excited."]],
+["Art is interesting to her.",["She's interested in art.","She is interested in art."]]
+]
+},
+{
+"do":["Say what the thing is like. Start with It was and use -ing.","Diga como foi a coisa. Comece com It was e use -ing."],
+"items":[
+["I was very bored at the play.",["It was very boring.","It was a very boring play.","It was a boring play.","It was boring.","It was really boring."]],
+["We were surprised by the ending.",["It was surprising.","It was very surprising.","It was a surprising ending.","It was a very surprising ending."]],
+["They were excited during the game.",["It was exciting.","It was very exciting.","It was an exciting game.","It was a very exciting game."]]
+]
+}
+],
+"oral":{
+"do":["Say how you feel: Yes, I'm ...","Diga como você se sente: Yes, I'm ..."],
+"items":[
+["Is this boring for you?","Yes, I'm bored.","Sim, estou entediado(a)."],
+["Is this exciting for you?","Yes, I'm excited.","Sim, estou animado(a)."],
+["Is this surprising for you?","Yes, I'm surprised.","Sim, estou surpreso(a)."],
+["Is this interesting for you?","Yes, I'm interested.","Sim, estou interessado(a)."],
+["Is that noise annoying for you?","Yes, I'm annoyed.","Sim, estou irritado(a)."],
+["Is this story scary for you?","Yes, I'm scared.","Sim, estou com medo."],
+["Is this game confusing for you?","Yes, I'm confused.","Sim, estou confuso(a)."],
+["Is this long drama boring for you?","Yes, I'm very bored.","Sim, estou muito entediado(a)."]
+]
+}
+},
+{
+"name":"Speak slowly and listen carefully.",
+"en":"An adverb says how somebody does something. Most end in -ly: slowly, quietly, carefully. Some are special: well, fast, hard. They usually go after the verb or after the thing: She plays chess well.",
+"pt":"Adjetivo diz como alguém ou algo é: a slow song. Advérbio diz como se faz: She sings slowly, o nosso lentamente, que no dia a dia vira devagar. Good vira well, e fast e hard não mudam. Cuidado: hardly quer dizer quase não. Em inglês o advérbio não entra entre o verbo e a coisa: He plays the guitar well, nunca plays well the guitar.",
+"table":[
+["Please speak slowly.","Por favor, fale devagar."],
+["We waited quietly behind the stage.","A gente esperou em silêncio atrás do palco."],
+["Read the comments carefully.","Leia os comentários com atenção."],
+["She sings very well.","Ela canta muito bem."],
+["My friend draws cartoons really fast.","Meu amigo desenha cartuns muito rápido."],
+["They practiced hard for the competition.","Eles treinaram muito para a competição."],
+["He behaved badly at the party.","Ele se comportou mal na festa."],
+["Listen to this album carefully.","Ouça este álbum com atenção."]
+],
+"traps":[
+["She sings very good.","She sings very well.","Como se canta é advérbio: well."],
+["He plays very well the piano.","He plays the piano very well.","Não separe o verbo da coisa. Well vai depois."],
+["We worked hardly for the show.","We worked hard for the show.","Trabalhar muito é work hard. Hardly é quase não."]
+],
+"drills":[
+["The baby is sleeping, so please talk ___.",["quietly","quietness","quiet of"]],
+["Maria speaks English very ___.",["well","good","nice of"]],
+["This painting is still wet. Carry it ___!",["carefully","careful","care"]],
+["I can't understand you. You're talking too ___.",["fast","fastly","fasten"]],
+["Oscar played ___, so he lost the game.",["badly","badness","worse of"]],
+["Julia studied ___ and got the best result in art.",["hard","hardly","hardness"]],
+["My grandpa walks very ___, but he's never late for the theater.",["slowly","slow of","slowness"]],
+["He's a ___ singer. Everyone wants to sing with him.",["good","well","goodly"]],
+["A: Why is Lucas angry? B: His sister cheats, and then she laughs ___.",["happily","happy","happiness"]],
+["Rita ___.",["plays chess very well","plays very well chess","plays chess very good"]],
+["The show was ___, so we left early.",["boring","bored","boringly"]],
+["Please close the door ___. The show has just started.",["quietly","quietness","silence"]]
+],
+"change":[
+{
+"do":["Say it with a verb and an adverb. Start with He or She.","Diga com verbo e advérbio. Comece com He ou She."],
+"items":[
+["She's a slow reader.",["She reads slowly."]],
+["He's a good dancer.",["He dances well."]],
+["She's a careful driver.",["She drives carefully."]]
+]
+},
+{
+"do":["Now use be and an adjective with a person. Start with He's a or She's a.","Agora use adjetivo. Comece com He's a ou She's a."],
+"items":[
+["He sings badly.",["He's a bad singer.","He is a bad singer."]],
+["She swims well.",["She's a good swimmer.","She is a good swimmer."]],
+["He works hard.",["He's a hard worker.","He is a hard worker."]]
+]
+}
+],
+"oral":{
+"do":["Say that you do it too, with the adverb: Yes, I ... very ...","Responda que sim, com o advérbio: Yes, I ... very ..."],
+"items":[
+["Are you a good singer?","Yes, I sing very well.","Sim, canto muito bem."],
+["Are you a quiet worker?","Yes, I work very quietly.","Sim, trabalho bem quieto(a)."],
+["Are you a slow eater?","Yes, I eat very slowly.","Sim, como muito devagar."],
+["Are you a careful driver?","Yes, I drive very carefully.","Sim, dirijo com muito cuidado."],
+["Are you a hard worker?","Yes, I work very hard.","Sim, trabalho muito."],
+["Are you a good dancer?","Yes, I dance very well.","Sim, danço muito bem."],
+["Are you a fast runner?","Yes, I run very fast.","Sim, corro muito rápido."],
+["Are you a bad cook?","Yes, I cook very badly.","Sim, cozinho muito mal."]
+]
+}
+}
+],
 "sound":{
 "name":"Full and fool",
 "en":"Full has a short, relaxed sound and the lips are only a little round. Fool has a long sound and the lips are very round.",
 "pt":"Em fool, faça bico e segure um \"uuu\" comprido. Em full, relaxe: o som é curto, os lábios quase não arredondam e fica entre o \"u\" e o \"ô\". Look, full e should são do tipo curto. Luke, fool e shooed são do tipo comprido. E o l de full não vira \"u\".",
-"pairs":[["full","fool"],["pull","pool"],["look","Luke"],["should","shooed"],["wood","wooed"],["soot","suit"]],
+"pairs":[
+["full","fool"],
+["pull","pool"],
+["look","Luke"],
+["should","shooed"],
+["wood","wooed"],
+["soot","suit"]
+],
 "say":["Look at Luke.","I'm full.","Pull me out of the pool.","You should choose a good book.","Luke cooked some good soup and ate until he was full."]
 },
 "story":{
@@ -110,11 +308,397 @@
 ["Why did Colette write a letter?",["The bird was too loud.","The farm was too far.","She was bored."],"Por que a Colette escreveu uma carta?"],
 ["Where did the neighbor take Napoleon?",["To his sister's farm","To Colette's house","To a restaurant"],"Para onde o vizinho levou o Napoleon?"],
 ["What happened after Napoleon left?",["Colette still woke up at four.","Colette slept until noon.","The neighbor got a dog."],"O que aconteceu depois que o Napoleon foi embora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"argument between friends",
+"title":"You cheated, Sam",
+"intro":["It is late, and Nina is very angry with Sam. Find out who really wins.","Está tarde, e a Nina está muito brava com o Sam. Descubra quem ganha de verdade."],
+"people":{"Nina":"nina","Sam":"sam"},
+"before":[
+["cheat","roubar (no jogo)"],
+["rule","regra"],
+["sleeve","manga (da roupa)"],
+["turn","vez (de jogar)"],
+["winner","vencedor"]
+],
+"lines":[
+["Nina","You cheated, Sam. I saw you.","Você roubou, Sam. Eu vi."],
+["Sam","I didn't cheat. I played cleverly.","Não roubei. Joguei com inteligência."],
+["Nina","You looked at my cards!","Você olhou as minhas cartas!"],
+["Sam","You held them very badly. They were in front of my nose.","Você segurou muito mal. Elas estavam na frente do meu nariz."],
+["Nina","And you took two turns. Very quickly and very quietly.","E você jogou duas vezes. Bem rápido e bem quietinho."],
+["Sam","You were looking at your phone. I was bored.","Você estava olhando o celular. Fiquei entediado."],
+["Nina","Bored! You're so annoying. And what's that in your sleeve?","Entediado! Que chato. E o que é isso na sua manga?"],
+["Sam","Oh. That's interesting. How did that card get there?","Ah. Interessante. Como essa carta foi parar aí?"],
+["Nina","Very funny. So I'm the winner.","Muito engraçado. Então eu ganhei."],
+["Sam","No, you aren't. I have no cards, so I win.","Não ganhou. Estou sem cartas, então eu venci."],
+["Nina","Where's the box? Let's read the rules.","Cadê a caixa? Vamos ler as regras."],
+["Sam","Do we have to? They're long and complicated.","Precisa? São longas e complicadas."],
+["Nina","Listen carefully. You can take two turns if you have a red king.","Escute bem. Pode jogar duas vezes quem tiver um rei vermelho."],
+["Sam","I had a red king! So I played well!","Eu tinha um rei vermelho! Então joguei certo!"],
+["Nina","Wait. It says you can look at other people's cards, too.","Espera. Diz que também pode olhar as cartas dos outros."],
+["Sam","Really? So nobody cheated. That's a little boring.","Sério? Então ninguém roubou. Que sem graça."],
+["Nina","There's one more line. The winner is not the first with no cards.","Tem mais uma linha. Não ganha quem fica sem cartas primeiro."],
+["Sam","What? Who is it?","Como assim? Quem ganha?"],
+["Nina","The first player who goes home.","O primeiro jogador que vai embora para casa."],
+["Sam","That was Leo! He left at nine because he was tired.","Foi o Leo! Ele saiu às nove porque estava cansado."],
+["Nina","So Leo won.","Então o Leo ganhou."],
+["Sam","He was half asleep! I'm so angry.","Ele estava meio dormindo! Estou muito bravo."],
+["Nina","Do you want to play again?","Quer jogar de novo?"],
+["Sam","Only if I can go home first.","Só se eu puder ir embora primeiro."],
+["Nina","Sam, this is your home.","Sam, a sua casa é aqui."]
+],
+"gist":[
+["Why are Nina and Sam arguing?",["About a game they played","About some money Leo took","About who has to go home"],"Por que a Nina e o Sam estão discutindo?"],
+["Who wins in the end?",["Leo","Nina","Sam"],"Quem ganha no final?"]
+],
+"detail":[
+["How did Nina hold her cards?",["Badly","Under the table","Very carefully"],"Como a Nina segurou as cartas?",0,3],
+["What was Nina doing when Sam took two turns?",["Looking at her phone","Reading the rules","Talking to Leo"],"O que a Nina estava fazendo quando o Sam jogou duas vezes?",4,6],
+["Why does Sam think he is the winner?",["He has no cards.","He has a red king.","He knows all the rules."],"Por que o Sam acha que venceu?",7,9],
+["What do they learn from the rules?",["Looking at cards is allowed.","Phones are not allowed.","Kings are very bad cards."],"O que eles descobrem nas regras?",10,15],
+["Why did Leo leave at nine?",["He was tired.","He was angry.","He lost the game."],"Por que o Leo saiu às nove?",16,21],
+["Why is Sam's last idea impossible?",["They're at his home.","Nina has the car key.","The game is in Leo's bag."],"Por que a última ideia do Sam é impossível?",22,24]
+],
+"catch":[
+[1,"didn't cheat"],
+[3,"held them"],
+[7,"get there"],
+[12,"if you have a"],
+[18,"goes home"],
+[24,"this is your"]
+],
+"fast":[
+[1,"didn't cheat","di-dan-tchit","O t final de didn't fica preso e quase não se ouve antes do tch."],
+[2,"looked at my","lúk-tat-mai","O ed de looked soa como t e liga em at."],
+[12,"if you have a","i-fiu-rré-va","If liga em you, e have liga em a."]
+],
+"talk":[
+["What games do you play with friends? Do you like winning?","Que jogos você joga com os amigos? Gosta de ganhar?","We play cards and video games. I love winning, but I get bored quickly when a game is too long.","Jogamos cartas e videogame. Adoro ganhar, mas me canso rápido quando o jogo é longo demais."],
+["What gets on your nerves when you play?","O que te irrita quando você joga?","It's annoying when somebody looks at their phone and then asks, is it my turn? I hate that. I want to throw the phone away.","É chato quando alguém fica olhando o celular e depois pergunta se é a vez dele. Odeio isso. Dá vontade de jogar o celular longe."]
+]
+},
+{
+"kind":"radio interview",
+"title":"An accident in blue",
+"intro":["Maya interviews a young painter who has just won a big art prize. Find out how she painted her best picture.","A Maya entrevista uma jovem pintora que acabou de ganhar um grande prêmio de arte. Descubra como ela pintou o seu melhor quadro."],
+"people":{"Maya":"maya","Young painter":"kate"},
+"before":[
+["painter","pintora, pintor"],
+["prize","prêmio"],
+["paint","tinta, pintar"],
+["judges","jurados"],
+["accident","acidente, acaso"]
+],
+"lines":[
+["Maya","This morning I have a young painter in the studio. Congratulations!","Hoje de manhã tenho uma jovem pintora no estúdio. Parabéns!"],
+["Young painter","Thanks. I'm still very surprised.","Obrigada. Ainda estou muito surpresa."],
+["Maya","Your picture is called Blue Morning. It's amazing. How did you do it?","Seu quadro se chama Manhã Azul. É incrível. Como você fez?"],
+["Young painter","Well, I didn't, really. It was an accident.","Bom, na verdade não fiz. Foi sem querer."],
+["Maya","An accident?","Sem querer?"],
+["Young painter","I worked hard on a picture of the sea for two months.","Trabalhei duro num quadro do mar por dois meses."],
+["Young painter","It was very careful and very boring.","Estava muito certinho e muito sem graça."],
+["Young painter","I painted every little wave. Every single one.","Pintei cada ondinha. Uma por uma."],
+["Young painter","One night I left the blue paint open and went to bed.","Uma noite deixei a tinta azul aberta e fui dormir."],
+["Young painter","My cat, Pepper, walked slowly into it. Then she walked across my picture.","Minha gata, a Pepper, pisou devagar na tinta. Depois atravessou o quadro."],
+["Maya","Oh! How did you feel?","Ah! E como você se sentiu?"],
+["Young painter","Angry. Terribly angry. I shouted, and Pepper just looked at me.","Brava. Muito brava. Gritei, e a Pepper só ficou me olhando."],
+["Young painter","And then I looked again, and it was beautiful.","Aí olhei de novo, e estava lindo."],
+["Maya","So you sent it to the competition.","Então você mandou para o concurso."],
+["Young painter","My friend sent it. I was too embarrassed.","Meu amigo mandou. Eu estava com muita vergonha."],
+["Maya","And it won the prize! Were you happy?","E ganhou o prêmio! Você ficou feliz?"],
+["Young painter","Happy, excited, and then very worried.","Feliz, empolgada e depois muito preocupada."],
+["Young painter","The judges said, this artist paints so freely. Show us more.","Os jurados disseram: essa artista pinta com tanta liberdade. Mostre mais."],
+["Maya","And can you?","E você consegue?"],
+["Young painter","Not by myself. I've bought more blue paint.","Sozinha, não. Comprei mais tinta azul."],
+["Young painter","But Pepper sleeps all day, and she hardly looks at it.","Mas a Pepper dorme o dia todo e mal olha para a tinta."],
+["Maya","Have you tried a different color?","Já tentou outra cor?"],
+["Young painter","She only likes blue. She's a serious artist.","Ela só gosta de azul. É uma artista séria."],
+["Maya","Well, please tell her Harbor Radio wants an interview.","Então diga a ela que a Harbor Radio quer uma entrevista."]
+],
+"gist":[
+["Who really painted the picture?",["The painter's cat","The painter's friend","The painter alone"],"Quem pintou o quadro de verdade?"],
+["How does the painter feel now?",["Worried about the next one","Bored with her new cat","Angry with the judges"],"Como a pintora se sente agora?"]
+],
+"detail":[
+["What was the first picture of?",["The sea","A cat","A morning in a city"],"O que o primeiro quadro mostrava?",2,7],
+["What did the painter leave open?",["The blue paint","The studio window","The front door"],"O que a pintora deixou aberto?",8,9],
+["How did she feel when she saw the cat's work at first?",["Very angry","Very happy","Very bored"],"Como ela se sentiu ao ver a obra da gata?",10,12],
+["Who sent the picture to the competition?",["A friend","The painter","A judge"],"Quem mandou o quadro para o concurso?",13,14],
+["What do the judges want?",["More pictures","The prize back","A meeting with the cat"],"O que os jurados querem?",15,17],
+["Why can't she make more pictures?",["The cat isn't interested.","She has no blue paint.","She has no time to paint."],"Por que ela não consegue fazer mais quadros?",18,23]
+],
+"catch":[
+[3,"I didn't"],
+[9,"walked slowly into"],
+[11,"looked at me"],
+[14,"friend sent it"],
+[19,"I've bought"],
+[20,"hardly looks at"]
+],
+"fast":[
+[5,"worked hard on a","uârkt-rrár-dó-na","O ed de worked soa como t, e hard liga em on."],
+[11,"looked at me","lúk-tat-mi","O ed soa como t e liga em at."],
+[20,"looks at it","lúk-sa-tit","As três palavras se juntam."]
+],
+"talk":[
+["What makes you laugh or cry: a movie, a song or a picture?","O que te faz rir ou chorar: um filme, uma música ou um quadro?","Some songs make me cry. But cartoons always make me laugh, and I watch them when I'm tired. My favorite one has a talking dog.","Algumas músicas me fazem chorar. Mas desenho animado sempre me faz rir, e assisto quando bate o cansaço. O meu favorito tem um cachorro que fala."],
+["Are you good at painting or drawing?","Você manda bem em pintura ou desenho?","Not really. I draw very badly, but I enjoy it. It's relaxing, and nobody has to see it. I keep my pictures in a box.","Não muito. Desenho muito mal, mas gosto. É relaxante, e ninguém precisa ver. Guardo meus desenhos numa caixa."]
+]
+}
+],
+"reading":{
+"kind":"comment thread",
+"title":"The end of Captain Noodle",
+"voice":"nina",
+"text":[
+["NEWS: After eight years, the cartoon series Captain Noodle is ending. The last episode is on Friday, May 30th. 247 comments.","NOTÍCIA: Depois de oito anos, o desenho Capitão Noodle vai acabar. O último episódio passa na sexta, 30 de maio. 247 comentários.","NEWS: After eight years, the cartoon series Captain Noodle is ending. The last episode is on Friday, May thirtieth. Two hundred and forty-seven comments."],
+["SpaceMia: No! No, no, no. I started watching it when I was seven. I'm fifteen now. What am I going to do on Fridays?","SpaceMia: Não! Não, não, não. Comecei a assistir com sete anos. Agora tenho quinze. O que vou fazer nas sextas?"],
+["BrunoK: Finally. The first three years were brilliant. After that, the captain just fell into holes again and again. I was so bored that I did my homework during last week's episode.","BrunoK: Até que enfim. Os três primeiros anos foram geniais. Depois disso, o capitão só caía em buracos, um atrás do outro. Fiquei tão entediado que fiz a lição de casa durante o episódio da semana passada."],
+["SpaceMia: You're so annoying, Bruno. Why do you still watch it?","SpaceMia: Você é muito chato, Bruno. Por que você ainda assiste?"],
+["BrunoK: Good question. I don't know.","BrunoK: Boa pergunta. Não sei."],
+["DadOfTwo: My kids are very upset. I told them calmly that all good things end. Then I went into the bathroom and cried quietly.","DadOfTwo: Meus filhos estão muito chateados. Expliquei com calma que tudo que é bom acaba. Depois fui ao banheiro e chorei baixinho."],
+["Professor P: I have never watched this show. Why is everybody shouting about a man made of soup?","Professor P: Nunca assisti a esse desenho. Por que todo mundo está gritando por causa de um homem feito de sopa?"],
+["DadOfTwo: He isn't made of soup. He's a sailor with very long hair, and it looks like noodles. Watch episode six. It's about his old dog. Watch it carefully, and have tissues near you.","DadOfTwo: Ele não é feito de sopa. É um marinheiro com o cabelo muito comprido, que parece macarrão. Assista ao episódio seis. É sobre o cachorro velho dele. Assista com atenção e deixe os lencinhos por perto."],
+["ArtGirl: I'm really excited about the end! The team says that something surprising is going to happen. I think the monster is the captain's mother.","ArtGirl: Estou muito animada para o final! A equipe disse que vai acontecer algo surpreendente. Acho que o monstro é a mãe do capitão."],
+["SpaceMia: That is a terrible idea. I love it.","SpaceMia: Que ideia horrível. Adorei."],
+["Professor P, two days later: I watched episode six. Then seven. It's three in the morning, I have class at eight, and I'm on episode forty. This is not funny. Is the dog all right? Please answer quickly.","Professor P, dois dias depois: Assisti ao episódio seis. Depois ao sete. São três da manhã, tenho aula às oito e estou no episódio quarenta. Não tem graça. O cachorro está bem? Respondam rápido, por favor."],
+["BrunoK: Welcome, professor. Sit down. We have eight years to talk about.","BrunoK: Bem-vindo, professor. Sente-se. Temos oito anos de assunto."]
+],
+"before":[
+["series","série"],
+["sailor","marinheiro"],
+["noodles","macarrão"],
+["tissues","lencinhos"],
+["monster","monstro"],
+["team","equipe"]
+],
+"gist":[
+["What are these people writing about?",["The end of a show for children","A new movie about a sea captain","The best food for a long night"],"Sobre o que essas pessoas estão escrevendo?"],
+["What happens to the professor?",["He becomes a fan himself.","He gets angry and leaves.","He starts a new cartoon."],"O que acontece com o professor?"]
+],
+"detail":[
+["Who is sad because the show was part of growing up?",["SpaceMia","BrunoK","ArtGirl"],"Quem está triste porque cresceu com o desenho?",1],
+["What does Bruno think about the show now?",["It was much better at the start.","It has always been very boring.","It is better now than years ago."],"O que o Bruno acha do desenho agora?",2],
+["How did the father really feel about the news?",["As sad as his children","Calm and a little bored","Happy that it was over"],"Como o pai se sentiu de verdade com a notícia?",5],
+["Why did Professor P think the captain was made of soup?",["He didn't know the show.","He saw the food episode.","The father told him that."],"Por que o Professor P achou que o capitão era feito de sopa?",6],
+["What is episode six probably like?",["Very sad","Very scary","Very silly"],"Como deve ser o episódio seis?",7],
+["\"I love it.\" What is \"it\"?",["ArtGirl's guess about the monster","The last episode of the series","The story about the old dog"],"\"I love it.\" O que é \"it\"?",9],
+["Why does the professor want a quick answer?",["He is worried about an animal.","He has a test on the cartoon.","He wants to stop watching it."],"Por que o professor quer uma resposta rápida?",10]
+],
+"truth":[
+["SpaceMia was a child when she started watching.","A SpaceMia era criança quando começou a assistir.","true","Ela tinha sete anos: when I was seven."],
+["Bruno has stopped watching the show.","O Bruno parou de assistir.","false","Ele ainda assiste: viu o episódio da semana passada."],
+["ArtGirl draws pictures of the captain.","A ArtGirl faz desenhos do capitão.","not said","O nome tem art, mas os comentários não dizem que ela desenha o capitão."],
+["DadOfTwo cried in front of his kids.","O DadOfTwo chorou na frente dos filhos.","false","Ele foi ao banheiro e chorou baixinho."],
+["The professor slept well after episode six.","O professor dormiu bem depois do episódio seis.","false","Ele continuou assistindo até as três da manhã."]
+],
+"guess":[
+["holes",2,["buracos","barcos","festas"]],
+["shouting",6,["gritando","sorrindo","pagando"]],
+["carefully",7,["com atenção","bem depressa","de longe"]],
+["quickly",10,["rápido","baixinho","devagar"]]
+],
+"talk":[
+["Which show were you sad to finish?","Que série você ficou triste de terminar?","I was really sad when my favorite soap opera ended, because I watched it with my grandmother.","Fiquei muito triste quando minha novela preferida acabou, porque eu assistia com a minha avó."],
+["Do you write comments online? Why?","Você escreve comentários na internet? Por quê?","Not often. I like reading them, but some people are very rude and I get angry.","Não muito. Gosto de ler, mas tem gente muito grossa, e isso me irrita."]
+]
+},
+"writing":{
+"kind":"review",
+"title":["A review of a series","A resenha de uma série"],
+"situation":["Linda has just finished the first season of a series. She writes a review for her school's website.","A Linda acabou de ver a primeira temporada de uma série. Ela escreve uma resenha para o site da escola."],
+"model":[
+["Name it and give your stars.","Diga o nome e dê as estrelas.","The Night Library: four stars"],
+["Say what it is about, without the end.","Diga do que trata, sem contar o fim.","It's about a quiet girl who works in a library. At night, the people in the books walk out and ask her for help."],
+["Say how it made you feel.","Diga como você se sentiu.","The first episode is slow, and I was a little bored. Then I was so interested that I watched three more. The actors play their parts really well."],
+["Say what is not so good.","Diga o que não é tão bom.","The music is too loud, and the cat doesn't get enough scenes."],
+["Say who should watch it.","Diga quem deve assistir.","Watch it if you love mysteries. Don't watch it late if you get scared easily."]
+],
+"modelPt":"A Biblioteca da Noite: quatro estrelas. É sobre uma menina quieta que trabalha numa biblioteca. À noite, as pessoas dos livros saem andando e pedem ajuda a ela. O primeiro episódio é lento, e fiquei um pouco entediada. Depois fiquei tão interessada que vi mais três. Os atores interpretam muito bem. A música é alta demais, e o gato não aparece o suficiente. Assista se você adora mistérios. Não assista tarde se você se assusta fácil.",
+"phrases":[
+["It's about...","É sobre..."],
+["The story starts when...","A história começa quando..."],
+["I was so... that...","Fiquei tão... que..."],
+["The actors... really well.","Os atores... muito bem."],
+["My favorite character is...","Meu personagem preferido é..."],
+["The only problem is...","O único problema é..."],
+["Watch it if you...","Assista se você..."],
+["I give it... stars.","Dou... estrelas."]
+],
+"correct":[
+["I was very boring in the first episode.",["I was very bored in the first episode.","I was very bored during the first episode.","I got very bored in the first episode."],"Como você se sente termina em -ed: bored."],
+["The actors act very good.",["The actors act very well.","The actors act really well."],"Depois do verbo use well."],
+["The story passes in a small town.",["The story takes place in a small town.","The story is set in a small town.","The story happens in a small town."],"Para dizer onde a história se passa: takes place ou is set."],
+["I assisted all the episodes.",["I watched all the episodes.","I watched all of the episodes.","I saw all the episodes.","I watched every episode.","I saw every episode.","I watched all episodes."],"Assistir a uma série é watch."],
+["The history is very interesting.",["The story is very interesting."],"História inventada é story. History é a do passado real."],
+["I recommend you to watch it.",["I recommend that you watch it.","I recommend you watch it.","I recommend watching it.","You should watch it."],"Não se diz recommend you to. Diga recommend watching it ou you should watch it."]
+],
+"change":[
+{
+"do":["Say it again with the -ed or -ing form of the same word.","Refaça com a forma -ed ou -ing da mesma palavra."],
+"items":[
+["The end surprised me.",["I was surprised by the end.","The end was surprising.","I was surprised at the end.","I was surprised by the ending.","I was surprised.","The ending was surprising.","I was surprised at the ending."]],
+["The game excites me.",["The game is exciting.","I'm excited about the game.","I'm excited by the game.","I find the game exciting."]],
+["His songs bore me.",["His songs are boring.","I'm bored by his songs.","I'm bored with his songs.","I find his songs boring."]]
+]
+},
+{
+"do":["Use an adverb after the verb.","Use um advérbio depois do verbo."],
+"items":[
+["She is a slow speaker.",["She speaks slowly.","She talks slowly."]],
+["He is a good singer.",["He sings well."]],
+["They are careful drivers.",["They drive carefully."]]
+]
+}
+],
+"plan":[
+["What is it, and what is the story about?","O que é, e sobre o que é a história?"],
+["How did you feel at the start and at the end?","Como você se sentiu no começo e no fim?"],
+["What was not so good?","O que não foi tão bom?"],
+["Who is going to like it?","Quem vai gostar?"]
+],
+"task":["Write a review of a game, a show or a movie you know: what it is about, how it made you feel and who should watch or play it.","Escreva uma resenha de um jogo, programa ou filme que você conhece: sobre o que é, como você se sentiu e quem deve ver ou jogar."],
+"length":[50,80],
+"use":["It's about","I was","really","but","if you"],
+"check":[
+["Is the end of the story still a secret?","O fim da história continua em segredo?"],
+["Are feelings with -ed and causes with -ing?","Sentimentos estão com -ed e causas com -ing?"],
+["Did you say one good and one bad thing?","Você disse uma coisa boa e uma ruim?"],
+["Is well or an -ly word after the verbs?","Há well ou palavra com -ly depois dos verbos?"],
+["Does the reader know if it is for them?","O leitor sabe se é para ele?"]
+],
+"sample":"Farm Friends is a game. It's about a farmer and some very rude chickens. You have to grow food and build a house.\n\nI was bored at first because everything happens slowly, but now it's really relaxing. The music is beautiful. The chickens are annoying, and they eat my carrots.\n\nPlay it if you're tired after school. Don't play it if you hate waiting. Four stars.",
+"samplePt":"Farm Friends é um jogo. É sobre um fazendeiro e umas galinhas muito mal-educadas. Você precisa plantar comida e construir uma casa.\n\nNo começo achei um tédio, porque tudo acontece devagar, mas agora acho muito relaxante. A música é linda. As galinhas são irritantes e comem minhas cenouras.\n\nJogue se você chega da escola sem energia. Não jogue se detesta esperar. Quatro estrelas."
+},
+"conversations":[
+{
+"title":["In line outside the theater","Na fila do teatro"],
+"partner":"leo",
+"name":"Leo",
+"place":["You and your friend Leo are in line for a comedy show. He wants to leave.","Você e o seu amigo Leo estão na fila de um show de comédia. Ele quer ir embora."],
+"goal":["Find out what is wrong, give a reason to stay and agree on a plan.","Descubra o que há, dê um motivo para ficar e combine um plano."],
+"turns":[
+["Ugh, this line isn't moving. I want to go home.","Aff, essa fila não anda. Quero ir para casa.",["Ask what is wrong.","Pergunte o que há."],"Hey, what's wrong? You were so excited yesterday.","Ei, o que foi? Ontem você estava tão animado."],
+["I don't know. I'm just in a really bad mood.","Sei lá. Só estou de muito mau humor.",["Ask if something happened.","Pergunte se aconteceu alguma coisa."],"Did something happen today?","Aconteceu alguma coisa hoje?"],
+["I had an argument with my sister. She's so annoying!","Discuti com a minha irmã. Ela é muito irritante!",["Say something to make him feel better.","Diga algo para ele se sentir melhor."],"I'm sorry. You can talk to her calmly tomorrow.","Que chato. Amanhã você conversa com ela com calma."],
+["Maybe. But I don't feel like laughing tonight.","Talvez. Mas hoje não estou com vontade de rir.",["Give him a reason to stay.","Dê a ele um motivo para ficar."],"That's why you have to stay. This show is really funny.","É justamente por isso que você tem que ficar. O show é muito engraçado."],
+["I guess we paid a lot for these tickets, right?","Acho que a gente pagou caro nesses ingressos, né?",["Agree, and say what that means for tonight.","Concorde e diga o que isso significa para hoje."],"Yes, we did, so we shouldn't waste them.","Pagamos, por isso não dá para desperdiçar."],
+["Hmm, maybe. But I'm so hungry, too.","É, pode ser. Mas também estou morrendo de fome.",["Offer a solution.","Ofereça uma solução."],"I have some peanuts. And we can get pizza after.","Tenho uns amendoins. E depois a gente pode comer pizza."],
+["Okay, that helps. And who's paying for dinner after?","Tá, isso ajuda. E quem paga o jantar depois?",["Say who is paying.","Diga quem paga."],"I am, but only when you stop complaining.","Eu, mas só quando você parar de reclamar."],
+["Deal. But can we leave if it's really boring?","Fechado. Mas, se for muito chato, a gente pode sair?",["Agree or set a condition.","Aceite ou imponha uma condição."],"Okay, but we're staying for half an hour.","Pode, mas vamos ficar pelo menos meia hora."]
+],
+"end":["All right. Look, the doors are open. Too late now!","Está bem. Olha, abriram as portas. Agora já era!"]
+},
+{
+"title":["Nervous about the play","Nervosismo antes da peça"],
+"partner":"priya",
+"name":"Ms. Carter",
+"place":["You are at school. Ms. Carter directs the play, and the show is on Friday.","Você está na escola. A professora Carter dirige a peça, e a apresentação é na sexta."],
+"goal":["Explain your problem, ask for help and promise to try.","Explique o problema, peça ajuda e prometa tentar."],
+"turns":[
+["You're very quiet today. Are you all right?","Você mal falou hoje. Está tudo bem?",["Say you are nervous about going on stage.","Diga que está com frio na barriga por ter que subir no palco."],"Not really. I'm very nervous about going on stage.","Não muito. Estou com muito frio na barriga de subir no palco."],
+["That's very normal. What are you afraid of, exactly?","Isso é muito normal. Do que você tem medo, exatamente?",["Explain what you are afraid of.","Explique do que tem medo."],"I'm scared that I'll forget my words.","Tenho medo de esquecer as falas."],
+["I see. But you speak so clearly in class.","Entendo. Mas na aula você fala com tanta clareza.",["Say why the stage is different.","Diga por que o palco é diferente."],"In class it's easy. On stage everybody looks at me.","Na aula é fácil. No palco todo mundo olha para mim."],
+["Tell me, how can I help you?","Me diga: como posso ajudar?",["Ask if you can have a smaller part.","Pergunte se pode ficar com um papel menor."],"Could I have a smaller part, please?","Será que eu posso ficar com um papel menor, por favor?"],
+["Well, the tree is a small part. It doesn't say a word.","Bom, a árvore é um papel pequeno. Não diz uma palavra.",["React. Say what you think about that.","Reaja. Diga o que acha disso."],"A tree? Hmm, maybe I can do more than that.","Árvore? Hum, acho que consigo fazer mais que isso."],
+["All right. When can you practice with me?","Está bem. Quando você pode ensaiar comigo?",["Say when.","Diga quando."],"I can practice on Wednesday, after class.","Posso ensaiar na quarta, depois da aula."],
+["Good. And what do you do to feel calm?","Ótimo. E o que você faz para se acalmar?",["Say what helps you.","Diga o que ajuda você."],"I breathe slowly and listen to music.","Respiro devagar e ouço música."],
+["Do that on Friday, too. Will you promise to try?","Faça isso na sexta também. Promete que vai tentar?",["Promise to try.","Prometa tentar."],"Okay, I promise. I'll do my best.","Está bem, prometo. Vou fazer o meu melhor."]
+],
+"end":["Wonderful. And don't look at your friends. They make faces!","Maravilha. E não olhe para os seus amigos. Eles fazem careta!"]
+}
+],
+"fluency":{
+"questions":[
+["Who makes you laugh the most?","Quem mais faz você rir?","My little brother. He's really funny.","Meu irmão mais novo. Ele é muito engraçado."],
+["What really gets on your nerves?","O que tira você do sério?","People who eat loudly next to me.","Gente que come fazendo barulho do meu lado."],
+["What do you do when you're sad?","O que você faz quando está triste?","I call my best friend and complain a lot.","Ligo para alguém bem próximo e reclamo bastante."],
+["Are you loud or quiet with new people?","Com gente nova, você é de falar muito ou pouco?","Quiet for ten minutes, then nobody can stop me.","Fico na minha por dez minutos, depois ninguém me para."],
+["Has a movie ever made you cry?","Algum filme já fez você chorar?","Yes, a cartoon about an old dog.","Já, um desenho sobre um cachorro velho."],
+["Which series are you watching now?","Que série você está vendo agora?","A crime drama. I've already guessed the end.","Um drama policial. Já adivinhei o final."],
+["Are you a good loser in board games?","Você sabe perder em jogo de tabuleiro?","No! I always want one more game.","Não! Sempre quero mais uma partida."],
+["Do you sing in the shower?","Você canta no chuveiro?","Very loudly. My neighbors know all my songs.","Bem alto. Os vizinhos conhecem todas as minhas músicas."]
+],
+"talk":{
+"topic":["A time I was very nervous","Um momento de muito nervosismo"],
+"points":[
+["What you had to do","O que você precisava fazer"],
+["How your body felt","O que você sentiu no corpo"],
+["What happened","O que aconteceu"],
+["How you felt after that","Como você se sentiu depois"]
+],
+"useful":[
+["I was so nervous that...","Eu estava tão nervoso(a) que..."],
+["My hands were...","Minhas mãos estavam..."],
+["I tried to speak slowly, but...","Tentei falar devagar, mas..."],
+["Luckily,...","Por sorte,..."],
+["Now I can laugh about it.","Hoje eu dou risada."]
+],
+"model":"My name is Rosa, and at forty-eight I finally took my driving test. I was so nervous that I couldn't eat, and my hands were wet. The man next to me was very serious and quiet. I stopped carefully, I turned slowly, and then I turned on the radio by mistake. It was loud rap music. He didn't say a word, but his foot was moving. I wanted to go home. But at the end he smiled and said, \"You passed. Nice song.\"",
+"modelPt":"Meu nome é Rosa, e aos quarenta e oito anos finalmente fiz a prova de direção. Estava tão nervosa que não consegui comer, e minhas mãos estavam suadas. O homem do meu lado era muito sério e calado. Parei com cuidado, virei devagar e aí liguei o rádio sem querer. Era um rap altíssimo. Ele não disse uma palavra, mas o pé dele estava se mexendo. Eu só queria ir para casa. Mas no fim ele sorriu e disse: \"Você passou. Boa música.\""
+}
+},
 "speak":{
-"teen":{"task":"Your brother's game is too loud and you have a test tomorrow. Ask him to stop.","pt":"O jogo do seu irmão está alto demais e você tem prova amanhã. Peça para ele parar.","ask":["What? I'm playing. What do you want?","Come on, it's not very loud. Is it?","Why are you so nervous today?"],"model":"Can I be honest? Your game is too loud. I have a big test tomorrow and I'm quite nervous. I can't study enough with all that noise. I don't want to be rude, and I'm not angry. Could you turn it down, please? You're so kind!","askPt":["O quê? Estou jogando. O que você quer?","Ah, vai, não está tão alto. Está?","Por que você está tão nervoso hoje?"],"modelPt":"Posso ser sincera? O seu jogo está alto demais. Tenho uma prova importante amanhã e estou bem nervosa. Não consigo estudar o suficiente com todo esse barulho. Não quero ser grossa, e não estou com raiva. Você poderia baixar o volume, por favor? Você é muito gentil!"},
-"adult":{"task":"Your neighbor has a party late at night. Talk to him politely.","pt":"Seu vizinho está dando uma festa tarde da noite. Fale com ele com educação.","ask":["Oh, hi! Is everything okay?","Is the music really too loud?","We're just having fun. What do you want us to do?"],"model":"Hi! I'm sorry, I don't want to be rude. I'm glad you're having fun, but the music is so loud that my kids can't sleep. I have to work early, too. Could you turn it down a little, please? I don't mind the party. It's only the noise.","askPt":["Ah, oi! Está tudo bem?","A música está alta demais mesmo?","A gente só está se divertindo. O que você quer que a gente faça?"],"modelPt":"Oi! Desculpe, não quero ser grosso. Que bom que vocês estão se divertindo, mas a música está tão alta que meus filhos não conseguem dormir. Também tenho que trabalhar cedo. Vocês poderiam baixar um pouco, por favor? Não me incomodo com a festa. É só o barulho."},
+"teen":{
+"task":"Your brother's game is too loud and you have a test tomorrow. Ask him to stop.",
+"pt":"O jogo do seu irmão está alto demais e você tem prova amanhã. Peça para ele parar.",
+"ask":["What? I'm playing. What do you want?","Come on, it's not very loud. Is it?","Why are you so nervous today?"],
+"model":"Can I be honest? Your game is too loud. I have a big test tomorrow and I'm quite nervous. I can't study enough with all that noise. I don't want to be rude, and I'm not angry. Could you turn it down, please? You're so kind!",
+"askPt":["O quê? Estou jogando. O que você quer?","Ah, vai, não está tão alto. Está?","Por que você está tão nervoso hoje?"],
+"modelPt":"Posso ser sincera? O seu jogo está alto demais. Tenho uma prova importante amanhã e estou bem nervosa. Não consigo estudar o suficiente com todo esse barulho. Não quero ser grossa, e não estou com raiva. Você poderia baixar o volume, por favor? Você é muito gentil!"
+},
+"adult":{
+"task":"Your neighbor has a party late at night. Talk to him politely.",
+"pt":"Seu vizinho está dando uma festa tarde da noite. Fale com ele com educação.",
+"ask":["Oh, hi! Is everything okay?","Is the music really too loud?","We're just having fun. What do you want us to do?"],
+"model":"Hi! I'm sorry, I don't want to be rude. I'm glad you're having fun, but the music is so loud that my kids can't sleep. I have to work early, too. Could you turn it down a little, please? I don't mind the party. It's only the noise.",
+"askPt":["Ah, oi! Está tudo bem?","A música está alta demais mesmo?","A gente só está se divertindo. O que você quer que a gente faça?"],
+"modelPt":"Oi! Desculpe, não quero ser grosso. Que bom que vocês estão se divertindo, mas a música está tão alta que meus filhos não conseguem dormir. Também tenho que trabalhar cedo. Vocês poderiam baixar um pouco, por favor? Não me incomodo com a festa. É só o barulho."
+},
 "role":["a tired neighbor who must get up early","a musician who is excited about a concert","complain politely, say how you feel and agree on something"]
 },
-"write":["Write a polite note to a noisy neighbor.","Escreva um bilhete educado para um vizinho barulhento.","Hi! I live under you, in apartment five. I can hear your shoes all night, and I don't sleep enough. Today I was so tired that I went to work in two different shoes! Could you walk without shoes after ten, please? Come down for a coffee on Friday, if you like. Thank you!","Oi! Moro embaixo de você, no apartamento cinco. Escuto os seus sapatos a noite toda e não durmo o suficiente. Hoje eu estava tão cansado que fui trabalhar com dois sapatos diferentes! Você poderia andar sem sapatos depois das dez, por favor? Se quiser, desça para tomar um café na sexta. Obrigado!"]
+"write":["Write a polite note to a noisy neighbor.","Escreva um bilhete educado para um vizinho barulhento.","Hi! I live under you, in apartment five. I can hear your shoes all night, and I don't sleep enough. Today I was so tired that I went to work in two different shoes! Could you walk without shoes after ten, please? Come down for a coffee on Friday, if you like. Thank you!","Oi! Moro embaixo de você, no apartamento cinco. Escuto os seus sapatos a noite toda e não durmo o suficiente. Hoje eu estava tão cansado que fui trabalhar com dois sapatos diferentes! Você poderia andar sem sapatos depois das dez, por favor? Se quiser, desça para tomar um café na sexta. Obrigado!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"Extra large",
+"voice":"leo",
+"sofar":["In a town down the river, Omar found bread with the three cuts. The baker said that there was nobody with the name Danny Diaz there.","Numa cidade rio abaixo, o Omar achou um pão com os três cortes. O padeiro disse que não havia ninguém chamado Danny Diaz ali."],
+"text":[
+["I didn't go away. I sat down on the step and ate my sister's bread slowly. It was annoying bread: it was better than mine. After twenty minutes, the door opened again.","Não fui embora. Sentei no degrau e comi devagar o pão da minha irmã. Era um pão irritante: era melhor que o meu. Depois de vinte minutos, a porta se abriu de novo."],
+["\"Are you going to sit there all day?\"","\"Você vai ficar sentado aí o dia todo?\""],
+["I held up my phone and showed him the empty boat. I didn't say anything. He looked at it quickly, the way you look at a stupid ad. Then he looked again. He took the phone carefully in his fingers, white with flour, and made the picture bigger.","Levantei o celular e mostrei para ele o barco vazio. Não falei nada. Ele olhou rápido, do jeito que a gente olha um anúncio bobo. Depois olhou de novo. Pegou o celular com cuidado, com os dedos brancos de farinha, e aumentou a imagem."],
+["\"Come in,\" he said at last. \"And take your sandals off. I washed the floor.\"","\"Entre\", disse por fim. \"E tire as sandálias. Acabei de lavar o chão.\""],
+["His name in Linden was Daniel. He made coffee, without salt, and sat down across from me. He didn't look angry. He looked very tired.","Em Linden, o nome dele era Daniel. Fez um café, sem sal, e se sentou na minha frente. Não parecia bravo. Parecia muito cansado."],
+["\"I put the money box up through the little door,\" he said. \"To keep it dry. Then the water came in, and I went up on the roof. He came with the boat. It was full. 'One more trip, Danny,' he said.\"","\"Coloquei a caixa de dinheiro lá em cima pela portinha\", ele disse. \"Para não molhar. Aí a água entrou, e eu subi no telhado. Ele veio com o barco. Estava cheio. 'Só mais uma viagem, Danny', ele falou.\""],
+["The water was coming up fast. A big wooden door came past, and he jumped on it. It carried him for hours in the dark. He woke up in a hospital in Linden with a fever, and he stayed there for two weeks.","A água subia depressa. Uma porta grande de madeira passou boiando, e ele pulou em cima. Ela o levou durante horas no escuro. Acordou num hospital em Linden com febre e ficou lá duas semanas."],
+["\"Then I called the bakery. She answered. I said, 'It's Danny.' She was quiet, and then she said, 'Thieves don't have a home here.'\" He turned his cup around. \"I was seventeen. I believed her. About the home.\"","\"Depois liguei para a padaria. Ela atendeu. Eu disse: 'É o Danny.' Ela ficou calada e depois falou: 'Ladrão não tem casa aqui.'\" Ele girou a xícara. \"Eu tinha dezessete anos. Acreditei nela. No que ela disse sobre eu não ter casa.\""],
+["\"Theo didn't know that you called,\" I said. \"He thinks that he was too late. He draws it again and again.\"","\"O Theo não soube que você ligou\", eu disse. \"Ele acha que chegou tarde demais. Ele desenha isso sem parar.\""],
+["Daniel put his cup down very slowly. \"He came back?\" he asked, very quietly.","Daniel pôs a xícara na mesa bem devagar. \"Ele voltou?\", perguntou bem baixinho."],
+["\"He came back,\" I said.","\"Voltou\", eu disse."],
+["I told him about the lamp too, and about the shirts. He knew nothing about the shirts. Long ago, he told me, he sent his mother one card. It said, \"I'm alive. I didn't take it. Don't look for me until they say it.\"","Contei também sobre o abajur e sobre as camisas. Das camisas ele não sabia nada. Ele me contou que, muito tempo atrás, mandou para a mãe um único cartão. Dizia: \"Estou vivo. Não peguei nada. Não me procure até que digam isso.\""],
+["\"What size?\" he asked.","\"Que tamanho?\", perguntou."],
+["\"This year? Large,\" I said.","\"Este ano? Grande\", eu disse."],
+["He looked at his own enormous shoulders. \"I'm extra large,\" he said, and then he had to go and wash his face.","Ele olhou para os próprios ombros enormes. \"Eu uso extragrande\", disse, e então teve que ir lavar o rosto."],
+["When I left, he wrote his phone number on a paper bag. \"I'm not coming,\" he said. \"But ask her what she found upstairs.\"","Quando saí, ele escreveu o número do telefone num saco de papel. \"Eu não vou\", disse. \"Mas pergunte a ela o que ela achou lá em cima.\""]
+],
+"words":[
+["step","degrau","a flat place for your foot in front of a door"],
+["money box","caixa de dinheiro","a box where you keep money"],
+["jumped","pulou","went up from the ground with both feet"],
+["carried","levou","took something from one place to another"],
+["fever","febre","when your body is too hot because you are sick"],
+["enormous","enorme","very, very big"]
+],
+"quiz":[
+["What makes the man open the door and ask Omar in?",["A picture of the empty boat","A loaf of bread with three cuts","A message from Mrs. Carter"],"O que faz o homem abrir a porta e convidar o Omar para entrar?",2],
+["How did Danny get to Linden?",["The water took him there on a door","Theo took him there in the boat","He walked there with the money"],"Como o Danny chegou a Linden?",6],
+["Why did Danny never go home?",["Mrs. Carter told him that there was no home for him","His mother told him that she didn't want to see him","Officer Kim was looking for him in the whole town"],"Por que o Danny nunca voltou para casa?",7],
+["What didn't Daniel know?",["That his mother buys him shirts","That the river came into the town","That the bakery is on River Street"],"O que o Daniel não sabia?",11],
+["Why does he go to wash his face?",["He doesn't want Omar to see him cry","He has coffee all over his beard","He wants to look good for the trip"],"Por que ele vai lavar o rosto?",14]
+],
+"next":["What do you think Mrs. Carter found upstairs?","O que você acha que a sra. Carter achou lá em cima?"]
+}
 }

@@ -1,24 +1,15 @@
 {
 "id":"k-07",
-"words":[["apple","🍎","maçã","I want an apple."],["banana","🍌","banana","A banana, please."],["bread","🍞","pão","I like warm bread."],["milk","🥛","leite","Drink your milk."],["water","💧","água","Cold water, please!"],["egg","🥚","ovo","The egg is white."],["cheese","🧀","queijo","The mouse likes cheese."],["rice","🍚","arroz","I eat rice and beans."],["cake","🎂","bolo","Yummy chocolate cake!"],["juice","🧃","suco","Orange juice for me."]],
+"voices":{"c0":"tico","c1":"girl","c2":"girl","x0":"girl","x1":"tico","x2":"boy","x7":"girl","x9":"boy"},
+"words":[["apple","maçã","I want an apple."],["banana","banana","A banana, please."],["bread","pão","I like warm bread."],["milk","leite","Drink your milk."],["water","água","Cold water, please!"],["egg","ovo","The egg is white."],["cheese","queijo","The mouse likes cheese."],["rice","arroz","I eat rice and beans."],["cake","bolo","Yummy chocolate cake!"],["juice","suco","Orange juice for me."]],
 "phrases":[["I'm hungry!","Estou com fome!"],["Can I have water, please?","Posso tomar água, por favor?"],["It's yummy!","Está uma delícia!"],["Say cheese!","Diga xis!"]],
-"story":{"lines":[
-["Story","Tico and Max have a picnic.","O Tico e o Max fazem um piquenique.","🐦🤖🧺"],
-["Tico","I have bread, eggs, juice and cake.","Eu tenho pão, ovos, suco e bolo.","🍞🥚🧃🎂"],
-["Max","I don't eat food.","Eu não como comida.","🤖🚫🍽️"],
-["Tico","No cake? Good! More for me.","Sem bolo? Ótimo! Sobra mais para mim.","🐦😋🎂"],
-["Max","What is this?","O que é isto?","🤖🧀"],
-["Tico","It's cheese.","É queijo.","🧀"],
-["Max","Cheese! I love this word!","Cheese! Eu amo essa palavra!","🤖😁"],
-["Tico","Max, say water.","Max, diga água.","🐦💧"],
-["Max","Cheese!","Cheese!","🧀😁"],
-["Tico","Say banana.","Diga banana.","🐦🍌"],
-["Max","CHEESE!","CHEESE!","🤖📢🧀"]
-],"quiz":[["What are Tico and Max doing?","O que o Tico e o Max estão fazendo?",["🧺","🛁","🏫"]],["Who eats the cake?","Quem come o bolo?",["🐦","🤖","🐭"]],["What word does Max love?","Que palavra o Max ama?",["🧀","🥛","🍎"]]]},
-"move":[["Eat a banana!","Coma uma banana!","🍌"],["Drink your water!","Beba a sua água!","💧"],["Cut the cake!","Corte um bolo de mentirinha!","🎂"],["Break an egg!","Quebre um ovo de mentirinha!","🥚"],["Say cheese and smile!","Diga xis e sorria!","😁"]],
+"story":{"lines":[["Story","Tico and Max have a picnic.","O Tico e o Max fazem um piquenique."],["Tico","I have bread, eggs, juice and cake.","Eu tenho pão, ovos, suco e bolo."],["Max","I don't eat food.","Eu não como comida."],["Tico","No cake? Good! More for me.","Sem bolo? Ótimo! Sobra mais para mim."],["Max","What is this?","O que é isto?"],["Tico","It's cheese.","É queijo."],["Max","Cheese! I love this word!","Cheese! Eu amo essa palavra!"],["Tico","Max, say water.","Max, diga água."],["Max","Cheese!","Cheese!"],["Tico","Say banana.","Diga banana."],["Max","CHEESE!","CHEESE!"]],"quiz":[["What are Tico and Max doing?","O que o Tico e o Max estão fazendo?",[["having a picnic","picnic"],["taking a bath","bath"],["going to school","school"]]],["Who eats the cake?","Quem come o bolo?",["Tico","Max","mouse"]],["What word does Max love?","Que palavra o Max ama?",["cheese","milk","apple"]]]},
+"move":[["Eat a banana!","Coma uma banana!"],["Drink your water!","Beba a sua água!"],["Cut the cake!","Corte um bolo de mentirinha!"],["Break an egg!","Quebre um ovo de mentirinha!"],["Say cheese and smile!","Diga xis e sorria!"]],
 "chant":["My red apple goes crunch!","Bread and cheese, I love lunch!","Rice and egg, yes, please!","Cake and juice, more of these!"],
 "chantPt":"Minha maçã vermelha faz croc! Pão e queijo, amo o almoço! Arroz e ovo, sim, por favor! Bolo e suco, quero mais!",
-"sound":{"pt":"O ch de cheese é \"tch\", como em \"tchau\". Faça biquinho e solte de uma vez: tch, tch. Não é o x de \"xícara\".","words":[["cheese","🧀"],["chair","🪑"],["chicken","🐔"],["cherry","🍒"]],"say":"A chicken chews cheese!"},
+"sound":{"pt":"O ch de cheese é \"tch\", como em \"tchau\". Faça biquinho e solte de uma vez: tch, tch. Não é o x de \"xícara\".","words":["cheese","chair","chicken","cherry"],"say":"A chicken chews cheese!"},
 "talk":[["Are you hungry?","Você está com fome?","Yes, I am hungry!"],["What do you like to eat?","O que você gosta de comer?","I like rice and eggs."],["Water or juice?","Água ou suco?","Juice, please."]],
+"riddles":[["An apple on my head? Oh no!","Uma maçã na minha cabeça? Ah, não!","apple"],["Tico eats the cake. ALL the cake!","O Tico come o bolo. O bolo TODO!","cake"],["Don't sit on the egg, Max!","Não senta no ovo, Max!","egg"],["Water? No, Max! Not on your head!","Água? Não, Max! Na cabeça não!","water"],["I have rice on my nose. Yummy!","Tem arroz no meu nariz. Que delícia!","rice"],["Who drinks my milk? The cat!","Quem toma o meu leite? O gato!","milk"]],
+"read":{"title":["Tico's menu","O cardápio do Tico"],"voice":"tico","lines":[["Bread and cheese: two bananas.","Pão com queijo: custa duas bananas."],["Egg and rice: three bananas.","Ovo com arroz: custa três bananas."],["Cake and juice: ten bananas!","Bolo com suco: custa dez bananas!"],["A photo for Max: say cheese!","Uma foto para o Max: diga xis!"]],"quiz":[["What can you get for two bananas?","O que dá para comprar com duas bananas?",["bread","cake","egg"]],["How many bananas for the cake?","Quantas bananas custa o bolo?",["ten","two","three"]],["What is for Max?","O que é para o Max?",["photo","milk","juice"]]]},
 "parents":"Na mesa, brinquem de restaurante: a criança pede \"water, please\" ou \"juice, please\" e você serve."
 }

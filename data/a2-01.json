@@ -1,6 +1,12 @@
 {
 "id":"a2-01",
-"can":[["tell someone what happened","contar para alguém o que aconteceu"],["say you lost or found something","dizer que você perdeu ou achou alguma coisa"],["ask for help when you lose your things","pedir ajuda quando perder suas coisas"]],
+"voices":{"wa":"leo","fm":"priya"},
+"can":[
+["tell someone what happened","contar para alguém o que aconteceu"],
+["say you lost or found something","dizer que você perdeu ou achou alguma coisa"],
+["ask for help when you lose your things","pedir ajuda quando perder suas coisas"]
+],
+"first":27,
 "words":[
 ["lose","perder","Don't lose your key. You only have one.","Não perca sua chave. Você só tem uma."],
 ["forget","esquecer","Don't forget your phone. It's on the table.","Não esqueça seu celular. Está em cima da mesa."],
@@ -28,7 +34,50 @@
 ["anything","nada, alguma coisa","I can't see anything. Turn on your phone.","Não estou vendo nada. Ligue o celular."],
 ["else","mais, outro","A coffee. Do you want anything else?","Um café. Você quer mais alguma coisa?"],
 ["by","perto de, ao lado de; por","Wait for me by the door.","Me espere perto da porta."],
-["dead","morto; sem bateria","I forgot to water my plant, and now it's dead.","Esqueci de regar a minha planta, e agora ela morreu."]
+["dead","morto; sem bateria","I forgot to water my plant, and now it's dead.","Esqueci de regar a minha planta, e agora ela morreu."],
+["officer","policial (agente)","Excuse me, officer, somebody took my bike!","Com licença, seu guarda, levaram minha bike!"],
+["wallet","carteira","My money and cards are in the wallet in my pocket.","Meu dinheiro e meus cartões estão na carteira no meu bolso."],
+["suitcase","mala","Your suitcase is so big! Are you moving here?","Sua mala é tão grande! Você vai se mudar para cá?"],
+["code","código","Put in your secret code to open the door.","Digite seu código secreto para abrir a porta."],
+["nowhere","em lugar nenhum","I looked everywhere, but my keys are nowhere!","Procurei em todo canto, mas minhas chaves não estão em lugar nenhum!"],
+["tiny","minúsculo","The key is so tiny that I always lose it.","A chave é tão minúscula que eu sempre perco."],
+["thief","ladrão","Stop that thief! He has my phone!","Pega o ladrão! Ele está com meu celular!"],
+["purse","bolsa (de mão)","She keeps her keys and lipstick in her purse.","Ela guarda as chaves e o batom na bolsa dela."],
+["locker","armário (com chave)","Leave your shoes in your locker at the gym.","Deixe os sapatos no seu armário da academia."],
+["license","carteira de motorista, licença","You can't drive my car without a license!","Você não pode dirigir meu carro sem carteira de motorista!"],
+["account","conta (no banco)","I want to open a bank account, please.","Quero abrir uma conta no banco, por favor."],
+["sir","senhor (tratamento)","Excuse me, sir, is this your hat?","Com licença, senhor, este chapéu é seu?"],
+["backpack","mochila","My backpack is under my chair, with my books.","Minha mochila está embaixo da cadeira, com meus livros."],
+["lock","cadeado, fechadura","The key doesn't go into the lock.","A chave não entra na fechadura."],
+["document","documento","Please read this document before you go.","Por favor, leia este documento antes de ir."],
+["brand","marca (de produto)","What brand is your phone? I want one too.","Qual é a marca do seu celular? Também quero um."],
+["pardon","como? (desculpe, não ouvi)","Pardon? I can't hear you with this noise.","Como? Não consigo te ouvir com esse barulho."],
+["recently","recentemente","Have you changed your address recently?","Você mudou de endereço recentemente?"],
+["item","item","You have one item in your bag: a banana.","Você tem um item na bolsa: uma banana."],
+["pattern","estampa, padrão","I like the flower pattern on your shirt.","Gosto da estampa de flores da sua camisa."],
+["exact","exato","The bus is two dollars. Do you have the exact money?","O ônibus custa dois dólares. Você tem o dinheiro exato?"],
+["discover","descobrir","Open the box and discover what's inside!","Abra a caixa e descubra o que tem dentro!"],
+["criminal","criminoso","He isn't a criminal. He's my grandfather!","Ele não é um criminoso. É meu avô!"],
+["tax","imposto","It's five dollars, but then there's the tax.","São cinco dólares, mas ainda tem o imposto."],
+["shape","formato","My new key has the shape of a star.","Minha chave nova tem o formato de uma estrela."],
+["section","seção, setor","You can find milk in the cold food section.","Você encontra leite na seção de frios."],
+["explanation","explicação","You're two hours late. I want an explanation!","Você está duas horas atrasado. Quero uma explicação!"],
+["illegal","ilegal","Parking here is illegal. Look at the sign!","Estacionar aqui é ilegal. Olha a placa!"],
+["badly","mal, muito (gravemente)","He drives so badly that I close my eyes.","Ele dirige tão mal que eu fecho os olhos."],
+["total","total","Two coffees and one sandwich: the total is nine dollars.","Dois cafés e um sanduíche: o total é nove dólares."],
+["service","serviço, atendimento","The food was good, but the service was slow.","A comida estava boa, mas o atendimento foi lento."],
+["register","registrar, cadastrar","You have to register your new card online.","Você tem que cadastrar seu cartão novo pela internet."],
+["provide","fornecer","We provide towels, so don't bring one.","Nós fornecemos toalhas, então não traga."],
+["fax","fax","A fax? Grandpa, we have email now!","Um fax? Vovô, agora a gente tem email!"],
+["suit","terno","He has a job interview, so he's wearing a suit.","Ele tem entrevista de emprego, então está de terno."],
+["false","falso","That name is false. His real name is Tom.","Esse nome é falso. O nome verdadeiro dele é Tom."],
+["particular","específico, em especial","Are you looking for any particular book?","Você está procurando algum livro específico?"],
+["record","registro, ficha","We have no record of your name here, ma'am.","Não temos nenhum registro do seu nome aqui, senhora."],
+["object","objeto","The police found a small black object.","A polícia encontrou um pequeno objeto preto."],
+["lost and found","achados e perdidos","Ask at the lost and found. Maybe it's there.","Pergunte nos achados e perdidos. Talvez esteja lá."],
+["fill in a form","preencher um formulário","Sit here and fill in a form with your address.","Sente aqui e preencha um formulário com seu endereço."],
+["show your ID","mostrar sua identidade","You look very young. Can you show your ID?","Você parece muito jovem. Pode mostrar sua identidade?"],
+["wait in line","esperar na fila","I hate to wait in line at the bank.","Odeio esperar na fila do banco."]
 ],
 "chunks":[
 ["What happened?","O que aconteceu?"],
@@ -64,12 +113,20 @@
 ["Where did Nina leave her bag?",["On the bus","In the café","At home"],"Onde a Nina deixou a mochila?"],
 ["Who found the bag?",["The bus driver","The police","Grace"],"Quem achou a mochila?"],
 ["What didn't the driver find?",["The chocolate","The tape","The keys"],"O que o motorista não achou?"]
-]},
+]
+},
 "pattern":{
 "name":"Past: lost, found, left",
 "en":"Use the past form to say what happened before now. Many common verbs change: lose, lost; find, found; leave, left. The form is the same for I, you, he, she, we and they (be is different: was, were). After did and didn't, use the normal verb: Did you find it?",
 "pt":"Para contar o que já aconteceu, use a forma do passado. Muitos verbos do dia a dia mudam de um jeito próprio e é preciso decorar: lose vira lost, find vira found, tell vira told, think vira thought. A forma é igual para todas as pessoas (só o be muda: was e were). Na pergunta com did e na negativa com didn't, o did já mostra o passado, então o verbo volta ao normal: Did you find it? I didn't find it.",
-"table":[["I lost my bag.","Perdi minha bolsa."],["He found it on the seat.","Ele a achou no banco."],["She left her phone at home.","Ela deixou o celular em casa."],["I told the driver.","Eu contei para o motorista."],["We thought it was lost.","A gente achou que estava perdido."],["I didn't find my keys.","Não achei minhas chaves."]],
+"table":[
+["I lost my bag.","Perdi minha bolsa."],
+["He found it on the seat.","Ele a achou no banco."],
+["She left her phone at home.","Ela deixou o celular em casa."],
+["I told the driver.","Eu contei para o motorista."],
+["We thought it was lost.","A gente achou que estava perdido."],
+["I didn't find my keys.","Não achei minhas chaves."]
+],
 "traps":[
 ["I didn't found it.","I didn't find it.","O didn't já está no passado. Depois dele o verbo fica na forma normal."],
 ["Happened a problem.","A problem happened.","Em português dá para dizer \"Aconteceu um problema\". Em inglês, quem aconteceu vem antes do verbo."],
@@ -86,12 +143,151 @@
 ["I'm sorry, I ___ your birthday yesterday.",["forgot","forget","forgetting"]],
 ["The cup ___ and broke last night.",["fell","fall","falling"]],
 ["A: What ___? B: My bag fell in the water!",["happened","happen","happening"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I couldn't find it anywhere.",
+"en":"Could is the past of can: At six, I could swim. Couldn't means you wanted or tried, but it wasn't possible. It's the same for all people, and the next verb is in its simple form, without to.",
+"pt":"Could é o passado de can: serve para dizer o que alguém sabia ou conseguia fazer. Em português a gente diz eu não consegui ou eu não sabia, e o inglês resolve os dois com couldn't. Não use didn't junto, porque could já está no passado. A pergunta é só inverter: Could you see the thief? Depois de could, o verbo vem sozinho, sem to.",
+"table":[
+["I couldn't find my wallet.","Não consegui achar minha carteira."],
+["My dad could fix all the locks.","Meu pai sabia consertar todas as fechaduras."],
+["She couldn't remember the code.","Ela não conseguia lembrar a senha."],
+["We could see the police car from the window.","A gente conseguia ver o carro da polícia da janela."],
+["Could you read when you were five?","Você sabia ler quando tinha cinco anos?"],
+["Yes, I could.","Sim, sabia."],
+["They couldn't open the suitcase.","Eles não conseguiram abrir a mala."]
+],
+"traps":[
+["I didn't can open my locker.","I couldn't open my locker.","Can não aceita didn't. O passado negativo é couldn't."],
+["He could to speak three languages.","He could speak three languages.","Depois de could o verbo vem direto, sem to."],
+["Did you could see his face?","Could you see his face?","Na pergunta, could vai para o começo sozinho, sem did."]
+],
+"drills":[
+["I ___ open my locker yesterday, so my books stayed inside.",["couldn't","didn't can","can't"]],
+["When Rosa was six, she could ___ her long name.",["write","to write","wrote"]],
+["A: ___ you see the thief? B: No, it was night.",["Could","Did could","Can to"]],
+["The officer spoke German, and I ___ understand him.",["couldn't","wasn't","didn't to"]],
+["Now I can cook, but two years ago I ___ even cook an egg.",["couldn't","can't","don't"]],
+["A: Could your brother read at five? B: Yes, he ___.",["could","did","can"]],
+["We looked in every bag, but we ___ find the card.",["couldn't","could to","not could"]],
+["Lucas was at the back of the line, so he couldn't ___ the police car.",["see","saw","seeing"]],
+["Where ___ you park last night? The street was full!",["could","did could","was could"]],
+["My purse was on the chair all the time, and nobody ___ it!",["saw","could saw","could to see"]],
+["A: Why didn't you call me? B: I ___. My phone was dead.",["couldn't","wasn't","can't"]],
+["Grandma could ___ all the streets in town.",["name","names","to name"]]
+],
+"change":[
+{
+"do":["Put it in the past with couldn't.","Passe para o passado com couldn't."],
+"items":[
+["I can't find my backpack.",["I couldn't find my backpack.","I could not find my backpack."]],
+["She can't open the account.",["She couldn't open the account.","She could not open the account."]],
+["We can't hear the police officer.",["We couldn't hear the police officer.","We could not hear the police officer."]]
+]
+},
+{
+"do":["Make it a question.","Transforme em pergunta."],
+"items":[
+["He could remember the code.",["Could he remember the code?"]],
+["They could see the license plate.",["Could they see the license plate?"]],
+["You could open the lock.",["Could you open the lock?"]]
+]
+}
+],
+"oral":{
+"do":["Say you couldn't do it yesterday: No, I couldn't ... it.","Diga que não conseguiu: No, I couldn't ... it."],
+"items":[
+["Did you find your wallet?","No, I couldn't find it.","Não, não consegui achar."],
+["Did you open the locker?","No, I couldn't open it.","Não, não consegui abrir."],
+["Did you fix the lock?","No, I couldn't fix it.","Não, não consegui consertar."],
+["Did you remember the code?","No, I couldn't remember it.","Não, não consegui lembrar."],
+["Did you read the document?","No, I couldn't read it.","Não, não consegui ler."],
+["Did you close the old suitcase?","No, I couldn't close it.","Não, não consegui fechar."],
+["Did you catch the bus?","No, I couldn't catch it.","Não, não consegui pegar."],
+["Did you finish the form?","No, I couldn't finish it.","Não, não consegui terminar."]
+]
+}
+},
+{
+"name":"There was a key, but there were no cards.",
+"en":"There was and there were say that something existed or was in a place in the past. Use was for one thing and were for two or more. For questions, was or were goes first: Was there a note?",
+"pt":"Para dizer que tinha ou havia alguma coisa num lugar, o inglês usa there was, para uma coisa, e there were, para várias. No Brasil a gente fala tinha um homem na porta, mas não dá para traduzir tinha como had. Had é ter de possuir: I had a key. A pergunta inverte a ordem, Was there a camera?, e a resposta curta repete there.",
+"table":[
+["There was a man at the door.","Tinha um homem na porta."],
+["There were two cards in the wallet.","Tinha dois cartões na carteira."],
+["There wasn't any money in the purse.","Não tinha dinheiro nenhum na bolsa."],
+["There were no lockers at the station.","Não tinha armários na estação."],
+["Was there a camera in the bank?","Tinha câmera no banco?"],
+["Yes, there was.","Sim, tinha."],
+["Were there many people in line?","Tinha muita gente na fila?"],
+["No, there weren't.","Não, não tinha."]
+],
+"traps":[
+["Had a strange bag under my seat.","There was a strange bag under my seat.","Quando tinha quer dizer existia, use there was. Had precisa de um dono."],
+["There was three officers at the door.","There were three officers at the door.","Três policiais é plural, então é there were."],
+["Was a note in the box?","Was there a note in the box?","A pergunta não pode perder o there."]
+],
+"drills":[
+["___ a small key in the old purse.",["There was","Had","There were"]],
+["___ five people before me at the bank.",["There were","There was","Had"]],
+["A: ___ there any mail for me? B: Only one letter.",["Was","Were","Had"]],
+["There weren't any ___ after eleven, so I walked home.",["buses","bus","taxi"]],
+["A: Were there many bags at lost and found? B: Yes, there ___.",["were","was","had"]],
+["I looked at my bank account: ___ almost nothing in it!",["there was","had","there were"]],
+["___ a police station near the hotel? We lost a card.",["Was there","Was","Had there"]],
+["Pedro ___ a backpack with a broken lock.",["had","there was","there were"]],
+["There ___ an address on the box, so the officer couldn't send it back.",["wasn't","weren't","didn't"]],
+["How many bags ___ in the car?",["were there","there were","was there"]],
+["I waited an hour at the station, but there ___ no taxis.",["were","had","did"]],
+["A: Could you see the thief? B: No. There ___ no camera in the street.",["was","were","had"]]
+],
+"change":[
+{
+"do":["Change one thing to two.","Troque uma coisa por duas."],
+"items":[
+["There was a card on the floor.",["There were two cards on the floor."]],
+["There was a police officer at the door.",["There were two police officers at the door.","There were two officers at the door."]],
+["There was a locker near the exit.",["There were two lockers near the exit."]]
+]
+},
+{
+"do":["Make it a question.","Transforme em pergunta."],
+"items":[
+["There was a name on the suitcase.",["Was there a name on the suitcase?"]],
+["There were photos in the wallet.",["Were there photos in the wallet?"]],
+["There was a camera near the lockers.",["Was there a camera near the lockers?"]]
+]
+}
+],
+"oral":{
+"do":["Answer with Yes or No and there was or there were.","Responda com Yes ou No e there was ou there were."],
+"items":[
+["Was there a key in the bag? Yes.","Yes, there was.","Sim, tinha."],
+["Were there any cards in the wallet? No.","No, there weren't.","Não, não tinha."],
+["Was there a police officer at the station? No.","No, there wasn't.","Não, não tinha."],
+["Were there many people in line? Yes.","Yes, there were.","Sim, tinha."],
+["Was there any money in the purse? No.","No, there wasn't.","Não, não tinha."],
+["Were there two bags? Yes.","Yes, there were.","Sim, tinha."],
+["Was there a form on the table? Yes.","Yes, there was.","Sim, tinha."],
+["Were there any lockers? No.","No, there weren't.","Não, não tinha."]
+]
+}
+}
+],
 "sound":{
 "name":"AW and OH",
 "en":"For AW, open your mouth and keep your lips still. For OH, start open and close your lips into a circle.",
 "pt":"Em saw e bought, abra bem a boca, como no \"ó\" de \"pó\", mas mais solto e comprido, e não mexa os lábios. Em so e boat, o som se move: começa em \"ô\" e termina fechando os lábios, \"ôu\". O brasileiro costuma falar os dois iguais. O gh de bought e caught não tem som nenhum.",
-"pairs":[["bought","boat"],["saw","so"],["caught","coat"],["law","low"],["walk","woke"],["called","cold"]],
+"pairs":[
+["bought","boat"],
+["saw","so"],
+["caught","coat"],
+["law","low"],
+["walk","woke"],
+["called","cold"]
+],
 "say":["I saw it.","So I called.","I woke up and took a walk.","She bought a coat for the boat.","I thought the phone was lost, so I called home."]
 },
 "story":{
@@ -109,11 +305,399 @@
 ["Why did she feel terrible?",["It was her mother's ring.","The bread was bad.","The man was angry."],"Por que ela ficou tão mal?"],
 ["Where was the ring?",["In the bread","Under the table","In the kitchen"],"Onde estava o anel?"],
 ["What did the man get?",["Free bread","A new ring","A job"],"O que o homem ganhou?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"announcement",
+"title":"Whose suitcase is that?",
+"intro":["You are at an airport, near the security check. You hear an announcement. Find out what is special about one suitcase.","Você está num aeroporto, perto do controle de segurança. Você ouve um aviso. Descubra o que há de especial numa mala."],
+"people":{"Announcer":"maya"},
+"before":[
+["passenger","passageiro"],
+["security","segurança"],
+["noise","barulho"],
+["toothbrush","escova de dentes"],
+["microphone","microfone"]
+],
+"lines":[
+["Announcer","Good afternoon. This is security. Please listen.","Boa tarde. Aqui é a segurança. Por favor, ouçam."],
+["Announcer","There are some things here, and nobody is with them.","Há algumas coisas aqui, e não tem ninguém com elas."],
+["Announcer","There's an old wallet. There was no money inside, sir.","Há uma carteira velha. Não havia dinheiro dentro, senhor."],
+["Announcer","Okay, there was one dollar. It's still there.","Certo, havia um dólar. Ele continua lá."],
+["Announcer","There's a child's backpack with a sandwich inside. A very old sandwich.","Há uma mochila de criança com um sanduíche dentro. Um sanduíche muito velho."],
+["Announcer","And there's a driver's license. The man in the photo has his eyes closed.","E há uma carteira de motorista. O homem da foto está de olhos fechados."],
+["Announcer","Sir, you can't drive home with no license, so please come get it.","Senhor, não dá para ir dirigindo para casa sem carteira. Venha buscar, por favor."],
+["Announcer","Now, a call for a passenger. It's about a yellow suitcase.","Agora, um chamado para um passageiro. É sobre uma mala amarela."],
+["Announcer","It has a pattern of little stars, and it's making a noise.","Ela tem uma estampa de estrelinhas e está fazendo um barulho."],
+["Announcer","A police officer is here. He couldn't open it because of the lock.","Há um policial aqui. Ele não conseguiu abrir a mala por causa do cadeado."],
+["Announcer","He's looking at me. He isn't very happy.","Ele está olhando para mim. Não está muito feliz."],
+["Announcer","Please come to the lost and found now. Yes, now.","Por favor, venha aos achados e perdidos agora. Sim, agora."],
+["Announcer","The officer is going to break the lock in two minutes.","O policial vai arrombar o cadeado em dois minutos."],
+["Announcer","One moment. He has it open.","Um momento. Ele conseguiu abrir."],
+["Announcer","Okay, everybody, it's nothing bad. It's a toothbrush, and it's on.","Muito bem, pessoal, não é nada de mais. É uma escova de dentes, e está ligada."],
+["Announcer","A pink one. For children.","Cor-de-rosa. De criança."],
+["Announcer","There's also a name inside. The name in this suitcase is...","Também há um nome dentro. O nome nesta mala é..."],
+["Announcer","Oh. Pardon me. That's my name.","Ah. Perdão. É o meu nome."],
+["Announcer","I put it down this morning, and then I couldn't find it anywhere.","Eu a coloquei no chão hoje de manhã e depois não achei em lugar nenhum."],
+["Announcer","Officer, please don't say anything. This microphone is still on.","Policial, por favor, não diga nada. Este microfone ainda está ligado."]
+],
+"gist":[
+["What is the announcement about?",["Things that people left at the airport","Flights that are going to be late","New rules for bags on planes"],"Sobre o que é o aviso?"],
+["How does the announcer feel at the end?",["She's embarrassed.","She's angry.","She's bored."],"Como a locutora se sente no final?"]
+],
+"detail":[
+["What was inside the wallet?",["One dollar","No money at all","A driver's license"],"O que havia dentro da carteira?",2,3],
+["What is in the child's backpack?",["An old sandwich","An old toy","A school book"],"O que há na mochila da criança?",4,4],
+["What is strange about the photo on the license?",["The man's eyes are closed.","The man is wearing a hat.","There are two men in it."],"O que há de estranho na foto da carteira de motorista?",5,6],
+["Why couldn't the officer open the suitcase?",["It had a lock.","It was too heavy.","He didn't want to."],"Por que o policial não conseguiu abrir a mala?",7,12],
+["What was making the noise?",["A toothbrush","A phone","A toy"],"O que estava fazendo o barulho?",13,15],
+["Whose suitcase is it?",["The announcer's","The officer's","A child's"],"De quem é a mala?",16,19]
+],
+"catch":[
+[2,"There was no"],
+[6,"with no"],
+[8,"making a noise"],
+[13,"has it open"],
+[14,"and it's on"],
+[18,"put it down"]
+],
+"fast":[
+[13,"has it open","rré-zi-tou-pen","O s de has liga em it, e o t fica rápido, como o r de caro."],
+[8,"making a noise","mei-ki-na-nóiz","O a é fraco e as três palavras saem como uma só."],
+[18,"put it down","pu-dit-daun","O primeiro t vira um som rápido, como o r de caro, e put gruda em it."]
+],
+"talk":[
+["What was the last thing you couldn't find?","Qual foi a última coisa que você não conseguiu achar?","My key. I couldn't find it anywhere, and then it was in my backpack, under a book. I was so happy.","Minha chave. Não achava em lugar nenhum, e depois estava na mochila, embaixo de um livro. Fiquei muito feliz."],
+["What is in your bag or backpack today?","O que há na sua bolsa ou mochila hoje?","There's my phone, my wallet and a bottle of water. There were two pens, but I can't find them now.","Tem o celular, a carteira e uma garrafa de água. Tinha duas canetas, mas agora não acho."]
+]
+},
+{
+"kind":"customer service",
+"title":"A very embarrassing question",
+"intro":["Sam calls his bank. A worker there has to check that he is really Sam. Find out what Sam doesn't want to say.","O Sam liga para o banco. Uma funcionária precisa conferir se ele é mesmo o Sam. Descubra o que o Sam não quer dizer."],
+"people":{"Bank worker":"grace","Sam":"sam"},
+"before":[
+["socks","meias"],
+["purple","roxo"],
+["system","sistema"],
+["pair","par"],
+["supermarket","supermercado"]
+],
+"lines":[
+["Bank worker","Good morning, this is Harbor Bank. How can I help you?","Bom dia, aqui é o Harbor Bank. Em que posso ajudar?"],
+["Sam","Hi. My card isn't working. I'm at the supermarket.","Oi. Meu cartão não está funcionando. Estou no supermercado."],
+["Sam","There are nine people in line behind me.","Há nove pessoas na fila atrás de mim."],
+["Sam","And the man behind me has ice cream.","E o homem atrás de mim está com um sorvete."],
+["Bank worker","I'm sorry, sir. What's your name?","Sinto muito, senhor. Qual é o seu nome?"],
+["Sam","Sam Torres. I tried the card three times. I couldn't pay.","Sam Torres. Tentei o cartão três vezes. Não consegui pagar."],
+["Bank worker","Thank you, Mr. Torres. What's your address?","Obrigada, Sr. Torres. Qual é o seu endereço?"],
+["Sam","Twenty Harbor Street, apartment five.","Rua Harbor, número vinte, apartamento cinco."],
+["Bank worker","Good. And one more question. What was the last thing you bought?","Certo. E mais uma pergunta. Qual foi a última coisa que o senhor comprou?"],
+["Sam","The last thing? A coffee, I think.","A última coisa? Um café, acho."],
+["Bank worker","No, sir. It wasn't a coffee.","Não, senhor. Não foi um café."],
+["Sam","Lunch? There was a sandwich on Friday.","Almoço? Teve um sanduíche na sexta."],
+["Bank worker","It was yesterday, at eight at night. Online.","Foi ontem, às oito da noite. Pela internet."],
+["Sam","Oh. Oh, no. Do I have to say it?","Ah. Ah, não. Eu preciso dizer?"],
+["Bank worker","I can't unlock your card without an answer.","Não posso desbloquear o seu cartão sem uma resposta."],
+["Sam","Okay. Socks. Three purple socks.","Tá. Meias. Três meias roxas."],
+["Bank worker","Again, please, sir. I can't hear you.","De novo, por favor, senhor. Não estou ouvindo."],
+["Sam","Three! Purple! Socks!","Três! Meias! Roxas!"],
+["Bank worker","Thank you. That's correct.","Obrigada. Está correto."],
+["Sam","Great. Now nine people know. But why did my card stop?","Ótimo. Agora nove pessoas sabem. Mas por que meu cartão parou?"],
+["Bank worker","It was the socks. You always buy gray ones.","Foram as meias. O senhor sempre compra meias cinza."],
+["Bank worker","So our system thought, this isn't Mr. Torres. It's a thief.","Então o nosso sistema pensou: esse não é o Sr. Torres. É um ladrão."],
+["Sam","A thief with very bad socks?","Um ladrão com meias muito feias?"],
+["Bank worker","I can't say that, sir. Your card is working now.","Isso eu não posso dizer, senhor. Seu cartão está funcionando agora."],
+["Bank worker","Can I ask something? Why three? A pair is two.","Posso perguntar uma coisa? Por que três? Um par são duas."],
+["Sam","Because I always lose one.","Porque eu sempre perco uma."]
+],
+"gist":[
+["Why does Sam call the bank?",["He can't pay with his card.","He lost his wallet.","He wants a new account."],"Por que o Sam liga para o banco?"],
+["Why did the card stop?",["The last thing he bought was strange for him.","There was no money in the account.","A thief bought something with it."],"Por que o cartão parou?"]
+],
+"detail":[
+["Where is Sam?",["At a supermarket","At the bank","At home"],"Onde o Sam está?",0,3],
+["How many times did Sam try the card?",["Three","Five","Nine"],"Quantas vezes o Sam tentou o cartão?",4,7],
+["When did he buy the last thing?",["Yesterday at eight","On Friday at lunch","This morning at eight"],"Quando ele comprou a última coisa?",8,12],
+["What did he buy?",["Socks","A coffee","A sandwich"],"O que ele comprou?",13,18],
+["What color are his usual socks?",["Gray","Purple","White"],"De que cor são as meias que ele costuma comprar?",19,23],
+["Why does Sam buy three socks?",["He always loses one.","They were very cheap.","One is for a friend."],"Por que o Sam compra três meias?",23,25]
+],
+"catch":[
+[1,"isn't working"],
+[5,"couldn't pay"],
+[8,"was the last"],
+[10,"wasn't a"],
+[14,"without an"],
+[19,"did my card"]
+],
+"fast":[
+[10,"wasn't a","uó-zan-ta","O t de wasn't liga no a: sai tudo junto."],
+[13,"say it","sei-it","Say e it se juntam, sem pausa."],
+[24,"Can I ask","kã-nai-ásk","Can é fraco e o n passa para o I."]
+],
+"talk":[
+["What was the last thing you bought?","Qual foi a última coisa que você comprou?","It was a sandwich and some water at a store near my school. I paid cash, not with a card.","Foi um sanduíche e uma água numa loja perto da escola. Paguei em dinheiro, não com cartão."],
+["Was there a time you couldn't pay for something?","Teve alguma vez em que você não conseguiu pagar alguma coisa?","Yes. I was on the bus and I couldn't find my wallet. A nice woman paid for me. I was very lucky.","Teve. Eu estava no ônibus e não achei a carteira. Uma mulher gentil pagou para mim. Tive muita sorte."]
+]
+}
+],
+"reading":{
+"kind":"email",
+"title":"A parcel is waiting for you",
+"head":[
+["From","Pine Road Post Office"],
+["To","Ms. Laura Stone"],
+["Subject","Parcel 4071: collect it by Friday"]
+],
+"voice":"sam",
+"text":[
+["Dear Ms. Stone,","Prezada Sra. Stone,"],
+["There is a parcel for you at our post office. It is from Recife, Brazil. Our driver came to your address on Monday at 10:35, but there was nobody at home. He couldn't find a safe place for it, so he brought it back.","Há uma encomenda para você na nossa agência. Ela vem de Recife, no Brasil. Nosso motorista foi até o seu endereço na segunda às 10h35, mas não havia ninguém em casa. Ele não conseguiu achar um lugar seguro para deixá-la, então a trouxe de volta."],
+["Here are your two numbers. Please keep them. Parcel number: 4071. Shelf number: 18.","Aqui estão os seus dois números. Guarde-os, por favor. Número da encomenda: 4071. Número da prateleira: 18.","Here are your two numbers. Please keep them. Parcel number: four oh seven one. Shelf number: eighteen."],
+["You can collect the parcel at 52 Pine Road, next to the bank. Go to window three. We are open from Monday to Friday, from 9:00 to 5:00. We are closed on Saturdays.","Você pode retirar a encomenda na Pine Road, 52, ao lado do banco. Vá ao guichê três. Abrimos de segunda a sexta, das 9h às 17h. Fechamos aos sábados."],
+["Please bring a document with your photo, for example your passport or your driver's license. Bring this email too, on your phone or on paper. There is a tax of $6 to pay. You can pay by card or in cash.","Traga um documento com foto, por exemplo o passaporte ou a carteira de motorista. Traga este e-mail também, no celular ou impresso. Há um imposto de 6 dólares a pagar. Você pode pagar com cartão ou em dinheiro."],
+["Can't you come? A friend can collect it for you. Your friend needs your document and a short letter with your name on it.","Não pode vir? Um amigo pode retirar para você. Ele precisa levar o seu documento e uma carta curta com o seu nome."],
+["Do you want to get it at home? Our driver can try again. Call us before Wednesday and tell us a good day for you. This costs $4 more.","Quer receber em casa? Nosso motorista pode tentar de novo. Ligue para nós antes de quarta e diga um dia bom para você. Custa 4 dólares a mais."],
+["Friday is the last day. After that, we send the parcel back to Brazil.","Sexta é o último dia. Depois disso, mandamos a encomenda de volta para o Brasil."],
+["There is one more thing. Somebody wrote on the box, in very big letters: OPEN SOON!","Tem mais uma coisa. Alguém escreveu na caixa, em letras bem grandes: ABRIR LOGO!"],
+["Kind regards,","Atenciosamente,"],
+["Paul Young, Customer Service","Paul Young, Atendimento ao Cliente"],
+["P.S. Your parcel smells very strongly of cheese. All of us are hungry now. Please don't wait until Friday!","P.S. A sua encomenda tem um cheiro muito forte de queijo. Todos nós estamos com fome agora. Por favor, não espere até sexta!"]
+],
+"before":[
+["parcel","encomenda"],
+["collect","retirar, buscar"],
+["shelf","prateleira"],
+["window","guichê, janela"],
+["smells","tem cheiro"],
+["Kind regards","atenciosamente"]
+],
+"gist":[
+["Why did the post office write to Laura?",["To ask her to get a package","To sell her some cheese","To say her package is lost"],"Por que o correio escreveu para a Laura?"],
+["What is special about the package?",["People can smell what is in it.","It is too big for the shelf.","There is no name on it."],"O que a encomenda tem de especial?"]
+],
+"detail":[
+["Why didn't Laura get the package on Monday?",["Her home was empty.","Her address was wrong.","The office was closed."],"Por que a Laura não recebeu a encomenda na segunda?",1],
+["What did the driver do with it?",["He took it to the office again.","He left it in front of her door.","He gave it to a person next door."],"O que o motorista fez com ela?",1],
+["Where is the post office?",["Beside a bank","Behind a bank","Inside a bank"],"Onde fica o correio?",3],
+["Laura works from 9:00 to 5:00 and is free only on Saturday. What is her problem?",["The office doesn't open that day.","The office opens only in the morning.","The office closes at three that day."],"A Laura trabalha das 9h às 17h e só tem o sábado livre. Qual é o problema?",3],
+["Which of these can Laura show at the window?",["Her passport","Her bank card","Her old letters"],"Qual destes a Laura pode mostrar no guichê?",4],
+["Ben is going to get the package for Laura. What does he need from her?",["Her ID and a few lines with her name","Her keys and a photo of her house","Her phone and six dollars in coins"],"O Ben vai buscar a encomenda. O que a Laura precisa dar para ele?",5],
+["What goes back to Brazil after Friday?",["The package","The document","The email"],"O que volta para o Brasil depois de sexta?",7]
+],
+"truth":[
+["The package comes from another country.","A encomenda vem de outro país.","true","Ela vem de Recife, no Brasil: from Recife, Brazil."],
+["Laura has to pay only with a card.","A Laura só pode pagar com cartão.","false","Pode pagar com cartão ou em dinheiro: by card or in cash."],
+["Laura's mother sent the package.","A mãe da Laura mandou a encomenda.","not said","O e-mail diz de onde ela vem, mas não diz quem mandou."],
+["The workers think the package has food in it.","Os funcionários acham que há comida na encomenda.","true","Ela tem cheiro de queijo, e todo mundo ficou com fome."],
+["Laura can get the package next week.","A Laura pode buscar a encomenda na semana que vem.","false","Sexta é o último dia: the last day."]
+],
+"guess":[
+["safe",1,["seguro","grande","bonito"]],
+["keep",2,["guardar","mandar","esquecer"]],
+["closed",3,["fechados","cheios","prontos"]],
+["strongly",11,["forte","devagar","cedo"]]
+],
+"talk":[
+["What was the last parcel you got?","Qual foi a última encomenda que você recebeu?","It was a book from my aunt. It came on a Tuesday, and I was very happy.","Foi um livro da minha tia. Chegou numa terça, e fiquei muito feliz."],
+["What food do you miss when you are far from home?","Que comida você sente falta quando está longe de casa?","I miss my father's beans. Nobody can make them like him, not even me.","Sinto falta do feijão do meu pai. Ninguém faz como ele, nem eu."]
+]
+},
+"writing":{
+"kind":"form",
+"title":["A police report","Um boletim de ocorrência"],
+"situation":["Marco's wallet and bicycle light disappeared outside the library. He fills in a form at the police station.","A carteira e a lanterna da bicicleta do Marco sumiram em frente à biblioteca. Ele preenche um formulário na delegacia."],
+"model":[
+["Say who you are.","Diga quem você é.","Name: Marco Silva. Address: 18 Park Street."],
+["Say where and when it happened.","Diga onde e quando aconteceu.","Place: in front of the library. Date and time: Tuesday, May 6th, between 4:00 and 4:45 in the afternoon."],
+["List the things and say what was inside.","Liste as coisas e diga o que havia dentro.","Items: a brown wallet and a small red bicycle light. In the wallet there was $20, my bank card, my student card and a photo of my dog."],
+["Tell what happened in two or three sentences.","Conte o que aconteceu em duas ou três frases.","I left my wallet on my bike, by the door, and went inside for a book. When I came out, the light and the wallet weren't there. I couldn't see anybody near my bike."]
+],
+"modelPt":"Nome: Marco Silva. Endereço: Park Street, 18. Local: em frente à biblioteca. Data e hora: terça, 6 de maio, entre 16h e 16h45. Itens: uma carteira marrom e uma pequena lanterna vermelha de bicicleta. Na carteira havia 20 dólares, meu cartão do banco, minha carteirinha de estudante e uma foto do meu cachorro. Deixei a carteira na bicicleta, perto da porta, e entrei para pegar um livro. Quando saí, a lanterna e a carteira não estavam lá. Não consegui ver ninguém perto da bicicleta.",
+"phrases":[
+["Place: in front of...","Local: em frente a..."],
+["Date and time: between... and...","Data e hora: entre... e..."],
+["Items: a bicycle light and a...","Itens: uma lanterna de bicicleta e um(a)..."],
+["Inside, there was... / there were...","Dentro, havia..."],
+["It is black / brown / blue.","É preto(a) / marrom / azul."],
+["I left it on / by...","Deixei em / perto de..."],
+["When I came back,...","Quando voltei,..."],
+["I couldn't find it anywhere.","Não consegui achar em lugar nenhum."]
+],
+"correct":[
+["I didn't can find my wallet.",["I couldn't find my wallet.","I could not find my wallet."],"O passado de can é could, e o negativo é couldn't, sem didn't."],
+["Had two cards in my wallet.",["There were two cards in my wallet.","I had two cards in my wallet."],"Para dizer que havia alguma coisa, use there was ou there were."],
+["Somebody robbed my wallet.",["Somebody stole my wallet.","Someone stole my wallet.","Somebody took my wallet.","Someone took my wallet."],"Rob é para a pessoa ou o lugar. A coisa levada é com steal: stole."],
+["It happened in Tuesday.",["It happened on Tuesday.","It happened on a Tuesday."],"Com dia da semana usamos on."],
+["The officer asked my documents.",["The officer asked for my documents.","The officer asked to see my documents.","The officer asked for my ID.","The officer asked to see my ID.","The officer asked me for my documents.","The officer asked me for my ID."],"Pedir alguma coisa é ask for."],
+["I let my bag on the bus.",["I left my bag on the bus.","I forgot my bag on the bus."],"Deixar num lugar é leave: left. Let é permitir."]
+],
+"change":[
+{
+"do":["Say it in the past.","Passe para o passado."],
+"items":[
+["I can't find my keys.",["I couldn't find my keys."]],
+["There is a man at the door.",["There was a man at the door."]],
+["There are no coins in my purse.",["There were no coins in my purse.","There weren't any coins in my purse."]]
+]
+},
+{
+"do":["Make a question for a police officer to ask.","Transforme em uma pergunta que o policial faria."],
+"items":[
+["There was money in the bag.",["Was there money in the bag?","Was there any money in the bag?"]],
+["There were some people near the bike.",["Were there any people near the bike?","Were there some people near the bike?"]],
+["You could see his face.",["Could you see his face?"]]
+]
+}
+],
+"plan":[
+["What did you lose, and what is it like?","O que você perdeu e como é?"],
+["Where were you, and when?","Onde você estava e quando?"],
+["What was inside?","O que havia dentro?"],
+["What did you do before and after?","O que você fez antes e depois?"]
+],
+"task":["Your backpack disappeared at a bus station. Fill in the police report: your name, the place, the time, what was inside and what happened.","Sua mochila sumiu numa rodoviária. Preencha o boletim: seu nome, o local, a hora, o que havia dentro e o que aconteceu."],
+"length":[50,80],
+"use":["Place","Date and time","there was","I couldn't","When"],
+"check":[
+["Can the officer see your name, the place and the time quickly?","O policial vê rápido o seu nome, o local e a hora?"],
+["Did you give the color of each thing?","Você disse a cor de cada coisa?"],
+["Did you use there was before one thing and there were before a plural?","Usou there was antes de uma coisa só e there were antes de um plural?"],
+["Are the verbs in the story in the past?","Os verbos da história estão no passado?"],
+["Did you write only facts, and no long story?","Você escreveu só os fatos, sem enrolar?"]
+],
+"sample":"Name: Zoe Miller.\nAddress: 7 Green Street.\nPlace: the bus station, near window two.\nDate and time: Friday, June 13th, at about 6:30 in the evening.\nItem: a blue backpack. Inside there was my ID, a purse, my keys and two sandwiches.\n\nI put the backpack on the seat and bought a ticket. When I turned around, it wasn't there. I couldn't find it anywhere, and there was nobody next to the seat.",
+"samplePt":"Nome: Zoe Miller.\nEndereço: Green Street, 7.\nLocal: a rodoviária, perto do guichê dois.\nData e hora: sexta, 13 de junho, por volta das 18h30.\nItem: uma mochila azul. Dentro havia meu documento, uma bolsinha, minhas chaves e dois sanduíches.\n\nColoquei a mochila no banco e comprei a passagem. Quando me virei, ela não estava lá. Não consegui achá-la em lugar nenhum, e não havia ninguém perto do banco."
+},
+"conversations":[
+{
+"title":["The machine kept my card","A máquina ficou com o meu cartão"],
+"partner":"walter",
+"name":"Bank clerk",
+"place":["You are on a trip. You are at the counter of a bank, and the clerk is very slow.","Você está viajando. Está no balcão de um banco, e o atendente é muito lento."],
+"goal":["Explain what happened to your card and find a way to get money today.","Explique o que aconteceu com o seu cartão e dê um jeito de conseguir dinheiro hoje."],
+"turns":[
+["Good morning. Take a seat, please. What's the problem?","Bom dia. Sente-se, por favor. Qual é o problema?",["Say the cash machine kept your card.","Diga que o caixa eletrônico ficou com o seu cartão."],"Good morning. The cash machine took my card and kept it.","Bom dia. O caixa eletrônico engoliu o meu cartão e não devolveu."],
+["I see. When and where did this happen?","Entendo. Quando e onde isso aconteceu?",["Say when and where.","Diga quando e onde."],"Ten minutes ago, at the machine next to your door.","Há dez minutos, na máquina do lado da porta de vocês."],
+["Let me write that down. Slowly... Could you get any money?","Deixe eu anotar. Devagar... Você conseguiu tirar algum dinheiro?",["Say what you could or couldn't do.","Diga o que você conseguiu ou não conseguiu fazer."],"No, I couldn't. I tried everything, but nothing happened.","Não consegui. Tentei de tudo, mas não aconteceu nada."],
+["All right. Can I see your ID, please?","Certo. Posso ver o seu documento, por favor?",["Give it to him, or explain where it is.","Entregue o documento ou explique onde ele está."],"Sure. Here it is.","Claro. Aqui está."],
+["All right. There are some cards here. What is yours like?","Certo. Tem alguns cartões aqui. Como é o seu?",["Say one or two things about your card.","Diga uma ou duas coisas sobre o cartão."],"It's new, and my name is on it.","É novo e tem o meu nome."],
+["Good. But I can't give any card back before Monday.","Certo. Mas não posso devolver nenhum cartão antes de segunda.",["Say you need money today and ask what you can do.","Diga que precisa de dinheiro hoje e pergunte o que pode fazer."],"Monday? But I need money today! What can I do?","Segunda? Mas eu preciso de dinheiro hoje! O que eu faço?"],
+["You can get money here, with me. How much?","Você pode sacar aqui, comigo. Quanto?",["Say how much money you need and why.","Diga de quanto você precisa e para quê."],"Eighty dollars, please. I need it for the hotel.","Oitenta dólares, por favor. Preciso para o hotel."],
+["Fine. Write your name here. And here. And here's your money.","Tudo bem. Escreva o seu nome aqui. E aqui. E aqui está o seu dinheiro.",["Thank him and check when to come back for the card.","Agradeça e confirme quando voltar para buscar o cartão."],"Thank you. So I can come back on Monday for my card?","Obrigado(a). Então posso voltar na segunda para pegar o cartão?"]
+],
+"end":["On Monday, after nine. And please don't come at lunchtime.","Na segunda, depois das nove. E, por favor, não venha na hora do almoço."]
+},
+{
+"title":["A box to Brazil","Uma caixa para o Brasil"],
+"partner":"priya",
+"name":"Post office clerk",
+"place":["You are in a very busy post office abroad. You want to send a box home.","Você está numa agência dos correios lotada, no exterior. Você quer mandar uma caixa para casa."],
+"goal":["Send your box, find out the price and the time, and give the address.","Envie a caixa, descubra o preço e o prazo e informe o endereço."],
+"turns":[
+["Next, please! Hello. What can I do for you?","Próximo, por favor! Olá. Em que posso ajudar?",["Say you want to send a box to Brazil.","Diga que quer mandar uma caixa para o Brasil."],"Hi. I want to send this box to Brazil, please.","Oi. Quero mandar esta caixa para o Brasil, por favor."],
+["Sure. What's inside the box?","Claro. O que tem dentro da caixa?",["Say two or three things that are in it.","Diga duas ou três coisas que estão dentro."],"There are two T-shirts, a book and some chocolate.","Tem duas camisetas, um livro e um pouco de chocolate."],
+["All right. Is there anything in it that can break?","Certo. Tem alguma coisa aí que pode quebrar?",["Answer yes or no, and explain.","Responda sim ou não e explique."],"No, there isn't. There's nothing like that.","Não tem. Não tem nada desse tipo."],
+["Okay. We have two services, one quick and one slow.","Certo. Temos dois serviços, um rápido e um lento.",["Ask the price and how long each one takes.","Pergunte o preço e quanto tempo cada um demora."],"How much are they, and how long do they take?","Quanto custam, e quanto tempo demoram?"],
+["Quick is thirty dollars, five days. Slow is twelve, three weeks.","O rápido são trinta dólares, cinco dias. O lento são doze, três semanas.",["Choose one and say why.","Escolha um e diga por quê."],"The slow one, please. It isn't very important.","O lento, por favor. Não é muito urgente."],
+["Fine. Now this form. Who is the box for?","Tudo bem. Agora o formulário. Para quem é a caixa?",["Say who it is for.","Diga para quem é."],"It's for my mother. Her name is Rosa Silva.","É para a minha mãe. O nome dela é Rosa Silva."],
+["Nice. And what's the address in Brazil?","Que bom. E qual é o endereço no Brasil?",["Give an address.","Informe um endereço."],"It's twenty Park Street, in Recife.","É Park Street, número vinte, em Recife."],
+["Sorry, it's so noisy here. Say that again?","Desculpe, está muito barulho aqui. Pode repetir?",["Say the address again, slowly.","Repita o endereço, devagar."],"No problem. Twenty Park Street, Recife, Brazil.","Sem problema. Park Street, número vinte, Recife, Brasil."]
+],
+"end":["Got it. Your box is going on a long trip. Next!","Anotado. Sua caixa vai fazer uma longa viagem. Próximo!"]
+}
+],
+"fluency":{
+"questions":[
+["What do you always have in your bag?","O que você sempre tem na bolsa ou na mochila?","My keys, my phone and way too much paper.","Minhas chaves, meu celular e papel demais."],
+["What do you often leave at home by mistake?","O que você vive esquecendo em casa?","My water bottle. It's always waiting by the door.","Minha garrafa de água. Ela sempre fica esperando na porta."],
+["Where do you keep your money at home?","Onde você guarda dinheiro em casa?","I can't tell you! It's in a very good box.","Não posso contar! Está numa caixa muito boa."],
+["Who helps you when you can't find your keys?","Quem ajuda você quando não acha as chaves?","My mom. She finds them in five seconds.","Minha mãe. Ela acha em cinco segundos."],
+["Do you always lock your front door?","Você sempre tranca a porta da frente?","Yes, and then I go back and check.","Tranco, e depois ainda volto para conferir."],
+["What's the strangest thing in your wallet?","Qual é a coisa mais estranha na sua carteira?","A tiny photo of my dog in a hat.","Uma fotinho do meu cachorro de chapéu."],
+["Is there a code on your phone?","Seu celular tem senha?","Sure. But my little brother knows it.","Claro. Mas meu irmão mais novo sabe qual é."],
+["Did you find anything good on the street this year?","Você achou alguma coisa boa na rua este ano?","Only one dollar. But I was really happy.","Só um dólar. Mas fiquei bem feliz."]
+],
+"talk":{
+"topic":["The day I lost something","O dia em que perdi uma coisa"],
+"points":[
+["What you lost and where","O que você perdeu e onde"],
+["How you felt and what you did","Como você se sentiu e o que fez"],
+["Where it was in the end, or what happened","Onde estava no fim, ou o que aconteceu"],
+["What you do differently now","O que você faz diferente agora"]
+],
+"useful":[
+["One day, I lost my...","Um dia, perdi..."],
+["I looked everywhere, but...","Procurei em todo lugar, mas..."],
+["I couldn't believe it!","Não dava para acreditar!"],
+["In the end,...","No fim,..."],
+["Now I always...","Agora eu sempre..."]
+],
+"model":"I'm Helen, I'm forty-five, and I live in Belo Horizonte. Last April I lost my wallet on a bus. My money, my cards and my license were inside. I called the bus station and I went to the police, but nobody had it. I was so sad! Two weeks later, there was a box at my door. In it was my wallet, with no money. But there was a note, too. It said, \"Sorry, I was very hungry. Your dog in the photo is beautiful.\" How could I be angry after that?",
+"modelPt":"Eu sou a Helen, tenho quarenta e cinco anos e moro em Belo Horizonte. Em abril passado perdi minha carteira num ônibus. Meu dinheiro, meus cartões e minha habilitação estavam dentro. Liguei para a rodoviária e fui à polícia, mas ninguém tinha achado. Fiquei muito chateada! Duas semanas depois, havia uma caixa na minha porta. Dentro dela estava a minha carteira, sem dinheiro. Mas também havia um bilhete. Dizia: \"Desculpe, eu estava com muita fome. O seu cachorro da foto é lindo.\" Como ficar com raiva depois disso?"
+}
+},
 "speak":{
-"teen":{"task":"You lost your backpack at school. Tell your teacher what happened.","pt":"Você perdeu a mochila na escola. Conte para o professor o que aconteceu.","ask":["You look worried. What happened?","Where did you leave it?","What was inside the bag?"],"model":"I lost my backpack. I think I left it by the door after lunch. I looked everywhere, but I didn't find it. My keys, my phone and my books were inside. I'm really worried, because my mom gave me that bag. Did anyone find it?","askPt":["Você parece preocupado. O que aconteceu?","Onde você deixou?","O que tinha dentro da mochila?"],"modelPt":"Perdi a minha mochila. Acho que deixei perto da porta depois do almoço. Procurei em todo lugar, mas não achei. Minhas chaves, meu celular e meus livros estavam dentro. Estou muito preocupada, porque foi a minha mãe que me deu aquela mochila. Alguém achou?"},
-"adult":{"task":"You left your phone in a taxi. Call the taxi company.","pt":"Você esqueceu o celular num táxi. Ligue para a empresa de táxi.","ask":["City Taxi, good evening. How can I help you?","Where did you sit, and where did you go?","What's your address? We can send it."],"model":"Good evening. I left my phone in your taxi an hour ago. I sat in the back seat, and the driver took me to the train station. The phone is black, and it has a red case. I'm very worried. Can you call the driver, please?","askPt":["City Taxi, boa noite. Como posso ajudar?","Onde você se sentou, e para onde você foi?","Qual é o seu endereço? Podemos mandar para você."],"modelPt":"Boa noite. Deixei meu celular no táxi de vocês há uma hora. Eu me sentei no banco de trás, e o motorista me levou à estação de trem. O celular é preto e tem uma capa vermelha. Estou muito preocupado. Pode ligar para o motorista, por favor?"},
+"teen":{
+"task":"You lost your backpack at school. Tell your teacher what happened.",
+"pt":"Você perdeu a mochila na escola. Conte para o professor o que aconteceu.",
+"ask":["You look worried. What happened?","Where did you leave it?","What was inside the bag?"],
+"model":"I lost my backpack. I think I left it by the door after lunch. I looked everywhere, but I didn't find it. My keys, my phone and my books were inside. I'm really worried, because my mom gave me that bag. Did anyone find it?",
+"askPt":["Você parece preocupado. O que aconteceu?","Onde você deixou?","O que tinha dentro da mochila?"],
+"modelPt":"Perdi a minha mochila. Acho que deixei perto da porta depois do almoço. Procurei em todo lugar, mas não achei. Minhas chaves, meu celular e meus livros estavam dentro. Estou muito preocupada, porque foi a minha mãe que me deu aquela mochila. Alguém achou?"
+},
+"adult":{
+"task":"You left your phone in a taxi. Call the taxi company.",
+"pt":"Você esqueceu o celular num táxi. Ligue para a empresa de táxi.",
+"ask":["City Taxi, good evening. How can I help you?","Where did you sit, and where did you go?","What's your address? We can send it."],
+"model":"Good evening. I left my phone in your taxi an hour ago. I sat in the back seat, and the driver took me to the train station. The phone is black, and it has a red case. I'm very worried. Can you call the driver, please?",
+"askPt":["City Taxi, boa noite. Como posso ajudar?","Onde você se sentou, e para onde você foi?","Qual é o seu endereço? Podemos mandar para você."],
+"modelPt":"Boa noite. Deixei meu celular no táxi de vocês há uma hora. Eu me sentei no banco de trás, e o motorista me levou à estação de trem. O celular é preto e tem uma capa vermelha. Estou muito preocupado. Pode ligar para o motorista, por favor?"
+},
 "role":["a person who lost a bag","a bus company worker","say what you lost, where you left it and what was inside"]
 },
-"write":["Write a message to a friend about something you lost.","Escreva uma mensagem para um amigo sobre uma coisa que você perdeu.","Hey! You can't call me today. I left my phone at a store this morning. I felt terrible! But I was lucky. A woman found it and called my mom. Everything is okay. I'm going to get it tonight. Don't send me anything before eight!","Ei! Hoje você não pode me ligar. Deixei meu celular numa loja de manhã. Fiquei muito mal! Mas tive sorte. Uma mulher achou e ligou para a minha mãe. Está tudo bem. Vou buscar hoje à noite. Não me mande nada antes das oito!"]
+"write":["Write a message to a friend about something you lost.","Escreva uma mensagem para um amigo sobre uma coisa que você perdeu.","Hey! You can't call me today. I left my phone at a store this morning. I felt terrible! But I was lucky. A woman found it and called my mom. Everything is okay. I'm going to get it tonight. Don't send me anything before eight!","Ei! Hoje você não pode me ligar. Deixei meu celular numa loja de manhã. Fiquei muito mal! Mas tive sorte. Uma mulher achou e ligou para a minha mãe. Está tudo bem. Vou buscar hoje à noite. Não me mande nada antes das oito!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"Don't ask about upstairs",
+"voice":"leo",
+"sofar":["This is the story of Omar, a summer job and a small bakery that is very quiet at night.","Esta é a história do Omar, de um emprego de verão e de uma pequena padaria que fica muito silenciosa à noite."],
+"text":[
+["I took the night job because I wanted a new phone. I told my mother it was for college. She looked at my old phone, then at me, and said, \"Of course it is.\"","Peguei o emprego noturno porque eu queria um celular novo. Disse para a minha mãe que era para a faculdade. Ela olhou para o meu celular velho, depois para mim, e disse: \"Claro que é.\""],
+["Carter's Bakery was on River Street in Millport, between the bank and the post office. Mrs. Carter opened the back door at ten. She was very small, her glasses were on her head, and there was flour on them.","A padaria Carter ficava na River Street, em Millport, entre o banco e o correio. A sra. Carter abriu a porta dos fundos às dez horas. Ela era pequena, os óculos estavam na cabeça, e havia farinha neles."],
+["\"Can you make bread?\" she asked.","\"Você sabe fazer pão?\", ela perguntou."],
+["\"No.\"","\"Não.\""],
+["\"Good. Then you don't have any bad ideas.\"","\"Ótimo. Então você não tem nenhuma ideia errada.\""],
+["There was a very big oven, and there was a long table. It was warm in there, like a bed in winter. Mrs. Carter showed me the work: make the dough, clean everything, wash the floor. At the end, I had to put new flour on the table for the morning, lock the door and go home at three.","Havia um forno enorme e uma mesa comprida. Lá dentro estava quentinho, como uma cama no inverno. A sra. Carter me mostrou o serviço: fazer a massa, limpar tudo, lavar o chão. No fim, eu tinha que colocar farinha nova na mesa para a manhã, trancar a porta e ir para casa às três."],
+["\"Do you have a question?\"","\"Você tem alguma pergunta?\""],
+["I looked up. There was a little square door in the ceiling, over the table. \"What's up there?\"","Olhei para cima. Havia uma portinha quadrada no teto, em cima da mesa. \"O que tem lá em cima?\""],
+["\"That's the one question you can't ask.\"","\"Essa é a única pergunta que você não pode fazer.\""],
+["My first night was long, but I did everything. At three I locked the door. At twenty after four I was in bed, and I couldn't find my wallet. My bank card was in it, and my ID, and eight dollars. I ran back.","Minha primeira noite foi longa, mas fiz tudo. Às três tranquei a porta. Às quatro e vinte eu estava na cama e não conseguia achar minha carteira. Meu cartão do banco estava nela, e a minha identidade, e oito dólares. Voltei correndo."],
+["The door was still locked. I opened it with my key and turned on the light. My wallet was on a chair. Great. Then I saw the table.","A porta ainda estava trancada. Abri com a minha chave e acendi a luz. Minha carteira estava numa cadeira. Ótimo. Aí eu vi a mesa."],
+["There was a picture in the flour. It was a big police officer in a car. He had a spoon in his hand, and he was giving milk to a very tiny cat. I knew him. It was Officer Kim, a man who never smiled.","Havia um desenho na farinha. Era um policial grandão dentro de um carro. Ele tinha uma colher na mão e estava dando leite para um gato bem pequenininho. Eu o conhecia. Era o policial Kim, um homem que nunca sorria."],
+["I looked at the floor. I washed it at two thirty, and it was still clean. There were no shoe marks. There was nobody in the closet and nobody behind the oven. The other door was locked too.","Olhei para o chão. Eu o tinha lavado às duas e meia, e ele ainda estava limpo. Não havia marcas de sapato. Não havia ninguém no armário nem atrás do forno. A outra porta também estava trancada."],
+["Mrs. Carter came in at five. She saw me, then she saw the table. She didn't ask, \"What's this?\" She took a wet cloth and cleaned off the police officer, the car and the cat.","A sra. Carter entrou às cinco. Ela me viu, depois viu a mesa. Não perguntou: \"O que é isso?\" Pegou um pano molhado e apagou o policial, o carro e o gato."],
+["\"Who was in here?\" I asked.","\"Quem esteve aqui?\", perguntei."],
+["\"Nobody,\" she said. \"Go to bed, Omar.\"","\"Ninguém\", ela disse. \"Vá dormir, Omar.\""],
+["Her hand was shaking. I didn't go. I sat by the window with a hot roll until eight, when Officer Kim came in for his coffee. Something inside his jacket said, \"Meow.\"","A mão dela estava tremendo. Eu não fui. Fiquei sentado perto da janela com um pãozinho quente até as oito, quando o policial Kim entrou para tomar o café dele. Alguma coisa dentro da jaqueta dele fez: \"Miau.\""]
+],
+"words":[
+["bakery","padaria","a shop that makes and sells bread"],
+["oven","forno","a very hot box for baking food"],
+["dough","massa","flour and water before it is bread"],
+["flour","farinha","the white powder that you make bread with"],
+["ceiling","teto","the top of a room, over your head"],
+["wash the floor","lavar o chão","clean the place where you walk with water"]
+],
+"quiz":[
+["Why did Omar really take the job?",["He wanted a new phone","He wanted to be a baker","He had to pay for college"],"Por que o Omar realmente pegou o emprego?",0],
+["What can't Omar ask about?",["The place above the table","The money that he gets","The other people in town"],"Sobre o que o Omar não pode perguntar?",8],
+["Why did Omar go back to the bakery?",["His wallet wasn't at home","His key was in the door","The light was still on"],"Por que o Omar voltou à padaria?",9],
+["What was strange about the floor?",["It didn't have any shoe marks","It was wet near the closet","It had a lot of flour on it"],"O que havia de estranho no chão?",12],
+["What does the sound at eight show?",["The picture told something true","Mrs. Carter has a cat at home","Officer Kim doesn't like coffee"],"O que o som das oito horas mostra?",16]
+],
+"next":["Who made the picture, and how did they get in?","Quem fez o desenho, e como entrou?"]
+}
 }

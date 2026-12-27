@@ -1,31 +1,84 @@
 {
 "id":"b2-11",
-"can":[["answer the hard questions in a job interview","responder às perguntas difíceis de uma entrevista de emprego"],["say what you're good at and what you managed to do","dizer no que você é bom e o que conseguiu fazer"],["talk about your weaknesses without hurting your chances","falar dos seus pontos fracos sem se prejudicar"]],
+"voices":{"wa":"grace","fm":"walter"},
+"can":[
+["answer the hard questions in a job interview","responder às perguntas difíceis de uma entrevista de emprego"],
+["say what you're good at and what you managed to do","dizer no que você é bom e o que conseguiu fazer"],
+["talk about your weaknesses without hurting your chances","falar dos seus pontos fracos sem se prejudicar"]
+],
+"first":24,
 "words":[
-["strength","ponto forte; força","Her greatest strength is that she listens.","something you are very good at"],
-["weakness","ponto fraco","Chocolate is my biggest weakness.","something you are not good at or can't resist"],
-["achievement","conquista, realização","Learning to swim at fifty was a real achievement.","something difficult you did well"],
-["challenge","desafio","Cooking for thirty people was a big challenge.","something hard that tests you"],
-["background","formação, histórico","He has a background in music, so he has a good ear.","your past studies, work and life"],
-["candidate","candidato","There were eight candidates for one job.","a person who wants a job or position"],
-["qualification","qualificação, diploma","You need a teaching qualification to work at this school.","an exam or training that shows you can do something"],
-["deal with","lidar com","Nurses have to deal with worried families every day.","to take care of a problem or person"],
-["handle","dar conta de, lidar com","Can you handle the phones while I'm out?","to manage a task or situation"],
-["meet a deadline","cumprir um prazo","It's hard to meet a deadline when the computer keeps crashing.","to finish on time"],
-["under pressure","sob pressão","A goalkeeper has to stay calm under pressure.","when there is stress and little time"],
-["take the lead","tomar a frente, liderar","When nobody knew what to do, Sara took the lead.","to guide others and start the action"],
-["teamwork","trabalho em equipe","Moving that piano took real teamwork.","people working well together"],
-["motivated","motivado","I'm more motivated when I can see results.","wanting to work hard at something"],
-["flexible","flexível","My hours are flexible, so I can start at ten.","able to change easily"],
-["salary","salário","The salary is paid on the fifth of each month.","money you get regularly for your job"],
-["reference","referência (de emprego)","My old boss agreed to give me a reference.","a person or letter that says you are good"],
-["take on","assumir (tarefa); contratar","I can't take on more work this week.","to accept a job or responsibility"],
-["bring to the table","agregar, ter a oferecer","She has a lot to bring to the table, like ten years in sales.","to offer something useful to a group"],
-["think outside the box","pensar fora da caixa","We have no money, so we need to think outside the box.","to find unusual, creative ideas"],
-["go the extra mile","fazer além do esperado","The waiter went the extra mile and found us a cake.","to do more than people expect"],
-["follow up","dar retorno, fazer acompanhamento","If they don't answer in a week, follow up with an email.","to contact again or continue something"],
-["learn on the job","aprender na prática","I didn't know how to use the machine, but I learned on the job.","to learn while you are working"],
-["opening","vaga","There's an opening for a driver at our company.","a job that is free"]
+["strength","ponto forte; força","Her greatest strength is that she listens.","something you are very good at","O maior ponto forte dela é que ela sabe ouvir."],
+["weakness","ponto fraco","Chocolate is my biggest weakness.","something you are not good at or can't resist","Chocolate é o meu maior ponto fraco."],
+["achievement","conquista, realização","Learning to swim at fifty was a real achievement.","something difficult you did well","Aprender a nadar aos cinquenta anos foi uma verdadeira conquista."],
+["challenge","desafio","Cooking for thirty people was a big challenge.","something hard that tests you","Cozinhar para trinta pessoas foi um grande desafio."],
+["background","formação, histórico","He has a background in music, so he has a good ear.","your past studies, work and life","Ele tem formação em música, então tem um bom ouvido."],
+["candidate","candidato","There were eight candidates for one job.","a person who wants a job or position","Havia oito candidatos para um emprego."],
+["qualification","qualificação, diploma","You need a teaching qualification to work at this school.","an exam or training that shows you can do something","Você precisa de uma qualificação de professor para trabalhar nesta escola."],
+["deal with","lidar com","Nurses have to deal with worried families every day.","to take care of a problem or person","Enfermeiros têm que lidar com famílias preocupadas todos os dias."],
+["handle","dar conta de, lidar com","Can you handle the phones while I'm out?","to manage a task or situation","Você dá conta dos telefones enquanto eu estiver fora?"],
+["meet a deadline","cumprir um prazo","It's hard to meet a deadline when the computer keeps crashing.","to finish on time","É difícil cumprir um prazo quando o computador fica travando."],
+["under pressure","sob pressão","A goalkeeper has to stay calm under pressure.","when there is stress and little time","Um goleiro tem que manter a calma sob pressão."],
+["take the lead","tomar a frente, liderar","When nobody knew what to do, Sara took the lead.","to guide others and start the action","Quando ninguém sabia o que fazer, a Sara tomou a frente."],
+["teamwork","trabalho em equipe","Moving that piano took real teamwork.","people working well together","Mudar aquele piano de lugar exigiu um verdadeiro trabalho em equipe."],
+["motivated","motivado","I'm more motivated when I can see results.","wanting to work hard at something","Eu fico mais motivada quando consigo ver resultados."],
+["flexible","flexível","My hours are flexible, so I can start at ten.","able to change easily","Meus horários são flexíveis, então posso começar às dez."],
+["salary","salário","The salary is paid on the fifth of each month.","money you get regularly for your job","O salário é pago no dia cinco de cada mês."],
+["reference","referência (de emprego)","My old boss agreed to give me a reference.","a person or letter that says you are good","Meu antigo chefe concordou em me dar uma referência."],
+["take on","assumir (tarefa); contratar","I can't take on more work this week.","to accept a job or responsibility","Não posso assumir mais trabalho nesta semana."],
+["bring to the table","agregar, ter a oferecer","She has a lot to bring to the table, like ten years in sales.","to offer something useful to a group","Ela tem muito a agregar, como dez anos de experiência em vendas."],
+["think outside the box","pensar fora da caixa","We have no money, so we need to think outside the box.","to find unusual, creative ideas","A gente não tem dinheiro, então precisa pensar fora da caixa."],
+["go the extra mile","fazer além do esperado","The waiter went the extra mile and found us a cake.","to do more than people expect","O garçom fez além do esperado e arranjou um bolo para a gente."],
+["follow up","dar retorno, fazer acompanhamento","If they don't answer in a week, follow up with an email.","to contact again or continue something","Se eles não responderem em uma semana, mande um e-mail cobrando um retorno."],
+["learn on the job","aprender na prática","I didn't know how to use the machine, but I learned on the job.","to learn while you are working","Eu não sabia usar a máquina, mas aprendi na prática, trabalhando."],
+["opening","vaga","There's an opening for a driver at our company.","a job that is free","Tem uma vaga para motorista na nossa empresa."],
+["anger","raiva","The coach's face turned red with anger when we all showed up late.","the strong feeling of being mad","O rosto do técnico ficou vermelho de raiva quando todos chegamos atrasados."],
+["league","liga, campeonato","Our office team is last in the league, but first in snacks.","a group of teams that compete","O time do escritório é o último da liga, mas o primeiro nos lanches."],
+["producer","produtor","The producer is yelling in my headphones that we're live in ten seconds.","the person who organizes a show or film","O produtor está gritando no meu fone que entramos ao vivo em dez segundos."],
+["halfway","na metade","We were only halfway through the race when my shoe came off.","at the middle point","A gente estava só na metade da corrida quando meu tênis saiu."],
+["brake","frear","If the dog runs out, brake gently or the cake will fly.","to make a vehicle slow down","Se o cachorro atravessar, freie com calma ou o bolo vai voar."],
+["complaint","reclamação","We've had a complaint: a customer found your sandwich in her package.","a statement that someone is unhappy","Recebemos uma reclamação: uma cliente achou o seu sanduíche no pacote dela."],
+["victory","vitória","After eleven defeats, our first victory felt like the World Cup.","a win","Depois de onze derrotas, nossa primeira vitória pareceu a Copa do Mundo."],
+["confidence","confiança","She walked into the interview with such confidence that they thought she was the boss.","the belief that you can do things well","Ela entrou na entrevista com tanta confiança que acharam que ela era a chefe."],
+["legend","lenda","The man who fixed the printer on Friday night is now an office legend.","a very famous and admired person or story","O homem que consertou a impressora na sexta à noite agora é uma lenda no escritório."],
+["overnight","da noite para o dia","Nobody gets good at the violin overnight, especially not my neighbor.","very suddenly, in one night","Ninguém fica bom no violino da noite para o dia, muito menos meu vizinho."],
+["cage","gaiola, jaula","Who left the hamster's cage open before the team meeting?","a box with bars for keeping animals","Quem deixou a gaiola do hamster aberta antes da reunião da equipe?"],
+["management","gerência, diretoria","Management says there's no money for chairs, and they've just bought a fountain.","the people who run a company","A gerência diz que não há dinheiro para cadeiras, e acabou de comprar um chafariz."],
+["profile","perfil","Update your profile picture: you can't apply for jobs dressed as a banana.","a short public description of a person","Troque a foto do perfil: não dá para se candidatar a vagas fantasiado de banana."],
+["stretch","alongar-se","Always stretch before the game, or your legs will complain tomorrow.","to make your muscles longer before exercise","Sempre se alongue antes do jogo, ou suas pernas vão reclamar amanhã."],
+["steady","firme, constante","Keep the camera steady! We're filming the winning goal.","not shaking or changing","Segure a câmera firme! Estamos filmando o gol da vitória."],
+["facility","instalação, complexo","The new sports facility has a pool, a gym and no parking.","a building made for a certain activity","O novo complexo esportivo tem piscina, academia e nenhum estacionamento."],
+["session","sessão","Our first training session ended with everyone lying on the grass.","a period spent on one activity","Nossa primeira sessão de treino terminou com todo mundo deitado na grama."],
+["invest","investir","If we invest more time in practice, we might even score.","to put in money or effort to get something later","Se investirmos mais tempo no treino, talvez a gente até marque um ponto."],
+["establish","estabelecer","We need to establish some ground rules before anyone touches the microphone.","to set up something that will last","Precisamos estabelecer algumas regras antes que alguém encoste no microfone."],
+["twist","torcer","Be careful on those stairs, or you'll twist your knee.","to turn and hurt a joint","Cuidado nessa escada, ou você vai torcer o joelho."],
+["stable","estável","Check that the ladder is stable before you climb it.","not likely to move, change or end","Veja se a escada está estável antes de subir."],
+["fighter","lutador","The fighter was huge and fierce, and then he asked for chamomile tea.","a person who boxes or fights","O lutador era enorme e bravo, e aí pediu um chá de camomila."],
+["temporary","temporário","It's only a temporary job, for the three weeks of the festival.","lasting a short time","É só um trabalho temporário, durante as três semanas do festival."],
+["permanent","permanente, efetivo","After six months on trial, they offered me a permanent contract.","meant to last with no end date","Depois de seis meses de experiência, me ofereceram um contrato efetivo."],
+["creation","criação","This salad is my own creation, so please pretend to enjoy it.","something that someone has made","Esta salada é criação minha, então por favor finja que está gostando."],
+["labor","mão de obra","The paint was cheap, but the labor cost three times as much.","work, especially paid physical work","A tinta foi barata, mas a mão de obra custou três vezes mais."],
+["float","boiar, flutuar","In the team building exercise, our homemade raft was supposed to float.","to stay on top of water","Na atividade de equipe, nossa jangada caseira era para flutuar."],
+["permanently","permanentemente, de vez","The old gym is permanently closed, so stop knocking.","for all time","A academia antiga está fechada de vez, então pare de bater."],
+["angle","ângulo","From this angle it looks like we won.","the direction you look from","Deste ângulo parece que a gente ganhou."],
+["sympathy","compaixão, solidariedade","I have no sympathy for people who reply all to two hundred coworkers.","a feeling of being sorry for someone","Não tenho nenhuma compaixão por quem clica em responder a todos para duzentos colegas."],
+["impressive","impressionante","Your sales numbers are impressive. Is your mother buying everything?","making you admire it","Seus números de vendas são impressionantes. É sua mãe que está comprando tudo?"],
+["injury","lesão","He's out for the season with a knee injury.","damage to the body","Ele está fora da temporada por causa de uma lesão no joelho."],
+["patience","paciência","It takes a lot of patience to teach your boss to share a screen.","the ability to wait calmly","É preciso muita paciência para ensinar o chefe a compartilhar a tela."],
+["resist","resistir","I can't resist free food, so put the meeting donuts far away from me.","to stop yourself from taking or doing something","Não consigo resistir a comida de graça, então ponha os donuts da reunião longe de mim."],
+["furious","furioso","The captain was furious when the goalkeeper stopped to answer his phone.","extremely angry","O capitão ficou furioso quando o goleiro parou para atender o celular."],
+["basis","base, regime","We take turns making coffee on a weekly basis, except for Mike.","the way or system in which something is done","A gente se reveza para fazer café em regime semanal, menos o Mike."],
+["critical","crítico, decisivo","This is the critical moment: one point down and six seconds left.","very important for the result","Este é o momento decisivo: um ponto atrás e seis segundos no relógio."],
+["painful","doloroso","Watching the video of our own match was painful.","causing pain or embarrassment","Assistir ao vídeo do nosso próprio jogo foi doloroso."],
+["track record","histórico (profissional)","With your track record of losing keys, you can't be in charge of the office.","everything you've done well or badly so far","Com o seu histórico de perder chaves, você não pode ser o responsável pelo escritório."],
+["hit the ground running","já chegar produzindo","We need someone who can hit the ground running, because the event's tomorrow.","to start a job fast and well","Precisamos de alguém que já chegue produzindo, porque o evento é amanhã."],
+["people skills","jeito com as pessoas","He's brilliant with numbers, but his people skills stop at grunting.","the ability to deal well with others","Ele é brilhante com números, mas o jeito com as pessoas se resume a resmungar."],
+["team player","alguém que joga pelo time","A real team player passes the ball, even to me.","someone who works well with others","Alguém que joga pelo time de verdade passa a bola, até para mim."],
+["learning curve","curva de aprendizado","The new cash register has a steep learning curve, so be nice to me.","how long it takes to learn something","A nova caixa registradora tem uma curva de aprendizado difícil, então tenha dó de mim."],
+["pull your weight","fazer a sua parte","If you want pizza with us, you have to pull your weight.","to do your share of the work","Se quer pizza com a gente, tem que fazer a sua parte."],
+["give it your all","dar tudo de si","It's the last game, so go out there and give it your all!","to try as hard as you can","É o último jogo, então entrem lá e deem tudo de si!"],
+["a tough call","uma decisão difícil","Fire the funny one or the one who works? That's a tough call.","a hard decision","Demitir o engraçado ou o que trabalha? É uma decisão difícil."],
+["notice period","aviso prévio","My notice period is a month, so I can't start on Monday.","the time you keep working after saying you'll leave","Meu aviso prévio é de um mês, então não posso começar na segunda."]
 ],
 "chunks":[
 ["Tell me about yourself.","Fale um pouco sobre você."],
@@ -64,12 +117,20 @@
 ["What job is Nina practicing for?",["Producer at a radio station","Manager of the café","Tea seller"],""],
 ["Which weakness does Grace accept?",["Taking on too much","Being a perfectionist","Arriving late"],""],
 ["What did Nina do wrong about money?",["She didn't name a figure.","She asked for too much.","She refused to talk about it."],""]
-]},
+]
+},
 "pattern":{
 "name":"good at doing, succeed in doing, manage to do",
 "en":"After a preposition, use -ing: good at cooking, interested in working, succeed in selling. Manage is different: it takes to + verb and means you did something difficult.",
 "pt":"Depois de preposição (at, in, of, for, about) o verbo leva -ing: good at cooking. Succeed in doing é \"conseguir fazer\". Manage to do também é \"conseguir\", mas com to e verbo simples, e costuma indicar que foi difícil. Para o passado, I managed to é melhor que I could quando foi uma vez só.",
-"table":[["I'm good at solving problems.","Eu sou bom em resolver problemas."],["I'm not very good at saying no.","Não sou muito bom em dizer não."],["She succeeded in selling the car.","Ela conseguiu vender o carro."],["We managed to finish on time.","A gente conseguiu terminar a tempo."],["I'm interested in learning more.","Tenho interesse em aprender mais."],["Thank you for seeing me.","Obrigado por me receber."]],
+"table":[
+["I'm good at solving problems.","Eu sou bom em resolver problemas."],
+["I'm not very good at saying no.","Não sou muito bom em dizer não."],
+["She succeeded in selling the car.","Ela conseguiu vender o carro."],
+["We managed to finish on time.","A gente conseguiu terminar a tempo."],
+["I'm interested in learning more.","Tenho interesse em aprender mais."],
+["Thank you for seeing me.","Obrigado por me receber."]
+],
 "traps":[
 ["I'm good in to cook.","I'm good at cooking.","\"Bom em\" é good at, e o verbo leva -ing."],
 ["Last week, after three interviews, I could get the job.","Last week, after three interviews, I managed to get the job.","Para algo difícil que deu certo uma vez no passado, use managed to, não could."],
@@ -86,12 +147,151 @@
 ["Thank you for ___ my questions.",["answering","answer","to answer"]],
 ["They ___ in selling all the tickets.",["succeeded","managed","could"]],
 ["I look forward to ___ from you.",["hearing","hear","heard"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"honesty, leadership, careless, rebuild",
+"en":"Small pieces build new words. Un- and dis- mean the opposite, mis- means wrongly, re- means again and over- means too much. At the end, -less means without, -ness turns an adjective into a noun, and -ship names a relationship or a skill.",
+"pt":"Com poucos pedaços você multiplica o vocabulário. Un- e dis- dão o contrário, como os nossos in- e des-; mis- é fazer errado; re- é fazer de novo; over- é demais. No fim da palavra, -less é sem, -ness transforma adjetivo em substantivo e -ship dá ideia de relação ou de capacidade, como leadership, liderança. Cuidado: o nosso in- nem sempre vira in-. Impaciente é impatient, desonesto é dishonest.",
+"table":[
+["It was an unfair decision.","Foi uma decisão injusta."],
+["I hate being dishonest with the team.","Detesto ser desonesto com a equipe."],
+["You misunderstood the coach.","Você entendeu mal o técnico."],
+["We had to rebuild the whole profile.","Tivemos que refazer o perfil inteiro."],
+["Don't overwork yourself.","Não trabalhe demais."],
+["That was a careless mistake.","Foi um erro por descuido."],
+["Her kindness surprised everybody.","A gentileza dela surpreendeu todo mundo."],
+["She's known for her leadership.","Ela é conhecida pela liderança."]
+],
+"traps":[
+["The new manager is unhonest.","The new manager is dishonest.","Com honest o prefixo é dis-."],
+["The coach is very inpatient today.","The coach is very impatient today.","Antes de p, o in- vira im-: impatient."],
+["He's a great player, but he has no discipline and no responsibleness.","He's a great player, but he has no discipline and no responsibility.","O substantivo de responsible é responsibility. Nem todo adjetivo usa -ness."]
+],
+"drills":[
+["The referee was so ___ that both teams complained.",["unfair","disfair","infair"]],
+["I'm sorry, I ___ your name and called you Brian for a week.",["misheard","unheard","overheard of"]],
+["The video didn't save, so we had to ___ it.",["redo","overdo","misdo to"]],
+["He left the gate open again. How ___ can you be?",["careless","uncareful of","carefreeness"]],
+["Thanks for your ___. I really needed to hear the truth.",["honesty","honestness","honest"]],
+["Our ___ goes back to the days when we shared a locker.",["friendship","friendness","friendless"]],
+["She's so ___ that she taps her pen while you're still talking.",["impatient","inpatient","unpatient"]],
+["If you train six hours a day, you'll ___ your muscles.",["overwork","workover","overworking to"]],
+["The team ___ with the coach about the last change.",["disagreed","unagreed","misagreed"]],
+["The ___ in the locker room after we lost was painful.",["sadness","sadship","sadless"]],
+["Three shifts in one day? Those poor nurses are completely ___.",["overworked","workless","reworked"]],
+["Without good ___, even a team of legends falls apart.",["management","managing of","manager"]]
+],
+"change":[
+{
+"do":["Say the opposite with a small piece at the beginning.","Diga o contrário com um prefixo."],
+"items":[
+["The ladder is stable.",["The ladder is unstable."]],
+["I like the new uniform.",["I dislike the new uniform."]],
+["Our captain is very patient.",["Our captain is very impatient."]]
+]
+},
+{
+"do":["Say it with one word ending in -less or one beginning with re- or over-. Keep the rest.","Troque a parte por uma palavra com -less, re- ou over-. Mantenha o resto."],
+"items":[
+["The advice was without any use.",["The advice was useless."]],
+["We need to write the plan again.",["We need to rewrite the plan."]],
+["I think they paid too much for the van.",["I think they overpaid for the van."]]
+]
+}
+],
+"oral":{
+"do":["Agree, and use the noun: I love his...","Concorde usando o substantivo: I love his..."],
+"items":[
+["He's so kind.","I love his kindness.","Adoro a gentileza dele."],
+["He's so honest.","I love his honesty.","Adoro a honestidade dele."],
+["He's so confident.","I love his confidence.","Adoro a confiança dele."],
+["He's so creative.","I love his creativity.","Adoro a criatividade dele."],
+["He's so patient.","I love his patience.","Adoro a paciência dele."],
+["He's so enthusiastic.","I love his enthusiasm.","Adoro o entusiasmo dele."],
+["He's so generous.","I love his generosity.","Adoro a generosidade dele."],
+["He's so calm.","I love his calmness.","Adoro a calma dele."]
+]
+}
+},
+{
+"name":"I trained them; as a result, we won",
+"en":"These linkers show how two ideas are connected. What's more adds an argument, as a result and therefore give the result, and otherwise says what happens if not. Therefore is formal. They usually start a new sentence and have a comma after them. Otherwise often has no comma.",
+"pt":"São as palavras que dão cara de texto e de entrevista. What's more é além disso; as a result, como resultado; therefore, portanto, mais formal; otherwise, senão, caso contrário. A diferença para o português é a pontuação: entre duas frases completas, o inglês usa ponto ou ponto e vírgula antes delas, e não só uma vírgula (com otherwise, na conversa do dia a dia, a vírgula também aparece). E then não quer dizer portanto. Além disso também não é besides of this.",
+"table":[
+["I speak Spanish. What's more, I've lived in Peru.","Falo espanhol. Além disso, já morei no Peru."],
+["He trained every day. As a result, he made the team.","Ele treinou todo dia. Como resultado, entrou no time."],
+["Send it today; otherwise you'll miss the deadline.","Mande hoje; senão você perde o prazo."],
+["The post is permanent. Therefore, the process is long.","A vaga é efetiva. Portanto, o processo é longo."],
+["We lost two players. As a result, I played all game.","Perdemos dois jogadores. Por isso joguei o jogo todo."],
+["It's a tough job. What's more, the pay is low.","É um trabalho puxado. Além disso, o salário é baixo."],
+["Wear a helmet. Otherwise, you can't train.","Use capacete. Caso contrário, não pode treinar."]
+],
+"traps":[
+["The job is near my home. Besides of this, it pays well.","The job is near my home. What's more, it pays well.","Besides of this não existe: what's more ou besides."],
+["I missed the interview, then I didn't get the job.","I missed the interview. As a result, I didn't get the job.","Then indica só a sequência no tempo. Para consequência, as a result."],
+["Hurry up, in the contrary we'll miss the bus.","Hurry up, otherwise we'll miss the bus.","Caso contrário é otherwise."]
+],
+"drills":[
+["Stretch before the game; ___ you might get injured.",["otherwise","therefore","what's more"]],
+["Our goalkeeper broke her finger. ___, the captain had to take her place.",["As a result","Otherwise","What's more"]],
+["He's always on time. ___, he brings coffee for the whole team.",["What's more","Otherwise","As a result of"]],
+["The company has no permanent positions. ___, all contracts end in June.",["Therefore","Otherwise","Although"]],
+["You'd better give your notice today, ___ you'll have to stay another month.",["otherwise","therefore","as a result of"]],
+["We won ___ a great pass in the last second.",["thanks to","therefore","because"]],
+["The coach praised us, ___ we'd lost.",["even though","what's more","otherwise"]],
+["I applied too late. ___, I didn't even get an interview.",["As a result","Because of","Otherwise"]],
+["The bus broke down. ___ result, half the team arrived after halftime.",["As a","Like a","For the"]],
+["She has a great track record. ___ more, she's easy to work with.",["What's","That's of","It"]],
+["A: Why can't I skip the training session? B: ___, you won't play on Sunday.",["Otherwise","Therefore","What's more"]],
+["He isn't good at ___ orders, so he started his own business.",["taking","take","to take"]]
+],
+"change":[
+{
+"do":["Join them with As a result. Write two sentences.","Junte com As a result, em duas frases."],
+"items":[
+["We practiced a lot. We improved.",["We practiced a lot. As a result, we improved."]],
+["The manager resigned. Everything was delayed.",["The manager resigned. As a result, everything was delayed."]],
+["I slept through my alarm. I missed the session.",["I slept through my alarm. As a result, I missed the session."]]
+]
+},
+{
+"do":["Say it with otherwise. Start with the order.","Diga com otherwise. Comece pela ordem."],
+"items":[
+["If you don't sign today, you'll lose the place. Sign today...",["Sign today, otherwise you'll lose the place.","Sign today; otherwise, you'll lose the place.","Sign today. Otherwise, you'll lose the place."]],
+["If you don't rest, you'll hurt your knee again. Rest...",["Rest, otherwise you'll hurt your knee again.","Rest; otherwise, you'll hurt your knee again.","Rest. Otherwise, you'll hurt your knee again."]],
+["If you don't call her, she'll worry. Call her...",["Call her, otherwise she'll worry.","Call her; otherwise, she'll worry.","Call her. Otherwise, she'll worry."]]
+]
+}
+],
+"oral":{
+"do":["Say what will happen if we don't. Start with: Otherwise...","Diga o que acontece se a gente não fizer. Comece com: Otherwise..."],
+"items":[
+["Why should we leave now? Think of the word late.","Otherwise, we'll be late.","Senão a gente vai se atrasar."],
+["Why should we practice? Think of the word lose.","Otherwise, we'll lose.","Senão a gente vai perder."],
+["Why should we book today? Think of the words no room.","Otherwise, there'll be no room.","Senão não vai ter lugar."],
+["Why should we eat first? Think of the word hungry.","Otherwise, we'll be hungry.","Senão a gente vai ficar com fome."],
+["Why should we take a map? Think of the words get lost.","Otherwise, we'll get lost.","Senão a gente vai se perder."],
+["Why should we ask the coach? Think of the word angry.","Otherwise, the coach will be angry.","Senão o técnico vai ficar bravo."],
+["Why should we wear jackets? Think of the words catch a cold.","Otherwise, we'll catch a cold.","Senão a gente vai pegar um resfriado."],
+["Why should we save the file? Think of the word again.","Otherwise, we'll have to do it again.","Senão a gente vai ter que fazer de novo."]
+]
+}
+}
+],
 "sound":{
 "name":"Three consonants and more",
 "en":"English often puts several consonants together: strengths, asked, months. Keep them together and don't add a vowel.",
 "pt":"Não coloque \"i\" no meio para facilitar: não é \"ésquidi\" nem \"mânfissi\". Em asked, o k quase some e sobra \"ést\". Em months, encoste a língua nos dentes e passe direto para o s. Comece devagar e vá juntando os sons.",
-"pairs":[["strength","strengths"],["ask","asked"],["text","texts"],["month","months"],["task","tasks"],["project","projects"]],
+"pairs":[
+["strength","strengths"],
+["ask","asked"],
+["text","texts"],
+["month","months"],
+["task","tasks"],
+["project","projects"]
+],
 "say":["Six months.","I asked twice.","She texts me about tasks.","What are your strengths and weaknesses?","He asked about the projects we finished in the last twelve months."]
 },
 "story":{
@@ -108,11 +308,441 @@
 ["How did she understand the question about fish?",["As a test of creative thinking","As a joke about her boots","As a question about lunch"],""],
 ["When did she discover the mistake?",["When they called with the offer","On her first day","During the first question"],""],
 ["Why did she accept?",["She didn't want to be rude.","The salary was high.","She had no other offers."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"sports commentary",
+"title":"Fifty seconds, one odd change",
+"intro":["Two people are commentating on the last minute of a wheelchair basketball final. The home coach does something strange. Find out why.","Duas pessoas narram o último minuto de uma final de basquete em cadeira de rodas. A treinadora do time da casa faz uma coisa estranha. Descubra por quê."],
+"people":{"Commentator":"sam","Expert":"kate"},
+"before":[
+["league","liga, campeonato"],
+["coach","treinadora, treinador"],
+["bench","banco de reservas"],
+["track record","histórico de resultados"],
+["title","título"]
+],
+"lines":[
+["Commentator","Fifty seconds left in the league final! Harbor Hawks sixty, River City sixty-one. I can't feel my hands, Kate.",""],
+["Expert","Breathe, mate. Harbor's got the ball, and they've got Marco Diaz. Thirty-two points tonight. Give it to Marco and go home.",""],
+["Commentator","Time out! Coach Turner wants a word. And... hang on. Marco's heading to the bench.",""],
+["Expert","No. No way. Is he injured?",""],
+["Commentator","He doesn't look injured. He looks furious.",""],
+["Expert","I would be too! Who's coming on?",""],
+["Commentator","Number fifteen. Let me find her. Julia Lee. Seventeen years old, joined in September.",""],
+["Expert","How many points this season?",""],
+["Commentator","Um... none.",""],
+["Expert","None as in none?",""],
+["Commentator","She's taken two shots all year. Both missed.",""],
+["Expert","I'm sorry, I like Turner, she's got a great track record, but this is the worst call I've seen in ten years.",""],
+["Commentator","Maybe she's saving Marco for something.",""],
+["Expert","For what? There is no something! This is the something!",""],
+["Commentator","Play restarts. Forty-five seconds. Parker to Silva, Silva back to Parker. And Lee is... where is Lee?",""],
+["Expert","She's parked in the corner. Look at her. Just sitting there.",""],
+["Commentator","River City aren't even watching her.",""],
+["Expert","Why would they? They've got the same numbers we have. Never scores, so leave her and put two players on Parker.",""],
+["Commentator","Thirty seconds. Parker's trapped! He throws it to Silva, Silva shoots... it's off the rim!",""],
+["Expert","Rebound! Get it, get it!",""],
+["Commentator","Silva's got it! Harbor keeps the ball! Twenty seconds!",""],
+["Expert","Now look at River City. All five of them, around Parker and Silva. Nobody's within a mile of the kid.",""],
+["Commentator","Wait, Kate. She's not looking at the ball. She's looking at the floor.",""],
+["Expert","She's checking her spot. She's got her front wheel right on a little bit of tape.",""],
+["Commentator","Tape? Ten seconds! Silva sees her! He sends it right across the court!",""],
+["Expert","Catch it, sweetheart, catch it...",""],
+["Commentator","She's got it. Five seconds. No one near her. She takes her time...",""],
+["Expert","Don't take your time!",""],
+["Commentator","She shoots! ...It's in! It's in! Sixty-two, sixty-one! Harbor wins the title!",""],
+["Expert","I don't believe it! I do not believe what I've just seen!",""],
+["Commentator","And the first one out on the floor, spinning in circles, is Marco Diaz.",""],
+["Expert","He doesn't look furious now.",""],
+["Commentator","Our reporter's passing me a note from the coach. Listen to this. Lee has stayed after every session since September.",""],
+["Commentator","One shot. Only that one, from that corner. Around two hundred times a day.",""],
+["Expert","Two hundred? And never tried it in a match?",""],
+["Commentator","Turner told her not to. She didn't want any other team to find out.",""],
+["Expert","So all season those zeros were, what, part of the plan?",""],
+["Commentator","The note says, quote, I've been waiting since September for somebody to ignore her.",""],
+["Expert","Right. I'd like to take back the worst call in ten years.",""],
+["Commentator","It's on tape, Kate.",""],
+["Expert","Of course it is. What's the kid saying down there?",""],
+["Commentator","She says her arms were shaking so badly that she couldn't see the basket.",""],
+["Expert","Then what was she aiming at?",""],
+["Commentator","She says, \"I didn't need to see it. I know where it lives.\"",""]
+],
+"gist":[
+["What does the expert think of the coach's change at first?",["It's a terrible mistake.","It's a clever surprise.","It's a normal safety rule."],"O que a comentarista especialista acha da mudança no começo?"],
+["Why does the change work?",["The other team doesn't bother to watch the new player.","The new player is faster than everybody on the court.","The best player comes back on for the final seconds."],"Por que a mudança dá certo?"]
+],
+"detail":[
+["Who is taken off with fifty seconds left?",["The player who has scored the most","The player who has just joined","A player who has hurt his arm"],"Quem sai faltando cinquenta segundos?",0,5],
+["What do we hear about Julia Lee?",["She hasn't scored a point all season.","She has been in the team for years.","She usually scores from a long way."],"O que ficamos sabendo sobre a Julia Lee?",6,13],
+["Why do River City leave her alone?",["Their information says she never scores.","They can't see her behind the other players.","She's too far from the court to get the ball."],"Por que o River City a deixa sozinha?",14,21],
+["What is Lee looking for on the floor?",["A piece of tape that shows her spot","A part that has dropped off her chair","A line where the other team can't go"],"O que a Lee está procurando no chão?",22,27],
+["What has Lee been doing since September?",["Practicing one single shot after training","Watching videos of the River City players","Playing secret matches for another team"],"O que a Lee vem fazendo desde setembro?",31,37],
+["What does the expert do at the end?",["She takes back what she said about the coach.","She asks for the recording to be deleted.","She says the kid was just very lucky."],"O que a especialista faz no final?",36,43]
+],
+"catch":[
+[2,"wants a word"],
+[11,"I've seen"],
+[17,"leave her and"],
+[23,"got her front"],
+[37,"I've been waiting"],
+[42,"was she aiming at"]
+],
+"fast":[
+[1,"Give it to Marco","guí-vit-ta-már-cou","Give it sai junto, e o t de it se funde com o de to."],
+[3,"Is he injured","i-zi-ín-djard","O h de he costuma sumir dentro da frase, e is se liga no e."],
+[14,"Parker to Silva","pár-kar-ta-síl-va","To fica bem fraco, quase ta."]
+],
+"talk":[
+["Have you ever been part of a team that won, or lost, at the very last moment?","","In a school quiz, we were one point behind with one question to go. It was about rivers, and our quietest member knew the answer because her grandfather was a boat captain. She'd hardly spoken all evening. We carried her out of the room.",""],
+["Do you stay steady under pressure, or do you go to pieces?","","It depends. In an exam I'm quite calm, because nobody's looking at me. But if I have to park a car while people are watching, I forget which way the wheel turns. I've had to drive around the block more than once.",""]
+]
+},
+{
+"kind":"job interview",
+"title":"The biggest weakness",
+"intro":["Leo wants to teach a bike repair course at a community center. The manager, Mr. Cole, interviews him. Find out what kind of weakness Leo has.","O Leo quer dar um curso de conserto de bicicletas num centro comunitário. O gerente, Mr. Cole, faz a entrevista. Descubra que tipo de ponto fraco o Leo tem."],
+"people":{"Mr. Cole":"walter","Leo":"leo"},
+"before":[
+["weakness","ponto fraco"],
+["track record","histórico, experiência comprovada"],
+["screw","parafuso"],
+["team player","pessoa que trabalha bem em equipe"],
+["trial period","período de experiência"]
+],
+"lines":[
+["Mr. Cole","Leo Bennett? Come in. Sorry to keep you waiting out there.",""],
+["Leo","No problem. There was a wobbly chair, so I had something to do.",""],
+["Mr. Cole","Right. So, bike repair, Tuesday evenings. Adults, beginners. Tell me about your track record.",""],
+["Leo","Five years in a bike shop. Wheels, brakes, gears, anything with a chain.",""],
+["Mr. Cole","And teaching?",""],
+["Leo","Well, not officially. I've shown my little cousin how to change a tire. And customers ask me things all day.",""],
+["Mr. Cole","Are you a team player? We share the room with the cooking class.",""],
+["Leo","Sure. I mean, as long as nobody puts soup on the tools.",""],
+["Mr. Cole","It's happened. Why do you want this? It isn't much money.",""],
+["Leo","People come into the shop embarrassed, like it's their fault they don't know how a brake works. I'd like them to leave not feeling that.",""],
+["Mr. Cole","Good answer. Now the boring one. What's your biggest weakness?",""],
+["Leo","Do you want the interview answer or the real one?",""],
+["Mr. Cole","What's the interview answer?",""],
+["Leo","\"I care too much about quality.\"",""],
+["Mr. Cole","I've had four of those this week. Real one.",""],
+["Leo","I take over. When somebody's struggling, I watch for about ten seconds, and then I grab the tool and do it myself.",""],
+["Mr. Cole","Hm. In a teacher, that's not a small thing.",""],
+["Leo","I know. My cousin still can't change a tire. He's watched me do it beautifully six times.",""],
+["Mr. Cole","So why should I give you the class?",""],
+["Leo","Because I've noticed it. Last month I started putting my hands in my back pockets. It helps. Mostly.",""],
+["Mr. Cole","Mostly. Well, you're honest. Let me just move this chair closer and...",""],
+["Mr. Cole","Whoa!",""],
+["Leo","Mr. Cole! Are you hurt?",""],
+["Mr. Cole","Only my feelings. Is this the chair from the hallway?",""],
+["Leo","You brought it in? I hadn't finished! One screw was still in my pocket.",""],
+["Mr. Cole","You repaired our furniture while you were waiting, and you didn't finish?",""],
+["Leo","They called my name. I panicked. Here, give me that, I'll do it, it takes two seconds...",""],
+["Mr. Cole","Ah. Stop. Hands in your back pockets.",""],
+["Leo","Seriously?",""],
+["Mr. Cole","I've never fixed anything in my life. Teach me. That's the second part of the interview.",""],
+["Leo","Okay. Um. Turn it upside down. Do you see the hole under the back leg?",""],
+["Mr. Cole","I see a hole. So the screw goes in there, pointy end first?",""],
+["Leo","Pointy end first, yes. Now turn it to the right. No, your other right. Can I just...",""],
+["Mr. Cole","Pockets.",""],
+["Leo","Pockets. Sorry. Take your time. Push a bit while you turn. That's it.",""],
+["Mr. Cole","It's going in! Look at that! I did that.",""],
+["Leo","You did. Now don't make it too tight, or you'll break the wood.",""],
+["Mr. Cole","Why didn't anybody tell me this was fun?",""],
+["Leo","So, do I get the job?",""],
+["Mr. Cole","You get a trial period. Six weeks. You start on the fifth.",""],
+["Leo","Great! Thank you. You won't regret it.",""],
+["Mr. Cole","One condition. In my building, those hands live in those pockets. Now, would you sit on this chair and check it?",""],
+["Leo","You sit on it. You fixed it.",""]
+],
+"gist":[
+["What is Leo's real weakness?",["He does things for people instead of letting them learn.","He worries too much about the quality of his work.","He gets nervous and can't answer questions quickly."],"Qual é o verdadeiro ponto fraco do Leo?"],
+["What happens at the end of the interview?",["Leo is taken on for a few weeks to see how it goes.","Leo is refused because the chair he fixed broke.","Leo is told to come back for a second interview."],"O que acontece no final da entrevista?"]
+],
+"detail":[
+["What experience does Leo have?",["Years of repairing but no official teaching","A short time repairing and teaching children","Two courses at another community center"],"Que experiência o Leo tem?",2,7],
+["Why does Leo want to teach the class?",["So that people stop feeling embarrassed about not knowing","So that he can earn much more money than at the shop","So that fewer people come into the shop with problems"],"Por que o Leo quer dar o curso?",8,13],
+["What has Leo been doing about his weakness?",["Keeping his hands in his back pockets","Counting to ten before he says anything","Asking his cousin to tell him to stop"],"O que o Leo vem fazendo sobre o ponto fraco?",14,19],
+["Why does the chair break?",["Leo hadn't finished repairing it.","Mr. Cole is too heavy for it.","Leo made a screw far too tight."],"Por que a cadeira quebra?",20,26],
+["What does Mr. Cole ask Leo to do next?",["Explain the repair without touching anything","Repair the chair again, but much more slowly","Show him which tools the class will need"],"O que o Mr. Cole pede para o Leo fazer em seguida?",27,34],
+["How does Mr. Cole feel about fixing the chair?",["He's surprised by how much he enjoys it.","He's annoyed that it takes such a long time.","He's afraid that he has broken the wood."],"Como o Mr. Cole se sente consertando a cadeira?",35,42]
+],
+"catch":[
+[1,"was a wobbly"],
+[5,"shown my"],
+[14,"four of those"],
+[19,"I've noticed it"],
+[24,"hadn't finished"],
+[36,"don't make it"]
+],
+"fast":[
+[20,"Let me just","lé-mi-djâst","Na fala rápida, o t de let quase não se ouve antes do m: soa como lemme."],
+[36,"Now don't make it","náu-dôun-mêi-kit","O t de don't quase não se ouve antes do m, e make it se liga."],
+[30,"Turn it upside down","târ-ni-tâp-sáid-dáun","Turn, it e upside se ligam sem pausa."]
+],
+"talk":[
+["What would you say is your biggest weakness, and what do you do about it?","","I find it hard to say no. If a colleague asks for help, I agree at once, and then I stay late finishing my own work. Lately I've been answering, \"Let me check and I'll tell you.\" That gives me time to think.",""],
+["Are you patient when you teach somebody how to do something?","","Not as patient as I'd like to be. When I taught my grandfather to send voice messages, I wanted to grab his phone every few seconds. But he got the hang of it, and now he sends me far too many.",""]
+]
+}
+],
+"reading":{
+"kind":"job ads",
+"title":"Similar pay, three very different catches",
+"voice":"leo",
+"text":[
+["THE HARBOR JOBS BOARD. This week: three openings, three similar paychecks and three things you should know before you say yes. Below the ads you'll find the three people who wrote to us for advice. Who should apply for what?",""],
+["JOB ONE. Night keeper, City Zoo. $18 an hour, four nights a week, 10 p.m. to 6 a.m.",""],
+["While the city sleeps, our nocturnal animals are busy, and somebody has to make sure they are fed, safe and where we left them. You will walk about eight miles a shift, check cages and doors, and write a clear report at dawn. You should be calm, patient and comfortable working alone.",""],
+["No experience with wild animals is necessary, since you will never touch the dangerous ones. You will be trained for three weeks alongside our senior keeper, a man who has been greeted by the same elderly elephant every night since 2004.",""],
+["The catch: you really will be alone. There is one radio, and the other person on duty is at the far gate. Also, one of our parrots has learned to shout \"Help!\" in a very convincing voice. Do not panic. Do check.",""],
+["JOB TWO. Game tester, Lantern Studios. $19 an hour, Monday to Friday, temporary contract of six months with a chance of a permanent one.",""],
+["We are looking for someone who can play the same level of the same game forty times without losing interest, and then describe exactly what went wrong. Careful writing matters more than fast fingers. You will sit with a friendly team of eight and have flexible hours.",""],
+["In return, you will learn how a game is put together, from the first drawing to the day it goes on sale. Two of our current designers started as testers. A third started as a tester and is now our lawyer, which we can't explain.",""],
+["The catch: you don't choose the game. This year's project is a farming adventure for five-year-olds. It has one song. The song cannot be turned off, because part of your job is to test the song.",""],
+["JOB THREE. Walking tour guide, Old Harbor Walks. $17 an hour plus tips, weekends and summer afternoons.",""],
+["Lead groups of up to twenty-five visitors through two hundred years of history in ninety minutes. We provide training, a jacket and the dates. You provide the confidence, a loud voice and the ability to smile when someone asks where the restroom is in the middle of your best story.",""],
+["The catch: we work in all weather, and you will be on your feet the whole time. Tips are generous in July and practically invisible in November. Visitors will ask questions you cannot answer. Honesty is welcome. Invention is not, although your predecessor seemed to disagree.",""],
+["Last summer's guides tell us that the second week is the hardest. By then you know the route well enough to be bored by it, but not well enough to enjoy the surprises. Those who stay usually stay for years, and one of them met her husband on the three o'clock tour.",""],
+["READER ONE, Nick. \"I'm studying history, and my classes are from Monday to Friday. I love talking to strangers, maybe too much. My friends say I could explain a lamp post for twenty minutes. I need money, but I can manage with less in winter.\"",""],
+["READER TWO, Rosa. \"I write very precise emails and I notice mistakes that nobody else sees. I find small talk exhausting, but I like working next to the same people every day. I'm good at repeating a task until it's right. I'd like something that could turn into a steady job.\"",""],
+["READER THREE, Omar. \"I don't sleep much, I like silence and I used to look after my uncle's animals. I'm taking a course on Tuesday and Thursday mornings. Crowds make me nervous. Nothing else does.\"",""],
+["Our advice? Nick, buy good shoes and a warm coat, and please stick to the facts. Rosa, apply, and find some very loud music for the evenings, because you will still be hearing that song. Omar, you sound ideal. There's just one thing we'd like to ask you. How do you feel about birds?",""]
+],
+"before":[
+["openings","vagas"],
+["cages","jaulas"],
+["nocturnal","noturnos"],
+["shift","turno"],
+["tips","gorjetas"],
+["predecessor","quem ocupava o cargo antes"]
+],
+"gist":[
+["What is the purpose of this page?",["To help readers see which job would suit whom","To warn readers that none of the jobs is worth taking","To find out which employer pays the most money"],"Qual é o objetivo desta página?"],
+["How are the ads different from ordinary ones?",["Each one openly admits a disadvantage.","None of them says how much is paid.","All of them ask for years of experience."],"Em que os anúncios são diferentes dos comuns?"]
+],
+"detail":[
+["Why should the zoo keeper check when someone shouts for help?",["It may be a bird, but it could also be real.","The parrot only shouts when a door is open.","The other keeper is not able to hear it."],"Por que o vigia deve conferir quando alguém grita por socorro?",4],
+["What does the game company care about most?",["Reporting problems clearly","Finishing levels very quickly","Designing new songs for children"],"Com o que a empresa de jogos mais se importa?",6],
+["Why can't the tester switch off the song?",["The song is one of the things being checked.","The children in the office enjoy hearing it.","The game stops working if there is no sound."],"Por que o testador não pode desligar a música?",8],
+["What does the guide ad hint about the person who had the job before?",["That person sometimes made things up.","That person refused to answer questions.","That person left because of the weather."],"O que o anúncio de guia insinua sobre quem tinha o cargo antes?",11],
+["Why does the tour job fit Nick's timetable?",["It does not clash with his weekday classes.","It pays the same amount all year round.","It can be done at night from his home."],"Por que a vaga de guia cabe nos horários do Nick?",13],
+["Which part of Rosa's message points to the testing job?",["She enjoys getting a task exactly right.","She wants to meet new people every day.","She needs to earn money only on weekends."],"Que parte da mensagem da Rosa aponta para a vaga de testadora?",14],
+["Why does the writer ask Omar about birds?",["Because of the parrot he would be working near","Because he once kept birds for his uncle","Because the zoo wants him to train a new parrot"],"Por que o autor pergunta ao Omar sobre pássaros?",16]
+],
+"truth":[
+["The zoo job involves a lot of walking.","","true","About eight miles a shift."],
+["The game tester is sure to get a permanent job after six months.","","false","There is only a chance of a permanent one."],
+["Tour guides have to buy their own jackets.","","false","The company provides a jacket."],
+["Omar has already worked at a zoo.","","not said","He looked after his uncle's animals; a zoo is never mentioned."],
+["Before tips, the tour job pays less per hour than the other two.","","true","It is $17, compared with $18 and $19."]
+],
+"guess":[
+["the catch",4,["the hidden problem","the best part","the daily task"]],
+["convincing",4,["easy to believe","hard to hear","very unpleasant"]],
+["practically",11,["almost","usually","suddenly"]],
+["exhausting",14,["very tiring","quite useless","rather rude"]]
+],
+"talk":[
+["Which of the three jobs would you choose, and why?","","I'd go for the tour guide. I'm not very patient, so testing the same level forty times would drive me crazy, and I'd be scared at the zoo at night. I like talking, and I don't mind the rain. The only problem is that I'm terrible with dates.",""],
+["What would the catch be in a job you'd love?","","I'd love to work in a bakery, because I like making things with my hands. The catch would be getting up at three in the morning. I'm hopeless before eight. I could probably get used to it, but my social life would disappear, and so would my good mood.",""]
+]
+},
+"writing":{
+"kind":"CV profile",
+"title":["Five lines that get you read","Um perfil que faz querer ler o resto"],
+"situation":["Larissa, 23, is looking for a job organizing events. She writes the personal profile that goes at the top of her CV.","A Larissa, de 23 anos, procura emprego na organização de eventos. Ela escreve o perfil que vai no alto do currículo."],
+"model":[
+["Say who you are in one strong sentence.","Diga quem você é numa frase forte.","Organized and calm events assistant with two years of experience in community festivals and school fairs. I am at my best when three people need an answer at the same time."],
+["Give your strengths, each with proof.","Dê seus pontos fortes, cada um com uma prova.","Reliability: I have not missed an opening time in twenty-six events. Problem solving: when a storm was forecast, I moved forty stalls indoors overnight. People skills: I handle complaints face to face, and several of our angriest sellers came back the following year."],
+["Describe what you achieved in a team.","Conte o que você conquistou em equipe.","Last year I was part of a team of five that rebuilt our summer food fair. My job was to manage the volunteers. I trained them and wrote a one-page guide; as a result, we kept most of them until closing time, and visitor numbers rose by a third. What's more, the fair made a profit for the first time."],
+["Say what you want next.","Diga o que você busca agora.","I am now looking for a full-time position in an events company where I can take responsibility for budgets, learn from experienced producers and give my team a reason to smile at half past eleven at night."]
+],
+"modelPt":"",
+"phrases":[
+["... with two years of experience in...","... com dois anos de experiência em..."],
+["I am at my best when...","Eu rendo mais quando..."],
+["I was responsible for...","Fui responsável por..."],
+["I was part of a team of... that...","Fiz parte de uma equipe de... que..."],
+["As a result, ...","Como resultado, ..."],
+["What's more, ...","Além disso, ..."],
+["I am now looking for...","Agora procuro..."],
+["... where I can develop my... skills","... em que eu possa desenvolver minhas habilidades de..."]
+],
+"correct":[
+["I have a lot of experiences with customers.",["I have a lot of experience with customers.","I have lots of experience with customers."],"Experiência de trabalho é incontável: experience, sem s."],
+["I work in this company since 2023.",["I have worked in this company since 2023.","I have been working in this company since 2023.","I have worked at this company since 2023.","I have been working at this company since 2023.","I have worked for this company since 2023.","I have been working for this company since 2023."],"O que começou no passado e continua pede present perfect."],
+["I am very responsable.",["I am very responsible."],"A palavra em inglês se escreve com i: responsible."],
+["I am capable to work under pressure.",["I am capable of working under pressure.","I am able to work under pressure.","I can work under pressure."],"Capable pede of + -ing. Able pede to."],
+["I have a good relationship with my team, in the other side I am independent.",["I have a good relationship with my team; on the other hand I am independent.","I have a good relationship with my team. On the other hand, I am independent.","I have a good relationship with my team; on the other hand, I am independent.","I have a good relationship with my team, but on the other hand I am independent.","I have a good relationship with my team, and on the other hand I am independent."],"Por outro lado é on the other hand."],
+["I am looking for a job where I can grow up.",["I am looking for a job where I can grow."],"Grow up é virar adulto. Crescer na carreira é só grow."]
+],
+"change":[
+{
+"do":["Join them. Use as a result.","Junte as frases. Use as a result."],
+"items":[
+["I planned the shifts. Nobody arrived late.",["I planned the shifts; as a result, nobody arrived late.","I planned the shifts. As a result, nobody arrived late.","I planned the shifts, and as a result, nobody arrived late."]],
+["We changed the layout. Sales went up.",["We changed the layout; as a result, sales went up.","We changed the layout. As a result, sales went up.","We changed the layout, and as a result, sales went up."]],
+["I answered messages quickly. Complaints fell.",["I answered messages quickly; as a result, complaints fell.","I answered messages quickly. As a result, complaints fell.","I answered messages quickly, and as a result, complaints fell."]]
+]
+},
+{
+"do":["Turn the adjective into a noun. Start with: My colleagues value my...","Transforme o adjetivo em substantivo. Comece com: My colleagues value my..."],
+"items":[
+["I am honest.",["My colleagues value my honesty."]],
+["I am creative.",["My colleagues value my creativity."]],
+["I am patient.",["My colleagues value my patience."]]
+]
+}
+],
+"plan":[
+["What kind of work do you want this profile to open?","Para que tipo de trabalho este perfil deve abrir a porta?"],
+["Which three strengths matter there?","Que três pontos fortes importam ali?"],
+["What proof do you have: a number, a story, a result?","Que prova você tem: um número, um caso, um resultado?"],
+["What did your team achieve, and what was your part?","O que sua equipe conseguiu, e qual foi a sua parte?"]
+],
+"task":["Write your own profile for a CV, for a part-time job, a volunteer place or your next career step. Give strengths with proof, one team result and what you want.","Escreva o seu próprio perfil de currículo, para um bico, uma vaga de voluntário ou o próximo passo na carreira. Dê pontos fortes com provas, um resultado em equipe e o que você busca."],
+"length":[140,190],
+"use":["experience","team","as a result","What's more","looking for"],
+"check":[
+["Does every strength have a fact next to it?","Cada ponto forte tem um fato do lado?"],
+["Are there at least two numbers?","Há pelo menos dois números?"],
+["Is your own part in the team result clear?","A sua parte no resultado da equipe está clara?"],
+["Did you cut empty words such as \"nice\" and \"very good\"?","Você cortou palavras vazias como \"nice\" e \"very good\"?"],
+["Would the job you want be obvious to a stranger?","Um desconhecido entenderia que trabalho você quer?"]
+],
+"sample":"Patient and practical student, eighteen, with three years of experience teaching basic computer skills to older people at a neighborhood center.\n\nPatience: one learner asked me how to attach a photo eleven times, and she now teaches her friends.\nClear communication: I wrote a picture guide in large print that the center still uses.\nReliability: I have run a class every Saturday morning, including the mornings after my own exams.\n\nI am part of a team of six volunteers. Last year we noticed that many people stopped coming after two lessons, so we phoned them and asked why. The answer was that the classes were too fast. We divided them into two levels; as a result, twice as many people finished the course. What's more, four former students came back to help. My job was to design the beginners' level.\n\nI am now looking for a part-time position in a store or at a help desk where I can solve real problems, improve my technical knowledge and keep explaining things without making anyone feel slow.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["A word with the latecomer","Uma conversa sobre atrasos"],
+"partner":"kate",
+"name":"Jess",
+"place":["Your team has just lost a match or failed a project. You're the captain, and Jess is always late.","O seu time acabou de perder um jogo ou fracassar num projeto. Você lidera a equipe, e a Jess sempre se atrasa."],
+"goal":["Praise her, state the problem, listen and reach an agreement.","Elogie a Jess, diga qual é o problema e escute, até vocês chegarem a um acordo."],
+"swap":["Ask if they wanted to talk, and say you did your very best today.","Thank them, surprised, and ask if some bad news comes next.","Say it is only a few minutes, and ask if that's why you lost.","Agree, and explain things are hard: you take your brother somewhere first.","Say fifteen minutes after the start at best. You didn't want to give excuses.","Worry that the team may think you get special treatment.","Say they can tell the team it's family, but without details.","Agree, and ask them to state your deal so you remember it.","Accept, and thank them for talking to you instead of complaining secretly."],
+"turns":[
+["You wanted a word? If it's about today, I gave it my all out there.","",["Agree and praise something specific.",""],"You did, and you're really good at keeping everybody calm when things go wrong.",""],
+["Oh. Thanks. I was expecting something else. Is there a \"but\" coming?","",["State the problem clearly and kindly.",""],"There is. You've often been late lately, and it's making things harder for everyone.",""],
+["Come on, it's only a few minutes. Is that really why we lost?","",["Explain the effect without blaming her for everything.",""],"Not only that. But we couldn't practice our plan, and as a result, we weren't ready.",""],
+["Fair enough. To be honest, things haven't been easy. I've got to drop my brother off first.","",["Show you've heard her and ask what time she can get there.",""],"I didn't know that, sorry. What time can you realistically get there?",""],
+["Fifteen minutes after we start, at the earliest. I didn't want to make excuses.","",["Suggest a solution.",""],"It's not an excuse. What if we started fifteen minutes later, or you joined us halfway?",""],
+["The others might think I'm getting special treatment.","",["Answer that worry.",""],"If we explain it to them, I think they'll understand. Everybody's got something.",""],
+["Maybe. You can tell them it's family, but I'd rather not go into details.","",["Agree, and ask for something in return.",""],"Of course. In return, could you let me know in advance if you're running late?",""],
+["I can do that. So what exactly are we agreeing on? Say it, so I don't forget.","",["Sum up the agreement.",""],"We'll find a time that works for you, I'll talk to the team, and you'll message me.",""]
+],
+"end":["Deal. And thanks for asking me first, not moaning behind my back.",""]
+},
+{
+"title":["The video interview","A entrevista por vídeo"],
+"partner":"maya",
+"name":"Maya",
+"place":["Maya interviews you on video for a volunteer place at an international event. The connection is bad.","A Maya entrevista você por vídeo para uma vaga de voluntário num evento internacional. A conexão está ruim."],
+"goal":["Sell your experience, cope with interruptions and ask two questions.","Mostre bem a sua experiência, lide com as interrupções e faça duas perguntas."],
+"swap":["Introduce yourself as Maya, check the sound, and ask why they want to volunteer.","Say the screen froze, and ask them to say it again, shorter.","Ask what experience proves they work well in a team.","Interrupt, and ask how they acted when a problem happened.","Warn about long shifts and angry visitors. Ask how they handle pressure.","Say the connection is failing, and ask if they get nervous or not.","Praise the honesty, and invite them to ask you questions.","Say the welcome pack explains: long days, free lunch. Ask for another question.","Promise an email within a week, and say goodbye as the call fails."],
+"turns":[
+["Hi, I'm Maya. Can you hear me? So, tell me why you'd like to volun... hello?","",["Say you can hear her and start your answer.",""],"Yes, I can hear you now. I'd love to volunteer because I enjoy meeting people from other countries.",""],
+["Sorry, you froze at the best part. Could you give me that again, a bit shorter?","",["Repeat your reason in fewer words.",""],"Sure. I like people, I like English, and I want real experience.",""],
+["Got it. And what have you done that shows you're a team player?","",["Give one example from school, work or home.",""],"I helped organize a fair last year. I was in charge of the tables, and we finished on time.",""],
+["Hang on, I'm going to stop you there. What did you do when something went wrong?","",["Tell her how you solved a problem.",""],"Once the food arrived late, so I asked the music group to start earlier.",""],
+["Nice. Our days are long, and some visitors get furious. How are you with pressure?","",["Be honest and say what you do to stay calm.",""],"I get nervous at first, but I don't show it. I listen, and then I do one thing at a time.",""],
+["You're breaking up. Did you say you do or don't get nervous?","",["Clear it up.",""],"I do get nervous, but it doesn't stop me from doing the job.",""],
+["Good, honest answer. Right, your turn. Anything you want to ask me?","",["Ask a question about the work.",""],"Yes. What would a normal day look like for a volunteer?",""],
+["Good question. It's all in the welcome pack, but it's long days and free lunch. What else?","",["Ask about training or when you'll hear.",""],"Will there be any training beforehand, and when would I hear from you?",""]
+],
+"end":["I'll put all that in an email, and you'll hear from me within a week. Nice talking to y... oh, this connection!",""]
+}
+],
+"fluency":{
+"questions":[
+["In a group, do you usually lead or follow?","","I follow until the plan gets silly, and then I suddenly have opinions.",""],
+["What do you do when somebody isn't pulling their weight?","","I drop hints for a week, and then I finally talk to them.",""],
+["Do you work better with a deadline close?","","Much better. Give me a month and I'll start on the twenty-ninth day.",""],
+["What's something you're really proud of having finished?","","A thousand-piece puzzle of the sea. The blue nearly beat me.",""],
+["Are you a graceful winner?","","No. I try, but there's a little dance that comes out.",""],
+["Would you like to run your own business?","","A tiny one, maybe a sandwich truck, so that I could close when it rains.",""],
+["What calms you down just before something important?","","I wash my hands slowly. I don't know why it works.",""],
+["Which of your strengths would surprise your friends?","","Patience. I've got none with them, but lots with small children.",""]
+],
+"talk":{
+"topic":["A challenge I handled with other people","Um desafio que enfrentei junto com outras pessoas"],
+"points":[
+["The problem and who was there","O problema e quem estava lá"],
+["What made it hard","O que tornava difícil"],
+["What each person did","O que cada um fez"],
+["The result and what you found out","O resultado e o que você descobriu"]
+],
+"useful":[
+["We had no choice but to...","Não tivemos escolha a não ser..."],
+["At first nobody knew how to...","No começo ninguém sabia como..."],
+["What's more,...","Além disso,..."],
+["Somebody had to make a tough call.","Alguém teve que tomar uma decisão difícil."],
+["We couldn't have done it without...","Não teríamos conseguido sem..."]
+],
+"model":"I'm Omar, I'm fifty-five, I live on the fourth floor in Chicago, and last winter my piano got stuck on the stairs. I'd hired two men to carry it up. Halfway, one of them hurt his back and they both left. So there it was, between the second and third floors, and nobody could get past. The neighbors came out one by one, mostly to complain. But Mrs. Garcia can't stand disorder, so she took charge. She's eighty and weighs nothing. A student measured the corner, two brothers lifted, a nurse told us how to bend, and I did what I was told. It took three hours and a great deal of soup. Before that night I didn't know a single name in the building. Now they all come up on Fridays to hear the piano. It's badly out of tune, and nobody seems to mind. That's our next challenge.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Interview for your first summer job at an ice cream shop or a sports camp.","pt":"Faça a entrevista para seu primeiro emprego de verão numa sorveteria ou num acampamento esportivo.","ask":["Why do you want this job?","What are you good at?","Tell me about a challenge you managed to deal with."],"model":"I'd love to work here because I'm good at talking to people and I'm very motivated. I don't have much experience, but I pick things up very quickly. Last year my team had to prepare the school party in one week. It was a real challenge. I took the lead, asked everyone to help, and we managed to finish everything on time. My weakness is that I'm a bit shy at first. I'm working on it. My coach can give me a reference, if you'd like one."},
-"adult":{"task":"Interview for a job you really want.","pt":"Faça a entrevista para um emprego que você quer muito.","ask":["Tell me about your background.","What's your greatest weakness?","What can you bring to the table?"],"model":"I have a background in sales, with seven years in two companies. My biggest achievement was taking on a region that was losing money and turning it around in a year. I handle pressure well and I'm good at teamwork. As for weaknesses, I get impatient in long meetings, and sometimes people can tell. I've started taking notes to deal with it. What I bring to the table is energy, and I'm always ready to go the extra mile for a customer."},
+"teen":{
+"task":"Interview for your first summer job at an ice cream shop or a sports camp.",
+"pt":"Faça a entrevista para seu primeiro emprego de verão numa sorveteria ou num acampamento esportivo.",
+"ask":["Why do you want this job?","What are you good at?","Tell me about a challenge you managed to deal with."],
+"model":"I'd love to work here because I'm good at talking to people and I'm very motivated. I don't have much experience, but I pick things up very quickly. Last year my team had to prepare the school party in one week. It was a real challenge. I took the lead, asked everyone to help, and we managed to finish everything on time. My weakness is that I'm a bit shy at first. I'm working on it. My coach can give me a reference, if you'd like one."
+},
+"adult":{
+"task":"Interview for a job you really want.",
+"pt":"Faça a entrevista para um emprego que você quer muito.",
+"ask":["Tell me about your background.","What's your greatest weakness?","What can you bring to the table?"],
+"model":"I have a background in sales, with seven years in two companies. My biggest achievement was taking on a region that was losing money and turning it around in a year. I handle pressure well and I'm good at teamwork. As for weaknesses, I get impatient in long meetings, and sometimes people can tell. I've started taking notes to deal with it. What I bring to the table is energy, and I'm always ready to go the extra mile for a customer."
+},
 "role":["a candidate for an opening that looks perfect","a tough interviewer who interrupts","show your strengths with examples, admit one weakness and ask about salary and follow up"]
 },
-"write":["Write a thank-you email after an interview.","Escreva um e-mail de agradecimento depois de uma entrevista.","Dear Mr. Nolan, Thank you for taking the time to meet me yesterday. I really enjoyed hearing about the team and the challenges you're dealing with. I'm very interested in joining you. As I mentioned, I'm good at organizing events, and last year I managed to run three of them with a tiny budget. I'd be happy to send you a reference from my former manager. I'm flexible about the starting date. I look forward to hearing from you, and I'll follow up next week. Best regards, Diego"]
+"write":["Write a thank-you email after an interview.","Escreva um e-mail de agradecimento depois de uma entrevista.","Dear Mr. Nolan, Thank you for taking the time to meet me yesterday. I really enjoyed hearing about the team and the challenges you're dealing with. I'm very interested in joining you. As I mentioned, I'm good at organizing events, and last year I managed to run three of them with a tiny budget. I'd be happy to send you a reference from my former manager. I'm flexible about the starting date. I look forward to hearing from you, and I'll follow up next week. Best regards, Diego"],
+"book":{
+"book":"The Weather Station",
+"chapter":"Over the top",
+"voice":"leo",
+"sofar":["In a storm, Dr. Adams led Jack to find Marco, whose hand is now infected. The only way to call for help is to record over her message.","Numa tempestade, a Dra. Adams guiou o Jack para achar o Marco, cuja mão agora está infeccionada. O único jeito de pedir socorro é gravar por cima da mensagem dela."],
+"text":[
+["\"I can find something else,\" I said. \"I can fix the mast.\" \"With what?\" said Anna. \"Half of it's in the sea.\" \"Give me a day.\" She pointed at Marco, who was explaining to the stove that he'd only left it open for a minute. \"He hasn't got your day.\"",""],
+["I didn't want to. That surprised me. For months I'd have given my guitar to hear the end of that thing, and now that I had an excellent reason, a man with a fever, I was trying to find a way around it. What if it was bad? What if it was nothing?",""],
+["The chief got up from the floor. \"Miss Young is right. It is an old box with an old message, and the message is out of date. Everybody concerned has heard it.\" \"I haven't,\" I said. She stood very still. \"No,\" she said. \"You have not.\"",""],
+["She put on the red coat. We went down together, and for once neither of us counted aloud. The boathouse was freezing. She found the shelf with her fingers, felt for the plug and held it out to me. \"Before you destroy it, you may as well hear it.\"",""],
+["\"You said it wasn't said to me.\" \"It was not. It was said about you, which is different, and I find it extremely disagreeable.\" She sat down on the upside-down boat. \"Plug it in, Miller. Miss Young has her hand on the switch.\"",""],
+["\"Why now?\" I asked. \"Because in five minutes it will not exist, and you will spend the rest of your life inventing it. I have heard you talk. You would invent something very long.\"",""],
+["I pushed in the plug, leaned out of the door and waved my flashlight up the steps. A moment later, far above us, the generator stopped. The yellow light came on. The box clicked, hissed, and began to talk in August.",""],
+["It was warm in that voice. There were birds. \"Gannet Island, this is Adams. From today I am not able to read the instruments. Miller is in charge of the observations. He is ready.\" I stared at the floorboards. The chief stared at whatever she could.",""],
+["\"Please do not tell him I said so,\" said the box. It hissed for a moment, and there was a little cough. \"Do not send the boat for me.\" Then the petrels went on by themselves, purring under the ground on a summer night, until something clicked.",""],
+["I'd had about a hundred versions of that ending. In some of them I was a genius, and in one I was a danger to shipping. I hadn't had this one. I wanted to say something that would do justice to it, and my nose was running.",""],
+["She'd recorded that months before any of this. Before the key, before the roof, before the captain and his window. I'd spent half that time thinking she could hardly stand me. She had been looking past my head all summer, and apparently seeing something.",""],
+["\"Thank you,\" I said. \"Do not be ridiculous,\" she said. \"It was August. You had not yet hidden on a roof.\" \"Do you still think it?\" I asked. She held the red button down with her thumb, so that I wouldn't miss my turn. \"Speak,\" she said. \"It is recording.\"",""],
+["\"Gannet Island,\" I said, and my voice squeaked like a gate. She let go of the button, pressed it again and waited. \"Gannet Island, this is Miller. Our mast is down. We have a man with an infected hand and a high fever. We need a doctor. Please answer.\"",""],
+["I waved the flashlight twice. Anna started the generator, counted to thirty and stopped it again. My own voice came out of the box, sounding about twelve years old. We did it every quarter of an hour, all afternoon. Each time the box sent it once and went quiet.",""],
+["Between one try and the next there was nothing to do but sit. She sat on the boat with her hands up her sleeves. \"You have said please answer to nobody, very clearly,\" she said, after the fifth. \"Your diction has improved.\"",""],
+["In the kitchen Anna had hung a long piece of wire out of the window, so that the house radio could at least hear. A little before four it coughed. \"Gannet Island, Kittiwake. That the same idiots as before?\" I've never been so happy to be called anything.",""],
+["He couldn't hear us unless we went through the whole performance with the switch, so it was the slowest conversation of my life. He got a doctor on his other radio and read her words to us. Which box in the medicine cupboard? The white one with the blue stripe. How many? Two now, then one every eight hours.",""],
+["Anna read the label. I read it after her. Then the chief made us both read it again, spelling out the name, and nobody at all thought that was funny. Marco swallowed the pills and asked if there was soup.",""],
+["The captain also wanted to know who had given him the wrong pressure in November, now that he had us on the line. The chief didn't hesitate. \"Tell him it was Adams,\" she said. \"Tell him she is sorry.\" It took me four power cuts. \"All right,\" said the captain at last. \"Now, about your cook.\"",""],
+["By the third night the red line had gone back as far as his wrist. He woke up, looked around at us and wanted to know what he'd said while he had the fever. \"Nothing important,\" said the chief, facing slightly past him. \"We did not take notes.\"",""]
+],
+"words":[
+["out of date","desatualizada","old and not true or useful any more"],
+["disagreeable","desagradável","not pleasant at all"],
+["do justice","fazer jus","be good enough for something important"],
+["pills","comprimidos","small pieces of medicine that you swallow"],
+["cupboard","armário","a piece of furniture with doors and shelves"],
+["stripe","listra","a long thin line of color"]
+],
+"quiz":[
+["What didn't Dr. Adams want Jack to know?",["That she thought he was ready","That she was going to leave","That she had recorded him"],"O que a Dra. Adams não queria que o Jack soubesse?",8],
+["How does Jack feel after hearing the end?",["Moved, and unable to say anything clever","Angry that she waited so long to say it","Sure that she said it only to be polite"],"Como o Jack se sente depois de ouvir o final?",9],
+["How does the box send Jack's message again?",["Anna starts and stops the generator","He keeps his thumb on the red button","The captain asks for it on the radio"],"Como a caixa envia a mensagem do Jack de novo?",13],
+["Who hears the call for help?",["The captain of the Kittiwake","Mr. Baker at the Service","A doctor on a supply ship"],"Quem ouve o pedido de socorro?",15],
+["Why do they read the label so many times?",["A mistake in reading could be dangerous","The label was written in another language","Marco would not swallow the pills without it"],"Por que eles leem o rótulo tantas vezes?",17]
+],
+"next":["Who will leave the island in April, and who will stay?","Quem vai embora da ilha em abril, e quem vai ficar?"]
+}
 }

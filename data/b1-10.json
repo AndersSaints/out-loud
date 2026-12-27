@@ -1,6 +1,12 @@
 {
 "id":"b1-10",
-"can":[["invite people and accept or say no","convidar as pessoas e aceitar ou recusar"],["check things with tag questions","confirmar as coisas com o \"né?\" do inglês"],["make small talk and introduce people","puxar conversa e apresentar as pessoas"]],
+"voices":{"wa":"kate","fm":"kate"},
+"can":[
+["invite people and accept or say no","convidar as pessoas e aceitar ou recusar"],
+["check things with tag questions","confirmar as coisas com o \"né?\" do inglês"],
+["make small talk and introduce people","puxar conversa e apresentar as pessoas"]
+],
+"first":28,
 "words":[
 ["invitation","convite","I got an invitation to Julia's birthday party.","Recebi um convite para a festa de aniversário da Julia."],
 ["event","evento","The school sports day is a big event.","O dia de esportes da escola é um grande evento."],
@@ -29,7 +35,56 @@
 ["lovely","adorável, muito agradável","What a lovely garden you have!","Que jardim lindo você tem!"],
 ["unless","a menos que","I won't go unless you come with me.","Não vou a menos que você venha comigo."],
 ["lady","senhora, moça","The lady at the desk gave me the form.","A moça do balcão me deu o formulário."],
-["especially","especialmente","I love fruit, especially mangoes.","Adoro frutas, especialmente manga."]
+["especially","especialmente","I love fruit, especially mangoes.","Adoro frutas, especialmente manga."],
+["beef","carne de boi","Is this burger made of beef or mushrooms? I can't tell.","Este hambúrguer é de carne de boi ou de cogumelo? Não sei dizer."],
+["mug","caneca","My favorite mug says \"World's Okayest Uncle\".","Minha caneca favorita diz \"O tio mais ou menos do mundo\"."],
+["peach","pêssego","This peach is so juicy that it's running down my elbow.","Este pêssego é tão suculento que está escorrendo até o meu cotovelo."],
+["baker","padeiro","The baker gets up at three, so please don't invite him to parties.","O padeiro acorda às três, então por favor não o convide para festas."],
+["peel","descascar","Could you peel the potatoes while I cry over the onions?","Você pode descascar as batatas enquanto eu choro com as cebolas?"],
+["help yourself","sirva-se","There's plenty of cake left, so help yourself!","Sobrou bastante bolo, então sirva-se!"],
+["corn","milho","We ate hot corn on the cob with butter and salt.","Comemos milho quente na espiga com manteiga e sal."],
+["pan","frigideira, panela rasa","The pan is too hot, and the egg is turning black!","A frigideira está quente demais, e o ovo está ficando preto!"],
+["pea","ervilha","The princess complained about one tiny pea under her mattress.","A princesa reclamou de uma única ervilha minúscula embaixo do colchão."],
+["fireworks","fogos de artifício","At midnight the fireworks started, and the dog hid in the bathtub.","À meia-noite os fogos de artifício começaram, e o cachorro se escondeu na banheira."],
+["melt","derreter","Eat fast, or your ice cream will melt!","Coma rápido, ou seu sorvete vai derreter!"],
+["bring a dish","levar um prato de comida","The party is at eight, and everyone has to bring a dish.","A festa é às oito, e cada um tem que levar um prato de comida."],
+["snack","lanche","Do you want a little snack before the movie starts?","Você quer um lanchinho antes de o filme começar?"],
+["recipe","receita","This is my great-grandmother's secret recipe. I found it on a cereal box.","Esta é a receita secreta da minha bisavó. Achei numa caixa de cereal."],
+["starter","entrada (prato)","As a starter we had soup, and it was bigger than the main course.","Como entrada tomamos uma sopa, e era maior que o prato principal."],
+["celebration","comemoração","The celebration lasted all night because Grandma refused to stop dancing.","A comemoração durou a noite toda porque a vovó se recusou a parar de dançar."],
+["slice","fatia","Just a thin slice for me. No, thinner than that... bigger!","Só uma fatia fina para mim. Não, mais fina que isso... maior!"],
+["set the table","pôr a mesa","Can you set the table? Forks on the left, phones far away.","Você pode pôr a mesa? Garfos à esquerda, celulares bem longe."],
+["bacon","bacon","I could smell bacon frying, so I suddenly became a morning person.","Senti cheiro de bacon fritando e de repente virei uma pessoa matinal."],
+["lamb","carne de cordeiro","We're having roast lamb, so don't show your sister the baby sheep photos.","Vamos comer cordeiro assado, então não mostre fotos de ovelhinhas para sua irmã."],
+["doughnut","rosquinha (donut)","Someone has taken a bite out of every doughnut in the box.","Alguém deu uma mordida em cada rosquinha da caixa."],
+["Easter","Páscoa","At Easter my cousins fight over the biggest chocolate egg.","Na Páscoa meus primos brigam pelo maior ovo de chocolate."],
+["produce","produzir","These three hens produce more eggs than we can eat.","Estas três galinhas produzem mais ovos do que conseguimos comer."],
+["June festival","festa junina","At the June festival I danced in a straw hat, with painted freckles.","Na festa junina dancei de chapéu de palha e sardas pintadas."],
+["pumpkin","abóbora","We grew a pumpkin so big that it wouldn't fit in the car.","Cultivamos uma abóbora tão grande que não cabia no carro."],
+["tuna","atum","Another tuna sandwich? You're starting to smell like the harbor.","Outro sanduíche de atum? Você está começando a ficar com cheiro de porto."],
+["pudding","pudim","The pudding wobbled, slid off the plate and escaped.","O pudim balançou, escorregou do prato e fugiu."],
+["Christian","cristão","Our Christian neighbors go to church every Sunday morning.","Nossos vizinhos cristãos vão à igreja todo domingo de manhã."],
+["branch","galho","My kite is stuck on the highest branch, of course.","Minha pipa ficou presa no galho mais alto, claro."],
+["take part in","participar de","Anyone over twelve can take part in the pie-eating contest.","Qualquer pessoa com mais de doze anos pode participar do concurso de comer torta."],
+["tray","bandeja","The waiter is carrying ten glasses on one tray. Don't sneeze!","O garçom está levando dez copos numa bandeja só. Não espirre!"],
+["jelly","geleia","I spread strawberry jelly on my toast and then on my sleeve.","Passei geleia de morango na torrada e depois na manga."],
+["religious","religioso (que tem fé)","My aunt is very religious and prays before every meal.","Minha tia é muito religiosa e reza antes de toda refeição."],
+["yuck","eca","Yuck! There's a hair in my soup, and it isn't mine.","Eca! Tem um cabelo na minha sopa, e não é meu."],
+["weigh","pesar","How much does that watermelon weigh? My arms are giving up.","Quanto pesa essa melancia? Meus braços estão desistindo."],
+["dairy-free","sem leite","Is this cake dairy-free? Milk makes me sick.","Este bolo é sem leite? Leite me faz mal."],
+["shrimp","camarão","I paid for a whole pizza and found one lonely shrimp on it.","Paguei uma pizza inteira e achei um único camarão solitário em cima."],
+["sour","azedo","This lemonade is so sour that my face has turned inside out.","Esta limonada está tão azeda que minha cara virou do avesso."],
+["napkin","guardanapo","Use your napkin, not the tablecloth!","Use o guardanapo, não a toalha de mesa!"],
+["religion","religião","In history class we learned about the religion of ancient Egypt.","Na aula de história aprendemos sobre a religião do Egito antigo."],
+["hooray","viva","No school tomorrow? Hooray!","Amanhã não tem aula? Viva!"],
+["home-made","caseiro","The label says home-made, but whose home has a factory?","O rótulo diz caseiro, mas na casa de quem tem uma fábrica?"],
+["chili","pimenta (chili)","\"Just one little chili,\" he said. Then he drank the whole jug.","\"Só uma pimentinha\", ele disse. Depois bebeu a jarra inteira."],
+["pork","carne de porco","We don't eat pork, so is there a chicken sausage?","Não comemos carne de porco, então tem salsicha de frango?"],
+["decorate","decorar, enfeitar","Let's decorate the yard with paper flags before the guests arrive.","Vamos enfeitar o quintal com bandeirinhas antes de os convidados chegarem."],
+["variety","variedade","The market has a wide variety of bananas: I counted seven kinds.","A feira tem uma grande variedade de bananas: contei sete tipos."],
+["have a sweet tooth","ser louco por doce","I have a sweet tooth, so I always read the dessert menu first.","Sou muito de doce, por isso sempre leio o cardápio de sobremesas primeiro."],
+["street food","comida de rua","The best street food in town comes from a cart with no name.","A melhor comida de rua da cidade sai de um carrinho sem nome."],
+["look forward to it all year","esperar por isso o ano inteiro","It's our family picnic, and we look forward to it all year.","É o piquenique da família, e a gente espera por isso o ano inteiro."]
 ],
 "chunks":[
 ["You're coming, aren't you?","Você vem, né?"],
@@ -66,12 +121,20 @@
 ["What is Leo doing?",["Playing a difficult neighbor","Inviting Nina to a party","Selling balloons"],"O que o Leo está fazendo?"],
 ["What mistake does Nina make?",["She agrees with everything he says.","She forgets the invitation.","She offers him a beer."],"Que erro a Nina comete?"],
 ["What is the real Mr. Dunn like?",["Even more difficult than Leo's character","Very friendly","Just a little shy"],"Como é o seu Dunn de verdade?"]
-]},
+]
+},
 "pattern":{
 "name":"Tag questions; So do I, Neither do I",
 "en":"Add a short question to check or to invite an answer: positive sentence, negative tag; negative sentence, positive tag. Agree with So do I after a positive sentence and Neither do I after a negative one. Change do to match the verb: So am I, Neither can I.",
 "pt":"O inglês não tem um \"né?\" só. O final muda de acordo com a frase: You're coming, aren't you? She likes it, doesn't she? You can't swim, can you? Para dizer \"eu também\", use o auxiliar da frase, ou do quando não há auxiliar: So do I, So am I, So can I. Para \"eu também não\": Neither do I.",
-"table":[["You're tired, aren't you?","Você está cansado, não está?"],["It isn't far, is it?","Não é longe, é?"],["You like cake, don't you?","Você gosta de bolo, né?"],["She can sing, can't she?","Ela sabe cantar, né?"],["A: I'm hungry. B: So am I.","A: Estou com fome. B: Eu também."],["A: I don't drive. B: Neither do I.","A: Eu não dirijo. B: Eu também não."]],
+"table":[
+["You're tired, aren't you?","Você está cansado, não está?"],
+["It isn't far, is it?","Não é longe, é?"],
+["You like cake, don't you?","Você gosta de bolo, né?"],
+["She can sing, can't she?","Ela sabe cantar, né?"],
+["A: I'm hungry. B: So am I.","A: Estou com fome. B: Eu também."],
+["A: I don't drive. B: Neither do I.","A: Eu não dirijo. B: Eu também não."]
+],
 "traps":[
 ["You're from here, don't you?","You're from here, aren't you?","A frase usa are, então o final usa aren't. Don't é para verbos como like, work e live."],
 ["A: I don't like Mondays. B: Me too.","A: I don't like Mondays. B: Neither do I.","Depois de uma frase negativa, \"eu também não\" é Neither do I (ou Me neither)."],
@@ -88,12 +151,150 @@
 ["A: I'm a bit nervous. B: So ___ I.",["am","do","have"]],
 ["A: I didn't see the invitation. B: ___ did I.",["Neither","So","Either"]],
 ["Nina is from Brazil, ___?",["isn't she","doesn't she","isn't it"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"so that nobody gets sick",
+"en":"So that tells the purpose: why somebody does something. After it, use a person or thing and a verb. For the present, use can, will or the simple present. For the past, use could or would. When the person doesn't change, to plus a verb is enough.",
+"pt":"Para ninguém passar mal: em português juntamos para, uma pessoa e o verbo. Em inglês não dá para fazer isso com for. Usa-se so that e uma frase completa: so that nobody gets sick, so that we can eat. Com o passado, can vira could e will vira would. Se quem faz é a mesma pessoa, basta to: I went out to buy bread.",
+"table":[
+["I labeled the pans so that nobody would get sick.","Coloquei etiquetas nas panelas para ninguém passar mal."],
+["Cut it small so that the baby can eat it.","Corte bem pequeno para o bebê conseguir comer."],
+["I'll write it down so that I won't forget.","Vou anotar para não esquecer."],
+["We arrived early so that we could get a table.","Chegamos cedo para conseguir uma mesa."],
+["She spoke slowly so that I could understand.","Ela falou devagar para eu poder entender."],
+["He covered the pudding so that the cat wouldn't taste it.","Ele tampou o pudim para o gato não provar."],
+["I went out to buy corn.","Saí para comprar milho."]
+],
+"traps":[
+["I closed the window for the napkins not fly.","I closed the window so that the napkins wouldn't fly.","Para com uma outra pessoa ou coisa fazendo a ação é so that."],
+["I made two cakes for everybody can try one.","I made two cakes so that everybody can try one.","For não vai antes de uma frase com verbo. Use so that."],
+["He went to the bakery for buy bread.","He went to the bakery to buy bread.","Finalidade com a mesma pessoa é to e o verbo, sem for."]
+],
+"drills":[
+["Put the ice cream in the freezer so that it ___ melt.",["won't","doesn't to","not"]],
+["I wrote the recipe in big letters so that Grandpa ___ read it.",["could","can to","to"]],
+["We saved him a slice ___ he wouldn't be sad.",["so that","for","because of"]],
+["She got up at five ___ the best fish at the market.",["to buy","for buy","so that buy"]],
+["Turn down the heat so that the sauce ___ burn.",["doesn't","no","not to"]],
+["A: Why are you hiding the doughnuts? B: So that there ___ some left for the guests.",["will be","to be","being"]],
+["I brought a dairy-free dessert so that my friend ___ have some, too.",["could","could to","to"]],
+["You'd better peel the peaches ___ the little ones can eat them.",["so that","for","to"]],
+["The baker let us ___ the dough so that we could learn.",["weigh","to weigh","weighing"]],
+["It's time ___ the table so that we can eat.",["to set","setting","set"]],
+["The bowl of chili has a red label so that nobody ___ it by mistake.",["takes","to take","taking"]],
+["Dad made me ___ less salt so that the children would like it.",["use","to use","using"]]
+],
+"change":[
+{
+"do":["Join with so that.","Junte com so that."],
+"items":[
+["I'm leaving a note. I want Mom to know.",["I'm leaving a note so that Mom knows.","I'm leaving a note so that Mom will know.","I'm leaving a note so that Mom can know.","I am leaving a note so that Mom knows.","I am leaving a note so that Mom will know.","I'm leaving a note so Mom knows.","I'm leaving a note so Mom will know."]],
+["We sat near the stage. We could hear the music.",["We sat near the stage so that we could hear the music.","We sat near the stage so we could hear the music."]],
+["He whispered. He didn't want the baby to wake up.",["He whispered so that the baby wouldn't wake up.","He whispered so that the baby would not wake up.","He whispered so that the baby didn't wake up.","He whispered so the baby wouldn't wake up.","He whispered so the baby didn't wake up.","He whispered so the baby would not wake up."]]
+]
+},
+{
+"do":["The person is the same, so use just to.","A pessoa é a mesma, então use só to."],
+"items":[
+["I called her so that I could ask for the recipe.",["I called her to ask for the recipe."]],
+["He went out so that he could see the fireworks.",["He went out to see the fireworks."]],
+["We stopped so that we could try the street food.",["We stopped to try the street food."]]
+]
+}
+],
+"oral":{
+"do":["Explain why: So that I can ...","Explique para quê: So that I can ..."],
+"items":[
+["Why are you getting up early?","So that I can help in the kitchen.","Para eu poder ajudar na cozinha."],
+["Why are you saving money?","So that I can travel at Easter.","Para eu poder viajar na Páscoa."],
+["Why are you taking a tray?","So that I can carry all the mugs.","Para eu poder levar todas as canecas."],
+["Why are you wearing an apron?","So that I can cook without getting dirty.","Para eu poder cozinhar sem me sujar."],
+["Why are you standing on a chair?","So that I can decorate the wall.","Para eu poder enfeitar a parede."],
+["Why are you eating so little now?","So that I can have dessert later.","Para eu poder comer sobremesa depois."],
+["Why are you writing that down?","So that I can remember it.","Para eu poder lembrar."],
+["Why are you going so early?","So that I can find a good seat.","Para eu poder achar um bom lugar."]
+]
+}
+},
+{
+"name":"We have lunch at home; she plays the drums",
+"en":"Don't use the with meals, with most holidays, or with sports and games: have lunch, at Easter, play soccer. Use the with instruments: play the drums. Say at home, at school and go to bed with no article. Use the when you mean the building itself.",
+"pt":"O português às vezes põe artigo onde o inglês não põe: no almoço é at lunch e a Páscoa é Easter. Jogar futebol é play soccer, sem the. Com instrumento é o contrário: tocar bateria é play the drums. Em home, school, work e bed, no sentido do uso normal, não vai the: go to school é ir estudar. Se a pessoa só vai até o prédio, aí sim: My mom went to the school to talk to a teacher.",
+"table":[
+["We have lunch at home on Sundays.","A gente almoça em casa aos domingos."],
+["My cousin plays the drums at school.","Meu primo toca bateria na escola."],
+["They play soccer after dinner.","Eles jogam futebol depois do jantar."],
+["We always visit my aunt at Easter.","A gente sempre visita minha tia na Páscoa."],
+["What did you have for breakfast?","O que você comeu no café da manhã?"],
+["I go to bed late during the June festival.","Durmo tarde durante a festa junina."],
+["The fireworks are behind the school.","Os fogos são atrás da escola."]
+],
+"traps":[
+["We eat rice and beans in the lunch.","We eat rice and beans at lunch.","No almoço é at lunch, sem the."],
+["My brother plays guitar at the home.","My brother plays guitar at home.","Em casa é at home, sem artigo."],
+["The Easter is in April this year.","Easter is in April this year.","Nomes de festas como Easter e Christmas não levam the."]
+],
+"drills":[
+["My grandmother taught me to play ___.",["the piano","a lunch","the soccer"]],
+["On Saturdays the whole family plays ___ in the park.",["volleyball","the volleyball","a volleyball"]],
+["A: When do you give presents? B: At ___.",["Christmas","the Christmas","a Christmas"]],
+["I never have coffee after ___. I can't sleep if I do.",["dinner","the dinner of","a dinners"]],
+["The children are still at ___. Classes finish at noon.",["school","the schools","a schools"]],
+["It's late, and you have a test tomorrow. Go to ___!",["bed","the beds","a bed"]],
+["Is your dad at ___ or at home?",["work","the works","a work"]],
+["We're going to have ___ in the backyard: sandwiches and juice.",["lunch","the lunches","a lunches"]],
+["I covered the cake ___ the flies couldn't get it.",["so that","for","because of"]],
+["Do you know what time ___? I'm starving.",["dinner is","is dinner","does dinner"]],
+["He's so good at playing ___ that the neighbors come to listen.",["the flute","flute the","a flutes"]],
+["Neither of us likes playing ___ after a big meal.",["basketball","the basketball","a basketball"]]
+],
+"change":[
+{
+"do":["Ask the question with Do you play.","Faça a pergunta com Do you play."],
+"items":[
+["drums",["Do you play the drums?"]],
+["chess",["Do you play chess?"]],
+["violin",["Do you play the violin?"]]
+]
+},
+{
+"do":["Say it in English.","Diga em inglês."],
+"items":[
+["Eu almoço na escola.",["I have lunch at school.","I eat lunch at school."]],
+["Ela está em casa.",["She's at home.","She is at home.","She's home.","She is home."]],
+["A gente viaja na Páscoa.",["We travel at Easter.","We travel for Easter.","We travel during Easter.","We're traveling at Easter.","We're traveling for Easter."]]
+]
+}
+],
+"oral":{
+"do":["Answer with Yes and repeat everything. Watch the small words.","Responda com Yes e repita tudo. Atenção às palavrinhas."],
+"items":[
+["Do you have lunch at home?","Yes, I have lunch at home.","Sim, almoço em casa."],
+["Does your brother play the drums?","Yes, he plays the drums.","Sim, ele toca bateria."],
+["Do you play soccer at school?","Yes, I play soccer at school.","Sim, jogo futebol na escola."],
+["Do they visit you at Easter?","Yes, they visit me at Easter.","Sim, eles me visitam na Páscoa."],
+["Do you have breakfast before school?","Yes, I have breakfast before school.","Sim, tomo café antes da escola."],
+["Does your dad cook dinner at home?","Yes, he cooks dinner at home.","Sim, ele faz o jantar em casa."],
+["Does your sister play the piano after lunch?","Yes, she plays the piano after lunch.","Sim, ela toca piano depois do almoço."],
+["Do you go to bed late at Christmas?","Yes, I go to bed late at Christmas.","Sim, vou dormir tarde no Natal."]
+]
+}
+}
+],
 "sound":{
 "name":"aren't you, don't you, won't you",
 "en":"A t before you often sounds like ch: don't you becomes donchu. The voice goes down when you're just checking, and up when you really don't know.",
 "pt":"O t encosta no y de you e vira \"tch\": aren't you soa \"árn-tchu\" e don't you, \"dôun-tchu\". Se a voz desce no final, é só um \"né?\": você acha que já sabe a resposta. Se a voz sobe, é uma dúvida de verdade. Won't tem o ditongo \"ôu\", diferente de want.",
-"pairs":[["You're coming, aren't you?","You were coming, weren't you?"],["You like it, don't you?","You liked it, didn't you?"],["You'll help, won't you?","You'd help, wouldn't you?"],["He can cook, can't he?","He could cook, couldn't he?"],["She is, isn't she?","She does, doesn't she?"],["You've seen one, haven't you?","You'd seen one, hadn't you?"]],
+"pairs":[
+["You're coming, aren't you?","You were coming, weren't you?"],
+["You like it, don't you?","You liked it, didn't you?"],
+["You'll help, won't you?","You'd help, wouldn't you?"],
+["He can cook, can't he?","He could cook, couldn't he?"],
+["She is, isn't she?","She does, doesn't she?"],
+["You've seen one, haven't you?","You'd seen one, hadn't you?"]
+],
 "say":["Aren't you?","You know him, don't you?","You'll come, won't you?","It's cold out here, isn't it?","You're bringing your cousin to the festival, aren't you?"]
 },
 "story":{
@@ -112,11 +313,402 @@
 ["What happened on the first Saturday?",["Nobody came.","A crowd arrived.","It rained all day."],"O que aconteceu no primeiro sábado?"],
 ["Why did they come a week later?",["The date on the invitations was wrong.","They didn't like the first menu.","He invited them again."],"Por que eles vieram uma semana depois?"],
 ["What was Dae-ho wearing when they arrived?",["Pajamas","A suit","A coat"],"O que o Dae-ho estava usando quando eles chegaram?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"recipe",
+"title":"Pumpkin pudding, second try",
+"intro":["Grace records her recipe for pumpkin and coconut pudding, for the June festival. Find out what went wrong the first time.","A Grace grava a receita de pudim de abóbora com coco para a festa junina. Descubra o que deu errado na primeira vez."],
+"people":{"Grace":"grace"},
+"before":[
+["recipe","receita"],
+["pumpkin","abóbora"],
+["peel","descascar"],
+["melt","derreter"],
+["so that","para que"]
+],
+"lines":[
+["Grace","Right, is this thing recording? Good. Hello, this is Grace from the Blue Door.","Certo, isso aqui está gravando? Ótimo. Olá, aqui é a Grace, do Blue Door."],
+["Grace","Nina asked me to record the recipe, so that you can all make it at home.","A Nina me pediu para gravar a receita, para vocês todos poderem fazer em casa."],
+["Grace","It's pumpkin and coconut pudding, and it's for the June festival.","É pudim de abóbora com coco, e é para a festa junina."],
+["Grace","For one big pan, you need two cups of pumpkin. No, sorry, three. Three cups.","Para uma forma grande, são duas xícaras de abóbora. Não, desculpa, três. Três xícaras."],
+["Grace","Peel it, cut it into small pieces and cook it until it's soft.","Descasque, corte em pedaços pequenos e cozinhe até ficar macia."],
+["Grace","You'd better use a big pot, so that it doesn't splash all over your kitchen.","Melhor usar uma panela grande, para não espirrar pela cozinha toda."],
+["Grace","Then mash it. I use a fork. My cousin George uses a machine and makes a terrible mess.","Depois amasse. Eu uso um garfo. Meu primo George usa uma máquina e faz uma sujeira horrível."],
+["Grace","Now melt the butter. Two tablespoons. Add four eggs and one can of coconut milk.","Agora derreta a manteiga. Duas colheres de sopa. Junte quatro ovos e uma lata de leite de coco."],
+["Grace","Two cans? No. One. I've written two here, but that was a different day.","Duas latas? Não. Uma. Aqui eu escrevi duas, mas isso foi em outro dia."],
+["Grace","And a cup of sugar. Or a bit less, if you don't have a very sweet tooth.","E uma xícara de açúcar. Ou um pouco menos, se você não for muito chegado a doce."],
+["Grace","Mix everything, but gently, so that there's no air in it.","Misture tudo, mas com delicadeza, para não entrar ar."],
+["Grace","Put it in a medium oven for fifty minutes. It's ready when the middle still moves a little.","Leve ao forno por cinquenta minutos. Está pronto quando o meio ainda treme um pouco."],
+["Grace","If it moves a lot, it isn't a pudding yet. It's a soup.","Se treme muito, ainda não é pudim. É sopa."],
+["Grace","Let it cool down, and leave it in the fridge all night. All night, please.","Deixe esfriar e ponha na geladeira a noite toda. A noite toda, por favor."],
+["Grace","People always try it warm, after lunch, and then they tell me it's strange.","O pessoal sempre prova quente, depois do almoço, e aí me diz que está estranho."],
+["Grace","At the festival we'll put a little card by each dish, so that nobody gets a surprise.","Na festa vamos colocar um cartãozinho em cada prato, para ninguém ter surpresa."],
+["Grace","Mine says eggs and butter. There's no flour in it, if that matters to you.","O meu diz ovos e manteiga. Não leva farinha, caso isso importe para você."],
+["Grace","What else? Decorate it with a few pieces of peach. Or don't. They slide off.","Que mais? Enfeite com uns pedaços de pêssego. Ou não. Eles escorregam."],
+["Grace","And one last thing. Before you start, taste the white stuff in your jar.","E uma última coisa. Antes de começar, prove o negócio branco do seu pote."],
+["Grace","Just a tiny bit, so that you know it's really sugar.","Só um tiquinho, para ter certeza de que é açúcar mesmo."],
+["Grace","The first time I made this, I used salt. A whole cup.","Na primeira vez que fiz, usei sal. Uma xícara inteira."],
+["Grace","George had two pieces, because he's polite. He didn't speak until the next day.","O George comeu dois pedaços, porque é educado. Só voltou a falar no dia seguinte."]
+],
+"gist":[
+["Who is the recording for?",["People who want to make it at home","The judges of a cooking contest","Her cousin, who is learning to cook"],"Para quem é a gravação?"],
+["What kind of cook is she in this recording?",["A helpful one who keeps fixing her numbers","A strict one who never changes anything","A bored one who wants to finish quickly"],"Que tipo de cozinheira ela é nesta gravação?"]
+],
+"detail":[
+["How much pumpkin do you need?",["Three cups","Two cups","Four cups"],"Quanta abóbora é preciso?",0,3],
+["Why should the pot be big?",["The pumpkin won't splash all over the kitchen.","The pumpkin will cook much faster.","There is room for the eggs later."],"Por que a panela tem que ser grande?",4,6],
+["What is wrong on Grace's paper?",["The number of cans of coconut milk","The number of eggs","The time in the oven"],"O que está errado no papel da Grace?",7,9],
+["How do you know the pudding is ready?",["The center still shakes a little.","The top has turned completely brown.","It looks almost like a soup."],"Como se sabe que o pudim está pronto?",11,13],
+["Why will there be cards at the festival?",["People can see what is in each dish.","People can vote for the best dish.","People can find who cooked each dish."],"Por que vai ter cartõezinhos na festa?",15,17],
+["What happened the first time?",["She put salt in instead of sugar.","She forgot to put it in the fridge.","She used flour instead of sugar."],"O que aconteceu na primeira vez?",18,21]
+],
+"catch":[
+[1,"asked me to"],
+[5,"all over your"],
+[9,"a bit less"],
+[11,"a little"],
+[13,"cool down"],
+[17,"slide off"]
+],
+"fast":[
+[3,"cups of","câp-sâv","Of é fraco e se junta a cups: parece uma palavra só."],
+[9,"a bit less","â-bit-lés","O a é bem fraco e o t de bit fica preso, sem soltar antes do l."],
+[13,"leave it in","li-vi-tin","O v de leave se liga em it, e o t de it se liga em in: sai tudo junto."]
+],
+"talk":[
+["Is there a dish you know how to make? How do you make it?","Tem algum prato que você sabe fazer? Como se faz?","I can make cheese bread. You mix tapioca flour, milk, oil and eggs, then you add the cheese. You make small balls and bake them. My friends always ask me to bring them.","Sei fazer pão de queijo. Mistura o polvilho, o leite, o óleo e os ovos, depois junta o queijo. Faz bolinhas e leva ao forno. Meus amigos sempre pedem para eu levar."],
+["Have you ever made a mistake while you were cooking?","Você já errou alguma coisa cozinhando?","Yes, once I left a cake in the oven and went to take a shower. When I came back, the kitchen was full of smoke. My family still talks about it at every birthday.","Já, uma vez deixei um bolo no forno e fui tomar banho. Quando voltei, a cozinha estava cheia de fumaça. Minha família fala disso em todo aniversário até hoje."]
+]
+},
+{
+"kind":"ordering",
+"title":"No pork for George",
+"intro":["At the June festival, Nina orders food for herself and George. George has a problem with one kind of meat. Find out what happens to him at the stall.","Na festa junina, a Nina pede comida para ela e para o George. O George tem um problema com um tipo de carne. Descubra o que acontece com ele na barraca."],
+"people":{"Seller":"leo","Nina":"nina","George":"george"},
+"before":[
+["pork","carne de porco"],
+["bacon","bacon"],
+["corn","milho"],
+["napkin","guardanapo"],
+["raffle","rifa, sorteio"]
+],
+"lines":[
+["Seller","Hot food! Sweet food! Come on, folks, what'll it be?","Comida quente! Doce! Vamos lá, pessoal, o que vai ser?"],
+["Nina","Two pieces of corn cake, please, and something hot for my friend.","Duas fatias de bolo de milho, por favor, e alguma coisa quente para o meu amigo."],
+["George","No pork, please. It makes me really ill.","Sem carne de porco, por favor. Ela me faz muito mal."],
+["Seller","No problem at all. Corn cake, coming up, with crispy bacon on top.","Problema nenhum. Bolo de milho saindo, com bacon crocante em cima."],
+["George","Bacon is pork.","Bacon é porco."],
+["Seller","Is it? I mean, yes. Sure it is. No bacon. How about a sausage?","É? Quer dizer, é. Claro que é. Sem bacon. Que tal uma linguiça?"],
+["Nina","What's in the sausage?","A linguiça é de quê?"],
+["Seller","Meat. Good meat. A happy, pink kind of meat.","Carne. Carne boa. Um tipo de carne feliz e cor-de-rosa."],
+["George","I'll pass, thank you. What about the beans?","Essa eu passo, obrigado. E o feijão?"],
+["Seller","Excellent choice. Beans are completely safe. I cook them with one little piece of pig's foot.","Ótima escolha. Feijão é totalmente seguro. Eu cozinho com um pedacinho só de pé de porco."],
+["George","Nina, I'm going to starve at a food festival.","Nina, eu vou morrer de fome num festival de comida."],
+["Nina","Calm down. You had breakfast.","Calma. Você tomou café da manhã."],
+["George","I had a banana, so that I'd be hungry for this.","Comi uma banana, para chegar aqui com fome."],
+["Seller","I feel bad now. Do you like hot dogs? No. Of course you don't.","Agora fiquei com pena. Gosta de cachorro-quente? Não. Claro que não."],
+["Nina","Excuse me, is there anything here that never touched a pig?","Com licença, tem alguma coisa aqui que nunca encostou num porco?"],
+["Seller","Hmm. The popcorn! No, wait. I made it in the bacon pan.","Hum. A pipoca! Não, espera. Fiz na frigideira do bacon."],
+["Seller","The napkins? The napkins are fine.","Os guardanapos? Os guardanapos estão liberados."],
+["Nina","What's in that box behind you?","O que tem naquela caixa atrás de você?"],
+["Seller","That? That's my lunch. My grandmother's sweet rice with coconut and cinnamon.","Aquilo? É o meu almoço. Arroz-doce da minha avó, com coco e canela."],
+["Nina","Sweet rice! He'd love that. We'll pay you double.","Arroz-doce! Ele vai amar. A gente paga o dobro."],
+["Seller","Triple. And I'm only selling half.","O triplo. E só vendo a metade."],
+["George","Deal. Oh, this is wonderful. This is worth every penny.","Fechado. Nossa, que maravilha. Vale cada centavo."],
+["Nina","Do you have to eat it with your eyes closed? It looks like you're in love.","Precisa comer de olho fechado? Parece que você está apaixonado."],
+["George","At home my mother made something like this, so that I'd stop crying.","Lá em casa minha mãe fazia uma coisa parecida, para eu parar de chorar."],
+["Nina","In Recife we have it at this time of year too. In June, with fireworks.","Em Recife a gente também come isso nesta época. Em junho, com fogos."],
+["Seller","And look at that, you're my hundredth customer today! You get a ticket for the raffle.","E olha só, você é meu centésimo cliente de hoje! Ganha um bilhete da rifa."],
+["Seller","They're drawing it right now. Number one hundred... You've won, sir!","O sorteio é agora. Número cem... O senhor ganhou!"],
+["George","I never win anything! What is it?","Eu nunca ganho nada! O que é?"],
+["Seller","A whole leg of ham. Would you like it sliced?","Um pernil inteiro. Quer que fatie?"],
+["Nina","George, you're going to travel home on the bus with that.","George, você vai voltar de ônibus para casa com isso."],
+["George","I'm not going to travel home with that. Young man, would you like a ham?","Eu não vou voltar para casa com isso. Meu jovem, você quer um pernil?"],
+["Seller","For me? Are you serious? I love ham. Here, keep the rest of my rice.","Para mim? Sério? Eu amo pernil. Toma, pode ficar com o resto do meu arroz."]
+],
+"gist":[
+["What is George's problem?",["Almost every food there has pork in it.","The food there is too expensive for him.","Nina has lost their money for food."],"Qual é o problema do George?"],
+["How does the story end for George?",["He wins a prize that he can't eat.","He goes home without eating anything.","He gets sick from the seller's lunch."],"Como a história termina para o George?"]
+],
+"detail":[
+["What does the seller put on the corn cake?",["Bacon","Coconut","Sausage"],"O que o vendedor coloca no bolo de milho?",1,4],
+["What does the seller say about the sausage?",["He doesn't say which animal it is.","He says it is made from beef.","He says he cooks it with beans."],"O que o vendedor diz sobre a linguiça?",5,8],
+["Why aren't the beans safe for George?",["There is part of a pig in the pot.","They are cooked in the popcorn pan.","They have bacon on top of them."],"Por que o feijão não serve para o George?",8,10],
+["What is wrong with the popcorn?",["It was made in the bacon pan.","It is in the box behind him.","It has all been sold already."],"Qual é o problema da pipoca?",14,16],
+["What does Nina buy in the end?",["Part of the seller's own lunch","A box of napkins for the table","Coconut cake from the grandmother"],"O que a Nina acaba comprando?",17,21],
+["Why does George get a raffle ticket?",["He is customer number one hundred.","He has paid triple for the rice.","He hasn't eaten anything with pork."],"Por que o George ganha um bilhete da rifa?",25,28]
+],
+"catch":[
+[0,"what'll it be"],
+[2,"makes me"],
+[6,"in the"],
+[14,"is there"],
+[21,"worth every"],
+[28,"Would you like it"]
+],
+"fast":[
+[0,"what'll it be","uá-dâ-lit-bi","What'll vira uá-dâl, com o t rápido, e gruda em it."],
+[5,"about a","a-bau-da","O t de about entre vogais vira um som rápido e liga em a."],
+[1,"pieces of","pi-si-zâv","Of é fraco e se junta ao s final de pieces, que soa como z."]
+],
+"talk":[
+["What do you like to eat at a party or a festival?","O que você gosta de comer numa festa ou festival?","At June festivals in Brazil I always eat corn cake and sweet rice. I also like hot corn with butter. I look forward to it all year, and I usually eat too much.","Nas festas juninas no Brasil eu sempre como bolo de milho e arroz-doce. Também gosto de milho quente com manteiga. Espero o ano todo por isso e quase sempre como demais."],
+["Is there a food you can't eat or don't like? What do you do at parties?","Tem alguma comida que você não pode comer ou não gosta? O que faz nas festas?","I don't like shrimp at all. At parties I ask what's in the food, so that I don't get a surprise. If everything has shrimp, I just eat bread and wait for dessert.","Não gosto nada de camarão. Nas festas pergunto o que tem na comida, para não ter surpresa. Se tudo tiver camarão, como só pão e espero a sobremesa."]
+]
+}
+],
+"reading":{
+"kind":"program",
+"title":"Three June days in Santa Clara",
+"voice":"maya",
+"text":[
+["SANTA CLARA JUNE FESTIVAL. Three days of music, food and fire in the sky. The program is in English so that our visitors can enjoy it too. Admission is free.","FESTA JUNINA DE SANTA CLARA. Três dias de música, comida e fogo no céu. A programação está em inglês para que os visitantes também aproveitem. A entrada é gratuita."],
+["FRIDAY","SEXTA-FEIRA"],
+["5:30. Opening parade from the church to the main square. Bring something to wave.","5:30. Desfile de abertura da igreja até a praça principal. Leve alguma coisa para acenar."],
+["6:00. The band from the fire station starts to play. It knows nine songs and it plays all of them twice.","6:00. A banda do corpo de bombeiros começa a tocar. Ela sabe nove músicas e toca todas duas vezes."],
+["7:00. Cooking contest: the best corn cake in town. Last year's winner is one of the judges this year, and she says she is not easy to please.","7:00. Concurso de culinária: o melhor bolo de milho da cidade. A vencedora do ano passado é uma das juradas este ano e diz que não é fácil de agradar."],
+["10:00. Fireworks over the river.","10:00. Fogos de artifício sobre o rio."],
+["SATURDAY","SÁBADO"],
+["5:00. Food stalls open. Try the coconut candy, the shrimp pies and the corn on the cob.","5:00. Abrem as barracas de comida. Prove a cocada, os pastéis de camarão e o milho na espiga."],
+["7:15. Children's square dance. Any child can take part. We lend straw hats at the blue tent so that nobody feels left out.","7:15. Quadrilha das crianças. Qualquer criança pode participar. Emprestamos chapéus de palha na tenda azul para ninguém se sentir de fora."],
+["8:00. Lantern walk along the river. Slow and quiet, with one guitar. Dogs on a leash are welcome.","8:00. Caminhada das lanternas à beira do rio. Lenta e silenciosa, com um violão. Cachorros na coleira são bem-vindos."],
+["9:00. Fireworks. If you don't like the noise, watch from the hill behind the bus station, where you can see everything and hear much less.","9:00. Fogos. Se você não gosta de barulho, assista do morro atrás da rodoviária, de onde se vê tudo e se ouve bem menos."],
+["SUNDAY","DOMINGO"],
+["11:00. Festival lunch at long tables. Bring a dish to share. Please label it, so that people with allergies know what is in it.","11:00. Almoço da festa em mesas compridas. Leve um prato para dividir. Coloque uma etiqueta no prato, para quem tem alergia saber o que vai nele."],
+["4:00. Grand parade with horses. Then we say goodbye until next June.","4:00. Grande desfile com cavalos. Depois nos despedimos até o próximo junho."],
+["IF IT RAINS. The dances and the food move into the school gym. The fireworks and the lantern walk can't move indoors, for reasons that we hope are clear. They will be held on Sunday evening instead.","SE CHOVER. As danças e a comida vão para o ginásio da escola. Os fogos e a caminhada das lanternas não podem ir para um lugar fechado, por motivos que esperamos serem óbvios. Nesse caso, serão no domingo à noite."],
+["GETTING HOME. The last bus to the city leaves at 9:45, from the bus station. It doesn't wait for fireworks. We have asked the driver twice, with cake.","VOLTA PARA CASA. O último ônibus para a cidade sai às 9:45, da rodoviária. Ele não espera os fogos. Já pedimos ao motorista duas vezes, com bolo."],
+["A note stuck on a fridge","Um bilhete preso numa geladeira"],
+["Mike, I've been looking at the program. We can only go on one day. I work on Friday and Sunday, and the first bus that we can catch gets there at 6:40 in the evening. Emma wants to dance, and she has been wearing her straw hat since Tuesday, even in bed.","Mike, andei olhando a programação. Só podemos ir em um dia. Eu trabalho na sexta e no domingo, e o primeiro ônibus que conseguimos pegar chega lá às 6:40 da noite. A Emma quer dançar e está usando o chapéu de palha desde terça, até na cama."],
+["But you know what she's like with loud noises. So we'll go straight to the dance, do the lantern walk, and then climb the hill so that we can see the sky and be next to the bus. I'll bring water. You bring patience, and a second hat, because this one isn't going to survive until Saturday.","Mas você sabe como ela é com barulho alto. Então vamos direto para a quadrilha, fazemos a caminhada das lanternas e depois subimos o morro, para ver o céu e ficar perto do ônibus. Eu levo água. Você leva paciência e outro chapéu, porque este não vai sobreviver até sábado."]
+],
+"before":[
+["parade","desfile"],
+["stall","barraca"],
+["straw hat","chapéu de palha"],
+["lantern","lanterna de papel"],
+["fireworks","fogos de artifício"],
+["hill","morro"]
+],
+"gist":[
+["What does the writer of the note want to do?",["Plan the best evening for the family","Sell food at one of the festival stalls","Ask Mike to take Emma there alone"],"O que quem escreveu o bilhete quer fazer?"],
+["What kind of festival is it?",["A town party with many activities outdoors","A school show that only parents can watch","An expensive concert in a big city theater"],"Que tipo de festa é essa?"]
+],
+"detail":[
+["What is special about one of the judges of the contest?",["She won the same contest before.","She has never cooked with corn.","She is the youngest person there."],"O que há de especial em uma das juradas do concurso?",4],
+["Why are there hats at the blue tent?",["So that every child can feel part of the dance","So that the children don't get wet in the rain","So that parents can find their children easily"],"Por que há chapéus na tenda azul?",8],
+["Where should somebody go who likes the lights but not the noise?",["Up the hill","To the school gym","Down to the river"],"Aonde deve ir quem gosta das luzes, mas não do barulho?",10],
+["Why should people write what their dish is?",["To protect guests who can't eat some things","To help the judges to choose a winner","To get their own plates back afterwards"],"Por que as pessoas devem escrever o que é o prato?",12],
+["What happens to the fireworks if the weather is bad on Saturday?",["They happen the following night.","They happen inside the school.","They are canceled until next year."],"O que acontece com os fogos se o tempo estiver ruim no sábado?",14],
+["Which day has the family chosen?",["Saturday","Friday","Sunday"],"Que dia a família escolheu?",18],
+["Why is the hill a good place for this family to watch from?",["They won't have to go far to get home.","They can get free water up there.","Emma can join another dance there."],"Por que o morro é um bom lugar para essa família assistir?",18]
+],
+"truth":[
+["Visitors don't have to pay to get into the festival.","Os visitantes não precisam pagar para entrar na festa.","true","Admission is free."],
+["On Saturday, the last bus leaves before the fireworks start.","No sábado, o último ônibus sai antes de os fogos começarem.","false","Os fogos de sábado são às nove, e o ônibus sai às 9:45."],
+["Emma has been to this festival before.","A Emma já foi a essa festa antes.","not said","O bilhete não diz se é a primeira vez."],
+["The family will arrive too late for the children's dance.","A família vai chegar tarde demais para a quadrilha das crianças.","false","Chegam às 6:40, e a quadrilha é às 7:15."],
+["Dogs may join the walk by the river.","Cachorros podem participar da caminhada à beira do rio.","true","Desde que estejam na coleira."]
+],
+"guess":[
+["wave",2,["move in the air from side to side","eat slowly with your hands","wear on top of your head"]],
+["judges",4,["people who decide who wins","people who sell the cakes","people who play the music"]],
+["lend",8,["give for a short time","sell for a low price","throw into the air"]],
+["indoors",14,["inside a building","far from the town","late at night"]]
+],
+"talk":[
+["Which part of this festival would you enjoy most?","De que parte dessa festa você mais gostaria?","I'd love the food stalls, because I have a sweet tooth. I'd try the coconut candy first. After that I'd do the lantern walk, so that I could rest and eat something else.","Eu ia adorar as barracas de comida, porque adoro um doce. Provaria a cocada primeiro. Depois faria a caminhada das lanternas, para descansar e comer mais alguma coisa."],
+["Is there a festival that you look forward to all year?","Existe alguma festa que você espera o ano inteiro?","I look forward to the June festival in my grandmother's town. We have dinner at her house first, and then we walk to the square. My cousins dance, but I prefer to look after the food.","Espero a festa junina da cidade da minha avó. Primeiro jantamos na casa dela e depois vamos a pé até a praça. Meus primos dançam, mas eu prefiro tomar conta da comida."]
+]
+},
+"writing":{
+"kind":"message",
+"title":["One table, many cooks","Uma mesa, muitos cozinheiros"],
+"situation":["Every June, the neighbors on Renata's street share a festival table. This year she organizes it in the neighborhood group.","Todo mês de junho, os vizinhos da rua da Renata montam juntos uma mesa de festa. Este ano é ela que organiza pelo grupo do bairro."],
+"model":[
+["Invite everybody and give day, time and place.","Convide todo mundo e diga dia, hora e lugar.","Hi, neighbors! Our June festival table is on Saturday the 22nd at six, in front of number forty."],
+["Say who is already bringing what.","Diga quem já vai levar o quê.","So far, Mrs. Silva is making corn cake, the Martin family is bringing juice and cups, and I'll cook a big pot of pumpkin soup."],
+["Say what is still missing.","Diga o que ainda falta.","We still need something sweet, two tables and plenty of napkins. Please write your name and your dish here, so that we don't end up with seven rice puddings, like last year."],
+["Deal with food that some people can't eat.","Cuide de quem não pode comer alguma coisa.","Little Davi is allergic to peanuts, and some of us don't eat pork. Could you put a small label on your dish so that everybody can choose safely?"],
+["End cheerfully.","Termine com animação.","I've been looking forward to it all year! Renata"]
+],
+"modelPt":"Oi, vizinhos! Nossa mesa da festa junina é no sábado, dia 22, às seis, em frente ao número quarenta. Até agora, a dona Silva vai fazer bolo de milho, a família Martin vai levar suco e copos, e eu vou fazer um panelão de sopa de abóbora. Ainda precisamos de algum doce, duas mesas e bastante guardanapo. Por favor, escrevam aqui o nome e o prato, para a gente não acabar com sete arrozes-doces, como no ano passado. O pequeno Davi tem alergia a amendoim, e alguns de nós não comem carne de porco. Vocês poderiam colocar uma etiquetinha no prato para todo mundo escolher com segurança? Estou esperando por isso o ano inteiro! Renata",
+"phrases":[
+["Our... is on... at..., in front of...","Nosso(a)... é no dia... às..., em frente a..."],
+["So far, ... is bringing...","Até agora, ... vai levar..."],
+["We still need...","Ainda precisamos de..."],
+["Could somebody bring...?","Alguém poderia levar...?"],
+["Please write your name and your dish.","Escrevam o nome e o prato, por favor."],
+["..., so that everybody can...","..., para que todo mundo possa..."],
+["Some of us don't eat...","Alguns de nós não comem..."],
+["Please put a label on your dish.","Coloquem uma etiqueta no prato, por favor."]
+],
+"correct":[
+["I put a label for nobody get sick.",["I put a label so that nobody gets sick.","I put a label so that nobody would get sick.","I put a label so that nobody will get sick.","I put a label so that nobody got sick.","I put a label so nobody gets sick.","I put a label so nobody would get sick.","I put a label so nobody will get sick."],"Para que ninguém vira so that nobody mais sujeito e verbo, e não for."],
+["We're going to meet for to decorate the tables.",["We're going to meet to decorate the tables.","We are going to meet to decorate the tables."],"A finalidade vai só com to, sem for."],
+["We will have the lunch at the square.",["We will have lunch in the square.","We'll have lunch in the square.","We will have lunch at the square.","We'll have lunch at the square."],"Refeições não levam the."],
+["Each one brings a food.",["Each one brings a dish.","Everyone brings a dish.","Each person brings a dish.","Everybody brings a dish.","Each one brings some food.","Everyone brings some food.","Each person brings some food.","Everybody brings some food.","Everyone brings something to eat.","Each one brings food.","Each person brings food.","Everyone brings food.","Everybody brings food."],"Food não se conta, então não leva a. Um prato de comida para a festa é a dish."],
+["The Easter is my favorite holiday.",["Easter is my favorite holiday."],"Datas comemorativas não levam the."],
+["My uncle plays the drums in the Carnival.",["My uncle plays the drums at Carnival.","My uncle plays the drums during Carnival."],"É at Carnival ou during Carnival, sem the. Já o instrumento leva the."]
+],
+"change":[
+{
+"do":["Join the sentences with so that.","Junte as frases com so that."],
+"items":[
+["I'll label the dishes. Everybody can choose safely.",["I'll label the dishes so that everybody can choose safely.","I'll label the dishes so everybody can choose safely."]],
+["We'll start early. The children won't get tired.",["We'll start early so that the children won't get tired.","We'll start early so the children won't get tired.","We'll start early so that the children don't get tired.","We'll start early so the children don't get tired."]],
+["She wrote a list. Nobody would forget anything.",["She wrote a list so that nobody would forget anything.","She wrote a list so nobody would forget anything."]]
+]
+},
+{
+"do":["Make it a polite request with Could you...?","Transforme num pedido educado com Could you...?"],
+"items":[
+["Bring napkins.",["Could you bring napkins?","Could you please bring napkins?","Could you bring some napkins?","Could you bring the napkins?","Could you bring napkins, please?"]],
+["Set the table.",["Could you set the table?","Could you please set the table?","Could you set the table, please?"]],
+["Slice the bread.",["Could you slice the bread?","Could you please slice the bread?","Could you slice the bread, please?"]]
+]
+}
+],
+"plan":[
+["What is the event, and when and where is it?","Qual é o evento, e quando e onde é?"],
+["Who is bringing what so far?","Quem vai levar o quê até agora?"],
+["What is still missing: food, drinks, things for the table?","O que ainda falta: comida, bebida, coisas para a mesa?"],
+["Is there anything that somebody can't eat?","Tem algo que alguém não pode comer?"]
+],
+"task":["Your class or your team is going to have an end-of-year lunch where everybody brings something. Write to the group and organize it.","A sua turma ou equipe vai fazer um almoço de fim de ano em que cada um leva alguma coisa. Escreva para o grupo e organize."],
+"length":[90,130],
+"use":["bring","so that","We still need","allergic","Please"],
+"check":[
+["Are the day, time and place at the beginning?","O dia, a hora e o lugar estão no começo?"],
+["Can people see what is already taken?","Dá para ver o que já tem dono?"],
+["Do you say clearly what is missing?","Você diz claramente o que falta?"],
+["Is it so that plus a subject and a verb, never for to?","É so that com sujeito e verbo, nunca for to?"],
+["Did you leave out \"the\" before lunch, Christmas and other holidays?","Você deixou sem the palavras como lunch, Christmas e nomes de outras festas?"]
+],
+"sample":"Hello, team!\n\nOur end-of-year lunch is on Sunday, December 9th, at one, at Coach Maria's house. So far, Sofia is bringing chicken salad, Pedro is making a chocolate pudding and I'll bake cheese bread.\n\nWe still need drinks, plates and one more savory dish. Could somebody also bring a speaker? Please answer by Friday so that we know what's missing.\n\nOscar is allergic to milk, so there will be a dairy-free cake for him. Put a label on your food so that he can help himself without asking twenty questions. And Pedro, please bring home-made pudding, not the one from the store that you put on your mom's plate. We know that plate!\n\nSee you,\nLaura",
+"samplePt":"Olá, pessoal do time!\n\nNosso almoço de fim de ano é no domingo, 9 de dezembro, à uma, na casa da treinadora Maria. Até agora, a Sofia vai levar salada de frango, o Pedro vai fazer um pudim de chocolate e eu vou assar pão de queijo.\n\nAinda precisamos de bebidas, pratos e mais um salgado. Alguém pode levar também uma caixa de som? Respondam até sexta, por favor, para a gente saber o que falta.\n\nO Oscar tem alergia a leite, então vai ter um bolo sem leite para ele. Coloquem uma etiqueta na comida para ele se servir sem precisar fazer vinte perguntas. E, Pedro, por favor leve um pudim caseiro, e não aquele do mercado que você põe no prato da sua mãe. A gente conhece aquele prato!\n\nAté lá,\nLaura"
+},
+"conversations":[
+{
+"title":["Lunch with a big family","Almoço com uma família grande"],
+"partner":"priya",
+"name":"Auntie Priya",
+"place":["You're a guest at a family festival lunch in another country.","Você é visita num almoço de festa em família, em outro país."],
+"goal":["Ask about the food, refuse one dish politely and talk about Brazil.","Pergunte sobre a comida, recuse um prato com educação e fale do Brasil."],
+"turns":[
+["There you are! Sit here by me. Are you hungry?","Aí está você! Senta aqui comigo. Está com fome?",["Answer and thank her for inviting you.","Responda e agradeça o convite."],"Yes, very! Thank you so much for inviting me.","Muita! Obrigado(a) pelo convite."],
+["Our pleasure. There's lots to try, so don't be shy.","O prazer é nosso. Tem muita coisa para provar, não faça cerimônia.",["Ask what one of the dishes is.","Pergunte o que é um dos pratos."],"It all smells great. What's that yellow dish over there?","Está tudo cheiroso. O que é aquele prato amarelo ali?"],
+["That's a sweet rice pudding with cashew nuts. We make it every year.","É um arroz-doce com castanha de caju. Fazemos todo ano.",["Refuse politely because of an allergy.","Recuse com educação por causa de uma alergia."],"It looks lovely, but I'd better not. I'm allergic to nuts.","Parece uma delícia, mas melhor não. Tenho alergia a castanhas."],
+["Oh, I'm glad you told me. Is there anything else you can't eat?","Ah, que bom que você avisou. Tem mais alguma coisa que você não pode comer?",["Answer and say what you love.","Responda e diga do que você gosta."],"No, just nuts. I love vegetables, and I've got a sweet tooth.","Não, só isso. Adoro legumes e sou muito de doce."],
+["Then help yourself to the mango and the little doughnuts. Now, what do you celebrate at home?","Então pode se servir de manga e das rosquinhas. Agora, o que vocês comemoram em casa?",["Name a Brazilian celebration.","Cite uma festa brasileira."],"One of my favorites is the June festival.","Uma das minhas preferidas é a festa junina."],
+["Oh, tell me more. What do people do?","Ah, me conta mais. O que as pessoas fazem?",["Explain what happens.","Explique o que acontece."],"People dance, wear country clothes and light bonfires.","As pessoas dançam, se vestem de caipira e acendem fogueiras."],
+["It sounds lively. And what do you eat, so that I can imagine it?","Parece animado. E o que se come, para eu imaginar?",["Describe some of the food.","Descreva algumas comidas."],"There's lots of corn, like corn cake, and peanut candy too.","Tem muito milho, como bolo de milho, e pé de moleque também."],
+["Would you cook something from home for us before you leave?","Você faria alguma comida da sua terra para nós antes de ir embora?",["Accept or refuse nicely.","Aceite ou recuse com jeito."],"I'd love to, but you'll have to lend me your kitchen.","Adoraria, mas vocês vão ter que me emprestar a cozinha."]
+],
+"end":["My kitchen's yours any time. Now eat, before my brother takes it all!","Minha cozinha é sua quando quiser. Agora coma, antes que meu irmão leve tudo!"]
+},
+{
+"title":["A stall at the street festival","Uma barraca na festa de rua"],
+"partner":"maya",
+"name":"Organizer",
+"place":["You call the organizer of a street festival. You want to have a food stall.","Você liga para quem organiza uma festa de rua. Você quer ter uma barraca de comida."],
+"goal":["Ask about rules, time and price, and solve a problem.","Pergunte sobre regras, horário e preço, e resolva um problema."],
+"turns":[
+["Street Festival office. How can I help you?","Organização da festa de rua. Em que posso ajudar?",["Say you'd like to have a stall.","Diga que gostaria de ter uma barraca."],"Hello, I'd like to have a food stall at the festival.","Oi, eu queria ter uma barraca de comida na festa."],
+["Lovely. We've still got a few places. What would you like to sell?","Que bom. Ainda temos alguns lugares. O que você quer vender?",["Say what you'd like to sell.","Diga o que quer vender."],"I'd like to sell cheese bread and home-made juice.","Quero vender pão de queijo e suco caseiro."],
+["Okay, I've written that down. Do you have any questions for me?","Certo, anotei. Tem alguma pergunta?",["Ask what the rules are.","Pergunte quais são as regras."],"Yes. Are there any rules I need to know about?","Tenho. Tem alguma regra que eu preciso saber?"],
+["You have to label your food, and no open fires. You bring your own table.","É preciso identificar a comida, e nada de fogo aberto. Cada um traz a sua mesa.",["Ask what time you should arrive.","Pergunte a que horas deve chegar."],"Got it. What time should I get there to set up?","Entendi. A que horas devo chegar para montar?"],
+["Between two and three, so that the trucks are gone when people arrive. It starts at four.","Entre duas e três, para os caminhões saírem antes do público. Começa às quatro.",["Ask how much a place costs.","Pergunte quanto custa o espaço."],"And how much does a place cost?","E quanto custa o espaço?"],
+["Twenty-five dollars. Oh, wait. I've just seen that another stall is selling exactly the same thing.","Vinte e cinco dólares. Ah, espera. Acabei de ver que outra barraca vai vender exatamente a mesma coisa.",["Suggest a change or a solution.","Sugira uma mudança ou solução."],"In that case, I could make a sweet version with guava.","Nesse caso, posso fazer uma versão doce com goiaba."],
+["That might work. Or we could put you at opposite ends of the street. Which would you prefer?","Pode funcionar. Ou podemos colocar as barracas em pontas opostas da rua. O que você prefere?",["Choose and explain why.","Escolha e explique por quê."],"I'd prefer to change my food, so that we don't compete.","Prefiro mudar a minha comida, para a gente não competir."],
+["Fine by me. So, are you in?","Por mim, tudo bem. Então, você vai participar?",["Confirm, and say when you'll pay.","Confirme e diga quando vai pagar."],"Yes, I'm in. I can pay tomorrow, if that's okay.","Vou, sim. Posso pagar amanhã, se não tiver problema."]
+],
+"end":["Great, that works. I'll send you the form. See you at the festival!","Ótimo, combinado. Vou te mandar a ficha. Até a festa!"]
+}
+],
+"fluency":{
+"questions":[
+["Which dish would you bring to a party?","Que prato você levaria para uma festa?","Chocolate balls, because everybody pretends they only want one.","Brigadeiro, porque todo mundo finge que só quer um."],
+["What food did you hate as a child and like now?","Que comida você detestava quando criança e hoje gosta?","Pumpkin. I used to hide it in my napkin.","Abóbora. Eu escondia no guardanapo."],
+["Who in your family cooks without a recipe?","Quem na sua família cozinha sem receita?","My uncle. He never follows one, so we can't have the same thing twice.","Meu tio. Ele nunca segue uma, então não dá para comer a mesma coisa duas vezes."],
+["Do you have a sweet tooth or would you rather have something salty?","Você é mais de doce ou de salgado?","Salty. Give me fried snacks and you can keep the cake.","De salgado. Me dê os salgadinhos e pode ficar com o bolo."],
+["What's the strangest thing you've ever eaten?","Qual foi a coisa mais estranha que você já comeu?","An ice cream that tasted like corn and cheese. I had it again.","Um sorvete com gosto de milho e queijo. Repeti."],
+["Is there a day you're looking forward to?","Tem algum dia que você não vê a hora de chegar?","The June festival. I've already got my straw hat ready.","A festa junina. Já estou com o chapéu de palha pronto."],
+["Who usually sets the table in your house?","Quem costuma pôr a mesa na sua casa?","Whoever gets home first, so I walk very slowly.","Quem chega primeiro, então eu ando bem devagar."],
+["Do you like big parties or small ones?","Você gosta de festa grande ou pequena?","Small ones. I can hear people and I get more food.","Pequena. Consigo ouvir as pessoas e sobra mais comida para mim."]
+],
+"talk":{
+"topic":["The celebration I like best","A comemoração de que eu mais gosto"],
+"points":[
+["Which celebration and when","Qual comemoração e quando"],
+["Who takes part","Quem participa"],
+["What you eat and do","O que vocês comem e fazem"],
+["One moment you always remember","Um momento de que você sempre lembra"]
+],
+"useful":[
+["We celebrate it in...","A gente comemora em..."],
+["Everybody brings something, so that...","Todo mundo leva alguma coisa, para que..."],
+["The part I like best is...","A parte que mais gosto é..."],
+["One year,...","Teve um ano em que..."],
+["You'd love it, I'm sure.","Você ia adorar, com certeza."]
+],
+"model":"I'm Maria, I'm twenty-four, and the day I like best is the Day of the Dead. I'm from Mexico, and I know the name sounds sad, but it isn't. At my grandmother's house we decorate a table with photos, orange flowers and the favorite food of the people in the photos. My great-grandfather loved sweet bread and very strong coffee, so he always gets both. Then we eat, and we tell stories about them. One year my little cousin ate the bread on the table. Everybody stopped talking. Then Grandma laughed so much that she cried. She said her father always stole food too, and now we knew who took after him.",
+"modelPt":"Meu nome é Maria, tenho vinte e quatro anos, e o dia que eu mais gosto é o Dia dos Mortos. Sou do México, e sei que o nome parece triste, mas não é. Na casa da minha avó, a gente enfeita uma mesa com fotos, flores laranja e as comidas preferidas das pessoas das fotos. Meu bisavô adorava pão doce e café bem forte, então ele sempre ganha os dois. Depois a gente come e conta histórias sobre eles. Um ano, meu priminho comeu o pão da mesa. Todo mundo ficou quieto. Aí a vovó riu tanto que chorou. Ela disse que o pai dela também roubava comida, e agora a gente sabia quem tinha puxado a ele."
+}
+},
 "speak":{
-"teen":{"task":"Invite a classmate to a party at your house.","pt":"Convide um colega para uma festa na sua casa.","ask":["Hey! Nice party last week, wasn't it?","You're having a party too, aren't you?","I don't know anybody there. Is that alright?"],"model":"Yes, it was lovely, especially the music at the end. By the way, I'm having a party on Saturday to celebrate my birthday, and you're coming, aren't you? Don't worry if you don't know anybody. I'll introduce you to everybody. There's going to be pizza and a lot of ice cream. You like dancing, don't you? So do I. Bring your cousin, unless she has other plans."},
-"adult":{"task":"Invite a neighbor to an event on your street.","pt":"Convide um vizinho para um evento na sua rua.","ask":["Nice and sunny this morning, isn't it?","There's a party or something on Saturday, isn't there?","I'm not very good with crowds. Are you?"],"model":"Yes, it's beautiful, isn't it? And yes, there is: the whole street is having a barbecue. You're free on Saturday, aren't you? I'm not very good with crowds, and neither is my wife, but it starts small and you can leave when you want. We're going to bring lemonade and chairs. We'd love to see you there. By the way, have you met the new lady next door?"},
+"teen":{
+"task":"Invite a classmate to a party at your house.",
+"pt":"Convide um colega para uma festa na sua casa.",
+"ask":["Hey! Nice party last week, wasn't it?","You're having a party too, aren't you?","I don't know anybody there. Is that alright?"],
+"model":"Yes, it was lovely, especially the music at the end. By the way, I'm having a party on Saturday to celebrate my birthday, and you're coming, aren't you? Don't worry if you don't know anybody. I'll introduce you to everybody. There's going to be pizza and a lot of ice cream. You like dancing, don't you? So do I. Bring your cousin, unless she has other plans."
+},
+"adult":{
+"task":"Invite a neighbor to an event on your street.",
+"pt":"Convide um vizinho para um evento na sua rua.",
+"ask":["Nice and sunny this morning, isn't it?","There's a party or something on Saturday, isn't there?","I'm not very good with crowds. Are you?"],
+"model":"Yes, it's beautiful, isn't it? And yes, there is: the whole street is having a barbecue. You're free on Saturday, aren't you? I'm not very good with crowds, and neither is my wife, but it starts small and you can leave when you want. We're going to bring lemonade and chairs. We'd love to see you there. By the way, have you met the new lady next door?"
+},
 "role":["the host who is inviting people","a neighbor who finds a problem with everything","start with small talk, invite the neighbor and use two tag questions"]
 },
-"write":["Write an invitation to a party or a neighborhood event.","Escreva um convite para uma festa ou um evento do bairro.","Dear neighbors, you like good food, don't you? So do we! We're having a party in the garden on Sunday at four to celebrate our first year here. Everybody is welcome, and children too. We'll offer juice, ice cream and homemade pizza. Bring a chair, unless you like sitting on the grass. It would be lovely to chat and meet you all. Marta and João"]
+"write":["Write an invitation to a party or a neighborhood event.","Escreva um convite para uma festa ou um evento do bairro.","Dear neighbors, you like good food, don't you? So do we! We're having a party in the garden on Sunday at four to celebrate our first year here. Everybody is welcome, and children too. We'll offer juice, ice cream and homemade pizza. Bring a chair, unless you like sitting on the grass. It would be lovely to chat and meet you all. Marta and João"],
+"book":{
+"book":"Room 9",
+"chapter":"The drawer",
+"voice":"grace",
+"sofar":["Oscar says that he heard nothing, and he's leaving for a job in the city. His last meal at the High Pines will be the village winter supper.","O Oscar diz que não ouviu nada, e vai embora para um emprego na cidade. A última refeição dele no High Pines vai ser o jantar de inverno do vilarejo."],
+"text":[
+["Every December the village comes up to the High Pines for the winter supper. Everyone brings a dish, and the hotel makes the pumpkin pudding. Mrs. Novak wasn't going to call it off just because she was losing her cook, her hotel and possibly her son.",""],
+["I had a plan. It wasn't a great one. On Wednesday I asked Lucas what he missed most when he was in Australia. I wrote it very innocently, so that he wouldn't see where I was going. \"Snow,\" he wrote. A minute later another paper came out. \"And that pudding.\"",""],
+["\"Come down and get some,\" I wrote. \"In front of the whole village?\" said the next paper. \"With Mrs. Lee?\" \"Then come down afterward,\" I wrote. \"Oscar's leaving on Saturday. He's taking a job in the city.\" I heard him get up. \"Tell him good luck,\" said the paper. \"Tell him yourself,\" I said. The light went out.",""],
+["Mrs. Novak made me cut the pumpkin, which is harder than it sounds. Oscar stood behind me and told me that I was holding the knife like a pencil. He didn't use a recipe. He put in eggs, cinnamon and a spoonful of honey, and then he looked at the ceiling and added a second spoonful.",""],
+["On Thursday night the dining room was so warm that the windows were wet. There were about thirty people, two kinds of sausage, an accordion and a very old man who explained the right way to cut a ham to anyone who couldn't escape. The Parkers argued about whether they had ever danced.",""],
+["Mrs. Lee wanted to know where Oscar was going and why, and whether Mrs. Novak had heard from Australia lately. \"Every week,\" said Mrs. Novak, and looked her straight in the eye. It was the truest thing I'd heard her say about it: every Monday, three hundred dollars.",""],
+["Oscar stayed in the kitchen. The pudding was perfect, and people clapped, and he didn't come out to hear it. Later it began to snow again, and our guests hurried home so that they wouldn't get stuck on the hill.",""],
+["At nine I took a bowl upstairs and left it outside the door. I didn't knock. I wanted him to smell it and come out, the way people do in cartoons. When I went back, it was still there. I should have knocked. I think about that a lot.",""],
+["When the dishes were done, Oscar put on his coat to go and get his truck warm. \"Put the candles away,\" he said. \"Second drawer.\" I opened the third one by mistake, the one under the dish towels.",""],
+["It was full of paper boats. They'd been pressed down and put in rows, very neatly, row after row, right to the back. Some were white and some had coffee on them. There must have been more than a hundred. On the top ones I could see my own questions and his blue answers.",""],
+["\"That's the wrong drawer,\" said Oscar behind me. He didn't shout. He sat down on the bench with his coat still on. \"He folds the point twice,\" he said. \"Nobody else does that. He did it in the school lunchroom for years.\" \"Since when have you known?\" I asked. \"Second week of October,\" said Oscar.",""],
+["\"You've been cooking for him for two months and you never went up?\" I said. \"I made the things he likes,\" said Oscar. \"I put honey in.\" He rubbed his knee. \"He knows where the kitchen is, Olivia. It's fifteen stairs. I can't go up there and ask him to be sorry. He has to come down.\"",""],
+["Upstairs something banged, and then banged again. I counted the stairs as I ran, and there were sixteen. The door of nine was wide open, and so was the window, which was hitting the wall in the wind. The bed was made. On the pillow there was a fat brown envelope. It was only Thursday.",""]
+],
+"words":[
+["pudding","pudim","a soft sweet food that you eat after a meal"],
+["accordion","sanfona","a musical instrument that you open and close with your arms"],
+["clapped","bateram palmas","hit their hands together to show that they liked something"],
+["drawer","gaveta","a box in a piece of furniture that you pull out"],
+["neatly","com capricho","in a tidy and careful way"],
+["pillow","travesseiro","the soft thing under your head in bed"]
+],
+"quiz":[
+["Why does Olivia ask what Lucas missed?",["She wants a way to get him downstairs","She wants to know about Australia","She wants to help Mrs. Lee with gossip"],"Por que a Olivia pergunta do que o Lucas sentia falta?",1],
+["What does Mrs. Novak mean by \"Every week\"?",["Her son's money arrives every Monday","Her son phones her from Australia","Her son writes her long letters"],"O que a sra. Novak quer dizer com \"Every week\"?",5],
+["What does Olivia find under the dish towels?",["The napkin boats from the trays","The candles for the dining room","The letters that Oscar never sent"],"O que a Olivia encontra embaixo dos panos de prato?",9],
+["Why hasn't Oscar gone up to room nine?",["He wants Lucas to make the first step","He can't climb any stairs with his leg","He only found out about him this week"],"Por que o Oscar não subiu até o quarto nove?",11],
+["What does Olivia find in room nine?",["Nobody, and money on the pillow","Lucas asleep next to the window","Mrs. Novak reading an envelope"],"O que a Olivia encontra no quarto nove?",12]
+],
+"next":["Where can Lucas go on a night like this?","Para onde o Lucas pode ir numa noite como esta?"]
+}
 }

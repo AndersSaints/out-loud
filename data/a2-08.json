@@ -1,10 +1,16 @@
 {
 "id":"a2-08",
-"can":[["ask if someone has ever done something","perguntar se alguém já fez alguma coisa"],["talk about trips and places","falar sobre viagens e lugares"],["say what you haven't done yet","dizer o que você ainda não fez"]],
+"voices":{"wa":"kate","fm":"george"},
+"can":[
+["ask if someone has ever done something","perguntar se alguém já fez alguma coisa"],
+["talk about trips and places","falar sobre viagens e lugares"],
+["say what you haven't done yet","dizer o que você ainda não fez"]
+],
+"first":28,
 "words":[
 ["ever","já, alguma vez","Have you ever eaten Japanese food?","Você já comeu comida japonesa?"],
 ["yet","ainda, já","I haven't had lunch yet. I'm hungry.","Ainda não almocei. Estou com fome."],
-["already","já","No coffee, thanks. I've already had two.","Sem café, obrigado. Já tomei dois."],
+["already","já","No coffee, thanks. I've already had two.","Sem café, obrigada. Já tomei dois."],
 ["once","uma vez","We went to that beach only once.","Fomos àquela praia só uma vez."],
 ["twice","duas vezes","I call my mother twice a week.","Ligo para a minha mãe duas vezes por semana."],
 ["trip","viagem","How was your trip to the beach?","Como foi sua viagem para a praia?"],
@@ -29,7 +35,48 @@
 ["interesting","interessante","This book is very interesting. I can't stop.","Este livro é muito interessante. Não consigo parar."],
 ["exciting","emocionante, empolgante","My first trip by plane! It's so exciting!","Minha primeira viagem de avião! Que emoção!"],
 ["boring","chato","The movie was boring, so I slept.","O filme era chato, então dormi."],
-["high","alto","That shelf is too high. I can't get the box.","Aquela prateleira é alta demais. Não alcanço a caixa."]
+["high","alto","That shelf is too high. I can't get the box.","Aquela prateleira é alta demais. Não alcanço a caixa."],
+["rabbit","coelho","The rabbit has long ears and loves carrots.","O coelho tem orelhas compridas e adora cenoura."],
+["sheep","ovelha","This sweater is made of wool from a sheep.","O suéter é feito da lã de uma ovelha."],
+["camping","acampamento, camping","We're going camping, so bring the tent.","Vamos acampar, então traga a barraca."],
+["cave","caverna","It's very dark inside the cave. Turn on your light.","Está muito escuro dentro da caverna. Ligue sua lanterna."],
+["site","local (histórico)","Stonehenge is a very old and famous site.","Stonehenge é um local muito antigo e famoso."],
+["bug","inseto","A tiny green bug is walking on your salad.","Um inseto verde minúsculo está andando na sua salada."],
+["forest","floresta","There are so many trees in this forest!","Tem tanta árvore nesta floresta!"],
+["goat","cabra, bode","The goat ate my map!","A cabra comeu meu mapa!"],
+["tourist","turista","With that camera and big hat, you look like a tourist.","Com essa câmera e esse chapelão, você parece um turista."],
+["valley","vale","The village is in a valley between two mountains.","O povoado fica em um vale entre duas montanhas."],
+["land","terra, terreno","The farmer grows corn on his land.","O agricultor planta milho na terra dele."],
+["view","vista","Look at the view from the top of the mountain!","Olha a vista lá do alto da montanha!"],
+["grass","grama","The grass is wet. Don't sit there.","A grama está molhada. Não sente aí."],
+["wolf","lobo","At night, a wolf howls at the moon.","À noite, um lobo uiva para a lua."],
+["rainbow","arco-íris","After the rain, look, a rainbow!","Depois da chuva, olha, um arco-íris!"],
+["ancient","muito antigo, da Antiguidade","The pyramids are ancient, thousands of years old.","As pirâmides são muito antigas, têm milhares de anos."],
+["wild","selvagem","Don't feed wild animals in the park.","Não dê comida a animais selvagens no parque."],
+["peace","paz","No phones, no cars, just birds. What peace!","Sem celular, sem carro, só passarinhos. Que paz!"],
+["frog","sapo, rã","A green frog jumped into my boot!","Um sapo verde pulou dentro da minha bota!"],
+["kitty","gatinho (fofo)","Here, kitty, kitty! Come and drink your milk.","Vem, gatinho! Vem tomar seu leite."],
+["coast","litoral, costa","We drove along the coast and saw the sea all day.","Fomos pelo litoral e vimos o mar o dia todo."],
+["tower","torre","From the top of the old tower you can see everything.","Do alto da torre velha dá para ver tudo."],
+["nature","natureza","I love nature: trees, rivers and fresh air.","Amo a natureza: árvores, rios e ar puro."],
+["tail","rabo, cauda","The dog is so happy that its tail never stops.","O cachorro está tão feliz que o rabo não para."],
+["among","entre (no meio de vários)","I found my shoe among the flowers.","Achei meu sapato no meio das flores."],
+["enter","entrar","Please take off your boots before you enter.","Por favor, tire as botas antes de entrar."],
+["captain","capitão","Our captain says the boat is ready.","Nosso capitão diz que o barco está pronto."],
+["danger","perigo","The red flag on the beach means danger.","A bandeira vermelha na praia significa perigo."],
+["human","humano","That noise isn't human. Maybe it's an animal.","Esse barulho não é humano. Talvez seja um bicho."],
+["exist","existir","Do you think ghosts really exist?","Você acha que fantasmas existem mesmo?"],
+["usual","de sempre, habitual","Good morning! The usual coffee, Walter?","Bom dia! O café de sempre, Walter?"],
+["monster","monstro","Dad, there's a monster under my bed!","Pai, tem um monstro embaixo da minha cama!"],
+["hopefully","tomara que, com sorte","Hopefully it won't rain on our hike.","Tomara que não chova na nossa trilha."],
+["scare","assustar, dar medo","Big spiders really scare me.","Aranhas grandes me dão muito medo."],
+["earth","Terra, terra","The astronaut can see the earth from the window.","O astronauta vê a Terra pela janela."],
+["common","comum","Rain is very common here in April.","Chuva é muito comum aqui em abril."],
+["develop","desenvolver","This app can help you develop your memory.","Este app pode ajudar você a desenvolver a memória."],
+["go camping","ir acampar","Let's go camping and sleep under the stars.","Vamos acampar e dormir sob as estrelas."],
+["go for a hike","fazer uma trilha","Put on your boots. We can go for a hike.","Calce as botas. A gente pode fazer uma trilha."],
+["take pictures","tirar fotos","Can I take pictures inside the museum?","Posso tirar fotos dentro do museu?"],
+["go sightseeing","passear para conhecer os pontos turísticos","It's our first day in London. Let's go sightseeing!","É nosso primeiro dia em Londres. Vamos conhecer os pontos turísticos!"]
 ],
 "chunks":[
 ["Have you ever been there?","Você já foi lá?"],
@@ -65,12 +112,20 @@
 ["How many times has Grace been to Brazil?",["Once","Twice","Never"],"Quantas vezes a Grace foi ao Brasil?"],
 ["What happened to Grace at the beach?",["She turned red.","She lost her passport.","She swam to an island."],"O que aconteceu com a Grace na praia?"],
 ["What is on the bottom of the cup?",["The name Clara","A little flower","A price"],"O que está no fundo da xícara?"]
-]},
+]
+},
 "pattern":{
 "name":"Have you ever…?",
 "en":"Use have or has plus the third form of the verb (been, seen, flown) to talk about experiences in your life, without saying when. Ever is mostly for questions, and never means not one time. If you say when, use the simple past.",
 "pt":"Para falar do que você já fez na vida, sem dizer quando, use have ou has com a terceira forma do verbo: I've been, she's seen. Ever é o nosso \"já\" nas perguntas e never é \"nunca\". Yet aparece em perguntas e negativas, no fim da frase. Se você disser quando foi, volte para o passado simples: I went last year.",
-"table":[["Have you ever been to Japan?","Você já foi ao Japão?"],["I've been there once.","Já fui lá uma vez."],["I've never flown.","Nunca andei de avião."],["She's already seen it.","Ela já viu."],["I haven't eaten yet.","Ainda não comi."],["I went there last year.","Fui lá no ano passado."]],
+"table":[
+["Have you ever been to Japan?","Você já foi ao Japão?"],
+["I've been there once.","Já fui lá uma vez."],
+["I've never flown.","Nunca andei de avião."],
+["She's already seen it.","Ela já viu."],
+["I haven't eaten yet.","Ainda não comi."],
+["I went there last year.","Fui lá no ano passado."]
+],
 "traps":[
 ["I already went there never.","I've never been there.","Para \"nunca fui\", use I've never been. Não junte already com never."],
 ["I have been to London last year.","I went to London last year.","Com um tempo definido, como last year, use o passado simples."],
@@ -87,12 +142,151 @@
 ["We ___ to the mountains last year.",["went","have been","have gone"]],
 ["Has she ever ___ a plane?",["taken","took","take"]],
 ["I've ___ seen snow. It doesn't snow in my city.",["never","ever","yet"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Have you packed yet? I've already done it.",
+"en":"Use have or has with the third form of the verb to connect the past with now. Just means a moment ago. Already means before now, often earlier than expected. Yet goes at the end of questions and of sentences with not.",
+"pt":"Have (ou has) mais a terceira forma do verbo, o particípio, como eaten ou seen, liga o passado ao agora: o que importa é como as coisas estão neste momento. Just é o nosso acabei de: I've just arrived. Already é já, e vai no meio. Yet vai no fim: em pergunta quer dizer já, e com not quer dizer ainda não. Ainda não fiz é I haven't done it yet, e não I still didn't.",
+"table":[
+["I've just seen a wolf!","Acabei de ver um lobo!"],
+["We've already set up the tent.","Já montamos a barraca."],
+["Have you packed yet?","Você já arrumou a mala?"],
+["I haven't finished yet.","Ainda não terminei."],
+["She has just fallen into the river.","Ela acabou de cair no rio."],
+["The tourists have already gone into the cave.","Os turistas já entraram na caverna."],
+["Has the guide arrived yet?","O guia já chegou?"],
+["No, not yet.","Não, ainda não."]
+],
+"traps":[
+["I haven't packed already.","I haven't packed yet.","Numa frase com not, ainda não é yet no fim, e não already."],
+["He has just ate my sandwich.","He has just eaten my sandwich.","Depois de have ou has vem a terceira forma: eaten."],
+["Have you already saw the waterfall?","Have you already seen the waterfall?","Seen é a terceira forma de see."]
+],
+"drills":[
+["A: Do you want to see the old tower? B: No, thanks. I've ___ seen it.",["already","yet","still"]],
+["Don't take that picture! I haven't brushed my hair ___.",["yet","already","just"]],
+["Be quiet. The baby goat has ___ gone to sleep.",["just","yet","ever"]],
+["A: Has Emma called ___? B: No, and her tent is still empty.",["yet","just","still"]],
+["We ___ already eaten all the food, and the hike isn't over.",["have","are","did"]],
+["A frog ___ just jumped into your boot!",["has","is","have"]],
+["I've ___ some great pictures of the valley. Look!",["taken","took","take"]],
+["My parents haven't ___ back from their hike yet.",["come","came","coming"]],
+["Yesterday we ___ to the coast and saw a rainbow.",["went","have gone","gone"]],
+["A: Have you fed the rabbit? B: Not ___.",["yet","already","just"]],
+["I've ___ the fire. Now we can cook dinner.",["made","make","making"]],
+["___ you ever slept on a beach?",["Have","Are","Do"]]
+],
+"change":[
+{
+"do":["Add already in the middle.","Acrescente already no meio."],
+"items":[
+["I have seen the cave.",["I've already seen the cave."]],
+["She has bought the map.",["She has already bought the map.","She's already bought the map."]],
+["They have left the camp.",["They have already left the camp.","They've already left the camp."]]
+]
+},
+{
+"do":["Make it negative with yet.","Passe para a negativa com yet."],
+"items":[
+["The bus has arrived.",["The bus hasn't arrived yet.","The bus has not arrived yet."]],
+["I have had breakfast.",["I haven't had breakfast yet.","I have not had breakfast yet."]],
+["We have found the trail.",["We haven't found the trail yet.","We have not found the trail yet."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Yes, I've already done it, with the right verb.","Responda que sim: Yes, I've already ... it, com o verbo certo."],
+"items":[
+["Have you packed your bag yet?","Yes, I've already packed it.","Sim, já arrumei."],
+["Have you fed the goats yet?","Yes, I've already fed them.","Sim, já dei comida."],
+["Have you seen the tower yet?","Yes, I've already seen it.","Sim, já vi."],
+["Have you bought the tickets yet?","Yes, I've already bought them.","Sim, já comprei."],
+["Have you read the rules yet?","Yes, I've already read them.","Sim, já li."],
+["Have you called your mom yet?","Yes, I've already called her.","Sim, já liguei."],
+["Have you made the fire yet?","Yes, I've already made it.","Sim, já fiz."],
+["Have you washed the pot yet?","Yes, I've already washed it.","Sim, já lavei."]
+]
+}
+},
+{
+"name":"I love animals, but the goat next door hates me.",
+"en":"Use no article when you talk about things in general: Dogs are friendly. Use the when you mean certain ones and the listener knows which: The dogs next door are loud.",
+"pt":"Em português dizemos os cachorros são amigáveis, mesmo falando de todos os cachorros do mundo. Em inglês, para o geral não se usa the: Dogs are friendly, I love nature. O the entra quando são aqueles em especial, que dá para apontar: the goat next door, the frogs in our yard. Pergunte a si mesmo: quais? Se a resposta é todos, tire o the.",
+"table":[
+["Sheep eat grass.","Ovelhas comem capim."],
+["The sheep on that hill are my uncle's.","As ovelhas daquela colina são do meu tio."],
+["I love nature.","Amo a natureza."],
+["Wild animals need space.","Os animais selvagens precisam de espaço."],
+["The animals in this park are not afraid of people.","Os animais deste parque não têm medo de gente."],
+["Do you like camping?","Você gosta de acampar?"],
+["The water in the cave is very cold.","A água da caverna é muito gelada."]
+],
+"traps":[
+["The frogs are my favorite animals.","Frogs are my favorite animals.","Todas as rãs do mundo: sem the."],
+["The bugs live all over the world.","Bugs live all over the world.","Insetos em geral, do mundo todo: sem the."],
+["Look! Goat is eating your map.","Look! The goat is eating your map.","É aquela cabra ali, que todo mundo vê: the."]
+],
+"drills":[
+["I'm scared of ___. All of them, everywhere.",["rats","the rats","a rats"]],
+["Please don't feed ___ in that cage. They've just eaten.",["the rabbits","a rabbit","rabbit"]],
+["___ is important for human health.",["Nature","The nature","A nature"]],
+["A: Can you see ___ on that rock? B: Yes! It's looking at us.",["the frog","frog","frogs"]],
+["We have a cat and a dog. ___ cat sleeps all day.",["The","Some","One of"]],
+["Do you like ___? I love tents and campfires.",["camping","the camping","a camping"]],
+["In general, ___ like to play.",["kittens","the kittens","a kittens"]],
+["A: Where's ___ I made? B: The captain ate it.",["the sandwich","sandwich","a sandwiches"]],
+["My sister wants to work with ___. Any kind!",["animals","the animals","an animal"]],
+["___ near our camp woke us up at five.",["The birds","Bird","A birds"]],
+["I've just seen ___ rainbow!",["a","an","any"]],
+["Have you ___ your pictures yet?",["taken","took","take"]]
+],
+"change":[
+{
+"do":["Talk about all of them. Take out the.","Fale de todos. Tire o the."],
+"items":[
+["The wolves live in families.",["Wolves live in families."]],
+["The tourists love rainbows.",["Tourists love rainbows."]],
+["The goats climb very well.",["Goats climb very well."]]
+]
+},
+{
+"do":["Talk about the ones near us. Add the and here.","Fale dos que estão aqui. Acrescente the e here."],
+"items":[
+["Frogs are tiny.",["The frogs here are tiny.","The frogs are tiny here."]],
+["People are very friendly.",["The people here are very friendly.","The people are very friendly here."]],
+["Trails are dangerous.",["The trails here are dangerous.","The trails are dangerous here."]]
+]
+}
+],
+"oral":{
+"do":["Say you love them in general: I love ...","Diga que ama em geral, todos, e não só esses: I love ..., sem the."],
+"items":[
+["Look at the dogs in the park!","I love dogs.","Amo cachorro."],
+["Look at the horses on that hill!","I love horses.","Amo cavalo."],
+["Look at that forest!","I love forests.","Amo floresta."],
+["The beach here is beautiful.","I love beaches.","Amo praia."],
+["Look at the mountains over there!","I love mountains.","Amo montanha."],
+["The camping in this valley is great.","I love camping.","Amo acampar."],
+["Look at the baby animals on this farm!","I love baby animals.","Amo filhotes."],
+["The rain is so nice today.","I love rain.","Amo chuva."]
+]
+}
+}
+],
 "sound":{
 "name":"The ER sound: word, work, world",
 "en":"Keep your mouth almost closed and relaxed, pull your tongue back a little and make one long sound. There is no O, I or E in it.",
 "pt":"Word, work, bird, first e heard têm a mesma vogal, mesmo escritas de jeitos diferentes. Deixe a boca quase fechada e relaxada, puxe a língua um pouco para trás, sem encostar em nada, e solte um \"âââr\", como o r do interior de São Paulo em \"porta\", mas sem a vogal antes. Não fale \"uórk\": o o de work não soa como o.",
-"pairs":[["work","walk"],["bird","beard"],["first","fast"],["word","ward"],["heard","hard"],["turn","torn"]],
+"pairs":[
+["work","walk"],
+["bird","beard"],
+["first","fast"],
+["word","ward"],
+["heard","hard"],
+["turn","torn"]
+],
 "say":["Her first word.","I heard a bird.","I walk to work early.","Have you ever heard the word \"world\"?","The girl was the first person in the world to see that bird."]
 },
 "story":{
@@ -110,11 +304,391 @@
 ["What has he never done?",["Flown","Carried a bag","Seen a plane"],"O que ele nunca fez?"],
 ["What did his children give him?",["A ticket to Ghana","A new bag","A camera"],"O que os filhos deram a ele?"],
 ["What did he ask on the plane?",["Who was carrying the bags","When they would arrive","Where the passport was"],"O que ele perguntou no avião?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"The voice in the cave",
+"intro":["A guide is talking to a group of tourists. Kate is one of them. Find out what makes the strange noise in the dark.","Um guia fala com um grupo de turistas. A Kate está no grupo. Descubra o que faz o barulho estranho no escuro."],
+"people":{"Guide":"george","Kate":"kate"},
+"before":[
+["cave","caverna"],
+["gold","ouro"],
+["drop","deixar cair"],
+["ring","tocar (telefone)"],
+["wolf","lobo"]
+],
+"lines":[
+["Guide","Okay, this is the cave. It's ancient, so don't touch the walls.","Muito bem, esta é a caverna. Ela é muito antiga, então não toquem nas paredes."],
+["Guide","And no food for the bats. They've had their lunch.","E nada de comida para os morcegos. Eles já almoçaram."],
+["Guide","Stay together, walk slowly, and don't take any stones home.","Fiquem juntos, andem devagar e não levem pedras para casa."],
+["Kate","Has anybody ever got lost down here?","Alguém já se perdeu aqui embaixo?"],
+["Guide","Only one man. A captain. He came here to hide his gold.","Só um homem. Um capitão. Ele veio esconder o ouro dele."],
+["Guide","He never came out. People say he's still looking for it.","Ele nunca saiu. Dizem que ainda está procurando o ouro."],
+["Kate","Have you heard him?","Você já ouviu o capitão?"],
+["Guide","Not yet. But some people have heard a wolf.","Ainda não. Mas algumas pessoas já ouviram um lobo."],
+["Kate","A wolf? In a cave?","Um lobo? Numa caverna?"],
+["Guide","A very quiet wolf. Usually.","Um lobo bem quietinho. Normalmente."],
+["Guide","That's the story. Now look up. These are very small bats.","É o que contam. Agora olhem para cima. Estes são morcegos bem pequenos."],
+["Kate","Um, excuse me. I've just dropped my phone.","Hã, com licença. Acabei de deixar meu celular cair."],
+["Guide","Where?","Onde?"],
+["Kate","Down there, in the hole.","Lá embaixo, no buraco."],
+["Kate","It was a present. From my mom.","Foi presente. Da minha mãe."],
+["Guide","Don't worry. We can get it after the tour. Now, listen to the quiet.","Não se preocupe. Pegamos depois do passeio. Agora, ouçam o silêncio."],
+["Guide","No cars, no people, no...","Sem carros, sem gente, sem..."],
+["Guide","What was that?","O que foi isso?"],
+["Kate","Was that you?","Foi você?"],
+["Guide","That was not me.","Não fui eu."],
+["Kate","It's a wolf! It's very close!","É um lobo! Está muito perto!"],
+["Guide","Everybody, behind me! I've never heard it before!","Todos atrás de mim! Eu nunca tinha ouvido isso!"],
+["Kate","Wait. It's stopped. And now it's ringing again.","Espera. Parou. E agora está tocando de novo."],
+["Kate","Oh! That's not a wolf. That's my phone.","Ah! Não é um lobo. É o meu celular."],
+["Guide","Your phone sounds like a wolf?","O seu celular faz som de lobo?"],
+["Kate","Only when my mom calls.","Só quando a minha mãe liga."],
+["Guide","Well, has she ever stopped before six rings?","Bom, ela alguma vez já parou antes do sexto toque?"],
+["Kate","Never.","Nunca."],
+["Guide","Then let's go and get it now.","Então vamos buscar agora."]
+],
+"gist":[
+["Where are these people?",["On a tour inside a cave","At a zoo at night","On a walk in a forest"],"Onde essas pessoas estão?"],
+["What is the noise?",["Kate's phone","A real wolf","The old captain"],"O que é o barulho?"]
+],
+"detail":[
+["What can't the visitors do?",["Take stones home","Ask any questions","Walk together"],"O que os visitantes não podem fazer?",0,2],
+["Why did the captain go into the cave?",["To hide his gold","To look for a wolf","To show it to tourists"],"Por que o capitão entrou na caverna?",3,5],
+["What have some people heard there?",["A wolf","The captain","A baby"],"O que algumas pessoas já ouviram lá?",6,10],
+["What has Kate just done?",["Dropped her phone","Found some gold","Seen a big bat"],"O que a Kate acabou de fazer?",11,15],
+["What does the guide do when he hears the noise?",["He tells everybody to get behind him.","He runs out of the cave.","He laughs and goes on."],"O que o guia faz quando ouve o barulho?",16,22],
+["Who is calling Kate?",["Her mother","Her friend","The tour office"],"Quem está ligando para a Kate?",23,28]
+],
+"catch":[
+[3,"anybody ever got"],
+[7,"have heard"],
+[11,"I've just dropped"],
+[15,"get it after"],
+[22,"It's stopped"],
+[26,"has she ever"]
+],
+"fast":[
+[11,"I've just dropped","aiv-djâs-drópt","O t de just quase não aparece antes do d."],
+[15,"get it after","gué-ti-táf-ter","Cada t liga na vogal da palavra seguinte, e as três palavras saem sem pausa."],
+[28,"go and get it","gou-an-gué-tit","And é fraco e quase só se ouve o n. O t de get liga em it."]
+],
+"talk":[
+["Have you ever been inside a cave? Do you want to go?","Você já entrou numa caverna? Tem vontade?","No, I haven't, but I want to. I'm a little afraid of bats, so I need a good guide. And I want a big lamp.","Não, mas tenho vontade. Tenho um pouco de medo de morcego, então preciso de um bom guia. E quero uma lanterna grande."],
+["Has your phone ever rung at a bad moment?","Seu celular já tocou numa hora ruim?","Yes, it has. It rang in the middle of a test. It was my dad, and everybody looked at me.","Já. Tocou no meio de uma prova. Era o meu pai, e todo mundo olhou para mim."]
+]
+},
+{
+"kind":"audio guide",
+"title":"Three stops in the park",
+"intro":["You are listening to a recording on a walk. Find out what the problem with the goats is.","Você está ouvindo uma gravação durante uma caminhada. Descubra qual é o problema com as cabras."],
+"people":{"Audio guide voice":"grace"},
+"before":[
+["goat","cabra"],
+["frog","sapo, rã"],
+["tower","torre"],
+["valley","vale"],
+["map","mapa"]
+],
+"lines":[
+["Audio guide voice","Hello, and enjoy the park. There are three stops on this walk.","Olá, e aproveite o parque. Há três paradas nesta caminhada."],
+["Audio guide voice","Stop one is the old tree. Look down at the river.","A parada um é a árvore velha. Olhe para o rio."],
+["Audio guide voice","Can you see the frogs? They're small and very green.","Está vendo os sapos? São pequenos e bem verdes."],
+["Audio guide voice","Please be quiet. They don't enjoy visitors.","Faça silêncio. Eles não gostam de visitas."],
+["Audio guide voice","You can't see them? Don't worry. They can see you.","Não consegue ver? Não se preocupe. Eles estão vendo você."],
+["Audio guide voice","Now walk through the long grass to stop two.","Agora siga pelo capim alto até a parada dois."],
+["Audio guide voice","This is where the goats live. They're wild, but they aren't afraid of you.","É aqui que moram as cabras. São selvagens, mas não têm medo de você."],
+["Audio guide voice","Please don't feed them. No bread, no fruit, nothing.","Por favor, não as alimente. Nada de pão, fruta, nada."],
+["Audio guide voice","And hold your map high. They've already eaten a lot of maps.","E segure o mapa no alto. Elas já comeram muitos mapas."],
+["Audio guide voice","Has one of them just taken yours? I'm sorry.","Uma delas acabou de pegar o seu? Sinto muito."],
+["Audio guide voice","Don't run after it. It runs faster than you.","Não corra atrás. Ela corre mais que você."],
+["Audio guide voice","Now you have no map, so listen carefully.","Agora você está sem mapa, então preste atenção."],
+["Audio guide voice","Go up the hill to the tower. That's stop three.","Suba o morro até a torre. É a parada três."],
+["Audio guide voice","Up there you have a beautiful view of the valley.","Lá em cima há uma vista linda do vale."],
+["Audio guide voice","You can see the coast, and sometimes a rainbow.","Dá para ver o litoral e, às vezes, um arco-íris."],
+["Audio guide voice","Take a picture, but hold your phone very well.","Tire uma foto, mas segure bem o celular."],
+["Audio guide voice","To go back, turn left at the tower. Left, not right.","Para voltar, vire à esquerda na torre. Esquerda, não direita."],
+["Audio guide voice","Why not right? Because the goats have found the way there, too.","Por que não à direita? Porque as cabras também já descobriram o caminho."],
+["Audio guide voice","The café is at the end. Have you got your sandwich?","O café fica no final. Você ainda tem o seu sanduíche?"],
+["Audio guide voice","No? Then you turned right.","Não? Então você virou à direita."],
+["Audio guide voice","Thank you for your visit. And your lunch.","Obrigada pela visita. E pelo almoço."]
+],
+"gist":[
+["What is the voice on the recording like?",["It's friendly and a little funny.","It's angry with all the visitors.","It's very serious and boring."],"Como é a voz da gravação?"],
+["What are the goats like?",["They take things from people.","They are afraid of people.","They only eat the grass."],"Como são as cabras?"]
+],
+"detail":[
+["What can you see at stop one?",["Frogs","Goats","A tower"],"O que dá para ver na parada um?",1,4],
+["How do you get to stop two?",["Through the long grass","Across the river","Up a big hill"],"Como se chega à parada dois?",5,6],
+["Why do you have to hold your map high?",["The goats eat maps.","The grass is wet.","The wind is strong."],"Por que é preciso segurar o mapa no alto?",7,10],
+["What is stop three?",["A tower","A café","A cave"],"O que é a parada três?",11,12],
+["What is there to see at the top?",["The valley and the coast","The frogs and the goats","A lake and a forest"],"O que se vê lá de cima?",13,15],
+["Which way do you go at the tower?",["Left","Right","Straight on"],"Para que lado se vai na torre?",16,20]
+],
+"catch":[
+[1,"Look down at"],
+[8,"already eaten"],
+[9,"just taken yours"],
+[10,"run after it"],
+[17,"have found"],
+[18,"Have you got"]
+],
+"fast":[
+[10,"run after it","râ-náf-te-rit","O n de run liga em after, e o r liga em it."],
+[16,"turn left at the","târn-léf-tat-da","O t de left liga em at, e at the sai fraco."],
+[18,"Have you got","rré-viu-gót","Have you vira quase uma palavra só."]
+],
+"talk":[
+["Have you ever walked in a forest or a park? What did you see?","Você já caminhou numa floresta ou num parque? O que viu?","Yes, I have. I walked in a park near my city, and I saw monkeys, a big blue bird and a lot of bugs.","Já. Caminhei num parque perto da minha cidade e vi macacos, um pássaro azul grande e muitos insetos."],
+["What do you take when you go for a hike?","O que você leva quando vai fazer uma trilha?","I take water, a hat, some fruit and my phone, and I always put on my old sneakers. They're ugly, but they're comfortable.","Levo água, um boné, frutas e o celular, e sempre calço meu tênis velho. São feios, mas confortáveis."]
+]
+}
+],
+"reading":{
+"kind":"travel story",
+"title":"Two days in Chapada Diamantina",
+"voice":"kate",
+"text":[
+["I have been to many beaches, but I have never liked any place as much as this one. Chapada Diamantina is in Bahia, far from the coast. It is a land of high rocks, green valleys, cold rivers and caves. I had only two days, so I woke up early.","Já fui a muitas praias, mas nunca gostei tanto de um lugar como deste. A Chapada Diamantina fica na Bahia, longe do litoral. É uma terra de paredões altos, vales verdes, rios gelados e cavernas. Eu só tinha dois dias, então acordei cedo."],
+["On Saturday morning, my guide, Pedro, drove me from the town of Lençóis to a small village. From there we walked six kilometers to the Smoke Waterfall. The first two kilometers go up, and they are no fun at all. The other four are flat and easy.","No sábado de manhã, meu guia, Pedro, me levou de carro da cidade de Lençóis até um vilarejo. De lá caminhamos seis quilômetros até a Cachoeira da Fumaça. Os dois primeiros quilômetros são de subida e não têm graça nenhuma. Os outros quatro são planos e fáceis."],
+["At the end, you lie on a big rock and look down. The water falls about three hundred and forty meters. In dry months, it never gets to the bottom. The wind takes it, and it goes up again like smoke. I have seen rain before, but I have never seen rain go up.","No fim, você se deita numa pedra grande e olha para baixo. A água cai uns trezentos e quarenta metros. Nos meses secos, ela nem chega embaixo. O vento a leva, e ela sobe de novo como fumaça. Já vi chuva, mas nunca tinha visto chuva subir."],
+["We walked back and put up the tent next to a river. We ate rice and beans, and Pedro told old stories about men who looked for diamonds. Some of them found one. Most of them found only stones. At night there were so many stars that I didn't want to close my eyes. I closed them after five minutes.","Voltamos caminhando e montamos a barraca ao lado de um rio. Comemos arroz e feijão, e o Pedro contou histórias antigas sobre homens que procuravam diamantes. Alguns acharam. A maioria só achou pedras. À noite havia tantas estrelas que eu não queria fechar os olhos. Fechei depois de cinco minutos."],
+["On Sunday I put my foot into my boot and something cold moved. I screamed. Pedro turned my boot over, and a tiny green frog jumped out. It looked at me as if the boot was its house and I was the problem.","No domingo, pus o pé na bota e alguma coisa gelada se mexeu. Gritei. O Pedro virou a bota, e saiu pulando uma rãzinha verde. Ela me olhou como se a bota fosse a casa dela e o problema fosse eu."],
+["After breakfast we swam under another waterfall, a small one, only two kilometers from the tent. Then we drove back to Lençóis. I haven't visited the famous blue pool in the cave yet. That is my excuse to go back.","Depois do café da manhã, nadamos embaixo de outra cachoeira, pequena, a apenas dois quilômetros da barraca. Depois voltamos de carro para Lençóis. Ainda não visitei o famoso poço azul da caverna. É a minha desculpa para voltar."]
+],
+"before":[
+["rocks","paredões, rochas"],
+["waterfall","cachoeira"],
+["tent","barraca"],
+["stars","estrelas"],
+["boot","bota"],
+["excuse","desculpa"]
+],
+"gist":[
+["What is this text?",["The story of a short trip","An ad for a walking group","A lesson about old diamonds"],"O que é este texto?"],
+["How does the writer feel about the place?",["She wants to see it again.","She found it too hard for her.","She likes beaches much more."],"Como a autora se sente em relação ao lugar?"]
+],
+"detail":[
+["Where did the walk to the Smoke Waterfall start?",["In a village","In Lençóis","At the river"],"Onde começou a caminhada até a Cachoeira da Fumaça?",1],
+["Which part of the walk was difficult?",["The beginning","The middle","The end"],"Qual parte da caminhada foi difícil?",1],
+["Why is it called the Smoke Waterfall, in this story?",["The wind carries the water up.","People make fires next to it.","The water there is very hot."],"Segundo o texto, por que se chama Cachoeira da Fumaça?",2],
+["What did most of the men in Pedro's stories get?",["Nothing of value","One big diamond","A house in town"],"O que a maioria dos homens das histórias do Pedro conseguiu?",3],
+["What happened first on Sunday?",["She found an animal in her shoe.","She swam under a small waterfall.","She had breakfast next to a river."],"O que aconteceu primeiro no domingo?",4],
+["How far was Sunday's waterfall from the tent?",["Two kilometers","Four kilometers","Six kilometers"],"A que distância da barraca ficava a cachoeira de domingo?",5],
+["\"That is my excuse to go back.\" What is \"that\"?",["There is a place she didn't see.","She left her boot in the tent.","The guide asked her to return."],"\"That is my excuse to go back.\" O que é \"that\"?",5]
+],
+"truth":[
+["The writer had a guide with her.","A autora estava com um guia.","true","Ela fala do guia Pedro: my guide, Pedro."],
+["She slept in a hotel on Saturday night.","Ela dormiu num hotel no sábado à noite.","false","Dormiu numa barraca ao lado de um rio."],
+["Pedro was born in Lençóis.","O Pedro nasceu em Lençóis.","not said","O texto não diz onde ele nasceu."],
+["The writer took a photo of the frog.","A autora tirou uma foto da rã.","not said","O texto conta o que a rã fez, mas não fala de nenhuma foto."],
+["She has already swum in the blue pool.","Ela já nadou no poço azul.","false","Ela ainda não visitou: I haven't visited the famous blue pool in the cave yet."]
+],
+"guess":[
+["flat",1,["planos","molhados","perigosos"]],
+["lie",2,["se deita","se senta","pula"]],
+["dry",2,["secos","frios","cheios"]],
+["screamed",4,["gritei","dormi","ri"]]
+],
+"talk":[
+["Would you like to sleep in a tent? Why?","Você gostaria de dormir numa barraca? Por quê?","Yes, I'd love to see the stars, but I don't want any frogs in my boots.","Sim, adoraria ver as estrelas, mas não quero rãs nas minhas botas."],
+["What is the most beautiful place you have seen?","Qual é o lugar mais bonito que você já viu?","It's a beach near Salvador. The water is warm, and there are only a few people.","É uma praia perto de Salvador. A água é morna, e tem pouca gente."]
+]
+},
+"writing":{
+"kind":"postcard",
+"title":["A postcard from the mountains","Um cartão-postal da serra"],
+"situation":["Ruth is camping in the mountains for the first time. She writes to her grandfather.","A Ruth está acampando na serra pela primeira vez. Ela escreve para o avô."],
+"model":[
+["Say hello and where you are.","Cumprimente e diga onde está.","Dear Grandpa, greetings from the mountains! We're camping in a green valley next to a river."],
+["Say what you have already done.","Diga o que você já fez.","We've already climbed to the old tower, and I've taken about two hundred pictures of the view."],
+["Say what you haven't done yet.","Diga o que ainda não fez.","I haven't swum in the river yet, because the water is really cold."],
+["Tell a short animal story.","Conte uma historinha com um bicho.","Yesterday a goat came into our tent and ate the map. Dad says he knows the way without it. We've just passed the same rock for the third time."],
+["Send love.","Mande um beijo.","Love, Ruth"]
+],
+"modelPt":"Querido vovô, saudações da serra! Estamos acampando num vale verde ao lado de um rio. Já subimos até a torre antiga, e já tirei umas duzentas fotos da vista. Ainda não nadei no rio, porque a água está muito gelada. Ontem uma cabra entrou na nossa barraca e comeu o mapa. O papai diz que sabe o caminho sem ele. Acabamos de passar pela mesma pedra pela terceira vez. Beijo, Ruth",
+"phrases":[
+["Greetings from...!","Saudações de...!"],
+["We're camping near...","Estamos acampando perto de..."],
+["We've already seen...","Já vimos..."],
+["I haven't... yet.","Ainda não..."],
+["I've just...","Acabei de..."],
+["The view is amazing.","A vista é incrível."],
+["You'll never believe this:...","Você não vai acreditar:..."],
+["Love,...","Um beijo,..."]
+],
+"correct":[
+["I still didn't swim in the river.",["I haven't swum in the river yet.","I still haven't swum in the river.","I didn't swim in the river yet."],"Para ainda não, use haven't ... yet."],
+["We have saw a big frog.",["We have seen a big frog.","We saw a big frog."],"Depois de have vai o particípio (a terceira forma do verbo): seen."],
+["I'm afraid from spiders.",["I'm afraid of spiders.","I'm afraid of the spiders."],"Ter medo de alguma coisa é be afraid of."],
+["Yesterday we have visited a cave.",["Yesterday we visited a cave.","We visited a cave yesterday."],"Com yesterday, use o passado simples."],
+["We made a long hike this morning.",["We went on a long hike this morning.","We went for a long hike this morning.","We took a long hike this morning.","We did a long hike this morning."],"Fazer trilha é go on a hike."],
+["The people here is very friendly.",["The people here are very friendly.","People here are very friendly."],"People é plural: are."]
+],
+"change":[
+{
+"do":["Add already in its usual place.","Acrescente already no lugar de sempre."],
+"items":[
+["I've seen the waterfall.",["I've already seen the waterfall.","I've seen the waterfall already."]],
+["We've had lunch.",["We've already had lunch.","We've had lunch already."]],
+["Tom has bought the tickets.",["Tom has already bought the tickets.","Tom has bought the tickets already."]]
+]
+},
+{
+"do":["Say it has not happened. Use yet.","Diga que ainda não aconteceu. Use yet."],
+"items":[
+["I've taken a picture.",["I haven't taken a picture yet."]],
+["She has found her boot.",["She hasn't found her boot yet."]],
+["They've put up the tent.",["They haven't put up the tent yet.","They haven't put the tent up yet."]]
+]
+}
+],
+"plan":[
+["Where are you, and who with?","Onde você está, e com quem?"],
+["What have you already done?","O que você já fez?"],
+["What haven't you done yet?","O que ainda não fez?"],
+["Which animal did you meet?","Que bicho você encontrou?"]
+],
+"task":["You are on a trip to a forest or a quiet coast. Write a postcard: where you are, what you have already done, what you haven't done yet and an animal story.","Você está viajando por uma floresta ou um litoral tranquilo. Escreva um cartão-postal: onde está, o que já fez, o que ainda não fez e uma história com um bicho."],
+"length":[50,80],
+"use":["Greetings from","already","yet","Yesterday","Love"],
+"check":[
+["Did you use have or has with already?","Você usou have ou has com already?"],
+["Is yet at the end of the sentence?","Yet está no fim da frase?"],
+["Is the animal story in the past simple?","A história do bicho está no passado simples?"],
+["Did you leave out \"the\" before things in general?","Você tirou o the de coisas em geral?"],
+["Does it sound like you, to one person?","Parece você falando com uma pessoa?"]
+],
+"sample":"Hi, Lucas!\n\nGreetings from the coast! We're sleeping in a small house near the forest. I've already walked to an old cave and seen a rainbow. I haven't gone into the sea yet, because it's too cold for me.\n\nYesterday I left my sandwich on a rock. When I came back, a monkey was eating it. He didn't say sorry.\n\nLove,\nRita",
+"samplePt":"Oi, Lucas!\n\nSaudações do litoral! Estamos dormindo numa casinha perto da floresta. Já fui a pé até uma caverna antiga e vi um arco-íris. Ainda não entrei no mar, porque está frio demais para mim.\n\nOntem deixei meu sanduíche numa pedra. Quando voltei, um macaco estava comendo. Ele não pediu desculpa.\n\nBeijo,\nRita"
+},
+"conversations":[
+{
+"title":["Two travelers, one plan","Duas pessoas viajando, um plano"],
+"partner":"kate",
+"name":"Kate",
+"as":"Julia",
+"place":["You are on a trip, in a room at a youth hostel. Another traveler comes in.","Você está viajando, num quarto de albergue. Chega outra pessoa."],
+"goal":["Find out what each one has seen, give a tip and plan one day together.","Descubra o que a outra pessoa já viu, dê uma dica e planeje um dia com ela."],
+"turns":[
+["Hi! I'm Kate. Is that bed free? Have you been here long?","Oi! Sou a Kate. Essa cama está livre? Faz tempo que você chegou?",["Answer both questions. Say your name.","Responda às duas perguntas. Diga o seu nome."],"Hi, I'm Julia. Yes, it's free. I've just arrived.","Oi, eu sou a Julia. Está livre, sim. Acabei de chegar."],
+["Cool. So what have you seen so far?","Legal. E o que você já viu até agora?",["Say what you have seen, or that you haven't seen anything yet.","Diga o que já viu, ou que ainda não viu nada."],"I've already seen the beach, but nothing else yet.","Já vi a praia, mas mais nada ainda."],
+["Okay. And the old tower? Have you been up there yet?","Certo. E a torre antiga? Já subiu lá?",["Answer and add something you know about it.","Responda e diga algo que você sabe sobre ela."],"I haven't been there yet. I've heard the view is great.","Ainda não fui lá. Ouvi dizer que a vista é ótima."],
+["I've just come from a cave. Have you ever been inside one?","Acabei de voltar de uma caverna. Você já entrou numa?",["Say if you have been in a cave and how you feel about caves.","Diga se já esteve numa caverna e o que acha disso."],"Yes, once, in Brazil. It was dark but beautiful.","Já, uma vez, no Brasil. Era escura, mas linda."],
+["Okay. So, do you have any tips for me?","Certo. E aí, você tem alguma dica para mim?",["Give her a tip about one place.","Dê uma dica sobre um lugar."],"Go to the beach early, before the tourists come.","Vá à praia cedo, antes de os turistas chegarem."],
+["Thanks! And what do you really want to do here?","Valeu! E o que você quer muito fazer aqui?",["Say what you want to do.","Diga o que quer fazer."],"I want to go for a hike in the forest.","Quero fazer uma trilha na floresta."],
+["Nice! Let's do that together. Is tomorrow good?","Que legal! Vamos fazer isso, eu e você! Amanhã está bom?",["Answer and suggest a time.","Responda e sugira um horário."],"Yes, it is. Let's leave at seven.","Está, sim. Vamos sair às sete."],
+["Deal. What do we take? I only have bananas.","Fechado. O que a gente leva? Eu só tenho bananas.",["Say what to take.","Diga o que levar."],"Let's take water, some sandwiches and a map.","Vamos levar água, uns sanduíches e um mapa."]
+],
+"end":["Great. And check your boots. A frog slept in mine!","Ótimo. E olhe dentro das botas. Um sapo dormiu nas minhas!"]
+},
+{
+"title":["A bad line to the campsite","Ligação ruim com o camping"],
+"partner":"sam",
+"name":"Sam",
+"place":["You call a campsite. You can hardly hear the man there.","Você liga para um camping. Mal dá para ouvir o homem do outro lado."],
+"goal":["Get places for two tents and ask about price, showers and pets.","Reserve lugar para duas barracas e pergunte sobre preço, chuveiro e animais."],
+"turns":[
+["Green Valley Campsite. Hello? Can you hear me?","Camping Green Valley. Alô? Está me ouvindo?",["Say yes and ask for places for two tents.","Diga que sim e peça lugar para duas barracas."],"Yes, I can. Do you have places for two tents?","Estou, sim. Vocês têm lugar para duas barracas?"],
+["Two tents? For what day?","Duas barracas? Para que dia?",["Say the day.","Diga o dia."],"For Friday, the ninth.","Para sexta, dia nove."],
+["Sorry, this line's terrible! Can you say that again?","Desculpa, a ligação está péssima! Pode repetir?",["Repeat the day slowly.","Repita o dia devagar."],"Sure. Friday, the ninth.","Claro. Sexta, dia nove."],
+["Oh, we're full that day. How about a different one?","Ah, nesse dia estamos lotados. Pode ser outro?",["Give another day.","Dê outro dia."],"Okay. What about Saturday, the seventeenth?","Certo. E sábado, dia dezessete?"],
+["Yes, we have space that day! Do you have any questions?","Sim, nesse dia tem vaga! Alguma pergunta?",["Ask about the price.","Pergunte o preço."],"How much is it for one night?","Quanto é por uma noite?"],
+["It's twelve dollars for each tent. Anything else?","São doze dólares por barraca. Mais alguma coisa?",["Ask about showers.","Pergunte sobre os chuveiros."],"Are there hot showers there?","Tem chuveiro quente aí?"],
+["Hot showers, yes. Cold ones too, when it rains!","Chuveiro quente, tem. Frio também, quando chove!",["Ask if you can bring a pet.","Pergunte se pode levar um animal."],"Great. Can we bring our dog?","Ótimo. Podemos levar nosso cachorro?"],
+["Pets are fine. But our horse likes to sit on tents. Still coming?","Animal pode. Mas o nosso cavalo gosta de sentar em barracas. Ainda vêm?",["Decide and say it.","Decida e diga."],"Yes, we're coming. But please watch the horse!","Vamos, sim. Mas, por favor, fique de olho no cavalo!"]
+],
+"end":["Sorry? Hello? The line's gone again! Well, bye!","Como? Alô? A ligação caiu de novo! Bom, tchau!"]
+}
+],
+"fluency":{
+"questions":[
+["Beach or mountains?","Praia ou montanha?","Mountains. I don't like sand in my sandwich.","Montanha. Não gosto de areia no meu sanduíche."],
+["Have you ever slept in a tent?","Você já dormiu numa barraca?","Once, in my own yard. I went inside at midnight.","Uma vez, no meu quintal. À meia-noite entrei em casa."],
+["Which animal are you afraid of?","De que animal você tem medo?","Geese. They're always angry with me.","De ganso. Eles vivem bravos comigo."],
+["Have you ever seen a wild monkey?","Você já viu um macaco solto na natureza?","Yes, and he wanted my cookie.","Já, e ele queria o meu biscoito."],
+["Can you ride a horse?","Você sabe andar a cavalo?","Not really. The horse decides where we go.","Não muito. O cavalo é que decide para onde a gente vai."],
+["Where do you like going for a walk?","Onde você gosta de passear a pé?","In the big park, early, before it gets hot.","No parque grande, cedo, antes de esquentar."],
+["How many states in Brazil have you visited?","Quantos estados do Brasil você já visitou?","Only three, but I want to see them all.","Só três, mas quero conhecer todos."],
+["Do you take a lot of pictures on trips?","Você tira muitas fotos em viagem?","Hundreds, and I never look at them again.","Centenas, e nunca mais olho."]
+],
+"talk":{
+"topic":["An animal that surprised me","Um animal que me surpreendeu"],
+"points":[
+["Where you were","Onde você estava"],
+["What animal you saw","Que animal você viu"],
+["What the animal did","O que o animal fez"],
+["How you felt","Como você se sentiu"]
+],
+"useful":[
+["I've never seen...","Eu nunca vi..."],
+["I was in... when...","Eu estava em... quando..."],
+["At first I thought...","No começo achei..."],
+["It looked at me and...","Ele olhou para mim e..."],
+["I'll never forget...","Nunca vou esquecer..."]
+],
+"model":"I've been a nurse for many years, and I've seen a lot. But last July I was driving home at night in Minas Gerais, and there was a wolf on the road. Our wolves are orange, with very long black legs. I've never seen anything so beautiful. I stopped the car and turned off the lights. My heart was beating fast. He walked up to the window, looked at me, looked at my bag of food, and walked away. He wasn't interested in me at all.",
+"modelPt":"Sou enfermeiro há muitos anos e já vi muita coisa. Mas em julho passado eu voltava para casa de carro, à noite, em Minas Gerais, e havia um lobo-guará na estrada. Os nossos lobos são alaranjados, com pernas pretas muito compridas. Nunca vi nada tão lindo. Parei o carro e apaguei os faróis. Meu coração batia forte. Ele chegou até a janela, olhou para mim, olhou para a minha sacola de comida e foi embora. Não teve o menor interesse em mim."
+}
+},
 "speak":{
-"teen":{"task":"Talk with a new friend about places you have visited.","pt":"Converse com um amigo novo sobre lugares que você já visitou.","ask":["Have you ever been to the mountains?","What's the most exciting place you've ever visited?","Is there a place you haven't seen yet?"],"model":"No, I've never been to the mountains. I've been to the beach a lot of times. The most exciting place was an island. We went there by boat last summer and I swam in the sea. I took many photos. I haven't been on a plane yet, but I want to.","askPt":["Você já foi às montanhas?","Qual é o lugar mais emocionante que você já visitou?","Tem algum lugar que você ainda não viu?"],"modelPt":"Não, nunca fui às montanhas. Já fui à praia muitas vezes. O lugar mais emocionante foi uma ilha. Fomos de barco no verão passado, e eu nadei no mar. Tirei muitas fotos. Ainda não andei de avião, mas quero andar."},
-"adult":{"task":"At a dinner, someone asks about your trips.","pt":"Num jantar, alguém pergunta sobre as suas viagens.","ask":["Have you ever traveled to another country?","What was your best trip?","Have you ever had a problem at an airport?"],"model":"Yes, I've been to another country twice. My best trip was to Argentina three years ago. It was very interesting, and the people were great. I've had one problem: I left my passport in the taxi on the way to the airport. The driver came back. I was lucky!","askPt":["Você já viajou para outro país?","Qual foi a sua melhor viagem?","Você já teve algum problema num aeroporto?"],"modelPt":"Sim, já fui a outro país duas vezes. Minha melhor viagem foi para a Argentina, há três anos. Foi muito interessante, e as pessoas eram ótimas. Tive um problema: deixei o passaporte no táxi, a caminho do aeroporto. O motorista voltou. Tive sorte!"},
+"teen":{
+"task":"Talk with a new friend about places you have visited.",
+"pt":"Converse com um amigo novo sobre lugares que você já visitou.",
+"ask":["Have you ever been to the mountains?","What's the most exciting place you've ever visited?","Is there a place you haven't seen yet?"],
+"model":"No, I've never been to the mountains. I've been to the beach a lot of times. The most exciting place was an island. We went there by boat last summer and I swam in the sea. I took many photos. I haven't been on a plane yet, but I want to.",
+"askPt":["Você já foi às montanhas?","Qual é o lugar mais emocionante que você já visitou?","Tem algum lugar que você ainda não viu?"],
+"modelPt":"Não, nunca fui às montanhas. Já fui à praia muitas vezes. O lugar mais emocionante foi uma ilha. Fomos de barco no verão passado, e eu nadei no mar. Tirei muitas fotos. Ainda não andei de avião, mas quero andar."
+},
+"adult":{
+"task":"At a dinner, someone asks about your trips.",
+"pt":"Num jantar, alguém pergunta sobre as suas viagens.",
+"ask":["Have you ever traveled to another country?","What was your best trip?","Have you ever had a problem at an airport?"],
+"model":"Yes, I've been to another country twice. My best trip was to Argentina three years ago. It was very interesting, and the people were great. I've had one problem: I left my passport in the taxi on the way to the airport. The driver came back. I was lucky!",
+"askPt":["Você já viajou para outro país?","Qual foi a sua melhor viagem?","Você já teve algum problema num aeroporto?"],
+"modelPt":"Sim, já fui a outro país duas vezes. Minha melhor viagem foi para a Argentina, há três anos. Foi muito interessante, e as pessoas eram ótimas. Tive um problema: deixei o passaporte no táxi, a caminho do aeroporto. O motorista voltou. Tive sorte!"
+},
 "role":["a person who loves to travel","someone who has never left their city","ask three Have you ever questions and tell about one trip"]
 },
-"write":["Write about one place you have visited and one you want to visit.","Escreva sobre um lugar que você já visitou e um que quer visitar.","I've been to Ouro Preto once. The streets go up and down, and the old houses are beautiful. I went there with my school last year, and I ate too much cheese bread. I haven't seen the Amazon River yet, but I want to. My uncle has been there twice, and he talks about it every Sunday!","Já fui a Ouro Preto uma vez. As ruas sobem e descem, e as casas antigas são lindas. Fui com a minha escola no ano passado e comi pão de queijo demais. Ainda não vi o rio Amazonas, mas quero ver. Meu tio já foi lá duas vezes e fala disso todo domingo!"]
+"write":["Write about one place you have visited and one you want to visit.","Escreva sobre um lugar que você já visitou e um que quer visitar.","I've been to Ouro Preto once. The streets go up and down, and the old houses are beautiful. I went there with my school last year, and I ate too much cheese bread. I haven't seen the Amazon River yet, but I want to. My uncle has been there twice, and he talks about it every Sunday!","Já fui a Ouro Preto uma vez. As ruas sobem e descem, e as casas antigas são lindas. Fui com a minha escola no ano passado e comi pão de queijo demais. Ainda não vi o rio Amazonas, mas quero ver. Meu tio já foi lá duas vezes e fala disso todo domingo!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"Forty miles down the river",
+"voice":"leo",
+"sofar":["Theo's drawings show that he left Danny on a roof for one more trip. When he came back, the roof was empty.","Os desenhos do Theo mostram que ele deixou o Danny num telhado para fazer mais uma viagem. Quando voltou, o telhado estava vazio."],
+"text":[
+["In August, my mother had a free weekend, and we went camping. \"Have you packed yet?\" she asked at eight in the morning. I was just going to bed.","Em agosto, minha mãe teve um fim de semana livre, e fomos acampar. \"Você já fez as malas?\", ela perguntou às oito da manhã. Eu estava indo dormir."],
+["We took the bus down the river, and I slept against the window. Zoe woke me up five times. She showed me a sheep, two goats and a rainbow. \"You've already missed a horse,\" she said.","Pegamos o ônibus que descia o rio, e eu dormi encostado na janela. A Zoe me acordou cinco vezes. Ela me mostrou uma ovelha, duas cabras e um arco-íris. \"Você já perdeu de ver um cavalo\", ela disse."],
+["Our campsite was in a forest, just outside a town called Linden. There was grass, there were frogs, and it was very, very quiet. I put up the tent. It fell down. I put it up again, and my mother took a picture of it before it could change its mind.","Nosso camping ficava numa floresta, bem na saída de uma cidade chamada Linden. Havia grama, havia sapos e estava tudo muito, muito quieto. Armei a barraca. Ela caiu. Armei de novo, e minha mãe tirou uma foto antes que a barraca mudasse de ideia."],
+["I didn't want to think about the bakery. I didn't have one free night in June or July, and my head was full of boats. Mrs. Carter's sister was staying with them for the weekend. For two days, I wasn't going to think about Theo at all.","Eu não queria pensar na padaria. Não tive uma noite livre em junho nem em julho, e minha cabeça estava cheia de barcos. A irmã da sra. Carter ia passar o fim de semana com eles. Por dois dias, eu não ia pensar no Theo nem um pouco."],
+["On Sunday, Zoe went into town with my mother and came back with a paper bag. \"I've brought breakfast,\" she said. \"I've already eaten some.\"","No domingo, a Zoe foi à cidade com a minha mãe e voltou com um saco de papel. \"Trouxe o café da manhã\", ela disse. \"Já comi um pouco.\""],
+["It was a round brown loaf, still warm. One end was gone. On top, there were three short cuts, like the foot of a bird.","Era um pão escuro e redondo, ainda quente. Faltava uma ponta. Em cima, havia três cortes curtos, como o pé de um passarinho."],
+["\"Where did you get this?\" I asked. My voice was so loud that a bird left the tree.","\"Onde você arrumou isso?\", perguntei. Falei tão alto que um passarinho saiu voando da árvore."],
+["\"At the bread shop by the old tower. Have you ever seen a man with flour in his beard? I have. Just now.\"","\"Na padaria perto da torre velha. Você já viu um homem com farinha na barba? Eu já. Agorinha mesmo.\""],
+["I ran all the way there in my socks and sandals. The tower was easy to find. Next to it was a small shop with a blue door and the word BREAD over it. A man was washing the floor inside. He was about fifty, with wide shoulders and a gray beard. There was a sign in the window: Closed.","Corri até lá de meia e sandália. Foi fácil achar a torre. Ao lado havia uma lojinha com uma porta azul e a palavra BREAD em cima. Lá dentro, um homem lavava o chão. Tinha uns cinquenta anos, ombros largos e barba grisalha. Havia uma placa na janela: Fechado."],
+["I knocked. He shook his head. I knocked again, and he opened the door a little.","Bati na porta. Ele fez que não com a cabeça. Bati de novo, e ele abriu uma fresta."],
+["\"We're closed,\" he said. \"Come back on Tuesday.\"","\"Estamos fechados\", ele disse. \"Volte na terça.\""],
+["\"I don't want bread. I've already got bread. Are you Danny Diaz?\"","\"Não quero pão. Já tenho pão. O senhor é o Danny Diaz?\""],
+["The man didn't move. Water ran from the floor cloth in his hand onto his shoes, and he didn't see it. He looked up the street and down the street.","O homem não se mexeu. Escorria água do pano de chão que ele segurava para os sapatos, e ele nem viu. Olhou para um lado da rua e para o outro."],
+["\"There's nobody here with that name,\" he said, and he shut the door.","\"Não tem ninguém aqui com esse nome\", ele disse, e fechou a porta."]
+],
+"words":[
+["tent","barraca","a small house made of cloth, for camping"],
+["campsite","camping","a place where people sleep in tents"],
+["tower","torre","a very tall, thin building"],
+["beard","barba","the hair on a man's face, under the mouth"],
+["knocked","bateu na porta","hit a door with the hand, so that somebody opens it"],
+["shoulders","ombros","the parts of the body between the neck and the arms"]
+],
+"quiz":[
+["Why doesn't Omar want to think about the bakery?",["He is tired and needs two days without it","He is angry because Mrs. Carter didn't pay","He wants to stop working there this month"],"Por que o Omar não quer pensar na padaria?",3],
+["What did Zoe bring back?",["A loaf with the three cuts","A bag full of old photos","A map of the old tower"],"O que a Zoe trouxe?",5],
+["Where does the bread come from?",["From a shop next to the tower","From a tent at the campsite","From the bakery on River Street"],"De onde veio o pão?",7],
+["What is the man doing when Omar arrives?",["He is cleaning the floor","He is making bread","He is painting the door"],"O que o homem está fazendo quando o Omar chega?",8],
+["What makes us think that the name means something to him?",["He stops and doesn't see the water on his shoes","He laughs and asks Omar to come in for coffee","He shows Omar the sign in the window again"],"O que faz pensar que o nome significa algo para ele?",12]
+],
+"next":["You are Omar, and the door is shut. What do you do?","Você é o Omar, e a porta está fechada. O que você faz?"]
+}
 }

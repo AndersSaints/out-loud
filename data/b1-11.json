@@ -1,6 +1,12 @@
 {
 "id":"b1-11",
-"can":[["tell a story about a trip that went wrong","contar uma viagem em que deu tudo errado"],["say what had happened before something else","dizer o que já tinha acontecido antes de outra coisa"],["deal with travel problems","resolver problemas de viagem"]],
+"voices":{"wa":"walter","fm":"grace"},
+"can":[
+["tell a story about a trip that went wrong","contar uma viagem em que deu tudo errado"],
+["say what had happened before something else","dizer o que já tinha acontecido antes de outra coisa"],
+["deal with travel problems","resolver problemas de viagem"]
+],
+"first":28,
 "words":[
 ["journey","viagem (o trajeto)","The journey from our city to the coast takes six hours.","A viagem da nossa cidade até o litoral leva seis horas."],
 ["delay","atraso","There was a long delay because of the snow.","Teve um atraso grande por causa da neve."],
@@ -16,7 +22,7 @@
 ["distance","distância","You can see the mountains in the distance.","Dá para ver as montanhas ao longe."],
 ["mile","milha (1,6 km)","The beach is one mile from here.","A praia fica a uma milha daqui."],
 ["stuck","preso, parado","We were stuck in traffic for two hours.","Ficamos presos no trânsito por duas horas."],
-["lost","perdido","I'm lost. Can you show me the way?","Estou perdido. Pode me mostrar o caminho?"],
+["lost","perdido","I'm lost. Can you show me the way?","Estou perdida. Pode me mostrar o caminho?"],
 ["rush","correr; pressa","Don't rush. We have plenty of time.","Não precisa correr. Temos tempo de sobra."],
 ["by the time","quando (já)","By the time I found a seat, the movie had started.","Quando achei um lugar, o filme já tinha começado."],
 ["as well","também","She speaks French, and Italian as well.","Ela fala francês, e italiano também."],
@@ -29,7 +35,57 @@
 ["exhausted","exausto","I worked all night and I'm exhausted.","Trabalhei a noite toda e estou exausto."],
 ["freezing","congelando","Close the window. I'm freezing!","Feche a janela. Estou congelando!"],
 ["starving","morrendo de fome","When is lunch? I'm starving.","Que horas é o almoço? Estou morrendo de fome."],
-["somehow","de algum jeito","The car was very old, but somehow we got home.","O carro era muito velho, mas de algum jeito chegamos em casa."]
+["somehow","de algum jeito","The car was very old, but somehow we got home.","O carro era muito velho, mas de algum jeito chegamos em casa."],
+["passenger","passageiro","One passenger on our bus was carrying a full-size fridge door.","Um passageiro do nosso ônibus estava carregando uma porta de geladeira inteira."],
+["fog","neblina","The fog is so thick that I've just said hello to a mailbox.","A neblina está tão densa que acabei de dar oi para uma caixa de correio."],
+["mud","lama","Take those boots off! You're bringing mud into the house.","Tire essas botas! Você está trazendo lama para dentro de casa."],
+["atmosphere","atmosfera, clima","The restaurant has a lovely atmosphere: candles, soft music and no screaming.","O restaurante tem um clima ótimo: velas, música suave e ninguém gritando."],
+["drag","arrastar","One wheel is broken, so I have to drag my suitcase.","Uma rodinha quebrou, então tenho que arrastar a mala."],
+["check in online","fazer o check-in pela internet","If you check in online, you can skip that huge line.","Se você fizer o check-in pela internet, escapa daquela fila enorme."],
+["airline","companhia aérea","The airline sent my suitcase to Japan and me to Boston.","A companhia aérea mandou minha mala para o Japão e me mandou para Boston."],
+["sunset","pôr do sol","We sat on the beach and watched the sunset turn the sea orange.","Sentamos na praia e vimos o pôr do sol deixar o mar alaranjado."],
+["pony","pônei","She asked for a horse and got a very short, very fat pony.","Ela pediu um cavalo e ganhou um pônei bem baixinho e bem gordo."],
+["stressful","estressante","Moving with three cats in the car is really stressful.","Fazer mudança com três gatos no carro é muito estressante."],
+["accidentally","sem querer, por acidente","I accidentally sent my boss a photo of my feet.","Mandei sem querer uma foto dos meus pés para o chefe."],
+["boarding pass","cartão de embarque","Found my boarding pass! It was holding my chewing gum.","Achei meu cartão de embarque! Estava guardando meu chiclete."],
+["helmet","capacete","No helmet, no bike. And a soup pot doesn't count.","Sem capacete, sem bicicleta. E panela não vale."],
+["lightning","relâmpago, raio","A flash of lightning lit up the whole room, and then the thunder came.","Um relâmpago iluminou o quarto inteiro, e depois veio o trovão."],
+["pond","lagoa pequena, laguinho","The frogs in our pond sing all night.","Os sapos do nosso laguinho cantam a noite inteira."],
+["frustrating","frustrante","It's so frustrating when the video stops just before the end!","É tão frustrante quando o vídeo trava bem antes do final!"],
+["chase","perseguir, correr atrás","Why does that rooster always chase me and never my sister?","Por que aquele galo sempre corre atrás de mim e nunca da minha irmã?"],
+["set off","partir, pegar a estrada","Let's set off at dawn, before the roads fill up.","Vamos pegar a estrada de madrugada, antes que as ruas encham."],
+["subway","metrô","The subway is quicker than a cab, because it goes under the cars.","O metrô é mais rápido que o táxi, porque passa por baixo dos carros."],
+["sunshine","luz do sol","After a week of rain, even the neighbor smiled at the sunshine.","Depois de uma semana de chuva, até o vizinho sorriu para a luz do sol."],
+["explosion","explosão","There was a small explosion in the kitchen, and now the ceiling is pink.","Houve uma pequena explosão na cozinha, e agora o teto está rosa."],
+["unpleasant","desagradável","There's an unpleasant smell coming from your gym bag.","Tem um cheiro desagradável saindo da sua mochila de academia."],
+["hop","saltitar, pular num pé só","I hurt my foot, so I had to hop to the bathroom.","Machuquei o pé, então tive que ir pulando num pé só até o banheiro."],
+["get on","subir (no ônibus, trem)","Let people get off the train before you get on.","Deixe as pessoas descerem do trem antes de subir."],
+["transport","transportar","How are we going to transport a piano on a bicycle?","Como vamos transportar um piano de bicicleta?"],
+["breeze","brisa","A cool breeze came through the window and stole my homework.","Uma brisa fresca entrou pela janela e roubou minha lição."],
+["survivor","sobrevivente","My cactus is the only survivor of our vacation.","Meu cacto é o único sobrevivente das nossas férias."],
+["enormous","enorme","She has an enormous dog that thinks it's a lap cat.","Ela tem um cachorro enorme que acha que é gato de colo."],
+["mission","missão","Your mission is to buy milk without coming home with cookies.","Sua missão é comprar leite sem voltar para casa com biscoitos."],
+["traffic jam","engarrafamento","We've been in this traffic jam so long that I've learned every song.","Estamos neste engarrafamento há tanto tempo que já aprendi todas as músicas."],
+["hurricane","furacão","The hurricane is coming, so bring in the chairs and close the windows.","O furacão está chegando, então recolha as cadeiras e feche as janelas."],
+["safely","em segurança","Text me when you get home safely.","Me mande uma mensagem quando chegar em casa em segurança."],
+["fortunately","felizmente","The roof flew off, but fortunately nobody was inside.","O telhado saiu voando, mas felizmente não tinha ninguém dentro."],
+["terrific","ótimo, sensacional","You made this cake yourself? It's terrific!","Você mesmo fez este bolo? Está sensacional!"],
+["lay","botar (ovo), colocar","Our hens lay eggs everywhere except in the nest.","Nossas galinhas botam ovos em todo lugar, menos no ninho."],
+["call off","cancelar (um evento)","It's snowing, so they had to call off the game.","Está nevando, então tiveram que cancelar o jogo."],
+["earthquake","terremoto","During the earthquake, the lamps swung and the floor shook.","Durante o terremoto, as lâmpadas balançaram e o chão tremeu."],
+["height","altura (de pessoa ou coisa)","At his height, he can change a light bulb without a chair.","Com a altura dele, ele troca uma lâmpada sem cadeira."],
+["unlikely","improvável","It's very unlikely that the dentist will give you candy.","É muito improvável que o dentista dê doces para você."],
+["wing","asa","The bird hurt one wing and now lives in our bathroom.","O passarinho machucou uma asa e agora mora no nosso banheiro."],
+["shade","sombra (área fresca)","It's too hot here. Let's sit in the shade of that tree.","Está quente demais aqui. Vamos sentar à sombra daquela árvore."],
+["hold up","atrasar, segurar","Sorry we're late, but road work can really hold up a bus.","Desculpe o atraso, mas obra na pista pode mesmo atrasar um ônibus."],
+["backwards","de trás para frente, ao contrário","You've got your sweater on backwards. The label is under your chin!","Você pôs o suéter ao contrário. A etiqueta está embaixo do queixo!"],
+["injure","machucar, ferir","Put the skateboard away before you injure someone.","Guarde o skate antes que você machuque alguém."],
+["distant","distante","We could hear distant thunder, far out over the sea.","Dava para ouvir um trovão distante, lá longe no mar."],
+["explore","explorar","I want to explore the old part of town without a map.","Quero explorar a parte antiga da cidade sem mapa."],
+["shine","brilhar","The stars shine much brighter out here in the country.","As estrelas brilham muito mais aqui no campo."],
+["miss a connection","perder uma conexão","If this plane is late, we'll miss a connection in Curitiba.","Se este avião atrasar, vamos perder uma conexão em Curitiba."],
+["travel light","viajar com pouca bagagem","I always travel light: one bag and my brother's charger.","Sempre viajo com pouca bagagem: uma bolsa e o carregador do meu irmão."],
+["sleep in","dormir até mais tarde","It's Sunday, so I'm going to sleep in. Don't you dare knock!","É domingo, então vou dormir até mais tarde. Nem pense em bater na porta!"]
 ],
 "chunks":[
 ["You won't believe what happened.","Você não vai acreditar no que aconteceu."],
@@ -66,12 +122,20 @@
 ["Why did they miss the first train?",["Leo had stopped for a sandwich.","The train had broken down.","Nina had lost the tickets."],"Por que eles perderam o primeiro trem?"],
 ["How did they get to Pine Hill?",["In a truck full of chickens","In the taxi","On foot"],"Como eles chegaram em Pine Hill?"],
 ["What had Arthur's neighbor kept?",["His new address","An old letter from Clara","His coffee cup"],"O que a vizinha do Arthur tinha guardado?"]
-]},
+]
+},
 "pattern":{
 "name":"Past perfect: had left, had closed",
 "en":"Use had + past participle for something that happened before another moment in the past: When we arrived, the train had left. In speech, had often becomes 'd.",
 "pt":"É o passado antes do passado, o nosso \"já tinha saído\". Use had para todas as pessoas, mais o particípio. Compare: When I arrived, she left (eu cheguei e aí ela saiu) e When I arrived, she had left (quando cheguei, ela já tinha saído). Na fala vira I'd, she'd, they'd.",
-"table":[["The rain had stopped.","A chuva já tinha parado."],["He'd moved to the coast.","Ele tinha se mudado para o litoral."],["I hadn't eaten all day.","Eu não tinha comido o dia inteiro."],["Had you seen it before?","Você já tinha visto antes?"],["By the time I got up, she'd gone.","Quando levantei, ela já tinha ido."],["We'd never been there.","A gente nunca tinha ido lá."]],
+"table":[
+["The rain had stopped.","A chuva já tinha parado."],
+["He'd moved to the coast.","Ele tinha se mudado para o litoral."],
+["I hadn't eaten all day.","Eu não tinha comido o dia inteiro."],
+["Had you seen it before?","Você já tinha visto antes?"],
+["By the time I got up, she'd gone.","Quando levantei, ela já tinha ido."],
+["We'd never been there.","A gente nunca tinha ido lá."]
+],
 "traps":[
 ["When we arrived, the shop has already closed.","When we arrived, the shop had already closed.","A loja fechou antes de a gente chegar, tudo no passado. É o \"já tinha fechado\": had + particípio, e não has."],
 ["I couldn't pay because I have lost my wallet the day before.","I couldn't pay because I had lost my wallet the day before.","A carteira sumiu antes, no passado. É o \"tinha perdido\": had + particípio, e não have."],
@@ -88,12 +152,150 @@
 ["We couldn't get in. Somebody had ___ the door.",["locked","lock","locking"]],
 ["A: Why were you stuck? B: We ___ out of gas.",["had run","had ran","were run"]],
 ["When I rang the bell, she ___ already gone out.",["had","has","did"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I was waiting when I saw it had left",
+"en":"Use was or were plus -ing for the background: what was going on. Use the past simple for the things that happened, one after another. Use had plus the past participle for what had happened before that moment.",
+"pt":"Três passados contam uma história. I was waiting é eu estava esperando: o cenário. I saw é eu vi: o que aconteceu. My bus had left é meu ônibus tinha saído: aconteceu antes. A ordem muda o sentido: When we arrived, the ferry left quer dizer que chegamos e aí ele saiu. When we arrived, the ferry had left quer dizer que já tinha ido embora.",
+"table":[
+["I was waiting at the bus stop.","Eu estava esperando no ponto."],
+["I saw that my bus had left.","Vi que meu ônibus já tinha saído."],
+["So I ran to the subway.","Aí corri para o metrô."],
+["We were driving home when the storm started.","Estávamos indo para casa quando a tempestade começou."],
+["When we got to the airport, the plane had left.","Quando chegamos ao aeroporto, o avião já tinha saído."],
+["When we got to the airport, it started to snow.","Quando chegamos ao aeroporto, começou a nevar."],
+["She didn't have her boarding pass because she had lost it.","Ela estava sem o cartão de embarque porque tinha perdido."]
+],
+"traps":[
+["I slept when the phone rang.","I was sleeping when the phone rang.","A ação que estava em andamento usa was mais -ing."],
+["I couldn't get in because I lost my key the day before.","I couldn't get in because I had lost my key the day before.","O que aconteceu antes de outro passado pede had."],
+["We were walking when it has started to rain.","We were walking when it started to rain.","A chuva interrompe a caminhada: passado simples, sem has."]
+],
+"drills":[
+["At seven o'clock yesterday, I ___ for the ferry in the fog.",["was waiting","had wait","waiting"]],
+["We didn't need tickets at the door because Dad ___ them online the week before.",["had bought","buys","was buy"]],
+["While Nick ___ his suitcase, a gull ate his sandwich.",["was closing","were closing","had close"]],
+["I was taking a picture of the sunset when my hat ___ into the sea.",["fell","falling","was fall"]],
+["The road was full of mud because it ___ all night.",["had rained","has rained","was rain"]],
+["A: Why did you miss the connection? B: The first train ___ us up.",["held","was hold","had hold"]],
+["When the film ended, my grandma was snoring. She ___ asleep in the first five minutes.",["had fallen","was fall","has fallen"]],
+["What ___ you doing when the earthquake started?",["were","did","had"]],
+["The pilot told us ___ our seat belts on.",["to keep","keep","keeping"]],
+["I got off the bus and then realized that I ___ my helmet on the seat.",["had left","have left","was leave"]],
+["The airline let us ___ the flight for free.",["change","to change","changing"]],
+["The sooner we ___ off, the less traffic we'll find.",["set","will set","setting"]]
+],
+"change":[
+{
+"do":["It happened before. Add already and use had.","Já tinha acontecido. Acrescente already e use had."],
+"items":[
+["When I arrived, the bus left.",["When I arrived, the bus had already left.","When I arrived, the bus had left already."]],
+["When we turned on the TV, the game finished.",["When we turned on the TV, the game had already finished.","When we turned on the TV, the game had finished already."]],
+["When he called, I went to bed.",["When he called, I had already gone to bed.","When he called, I'd already gone to bed.","When he called, I had gone to bed already.","When he called, I'd gone to bed already."]]
+]
+},
+{
+"do":["Join them. The first action was going on. Use when.","Junte. A primeira ação estava em andamento. Use when."],
+"items":[
+["I was crossing the street. I saw the lightning.",["I was crossing the street when I saw the lightning.","When I was crossing the street, I saw the lightning.","I saw the lightning when I was crossing the street."]],
+["They were having a picnic. It started to snow.",["They were having a picnic when it started to snow.","When they were having a picnic, it started to snow.","It started to snow when they were having a picnic."]],
+["She was checking in online. The lights went out.",["She was checking in online when the lights went out.","When she was checking in online, the lights went out.","The lights went out when she was checking in online."]]
+]
+}
+],
+"oral":{
+"do":["Say you were busy: I was ...ing when you called.","Diga o que você estava fazendo quando ligaram: I was ...ing when you called."],
+"items":[
+["Why didn't you answer? Did you sleep in?","I was sleeping when you called.","Eu estava dormindo quando você ligou."],
+["Why didn't you answer? Dinner?","I was having dinner when you called.","Eu estava jantando quando você ligou."],
+["Why didn't you answer? The shower?","I was taking a shower when you called.","Eu estava no banho quando você ligou."],
+["Why didn't you answer? Were you driving?","I was driving when you called.","Eu estava dirigindo quando você ligou."],
+["Why didn't you answer? Your homework?","I was doing my homework when you called.","Eu estava fazendo a lição quando você ligou."],
+["Why didn't you answer? Were you packing?","I was packing when you called.","Eu estava fazendo as malas quando você ligou."],
+["Why didn't you answer? Your soccer game?","I was playing soccer when you called.","Eu estava jogando futebol quando você ligou."],
+["Why didn't you answer? The dishes?","I was washing the dishes when you called.","Eu estava lavando a louça quando você ligou."]
+]
+}
+},
+{
+"name":"I could swim, so I was able to reach it",
+"en":"Could is for a general ability in the past: I could swim at five. For one success on one occasion, use was able to or managed to. In the negative, couldn't works for both.",
+"pt":"Em português, eu podia e eu consegui são diferentes, e em inglês também. Could é saber ou poder em geral: eu sabia nadar. Para uma vez em que deu certo, depois de algum esforço, use was able to ou managed to: consegui comprar a passagem. Managed to dá a ideia de que foi difícil. No negativo é mais fácil: couldn't serve para os dois casos.",
+"table":[
+["My grandpa could drive a tractor at twelve.","Meu avô sabia dirigir trator aos doze anos."],
+["I could swim, so I wasn't afraid.","Eu sabia nadar, então não tive medo."],
+["The boat turned over, but we were able to reach the shore.","O barco virou, mas conseguimos chegar à margem."],
+["After an hour, I managed to get a ticket.","Depois de uma hora, consegui uma passagem."],
+["Did you manage to sleep on the plane?","Você conseguiu dormir no avião?"],
+["We couldn't see anything because of the fog.","Não dava para ver nada por causa da neblina."],
+["The bus was full, but she managed to get on.","O ônibus estava cheio, mas ela conseguiu entrar."]
+],
+"traps":[
+["Yesterday I could buy the last seat.","Yesterday I managed to buy the last seat.","Consegui, numa ocasião, é managed to ou was able to."],
+["He managed opening the door.","He managed to open the door.","Depois de managed vem to e o verbo."],
+["I didn't could sleep on the train.","I couldn't sleep on the train.","Could não usa didn't. O negativo é couldn't."]
+],
+"drills":[
+["When I was six, I ___ already ride a pony.",["could","managed","was able"]],
+["The traffic jam was terrible, but we ___ to catch our flight.",["managed","could","can"]],
+["The door was stuck, but after ten minutes she was ___ to open it.",["able","can","could"]],
+["It was so foggy that the pilot ___ see the runway.",["couldn't","didn't can","wasn't able"]],
+["A: Did you ___ to drag that suitcase up the stairs? B: Just about!",["manage","can","could"]],
+["My mother ___ speak three languages when she was young.",["could","can to","managed"]],
+["He hurt his leg, but he managed ___ to the shade.",["to hop","hopping","hop"]],
+["I looked everywhere, but I couldn't ___ my boarding pass.",["find","to find","found"]],
+["The bus ___ already gone, so we took a taxi.",["had","did","have"]],
+["They were able to leave before the hurricane ___.",["arrived","was arrive","has arrived"]],
+["If you could travel light, you ___ be able to walk from the station.",["would","are","did"]],
+["The beach ___ being cleaned, so we couldn't swim.",["was","did","had"]]
+],
+"change":[
+{
+"do":["It was difficult, but it worked. Use managed to.","Foi difícil, mas deu certo. Use managed to."],
+"items":[
+["I got a seat.",["I managed to get a seat."]],
+["He fixed the flat tire.",["He managed to fix the flat tire."]],
+["We found the hotel.",["We managed to find the hotel."]]
+]
+},
+{
+"do":["Put it in the past with couldn't or could.","Passe para o passado com could ou couldn't."],
+"items":[
+["I can't hear the announcement.",["I couldn't hear the announcement.","I could not hear the announcement."]],
+["She can see the mountains from her room.",["She could see the mountains from her room."]],
+["We can't cross the river.",["We couldn't cross the river.","We could not cross the river."]]
+]
+}
+],
+"oral":{
+"do":["Say that it worked in the end: Yes, I managed to.","Diga que no fim deu certo: Yes, I managed to."],
+"items":[
+["Did you catch the train?","Yes, I managed to catch it.","Sim, consegui pegar."],
+["Did you sell your old bike?","Yes, I managed to sell it.","Sim, consegui vender."],
+["Did you close the suitcase?","Yes, I managed to close it.","Sim, consegui fechar."],
+["Did you find the gate?","Yes, I managed to find it.","Sim, consegui achar."],
+["Did you change your flight?","Yes, I managed to change it.","Sim, consegui trocar."],
+["Did you finish the puzzle?","Yes, I managed to finish it.","Sim, consegui terminar."],
+["Did you book the tickets?","Yes, I managed to book them.","Sim, consegui reservar."],
+["Did you reach your parents?","Yes, I managed to reach them.","Sim, consegui falar com eles."]
+]
+}
+}
+],
 "sound":{
 "name":"Hear the had: they'd left",
 "en":"In speech, had is often just a tiny d. It moves the action further back in time.",
 "pt":"O 'd de had é o mesmo toque curto do 'd de would: a língua encosta atrás dos dentes e segue. They'd left soa quase \"dheid-left\". Se você não fizer o 'd, o ouvinte entende outra ordem dos fatos. Treine devagar e depois acelere sem colocar vogal.",
-"pairs":[["They left.","They'd left."],["She lost it.","She'd lost it."],["We paid.","We'd paid."],["He quit.","He'd quit."],["You saw it.","You'd seen it."],["I forgot.","I'd forgotten."]],
+"pairs":[
+["They left.","They'd left."],
+["She lost it.","She'd lost it."],
+["We paid.","We'd paid."],
+["He quit.","He'd quit."],
+["You saw it.","You'd seen it."],
+["I forgot.","I'd forgotten."]
+],
 "say":["I'd left.","She'd lost it.","We'd already eaten.","I told her we'd missed the bus.","He'd forgotten that he'd promised we'd meet at the station."]
 },
 "story":{
@@ -111,11 +313,394 @@
 ["What had happened to his luggage?",["It had gone to another country.","It had been stolen in the taxi.","It had stayed in the truck."],"O que tinha acontecido com a mala?"],
 ["What did Omar complain about while pushing?",["His sister","His job","The man's shirt"],"Do que o Omar reclamou enquanto empurrava?"],
 ["Who was the quiet man?",["The groom","The taxi driver","His father"],"Quem era o homem calado?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"weather report",
+"title":"Fog first, then the storm",
+"intro":["It's Friday morning, and the radio weather presenter talks about the whole day. Find out what you shouldn't do today, and when.","É sexta de manhã, e a apresentadora do tempo fala sobre o dia inteiro no rádio. Descubra o que não se deve fazer hoje, e quando."],
+"people":{"Presenter":"kate"},
+"before":[
+["fog","neblina"],
+["ferries","balsas"],
+["call off","cancelar"],
+["lightning","raio, relâmpago"],
+["breeze","brisa"]
+],
+"lines":[
+["Presenter","Good morning, early birds. If you're looking out of the window and you can't see your car, relax.","Bom dia, madrugadores. Se você está olhando pela janela e não vê o seu carro, calma."],
+["Presenter","It's probably still there. We've got very thick fog all over the harbor.","Ele provavelmente ainda está lá. Tem uma neblina muito densa em toda a área do porto."],
+["Presenter","I drove in at five, and I couldn't see the end of my own street.","Vim de carro às cinco e não conseguia ver o fim da minha própria rua."],
+["Presenter","I managed to find the station, but only because I followed the smell of the bakery next door.","Consegui achar a rádio, mas só porque segui o cheiro da padaria do lado."],
+["Presenter","So, drivers, slow down and use your lights. There's already a traffic jam on the bridge.","Então, motoristas, devagar e de farol aceso. Já tem engarrafamento na ponte."],
+["Presenter","The morning ferries are running, but they're late. Give yourselves an extra half hour.","As balsas da manhã estão saindo, mas com atraso. Contem com meia hora a mais."],
+["Presenter","By eleven, the fog should be gone, and you'll get a few hours of real sunshine.","Lá pelas onze a neblina já deve ter sumido, e vocês vão ter umas horas de sol de verdade."],
+["Presenter","A light breeze, blue sky, lovely. Don't believe it.","Uma brisa leve, céu azul, uma beleza. Não se iludam."],
+["Presenter","Around four, a big storm is coming in from the south. It's moving faster than we expected yesterday.","Por volta das quatro, uma grande tempestade chega pelo sul. Ela vem mais rápido do que esperávamos ontem."],
+["Presenter","Yes, yesterday. I said it would miss us. It had already changed direction when I said it.","É, ontem. Eu disse que ela ia passar longe. Ela já tinha mudado de direção quando eu falei."],
+["Presenter","So this evening we're expecting very strong wind, heavy rain and lightning.","Então para o começo da noite esperamos vento muito forte, chuva pesada e raios."],
+["Presenter","All ferries are off after five. I repeat, after five there are no boats.","Todas as balsas estão canceladas depois das cinco. Repito: depois das cinco não tem barco."],
+["Presenter","If you work across the water, leave early or take something to sleep on.","Se você trabalha do outro lado, saia cedo ou leve alguma coisa para dormir."],
+["Presenter","The airport has called off most evening flights, so check with your airline before you set off.","O aeroporto cancelou a maioria dos voos da noite, então consulte a companhia antes de sair."],
+["Presenter","A listener, Mr. Parker, has just sent me a message. He says he's been fishing here for forty years.","Um ouvinte, o Mr. Parker, acabou de me mandar uma mensagem. Ele diz que pesca aqui há quarenta anos."],
+["Presenter","And his knee doesn't hurt, so, he says, there won't be any storm.","E o joelho dele não está doendo, então, segundo ele, não vai ter tempestade nenhuma."],
+["Presenter","Mr. Parker, I love you, and I love your knee, but please don't take the boat out.","Mr. Parker, adoro o senhor e adoro o seu joelho, mas por favor não saia de barco."],
+["Presenter","Tomorrow looks much calmer. There'll be some mud in the parks, and probably a few chairs in strange places.","Amanhã parece bem mais tranquilo. Vai ter lama nos parques e provavelmente umas cadeiras em lugares estranhos."],
+["Presenter","Bring in your chairs today, and your washing. And the small dog, if you have one.","Recolham hoje as cadeiras e a roupa do varal. E o cachorrinho, se tiverem um."],
+["Presenter","I'll be back at noon with more. Unless the wind takes me.","Volto ao meio-dia com mais notícias. A menos que o vento me leve."],
+["Presenter","And one last announcement. My picnic this evening, the one I'd been planning for three weeks, is off.","E um último aviso. Meu piquenique de hoje à noite, que planejei por três semanas, está cancelado."]
+],
+"gist":[
+["What is the day going to be like?",["Bad, then nice for a while, then very bad","Nice all day, with some wind at night","Rainy in the morning and sunny later"],"Como vai ser o dia?"],
+["How does the presenter feel about yesterday?",["She admits that her forecast was wrong.","She is proud that she was right.","She blames a listener for the mistake."],"O que a apresentadora acha de ontem?"]
+],
+"detail":[
+["How did the presenter find the radio station?",["She followed the smell of bread.","She followed another car's lights.","She asked a driver on the bridge."],"Como a apresentadora achou a rádio?",0,3],
+["What does she say about the morning ferries?",["They are running late.","They have been called off.","They can't leave until eleven."],"O que ela diz sobre as balsas da manhã?",4,7],
+["What had happened when she spoke yesterday?",["The storm had already changed direction.","The storm had already passed the city.","The fog had already covered the harbor."],"O que já tinha acontecido quando ela falou ontem?",8,10],
+["What should people who work across the water do?",["Go home early or be ready to stay","Call their airline before leaving","Take the last boat at eleven"],"O que deve fazer quem trabalha do outro lado?",11,13],
+["Why does Mr. Parker think there won't be a storm?",["His knee feels fine.","He has checked the sky.","His boat is already out."],"Por que o Mr. Parker acha que não vai ter tempestade?",14,16],
+["What has she had to cancel?",["Her own picnic","Her noon program","A trip by plane"],"O que ela teve que cancelar?",18,20]
+],
+"catch":[
+[0,"out of the"],
+[2,"couldn't see"],
+[9,"would miss us"],
+[11,"are off"],
+[13,"called off"],
+[17,"There'll be"]
+],
+"fast":[
+[0,"out of the","áu-ta-dhe","O t de out entre vogais fica rápido, e of vira um som bem fraco."],
+[3,"managed to","mé-nidj-tu","O d de managed se junta ao t de to: não se ouvem dois sons."],
+[11,"are off","a-róf","O r de are passa para off: a-róf."]
+],
+"talk":[
+["What do you do when the weather is terrible?","O que você faz quando o tempo está horrível?","If it's raining hard, I stay home and watch shows. When there's lightning, my mom makes us unplug the television. Once we had a power cut and played cards by candlelight.","Se está chovendo forte, fico em casa vendo série. Quando tem raio, minha mãe manda a gente tirar a televisão da tomada. Uma vez faltou luz e jogamos cartas à luz de vela."],
+["Have you ever had to call off a plan because of the weather?","Você já teve que cancelar um plano por causa do tempo?","Yes, last January we had planned a day at the beach. We had already made sandwiches when it started to pour. We ate them on the living room floor, like a picnic.","Já, em janeiro a gente tinha combinado um dia de praia. Já tínhamos feito os sanduíches quando começou um temporal. Comemos no chão da sala, como um piquenique."]
+]
+},
+{
+"kind":"directions",
+"title":"Union Station, but which one?",
+"intro":["Nina is lost in a train station and phones Walter, who knows every corner of the city. Find out why his directions don't work.","A Nina está perdida numa estação e liga para o Walter, que conhece cada canto da cidade. Descubra por que as orientações dele não funcionam."],
+"people":{"Walter":"walter","Nina":"nina"},
+"before":[
+["subway","metrô"],
+["backwards","para trás, ao contrário"],
+["newspaper stand","banca de jornal"],
+["sign","placa"],
+["drag","arrastar"]
+],
+"lines":[
+["Nina","Walter, thank goodness. I'm at Union Station and I can't find the number twelve bus.","Walter, ainda bem. Estou na Union Station e não acho o ônibus número doze."],
+["Walter","Easy. I've driven past it ten thousand times. What can you see?","Fácil. Já passei na frente dela dez mil vezes. O que você está vendo?"],
+["Nina","Stairs. Lots of people. A man selling flowers.","Escadas. Muita gente. Um homem vendendo flores."],
+["Walter","Good, that's Eddie. Go past Eddie and up the stairs.","Ótimo, é o Eddie. Passa pelo Eddie e sobe a escada."],
+["Nina","Okay, I'm dragging my suitcase up. Now there's a coffee place on my left.","Tá, estou arrastando a mala escada acima. Agora tem um café à esquerda."],
+["Walter","Left? It should be on your right. Did you come up backwards?","Esquerda? Era para estar à direita. Você subiu de costas?"],
+["Nina","I walked normally, Walter.","Eu andei normalmente, Walter."],
+["Walter","Nobody walks normally in that station. Is there a shoe store in front of you?","Ninguém anda normalmente nessa estação. Tem uma loja de sapato na sua frente?"],
+["Nina","There's a phone store.","Tem uma loja de celular."],
+["Walter","Then they moved it. They're always moving things. Do you see a big clock?","Então mudaram de lugar. Vivem mudando as coisas. Está vendo um relógio grande?"],
+["Nina","Yes! A big round clock. It says six fifteen.","Estou! Um relógio redondo grande. Marca seis e quinze."],
+["Walter","Perfect. Walk under the clock and take the door next to the newspaper stand.","Perfeito. Passa embaixo do relógio e pega a porta ao lado da banca de jornal."],
+["Nina","There's a door, but it goes to the subway.","Tem uma porta, mas ela vai para o metrô."],
+["Walter","We don't have a subway door there.","Ali não tem porta de metrô."],
+["Nina","Well, I'm looking at it. It has a big green M.","Pois eu estou olhando para ela. Tem um M verde grande."],
+["Walter","Green? Huh. Forget the door. Go outside. You should see the harbor.","Verde? Ué. Esquece a porta. Vai lá para fora. Era para você ver o porto."],
+["Nina","I'm outside. Walter, I don't see any water. I see mountains.","Estou lá fora. Walter, não estou vendo água nenhuma. Estou vendo montanhas."],
+["Walter","Mountains. Nina, we don't have mountains.","Montanhas. Nina, a gente não tem montanha."],
+["Walter","Tell me exactly how you got there.","Me conta direitinho como você chegou aí."],
+["Nina","I got on the train at two. I had slept very badly, so I closed my eyes.","Peguei o trem às duas. Eu tinha dormido muito mal, aí fechei os olhos."],
+["Nina","When I woke up, the voice said Union Station, and I jumped off.","Quando acordei, a voz disse Union Station, e eu pulei do trem."],
+["Walter","Is there a sign anywhere? With the name of the city?","Tem alguma placa aí? Com o nome da cidade?"],
+["Nina","There's one over the street. Welcome to... Millfield.","Tem uma em cima da rua. Bem-vindo a... Millfield."],
+["Walter","Millfield! That's two hours from here. They've got a Union Station too.","Millfield! Fica a duas horas daqui. Lá também tem uma Union Station."],
+["Nina","Wait, a woman's waving at me. I think she heard me say the number twelve.","Espera, uma mulher está acenando. Acho que ela me ouviu falar do número doze."],
+["Nina","She says they've got a number twelve here as well, and it goes to the zoo.","Ela diz que aqui também tem um número doze, e ele vai para o zoológico."],
+["Walter","Don't get on it. Whatever you do, don't get on that bus.","Não entra. Faça o que fizer, não entra nesse ônibus."],
+["Nina","Oh, no. I've got Grace's birthday cake in my suitcase. Dinner's at seven.","Ah, não. O bolo de aniversário da Grace está na minha mala. O jantar é às sete."],
+["Walter","You won't make it. Call her, and tell her the cake's going to be late.","Não vai dar tempo. Liga para ela e avisa que o bolo vai atrasar."],
+["Nina","And smaller. I've just opened the suitcase.","E vai chegar menor. Acabei de abrir a mala."]
+],
+"gist":[
+["Why don't Walter's directions work?",["Nina is in a different city.","Nina walks the wrong way every time.","Walter has never been to the station."],"Por que as orientações do Walter não funcionam?"],
+["What problem does this cause?",["Nina will be late for a birthday dinner.","Nina has lost her suitcase at the station.","Walter will be late for his own shift."],"Que problema isso causa?"]
+],
+"detail":[
+["What does Walter think at first when he hears about the man with flowers?",["It is someone he knows at his station.","It is someone who can sell her a ticket.","It is someone Nina shouldn't talk to."],"O que o Walter pensa quando ouve falar do homem das flores?",0,3],
+["How does Walter explain the missing shoe store?",["Somebody must have moved it.","Nina hasn't walked far enough yet.","It must have closed for the day."],"Como o Walter explica que a loja de sapato não está lá?",4,9],
+["Where does the door next to the newspaper stand go?",["To the subway","To the harbor","To a coffee place"],"Para onde vai a porta ao lado da banca?",11,14],
+["What makes Walter sure that something is very wrong?",["Nina can see mountains.","Nina can see a green letter.","Nina can't find the clock."],"O que dá ao Walter a certeza de que algo está muito errado?",15,17],
+["Why did Nina get off there?",["She heard the name and thought she had arrived.","The train stopped there and didn't go any further.","A passenger told her to take the bus from there."],"Por que a Nina desceu ali?",19,23],
+["What is in Nina's suitcase?",["A birthday cake","A present for Walter","Flowers from Eddie"],"O que tem na mala da Nina?",27,29]
+],
+"catch":[
+[1,"past it"],
+[5,"should be on"],
+[13,"have a"],
+[20,"jumped off"],
+[23,"They've got"],
+[28,"make it"]
+],
+"fast":[
+[1,"past it","pés-tit","O t de past liga em it: parece uma palavra só."],
+[4,"on my left","on-mai-léft","On e my saem juntas, com um n que já quase vira m."],
+[28,"make it","mêi-kit","O k de make passa para it."]
+],
+"talk":[
+["Have you ever got lost in a new place? What happened?","Você já se perdeu num lugar novo? O que aconteceu?","Yes, on a trip to São Paulo I took the subway in the wrong direction. I didn't notice until the last station. I had to go all the way back, and my cousin laughed at me.","Já, numa viagem a São Paulo peguei o metrô no sentido errado. Só percebi na última estação. Tive que voltar tudo, e meu primo riu de mim."],
+["How do you give directions to someone who is lost?","Como você explica o caminho para alguém perdido?","First I ask what they can see. Then I use big things, like a church or a supermarket, because street names are difficult. If it's still too hard, I walk there with them.","Primeiro pergunto o que a pessoa está vendo. Depois uso coisas grandes, como uma igreja ou um mercado, porque nome de rua é difícil. Se ainda for complicado, vou junto."]
+]
+}
+],
+"reading":{
+"kind":"blog",
+"title":"Ninety seconds of sunset",
+"voice":"kate",
+"text":[
+["Everybody who comes to this valley hears the same thing: you haven't seen a sunset until you've seen it from Bell Hill. My friend Jen and I had two days, good shoes and no experience, so of course we went.","Todo mundo que vem a este vale ouve a mesma coisa: você não sabe o que é um pôr do sol até ver um do alto do morro Bell. Minha amiga Jen e eu tínhamos dois dias, bons sapatos e nenhuma experiência, então é claro que fomos."],
+["The walk takes three hours. The owner of our hotel advised us to take a pony to carry the bags. \"Her name is Butter,\" he said. \"She knows the way.\" He was right. She knew the way so well that she had clearly decided, years before, never to go there again.","A caminhada leva três horas. O dono do hotel nos aconselhou a levar um pônei para carregar as mochilas. \"O nome dela é Butter\", disse ele. \"Ela conhece o caminho.\" Tinha razão. Ela conhecia o caminho tão bem que, pelo jeito, tinha decidido anos antes nunca mais ir lá."],
+["We set off at one. By half past one we had covered about two hundred meters. Butter walked backwards with great skill. She stopped to think. She stopped to eat. Jen tried pulling, I tried pushing, and at last we managed to move her with half of my sandwich.","Saímos à uma. À uma e meia tínhamos andado uns duzentos metros. A Butter andava para trás com grande habilidade. Parava para pensar. Parava para comer. A Jen tentou puxar, eu tentei empurrar, e por fim conseguimos fazê-la andar com metade do meu sanduíche."],
+["It had rained all night, and nobody had mentioned it. We were crossing a field when my left foot went into the mud and didn't come back with a shoe on it. I was able to find the shoe. I wasn't able to make it look like a shoe again. Butter watched all this with real interest.","Tinha chovido a noite toda, e ninguém falou nada. Estávamos atravessando um campo quando meu pé esquerdo afundou na lama e voltou sem o sapato. Consegui achar o sapato. Não consegui fazê-lo parecer um sapato de novo. A Butter assistiu a tudo com verdadeiro interesse."],
+["We reached the top at five thirty, just before sunset. And there it was: nothing. A thick white fog had arrived before us. I couldn't see the valley, I couldn't see the lake, and for a moment I couldn't see Jen.","Chegamos ao topo às cinco e meia, pouco antes do pôr do sol. E lá estava: nada. Uma neblina branca e espessa tinha chegado antes de nós. Eu não via o vale, não via o lago e, por um momento, não via a Jen."],
+["We waited. We ate the other half of the sandwich. Jen said that the journey was more important than the view, and I told her that my sock was still wet. Then she started packing up the camera.","Esperamos. Comemos a outra metade do sanduíche. A Jen disse que o caminho era mais importante que a vista, e eu respondi que minha meia ainda estava molhada. Aí ela começou a guardar a câmera."],
+["At that exact moment the fog opened like a curtain. The whole valley was orange. The lake was shining, birds were flying below us, and far away we could see the windows of our own hotel. Neither of us said a word. It lasted about ninety seconds.","Exatamente nesse momento a neblina se abriu como uma cortina. O vale inteiro estava laranja. O lago brilhava, pássaros voavam abaixo de nós e, lá longe, dava para ver as janelas do nosso hotel. Nenhuma de nós disse uma palavra. Durou uns noventa segundos."],
+["We didn't manage to take a single picture. The camera was already in the bag, and the bag was on Butter, and Butter had started for home.","Não conseguimos tirar uma única foto. A câmera já estava na mochila, a mochila estava na Butter, e a Butter já tinha tomado o rumo de casa."],
+["It turned out that she could walk very fast. She only needed to be going the right way. We ran after her in the dark for most of the hill, and we got back to the hotel an hour after she did. She was eating. The owner was laughing.","Descobrimos que ela sabia andar muito depressa. Só precisava estar indo na direção certa. Corremos atrás dela no escuro por quase todo o morro e chegamos ao hotel uma hora depois dela. Ela estava comendo. O dono estava rindo."],
+["\"Did you see the sunset?\" he asked. We said that we had. \"Good,\" he said. \"Most people just get the fog.\"","\"Viram o pôr do sol?\", ele perguntou. Dissemos que sim. \"Que bom\", disse ele. \"A maioria só vê neblina.\""],
+["Would I go again? Yes, without the pony. Jen says she'd go again only with the pony, because somebody has to carry my shoes.","Se eu iria de novo? Sim, sem o pônei. A Jen diz que só iria de novo com o pônei, porque alguém tem que carregar meus sapatos."]
+],
+"before":[
+["valley","vale"],
+["pony","pônei"],
+["mud","lama"],
+["fog","neblina"],
+["curtain","cortina"],
+["set off","partir, sair"]
+],
+"gist":[
+["What happened on the trip?",["Much went wrong, but they saw something wonderful.","Everything went well until they lost their camera.","They turned back before they reached the top."],"O que aconteceu no passeio?"],
+["How does the writer tell the story?",["She laughs at her own bad luck.","She warns people to stay away.","She sells trips to the valley."],"Como a autora conta a história?"]
+],
+"detail":[
+["Why did the two friends take a pony?",["Someone at the hotel suggested it.","Their feet were already hurting.","They didn't know the way at all."],"Por que as duas levaram um pônei?",1],
+["What finally made Butter walk on the way up?",["Some food","A strong push","A kind word"],"O que finalmente fez a Butter andar na subida?",2],
+["What happened to the writer's shoe?",["It came off in the wet ground.","It was eaten by the pony.","It was left behind at the hotel."],"O que aconteceu com o sapato da autora?",3],
+["What could they see when they arrived at the top?",["Almost nothing","Their hotel","An orange lake"],"O que elas viam quando chegaram ao topo?",4],
+["When did the fog disappear?",["When Jen was about to give up on photos","As soon as they finished climbing","After the sun had already gone down"],"Quando a neblina sumiu?",6],
+["Why are there no photos of the view?",["The camera had left with the pony.","The camera had got wet in the mud.","The friends had forgotten to bring it."],"Por que não há fotos da vista?",7],
+["Why was Butter so fast on the way down?",["She wanted to get back home.","She was afraid of the dark.","The bags were much lighter."],"Por que a Butter foi tão rápida na descida?",8]
+],
+"truth":[
+["It had been raining before the friends set off.","Tinha chovido antes de as amigas saírem.","true","Choveu a noite toda."],
+["The writer and Jen had done many long walks like this.","A autora e a Jen já tinham feito muitas caminhadas assim.","false","Elas não tinham nenhuma experiência."],
+["The friends paid a high price for the pony.","As amigas pagaram caro pelo pônei.","not said","O texto não fala em preço."],
+["The pony got to the hotel before the two women.","O pônei chegou ao hotel antes das duas.","true","Elas chegaram uma hora depois."],
+["The hotel owner says everybody sees a great sunset there.","O dono do hotel diz que todos veem um belo pôr do sol lá.","false","Ele diz que a maioria só vê neblina."]
+],
+"guess":[
+["skill",2,["ability to do something well","fear of doing something","wish to do something"]],
+["thick",4,["hard to see through","easy to walk on","quick to disappear"]],
+["packing",5,["putting away","cleaning","pointing"]],
+["lasted",6,["continued","arrived","returned"]]
+],
+"talk":[
+["Tell me about a trip that didn't go as you had planned.","Fale de uma viagem que não saiu como você tinha planejado.","Last year we drove to the beach, but we'd forgotten to check the weather. It was raining when we arrived. We managed to have a good time anyway, playing cards in the car and eating ice cream.","No ano passado fomos de carro à praia, mas tínhamos esquecido de ver a previsão. Estava chovendo quando chegamos. Mesmo assim conseguimos nos divertir, jogando cartas no carro e tomando sorvete."],
+["Would you walk for three hours to see a sunset?","Você andaria três horas para ver um pôr do sol?","I think I would, if I went with friends and we had enough food. I like walking when the weather is cool. But I certainly wouldn't take an animal, because I couldn't even control my own dog.","Acho que sim, se fosse com amigos e tivéssemos comida suficiente. Gosto de caminhar quando o tempo está fresco. Mas com certeza não levaria um animal, porque não consigo controlar nem meu próprio cachorro."]
+]
+},
+"writing":{
+"kind":"story",
+"title":["The wrong coat","O casaco errado"],
+"situation":["A travel magazine asks readers for stories about a trip. Vera, a sixty-year-old reader, sends one about a bus ride.","Uma revista de viagens pede aos leitores histórias de viagem. A Vera, uma leitora de sessenta anos, manda uma sobre uma ida de ônibus."],
+"model":[
+["Set the scene: where you were going and why.","Apresente a cena: aonde ia e por quê.","Last July, I was traveling by night bus to my granddaughter's graduation in Curitiba."],
+["Show what was happening before the problem.","Mostre o que estava acontecendo antes do problema.","It was raining hard, and everybody was sleeping when we stopped for coffee. I grabbed my coat and hurried inside."],
+["Tell the moment when you noticed.","Conte o momento em que percebeu.","At the counter, I put my hand in my pocket and found a set of keys and a toy dinosaur. I had taken the wrong coat! My own coat, with my ticket and money, was still on the bus."],
+["Say what you managed to do.","Diga o que conseguiu fazer.","I ran outside, but the bus had already started to move. Luckily, I was able to stop it by waving the dinosaur."],
+["End with a result or a surprise.","Termine com o resultado ou uma surpresa.","The owner of the coat was a six-foot truck driver. He hadn't noticed anything, but he was very happy to see his dinosaur."]
+],
+"modelPt":"Em julho passado, eu ia de ônibus noturno para a formatura da minha neta em Curitiba. Chovia forte, e todo mundo estava dormindo quando paramos para um café. Peguei meu casaco e entrei correndo. No balcão, pus a mão no bolso e achei um molho de chaves e um dinossauro de brinquedo. Eu tinha pegado o casaco errado! O meu, com a passagem e o dinheiro, ainda estava no ônibus. Corri para fora, mas o ônibus já tinha começado a andar. Por sorte, consegui fazê-lo parar acenando com o dinossauro. O dono do casaco era um caminhoneiro de um metro e oitenta. Ele não tinha percebido nada, mas ficou muito feliz de ver o dinossauro.",
+"phrases":[
+["Last summer, I was traveling to...","No verão passado, eu estava indo para..."],
+["Everything was going well until...","Tudo ia bem até que..."],
+["I was waiting for... when...","Eu estava esperando... quando..."],
+["Then I realized that I had...","Aí percebi que eu tinha..."],
+["By the time I got there, ... had...","Quando cheguei, ... já tinha..."],
+["Luckily, I was able to...","Por sorte, consegui..."],
+["In the end, I managed to...","No fim, dei um jeito de..."],
+["I'll never forget...","Nunca vou esquecer..."]
+],
+"correct":[
+["When I arrived, the bus has already left.",["When I arrived, the bus had left.","When I arrived, the bus had already left.","When I arrived, the bus had left already."],"Saiu antes de outra coisa no passado: had left, e não has left."],
+["I waited for the train when it started to rain.",["I was waiting for the train when it started to rain.","I was waiting for the train when it started raining.","I was waiting for the train when it began to rain.","I was waiting for the train when it began raining."],"A ação em andamento vai no past continuous: I was waiting."],
+["Yesterday I could get the last ticket.",["Yesterday I was able to get the last ticket.","Yesterday I managed to get the last ticket.","Yesterday I got the last ticket."],"Conseguir uma vez específica é managed to ou was able to, e não could."],
+["I lost the bus because of the traffic jam.",["I missed the bus because of the traffic jam."],"Perder o ônibus ou o voo é miss."],
+["We traveled of car.",["We traveled by car.","We went by car.","We traveled in a car.","We traveled there by car."],"Meio de transporte vai com by."],
+["It was making a lot of rain.",["It was raining a lot.","It was raining heavily.","It was raining hard.","It was raining very hard.","There was a lot of rain.","It rained a lot."],"Chover é o verbo rain: it was raining."]
+],
+"change":[
+{
+"do":["Make one sentence with when. Use the past perfect for what happened first.","Faça uma frase só com when. Use o past perfect para o que aconteceu primeiro."],
+"items":[
+["First the movie started. Then we arrived.",["When we arrived, the movie had started.","When we arrived, the movie had already started.","When we arrived, the movie had started already.","The movie had started when we arrived.","The movie had already started when we arrived.","The movie had started already when we arrived."]],
+["First she packed her bag. Then I called her.",["When I called her, she had packed her bag.","When I called her, she had already packed her bag.","When I called her, she had packed her bag already.","She had packed her bag when I called her.","She had already packed her bag when I called her.","She had packed her bag already when I called her."]],
+["First they closed the gate. Then I got there.",["When I got there, they had closed the gate.","When I got there, they had already closed the gate.","When I got there, they had closed the gate already.","They had closed the gate when I got there.","They had already closed the gate when I got there.","They had closed the gate already when I got there."]]
+]
+},
+{
+"do":["Say it with managed to or couldn't.","Diga com managed to ou couldn't."],
+"items":[
+["The door was stuck, but in the end I opened it.",["The door was stuck, but I managed to open it.","The door was stuck, but in the end I managed to open it.","The door was stuck, but I managed to open it in the end."]],
+["I tried to sleep on the plane. It was impossible.",["I couldn't sleep on the plane.","I tried to sleep on the plane, but I couldn't."]],
+["It was difficult, but we found a taxi.",["We managed to find a taxi.","It was difficult, but we managed to find a taxi."]]
+]
+}
+],
+"plan":[
+["Where were you going, how and why?","Aonde você ia, como e por quê?"],
+["What was happening when the trouble started?","O que estava acontecendo quando o problema começou?"],
+["What had already gone wrong before you noticed?","O que já tinha dado errado antes de você perceber?"],
+["How did it end? What did you manage to do?","Como acabou? O que você conseguiu fazer?"]
+],
+"task":["Tell a travel story, true or invented, in which something had already gone wrong before you noticed.","Conte uma história de viagem, real ou inventada, em que algo já tinha dado errado antes de você perceber."],
+"length":[90,130],
+"use":["was","when","had","managed to","In the end"],
+"check":[
+["Does the first sentence say where you were going?","A primeira frase diz aonde você ia?"],
+["Is the background in the past continuous: was or were with -ing?","O pano de fundo está no past continuous: was ou were com -ing?"],
+["Is what happened earlier in the past perfect: had plus verb?","O que aconteceu antes está no past perfect: had mais o particípio, como left ou gone?"],
+["Does the reader find out the problem when you did, not before?","Quem lê descobre o problema junto com você, e não antes?"],
+["Is there a real ending?","Tem um final de verdade?"]
+],
+"sample":"Two years ago, my family was driving to the beach for New Year's. Dad was singing, my brother was sleeping and I was looking out of the window.\n\nAfter three hours, we finally arrived at the little house we had rented. When Dad asked Mom for the key, she said that she had given it to him. He said he had left it on the kitchen table, next to the sandwiches. So we had no key and no food! We couldn't open any window, but my brother managed to get in through the dog door. He was very proud.\n\nIn the end, we found out it was the neighbor's house. Ours was next door, and it was open.",
+"samplePt":"Há dois anos, minha família estava indo de carro para a praia no Ano-Novo. Meu pai cantava, meu irmão dormia e eu olhava pela janela.\n\nDepois de três horas, finalmente chegamos à casinha que tínhamos alugado. Quando meu pai pediu a chave para minha mãe, ela disse que tinha entregado a ele. Ele disse que tinha deixado na mesa da cozinha, ao lado dos sanduíches. Ou seja, sem chave e sem comida! Não conseguimos abrir nenhuma janela, mas meu irmão deu um jeito de entrar pela portinha do cachorro. Ficou todo orgulhoso.\n\nNo fim, descobrimos que era a casa do vizinho. A nossa era a do lado, e estava aberta."
+},
+"conversations":[
+{
+"title":["My suitcase didn't arrive","Minha mala não chegou"],
+"partner":"george",
+"name":"Airline agent",
+"place":["You're at an airline desk. Your suitcase didn't arrive, and there's a line behind you.","Você está no balcão da companhia aérea. Sua mala não chegou, e há fila atrás de você."],
+"goal":["Report the missing suitcase and get help for tonight.","Registre o extravio e consiga ajuda para esta noite."],
+"turns":[
+["Next, please! Good evening. What's the problem?","Próximo, por favor! Boa noite. Qual é o problema?",["Say your suitcase didn't arrive.","Diga que a sua mala não chegou."],"Good evening. My suitcase didn't arrive. I waited until the belt stopped.","Boa noite. Minha mala não chegou. Esperei até a esteira parar."],
+["I'm sorry about that. Where did you fly in from?","Sinto muito. De onde veio o seu voo?",["Explain your journey, with any connection.","Explique o trajeto, com as conexões."],"I flew from São Paulo and changed planes once on the way.","Vim de São Paulo e troquei de avião uma vez no caminho."],
+["And was there anything unusual on the way? A delay, a rush?","E houve algo fora do normal no caminho? Atraso, correria?",["Say what happened on the way.","Diga o que aconteceu no caminho."],"Yes, the first flight was late, and I almost missed the connection.","Sim, o primeiro voo atrasou e quase perdi a conexão."],
+["Okay. Now, quickly, what does the bag look like?","Certo. Agora, rapidinho: como é a mala?",["Describe the bag briefly.","Descreva a mala em poucas palavras."],"It's a medium-sized green suitcase with a red ribbon on it.","É uma mala verde, média, com uma fita vermelha."],
+["Right, it's in the system. It should be here tomorrow afternoon.","Certo, está no sistema. Ela deve chegar amanhã à tarde.",["Say why that's a problem for you.","Diga por que isso é um problema."],"Tomorrow? But all my clothes are in it, and I've got plans in the morning.","Amanhã? Mas minhas roupas estão todas nela, e tenho compromisso de manhã."],
+["I understand. Is there anything you really can't manage without tonight?","Entendo. Tem alguma coisa sem a qual você não passa esta noite?",["Ask for what you need.","Peça o que precisa."],"I need a toothbrush and something to sleep in, at least.","Preciso pelo menos de escova de dente e de algo para dormir."],
+["We can give you a small kit, and you can spend up to fifty dollars.","Podemos dar um kit pequeno, e você pode gastar até cinquenta dólares.",["Ask how you get the money back.","Pergunte como recuperar o dinheiro."],"Thank you. How do I get that money back?","Obrigado(a). Como eu recebo esse dinheiro de volta?"],
+["Keep your receipts and send them to us. Where shall we take the bag?","Guarde os recibos e mande para nós. Para onde levamos a mala?",["Say where you're staying.","Diga onde você está hospedado."],"To the Harbor Hotel, please. Could you call me first?","Para o Harbor Hotel, por favor. Podem me ligar antes?"]
+],
+"end":["Of course. Here's your kit. I hope tomorrow's better. Next, please!","Claro. Aqui está o seu kit. Que amanhã seja melhor. Próximo!"]
+},
+{
+"title":["Arriving very late","Chegando muito tarde"],
+"partner":"walter",
+"name":"Hotel owner",
+"as":"Lucas",
+"place":["Bad weather has held you up. You call your small hotel.","O mau tempo atrasou a sua viagem. Você liga para o seu pequeno hotel."],
+"goal":["Keep your room and find out how to get in.","Garanta o quarto e descubra como entrar."],
+"turns":[
+["Seaview Hotel. I was just about to put my slippers on.","Hotel Seaview. Eu já ia calçar os chinelos.",["Say your name and that you've got a booking.","Diga o seu nome e que tem uma reserva."],"Hello, this is Lucas Silva. I've got a room booked for tonight.","Alô, aqui é Lucas Silva. Tenho um quarto reservado para hoje."],
+["Let me see. Yes, here you are. Shouldn't you be here by now?","Deixa eu ver. Isso, achei. Você já não devia estar aqui?",["Explain what has happened.","Explique o que aconteceu."],"I should, but there was thick fog and our bus was held up.","Devia, mas pegamos muita neblina e o ônibus atrasou."],
+["Ah, this weather. Where are you now?","Ah, esse tempo. Onde você está agora?",["Say where you are.","Diga onde você está."],"I'm still at the bus station, about an hour away.","Ainda estou na rodoviária, a mais ou menos uma hora daí."],
+["Hmm. We lock the front door at eleven, and I like my bed.","Hum. A gente tranca a porta às onze, e eu gosto da minha cama.",["Ask him to keep the room.","Peça para ele guardar o quarto."],"Could you please keep my room? I'm definitely coming.","O senhor pode guardar o meu quarto, por favor? Eu vou com certeza."],
+["I can keep it. What time do you think you'll turn up?","Guardar eu guardo. A que horas você acha que aparece?",["Say roughly when, after eleven.","Diga mais ou menos a que horas, depois das onze."],"Probably around midnight, if there's no traffic jam.","Provavelmente por volta da meia-noite, se não tiver engarrafamento."],
+["That's after we lock up. You'll have to let yourself in.","Aí já está tudo trancado. Você vai ter que entrar por conta própria.",["Ask how you can get in.","Pergunte como entrar."],"No problem. How can I get in?","Sem problema. Como eu faço para entrar?"],
+["There's a box by the door. The code is six, one, three. Can you repeat that?","Tem uma caixinha ao lado da porta. O código é seis, um, três. Pode repetir?",["Repeat the code and ask what's inside.","Repita o código e pergunte o que há dentro."],"Six, one, three. And is the key inside the box?","Seis, um, três. E a chave está dentro da caixinha?"],
+["Key, room two, top of the stairs. Had anything to eat tonight?","Chave, quarto dois, no alto da escada. Você comeu alguma coisa hoje à noite?",["Answer and say thank you.","Responda e agradeça."],"Not really. I've only had a snack. Thank you for waiting up!","Quase nada, só um lanche. Obrigado por esperar acordado!"]
+],
+"end":["I'll leave a sandwich by your bed. Don't wake the dog!","Vou deixar um sanduíche ao lado da cama. Não acorde o cachorro!"]
+}
+],
+"fluency":{
+"questions":[
+["How do you usually get around, and do you like it?","Como você costuma se locomover, e você gosta?","By subway. It's fast, but I spend the ride with my face in a stranger's backpack.","De metrô. É rápido, mas vou com a cara na mochila de um desconhecido."],
+["Window seat or aisle seat?","Janela ou corredor?","Window. I want to see the clouds, even if I can't get out.","Janela. Quero ver as nuvens, mesmo sem conseguir sair."],
+["What do you always forget when you pack?","O que você sempre esquece quando faz a mala?","My charger. I've got a whole family of them that I bought on trips.","O carregador. Tenho uma família inteira deles, comprados em viagens."],
+["What weather makes you happiest?","Que tempo te deixa mais feliz?","A warm day with a breeze, when you don't have to think about clothes.","Um dia quente com uma brisa, quando não precisa pensar em roupa."],
+["Are you the kind of person who arrives early or runs for the bus?","Você é de chegar cedo ou de correr atrás do ônibus?","I run. The driver knows me and sometimes waits.","Eu corro. O motorista me conhece e às vezes espera."],
+["Where would you go if you had only one weekend?","Aonde você iria se tivesse só um fim de semana?","Somewhere near, with a river and no phone signal.","Para um lugar perto, com um rio e sem sinal de celular."],
+["Have you ever seen a really frightening storm?","Você já viu uma tempestade de dar medo?","Yes. Lightning hit a tree on our street. My dog still remembers.","Já, um raio caiu numa árvore da rua. Meu cachorro lembra até hoje."],
+["What do you do to pass the time on a long bus ride?","O que você faz para passar o tempo numa viagem longa de ônibus?","I invent lives for the other passengers. Some of them are very exciting.","Invento a vida dos outros passageiros. Algumas são bem emocionantes."]
+],
+"talk":{
+"topic":["A journey that went wrong and ended well","Uma viagem que deu errado e acabou bem"],
+"points":[
+["Where you were going and why","Aonde ia e por quê"],
+["What had already gone wrong","O que já tinha dado errado"],
+["What you managed to do","O que você conseguiu fazer"],
+["How it ended well","Como acabou bem"]
+],
+"useful":[
+["We were on our way to... when...","Estávamos indo para... quando..."],
+["By the time we got there,...","Quando chegamos,..."],
+["We couldn't..., but we managed to...","Não conseguimos..., mas demos um jeito de..."],
+["Fortunately,...","Por sorte,..."],
+["If that hadn't happened,...","Se isso não tivesse acontecido,..."]
+],
+"model":"Have you ever gone to a wedding smelling of fish? I have. My name's Kim, from Busan, in Korea. Last winter I was going to my friend's wedding on an island. I'd checked everything twice, except the weather. By the time I got to the port, they'd called off the last ferry because of the wind. I was standing there in a long pink dress and sneakers. An old fisherman was looking at me. He said the wind would drop before morning, and he was right. At six he took me across in his boat, with all his nets. I arrived on time, smelling strongly of fish. The bride didn't care. In all the photos people are standing a little far from me.",
+"modelPt":"Você já foi a um casamento cheirando a peixe? Eu já. Meu nome é Kim, sou de Busan, na Coreia. No inverno passado eu estava indo ao casamento de uma amiga numa ilha. Tinha conferido tudo duas vezes, menos o tempo. Quando cheguei ao porto, já tinham cancelado a última balsa por causa do vento. Fiquei ali parada, de vestido rosa longo e tênis. Um pescador velhinho estava me olhando. Ele disse que o vento ia baixar antes de amanhecer, e tinha razão. Às seis ele me levou no barco dele, com todas as redes. Cheguei na hora, com um cheiro forte de peixe. A noiva nem ligou. Em todas as fotos as pessoas estão um pouco longe de mim."
+}
+},
 "speak":{
-"teen":{"task":"Tell a friend about a day trip that went completely wrong.","pt":"Conte a um amigo sobre um passeio em que deu tudo errado.","ask":["How was your trip yesterday?","What had happened by the time you got there?","So how did you get home?"],"model":"It was a nightmare! I took the bus to the beach, but it got stuck because of an accident. By the time I got there, it had started to rain and my friends had eaten all the food. I was starving and freezing. Luckily, Ana's dad had seen the weather report, and he came to get us. Unfortunately, he had forgotten to get gas, so we got home at ten, exhausted."},
-"adult":{"task":"You arrived very late for a family event. Explain what happened on the way.","pt":"Você chegou muito atrasado a um evento de família. Explique o que aconteceu no caminho.","ask":["What happened? We were worried.","Had you left home on time?","How did you get here in the end?"],"model":"You won't believe it. First, my car wouldn't start, so I ran for the bus. Yes, I'd left home very early! Then the driver went in the wrong direction, and by the time he noticed, we were miles away. Meanwhile, my phone had died, so I couldn't call. Eventually, an old lady in the front seat showed him the way. What a journey!"},
+"teen":{
+"task":"Tell a friend about a day trip that went completely wrong.",
+"pt":"Conte a um amigo sobre um passeio em que deu tudo errado.",
+"ask":["How was your trip yesterday?","What had happened by the time you got there?","So how did you get home?"],
+"model":"It was a nightmare! I took the bus to the beach, but it got stuck because of an accident. By the time I got there, it had started to rain and my friends had eaten all the food. I was starving and freezing. Luckily, Ana's dad had seen the weather report, and he came to get us. Unfortunately, he had forgotten to get gas, so we got home at ten, exhausted."
+},
+"adult":{
+"task":"You arrived very late for a family event. Explain what happened on the way.",
+"pt":"Você chegou muito atrasado a um evento de família. Explique o que aconteceu no caminho.",
+"ask":["What happened? We were worried.","Had you left home on time?","How did you get here in the end?"],
+"model":"You won't believe it. First, my car wouldn't start, so I ran for the bus. Yes, I'd left home very early! Then the driver went in the wrong direction, and by the time he noticed, we were miles away. Meanwhile, my phone had died, so I couldn't call. Eventually, an old lady in the front seat showed him the way. What a journey!"
+},
 "role":["a traveler who has just arrived very late","a friend who keeps asking what happened next","tell the trip in order, using had at least three times"]
 },
-"write":["Write about a journey with problems. Say what had happened before.","Escreva sobre uma viagem com problemas. Diga o que já tinha acontecido antes.","Last July we drove to my aunt's house. By the time we left, the sun had already gone down. After fifty miles the engine started to make a noise. We had forgotten the map, and my phone had no signal, so we got lost. Luckily, a farmer helped us. When we finally arrived, my aunt had gone to bed. We slept in the car, and somehow it was fun."]
+"write":["Write about a journey with problems. Say what had happened before.","Escreva sobre uma viagem com problemas. Diga o que já tinha acontecido antes.","Last July we drove to my aunt's house. By the time we left, the sun had already gone down. After fifty miles the engine started to make a noise. We had forgotten the map, and my phone had no signal, so we got lost. Luckily, a farmer helped us. When we finally arrived, my aunt had gone to bed. We slept in the car, and somehow it was fun."],
+"book":{
+"book":"Room 9",
+"chapter":"Who's driving?",
+"voice":"grace",
+"sofar":["Oscar has known about Lucas since October and has been waiting for him to come downstairs. Now room nine is empty, and it's snowing hard.","O Oscar sabe do Lucas desde outubro e estava esperando que ele descesse. Agora o quarto nove está vazio, e está nevando muito."],
+"text":[
+["Mrs. Novak stood in the middle of the empty room with the envelope in her hand. \"The bus,\" she said. But the police had closed the road at eight, and no bus could get up or down. Wherever he was going, he was going on foot.",""],
+["Oscar was already outside with a lantern. The footprints started at the back door. This time they didn't go along the wall to the kitchen window. They went straight across the yard, through the gate and up. The new snow had nearly filled them.",""],
+["I went to get my coat. On the second floor Mr. Parker put his head out in his pajamas. \"Is it a fire?\" he asked. \"It's the guest,\" I said. \"He's gone out.\" \"He?\" said Mr. Parker, and turned around. \"Susan! You owe me five dollars!\"",""],
+["\"The hut,\" said Oscar. He didn't have to think about it. He threw two blankets and a shovel into the back of his old truck, and I climbed in before anybody could tell me not to. Mrs. Novak gave me a bottle of hot tea and didn't say a word.",""],
+["In the truck he didn't talk, except to the wipers. Halfway up he began to hum, very low, the song about coming down the mountain. He got as far as the dumpling and stopped there, and after that he didn't make a sound.",""],
+["We managed to drive about a mile. Then the wheels began to spin, and we had to get out, dig and put old sacks under them. Oscar was breathing hard. \"You could stay with the truck,\" I said. \"You could shut up and dig,\" said Oscar, and then, \"Sorry. Dig.\"",""],
+["At last the green door appeared in the headlights. It was half open. Oscar switched off the engine, but he didn't get out at once. He sat with both hands on the wheel, looking at it. I don't think he'd been up there in twelve years.",""],
+["Lucas was sitting on the floor with his back to the wall and his hands inside his sleeves. I'd never seen him before. He was thin, he had a brown beard, and he was wearing little round glasses.",""],
+["He had wanted to see the place once before he went away, he told us afterward. In the dark he'd stepped through a rotten board, and his left ankle was now about twice its normal size. He'd been there for two hours. He had stopped feeling his feet.",""],
+["He looked up into the light. He couldn't see me at all. He saw a big man with a lantern, standing in the door on one good leg, and for a long time neither of them said anything.",""],
+["\"I was going to send you a letter,\" said Lucas at last. His teeth were chattering. \"From where?\" said Oscar. Lucas didn't know from where. \"Are you going to leave me here?\" he asked. It was meant to be a joke, I think. Oscar didn't laugh. He waited so long that I took a step forward.",""],
+["\"I thought about it,\" said Oscar. \"On the way up. I thought, I could get to the gate, turn around and go home. Then I thought, he'd only write me a letter.\" He threw a blanket over Lucas's head, not very gently.",""],
+["We got him to the truck between us. It wasn't pretty. Oscar had dug and pushed all the way up that hill, and his leg had had enough. He let go of Lucas, stood by the driver's door and couldn't lift his foot to get in.",""],
+["I can't drive. I've failed the test twice. Oscar looked at me, I shook my head, and he held out the keys to Lucas across the hood. \"Your right foot's all right,\" he said.",""],
+["Lucas didn't take them. \"I don't drive,\" he said. \"I haven't driven at night since...\" \"Then you'd better start,\" said Oscar, \"because I'm not sleeping up here.\" The snow fell between them. Lucas looked at the keys for a very long time.",""]
+],
+"words":[
+["lantern","lampião","a lamp in a glass box that you can carry"],
+["shovel","pá","a tool for moving snow or earth"],
+["wheels","rodas","the round things that a car moves on"],
+["headlights","faróis","the big lights at the front of a car"],
+["rotten","podre","old and soft, so that it breaks easily"],
+["ankle","tornozelo","the part between your foot and your leg"]
+],
+"quiz":[
+["Why couldn't Lucas have left by bus?",["The road had been closed that evening","He didn't have any money for a ticket","The bus doesn't stop near the hotel"],"Por que o Lucas não poderia ter ido embora de ônibus?",0],
+["Why had Lucas gone to the hut?",["To see it one more time before leaving","To wait there until Mr. Carter had gone","To meet Oscar where nobody could hear"],"Por que o Lucas tinha ido até a cabana?",8],
+["What did Oscar think about on the way up?",["Going back and leaving Lucas there","Calling the police and Mrs. Novak","Asking for his old medals back"],"Em que o Oscar pensou no caminho para cima?",11],
+["Why can't Oscar drive home?",["His bad leg is too tired to work","He has given Lucas his glasses","His hands are too cold to move"],"Por que o Oscar não consegue dirigir na volta?",12],
+["What is difficult for Lucas about the keys?",["He hasn't driven at night for years","He has never learned how to drive","He can't use his right foot now"],"O que é difícil para o Lucas em relação às chaves?",14]
+],
+"next":["Will Lucas take the keys?","O Lucas vai pegar as chaves?"]
+}
 }

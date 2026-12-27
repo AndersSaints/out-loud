@@ -1,571 +1,794 @@
 {
-  "id": "c2-06",
-  "can": [
-    [
-      "choose between words that almost mean the same",
-      "escolher entre palavras quase sinônimas"
-    ],
-    [
-      "praise or criticize through your choice of word",
-      "elogiar ou criticar pela escolha da palavra"
-    ],
-    [
-      "say exactly how someone looked, walked or behaved",
-      "dizer exatamente como alguém olhou, andou ou se comportou"
-    ]
-  ],
-  "words": [
-    [
-      "historic",
-      "histórico (marcante)",
-      "The day they signed was historic. Everyone remembers it.",
-      "important in history"
-    ],
-    [
-      "historical",
-      "histórico (do passado)",
-      "She reads historical novels about old Rome.",
-      "connected with the past or its study"
-    ],
-    [
-      "economical",
-      "econômico (que gasta pouco)",
-      "This little car is very economical on long trips.",
-      "using little money or fuel"
-    ],
-    [
-      "sensible",
-      "sensato",
-      "Wear sensible shoes. We'll walk all day.",
-      "practical and reasonable"
-    ],
-    [
-      "slim",
-      "esbelto, magro",
-      "She looks slim and healthy after a year of swimming.",
-      "thin in an attractive way"
-    ],
-    [
-      "skinny",
-      "magricela, magro",
-      "The poor cat was so skinny you could see its ribs.",
-      "very thin, often too thin"
-    ],
-    [
-      "childish",
-      "infantil (imaturo)",
-      "Stop sulking. It's childish.",
-      "silly and immature, in a bad way"
-    ],
-    [
-      "childlike",
-      "de criança (puro)",
-      "He has a childlike joy when he sees snow.",
-      "like a child, in a good way"
-    ],
-    [
-      "nosy",
-      "enxerido",
-      "Our nosy neighbor counts our visitors.",
-      "too interested in other people's business"
-    ],
-    [
-      "thrifty",
-      "poupador, econômico",
-      "My thrifty aunt washes and reuses gift paper.",
-      "careful and clever with money"
-    ],
-    [
-      "pushy",
-      "insistente",
-      "The pushy salesman wouldn't let us leave.",
-      "trying too hard to make people do things"
-    ],
-    [
-      "stroll",
-      "passear sem pressa",
-      "We like to stroll along the pier after dinner.",
-      "walk slowly for pleasure"
-    ],
-    [
-      "wander",
-      "perambular",
-      "I love to wander around a new city with no map.",
-      "walk with no fixed direction"
-    ],
-    [
-      "glance",
-      "olhar de relance",
-      "He glanced at his watch and kept talking.",
-      "look very quickly"
-    ],
-    [
-      "stare",
-      "encarar",
-      "It's rude to stare at people on the bus.",
-      "look for a long time without moving your eyes"
-    ],
-    [
-      "giggle",
-      "dar risadinha",
-      "The two girls began to giggle during the speech.",
-      "laugh in small, silly bursts"
-    ],
-    [
-      "subtle",
-      "sutil",
-      "There's a subtle taste of orange in this cake.",
-      "not obvious, easy to miss"
-    ],
-    [
-      "blatant",
-      "descarado",
-      "That was a blatant lie. I saw you do it.",
-      "very obvious and shameless"
-    ],
-    [
-      "meticulous",
-      "meticuloso",
-      "He's meticulous and checks every number three times.",
-      "extremely careful with details"
-    ],
-    [
-      "picky",
-      "chato para escolher",
-      "My son is picky and won't touch green food.",
-      "hard to please"
-    ]
-  ],
-  "chunks": [
-    [
-      "That's not quite the word.",
-      "Não é bem essa a palavra."
-    ],
-    [
-      "It sounds a bit negative.",
-      "Soa meio negativo."
-    ],
-    [
-      "I wouldn't go that far.",
-      "Eu não chegaria a tanto."
-    ],
-    [
-      "There's a subtle difference.",
-      "Tem uma diferença sutil."
-    ],
-    [
-      "Depends what you mean.",
-      "Depende do que você quer dizer."
-    ],
-    [
-      "Call it what it is.",
-      "Chame as coisas pelo nome."
-    ],
-    [
-      "Now you're just being picky.",
-      "Agora você está só sendo chato."
-    ],
-    [
-      "That's the word I was after.",
-      "Era essa a palavra que eu queria."
-    ]
-  ],
-  "scene": {
-    "place": "A café table covered in crossed-out cards. The new sign beside the blue door has room for twelve words.",
-    "placePt": "Uma mesa do café coberta de cartões riscados. Na nova placa ao lado da porta azul cabem doze palavras.",
-    "lines": [
-      [
-        "Grace",
-        "Twelve words. The sign maker charges for thirteen.",
-        ""
-      ],
-      [
-        "Leo",
-        "\"Historic café. Blue door. Very old. Very good. Coffee.\" Done.",
-        ""
-      ],
-      [
-        "Nina",
-        "Historic? Did a king sleep here?",
-        ""
-      ],
-      [
-        "Grace",
-        "Your building's historical. A treaty signed in the loo would make it historic.",
-        ""
-      ],
-      [
-        "Leo",
-        "Fine. \"Tiny historical café.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Tiny! I beg your pardon.",
-        ""
-      ],
-      [
-        "Nina",
-        "Cozy. Tiny is a problem, cozy is why you stay.",
-        ""
-      ],
-      [
-        "Leo",
-        "So cozy is tiny with a lawyer.",
-        ""
-      ],
-      [
-        "Nina",
-        "What about \"opened by Arthur Hale, who waited\"?",
-        ""
-      ],
-      [
-        "Grace",
-        "It's subtle. I like it. But then comes every nosy person's favorite question: waited for what?",
-        ""
-      ],
-      [
-        "Leo",
-        "Good. Let 'em wander in and ask.",
-        ""
-      ],
-      [
-        "Grace",
-        "And stare at my customers? No.",
-        ""
-      ],
-      [
-        "Leo",
-        "\"Economical coffee.\"",
-        ""
-      ],
-      [
-        "Nina",
-        "That sounds like we count the beans.",
-        ""
-      ],
-      [
-        "Leo",
-        "Grace does count the beans.",
-        ""
-      ],
-      [
-        "Grace",
-        "I'm thrifty. And meticulous. There's a difference.",
-        ""
-      ],
-      [
-        "Leo",
-        "Yeah. About thirty beans a day.",
-        ""
-      ],
-      [
-        "Nina",
-        "Okay, don't giggle. \"A door painted blue for someone. Come in. She just might.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "...That's eleven.",
-        ""
-      ],
-      [
-        "Leo",
-        "So we got one left. \"Skinny.\"",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why doesn't the word historic fit the café, according to Grace?",
-        [
-          "Nothing of great importance to history happened there.",
-          "The building isn't old.",
-          "The sign maker can't spell it."
-        ],
-        ""
-      ],
-      [
-        "Why does Nina prefer cozy to tiny?",
-        [
-          "Cozy makes the small size sound pleasant.",
-          "Cozy is a shorter word.",
-          "The café is actually large."
-        ],
-        ""
-      ],
-      [
-        "What does Leo suggest for the twelfth word, in his usual way?",
-        [
-          "Something that ruins the mood",
-          "The date the café opened",
-          "Grace's name"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Near-synonyms: slim or skinny, curious or nosy",
-    "en": "Two words can describe the same fact with a different opinion. Slim is praise, skinny often isn't. Curious is fine, nosy is a complaint. Ask yourself: is the word kind, neutral or critical?",
-    "pt": "Palavras quase iguais carregam opiniões diferentes. Em português é como \"econômico\" e \"pão-duro\": o fato é o mesmo, o julgamento muda. Thrifty é elogio, stingy é crítica. Antes de usar uma palavra, pergunte se ela é gentil, neutra ou negativa. Cuidado também com sensible, que quer dizer sensato, e não sensível.",
-    "table": [
-      [
-        "She's curious. / She's nosy.",
-        "Ela é curiosa. / Ela é enxerida."
-      ],
-      [
-        "He's slim. / He's skinny.",
-        "Ele é esbelto. / Ele é magricela."
-      ],
-      [
-        "How childlike! / How childish!",
-        "Que pureza de criança! / Que infantilidade!"
-      ],
-      [
-        "I'm thrifty. / You're stingy.",
-        "Eu sou econômico. / Você é pão-duro."
-      ],
-      [
-        "She's confident. / She's pushy.",
-        "Ela é segura. / Ela é insistente."
-      ],
-      [
-        "A historic win. / A historical film.",
-        "Uma vitória histórica. / Um filme de época."
-      ]
-    ],
-    "traps": [
-      [
-        "She's very sensible. She cried at the movie.",
-        "She's very sensitive. She cried at the movie.",
-        "Sensible é sensato, pé no chão. Quem se emociona fácil é sensitive."
-      ],
-      [
-        "That washing machine isn't very economic with water.",
-        "That washing machine isn't very economical with water.",
-        "Economic é sobre a economia de um país. O que gasta pouco é economical."
-      ],
-      [
-        "He's such a nosy child. He keeps asking how stars are made.",
-        "He's such a curious child. He keeps asking how stars are made.",
-        "Nosy é enxerido, quem se mete na vida dos outros. Quem quer entender o mundo é curious, e isso é elogio."
-      ]
-    ],
-    "drills": [
-      [
-        "Stop reading over my shoulder. You're so ___!",
-        [
-          "nosy",
-          "thrifty",
-          "slim"
-        ]
-      ],
-      [
-        "Throwing your food because you lost? That's so ___.",
-        [
-          "childish",
-          "childlike",
-          "childhood"
-        ]
-      ],
-      [
-        "Saving a little before you travel is the ___ thing to do.",
-        [
-          "sensible",
-          "sensitive",
-          "sensational"
-        ]
-      ],
-      [
-        "A hybrid bus is more ___ to run. It uses half the fuel.",
-        [
-          "economical",
-          "economic",
-          "economics"
-        ]
-      ],
-      [
-        "The moon landing was a ___ moment.",
-        [
-          "historic",
-          "historian",
-          "history"
-        ]
-      ],
-      [
-        "He ___ at me for a full minute without saying a word.",
-        [
-          "stared",
-          "glanced",
-          "glimpsed"
-        ]
-      ],
-      [
-        "I only ___ at the headline on my way out. I didn't read it.",
-        [
-          "glanced",
-          "wandered",
-          "strolled"
-        ]
-      ],
-      [
-        "We had no plans, so we ___ around the old town all afternoon.",
-        [
-          "wandered",
-          "wondered",
-          "wounded"
-        ]
-      ],
-      [
-        "She copied my essay word for word, name and all. That's ___ cheating.",
-        [
-          "blatant",
-          "subtle",
-          "discreet"
-        ]
-      ],
-      [
-        "My sister's so ___ she sends back soup if it has one leaf in it.",
-        [
-          "picky",
-          "thrifty",
-          "childlike"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Close words",
-    "en": "Some pairs differ by one small part at the end or one vowel. Say the ending fully and put the stress in the right place: hisTORic, hisTORical, ecoNOMic, ecoNOMical.",
-    "pt": "Essas palavras se parecem tanto que o ouvinte decide pelo final. Pronuncie o al de historical e economical bem curtinho, um \"âl\" fraco, com a ponta da língua subindo para o céu da boca, sem virar \"au\". Em sensible e sensitive, mude o fim: \"sen-sâ-bâl\" e \"sen-sâ-tiv\", sem soltar um \"i\" depois do v. Já stationary (parado) e stationery (artigos de papelaria) soam iguais, e aí quem salva é o contexto.",
-    "pairs": [
-      [
-        "historic",
-        "historical"
-      ],
-      [
-        "sensible",
-        "sensitive"
-      ],
-      [
-        "economic",
-        "economical"
-      ],
-      [
-        "classic",
-        "classical"
-      ],
-      [
-        "continual",
-        "continuous"
-      ],
-      [
-        "childish",
-        "childlike"
-      ]
-    ],
-    "say": [
-      "It's a classic.",
-      "She likes classical music.",
-      "A sensible person can also be sensitive.",
-      "The economic news made us more economical.",
-      "It was a historic day for a small historical society with very sensitive microphones."
-    ]
-  },
-  "story": {
-    "title": "Full of character",
-    "text": [
-      [
-        "Our story of the week is from Wanjiru, 37, a real estate agent in Nairobi. For twelve years her job was to find the kind word. A tiny apartment was cozy. A noisy one was lively. A house falling down was full of character, and a kitchen you could cross without moving your feet was economical.",
-        ""
-      ],
-      [
-        "She was very good at it. Then her own mother's house had to be sold, the yellow one with the lemon tree, and Wanjiru sat down to write the ad. She typed \"charming.\" She deleted it. She had used charming the week before for a bathroom with no window.",
-        ""
-      ],
-      [
-        "So she tried something she'd never done at work. She wrote what was true. The roof is sound but old. The third step complains. The neighbor, Mrs. Otieno, is nosy, and she will also notice if you don't come home. The garden is small, and a child can get lost in it for a whole afternoon.",
-        ""
-      ],
-      [
-        "Her manager called it blatant sabotage. Who advertises a nosy neighbor? He told her to make it subtle, or better, to make it disappear. She posted it anyway, on her own page.",
-        ""
-      ],
-      [
-        "Within a week she had thirty calls, more than for any house that year. One couple came twice. They barely glanced at the roof. They asked to meet Mrs. Otieno, who had, naturally, been watching from behind the curtain the whole time. She came out, stared at them for quite a while, and asked if they ate lemons.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What was Wanjiru's skill at work?",
-        [
-          "Making weak points sound attractive",
-          "Repairing old houses",
-          "Finding quiet neighborhoods"
-        ],
-        ""
-      ],
-      [
-        "Why did she delete \"charming\"?",
-        [
-          "She had used it for something with no charm.",
-          "Her mother disliked the word.",
-          "Her manager had banned it."
-        ],
-        ""
-      ],
-      [
-        "What did her manager think of the honest ad?",
-        [
-          "That it would ruin the sale",
-          "That it was her best work",
-          "That it was too short"
-        ],
-        ""
-      ],
-      [
-        "What happened after she posted it?",
-        [
-          "Many people called, and one couple wanted to meet the neighbor.",
-          "Nobody called for a month.",
-          "The neighbor bought the house."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Describe two classmates or characters who are similar but different, choosing words carefully.",
-      "pt": "Descreva dois colegas ou personagens parecidos mas diferentes, escolhendo bem as palavras.",
-      "ask": [
-        "What are they like?",
-        "Isn't one of them just nosy?",
-        "Which one would you trust with a secret, and why?"
-      ],
-      "model": "My two examples are from a series I love, Dani and Theo. Both ask a lot of questions, but Dani's curious and Theo's nosy. Dani asks because she wants to help. Theo reads your phone. Theo's also a bit childish: he giggles when the teacher drops something. Dani has a childlike side, which is different. She'll stare at a snail for ten minutes because it's amazing. Theo only glances at things unless there's gossip in them. I'd trust Dani with a secret. She's sensible, and her reactions are subtle. With Theo, it would be on the wall by lunch, in huge capital letters. I wouldn't go as far as calling him bad, just very busy with other people."
-    },
-    "adult": {
-      "task": "Give a fair but honest reference about a coworker who has strengths and faults.",
-      "pt": "Dê uma referência justa e honesta sobre um colega que tem qualidades e defeitos.",
-      "ask": [
-        "How would you describe him?",
-        "Some people say he's pushy. Is that fair?",
-        "Is he good with money and details?"
-      ],
-      "model": "I'd call him meticulous. He checks a contract the way my mother checks fish. Pushy isn't quite the word, though I see where it comes from. He's persistent, but on a bad day the difference is so subtle you'd miss it. With money he's thrifty, not stingy: he'll argue about the price of pens and then pay for everyone's lunch. He can be picky about reports, and he once sent one back because of the font. But he's sensible in a crisis. When our system failed, others stared at the screen and he made a list. Would I hire him again? Yes. He isn't childish about criticism either, which matters. Tell him once, clearly, and he fixes it. I'd just hide the fonts."
-    },
-    "role": [
-      "someone writing a short, honest description of a person or place",
-      "a friend who questions every adjective",
-      "find words that are exact and fair"
-    ]
-  },
-  "write": [
-    "Write an honest but attractive ad for your own room or home.",
-    "Escreva um anúncio honesto mas atraente do seu quarto ou da sua casa.",
-    "Room available in a cozy apartment on the fourth floor. There's no elevator, so you'll soon be slim, though your knees may not think it was a sensible choice. The building is nothing special, but the stove belongs in a museum. The room is small and bright, with a subtle smell of coffee from the bakery below, which becomes blatant at five in the morning. The current tenant, me, is thrifty with the heating and picky about dishes. I'm told I'm also curious. My friends use another word. From the window you can watch people stroll to the market, and you're welcome to stare, as I do. Looking for a grown-up, though a childlike love of board games would help. No pushy salespeople, please. One of us is enough."
-  ]
+"id":"c2-06",
+"voices":{"wa":"walter","fm":"walter"},
+"can":[
+["choose between words that almost mean the same","escolher entre palavras quase sinônimas"],
+["praise or criticize through your choice of word","elogiar ou criticar pela escolha da palavra"],
+["say exactly how someone looked, walked or behaved","dizer exatamente como alguém olhou, andou ou se comportou"]
+],
+"first":20,
+"words":[
+["historic","histórico (marcante)","The day they signed was historic. Everyone remembers it.","important in history","O dia em que eles assinaram foi histórico. Todo mundo se lembra."],
+["historical","histórico (do passado)","She reads historical novels about old Rome.","connected with the past or its study","Ela lê romances históricos sobre a Roma antiga."],
+["economical","econômico (que gasta pouco)","This little car is very economical on long trips.","using little money or fuel","Este carrinho é muito econômico em viagens longas."],
+["sensible","sensato","Wear sensible shoes. We'll walk all day.","practical and reasonable","Use um calçado prático. A gente vai andar o dia todo."],
+["slim","esbelto, magro","She looks slim and healthy after a year of swimming.","thin in an attractive way","Ela parece esbelta e saudável depois de um ano de natação."],
+["skinny","magricela, magro","The poor cat was so skinny you could see its ribs.","very thin, often too thin","O coitado do gato estava tão magricela que dava para ver as costelas."],
+["childish","infantil (imaturo)","Stop sulking. It's childish.","silly and immature, in a bad way","Para de ficar emburrado. Isso é infantil."],
+["childlike","de criança (puro)","He has a childlike joy when he sees snow.","like a child, in a good way","Ele tem uma alegria de criança quando vê neve."],
+["nosy","enxerido","Our nosy neighbor counts our visitors.","too interested in other people's business","Nosso vizinho enxerido conta as nossas visitas."],
+["thrifty","poupador, econômico","My thrifty aunt washes and reuses gift paper.","careful and clever with money","Minha tia, muito econômica, lava e reaproveita papel de presente."],
+["pushy","insistente","The pushy salesman wouldn't let us leave.","trying too hard to make people do things","O vendedor insistente não deixava a gente ir embora."],
+["stroll","passear sem pressa","We like to stroll along the pier after dinner.","walk slowly for pleasure","A gente gosta de passear sem pressa pelo píer depois do jantar."],
+["wander","perambular","I love to wander around a new city with no map.","walk with no fixed direction","Eu amo perambular por uma cidade nova sem mapa."],
+["glance","olhar de relance","He glanced at his watch and kept talking.","look very quickly","Ele olhou de relance para o relógio e continuou falando."],
+["stare","encarar","It's rude to stare at people on the bus.","look for a long time without moving your eyes","É falta de educação encarar as pessoas no ônibus."],
+["giggle","dar risadinha","The two girls began to giggle during the speech.","laugh in small, silly bursts","As duas meninas começaram a dar risadinha durante o discurso."],
+["subtle","sutil","There's a subtle taste of orange in this cake.","not obvious, easy to miss","Este bolo tem um sabor sutil de laranja."],
+["blatant","descarado","That was a blatant lie. I saw you do it.","very obvious and shameless","Essa foi uma mentira descarada. Eu vi você fazer isso."],
+["meticulous","meticuloso","He's meticulous and checks every number three times.","extremely careful with details","Ele é meticuloso e confere cada número três vezes."],
+["picky","chato para escolher","My son is picky and won't touch green food.","hard to please","Meu filho é chato para comer e não encosta em comida verde."],
+["auction","leilão","I scratched my nose at the auction and now we own a stuffed swan.","a sale where the highest offer wins","Cocei o nariz no leilão e agora somos donos de um cisne empalhado."],
+["lease","contrato de aluguel","Read the lease again: does it really say no accordions after nine?","a contract for renting property","Leia o contrato de aluguel de novo: diz mesmo que é proibido sanfona depois das nove?"],
+["poke","cutucar","Please don't poke the avocados; if you want one, buy it.","push with a finger","Por favor, não cutuque os abacates; se quiser um, compre."],
+["mount","montar (fixar)","The shop will mount your old map on a board for eight dollars.","fix something onto a support","A loja vai montar o seu mapa antigo numa placa por oito dólares."],
+["insight","percepção (sacada)","Her great insight was that people buy more candles when the shop smells of bread.","a clear, deep understanding","A grande sacada dela foi que as pessoas compram mais velas quando a loja cheira a pão."],
+["in mint condition","impecável, como novo","The comic is in mint condition, apart from where the baby tasted it.","as good as new","O gibi está impecável, tirando a parte que o bebê provou."],
+["bid","lance","My final bid is twenty dollars, and I'm including this button.","an offer of money at a sale","Meu último lance é vinte dólares, e vou incluir este botão."],
+["inventory","estoque (inventário)","According to the inventory, we have two hundred left shoes and nine right ones.","a complete list of goods in a place","Segundo o inventário, temos duzentos sapatos do pé esquerdo e nove do direito."],
+["lick","lamber","You can't lick the spoon and then put it back in the sauce!","move your tongue over something","Você não pode lamber a colher e depois colocar de volta no molho!"],
+["precisely","precisamente","It isn't blue; it's precisely the green of my grandmother's kitchen.","exactly","Não é azul; é precisamente o verde da cozinha da minha avó."],
+["rod","vara (haste)","The fishing rod comes with the line, but the fish are extra.","a long thin stick of wood or metal","A vara de pescar vem com a linha, mas os peixes são à parte."],
+["pay through the nose","pagar os olhos da cara","At the airport you pay through the nose for a bottle of plain water.","pay far too much","No aeroporto você paga os olhos da cara por uma garrafa de água sem gás."],
+["asset","bem (ativo)","The bakery's biggest asset is Rosa; the oven comes second.","something valuable that a company has","O maior ativo da padaria é a Rosa; o forno vem em segundo."],
+["restore","restaurar","Can you restore this chair, or has it suffered enough?","make something old look as it did before","Você consegue restaurar esta cadeira, ou ela já sofreu demais?"],
+["chunk","pedação","He cut off a chunk of cheese the size of a brick and called it a taste.","a thick piece of something","Ele cortou um pedação de queijo do tamanho de um tijolo e chamou de provinha."],
+["obsession","obsessão","His obsession with old teapots has taken over the bathtub.","something you cannot stop thinking about","A obsessão dele por bules velhos já tomou conta da banheira."],
+["cord","fio, cordão","The lamp is lovely, but the cord has clearly been chewed by something.","a thick string or an electric wire","O abajur é lindo, mas o fio claramente foi roído por alguma coisa."],
+["worth a fortune","valer uma fortuna","Grandpa swears this coin is worth a fortune; the dealer offered him a sandwich.","very valuable","O vovô jura que esta moeda vale uma fortuna; o comerciante ofereceu um sanduíche."],
+["possession","pertence, posse","My most prized possession is a ticket stub from a concert that was canceled.","something that you own","Meu pertence mais querido é o canhoto do ingresso de um show que foi cancelado."],
+["deposit","depósito caução","One nail hole, and they kept the entire deposit.","money paid first and returned later","Um furinho de prego, e ficaram com o depósito caução inteiro."],
+["handful","punhado","Add a handful of parsley, and by that I mean your hand, not Walter's.","as much as your hand can hold","Acrescente um punhado de salsinha, e quero dizer com a sua mão, não a do Walter."],
+["appetite","apetite","Hearing the price of the lobster, I suddenly lost my appetite.","the wish to eat","Ao ouvir o preço da lagosta, de repente perdi o apetite."],
+["strap","alça, correia","The bag is real leather, but the strap is held on with a paper clip.","a narrow band for carrying or fastening","A bolsa é de couro legítimo, mas a alça está presa com um clipe."],
+["a matter of taste","questão de gosto","Whether a pink sofa with fringe is beautiful is a matter of taste.","something each person judges differently","Se um sofá rosa com franja é bonito é uma questão de gosto."],
+["storage","depósito (guarda-volumes)","We pay sixty dollars a month to keep broken chairs in storage.","a place where things are kept","Pagamos sessenta dólares por mês para guardar cadeiras quebradas num depósito."],
+["sniff","dar uma cheirada","Go ahead, sniff the candle; it's supposed to smell like rain.","smell something by breathing in quickly","Vai, pode dar uma cheirada na vela; dizem que tem cheiro de chuva."],
+["pinch","pitada","Just a pinch of salt! Not the whole mountain.","the amount you can hold between two fingers","Só uma pitada de sal! Não a montanha inteira."],
+["eager","ansioso (animado)","The seller seemed a bit too eager to get rid of that mirror.","very keen to do something","O vendedor parecia ansioso demais para se livrar daquele espelho."],
+["loosen","afrouxar","You'll need pliers to loosen the screw; it hasn't moved since 1962.","make something less tight","Você vai precisar de um alicate para afrouxar o parafuso; ele não se mexe desde 1962."],
+["snap up","arrematar rapidinho","Bikes that cheap won't last; people snap up anything with two wheels.","buy quickly before others do","Bicicleta barata assim não dura; o povo arremata rapidinho qualquer coisa com duas rodas."],
+["worthless","sem valor","The expert said our vase was worthless, so it's back to holding umbrellas.","having no money value","O especialista disse que nosso vaso não tinha valor, então voltou a guardar guarda-chuvas."],
+["stack","pilha","Somewhere in that stack of old records is the one your dad wants.","a neat pile","Em algum lugar nessa pilha de discos velhos está o que seu pai quer."],
+["devote","dedicar","I can't believe you devote every Saturday to hunting for doorknobs.","give your time and energy to something","Não acredito que você dedica todo sábado a caçar maçanetas."],
+["grasp","compreensão","She has a firm grasp of prices and absolutely none of space.","understanding of something","Ela tem uma boa compreensão de preços e nenhuma de espaço."],
+["notch","furo (entalhe)","I ate so much at the food fair that I let my belt out a notch.","a cut or hole used to adjust something","Comi tanto na feira gastronômica que soltei um furo do cinto."],
+["go for a song","sair a preço de banana","At the end of the day, the unsold furniture will go for a song.","be sold very cheaply","No fim do dia, os móveis que sobrarem vão sair a preço de banana."],
+["repay","devolver o dinheiro, reembolsar","I'll repay you on Friday, unless that painting turns out to be a masterpiece.","give back money you borrowed","Vou te devolver o dinheiro na sexta, a não ser que aquele quadro seja uma obra-prima."],
+["fusion","fusão","The chef calls it fusion; I call it spaghetti with banana.","a mixture of different styles","O chef chama de fusão; eu chamo de espaguete com banana."],
+["input","opinião, contribuição","We'd love your input on the price before your brother sells it for a dollar.","your ideas and advice","A gente adoraria a sua opinião sobre o preço antes que seu irmão venda por um dólar."],
+["core","miolo, caroço","Don't leave your apple core on the antique table!","the hard center of an apple or pear","Não deixe o miolo da maçã em cima da mesa antiga!"],
+["robe","roupão","He answered the door at noon in a silk robe and rubber boots.","a long loose piece of clothing","Ele atendeu a porta ao meio-dia de roupão de seda e botas de borracha."],
+["up for grabs","dando sopa","There's a free armchair up for grabs on the sidewalk, and it's starting to rain.","available to whoever takes it first","Tem uma poltrona de graça dando sopa na calçada, e está começando a chover."],
+["wax","cera","Rub a little wax on the drawer, and it'll stop screaming.","a soft substance used to polish wood","Passe um pouco de cera na gaveta, e ela vai parar de gritar."],
+["mint","hortelã","Finish the sauce with fresh mint, and no, Leo, toothpaste doesn't count.","a fresh-smelling herb","Finalize o molho com hortelã fresca, e não, Leo, pasta de dente não vale."],
+["expertise","conhecimento especializado","We need someone with real expertise, not someone who watched one video.","special skill and knowledge","Precisamos de alguém com conhecimento especializado de verdade, não de quem viu um vídeo."],
+["notion","noção, ideia","Where did you get the notion that old automatically means expensive?","an idea or belief","De onde você tirou a noção de que velho quer dizer automaticamente caro?"],
+["distraction","distração","The dealer's parrot is a distraction while he adds up your bill.","something that takes your attention away","O papagaio do vendedor é uma distração enquanto ele soma a sua conta."],
+["not my cup of tea","não é a minha praia","Porcelain clowns are not my cup of tea, but thank you for all nine.","not something I like","Palhaços de porcelana não são a minha praia, mas obrigada pelos nove."],
+["the genuine article","o legítimo, o original","This isn't a copy, madam; it's the genuine article, label and all.","the real thing","Isto não é cópia, senhora; é o legítimo, com etiqueta e tudo."]
+],
+"chunks":[
+["That's not quite the word.","Não é bem essa a palavra."],
+["It sounds a bit negative.","Soa meio negativo."],
+["I wouldn't go that far.","Eu não chegaria a tanto."],
+["There's a subtle difference.","Tem uma diferença sutil."],
+["Depends what you mean.","Depende do que você quer dizer."],
+["Call it what it is.","Chame as coisas pelo nome."],
+["Now you're just being picky.","Agora você está só sendo chato."],
+["That's the word I was after.","Era essa a palavra que eu queria."]
+],
+"scene":{
+"place":"A café table covered in crossed-out cards. The new sign beside the blue door has room for twelve words.",
+"placePt":"Uma mesa do café coberta de cartões riscados. Na nova placa ao lado da porta azul cabem doze palavras.",
+"lines":[
+["Grace","Twelve words. The sign maker charges for thirteen.",""],
+["Leo","\"Historic café. Blue door. Very old. Very good. Coffee.\" Done.",""],
+["Nina","Historic? Did a king sleep here?",""],
+["Grace","Your building's historical. A treaty signed in the loo would make it historic.",""],
+["Leo","Fine. \"Tiny historical café.\"",""],
+["Grace","Tiny! I beg your pardon.",""],
+["Nina","Cozy. Tiny is a problem, cozy is why you stay.",""],
+["Leo","So cozy is tiny with a lawyer.",""],
+["Nina","What about \"opened by Arthur Hale, who waited\"?",""],
+["Grace","It's subtle. I like it. But then comes every nosy person's favorite question: waited for what?",""],
+["Leo","Good. Let 'em wander in and ask.",""],
+["Grace","And stare at my customers? No.",""],
+["Leo","\"Economical coffee.\"",""],
+["Nina","That sounds like we count the beans.",""],
+["Leo","Grace does count the beans.",""],
+["Grace","I'm thrifty. And meticulous. There's a difference.",""],
+["Leo","Yeah. About thirty beans a day.",""],
+["Nina","Okay, don't giggle. \"A door painted blue for someone. Come in. She just might.\"",""],
+["Grace","...That's eleven.",""],
+["Leo","So we got one left. \"Skinny.\"",""]
+],
+"quiz":[
+["Why doesn't the word historic fit the café, according to Grace?",["Nothing of great importance to history happened there.","The building isn't old.","The sign maker can't spell it."],""],
+["Why does Nina prefer cozy to tiny?",["Cozy makes the small size sound pleasant.","Cozy is a shorter word.","The café is actually large."],""],
+["What does Leo suggest for the twelfth word, in his usual way?",["Something that ruins the mood","The date the café opened","Grace's name"],""]
+]
+},
+"pattern":{
+"name":"Near-synonyms: slim or skinny, curious or nosy",
+"en":"Two words can describe the same fact with a different opinion. Slim is praise, skinny often isn't. Curious is fine, nosy is a complaint. Ask yourself: is the word kind, neutral or critical?",
+"pt":"Palavras quase iguais carregam opiniões diferentes. Em português é como \"econômico\" e \"pão-duro\": o fato é o mesmo, o julgamento muda. Thrifty é elogio, stingy é crítica. Antes de usar uma palavra, pergunte se ela é gentil, neutra ou negativa. Cuidado também com sensible, que quer dizer sensato, e não sensível.",
+"table":[
+["She's curious. / She's nosy.","Ela é curiosa. / Ela é enxerida."],
+["He's slim. / He's skinny.","Ele é esbelto. / Ele é magricela."],
+["How childlike! / How childish!","Que pureza de criança! / Que infantilidade!"],
+["I'm thrifty. / You're stingy.","Eu sou econômico. / Você é pão-duro."],
+["She's confident. / She's pushy.","Ela é segura. / Ela é insistente."],
+["A historic win. / A historical film.","Uma vitória histórica. / Um filme de época."]
+],
+"traps":[
+["She's very sensible. She cried at the movie.","She's very sensitive. She cried at the movie.","Sensible é sensato, pé no chão. Quem se emociona fácil é sensitive."],
+["That washing machine isn't very economic with water.","That washing machine isn't very economical with water.","Economic é sobre a economia de um país. O que gasta pouco é economical."],
+["He's such a nosy child. He keeps asking how stars are made.","He's such a curious child. He keeps asking how stars are made.","Nosy é enxerido, quem se mete na vida dos outros. Quem quer entender o mundo é curious, e isso é elogio."]
+],
+"drills":[
+["Stop reading over my shoulder. You're so ___!",["nosy","thrifty","slim"]],
+["Throwing your food because you lost? That's so ___.",["childish","childlike","childhood"]],
+["Saving a little before you travel is the ___ thing to do.",["sensible","sensitive","sensational"]],
+["A hybrid bus is more ___ to run. It uses half the fuel.",["economical","economic","economics"]],
+["The moon landing was a ___ moment.",["historic","historian","history"]],
+["He ___ at me for a full minute without saying a word.",["stared","glanced","glimpsed"]],
+["I only ___ at the headline on my way out. I didn't read it.",["glanced","wandered","strolled"]],
+["We had no plans, so we ___ around the old town all afternoon.",["wandered","wondered","wounded"]],
+["She copied my essay word for word, name and all. That's ___ cheating.",["blatant","subtle","discreet"]],
+["My sister's so ___ she sends back soup if it has one leaf in it.",["picky","thrifty","childlike"]]
+]
+},
+"grammar":[
+{
+"name":"Could I inquire how you obtained it?",
+"en":"English often has two words for one idea: a short everyday one and a long formal one. Get and obtain, ask and inquire, buy and purchase, help and assist. The long one fits letters, contracts and careful officials. Over a kitchen table it sounds cold, or like a joke.",
+"pt":"Em português, a palavra de origem latina costuma ser a normal: obter, adquirir, auxiliar são só um pouco mais sérias. Em inglês o salto é bem maior. Obtain, purchase e inquire são de formulário; no dia a dia é get, buy e ask. Cuidado também com a gramática, que muda junto: assist pede in ou with, não for nem to. Use a palavra longa quando quiser distância, respeito ou ironia.",
+"table":[
+["Where did you get that lamp?","Onde você arrumou esse abajur?"],
+["May I ask how you obtained it?","Posso perguntar como o senhor o obteve?"],
+["I bought it for next to nothing.","Comprei quase de graça."],
+["The item was purchased at auction.","A peça foi adquirida em leilão."],
+["Can you help me lift this?","Me ajuda a levantar isso?"],
+["Our staff will be happy to assist you.","Nossa equipe terá prazer em auxiliá-lo."],
+["We need more time.","A gente precisa de mais tempo."],
+["We require a deposit before collection.","Exigimos um sinal antes da retirada."]
+],
+"traps":[
+["He assisted me to carry the trunk.","He helped me to carry the trunk.","Assist não aceita to mais verbo. No dia a dia, use help."],
+["I'm writing to inquire you about the clock.","I'm writing to inquire about the clock.","Inquire não leva a pessoa como objeto direto: inquire about."],
+["We require to see a receipt.","We need to see a receipt.","Depois de require não vem to mais verbo assim. No dia a dia, diga need to."]
+],
+"drills":[
+["We would be glad to assist you ___ the valuation of your collection.",["with","for","to"]],
+["The buyer may wish to inquire ___ the history of the piece.",["about","for to","of to"]],
+["Text to a friend: Can you ___ some milk on your way?",["get","obtain","purchase"]],
+["Auction terms: Goods must be ___ within seven days.",["removed","remove","removal"]],
+["A: Why so formal? B: The sign says 'Please do not ___ the exhibits', not 'Don't poke the stuff'.",["handle","hand","handful"]],
+["The museum ___ the vase from a private owner in 1987.",["acquired","got hold","picked of"]],
+["Passengers are requested to remain ___.",["seated","sit","to sit"]],
+["Can you ___ me a hand with this wardrobe?",["give","provide","offer to"]],
+["Should you require further ___, please contact the seller.",["information","informations","informing"]],
+["Kids, dinner's ready. ___ your hands.",["Wash","Cleanse of","Washing"]],
+["The deposit will be ___ to you once the lease ends.",["returned","given back it","sent backwards"]],
+["We regret to ___ you that the lot has been withdrawn.",["inform","say","tell to"]]
+],
+"change":[
+{
+"do":["Say it to a friend. Use get.","Diga para um amigo. Use get."],
+"items":[
+["Where did you obtain that rug?",["Where did you get that rug?"]],
+["I must obtain a key.",["I must get a key.","I have to get a key.","I need to get a key.","I've got to get a key."]],
+["Did you obtain my message?",["Did you get my message?"]]
+]
+},
+{
+"do":["Make it formal. Replace 'buy' with 'purchase'.","Deixe formal. Troque buy por purchase."],
+"items":[
+["You can buy tickets at the door.",["You can purchase tickets at the door.","Tickets can be purchased at the door."]],
+["We didn't buy the painting.",["We didn't purchase the painting."]],
+["She wants to buy the whole lot.",["She wants to purchase the whole lot."]]
+]
+}
+],
+"oral":{
+"do":["Turn the formal request into friendly English: Can you...?","Passe o pedido formal para o inglês de amigo: Can you...?"],
+"items":[
+["Could you assist me with this box?","Can you help me with this box?","Me ajuda com essa caixa?"],
+["Could you inquire about the price?","Can you ask about the price?","Pergunta o preço?"],
+["Could you purchase some bread?","Can you buy some bread?","Compra um pão?"],
+["Could you obtain a receipt?","Can you get a receipt?","Pega o recibo?"],
+["Could you consume less coffee?","Can you drink less coffee?","Dá para tomar menos café?"],
+["Could you commence without me?","Can you start without me?","Começa sem mim?"],
+["Could you repair this strap?","Can you fix this strap?","Conserta essa alça?"],
+["Could you retain these photos?","Can you keep these photos?","Guarda essas fotos?"]
+]
+}
+},
+{
+"name":"The chairs, which were broken, sold",
+"en":"Without commas, the clause picks out which ones: the chairs that were broken sold, and the others didn't. With commas, it just adds information: all the chairs were broken, and they sold. In speech the commas are two small pauses. After a comma use which or who, never that.",
+"pt":"Essas vírgulas mudam o sentido, como em português: as cadeiras que estavam quebradas (só algumas) contra as cadeiras, que estavam quebradas, (todas). A diferença é que o inglês não põe vírgula antes de that. Nunca escreva I think, that..., nem the man, that... Sem vírgula, use that ou which para coisas e who ou that para pessoas; com vírgula, só which para coisas e who para pessoas. Lendo em voz alta, faça uma pausinha onde há vírgula, senão o comprador entende outra coisa.",
+"table":[
+["The chairs that were broken sold first.","As cadeiras que estavam quebradas saíram primeiro."],
+["The chairs, which were broken, sold first.","As cadeiras, que estavam todas quebradas, saíram primeiro."],
+["My brother who lives in Recife collects coins.","Meu irmão que mora em Recife coleciona moedas."],
+["My brother, who lives in Recife, collects coins.","Meu irmão, que mora em Recife, coleciona moedas."],
+["The seller, who seemed nervous, lowered the price.","O vendedor, que parecia nervoso, baixou o preço."],
+["He sold the piano, which surprised us.","Ele vendeu o piano, o que nos surpreendeu."],
+["I think that the lamp is genuine.","Acho que o abajur é autêntico."]
+],
+"traps":[
+["The watch who stopped at noon was my uncle's.","The watch that stopped at noon was my uncle's.","Who é só para pessoas. Para coisas, sem vírgulas, that ou which."],
+["The auctioneer, that was very old, lost his place.","The auctioneer, who was very old, lost his place.","Entre vírgulas não se usa that. Para pessoas, who."],
+["He paid in coins, what annoyed the clerk.","He paid in coins, which annoyed the clerk.","O que, referindo-se à frase inteira, é which."]
+],
+"drills":[
+["The violin, ___ had no strings, went for a song.",["which","that","what"]],
+["The woman ___ outbid me wouldn't stop smiling.",["who","which","whose"]],
+["My grandfather, ___ stamps are worth a fortune, keeps them in a shoe box.",["whose","who's","which"]],
+["She paid cash, ___ surprised everyone.",["which","what","that"]],
+["The only thing ___ I wanted was the old radio.",["that","what","whose"]],
+["The rod, the cord and the reel, all of ___ were new, came in one bag.",["which","them","that"]],
+["The dealer, ___ I had trusted for years, sold me a copy.",["whom","which","that"]],
+["Everything ___ she owns is in mint condition.",["that","what","which of"]],
+["The attic is ___ we found the robe.",["where","which","that"]],
+["Lot nine, ___ is described as restored, has a new lid.",["which","that","what"]],
+["There's a notch in the handle, ___ means it has been used.",["which","what","that it"]],
+["Buyers ___ deposit hasn't arrived can't bid.",["whose","who","which"]]
+],
+"change":[
+{
+"do":["Join them with commas. One idea goes in the middle as extra information.","Junte com vírgulas. Uma das ideias vai no meio, como um detalhe a mais."],
+"items":[
+["The clock is from 1910. It still works.",["The clock, which is from 1910, still works.","The clock, which still works, is from 1910."]],
+["Mr. Lee repairs radios. He is eighty.",["Mr. Lee, who is eighty, repairs radios.","Mr. Lee, who repairs radios, is eighty."]],
+["The mirror was cheap. It is now worth a fortune.",["The mirror, which was cheap, is now worth a fortune.","The mirror, which is now worth a fortune, was cheap."]]
+]
+},
+{
+"do":["Join them to say which one you mean: no commas.","Junte para dizer qual é: sem vírgulas."],
+"items":[
+["A man sold me the bike. The man has disappeared.",["The man who sold me the bike has disappeared.","The man that sold me the bike has disappeared.","A man who sold me the bike has disappeared.","A man that sold me the bike has disappeared."]],
+["I bought a lamp. The lamp doesn't work.",["The lamp that I bought doesn't work.","The lamp I bought doesn't work.","The lamp which I bought doesn't work."]],
+["A woman's dog ate the catalog. The woman apologized.",["The woman whose dog ate the catalog apologized.","A woman whose dog ate the catalog apologized."]]
+]
+}
+],
+"oral":{
+"do":["Add the detail in the middle: The piano, which is old, ...","Ponha o detalhe no meio, entre pausas."],
+"items":[
+["The piano sold. It is old.","The piano, which is old, sold.","O piano, que é velho, foi vendido."],
+["The trunk smells. It is locked.","The trunk, which is locked, smells.","O baú, que está trancado, tem cheiro."],
+["The seller left. She was in a hurry.","The seller, who was in a hurry, left.","A vendedora, que estava com pressa, foi embora."],
+["The vase cracked. It was a copy.","The vase, which was a copy, cracked.","O vaso, que era uma cópia, rachou."],
+["The buyer complained. He hadn't read the terms.","The buyer, who hadn't read the terms, complained.","O comprador, que não tinha lido as condições, reclamou."],
+["The stool collapsed. It had three legs.","The stool, which had three legs, collapsed.","O banquinho, que tinha três pernas, desmontou."],
+["My aunt won the bid. She hates clocks.","My aunt, who hates clocks, won the bid.","Minha tia, que odeia relógios, ganhou o lance."],
+["The map was stolen. It was worthless.","The map, which was worthless, was stolen.","O mapa, que não valia nada, foi roubado."]
+]
+}
+}
+],
+"sound":{
+"name":"Close words",
+"en":"Some pairs differ by one small part at the end or one vowel. Say the ending fully and put the stress in the right place: hisTORic, hisTORical, ecoNOMic, ecoNOMical.",
+"pt":"Essas palavras se parecem tanto que o ouvinte decide pelo final. Pronuncie o al de historical e economical bem curtinho, um \"âl\" fraco, com a ponta da língua subindo para o céu da boca, sem virar \"au\". Em sensible e sensitive, mude o fim: \"sen-sâ-bâl\" e \"sen-sâ-tiv\", sem soltar um \"i\" depois do v. Já stationary (parado) e stationery (artigos de papelaria) soam iguais, e aí quem salva é o contexto.",
+"pairs":[
+["historic","historical"],
+["sensible","sensitive"],
+["economic","economical"],
+["classic","classical"],
+["continual","continuous"],
+["childish","childlike"]
+],
+"say":["It's a classic.","She likes classical music.","A sensible person can also be sensitive.","The economic news made us more economical.","It was a historic day for a small historical society with very sensitive microphones."]
+},
+"story":{
+"title":"Full of character",
+"text":[
+["Our story of the week is from Wanjiru, 37, a real estate agent in Nairobi. For twelve years her job was to find the kind word. A tiny apartment was cozy. A noisy one was lively. A house falling down was full of character, and a kitchen you could cross without moving your feet was economical.",""],
+["She was very good at it. Then her own mother's house had to be sold, the yellow one with the lemon tree, and Wanjiru sat down to write the ad. She typed \"charming.\" She deleted it. She had used charming the week before for a bathroom with no window.",""],
+["So she tried something she'd never done at work. She wrote what was true. The roof is sound but old. The third step complains. The neighbor, Mrs. Otieno, is nosy, and she will also notice if you don't come home. The garden is small, and a child can get lost in it for a whole afternoon.",""],
+["Her manager called it blatant sabotage. Who advertises a nosy neighbor? He told her to make it subtle, or better, to make it disappear. She posted it anyway, on her own page.",""],
+["Within a week she had thirty calls, more than for any house that year. One couple came twice. They barely glanced at the roof. They asked to meet Mrs. Otieno, who had, naturally, been watching from behind the curtain the whole time. She came out, stared at them for quite a while, and asked if they ate lemons.",""]
+],
+"quiz":[
+["What was Wanjiru's skill at work?",["Making weak points sound attractive","Repairing old houses","Finding quiet neighborhoods"],""],
+["Why did she delete \"charming\"?",["She had used it for something with no charm.","Her mother disliked the word.","Her manager had banned it."],""],
+["What did her manager think of the honest ad?",["That it would ruin the sale","That it was her best work","That it was too short"],""],
+["What happened after she posted it?",["Many people called, and one couple wanted to meet the neighbor.","Nobody called for a month.","The neighbor bought the house."],""]
+]
+},
+"listening":[
+{
+"kind":"phone call",
+"title":"A nearly new piano",
+"intro":["Grace wants a piano for music nights at her café, and she's phoning a man who has advertised a nearly new one. He chooses his words very carefully. Find out what he's really selling.","Grace quer um piano para as noites de música do café e está ligando para um homem que anunciou um quase novo. Ele escolhe as palavras com muito cuidado. Descubra o que ele está vendendo de verdade."],
+"people":{"Grace":"grace","Mr. Miller":"walter"},
+"before":[
+["restored","restaurado"],
+["in mint condition","em estado de novo, impecável"],
+["go for a song","ser vendido a preço de banana"],
+["strings","cordas"],
+["counter","balcão"]
+],
+"lines":[
+["Mr. Miller","Good morning. Miller residence, Mr. Miller speaking.",""],
+["Grace","Hello, good morning. My name's Grace. I'm ringing about the piano. Is it still up for grabs?",""],
+["Mr. Miller","It remains available, yes. I should tell you that there has been considerable interest.",""],
+["Grace","Oh, has there? How much interest?",""],
+["Mr. Miller","You.",""],
+["Grace","Right. Your advert says nearly new. How old is it, roughly?",""],
+["Mr. Miller","The instrument was built in nineteen twelve.",""],
+["Grace","My goodness. Has it had many owners?",""],
+["Mr. Miller","A select few.",""],
+["Grace","And one hears that instruments of that age can go for a song. I'm just saying.",""],
+["Mr. Miller","One hears all sorts of things.",""],
+["Grace","I'm sorry, did you say nineteen twelve? Which part is nearly new?",""],
+["Mr. Miller","The finish. The case was entirely restored last spring. It was sanded, stained and waxed by hand. You could see your face in it.",""],
+["Grace","Lovely. And the keys?",""],
+["Mr. Miller","The keys, which are original, and which have a charming yellow tone, are all present.",""],
+["Grace","All present. That's an interesting way to put it. Do they all go down?",""],
+["Mr. Miller","Every last one.",""],
+["Grace","And do they come back up?",""],
+["Mr. Miller","The great majority.",""],
+["Grace","And the minority?",""],
+["Mr. Miller","They respond to encouragement.",""],
+["Grace","I see. When was it last tuned?",""],
+["Mr. Miller","I couldn't say precisely. It hasn't been an issue.",""],
+["Grace","Not an issue because it stays in tune?",""],
+["Mr. Miller","I've never once heard it go out of tune.",""],
+["Grace","How remarkable. Do you play it yourself?",""],
+["Mr. Miller","I wouldn't claim to play, not in the strict sense. My wife sits at it most evenings.",""],
+["Grace","And what does she do while she's sitting there?",""],
+["Mr. Miller","She's extremely productive.",""],
+["Grace","A composer, is she?",""],
+["Mr. Miller","She creates, certainly. Our grandson has two pairs of pants to show for it.",""],
+["Grace","Sits at it. Would you describe it as a quiet instrument?",""],
+["Mr. Miller","Exceptionally. Our neighbors have never had a word to say against it.",""],
+["Grace","I rather want mine to annoy the neighbors a bit. It's for a café. We're planning Friday nights with singing.",""],
+["Mr. Miller","It would grace any establishment. No pun intended.",""],
+["Grace","It would what? Look nice?",""],
+["Mr. Miller","Strikingly so. It's a matter of taste, of course, but people who see it tend to remark on it.",""],
+["Grace","And people who hear it?",""],
+["Mr. Miller","I couldn't speak for them.",""],
+["Grace","No, I don't suppose you could. Have you any photographs?",""],
+["Mr. Miller","Several. All taken from the front, with the lid closed. It's by far its best angle.",""],
+["Grace","Mr. Miller, I'm going to ask you something very simple, and I'd love a very short answer. Does it play?",""],
+["Mr. Miller","It has been played.",""],
+["Grace","When?",""],
+["Mr. Miller","With great feeling, by all accounts.",""],
+["Grace","When, not how. If I press middle C this afternoon, what happens?",""],
+["Mr. Miller","A key goes down.",""],
+["Grace","And then?",""],
+["Mr. Miller","And then, I would say, there is a sort of thoughtful pause.",""],
+["Grace","How long a pause?",""],
+["Mr. Miller","Ongoing.",""],
+["Grace","Has it got any strings?",""],
+["Mr. Miller","Not as such. We took out the insides to make room for her sewing machine. It folds down beautifully. She's very happy with it.",""],
+["Grace","Then why on earth, if she's so very happy, are you selling it?",""],
+["Mr. Miller","Because she has recently expressed, on more than one occasion, a wish for a real desk.",""],
+["Grace","I see. Well, that's a pity. Although, wait. How high is it? Would it come up to about here on a person?",""],
+["Mr. Miller","I can't see where here is, but it's four feet and an inch.",""],
+["Grace","Because my counter's falling to bits, and I've been propping up one end with a cookery book. And a piano you can stand a coffee machine on is not nothing.",""],
+["Mr. Miller","It's an extremely musical counter.",""],
+["Grace","Don't push it. What are you asking?",""],
+["Mr. Miller","For the genuine article, restored, I'd thought three hundred and fifty dollars.",""],
+["Grace","For what is really a cupboard, I'd thought rather less. But I'm prepared to make you a handsome offer.",""],
+["Mr. Miller","How handsome?",""],
+["Grace","Distinguished. Full of character.",""],
+["Mr. Miller","And in dollars?",""],
+["Grace","A substantial part of one hundred.",""],
+["Mr. Miller","Which part?",""],
+["Grace","Sixty dollars. And you deliver it, lid and all.",""],
+["Mr. Miller","Would that sixty be nearly eighty?",""],
+["Grace","It would be exactly sixty, in mint condition. I'll have coffee waiting on Saturday.",""],
+["Mr. Miller","My wife will want to know if there's cake.",""],
+["Grace","Tell her there has been cake.",""]
+],
+"gist":[
+["What is wrong with the piano?",["Its insides have been removed, so it can't play.","Its keys are stuck, so it needs a lot of tuning.","Its case is badly damaged and has to be restored."],"O que há de errado com o piano?"],
+["Why does Grace buy it in the end?",["She can use it as a piece of furniture in the café.","She believes someone can easily make it play again.","She feels sorry for the man and his wife."],"Por que Grace acaba comprando?"]
+],
+"detail":[
+["What exactly is nearly new about the piano?",["The outside, which was redone last spring.","The keys, which were all replaced.","The whole instrument, bought last spring."],"O que exatamente é quase novo no piano?",5,12],
+["What does the seller say about tuning?",["He's never heard it go out of tune.","He has it tuned every spring.","His wife tunes it in the evenings."],"O que o vendedor diz sobre a afinação?",17,24],
+["What does Grace want the piano for?",["For evenings of singing at her café.","For lessons that she means to take.","For a neighbor who likes to play."],"Para que Grace quer o piano?",31,38],
+["Why were the insides taken out?",["To fit a sewing machine inside it.","To make it light enough to move.","To turn it into a coffee counter."],"Por que tiraram o interior do piano?",48,55],
+["How does Grace answer the price he asks?",["By using the same vague, grand words that he uses.","By agreeing to pay if he throws in the machine.","By saying she'll look at a real piano somewhere else."],"Como Grace responde ao preço que ele pede?",59,66],
+["What do they finally agree on?",["Sixty dollars, with delivery included.","Eighty dollars, and she collects it.","A hundred dollars and a free cake."],"O que eles combinam no final?",67,71]
+],
+"catch":[
+[11,"did you say"],
+[15,"way to put it"],
+[24,"heard it go"],
+[32,"have never had"],
+[52,"took out the"],
+[56,"can't see where"]
+],
+"fast":[
+[15,"to put it","ta-pu-tit","To fica fraco, e o t de put se liga em it. Um americano faria esse t soar como um r rápido; a Grace, que é britânica, diz um t."],
+[33,"annoy the neighbors a bit","a-nói-dha-nêi-bâ-za-bit","Annoy emenda no the, e o s de neighbors se liga a a bit."],
+[51,"Has it got any","hé-zit-gó-té-ni","Has it sai colado, e o t de got se liga em any. Na fala americana, esse t viraria um r rápido."]
+],
+"talk":[
+["Have you ever bought something that was described very cleverly? What did you get?","","I bought a bicycle advertised as a classic, with original paint and plenty of character. I inquired how old it was, and the man said it had stood the test of time. It turned out that the character was rust and the original paint was mostly a memory. In fairness, he never claimed that it had brakes. I simply assumed, which was my mistake.",""],
+["How would you sell something broken without lying about it?","","I'd say what's wrong in the first line, without dressing it up, and then say what's still good. Broken blender, motor dead, glass jug perfect. You may not get a queue of buyers, but the one who turns up wants a jug. If you hide the motor behind words like vintage, you'll get an angry person on your doorstep by the weekend.",""]
+]
+},
+{
+"kind":"recipe",
+"title":"A pinch is not a handful",
+"intro":["A chef is teaching a small evening class how to make his grandmother's tomato sauce, and he is very strict about amounts. Find out whose sauce turns out best, and why.","Um chef está ensinando uma pequena turma noturna a fazer o molho de tomate da avó dele e é muito rigoroso com as medidas. Descubra de quem é o molho que fica melhor, e por quê."],
+"people":{"Chef":"leo"},
+"before":[
+["a pinch","uma pitada"],
+["a handful","um punhado"],
+["a chunk","um pedaço grosso"],
+["stir","mexer (com colher)"],
+["stick to the bottom","grudar no fundo"]
+],
+"lines":[
+["Chef","Good evening, everyone. Aprons on. Phones away. Tonight is my grandmother's tomato sauce, and if you change anything, she'll know. She's ninety-four and she has a sense for these things.",""],
+["Chef","I've written nothing on the board. Why? Because she never wrote anything down. She had three measurements, and you're going to learn them.",""],
+["Chef","A pinch, a handful and a chunk. They are not the same thing, and they are not a matter of taste.",""],
+["Chef","A pinch is what stays between your thumb and one finger. One. Sir, that's four fingers. That's not a pinch, that's a grab.",""],
+["Chef","A handful is what your hand holds when you close it loosely. Loosely. If your knuckles are white, you're being greedy.",""],
+["Chef","And a chunk is a piece with corners. You can pick it up, you can drop it on your foot, you'd notice.",""],
+["Chef","Good. Olive oil in the pan. How much? Enough to cover the bottom and not so much that the onion can swim.",""],
+["Chef","Now the onion. One. Cut it small, but don't mince it to death. I want to be able to find it afterwards.",""],
+["Chef","Two cloves of garlic, squashed with the side of the knife. Don't chop them. Squash. She's very firm about that, and so is the knife.",""],
+["Chef","Keep the heat low. If it's hissing at you, it's too hot. It should be murmuring, like people in a library.",""],
+["Chef","Ten minutes. Not five because you're hungry. Ten. Use the time to think about your choices.",""],
+["Chef","Tomatoes. Ripe ones, or a good can. There's no shame in a can. There's enormous shame in a pale tomato in January.",""],
+["Chef","Crush them with your hands, over the pan, not over your neighbor. Yes, you'll get it on your shirt. Don't ask me why the apron never helps.",""],
+["Chef","In goes a chunk of carrot, whole, to take the edge off the acid. You'll fish it out at the end.",""],
+["Chef","Madam, you've grated yours. It's gone. You can't fish out what you've grated. All right. You now have carrot sauce. Own it.",""],
+["Chef","Salt. A pinch now, one pinch, and you taste later. You can always add. You can never, ever take away.",""],
+["Chef","Basil, a handful, and you tear it. If I see a knife near that basil, I'll have to sit down.",""],
+["Chef","Some people put in sugar. We obtain our sweetness from the carrot and from patience. I don't want to see a sugar bowl.",""],
+["Chef","Now it sits for forty minutes. You stir every five. Scrape the bottom, all around, or it'll catch.",""],
+["Chef","Catching is the one thing that can't be repaired. She once didn't speak to my grandfather for a whole evening over a sauce that caught.",""],
+["Chef","Station three. Olivia. Your spoon is on the counter and your phone is in your hand. I did say away.",""],
+["Chef","Your mother. Well, tell her you're busy. I'm not joking, it's been a quarter of an hour, I can smell it from here.",""],
+["Chef","Right. Time's up. Let's taste. Station one, very nice. A bit timid. Station two, you've been generous with the salt, haven't you?",""],
+["Chef","Station four, the carrot sauce. Surprisingly decent, almost cheerful. Don't tell anyone I said so.",""],
+["Chef","And station three, which is going to be bitter, and which we'll use as a lesson for us all.",""],
+["Chef","Hm.",""],
+["Chef","Wait. Give me another spoon. A clean one. No, never mind, any one.",""],
+["Chef","That's deep. That's sweet and sort of smoky. What did you put in it? Don't lie to me. Nothing? Nothing at all?",""],
+["Chef","You didn't stir it. You let it stick to the bottom, it went brown, you panicked, and you scraped the whole thing back in.",""],
+["Chef","I see. No, I'm fine. I've only been telling people the opposite for twelve years.",""],
+["Chef","It tastes like hers. It tastes exactly like hers, and mine never has. I thought it was her pan.",""],
+["Chef","How long did you leave it? Precisely. Think. How long were you talking to your mother?",""],
+["Chef","Would she be willing to ring you again? Same time next week?",""],
+["Chef","Everybody else, you heard nothing. You keep stirring. This is an advanced technique, and it requires a mother.",""]
+],
+"gist":[
+["Why does Olivia's sauce turn out so well?",["She neglected it, and it browned at the bottom.","She added sugar when the chef wasn't looking.","She followed the three measurements exactly."],"Por que o molho da Olivia fica tão bom?"],
+["What does the chef realize?",["His grandmother's secret may have been a burnt bottom.","His grandmother's recipe has never really worked.","His students should have had the recipe on the board."],"O que o chef percebe?"]
+],
+"detail":[
+["How should you take a pinch?",["With your thumb and a single finger.","With your thumb and all your fingers.","With a hand that is closed loosely."],"Como se pega uma pitada?",1,6],
+["How does the chef know the heat is right for the onion?",["The pan makes only a very soft sound.","The onion is swimming in the olive oil.","The garlic starts to hiss after a while."],"Como o chef sabe que o fogo está certo para a cebola?",7,10],
+["What is the problem with the carrot at one station?",["It was grated, so it can't be taken out.","It was left out, so the sauce is acid.","It was chopped with the knife for the basil."],"Qual é o problema com a cenoura numa das bancadas?",11,17],
+["What must the students do while the sauce sits?",["Stir it regularly and scrape the pan.","Leave it alone with the lid on the pan.","Taste it every five minutes and add salt."],"O que os alunos precisam fazer enquanto o molho apura?",18,21],
+["What did the chef expect from station three?",["A bitter sauce that would serve as a warning.","A salty sauce like the one at station two.","A sweet sauce because she had broken a rule."],"O que o chef esperava da bancada três?",22,27],
+["What does he ask at the very end?",["Whether Olivia's mother could phone again.","Whether Olivia could lend him her pan.","Whether everyone could stop stirring."],"O que ele pergunta bem no final?",28,33]
+],
+"catch":[
+[0,"she'll know"],
+[7,"to be able to"],
+[12,"why the apron"],
+[15,"can always add"],
+[19,"didn't speak to"],
+[30,"mine never has"]
+],
+"fast":[
+[3,"That's not a pinch","dhéts-nó-ra-pintch","O t de not antes de a vira um r rápido, e a é um sonzinho fraco."],
+[12,"get it on your shirt","gué-ri-ró-nior-chârt","Os t de get e it soam como r rápido, e on your sai emendado."],
+[33,"heard nothing","hârd-nâ-thing","O d de heard fica preso antes do n, sem soltar."]
+],
+"talk":[
+["Is there a dish in your family that nobody can copy exactly? What's the mystery?","","My grandfather's beans. He's shown all of us, and ours come out worthless by comparison. He says a bit of this and a handful of that, but his hands are like shovels, so a handful of his is a bag of mine. My private theory is the pot. It's black, it's dented, and he would sooner lend you his car.",""],
+["Do you follow recipes precisely, or do you cook by feel? Why?","","Precisely, the first time, and then never again. I'm devoted to the instructions until I find out where they can bend. With cakes I don't take chances, since a pinch too much of the wrong thing and you've made a brick. With soup I throw in whatever's looking tired in the fridge and call it a specialty.",""]
+]
+}
+],
+"reading":{
+"kind":"auction catalog",
+"title":"Choose your words, then bid",
+"voice":"grace",
+"text":[
+["MILLER AND DAUGHTERS, AUCTIONEERS. The contents of Captain's House, Shore Road. Saturday at ten. Viewing on Friday, when you may look, measure and gently poke, but not sit on anything. Please do not test the clocks. They have been through enough, and one of them bites.",""],
+["HOW TO READ THIS CATALOG. 'By' means that we know who made it. 'Attributed to' means that we think we know. 'In the style of' means that we know who didn't. 'Restored' means that something was broken, and 'sympathetically restored' means that you'll have trouble finding where. 'Believed to be' means that the family told us. We have no reason to doubt the family. We have no other reason to believe them.",""],
+["LOT 1. A sailor's sea chest in painted pine, with rope handles. The lid carries the initials J. M. and a ship in full sail. One handle replaced. Smells strongly of wax and faintly of apples. Estimate $60 to $90. The paint has been worn down to the wood in one place, where somebody evidently sat on it to pull off their boots for many years.",""],
+["LOT 2. A brass telescope on a mahogany mount, by Adams of Boston, about 1860. The lens has a small chip at the edge. In full working order: from our office window we were able to read the price of a sandwich across the harbor. Estimate from four hundred to six hundred dollars. We read it twice to be sure, and then somebody was sent out to buy one.",""],
+["LOT 3. A pocket watch, silver, believed to have been carried by the Captain through two shipwrecks. It does not show signs of having been in water. It does not run. Estimate $80 to $99. The inside of the lid is engraved 'To Robert from Aunt Sue.' The Captain's name was John. The family has a theory about this and would be happy to share it at length.",""],
+["LOT 4. A view of the harbor at dawn, oil on board, in the style of Sofia Garcia. Pleasant, competent and pink. The signature in the lower corner was added after the paint had dried, by someone with ambitions. Sold as decoration. Estimate $40 to $70.",""],
+["LOT 5. A pair of dining chairs with leather seats. One is original. The other has been restored: it has a new back, two new legs and a new seat. We continue to call them a pair out of loyalty. Estimate $50 to $80.",""],
+["LOT 6. The Captain's logbook, bound in green leather, in mint condition. The spine is uncracked, the corners are sharp and all two hundred pages are exactly as they left the shop. Estimate $20 to $30. An opportunity for anyone who has a voyage of their own.",""],
+["LOT 7. A collection of seventy-three fishing rods, the fruit of a lifetime's devotion, or, in the words of the Captain's widow, 'that obsession.' Some with reels, some with cord, one with a sock tied to it for reasons nobody can now recall. To go as a single lot. Please bring a long vehicle. The widow asks us to say that she will not be attending the sale, in case she gets emotional and somehow takes them home again.",""],
+["LOT 8. A magnificent partners' desk of the type favored by harbor masters, in richly colored oak, with a fine brass plate reading HARBOR MASTER. Green leather top, nine drawers, all running smoothly. A commanding piece that will lend weight to any study. The plate is of more recent date. Estimate from nine hundred to fourteen hundred dollars.",""],
+["LOT 9. A woman's sewing table, pine, scratched, one drawer sticking. Containing pins, buttons, a tape measure worn soft as a robe, and a school exercise book of tide times in small handwriting, with corrections. Estimate $15 to $25.",""],
+["LOT 10. A rocking chair. WITHDRAWN. The owner sat in it on Thursday evening and has decided that it is not for sale. We apologize to the three people who telephoned about it. She apologizes to none of them.",""],
+["LOT 11. A cardboard box of mixed items from the loft, not inspected. We can see a handful of spoons, a chunk of pink coral, a lamp without a shade and what we hope is a glove. Sold as found. All sales are final, and we mean particularly this one. Previous boxes of this kind have produced a rare coin, a wedding ring and, far more often, nothing whatsoever. Whether this is a thrill or a waste of money is a matter of taste.",""],
+["TERMS. A deposit of $20 is required before you receive a bidding card, and will be returned if you buy nothing. The buyer pays a fee of fifteen percent on top of the winning bid. Goods not collected by Wednesday go into storage at your expense, and storage is where people discover that they have paid through the nose for a chair. Bids may be made in the room by raising your card. Please do not raise it to greet a neighbor. We have sold two wardrobes that way.",""],
+["LATE NOTICE, inserted by the auctioneer. Since this catalog went to print, a member of the public has spent an hour with Lot 9. She informs us that the exercise book is a record of tides and depths at the harbor entrance, kept daily for twenty-six years by the Captain's wife, and that the pilots used her figures until the new survey. She has expertise in the matter, having been one of those pilots. She would like it known that she intends to bid.",""],
+["We have left the estimate where it is. We have also been asked about Lot 8, so let us be precise, as the law and our mother require. The desk is solid, handsome and worth having. It was made in a furniture factory about thirty years ago. No harbor master has been near it. The Captain bought the plate by mail and screwed it on himself. If you want a good desk, snap it up. If you want a piece of history, look in the pine table with the sticking drawer.",""]
+],
+"before":[
+["auctioneer","leiloeiro"],
+["lot","lote"],
+["estimate","estimativa de preço"],
+["restored","restaurado"],
+["mount","suporte, base"],
+["withdrawn","retirado"]
+],
+"gist":[
+["What is special about the way this catalog is written?",["It is honest, but the reader has to notice exactly what it says.","It invents histories in order to push prices as high as possible.","It refuses to say anything about the condition of the goods."],"O que há de especial no jeito como este catálogo é escrito?"],
+["What does the late notice reveal?",["A cheap item matters far more than it appeared to.","An expensive painting turns out to be genuine after all.","The Captain never actually lived in the house."],"O que o aviso de última hora revela?"]
+],
+"detail":[
+["What does the phrase 'believed to be' warn a buyer about?",["The only proof is what relatives have said.","The auctioneers suspect that the object is false.","An expert has examined it and is still unsure."],"Sobre o que a expressão 'believed to be' alerta o comprador?",1],
+["What should make a buyer doubt the story about the watch?",["There is no sign that it was ever in water.","It is made of silver rather than brass.","It is priced higher than the telescope."],"O que deveria fazer o comprador duvidar da história do relógio?",4],
+["Why is 'mint condition' bad news for someone interested in the Captain?",["Nothing was ever written in the book.","Some of its pages have been torn out.","The cover was replaced in the shop."],"Por que 'mint condition' é má notícia para quem se interessa pelo Capitão?",7],
+["What does the description of the two chairs imply?",["Hardly anything of the second one is old.","Both have been repaired to the same extent.","The two chairs were bought in different towns."],"O que a descrição das duas cadeiras dá a entender?",6],
+["Why was the rocking chair removed from the sale?",["Its owner found she could not part with it.","It broke when somebody tried it on Thursday.","It had already been sold to a private buyer."],"Por que a cadeira de balanço saiu da venda?",11],
+["What might a careless reader conclude wrongly about Lot 8?",["That it once belonged to a harbor master","That its drawers are difficult to open","That it is covered with green leather"],"O que um leitor distraído poderia concluir errado sobre o lote 8?",9],
+["The estimate for Lot 9 stays the same. Why might the price still go high?",["Someone who knows its value plans to bid.","The fee on the winning bid has been raised.","The book has been moved into another lot."],"A estimativa do lote 9 não mudou. Por que o preço ainda pode subir?",14]
+],
+"truth":[
+["The telescope can still be used to see distant things.","","true","From the office window they read the price of a sandwich across the harbor."],
+["The painting was signed by Sofia Garcia herself.","","false","It is only in her style, and the signature was added later."],
+["The Captain caught many fish with his rods.","","not said","We learn that there are seventy-three rods, but nothing about what he caught."],
+["Buyers pay exactly the amount of their winning bid.","","false","A fee of fifteen percent is added."],
+["The woman interested in the exercise book once worked as a pilot.","","true","She was one of the pilots who used the figures."]
+],
+"guess":[
+["uncracked",7,["not broken along its length","not yet paid for","not covered in leather"]],
+["devotion",8,["great love and time given to something","a large sum of money left in a will","a skill learned at a professional school"]],
+["commanding",9,["impressive and full of authority","easy to move from room to room","ordered specially by a customer"]],
+["at your expense",13,["with you paying for it","while you are watching","without your permission"]]
+],
+"talk":[
+["Which lot would you bid on, and how high would you go?","","Lot nine, without question, although I'm afraid the pilot would beat me. Still, I wouldn't go above fifty dollars. What attracts me is that nobody tried to make it sound special. It was described as a scratched table, and it turned out to be twenty-six years of somebody's patient work. The desk is the exact opposite, all adjectives and a plate bought by mail.",""],
+["Have you ever been taken in by the way something was described when you bought it?","","Yes, by a jacket sold online as 'vintage style, gently loved.' I read 'vintage' and skipped 'style.' It arrived looking brand new and very thin, and the gently loved part was a coffee stain. Technically nobody had lied to me, which was the most annoying thing about it. Since then I've read the small words first, especially the ones that sound modest.",""]
+]
+},
+"writing":{
+"kind":"condition report",
+"title":["A condition report for a buyer far away","Um laudo de estado para um comprador distante"],
+"situation":["Carlos is selling his father's accordion to a woman in Dublin. She cannot try it before paying, so he writes down exactly what she will receive.","O Carlos está vendendo a sanfona do pai para uma mulher em Dublin. Ela não pode experimentar antes de pagar, então ele escreve exatamente o que ela vai receber."],
+"model":[
+["Identify the item, the buyer and the reason for the report.","Identifique o objeto, a compradora e o motivo do laudo.","Condition report: piano accordion, eighty bass buttons, made in 1985. Prepared in Recife for Ms. Diana Evans of Dublin, who is unable to examine it in person."],
+["Give the overall state and what works.","Diga o estado geral e o que funciona.","Overall, the instrument is in good playing condition for its age. All the keys and buttons sound, both sets of straps hold firmly, and the red finish still shines. It was played at family parties for about thirty years and has spent the last ten in its case, on top of a wardrobe."],
+["List every fault with its place, size and effect.","Liste cada defeito com lugar, tamanho e consequência.","There are four faults. First, the second white key from the top sticks in humid weather and needs a light tap to come back. Second, there is a pinhole leak in one corner of the bellows: with no key pressed, they close under their own weight in about ten seconds. Third, a two-inch crack runs along the back, under the left strap. It has been glued and has not spread since. Fourth, the lining of the case smells of damp cardboard, and airing it has not helped."],
+["Say what you have not done or cannot know, and be fair.","Diga o que você não fez ou não tem como saber, e seja justo.","I have not had it tuned. To my ear two of the high notes are slightly sharp, but I am no technician, and you should allow for a professional service. The left strap is a modern replacement. The price takes all of this into account. I enclose twelve photographs and a short video in which you can hear the sticking key. I would rather lose the sale than have you open the case and feel cheated."]
+],
+"modelPt":"",
+"phrases":[
+["Overall, it is in ... condition for its age.","No geral, está em ... estado para a idade."],
+["There is a ... about ... long on the...","Há um(a) ... de cerca de ... no(a)..."],
+["This does not affect...","Isso não afeta..."],
+["It has been repaired and has not... since.","Foi consertado e desde então não..."],
+["As far as I can tell, ...","Até onde consigo avaliar, ..."],
+["I have not been able to test...","Não consegui testar..."],
+["... is not original.","... não é original."],
+["The price takes this into account.","O preço já leva isso em conta."]
+],
+"correct":[
+["There is a crack of two inch on the back.",["There is a crack of two inches on the back.","There is a two-inch crack on the back.","There is a crack two inches long on the back."],"Depois de two, inch vai para o plural, a não ser no adjetivo composto two-inch."],
+["One of the button is slightly loose.",["One of the buttons is slightly loose."],"Depois de one of vem o plural."],
+["All the equipments are included.",["All the equipment is included.","All equipment is included.","All of the equipment is included."],"Equipment não tem plural."],
+["The instrument is in a good condition.",["The instrument is in good condition."],"Em in good condition não se usa a."],
+["My father has played it until 2015.",["My father played it until 2015."],"A ação terminou num momento do passado: use o passado simples."],
+["The case is made of leather brown.",["The case is made of brown leather."],"A cor vem antes do substantivo: brown leather."]
+],
+"change":[
+{
+"do":["Join the sentences. Put the first idea inside commas with which.","Junte as frases. Coloque a primeira ideia entre vírgulas, com which."],
+"items":[
+["The case has a broken lock. It is included.",["The case, which has a broken lock, is included."]],
+["The bellows have a small leak. They are original.",["The bellows, which have a small leak, are original."]],
+["The left strap was replaced in 2019. It is not original.",["The left strap, which was replaced in 2019, is not original."]]
+]
+},
+{
+"do":["Say only what you can know. Start with: As far as I know,","Diga só o que você tem como saber. Comece com: As far as I know,"],
+"items":[
+["It has never been dropped.",["As far as I know, it has never been dropped."]],
+["It has had only one owner.",["As far as I know, it has had only one owner.","As far as I know, it has only had one owner."]],
+["The keys are all original.",["As far as I know, the keys are all original.","As far as I know, all the keys are original."]]
+]
+}
+],
+"plan":[
+["What is it exactly: make, size, year, material?","O que é exatamente: tipo, tamanho, ano, material?"],
+["What works as it should?","O que funciona como deveria?"],
+["Where is each fault, how big is it, and what does it change in use?","Onde fica cada defeito, qual o tamanho e o que muda no uso?"],
+["What have you repaired, and what have you not checked?","O que você consertou e o que não verificou?"]
+],
+"task":["Someone abroad wants to buy a second-hand bike, instrument or camera from you without seeing it. Write a condition report that is exact about every flaw and still fair to you.","Alguém no exterior quer comprar de você, sem ver, uma bicicleta, um instrumento ou uma câmera usada. Escreva um laudo exato sobre cada defeito e, ainda assim, justo com você."],
+"length":[220,300],
+"use":["condition","Overall","original","not","price"],
+"check":[
+["Is every fault given a place and a size?","Cada defeito tem lugar e tamanho?"],
+["Did you replace \"nice\" and \"a bit old\" with facts?","Você trocou \"nice\" e \"a bit old\" por fatos?"],
+["Do you separate what you saw from what you suppose?","Você separa o que viu do que supõe?"],
+["Are the good points there too, without sales talk?","Os pontos bons também aparecem, sem conversa de vendedor?"],
+["Do the commas show which part is extra information?","As vírgulas mostram qual parte é informação extra?"]
+],
+"sample":"Condition report: men's touring bicycle, steel frame, twenty-one speeds, bought new in 2011.\n\nPrepared for Mr. Oscar Novak, who plans to collect it from me in July but is paying a deposit now.\n\nOverall, the bicycle is in fair to good condition and is ready to ride. The frame is straight, with no rust that I can find. The brakes were fitted with new pads in March, and both tires, which are less than a year old, still have a deep tread.\n\nThe faults are as follows. There is a scratch about four inches long on the top tube, where it once leaned against a wall. It goes through the green paint to the metal, so I have covered it with clear varnish.\n\nThe chain slips if you shift straight from the lowest gear to the third, though not if you go one step at a time. The rear wheel has a slight wobble, too small to touch the brakes but visible if you spin it and watch closely. The saddle is torn at the front, and it is not the original one. The bell works only when it feels like it.\n\nI have never replaced the bearings, and I cannot tell you how much life is left in them. A shop would be able to say. A lock, two lights and a rear rack are included in the price. The child seat shown in one photograph is not.\n\nI have ridden this bicycle to work for years and would ride it tomorrow, but please judge it from the list above rather than from my affection.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["A very ordinary car","Um carro muito comum"],
+"partner":"george",
+"name":"George",
+"place":["In the café, George is trying to write an ad for his very ordinary car.","No café, George tenta escrever um anúncio do carro muito comum dele."],
+"goal":["Find words that are attractive and still true, and reject the ones that aren't.","Ache palavras atraentes e verdadeiras, e recuse as que não são."],
+"swap":["Say your car ad only says it moves, and something is missing. Ask their opinion.","Describe it: gray, eight years old, one owner, four doors, and very boring.","Like that. Suggest calling it vintage, since it's eight years old.","Accept sadly. Suggest immaculate, despite a long scratch and a wet dog smell.","Complain, then insist on sporty, because the dashboard has a red line.","Agree. Ask about price: your cousin says calling it a snip sounds like haircuts.","Ask for one last amazing sentence that makes buyers afraid to miss out.","Say you almost want to keep the car. Ask if that's good or dishonest.","Say you'll post it tonight, and the dog is not part of the sale."],
+"turns":[
+["I'm selling the car and I need words. So far I've got 'Car. Goes.' It lacks a certain something, wouldn't you say?","",["Agree tactfully and ask what the car's like.",""],"It's admirably clear, but it could use a bit more. What's she like? Give me the plain facts first.",""],
+["It's gray, it's eight years old, I'm the only owner, it has four doors, and it's never done anything remotely interesting.","",["Turn one dull fact into a selling point.",""],"Never doing anything interesting is exactly what people want from a car. I'd put 'utterly dependable, one careful owner.'",""],
+["Oh, that's rather good. Now, I was thinking of 'vintage'. Eight years. Surely that's vintage?","",["Reject the word and offer a better one.",""],"I'm afraid not. 'Vintage' promises something old and special. Try 'well looked after', or simply give the year.",""],
+["Pity. What about 'immaculate'? There's only the long scratch down one side, and a certain aroma of wet dog.","",["Say why that won't do, and word the flaws honestly.",""],"They'd smell the problem before they saw it. Say 'good condition, one visible scratch, previously enjoyed by a dog.'",""],
+["You're going to ruin me. Very well. But I must have 'sporty'. There's a red line on the dashboard.","",["Say what's true that he could use instead.",""],"One red line doesn't make it sporty. If it's nimble in town and easy to park, say that. People care.",""],
+["Right. And the price. I want to write 'a snip', but my cousin says that sounds like a haircut.","",["Suggest how to word the price.",""],"I'd write the figure and add 'reasonable offers considered'. It sounds open without sounding desperate.",""],
+["Now, one final flourish. Something that makes people feel they'd be mad to miss it. Go on, dazzle me.","",["Offer a closing line that's appealing and still true.",""],"How about, 'Nothing has ever happened to it that you wouldn't want to happen to yours'? Apart from the scratch.",""],
+["Well, picture the whole advert. I'm half tempted to keep the car now. Is that a good sign or a dishonest one?","",["Give your verdict on the ad.",""],"A good one, I'd say. Every word of it would survive a test drive, so whoever turns up won't feel cheated.",""]
+],
+"end":["Then up it goes tonight. If anybody asks about the dog, I shall say he isn't included.",""]
+},
+{
+"title":["Not the same at all","Não é a mesma coisa"],
+"partner":"priya",
+"name":"Stallholder",
+"place":["At a busy market abroad, a stallholder in a hurry says her two fabrics are the same.","Numa feira movimentada no exterior, uma vendedora com pressa diz que os dois tecidos dela são iguais."],
+"goal":["Find the small difference and pay only for the one you want.","Descubra a pequena diferença e pague só pelo que você quer."],
+"swap":["Hurry the customer: you're closing, both cloths are the same. Ask which one.","Say they're both blue cotton. Your hands are busy, so the customer should judge.","Admit one is slightly different, but insist that doesn't make it worse.","Say a machine made one, your neighbor the other. Praise how straight machine cloth is.","Warn that the handmade one costs double, and friends won't see any difference.","Say washing is mostly fine, but the color runs the first time.","Advise cold water and salt. Complain about so many questions and ask if they'll buy.","Offer a small discount for their good eye. Ask which cloth and how much they need.","Say it's done, this is the right cloth, and their friends should hear they differ."],
+"turns":[
+["Yes, yes, come, it's very good cloth. This one, that one, same thing. Which do you want? Quickly, I'm closing.","",["Say you need to compare them before deciding.",""],"I can see they're both lovely, but give me one minute. I'd like to feel them side by side first.",""],
+["Compare what? Both blue, both cotton, both beautiful. My hands are full. Yours are on the cloth, you tell me.","",["Point out a difference you can see or feel.",""],"This one feels smoother and a bit stiffer. The other's softer, and the threads aren't quite even.",""],
+["Hm. You've got fingers. All right, one is a little different. Different isn't worse.","",["Ask exactly how each one was made.",""],"I didn't say worse. Could you tell me precisely how they're made? Was either of them woven by hand?",""],
+["One is from a machine, one is from my neighbor's hands. What does it matter? The machine one is straighter. People like straight.","",["Say why the difference matters to you.",""],"It matters to me because little irregularities show somebody made it. I want to know which I'm paying for.",""],
+["The hand one is twice the price. Same color, remember. Your friends will never notice.","",["Answer her, then ask about washing.",""],"They might not, but I will. Before I make up my mind, how does it cope with being washed?",""],
+["Washing is no problem. Well, a small problem. The first time, the color likes to travel.","",["Check what she means and how to stop it.",""],"Travel, as in it runs and dyes everything else? Is there anything I can do to fix the color first?",""],
+["Cold water, alone, a little salt if you like. You ask more questions than my mother-in-law. Are you taking it or not?","",["Bargain politely, with a reason.",""],"I'd love to. Seeing as the color might wander off, could you come down a little on the price?",""],
+["Mm. I'll take off a little, because you know what you're looking at. How much do you need, and which one?","",["Say how much you want and make clear which fabric.",""],"Two meters, please, of the one your neighbor wove. The softer, uneven one, not the one that looks like it.",""]
+],
+"end":["Done. This one, not that one, see, I'm careful. And tell your friends they're not the same.",""]
+}
+],
+"fluency":{
+"questions":[
+["What did you last pay far too much for?","","A bottle of water at a concert. I paid through the nose and then spilled most of it on a stranger.",""],
+["Are you any good at haggling?","","Terrible. They say a price, I say 'Oh, all right,' and we both look faintly disappointed.",""],
+["What can't you throw away, even though you should?","","A drawer full of cables for machines that no longer exist. One day one of them will be vital, I'm sure.",""],
+["Would you rather buy something new or secondhand?","","Secondhand, for furniture. It's already survived somebody's children, which is more than you can say for a catalog.",""],
+["What's the one thing you own that's in mint condition?","","An exercise bike. I've taken immaculate care of it, mainly by never getting on.",""],
+["How do you decide whether something's worth the money?","","I wait a week. If I can still picture exactly where I'd put it, I go back.",""],
+["What's something other people love that's not your cup of tea?","","Scented candles. They smell like a fruit that's trying much too hard.",""],
+["Whose taste do you trust more than your own?","","My friend Ruth's. She can walk into a junk shop and come out with the one thing that isn't junk.",""]
+],
+"talk":{
+"topic":["Something worth nothing that I would never sell","Uma coisa que não vale nada e que eu nunca venderia"],
+"points":[
+["Describe it exactly, flaws and all","Descreva com exatidão, defeitos inclusive"],
+["How it came to you","Como chegou até você"],
+["What somebody else would see in it","O que outra pessoa veria nele"],
+["What you'd lose without it","O que você perderia sem ele"]
+],
+"useful":[
+["Frankly, it's worthless.","Sinceramente, não vale nada."],
+["You wouldn't pick it up in the street.","Você não pegaria nem na rua."],
+["It's missing a...","Está faltando um..."],
+["Not for any money.","Nem por dinheiro nenhum."],
+["To me, it's the genuine article.","Para mim, é a coisa autêntica."]
+],
+"model":"It's a wooden spoon. I'm Pedro, I'm fifty-one, I drive a taxi, and I've never turned down an offer for it, because there's never been one. It's black at the end, it's got a split up the handle, and one side's worn completely flat. That flat side is my grandfather. He was left-handed, and he stirred the same pot the same way for something like forty years, so the spoon slowly took his shape. When he died, my cousins argued over a clock that didn't even work. I took this out of the drawer and put it in my jacket. Nobody noticed, or they noticed and thought I'd gone soft. The thing is, I'm right-handed. When I cook with it, it feels wrong, it scrapes at an odd angle, and for a minute I've got to hold it his way. I can't do that with a photograph. My daughter says it's unhygienic. She's probably right. She still doesn't get it. One day it'll be hers.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Describe two classmates or characters who are similar but different, choosing words carefully.",
+"pt":"Descreva dois colegas ou personagens parecidos mas diferentes, escolhendo bem as palavras.",
+"ask":["What are they like?","Isn't one of them just nosy?","Which one would you trust with a secret, and why?"],
+"model":"My two examples are from a series I love, Dani and Theo. Both ask a lot of questions, but Dani's curious and Theo's nosy. Dani asks because she wants to help. Theo reads your phone. Theo's also a bit childish: he giggles when the teacher drops something. Dani has a childlike side, which is different. She'll stare at a snail for ten minutes because it's amazing. Theo only glances at things unless there's gossip in them. I'd trust Dani with a secret. She's sensible, and her reactions are subtle. With Theo, it would be on the wall by lunch, in huge capital letters. I wouldn't go as far as calling him bad, just very busy with other people."
+},
+"adult":{
+"task":"Give a fair but honest reference about a coworker who has strengths and faults.",
+"pt":"Dê uma referência justa e honesta sobre um colega que tem qualidades e defeitos.",
+"ask":["How would you describe him?","Some people say he's pushy. Is that fair?","Is he good with money and details?"],
+"model":"I'd call him meticulous. He checks a contract the way my mother checks fish. Pushy isn't quite the word, though I see where it comes from. He's persistent, but on a bad day the difference is so subtle you'd miss it. With money he's thrifty, not stingy: he'll argue about the price of pens and then pay for everyone's lunch. He can be picky about reports, and he once sent one back because of the font. But he's sensible in a crisis. When our system failed, others stared at the screen and he made a list. Would I hire him again? Yes. He isn't childish about criticism either, which matters. Tell him once, clearly, and he fixes it. I'd just hide the fonts."
+},
+"role":["someone writing a short, honest description of a person or place","a friend who questions every adjective","find words that are exact and fair"]
+},
+"write":["Write an honest but attractive ad for your own room or home.","Escreva um anúncio honesto mas atraente do seu quarto ou da sua casa.","Room available in a cozy apartment on the fourth floor. There's no elevator, so you'll soon be slim, though your knees may not think it was a sensible choice. The building is nothing special, but the stove belongs in a museum. The room is small and bright, with a subtle smell of coffee from the bakery below, which becomes blatant at five in the morning. The current tenant, me, is thrifty with the heating and picky about dishes. I'm told I'm also curious. My friends use another word. From the window you can watch people stroll to the market, and you're welcome to stare, as I do. Looking for a grown-up, though a childlike love of board games would help. No pushy salespeople, please. One of us is enough."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"The inventory",
+"voice":"nina",
+"sofar":["The village says Rosa informed on Karl Kessler and got his house. In her sewing drawer Helena found an unsent note in her grandmother's writing: \"It was me.\"","A vila diz que Rosa denunciou Karl Kessler e ficou com a casa dele. Na gaveta de costura, Helena achou um bilhete nunca enviado, escrito pela avó: \"Fui eu.\""],
+"text":[
+["The company requires an inventory. Every household gets a form with columns for the article, its condition and its estimated value, so that what can't be moved can be paid for. Sergio took charge of the values. I took charge of the condition, on the theory that I'm the accurate one.",""],
+["We began at the front door and worked inward. It's a strange thing to do to a house you know. Objects that have never been anything but themselves are suddenly assets. The broom is an asset. The thing for squeezing lemons is an asset in fair condition. I found I couldn't write down my grandmother's slippers at all, and left the line blank.",""],
+["\"One antique dresser,\" said Sergio, patting it.",""],
+["\"One dresser. Three legs original. Woodworm.\"",""],
+["\"Vintage woodworm. One collection of rustic glassware.\"",""],
+["\"Seven jelly jars.\"",""],
+["\"One religious work of art.\"",""],
+["\"It's a calendar from a tire store, Sergio. From 1988.\" I wrote down one calendar, expired.",""],
+["\"It's got an angel on it.\" He wrote it down. He had also written \"genuine colonial\" beside the toilet seat, which I made him cross out. He was extremely happy. He hadn't been this happy since he sold a whole box of expired sunscreen to a man going to Norway.",""],
+["Then we came to the stove. He crouched down and opened the green door and shut it again, listening to the sound, like a man buying a car. \"Now this is worth something. This is the genuine article. There are people in São Paulo who'd pay through the nose for this, to put plants on.\"",""],
+["On the inside of the door, where the soot had worn thin, there were two letters scratched with a nail. F. K. I saw them before he did, and I shut the door on them.",""],
+["\"Just write one stove,\" I said.",""],
+["F for Frieda. It had been her stove, then, bought when she married, probably, and hauled up from the river on an ox cart. For eighty years nobody but Rosa Silva had been allowed to lay a finger on it. I had always put that down to pride of ownership. It now seemed possible that it was something else, though I couldn't have told you what.",""],
+["He watched me over the top of the form. He isn't a clever man, but he's spent twenty years behind a pharmacy counter, listening to people swear they've taken every last pill. \"And what about the one you were reading the other night? On the floor, with the buttons.\"",""],
+["I might have said it was a shopping list. Instead, and I've thought about this since, I offered him a summary. \"It's an old note,\" I said. \"Grandma to the neighbor. They'd had a quarrel. She takes responsibility for something that happened and asks the other woman to let it drop.\"",""],
+["Every word of that would have passed an examination. \"Something that happened\" was particularly fine work. I was quite pleased with it for about four seconds.",""],
+["\"Your voice goes up,\" said my cousin.",""],
+["\"It does not.\"",""],
+["\"When you're leaving something out. It went up when you were seven and you'd left out that the window was broken.\" He didn't pursue it. He didn't want to. He bent over the form again and wrote, after the word stove, a figure with three zeros, and underlined it.",""],
+["We had supper on either side of the form. He totaled the columns, licked the pencil, totaled them again and announced that with the house and the land it would clear the pharmacy and leave enough to have his roof done. Then he showed me a photograph of the roof. His younger boy was standing under it, holding a saucepan. I wished very much that he hadn't.",""],
+["On Wednesday I took the canoe. Rafael's boat was busy moving the contents of the chapel, and Cida said that if I drowned it would be my own fault, since I held a paddle like a feather duster. It took me forty minutes to cross something that had taken Rafael six.",""],
+["It was not restful. The paddle had ideas of its own, and the current had been waiting all its life for somebody like me. A heron watched from the sandbar without the slightest interest. I rehearsed nothing this time. I had learned that much.",""],
+["Anni was inside this time, at her table, sorting seeds into envelopes. It was late June, and come September they'd go into the ground on this side, where there would still be ground. Minister was under the table. She didn't ask me to sit, but she moved a tin, and I took that as a warm welcome.",""],
+["The room was warm and smelled of dry pods. On the wall above the bed, which I hadn't been able to see from the porch, hung a narrow strip of green ribbon, faded almost to gray, on a nail. It seemed an odd thing for such a woman to keep. She had nothing else that wasn't for use. I took it for a bookmark from some vanished book.",""],
+["I laid the sheet with the blue squares in front of her. I didn't say anything. I'd decided on the canoe that whatever I said would only give her something to be rude about.",""],
+["She put on glasses that had been mended with fuse wire. She read it without moving her lips. Then her shoulders began to shake, and I thought, she's crying, what do I do, I've made a very old person cry. I was halfway off my stool when she took off the glasses and I saw that she was laughing.",""],
+["\"Uff,\" she said. \"With two f's. Seventy years. She never could spell it.\"",""],
+["She laughed until she had to hold on to the table. It was not a nice laugh to watch, because somewhere in the middle of it, without any pause that I could identify, it stopped being a laugh. The sound didn't change much. Only her mouth did. She pulled the sleeve of the big cardigan down over her hand and held it there, and I looked very hard at the seed envelopes, pumpkin, okra, kale, until she'd finished.",""],
+["\"Where was it?\" she said at last.",""],
+["\"In her sewing drawer. Is it true? What it says?\"",""],
+["\"It says what it says. You can read.\"",""],
+["\"Then she reported your father.\"",""],
+["It was her turn to stall. She squared the empty envelopes. She asked whether my cousin knew that okra seed had to be soaked overnight, and when I said I doubted it, she shook her head over the state of education.",""],
+["Then she licked an envelope and sealed it, with enormous attention. \"Who have you shown?\"",""],
+["\"Nobody.\"",""],
+["\"The cousin?\"",""],
+["\"I gave him a summary.\"",""],
+["\"Ha,\" said Anni. She seemed to know all about summaries.",""],
+["So I told her the rest. I told her about page four, and the question Rafael hadn't asked. I said that if her family's sale was a paper sale she very likely had a claim, that the money from the company might be hers, and that I wasn't sure I could sign a form saying I'd never heard of her. It was the most honest speech I'd made since I arrived, and I was rather moved by it.",""],
+["I had prepared examples. I had the law, or what Rafael and a free legal website told me was the law. I explained that a court might well take years, but that the company preferred to settle. I explained that nobody need be blamed for anything. She sealed three envelopes of okra while I was explaining.",""],
+["\"I don't want it,\" said Anni.",""],
+["\"It's a lot of money. You could have a stove with four legs.\"",""],
+["\"I don't want one coin. Your cousin can buy himself some sense.\"",""],
+["\"If there's something you do want...\"",""],
+["\"There is.\" She leaned across the table, and she spoke German to me for the first time, in an old country voice with mud on it, slowly, so that the girl with the lessons shouldn't miss a word. \"Burn them,\" she said. \"Mine and that one, all of them, in her stove. Then take the money and go and wash your plates.\"",""],
+["She saw me to the door, a thing she hadn't done before, and waited there while I climbed into the canoe the wrong way round. \"And tell the hen woman,\" she called, in Portuguese again, \"that she owes me a jar.\"",""],
+["I paddled home badly, going round in a complete circle at one point. It made no sense. Here was the injured party. For eighty years she had had the truth on her side, and there were now, in my cousin's words, two hundred bits of paper to support it. She could have had the house, the land, the money and the last word.",""],
+["Why on earth would the person who was robbed want the proof burned?",""]
+],
+"words":[
+["inventory","inventário","a complete list of the things in a place"],
+["woodworm","cupim","small insects that make holes in wooden furniture"],
+["soot","fuligem","the black powder that smoke leaves behind"],
+["pursue it","insistir no assunto","continue asking about a subject"],
+["paddle","remo","a short pole with a flat end, used to move a canoe"],
+["injured party","parte lesada","the person who has been wronged, especially in a legal case"]
+],
+"quiz":[
+["How does Sergio fill in the form?",["He makes ordinary things sound valuable","He leaves out whatever seems to be broken","He copies the prices from an auction catalog"],"Como o Sergio preenche o formulário?",8],
+["How does Sergio know that Helena is hiding something?",["Her voice changes, as it did when she was a child","He has read the note himself while she was asleep","Cida has told him what the blue sheet really says"],"Como o Sergio sabe que a Helena está escondendo algo?",18],
+["What happens while Anni reads the note?",["Her laughing slowly turns into something else","Her glasses break and she can't finish reading","Her anger makes her tear the sheet in half"],"O que acontece enquanto a Anni lê o bilhete?",27],
+["What does Anni ask Helena to do?",["Destroy all the letters and keep the money","Return the house and give her the land","Tell the whole village what really happened"],"O que a Anni pede que a Helena faça?",44],
+["Why is Helena puzzled on the way home?",["The proof would help Anni, yet she wants it gone","Anni seemed unable to understand the legal form","The canoe was much slower than the motorboat"],"Por que a Helena fica intrigada na volta?",47]
+],
+"next":["Why do you think Anni wants the letters burned?","Por que você acha que a Anni quer que as cartas sejam queimadas?"]
+}
 }

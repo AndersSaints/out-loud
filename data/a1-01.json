@@ -1,6 +1,32 @@
 {
 "id":"a1-01",
-"can":[["say hello and goodbye","dizer oi e tchau"],["say your name and where you are from","dizer seu nome e de onde você é"],["say please, thanks and sorry","dizer por favor, obrigado e desculpa"]],
+"voices":{
+"t1":"nina",
+"x1":"leo",
+"x2":"nina",
+"x3":"nina",
+"x7":"leo",
+"x9":"nina",
+"x12":"nina",
+"x13":"grace",
+"x15":"nina",
+"x17":"leo",
+"x25":"leo",
+"ea":"leo",
+"eb":"nina",
+"na1a":"grace",
+"na1b":"leo",
+"nr0b":"nina",
+"fb0":"leo",
+"wa":"leo",
+"fm":"leo"
+},
+"can":[
+["say hello and goodbye","dizer oi e tchau"],
+["say your name and where you are from","dizer seu nome e de onde você é"],
+["say please, thanks and sorry","dizer por favor, obrigado e desculpa"]
+],
+"first":29,
 "words":[
 ["hi","oi","Hi! I'm Leo.","Oi! Eu sou o Leo."],
 ["hello","olá, oi","Hello, Nina. Good morning!","Olá, Nina. Bom dia!"],
@@ -12,8 +38,8 @@
 ["name","nome","Nina is a nice name.","Nina é um nome bonito."],
 ["it","ele, ela (para coisas)","Is it good? Oh, yes!","Está bom? Ah, sim!"],
 ["this","este, esta, isto","Hi, Leo. This is my mom.","Oi, Leo. Esta é a minha mãe."],
-["yes","sim","Yes, please! Thank you.","Sim, por favor! Obrigado."],
-["no","não","No, thank you. I'm fine.","Não, obrigado. Estou bem."],
+["yes","sim","Yes, please! Thank you.","Sim, por favor! Obrigada."],
+["no","não","No, thank you. I'm fine.","Não, obrigada. Estou bem."],
 ["not","não (dentro da frase)","This is not my door, Leo.","Esta não é a minha porta, Leo."],
 ["and","e","Nina and Leo are friends.","A Nina e o Leo são amigos."],
 ["from","de (origem)","Hello from London, Nina!","Oi de Londres, Nina!"],
@@ -26,11 +52,46 @@
 ["sorry","desculpa","Sorry, Mom! I'm okay.","Desculpa, mãe! Estou bem."],
 ["okay","tudo bem","No pizza? Okay. Bye!","Não tem pizza? Tá bom. Tchau!"],
 ["bye","tchau","Bye, Leo! Good night!","Tchau, Leo! Boa noite!"],
-["thanks / thank you","obrigado, obrigada","Nice! Thanks, neighbor!","Legal! Obrigada, vizinho!"],
+["thanks / thank you","obrigado, obrigada","Nice! Thanks, neighbor!","Legal! Obrigado, vizinho!"],
 ["hey","ei, oi","Hey, Nina! I'm here!","Ei, Nina! Estou aqui!"],
 ["yeah","é, sim (informal)","Yeah, it's okay.","É, tudo bem."],
 ["oh","ah, nossa","Oh! It's you!","Nossa! É você!"],
-["fine","bem, tudo bem","My mom is fine, thanks.","A minha mãe está bem, obrigada."]
+["fine","bem, tudo bem","My mom is fine, thanks.","A minha mãe está bem, obrigada."],
+["student","aluno, estudante","I'm not your teacher. I'm a student, like you!","Não sou seu professor. Sou estudante, como você!"],
+["teacher","professor","I'm a student, and she's my teacher.","Eu sou estudante, e ela é minha professora."],
+["pen","caneta","Sorry, this is not a pencil. It's a pen.","Desculpa, isto não é um lápis. É uma caneta."],
+["paper","papel","Coffee in a paper cup? No, thanks.","Café em copo de papel? Não, obrigada."],
+["page","página","It's in the book, on page two.","Está no livro, na página dois."],
+["class","aula, turma","Good morning, class! I'm Ms. Miller.","Bom dia, turma! Eu sou a sra. Miller."],
+["lesson","lição, aula particular","My first guitar lesson is today!","Minha primeira aula de violão é hoje!"],
+["homework","lição de casa","Sorry, Ms. Miller! My homework is at home.","Desculpa, sra. Miller! Minha lição de casa está em casa."],
+["pencil","lápis","Not with a pen! Copy it with a pencil.","Com caneta não! Copie com um lápis."],
+["board","quadro, lousa","Your name is here, on the board.","Seu nome está aqui, no quadro."],
+["group","grupo","Hello, Group A! Welcome to the course.","Olá, Grupo A! Bem-vindos ao curso."],
+["Mr.","senhor (sr.)","Good morning, Mr. Lee. Coffee?","Bom dia, sr. Lee. Café?"],
+["course","curso","I'm taking an English course at night.","Estou fazendo um curso de inglês à noite."],
+["sentence","frase","\"I am Nina\" is a sentence.","\"I am Nina\" é uma frase."],
+["example","exemplo","It's not my name. It's an example.","Não é o meu nome. É um exemplo."],
+["spell","soletrar","Please spell your name: N, I, N, A.","Por favor, soletre seu nome: N, I, N, A."],
+["copy","copiar","Please copy this from the board.","Por favor, copie isto do quadro."],
+["Ms.","senhora, senhorita (sra.)","Ms. Miller is my teacher. She's nice.","A sra. Miller é a minha professora. Ela é legal."],
+["thing","coisa","What is this thing? Is it a phone?","O que é esta coisa? É um telefone?"],
+["part","parte","This part of the page is not for you.","Esta parte da página não é para você."],
+["note","recado, anotação","There's a note from your mom on the table.","Tem um recado da sua mãe na mesa."],
+["form","formulário","Your name and your city, here, on this form.","Seu nome e sua cidade, aqui, neste formulário."],
+["add","acrescentar","Please add my name here too.","Por favor, acrescente meu nome aqui também."],
+["correct","certo, correto","Yes! Very good! It's correct.","Isso! Muito bem! Está certo."],
+["mark","marca","Is this red mark from your pen?","Esta marca vermelha é da sua caneta?"],
+["complete","completar, completo","One word isn't here. Please complete the sentence.","Falta uma palavra. Por favor, complete a frase."],
+["present","presente (que está aqui)","Is Leo here? Yes, he's present.","O Leo está aqui? Sim, ele está presente."],
+["pair","dupla, par","Work with me. We're a pair.","Trabalhe comigo. Somos uma dupla."],
+["interested","interessado","Are you interested in music?","Você tem interesse em música?"],
+["bit","pouquinho","Can you wait a bit, please?","Você pode esperar um pouquinho, por favor?"],
+["excuse me","com licença","Excuse me, are you from here?","Com licença, você é daqui?"],
+["how do you spell it","como se escreve","Miller? Nice name! How do you spell it?","Miller? Que nome legal! Como se escreve?"],
+["see you later","até mais tarde","Bye! See you later, after class!","Tchau! Até mais tarde, depois da aula!"],
+["have a nice day","tenha um bom dia","Thank you for shopping with us. Have a nice day!","Obrigada por comprar com a gente. Tenha um bom dia!"],
+["goodnight","boa noite (ao se despedir)","It's late. Goodnight, Leo.","Está tarde. Boa noite, Leo."]
 ],
 "chunks":[
 ["Good morning!","Bom dia!"],
@@ -66,12 +127,20 @@
 ["What is her name?",["Nina","Lina","Leo"],"Qual é o nome dela?"],
 ["Where is Nina from?",["Brazil","London","Canada"],"De onde a Nina é?"],
 ["Is Leo nice?",["Yes, he is very nice.","No, he is not here.","No, he is not nice."],"O Leo é simpático?"]
-]},
+]
+},
 "pattern":{
 "name":"I'm, you're, it's",
 "en":"Use am with I, are with you, and is with it, he and she. Two or more people also take are. When people speak, they almost always use the short form: I'm, you're, it's.",
 "pt":"O verbo be é ser e estar ao mesmo tempo. Use am com I, are com you e is com it, he e she. Para duas ou mais pessoas, também é are. Na fala, quase todo mundo usa a forma curta: I'm, you're, it's. Para dizer não, coloque not depois: I'm not, it's not.",
-"table":[["I'm Nina.","Eu sou a Nina."],["I'm from Brazil.","Eu sou do Brasil."],["You're very nice.","Você é muito simpático."],["It's okay.","Tudo bem."],["I'm not Leo.","Eu não sou o Leo."],["It's not my name.","Não é o meu nome."]],
+"table":[
+["I'm Nina.","Eu sou a Nina."],
+["I'm from Brazil.","Eu sou do Brasil."],
+["You're very nice.","Você é muito simpático."],
+["It's okay.","Tudo bem."],
+["I'm not Leo.","Eu não sou o Leo."],
+["It's not my name.","Não é o meu nome."]
+],
 "traps":[
 ["Is good!","It's good!","Em português a gente diz só \"É bom!\". Em inglês a frase precisa de alguém antes do verbo. Quando não tem ninguém, use it."],
 ["I no am from London.","I'm not from London.","O not vem depois de am, is ou are, nunca antes."],
@@ -88,12 +157,150 @@
 ["A: Are you Leo? B: Yes, I ___.",["am","is","are"]],
 ["Nina and I ___ here.",["are","is","am"]],
 ["This ___ my door.",["is","are","am"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Open your book. Don't worry.",
+"en":"Tell people what to do with the plain verb: Open, Write, Come. For no, put Don't in front. Say please to be polite.",
+"pt":"Para pedir ou mandar alguém fazer algo, use o verbo sozinho, sem you: Open your book. É igual para uma pessoa ou para muitas. Para dizer não faça, comece com Don't: Don't worry. Please deixa o pedido gentil, no começo ou no fim da frase.",
+"table":[
+["Open your book, please.","Abra o livro, por favor."],
+["Copy this sentence.","Copie esta frase."],
+["Come here.","Venha aqui."],
+["Please spell your name.","Por favor, soletre seu nome."],
+["Don't worry.","Não se preocupe."],
+["Don't open the door.","Não abra a porta."],
+["Please don't copy my homework.","Por favor, não copie minha lição de casa."]
+],
+"traps":[
+["Not worry.","Don't worry.","Para dizer não faça, o inglês usa Don't antes do verbo. Só not não funciona."],
+["Opens the book, please.","Open the book, please.","Num pedido, o verbo não leva s, mesmo falando com uma pessoa só."],
+["No copy this.","Don't copy this.","No responde perguntas. Para proibir, use Don't + verbo."]
+],
+"drills":[
+["___ your name here, please.",["Write","Writing","Don't"]],
+["A: Sorry, teacher! B: ___ worry. It's okay.",["Don't","Not","No"]],
+["___ open that page. It's not for you.",["Don't","Isn't","Not"]],
+["Please ___ the form.",["complete","completes","you complete"]],
+["A: Excuse me, Ms. Miller? B: Yes? ___ here, please.",["Come","Comes","Coming"]],
+["___ the door, please. Thanks!",["Open","Opens","You are open"]],
+["Please ___ copy my homework.",["don't","not","no"]],
+["A: My name is Nina. B: Nice! ___ it, please.",["Spell","Spells","It spells"]],
+["Hi! I ___ your teacher.",["am","is","are"]],
+["Don't ___ this page.",["copy","copies","copying"]],
+["___ your name to the list, please.",["Add","Adds","Is"]],
+["This ___ not my pen. Sorry!",["is","are","am"]]
+],
+"change":[
+{
+"do":["Say no: tell the person not to do it.","Diga para a pessoa não fazer isso."],
+"items":[
+["Open the book.",["Don't open the book.","Do not open the book."]],
+["Copy this page.",["Don't copy this page.","Do not copy this page."]],
+["Close the door, please.",["Don't close the door, please.","Please don't close the door.","Do not close the door, please.","Please do not close the door."]]
+]
+},
+{
+"do":["Now say: do it!","Agora diga: faça!"],
+"items":[
+["Don't write your name.",["Write your name."]],
+["Don't open the door.",["Open the door."]],
+["Don't spell it.",["Spell it."]]
+]
+}
+],
+"oral":{
+"do":["Say the opposite: do it, or don't do it.","Diga o contrário: faça, ou não faça."],
+"items":[
+["Open the door.","Don't open the door.","Não abra a porta."],
+["Don't copy this sentence.","Copy this sentence.","Copie esta frase."],
+["Close the door.","Don't close the door.","Não feche a porta."],
+["Don't write your name.","Write your name.","Escreva seu nome."],
+["Add my name.","Don't add my name.","Não acrescente meu nome."],
+["Don't open the book.","Open the book.","Abra o livro."],
+["Spell the name.","Don't spell the name.","Não soletre o nome."],
+["Don't complete the form.","Complete the form.","Complete o formulário."]
+]
+}
+},
+{
+"name":"It's late. It's Room B.",
+"en":"Before the verb, an English sentence says who or what. Requests like Open your book don't. If there is nobody or nothing to name, use it: It's late. It's Room B.",
+"pt":"Em português dizemos: É tarde. Está frio. É a sala B. A frase começa com o verbo. Em inglês, uma frase assim não pode: precisa de alguém ou de alguma coisa antes do verbo (os pedidos, como Open your book, são diferentes). Quando não há ninguém, entra o it: It's late. Na pergunta, o it vem depois: Is it late?",
+"table":[
+["It's late.","É tarde."],
+["It's Room B.","É a sala B."],
+["It's cold here.","Está frio aqui."],
+["It's my pen, not your pen.","É a minha caneta, não a sua."],
+["It isn't correct.","Não está certo."],
+["Is it your class?","É a sua aula?"],
+["Hi, it's me, Leo!","Oi, sou eu, o Leo!"]
+],
+"traps":[
+["Is late.","It's late.","Is sozinho no começo vira pergunta. Para dizer é tarde, falta o it."],
+["Is a nice course.","It's a nice course.","Em português a frase pode começar com É. Em inglês, comece com It's."],
+["Is not my book.","It's not my book.","Não é o meu livro: o it não pode faltar."]
+],
+"drills":[
+["___ late. Goodnight!",["It's","Is","Are"]],
+["A: Is this my class? B: Yes, ___.",["it is","is it","is"]],
+["This is my new pen. ___ nice.",["It's","Is","Are"]],
+["Hello? Hi, ___ me, Nina!",["it's","is","I"]],
+["___ your homework? It's good!",["Is it","Is","It"]],
+["A: Room A? B: No, ___ Room B.",["it's","is","are"]],
+["Sorry, ___ not correct.",["it's","is","it"]],
+["___ cold here. Please don't open the door.",["It's","Is","Are"]],
+["A: Your name, please. B: ___ Leo.",["It's","Is","You're"]],
+["Please ___ worry. It's okay.",["don't","isn't","not"]],
+["___ a good example. Thank you!",["It's","Is","Am"]],
+["A: Is it your page? B: No, it ___.",["isn't","is","not"]]
+],
+"change":[
+{
+"do":["Make it a question.","Transforme em pergunta."],
+"items":[
+["It's late.",["Is it late?"]],
+["It's Room B.",["Is it Room B?"]],
+["It's your homework.",["Is it your homework?"]]
+]
+},
+{
+"do":["Say no.","Diga que não é."],
+"items":[
+["It's my pen.",["It isn't my pen.","It's not my pen."]],
+["It's correct.",["It isn't correct.","It's not correct."]],
+["It's cold here.",["It isn't cold here.","It's not cold here."]]
+]
+}
+],
+"oral":{
+"do":["Ask the question with Is it.","Faça a pergunta com Is it."],
+"items":[
+["It's late.","Is it late?","É tarde?"],
+["It's cold.","Is it cold?","Está frio?"],
+["It's Room A.","Is it Room A?","É a sala A?"],
+["It's your pen.","Is it your pen?","É a sua caneta?"],
+["It's correct.","Is it correct?","Está certo?"],
+["It's a good course.","Is it a good course?","É um bom curso?"],
+["It's my page.","Is it my page?","É a minha página?"],
+["It's from Brazil.","Is it from Brazil?","É do Brasil?"]
+]
+}
+}
+],
 "sound":{
 "name":"Stop at the last sound",
 "en":"When a word ends in a consonant sound, stop there. Do not add an extra vowel.",
 "pt":"Em português quase toda palavra termina em vogal, então a gente coloca um \"i\" no final sem perceber: \"naici\", \"gudi\". Em inglês, pare na última consoante. Pare ali mesmo: feche a boca (p, m), encoste a língua (t, d) ou corte o chiado (s), sem soltar vogal nenhuma depois. Cuidado: esse \"i\" pode transformar uma palavra em outra. Part é parte, party é festa.",
-"pairs":[["part","party"],["cook","cookie"],["eight","eighty"],["luck","lucky"],["hand","handy"],["need","needy"]],
+"pairs":[
+["part","party"],
+["cook","cookie"],
+["eight","eighty"],
+["luck","lucky"],
+["hand","handy"],
+["need","needy"]
+],
 "say":["Good.","Good luck, Nina!","Not bad, Leo.","Yeah, Mom, I'm okay. Good night!","Oh, good! Mom's pizza is here."]
 },
 "story":{
@@ -109,11 +316,373 @@
 ["Nina's new home is…",["nice","in Brazil","very big"],"A casa nova da Nina é…"],
 ["Where is Leo from?",["He's from here.","He's from Brazil.","He's from London."],"De onde o Leo é?"],
 ["What is the problem?",["Her name","Her door","Her home"],"Qual é o problema?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"announcement",
+"title":"Welcome to the course",
+"intro":["It is the first night of an English course. The secretary talks to all the new students. Find out: which room is your class in?","É a primeira noite de um curso de inglês. A secretária fala com todos os alunos novos. Descubra: em que sala é a sua turma?"],
+"people":{"Secretary":"kate"},
+"before":[
+["course","curso"],
+["group","grupo"],
+["room","sala"],
+["door","porta"],
+["form","formulário"]
+],
+"lines":[
+["Secretary","Good evening, and welcome to the course!","Boa noite, e bem-vindos ao curso!"],
+["Secretary","Is this okay? Yes? Good.","Está dando para ouvir? Sim? Ótimo."],
+["Secretary","Are you in Group One? Your class is here.","Você é do Grupo Um? Sua turma é aqui."],
+["Secretary","This is Room A. A, as in apple.","Esta é a sala A. A, de apple."],
+["Secretary","And your teacher is Mr. Lee. Hello, Mr. Lee!","E o professor de vocês é o sr. Lee. Olá, sr. Lee!"],
+["Secretary","Now, Group Two. Your teacher is Ms. Miller.","Agora, o Grupo Dois. A professora de vocês é a sra. Miller."],
+["Secretary","Your class is in Room E. E, as in egg.","A aula de vocês é na sala E. E, de egg."],
+["Secretary","One moment. Sorry! It's not Room E.","Um momento. Desculpem! Não é a sala E."],
+["Secretary","It's on the door, but it isn't correct.","Está escrito na porta, mas não está certo."],
+["Secretary","It's Room I. Please write it: I, as in ice.","É a sala I. Por favor, anotem: I, de ice."],
+["Secretary","Okay! Are you new here? This form is for you.","Muito bem! Você é novo aqui? Este formulário é para você."],
+["Secretary","Your name here, and your city here, please.","Seu nome aqui e sua cidade aqui, por favor."],
+["Secretary","You don't have a pen? No problem. Here you go.","Você não tem caneta? Sem problema. Aqui está."],
+["Secretary","Thank you, and have a nice evening!","Obrigada, e tenham uma boa noite!"],
+["Secretary","Oh, and the pen. It's my pen. My pen, please!","Ah, e a caneta. A caneta é minha. Minha caneta, por favor!"]
+],
+"gist":[
+["How many groups does the secretary talk to?",["Two","One","Five"],"Com quantos grupos a secretária fala?"],
+["What is the problem?",["A letter on a door","A bad teacher","A very big class"],"Qual é o problema?"]
+],
+"detail":[
+["Where is the class of Group One?",["In Room A","In Room E","In Room I"],"Onde é a aula do Grupo Um?",2,3],
+["Who is Mr. Lee?",["The teacher of Group One","The teacher of Group Two","A new student"],"Quem é o sr. Lee?",2,5],
+["Who is the teacher of Group Two?",["Ms. Miller","Mr. Lee","The secretary"],"Quem dá aula para o Grupo Dois?",4,6],
+["Where is the class of Group Two?",["In Room I","In Room E","In Room A"],"Onde é a aula do Grupo Dois?",6,9],
+["The form is for...",["a new student","Ms. Miller","Mr. Lee"],"Para quem é o formulário?",10,11],
+["Whose pen is it?",["It's the secretary's pen.","It's a student's pen.","It's Mr. Lee's pen."],"De quem é a caneta?",12,14]
+],
+"catch":[
+[0,"welcome to"],
+[4,"your teacher"],
+[8,"it isn't"],
+[9,"write it"],
+[10,"for you"],
+[13,"have a"]
+],
+"fast":[
+[9,"write it","rai-dit","O t entre duas vogais vira um som rápido, parecido com o nosso r de caro."],
+[10,"for you","fer-yu","For é fraco: o som de o quase some."],
+[13,"have a","ha-va","O a sozinho é fraco e gruda na palavra de antes."]
+],
+"talk":[
+["Are you a student or a teacher? What is your course?","Você é estudante ou professor? Qual é o seu curso?","I'm a student. My course is English, and it's very good. My teacher is nice.","Sou estudante. Meu curso é de inglês, e é muito bom. Meu professor é legal."],
+["What is your name? How do you spell it?","Qual é o seu nome? Como se escreve?","My name is Pedro. It's P, E, D, R, O. And my city is Recife.","Meu nome é Pedro. É P, E, D, R, O. E minha cidade é Recife."]
+]
+},
+{
+"kind":"at school",
+"title":"Is your name on the list?",
+"intro":["Maya is an English teacher tonight. She has a list with names, and Sam is not on the list. Find out why.","A Maya é professora de inglês esta noite. Ela tem uma lista de nomes, e o Sam não está na lista. Descubra por quê."],
+"people":{"Maya":"maya","Sam":"sam"},
+"before":[
+["list","lista"],
+["homework","lição de casa"],
+["page","página"],
+["Spanish","espanhol"],
+["hour","hora"]
+],
+"lines":[
+["Maya","Hello! Good evening. Are you a new student?","Olá! Boa noite. Você é um aluno novo?"],
+["Sam","Yes, I am. Hi! I'm Sam.","Sou, sim. Oi! Eu sou o Sam."],
+["Maya","Nice to meet you, Sam. I'm Maya, your teacher.","Prazer, Sam. Eu sou a Maya, sua professora."],
+["Maya","Your name, please. How do you spell it?","Seu nome, por favor. Como se escreve?"],
+["Sam","It's S, A, M.","É S, A, M."],
+["Maya","F, A, M?","F, A, M?"],
+["Sam","No, S! S, as in sorry.","Não, S! S, de sorry."],
+["Maya","Oh! Sorry, Sam. S, A, M.","Ah! Desculpa, Sam. S, A, M."],
+["Maya","Hmm. It's not on the list.","Hum. Não está na lista."],
+["Sam","Not on the list? But this is my homework!","Não está na lista? Mas esta é a minha lição de casa!"],
+["Maya","Okay. Is this page one?","Certo. Esta é a página um?"],
+["Sam","Yes! Hola. Buenos días. Is it good?","É! Hola. Buenos días. Está boa?"],
+["Maya","Sam, it's very good. But it's Spanish.","Sam, está muito boa. Mas é espanhol."],
+["Sam","Yes. It's a Spanish course!","É. É um curso de espanhol!"],
+["Maya","No, this is English. Spanish is in Room B.","Não, aqui é inglês. Espanhol é na sala B."],
+["Sam","Oh, no! Excuse me! Am I late?","Ah, não! Com licença! Estou atrasado?"],
+["Maya","Yes. You're one hour late, Sam.","Está. Você está uma hora atrasado, Sam."],
+["Sam","Okay. Thank you! See you later!","Tudo bem. Obrigado! Até mais tarde!"]
+],
+"gist":[
+["Why isn't Sam on the list?",["He is in the wrong class.","He is not a student.","The list is very old."],"Por que o Sam não está na lista?"],
+["What is Maya like?",["She is nice to Sam.","She is not nice to Sam.","She is a new student."],"Como é a Maya?"]
+],
+"detail":[
+["Who is Maya?",["The teacher","A new student","Sam's friend"],"Quem é a Maya?",0,2],
+["What is the first letter of his name?",["It's S.","It's F.","It's M."],"Qual é a primeira letra do nome dele?",3,7],
+["What is not on the list?",["Sam's name","Maya's name","Page one"],"O que não está na lista?",7,9],
+["Sam's homework is...",["good, but in Spanish","bad, but in English","not here"],"A lição de casa do Sam é...",9,12],
+["Where is the Spanish class?",["In Room B","In Room S","On page one"],"Onde é a aula de espanhol?",13,14],
+["What is the last problem?",["He's late.","He's cold.","He's lost."],"Qual é o último problema?",15,17]
+],
+"catch":[
+[0,"Are you a"],
+[3,"spell it"],
+[8,"on the list"],
+[12,"it's very"],
+[13,"It's a"],
+[15,"Am I"]
+],
+"fast":[
+[3,"spell it","spe-lit","O l de spell gruda em it: fala-se como uma palavra só."],
+[6,"as in","a-zin","As é fraco, e o som de z do fim gruda em in."],
+[15,"Am I","a-mai","Am e I saem juntas: o m passa para o I."]
+],
+"talk":[
+["Is your class big or small? Is your teacher nice?","Sua turma é grande ou pequena? Seu professor é legal?","My class is not big. It's a small group, and my teacher is very nice.","Minha turma não é grande. É um grupo pequeno, e meu professor é muito legal."],
+["What is on your list for today?","O que tem na sua lista de hoje?","English, coffee and my homework. It's a good list!","Inglês, café e minha lição de casa. É uma boa lista!"]
+]
+}
+],
+"reading":{
+"kind":"form",
+"title":"One form, one dog",
+"voice":"maya",
+"text":[
+["Name of the course: English, Group Two.","Nome do curso: inglês, Grupo Dois."],
+["First name: Biscuit. Family name: Garcia.","Nome: Biscuit. Sobrenome: Garcia."],
+["City: I am from Brazil, from Salvador. But this is my city now.","Cidade: Sou do Brasil, de Salvador. Mas agora esta é a minha cidade."],
+["A note about you: Hi! My English isn't very good, sorry. I am a student. My dog is my friend. He is small, and he is very interested in pizza and in my homework.","Um recado sobre você: Oi! Meu inglês não é muito bom, desculpa. Sou estudante. Meu cachorro é meu amigo. Ele é pequeno e tem muito interesse em pizza e na minha lição de casa."],
+["Note from the secretary: Thank you for the form. Your teacher is Ms. Miller, and your class is in Room I. But Biscuit? It is a very nice name. Is it your name, or is it the name of your dog? Please write your name here.","Recado da secretaria: Obrigada pelo formulário. Sua professora é a sra. Miller, e sua aula é na sala I. Mas Biscuit? É um nome muito legal. É o seu nome ou é o nome do seu cachorro? Por favor, escreva o seu nome aqui."],
+["Oh, no! Sorry! Biscuit is my dog. My name is Diana. D, I, A, N, A. Please say hello to Ms. Miller. Biscuit says hello too!","Ah, não! Desculpa! Biscuit é o meu cachorro. Meu nome é Diana. D, I, A, N, A. Por favor, mande um oi para a sra. Miller. O Biscuit também manda um oi!"]
+],
+"before":[
+["first name","nome"],
+["family name","sobrenome"],
+["dog","cachorro"],
+["small","pequeno"],
+["secretary","secretária"],
+["says hello","manda um oi"]
+],
+"gist":[
+["What is this?",["A form for an English course","A letter from a friend","A page from a book"],"O que é isto?"],
+["What is not correct on the form?",["The first name","The city","The course"],"O que não está certo no formulário?"]
+],
+"detail":[
+["Where is Diana from?",["Salvador","Recife","London"],"De onde a Diana é?",2],
+["What is Biscuit?",["A small dog","A big dog","A new student"],"O que é o Biscuit?",3],
+["Is her English very good?",["No, it isn't very good.","Yes, it is very good.","She is an English teacher."],"O inglês dela é muito bom?",3],
+["Who is Ms. Miller?",["The teacher","The secretary","A friend from Salvador"],"Quem é a sra. Miller?",4],
+["Where is the class?",["In Room I","In Room A","In Salvador"],"Onde é a aula?",4],
+["\"Is it your name?\" What is \"it\"?",["Biscuit","Diana","Miller"],"\"Is it your name?\" O que é \"it\"?",4],
+["Diana says sorry. Why?",["Her dog's name is on the form.","Her dog is in the class.","Her homework is not good."],"A Diana pede desculpa. Por quê?",5]
+],
+"truth":[
+["Diana is in Group Two.","A Diana está no Grupo Dois.","true","Está no começo do formulário: English, Group Two."],
+["Her city now is Salvador.","A cidade dela agora é Salvador.","false","Ela é de Salvador, mas agora mora em outra cidade: this is my city now."],
+["The secretary is from Brazil.","A secretária é do Brasil.","not said","O texto não diz de onde a secretária é."],
+["Biscuit is interested in pizza.","O Biscuit tem interesse em pizza.","true","Diana escreve: he is very interested in pizza."],
+["The secretary thinks that Biscuit is a bad name.","A secretária acha que Biscuit é um nome ruim.","false","Ela escreve: It is a very nice name."]
+],
+"guess":[
+["now",2,["agora","amanhã","nunca"]],
+["friend",3,["amigo","professor","vizinho"]],
+["Room",4,["sala","rua","nome"]],
+["too",5,["também","talvez","nunca"]]
+],
+"talk":[
+["What is your first name, and what is your family name?","Qual é o seu nome, e qual é o seu sobrenome?","My first name is Carla, and my family name is Souza. S, O, U, Z, A.","Meu nome é Carla, e meu sobrenome é Souza. S, O, U, Z, A."],
+["Is your English good?","O seu inglês é bom?","It isn't very good now, but my course is good and my teacher is very nice!","Agora não é muito bom, mas meu curso é bom e meu professor é muito legal!"]
+]
+},
+"writing":{
+"kind":"form",
+"title":["A form for a new course","A ficha de um curso novo"],
+"situation":["Rafael is new in a music course. He writes his name and a short note on the form for the teacher.","O Rafael é novo num curso de música. Ele escreve o nome e um recado curto na ficha para a professora."],
+"model":[
+["Say hello and give your name.","Diga oi e escreva o seu nome.","Hello, Ms. Carter! My name is Rafael, R, A, F, A, E, L. My family name is Lima."],
+["Say where you are from and what you are.","Diga de onde você é e o que você faz.","I'm from Brazil, from Curitiba, and I'm a student."],
+["Write one or two sentences about you.","Escreva uma ou duas frases sobre você.","I'm very interested in music. My guitar is very old, but it's good!"],
+["Say thank you and goodbye.","Agradeça e se despeça.","Thank you, and have a nice day!"]
+],
+"modelPt":"Olá, sra. Carter! Meu nome é Rafael, R, A, F, A, E, L. Meu sobrenome é Lima. Sou do Brasil, de Curitiba, e sou estudante. Tenho muito interesse em música. Meu violão é muito velho, mas é bom! Obrigado, e tenha um bom dia!",
+"phrases":[
+["My name is...","Meu nome é..."],
+["My family name is...","Meu sobrenome é..."],
+["I'm from Brazil, from...","Sou do Brasil, de..."],
+["I'm a student.","Sou estudante."],
+["I'm interested in...","Tenho interesse em..."],
+["I'm new here.","Acabei de chegar aqui."],
+["This is my first course.","Este é o meu primeiro curso."],
+["Have a nice day!","Tenha um bom dia!"]
+],
+"correct":[
+["My name Rafael.",["My name is Rafael.","My name's Rafael."],"Falta o verbo: my name is."],
+["Is a good course.",["It's a good course.","This is a good course.","That's a good course."],"A frase precisa de it antes de is."],
+["I'm from the Brazil.",["I'm from Brazil."],"Brasil em inglês não leva artigo: from Brazil."],
+["I'm student.",["I'm a student."],"Antes de uma profissão ou ocupação no singular, use a ou an."],
+["I'm interested on music.",["I'm interested in music."],"Interested pede in."],
+["Not write here, please.",["Don't write here, please.","Please don't write here.","Do not write here, please.","Please do not write here."],"Para dizer não faça, use Don't."]
+],
+"change":[
+{
+"do":["Make it a question.","Faça a pergunta."],
+"items":[
+["You are a student.",["Are you a student?"]],
+["He is a teacher.",["Is he a teacher?"]],
+["It is your first course.",["Is it your first course?"]]
+]
+},
+{
+"do":["Make one sentence with and.","Faça uma frase só com and."],
+"items":[
+["I'm Rafael. I'm from Brazil.",["I'm Rafael and I'm from Brazil.","I'm Rafael and from Brazil."]],
+["My class is good. My teacher is nice.",["My class is good and my teacher is nice."]],
+["I'm a student. I'm interested in music.",["I'm a student and I'm interested in music.","I'm a student and interested in music."]]
+]
+}
+],
+"plan":[
+["What is your first name? What is your family name?","Qual é o seu nome? Qual é o seu sobrenome?"],
+["What is your city?","Qual é a sua cidade?"],
+["Are you a student, a teacher, a mom, a dad?","Você é estudante, professor, mãe, pai?"],
+["What are you interested in: music, books, pizza?","Você tem interesse em quê: música, livros, pizza?"]
+],
+"task":["You are new in an English course. Write a note for your teacher: your name, your city, and two sentences about you.","Você acabou de entrar num curso de inglês. Escreva um recado para o seu professor: seu nome, sua cidade e duas frases sobre você."],
+"length":[25,50],
+"use":["My name is","I'm from","I'm a","interested in","thank you"],
+"check":[
+["Is your name on the note?","O seu nome está no recado?"],
+["Is there a verb in every sentence: am, is, are?","Toda frase tem um verbo: am, is, are?"],
+["Do Brazil and your city start with a big letter?","Brazil e a sua cidade começam com letra maiúscula?"],
+["Is there a or an before student, teacher, dog?","Tem a ou an antes de student, teacher, dog?"],
+["Is there a hello and a goodbye?","Tem um oi e uma despedida?"]
+],
+"sample":"Good evening!\n\nMy name is Luana, and my family name is Reis. I'm from Brazil, from Belo Horizonte. I'm a mom and I'm a student too. I'm interested in books and in good coffee.\n\nThank you, and see you later!",
+"samplePt":"Boa noite!\n\nMeu nome é Luana e meu sobrenome é Reis. Sou do Brasil, de Belo Horizonte. Sou mãe e também sou estudante. Tenho interesse em livros e em bom café.\n\nObrigada, e até mais tarde!"
+},
+"conversations":[
+{
+"title":["At the desk of the school","Na secretaria da escola"],
+"partner":"grace",
+"name":"Secretary",
+"as":"Marcos",
+"place":["You are at the desk of a language school. It is your first day.","Você está na secretaria de uma escola de idiomas. É o seu primeiro dia."],
+"goal":["Give your name, spell it, and find your room.","Dê o seu nome, soletre e descubra a sua sala."],
+"turns":[
+["Good evening! Are you a new student?","Boa noite! Você é um aluno novo?",["Say yes. Say good evening too.","Diga que sim. Diga boa noite também."],"Good evening! Yes, I am.","Boa noite! Sou, sim."],
+["Welcome! What's your name, please?","Bem-vindo! Qual é o seu nome, por favor?",["Say your name.","Diga o seu nome."],"My name is Marcos.","Meu nome é Marcos."],
+["Nice name! How do you spell it?","Que nome legal! Como se escreve?",["Spell your name.","Soletre o seu nome."],"It's M, A, R, C, O, S.","É M, A, R, C, O, S."],
+["One moment. Sorry, one more time, please.","Um momento. Desculpe, mais uma vez, por favor.",["Say no problem and spell it again.","Diga que não tem problema e soletre de novo."],"No problem. M, A, R, C, O, S.","Sem problema. M, A, R, C, O, S."],
+["Thank you! And where are you from?","Obrigada! E de onde você é?",["Say your country and your city.","Diga o seu país e a sua cidade."],"I'm from Brazil, from Recife.","Sou do Brasil, de Recife."],
+["Nice! Is it your first English course?","Que legal! É o seu primeiro curso de inglês?",["Answer yes or no. Say how your English is.","Responda sim ou não. Diga como é o seu inglês."],"Yes, it is. My English isn't very good. Sorry!","É, sim. Meu inglês não é muito bom. Desculpe!"],
+["Okay! Your teacher is Mr. Lee.","Certo! Seu professor é o sr. Lee.",["You don't know the room. Ask: is it Room A?","Você não sabe a sala. Pergunte: é a sala A?"],"Thank you. Excuse me, is it Room A?","Obrigado. Com licença, é a sala A?"],
+["Yes, it is. This door here. It's a bit late!","É, sim. Esta porta aqui. Está um pouco tarde!",["Say sorry, thank her and say goodbye.","Peça desculpa, agradeça e se despeça."],"Oh, sorry! Thank you. Have a nice evening!","Ah, desculpe! Obrigado. Tenha uma boa noite!"]
+],
+"end":["You too! Bye!","Você também! Tchau!"]
+},
+{
+"title":["One book for two","Um livro para dois"],
+"partner":"sam",
+"name":"Sam",
+"as":"Julia",
+"place":["You are in class. You and Sam are a pair, but you have only one book.","Você está na aula. Você e o Sam são uma dupla, mas só têm um livro."],
+"goal":["Work with Sam. Ask when you do not understand.","Trabalhe com o Sam. Pergunte quando não entender."],
+"turns":[
+["Hi! I'm Sam. Are we a pair?","Oi! Eu sou o Sam. A gente é uma dupla?",["Say hello, say yes and say your name.","Diga oi, diga que sim e diga o seu nome."],"Hi, Sam! Yes, we are. I'm Julia.","Oi, Sam! É, sim. Eu sou a Julia."],
+["Nice to meet you! Is this your book?","Prazer! Este livro é seu?",["Say no. It is the teacher's book.","Diga que não. É o livro da professora."],"Nice to meet you too. No, it's the teacher's book.","O prazer é meu. Não, é o livro da professora."],
+["Okay, one book for two. No problem!","Tudo bem, um livro para dois. Sem problema!",["Ask what page it is.","Pergunte que página é."],"Excuse me, what page is it?","Com licença, que página é?"],
+["It's page fifteen.","É a página quinze.",["You don't understand. Ask him to say it again.","Você não entende. Peça para ele repetir."],"Sorry? One more time, please.","Como? Mais uma vez, por favor."],
+["Page fifteen. One, five. Here!","Página quinze. Um, cinco. Aqui!",["Say okay and thank him.","Diga que tudo bem e agradeça."],"Oh, okay! Thank you, Sam.","Ah, tudo bem! Obrigada, Sam."],
+["The first sentence is: Is late. Is it correct?","A primeira frase é: Is late. Está certo?",["Say no. Say the correct sentence.","Diga que não. Diga a frase certa."],"No, it isn't. It's late.","Não, não está. É It's late."],
+["Late? Oh, no! My bus!","Tarde? Ah, não! Meu ônibus!",["Say don't worry. It's only the example.","Diga para ele não se preocupar. É só o exemplo."],"Don't worry! It's the example in the book.","Não se preocupe! É o exemplo do livro."],
+["Oh! Okay. You're a very good teacher!","Ah! Tudo bem. Você ensina muito bem!",["Say thank you. Say something nice to Sam.","Agradeça. Diga algo legal para o Sam."],"Thank you! And you're a good student.","Obrigada! E você é um bom aluno."]
+],
+"end":["Thanks! See you later!","Valeu! Até mais tarde!"]
+}
+],
+"fluency":{
+"questions":[
+["What's your name?","Qual é o seu nome?","My name is Bruno.","Meu nome é Bruno."],
+["How are you today?","Como você está hoje?","I'm fine, thanks. And you?","Estou bem, obrigado. E você?"],
+["Where are you from?","De onde você é?","I'm from Brazil, from Salvador.","Sou do Brasil, de Salvador."],
+["How do you spell your first name?","Como se escreve o seu nome?","It's B, R, U, N, O.","É B, R, U, N, O."],
+["Are you a student?","Você é estudante?","Yes, I am. I'm a new student.","Sou, sim. Sou estudante e comecei agora."],
+["Is your teacher nice?","O seu professor é legal?","Yes, he's very nice.","É, ele é muito legal."],
+["Is it late in your city now?","Está tarde na sua cidade agora?","No, it isn't. It's morning here.","Não, não está. Aqui é de manhã."],
+["Is your English course good?","O seu curso de inglês é bom?","Yes! It's a very good course.","É! É um curso muito bom."]
+],
+"talk":{
+"topic":["Hello, this is me!","Oi, este sou eu!"],
+"points":[
+["Your name, and how you spell it","Seu nome e como se escreve"],
+["Your country and your city","Seu país e sua cidade"],
+["Your class or your work","Sua turma ou seu trabalho"],
+["Your family or a friend","Sua família ou um amigo"]
+],
+"useful":[
+["Hi, everybody!","Oi, pessoal!"],
+["My first name is...","Meu nome é..."],
+["This is my first...","Este é o meu primeiro..."],
+["It's a bit...","É um pouco..."],
+["Have a nice day!","Tenham um bom dia!"]
+],
+"model":"Hi, everybody! My first name is Bruno. It's B, R, U, N, O. My family name is Alves. I'm from Brazil, from Salvador. I'm a student in Group One, and this is my first English course. My teacher is Ms. Miller. My friend Marcos is in my class too. He's very good! My English isn't very good now, but don't worry. It's only the first day! Thank you, and have a nice day!",
+"modelPt":"Oi, pessoal! Meu nome é Bruno. É B, R, U, N, O. Meu sobrenome é Alves. Sou do Brasil, de Salvador. Sou aluno do Grupo Um, e este é o meu primeiro curso de inglês. Minha professora é a sra. Miller. Meu amigo Marcos também está na minha turma. Ele é muito bom! Meu inglês não é muito bom agora, mas não se preocupem. É só o primeiro dia! Obrigado, e tenham um bom dia!"
+}
+},
 "speak":{
-"teen":{"task":"It's your first day at a new school. Say hello to a student.","pt":"É seu primeiro dia numa escola nova. Diga oi para um aluno.","ask":["Hey! What's your name?","Nice to meet you! Where are you from?","How are you today?"],"model":"Hi! Good morning! I'm Ana. Nice to meet you! I'm from Brazil, from São Paulo. I'm good, thanks. This is my first day here. And you? What's your name?","askPt":["Oi! Qual é o seu nome?","Prazer! De onde você é?","Como você está hoje?"],"modelPt":"Oi! Bom dia! Eu sou a Ana. Prazer! Sou do Brasil, de São Paulo. Estou bem, obrigada. Este é o meu primeiro dia aqui. E você? Qual é o seu nome?"},
-"adult":{"task":"You are at work. Say hello to a new person.","pt":"Você está no trabalho. Diga oi para alguém que acabou de chegar.","ask":["Good morning! What's your name?","Nice to meet you. Are you from here?","And how are you today?"],"model":"Good morning! My name is Paulo. Nice to meet you! No, I'm not from here. I'm from Brazil, from Curitiba. I'm fine, thank you. And you? How are you?","askPt":["Bom dia! Qual é o seu nome?","Prazer. Você é daqui?","E como você está hoje?"],"modelPt":"Bom dia! Meu nome é Paulo. Prazer! Não, não sou daqui. Sou do Brasil, de Curitiba. Estou bem, obrigado. E você? Como está?"},
+"teen":{
+"task":"It's your first day at a new school. Say hello to a student.",
+"pt":"É seu primeiro dia numa escola nova. Diga oi para um aluno.",
+"ask":["Hey! What's your name?","Nice to meet you! Where are you from?","How are you today?"],
+"model":"Hi! Good morning! I'm Ana. Nice to meet you! I'm from Brazil, from São Paulo. I'm good, thanks. This is my first day here. And you? What's your name?",
+"askPt":["Oi! Qual é o seu nome?","Prazer! De onde você é?","Como você está hoje?"],
+"modelPt":"Oi! Bom dia! Eu sou a Ana. Prazer! Sou do Brasil, de São Paulo. Estou bem, obrigada. Este é o meu primeiro dia aqui. E você? Qual é o seu nome?"
+},
+"adult":{
+"task":"You are at work. Say hello to a new person.",
+"pt":"Você está no trabalho. Diga oi para alguém que acabou de chegar.",
+"ask":["Good morning! What's your name?","Nice to meet you. Are you from here?","And how are you today?"],
+"model":"Good morning! My name is Paulo. Nice to meet you! No, I'm not from here. I'm from Brazil, from Curitiba. I'm fine, thank you. And you? How are you?",
+"askPt":["Bom dia! Qual é o seu nome?","Prazer. Você é daqui?","E como você está hoje?"],
+"modelPt":"Bom dia! Meu nome é Paulo. Prazer! Não, não sou daqui. Sou do Brasil, de Curitiba. Estou bem, obrigado. E você? Como está?"
+},
 "role":["a new neighbor","a friendly person who lives in the same building","say hello, give your name, say where you are from, and say goodbye"]
 },
-"write":["Write a short message to your new neighbor.","Escreva uma mensagem curta para o seu novo vizinho.","Hi! My name is Ana. I'm from Brazil. This is my new home. Nice to meet you! See you!","Oi! Meu nome é Ana. Sou do Brasil. Esta é a minha casa nova. Prazer! Até mais!"]
+"write":["Write a short message to your new neighbor.","Escreva uma mensagem curta para o seu novo vizinho.","Hi! My name is Ana. I'm from Brazil. This is my new home. Nice to meet you! See you!","Oi! Meu nome é Ana. Sou do Brasil. Esta é a minha casa nova. Prazer! Até mais!"],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Number seventeen",
+"voice":"nina",
+"sofar":["This is the story of Ella, her first job and a yellow umbrella.","Esta é a história da Ella, do primeiro emprego dela e de um guarda-chuva amarelo."],
+"text":[
+["Hello! I'm Ella. I'm nineteen, and this is my first job. It's Monday, it's June, and it's raining. I'm in a bus station, in a lost-and-found office. Is it a nice office? No. It's wet coats, bags and oranges.","Oi! Eu sou a Ella. Tenho dezenove anos, e este é o meu primeiro emprego. É segunda, é junho, e está chovendo. Estou numa rodoviária, num setor de achados e perdidos. É um escritório bonito? Não. É casaco molhado, bolsa e laranja."],
+["My boss is Mrs. Stone. Is she nice? Hmm. Oranges, oranges, oranges: this is Mrs. Stone.","Minha chefe é a sra. Stone. Ela é legal? Hum. Laranja, laranja, laranja: essa é a sra. Stone."],
+["\"Your name, please?\"","\"Seu nome, por favor?\""],
+["\"I'm Ella. Hello, Mrs. Stone! Nice to meet you.\"","\"Sou a Ella. Olá, sra. Stone! Muito prazer.\""],
+["\"Ella, this is your pen, and this is your book. A new thing in the office? Note it. And please, no open umbrellas in my office.\"","\"Ella, esta é a sua caneta, e este é o seu livro. Uma coisa nova no setor? Anote. E, por favor, nada de guarda-chuva aberto no meu escritório.\""],
+["\"No umbrella?\"","\"Guarda-chuva não?\""],
+["\"Not one.\"","\"Nem um.\""],
+["\"Okay, Mrs. Stone. Yes. No umbrella. Thank you!\"","\"Está bem, sra. Stone. Sim. Nada de guarda-chuva. Obrigada!\""],
+["It's six. Bye, office! Goodnight, oranges! See you in the morning! Hey, what's this? It's a yellow umbrella, by my door. It's wet.","Seis horas. Tchau, escritório! Boa noite, laranjas! Até de manhã! Ei, o que é isso? É um guarda-chuva amarelo, perto da minha porta. Está molhado."],
+["\"Mrs. Stone! Excuse me! An umbrella!\"","\"Sra. Stone! Com licença! Um guarda-chuva!\""],
+["She sees it, and she stops. No orange. She looks and looks at her picture: the sea.","Ela vê. Ela para. Nada de laranja. Ela olha e olha para o quadro dela: o mar."],
+["\"Number fifty-two. Note it. Goodnight.\"","\"Número cinquenta e dois. Anote. Boa noite.\""],
+["I note it. And the handle? Click, click. In the handle is a little key, number seventeen.","Eu anoto. E o cabo? Clique, clique. No cabo tem uma chavinha, número dezessete."]
+],
+"words":[
+["yellow umbrella","guarda-chuva amarelo","a thing in the color of a banana that you use in the rain"],
+["lost-and-found office","achados e perdidos","the room for things that people lose"],
+["bus station","rodoviária","the place where buses arrive and leave"],
+["wet coats","casacos molhados","warm clothes with a lot of water on them"],
+["handle","cabo","the part that you hold in your hand"],
+["little key","chavinha","a small metal thing that opens a door"]
+],
+"quiz":[
+["Where does Ella work?",["In a bus station office","In a shop for umbrellas","In a school by the sea"],"Onde a Ella trabalha?",0],
+["What does Mrs. Stone not want in her office?",["An open umbrella","A wet coat","An old bag"],"O que a sra. Stone não quer no escritório dela?",4],
+["Where is the yellow umbrella at six?",["Next to the door","Under a chair","In an old bag"],"Onde está o guarda-chuva amarelo às seis?",8],
+["What does Mrs. Stone do when she sees it?",["She looks at a picture","She opens the umbrella","She takes it home"],"O que a sra. Stone faz quando o vê?",10],
+["What is in the handle?",["A little key","A little pen","A little picture"],"O que há no cabo?",12]
+],
+"next":["What does key number seventeen open?","O que a chave número dezessete abre?"]
+}
 }

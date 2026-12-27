@@ -1,6 +1,12 @@
 {
 "id":"a1-02",
-"can":[["ask and answer where someone is from","perguntar e responder de onde alguém é"],["ask who a person is","perguntar quem é uma pessoa"],["talk about your city and country","falar da sua cidade e do seu país"]],
+"voices":{"x17":"leo","ea":"leo","fb3":"nina","x62":"george","wa":"sam","fm":"nina"},
+"can":[
+["ask and answer where someone is from","perguntar e responder de onde alguém é"],
+["ask who a person is","perguntar quem é uma pessoa"],
+["talk about your city and country","falar da sua cidade e do seu país"]
+],
+"first":29,
 "words":[
 ["what","o que, qual","What is your name?","Qual é o seu nome?"],
 ["where","onde","Where is Leo? Is he here?","Onde está o Leo? Ele está aqui?"],
@@ -30,7 +36,44 @@
 ["too","também","I'm from Recife. My friend is too.","Eu sou de Recife. Meu amigo também é."],
 ["boy","menino","The boy is my brother.","O menino é meu irmão."],
 ["girl","menina, moça","She is a girl from Canada.","Ela é uma menina do Canadá."],
-["guy","cara, rapaz, homem","Leo is a great guy.","O Leo é um cara ótimo."]
+["guy","cara, rapaz, homem","Leo is a great guy.","O Leo é um cara ótimo."],
+["American","americano","Hot dogs in New York? Very American!","Cachorro-quente em Nova York? Muito americano!"],
+["French","francês","She's from Paris. She's French.","Ela é de Paris. Ela é francesa."],
+["Italian","italiano","Pizza in Rome? Now that's Italian!","Pizza em Roma? Isso sim é italiano!"],
+["Japanese","japonês","I live in Tokyo. My friends are Japanese.","Eu moro em Tóquio. Meus amigos são japoneses."],
+["Chinese","chinês","He's from Beijing, so he's Chinese.","Ele é de Pequim, então ele é chinês."],
+["British","britânico","Tea, tea, tea! You're so British!","Chá, chá, chá! Você é tão britânico!"],
+["German","alemão","My new friend from Berlin is German.","Meu novo amigo de Berlim é alemão."],
+["Spanish","espanhol","\"Hola\" is a Spanish word, not Italian!","\"Hola\" é uma palavra espanhola, não italiana!"],
+["Russian","russo","Is he Russian? Yes, he's from Moscow.","Ele é russo? É, ele é de Moscou."],
+["Indian","indiano","She's from Delhi. She's Indian.","Ela é de Delhi. Ela é indiana."],
+["Canadian","canadense","Are you American? No, I'm Canadian, from Toronto.","Você é americano? Não, sou canadense, de Toronto."],
+["capital","capital","Brasília is the capital of Brazil, not Rio!","Brasília é a capital do Brasil, não o Rio!"],
+["pilot","piloto de avião","The airplane is very old. Who's the pilot?","O avião é muito velho. Quem é o piloto?"],
+["waiter","garçom","He's our waiter. A coffee, please!","Ele é o nosso garçom. Um café, por favor!"],
+["waitress","garçonete","The waitress has our pizzas. Thank you, Anna!","A garçonete está com as nossas pizzas. Obrigada, Anna!"],
+["chef","chef de cozinha","Great pizza! Who's the chef in the kitchen?","Que pizza ótima! Quem é o chef na cozinha?"],
+["secretary","secretária, secretário","The school secretary has your form.","A secretária da escola está com o seu formulário."],
+["worker","trabalhador, funcionário","That guy is a very good factory worker.","Aquele cara é um ótimo operário de fábrica."],
+["actress","atriz","She's a great actress. I love her movies!","Ela é uma ótima atriz. Eu amo os filmes dela!"],
+["singer","cantor, cantora","What a voice! That singer is great!","Que voz! Esse cantor é ótimo!"],
+["writer","escritor","He's a writer. This is his new book.","Ele é escritor. Este é o livro novo dele."],
+["scientist","cientista","I'm a scientist in a big lab.","Sou cientista em um laboratório grande."],
+["famous","famoso","That man is really famous! Who is he?","Aquele homem é muito famoso! Quem é ele?"],
+["adult","adulto","You're ten. You're not an adult!","Você tem dez anos. Você não é adulto!"],
+["north","norte","Belém is in the north of Brazil.","Belém fica no norte do Brasil."],
+["south","sul","Porto Alegre is in the south of Brazil.","Porto Alegre fica no sul do Brasil."],
+["east","leste","The sun comes up in the east.","O sol nasce no leste."],
+["west","oeste","The sun goes down in the west.","O sol se põe no oeste."],
+["visitor","visitante","Hello! Are you a new visitor here?","Olá! Você é um visitante novo aqui?"],
+["foreign","estrangeiro","That's not Portuguese. Is it a foreign word?","Isso não é português. É uma palavra estrangeira?"],
+["roommate","colega de quarto","This is Bia, my new roommate.","Esta é a Bia, minha nova colega de quarto."],
+["male","do sexo masculino, macho","Is your cat a boy? Yes, he's male.","Seu gato é menino? É, ele é macho."],
+["female","do sexo feminino, fêmea","Is your dog a girl? Yes, she's female.","Sua cachorra é menina? É, ela é fêmea."],
+["nice to meet you","prazer em conhecer você","I'm George. Nice to meet you!","Eu sou o George. Prazer em conhecer você!"],
+["what about you","e você?","I'm from Recife. What about you?","Eu sou de Recife. E você?"],
+["me too","eu também","I love pizza. Me too!","Eu amo pizza. Eu também!"],
+["what do you do","o que você faz (trabalho)","So, what do you do? Are you a chef?","E aí, o que você faz? Você é chef?"]
 ],
 "chunks":[
 ["Where are you from?","De onde você é?"],
@@ -66,12 +109,20 @@
 ["Where is Grace from?",["England","Brazil","Canada"],"De onde a Grace é?"],
 ["What is the noise?",["It's Leo.","It's a cat.","It's Grace."],"O que é o barulho?"],
 ["Who lives in apartment two?",["Nina","Leo","Grace"],"Quem mora no apartamento dois?"]
-]},
+]
+},
 "pattern":{
 "name":"What's, Where are, Who's, Is she",
 "en":"To ask a question, put am, is or are before the person or thing. Question words go first: What's, Where are, Who's, How is.",
 "pt":"Em português a gente pergunta só mudando o tom: \"Ela é sua amiga?\". Em inglês a ordem muda: o verbo vai para a frente, Is she your friend? Quando tem palavra de pergunta, ela vem em primeiro: Where are you from? Na fala, what is vira what's e who is vira who's.",
-"table":[["What's his name?","Qual é o nome dele?"],["Where's your mom?","Cadê a sua mãe?"],["Who's that man?","Quem é aquele homem?"],["Is she your friend?","Ela é sua amiga?"],["Are they from Brazil?","Eles são do Brasil?"],["How is the city?","Que tal a cidade?"]],
+"table":[
+["What's his name?","Qual é o nome dele?"],
+["Where's your mom?","Cadê a sua mãe?"],
+["Who's that man?","Quem é aquele homem?"],
+["Is she your friend?","Ela é sua amiga?"],
+["Are they from Brazil?","Eles são do Brasil?"],
+["How is the city?","Que tal a cidade?"]
+],
 "traps":[
 ["Where you are, Davi?","Where are you, Davi?","O verbo be vem antes de you na pergunta. A ordem do português engana."],
 ["Is from Recife?","Is she from Recife?","Em português a pergunta pode ser só \"É de Recife?\". Em inglês precisa dizer quem: he, she ou it."],
@@ -88,12 +139,150 @@
 ["Leo and Grace? ___ my friends.",["They're","He's","She's"]],
 ["A: Are you new here? B: Yes, ___.",["I am","you is","I are"]],
 ["Where ___ the boy?",["is","are","am"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"She's a young Japanese chef.",
+"en":"Words like new, famous or Japanese come before the person or thing: a famous singer. They never take an s: two famous singers. Countries and nationalities start with a capital letter.",
+"pt":"Em português dizemos um chef japonês: primeiro a pessoa, depois como ela é. Em inglês é o contrário: a Japanese chef. Essa palavra que descreve nunca vai para o plural nem muda para o feminino: a French waiter, a French waitress, two French waiters. Nacionalidade se escreve sempre com letra maiúscula. E cuidado com an antes de vogal: an Italian singer.",
+"table":[
+["She's a young Japanese chef.","Ela é uma jovem chef japonesa."],
+["He's a British pilot.","Ele é um piloto britânico."],
+["She's an Italian singer.","Ela é uma cantora italiana."],
+["We have a new Russian roommate.","Temos um novo colega de quarto russo."],
+["They're famous American writers.","Eles são escritores americanos famosos."],
+["It's a great old city.","É uma ótima cidade antiga."],
+["He isn't a foreign visitor.","Ele não é um visitante estrangeiro."]
+],
+"traps":[
+["He's a waiter French.","He's a French waiter.","A nacionalidade vem antes da profissão, ao contrário do português."],
+["They're Canadians scientists.","They're Canadian scientists.","A palavra que descreve não vai para o plural. Só scientists leva s."],
+["She's a Germany actress.","She's a German actress.","Germany é o país. Para a nacionalidade, use German."]
+],
+"drills":[
+["She's ___.",["a Chinese doctor","a doctor Chinese","Chinese doctor"]],
+["Grace is ___ woman.",["a British","British a","an British"]],
+["A: Who's that? B: He's ___ singer.",["an Italian","a Italian","Italian an"]],
+["They're ___ actresses.",["famous","famouses","a famous"]],
+["My two roommates are ___.",["German","a German","Germany"]],
+["Is he ___? No, he's a waiter.",["a famous writer","a writer famous","famous a writer"]],
+["Look! Two ___ pilots.",["Japanese","Japaneses","Japan"]],
+["My new teacher is from ___.",["Canada","Canadian","a Canadian"]],
+["A: Is Priya from India? B: Yes, she's ___.",["Indian","India","an India"]],
+["It's ___ city. I love it here!",["a great old","a old great","great a old"]],
+["___ worry, the new chef is very nice.",["Don't","Not","No"]],
+["A: Is it a Spanish name? B: Yes, ___.",["it is","is it","it's"]]
+],
+"change":[
+{
+"do":["Make one sentence.","Junte em uma frase só."],
+"items":[
+["He's a chef. He's French.",["He's a French chef."]],
+["She's a scientist. She's Brazilian.",["She's a Brazilian scientist."]],
+["He's an actor. He's famous.",["He's a famous actor."]]
+]
+},
+{
+"do":["Start with: He's a or She's a.","Comece com: He's a ou She's a."],
+"items":[
+["The waiter is Spanish.",["He's a Spanish waiter."]],
+["The pilot is Canadian.",["She's a Canadian pilot.","He's a Canadian pilot."]],
+["The singer is new.",["He's a new singer.","She's a new singer."]]
+]
+}
+],
+"oral":{
+"do":["Say it in one sentence.","Diga em uma frase só."],
+"items":[
+["He's a pilot. He's British.","He's a British pilot.","Ele é um piloto britânico."],
+["She's a chef. She's Japanese.","She's a Japanese chef.","Ela é uma chef japonesa."],
+["He's a waiter. He's Russian.","He's a Russian waiter.","Ele é um garçom russo."],
+["She's a writer. She's famous.","She's a famous writer.","Ela é uma escritora famosa."],
+["He's a doctor. He's Chinese.","He's a Chinese doctor.","Ele é um médico chinês."],
+["It's a city. It's old.","It's an old city.","É uma cidade antiga."],
+["She's a singer. She's American.","She's an American singer.","Ela é uma cantora americana."],
+["It's a capital. It's new.","It's a new capital.","É uma capital nova."]
+]
+}
+},
+{
+"name":"They're pilots. We're students.",
+"en":"For more than one, add s: pilot, pilots. After ch, sh, s or x, add es: waitress, waitresses. Some words change: man, men; woman, women; child, children. People is already more than one, so say people are.",
+"pt":"Para falar de mais de um, quase sempre é só colocar s no final, como em português. Quando a palavra termina em s, x, ch ou sh, entra es: waitresses, sandwiches. Algumas palavras mudam por dentro: man vira men, woman vira women (fala-se uímen), child vira children. People já é plural: diga the people are, e não the people is. E com they ou we, a profissão também vai para o plural, sem a: We're students.",
+"table":[
+["We're students.","Somos estudantes."],
+["They're pilots.","Eles são pilotos."],
+["The waitresses are Italian.","As garçonetes são italianas."],
+["The two men are chefs.","Os dois homens são chefs."],
+["Those women are scientists.","Aquelas mulheres são cientistas."],
+["The children are from Spain.","As crianças são da Espanha."],
+["The people here are very nice.","As pessoas aqui são muito legais."]
+],
+"traps":[
+["The people is nice.","The people are nice.","People já é plural, então o verbo é are."],
+["Two womans are here.","Two women are here.","O plural de woman muda por dentro: women. Não leva s."],
+["They're a doctors.","They're doctors.","A e an querem dizer um ou uma. Com plural, não entram."]
+],
+"drills":[
+["Nina and I are ___.",["students","a student","a students"]],
+["Those two ___ are pilots.",["women","womans","woman"]],
+["The ___ are from China.",["waitresses","waitress","waitressies"]],
+["The people in my class ___ great.",["are","is","am"]],
+["Three ___ are at the door.",["men","mans","man"]],
+["They're ___.",["singers","a singers","singer"]],
+["The ___ are in the room.",["children","childs","childrens"]],
+["A: Are they actresses? B: No, ___ scientists.",["they're","there is","it's"]],
+["George and Grace are ___.",["British","Britishes","a British"]],
+["In my family: two ___ and three adults.",["boys","boyes","boy"]],
+["My teacher is ___ Canadian woman.",["a","an","two"]],
+["The visitors ___ from Japan.",["aren't","isn't","not"]]
+],
+"change":[
+{
+"do":["Say it about two or more people.","Passe para o plural."],
+"items":[
+["He's a pilot.",["They're pilots."]],
+["I'm a student.",["We're students."]],
+["She's a waitress.",["They're waitresses."]]
+]
+},
+{
+"do":["Make it plural.","Passe a frase para o plural."],
+"items":[
+["The man is Russian.",["The men are Russian."]],
+["The woman is a chef.",["The women are chefs."]],
+["The child is here.",["The children are here."]]
+]
+}
+],
+"oral":{
+"do":["Say it with They're.","Diga com They're."],
+"items":[
+["He's a doctor.","They're doctors.","Eles são médicos."],
+["She's a singer.","They're singers.","Elas são cantoras."],
+["He's a chef.","They're chefs.","Eles são chefs."],
+["She's an actress.","They're actresses.","Elas são atrizes."],
+["He's a waiter.","They're waiters.","Eles são garçons."],
+["She's a writer.","They're writers.","Elas são escritoras."],
+["He's a worker.","They're workers.","Eles são trabalhadores."],
+["She's a visitor.","They're visitors.","Elas são visitantes."]
+]
+}
+}
+],
 "sound":{
 "name":"R is not H",
 "en":"For the English R, pull your tongue back and round your lips a little. The tip of the tongue touches nothing. No air from the throat.",
 "pt":"No Brasil, o R no começo da palavra costuma soar como o H do inglês: \"rato\". Em inglês isso troca a palavra: red vira head. Para o R inglês, faça um biquinho, puxe a língua para trás sem encostar a ponta em nada, parecido com o R do interior de São Paulo em \"porta\". Para o H, só solte ar, como quem embaça um vidro.",
-"pairs":[["red","head"],["right","height"],["rat","hat"],["rope","hope"],["rose","hose"],["rich","hitch"]],
+"pairs":[
+["red","head"],
+["right","height"],
+["rat","hat"],
+["rope","hope"],
+["rose","hose"],
+["rich","hitch"]
+],
 "say":["Really?","It's red.","He's from Recife.","Her room is really great.","Harry has a red rose in his hat."]
 },
 "story":{
@@ -108,11 +297,375 @@
 ["The hotel is…",["very old","very new","in Canada"],"O hotel é…"],
 ["The pizza is really…",["good","old","bad"],"A pizza é muito…"],
 ["Who is the pizza for?",["The woman, Sam","The man, Sam","Leo"],"Para quem é a pizza?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"radio interview",
+"title":"An American in the street?",
+"intro":["Maya has a morning show on the radio. Today she is in the street, and she stops a man with a suitcase. Find out who he is.","A Maya tem um programa matinal no rádio. Hoje ela está na rua e para um homem com uma mala. Descubra quem ele é."],
+"people":{"Maya":"maya","George":"george"},
+"before":[
+["visitor","visitante"],
+["pilot","piloto"],
+["north","norte"],
+["south","sul"],
+["capital","capital"]
+],
+"lines":[
+["Maya","Good morning! This is Maya, on Harbor Radio.","Bom dia! Aqui é a Maya, na Harbor Radio."],
+["Maya","And here's a visitor. Hello! You're American, right?","E aqui está um visitante. Olá! O senhor é americano, né?"],
+["George","American? Me? No, no, no.","Americano? Eu? Não, não, não."],
+["Maya","Oh, sorry! Canadian?","Ah, desculpa! Canadense?"],
+["George","I'm British. Very, very British.","Eu sou britânico. Muito, muito britânico."],
+["Maya","Great! And what's your name?","Ótimo! E qual é o seu nome?"],
+["George","George. George Ellis, from London.","George. George Ellis, de Londres."],
+["Maya","London! The capital! And what do you do?","Londres! A capital! E o que o senhor faz?"],
+["Maya","No, no. Don't tell me. You're a famous actor!","Não, não. Não me conte. O senhor é um ator famoso!"],
+["George","No. I'm a pilot.","Não. Eu sou piloto."],
+["Maya","A pilot! Is London in the north?","Piloto! Londres fica no norte?"],
+["George","No, it isn't. It's in the south.","Não fica, não. Fica no sul."],
+["Maya","And your friends here? Are they British too?","E os seus amigos aqui? Eles também são britânicos?"],
+["George","My cousin Grace is. She has a café here.","A minha prima Grace é. Ela tem um café aqui."],
+["George","And you? Where are you from? Australia?","E você? De onde você é? Da Austrália?"],
+["Maya","Australia? Me? No! I'm American!","Austrália? Eu? Não! Eu sou americana!"],
+["George","American? Oh. I'm very sorry.","Americana? Ah. Sinto muito."],
+["Maya","Sorry? Why sorry?","Sente muito? Por que sente muito?"],
+["George","It's a joke. Nice to meet you, Maya!","É brincadeira. Prazer, Maya!"]
+],
+"gist":[
+["What does Maya think about the man at first?",["He's American.","He's a friend.","He's Australian."],"O que a Maya pensa do homem no começo?"],
+["What does George say about his country?",["He's very British, and happy to say it.","He's American, and happy to say it.","He's Canadian, and sorry about it."],"O que o George diz sobre o país dele?"]
+],
+"detail":[
+["Where is George from?",["Britain","The United States","Canada"],"De onde o George é?",1,4],
+["What is George's job?",["He's a pilot.","He's an actor.","He's on the radio."],"Qual é o trabalho do George?",7,9],
+["Where is London?",["In the south","In the north","In Australia"],"Onde fica Londres?",10,11],
+["Who is Grace?",["George's cousin","George's wife","Maya's friend"],"Quem é a Grace?",12,13],
+["Where does George think Maya is from?",["From Australia","From Canada","From Britain"],"De onde o George acha que a Maya é?",14,15],
+["George says he's very sorry. Is it serious?",["No, it's a joke.","Yes, he's very sad.","Yes, the radio is off."],"O George diz que sente muito. É sério?",16,18]
+],
+"catch":[
+[1,"here's a"],
+[5,"what's your"],
+[7,"what do you"],
+[11,"it isn't"],
+[13,"has a"],
+[14,"are you from"]
+],
+"fast":[
+[7,"what do you","uá-da-iu","Na fala normal, o t de what e o d de do viram um som só, bem rápido, e tudo sai junto."],
+[11,"It's in the","it-sin-dâ","O s de it's gruda em in, e the é bem fraco."],
+[14,"Where are you","ué-ra-iu","O r de where liga em are, que fica bem curtinho."]
+],
+"talk":[
+["Where are you from? What about your city?","De onde você é? E a sua cidade?","I'm from Brazil. My city is Curitiba, in the south. It's great!","Sou do Brasil. Minha cidade é Curitiba, no sul. É ótima!"],
+["What do you do? Are you a student or a worker?","O que você faz? É estudante ou trabalha?","I'm a secretary, and I'm a student too. My course is English.","Sou secretário(a) e também estudo. Meu curso é de inglês."]
+]
+},
+{
+"kind":"audio guide",
+"title":"Faces of the world",
+"intro":["You are in a museum, in a room of big photos. The guide tells you about the people. Find out who the last person is.","Você está em um museu, numa sala de fotos grandes. A guia fala sobre as pessoas. Descubra quem é a última pessoa."],
+"people":{"Guide":"kate"},
+"before":[
+["photo","foto"],
+["chef","chef de cozinha"],
+["writer","escritor"],
+["scientist","cientista"],
+["famous","famoso"]
+],
+"lines":[
+["Guide","Hello, and nice to have you here.","Olá, é um prazer receber você aqui."],
+["Guide","This is photo one. The woman is Japanese.","Esta é a foto um. A mulher é japonesa."],
+["Guide","Her name is Emma. Yes, Emma!","O nome dela é Emma. Sim, Emma!"],
+["Guide","She's a chef in a French hotel.","Ela é chef de cozinha em um hotel francês."],
+["Guide","Photo two. This old man is Russian.","Foto dois. Este senhor é russo."],
+["Guide","He isn't a scientist. He's a writer.","Ele não é cientista. Ele é escritor."],
+["Guide","He's very famous in his country.","Ele é muito famoso no país dele."],
+["Guide","Photo three. Two young people from India.","Foto três. Dois jovens da Índia."],
+["Guide","They're waiters in a Chinese restaurant in Canada.","Eles são garçons em um restaurante chinês no Canadá."],
+["Guide","India, China, Canada. What a photo!","Índia, China, Canadá. Que foto!"],
+["Guide","And photo four. Oh! This is my favorite.","E a foto quatro. Ah! Esta é a minha favorita."],
+["Guide","A very, very famous visitor.","Um visitante muito, muito famoso."],
+["Guide","Male or female? Adult or not? I don't know.","Homem ou mulher? Adulto ou não? Não sei."],
+["Guide","The job? A student of English, I think.","A profissão? Estudante de inglês, eu acho."],
+["Guide","Look. Who's there? Yes, it's you!","Olhe. Quem está aí? Sim, é você!"],
+["Guide","Photo four is a mirror. Smile, please!","A foto quatro é um espelho. Sorria, por favor!"]
+],
+"gist":[
+["What do you hear about the people in the photos?",["Their countries and their jobs","Their homes and their pets","Their food and their clothes"],"O que se ouve sobre as pessoas das fotos?"],
+["What is special about photo four?",["It isn't a photo.","It isn't in the room.","It's a photo of the guide."],"O que a foto quatro tem de especial?"]
+],
+"detail":[
+["Where is Emma from?",["Japan","France","Russia"],"De onde a Emma é?",1,3],
+["What is Emma's job?",["She's a chef.","She's a waitress.","She's a writer."],"Qual é o trabalho da Emma?",1,3],
+["What is the old man's job?",["He's a writer.","He's a scientist.","He's a waiter."],"Qual é o trabalho do senhor?",4,6],
+["Where are the two waiters from?",["From India","From China","From Canada"],"De onde são os dois garçons?",7,9],
+["What is the job of the famous visitor?",["A student of English","A museum guide","A male actor"],"Qual é a profissão do visitante famoso?",10,13],
+["Who is the famous visitor?",["The person who is listening","The Russian writer","The museum guide"],"Quem é o visitante famoso?",12,15]
+],
+"catch":[
+[2,"Her name is"],
+[5,"He isn't a"],
+[6,"in his"],
+[8,"They're waiters"],
+[12,"I don't"],
+[15,"is a"]
+],
+"fast":[
+[5,"isn't a","i-zan-ta","O s tem som de z, e o a fraco gruda no fim de isn't."],
+[9,"What a photo","uá-da-fou-dou","Os dois t ficam rápidos, como o r de caro, e what gruda no a."],
+[15,"is a","i-za","Is e a saem como uma palavra só, com som de z."]
+],
+"talk":[
+["Who is a famous person from your country? What's the person's job?","Quem é uma pessoa famosa do seu país? Qual é a profissão?","A Brazilian actress! She's very famous and really good.","Uma atriz brasileira! Ela é muito famosa e boa mesmo."],
+["You're in a photo in this museum. Who are you?","Você está em uma foto neste museu. Quem é você?","I'm a young Brazilian student, and I'm famous at home!","Sou estudante, jovem e do Brasil, e lá em casa todo mundo me conhece!"]
+]
+}
+],
+"reading":{
+"kind":"article",
+"title":"The famous worker at Rosa's",
+"voice":"sam",
+"text":[
+["Rosa's is a small restaurant in a great city. The street is not very nice, and it is very old. But visitors from Japan, Germany and Canada are here. Why?","O Rosa's é um restaurante pequeno em uma ótima cidade. A rua não é muito bonita e é muito antiga. Mas há visitantes do Japão, da Alemanha e do Canadá aqui. Por quê?"],
+["Is it the chef? The chef, Marco, is Italian, from the south of Italy. The pizza is really great. But Marco is not the famous one.","É o chef? O chef, Marco, é italiano, do sul da Itália. A pizza é ótima mesmo. Mas o famoso não é o Marco."],
+["Is it the waiter? The waiter, Ivan, is Russian, from the north of Russia. He is very nice to visitors, and he is a good singer too. But he is not the famous one.","É o garçom? O garçom, Ivan, é russo, do norte da Rússia. Ele é muito simpático com os visitantes e também é um bom cantor. Mas ele também não é o famoso."],
+["The famous worker is a young Brazilian from Salvador. The name? Farofa. The job? \"Good morning\" at the door and photos with visitors. A chair in the window is for Farofa only.","Quem é famosa é uma jovem brasileira de Salvador. O nome? Farofa. O trabalho? Dar \"bom dia\" na porta e tirar fotos com os visitantes. Uma cadeira na janela é só da Farofa."],
+["Marco says, \"She is the boss!\" Ivan says, \"No! I am the boss!\" And Farofa? She says, \"Meow.\"","O Marco diz: \"Ela é a chefe!\" O Ivan diz: \"Não! O chefe sou eu!\" E a Farofa? Ela diz: \"Miau.\""]
+],
+"before":[
+["restaurant","restaurante"],
+["small","pequeno"],
+["street","rua"],
+["window","janela"],
+["boss","chefe, quem manda"],
+["meow","miau"]
+],
+"gist":[
+["What is this page about?",["A little place with a special worker","A school for new Italian chefs","A big hotel in the south of Brazil"],"Sobre o que é esta página?"],
+["What is Farofa?",["A cat","A waitress","A singer"],"O que é a Farofa?"]
+],
+"detail":[
+["Is the street new?",["No, it's very old.","Yes, it's very new.","Yes, and it's nice."],"A rua é nova?",0],
+["What is Marco's job?",["He is the chef.","He is the waiter.","He is a visitor."],"Qual é o trabalho do Marco?",1],
+["Where is Ivan from?",["The north of Russia","The south of Italy","A city in Japan"],"De onde o Ivan é?",2],
+["\"He is a good singer too.\" Who is \"he\"?",["Ivan","Marco","A visitor"],"\"He is a good singer too.\" Quem é \"he\"?",2],
+["Where is Farofa's chair?",["In the window","Next to the chef","In the street"],"Onde fica a cadeira da Farofa?",3],
+["Why are visitors in the restaurant?",["For photos with Farofa","For Ivan's songs","For a class with Marco"],"Por que os visitantes vão ao restaurante?",3],
+["Marco and Ivan have a problem. What is it?",["Who the boss is","Where the pizza is","What the cat's name is"],"O Marco e o Ivan têm um problema. Qual é?",4]
+],
+"truth":[
+["The restaurant is very big.","O restaurante é muito grande.","false","O texto diz: a small restaurant. Grande é a cidade."],
+["Marco's pizza is good.","A pizza do Marco é boa.","true","O texto diz: the pizza is really great."],
+["Ivan is young.","O Ivan é jovem.","not said","O texto não diz a idade do Ivan."],
+["Farofa is from Brazil.","A Farofa é do Brasil.","true","O texto diz: a young Brazilian from Salvador."],
+["For Ivan, Farofa is the boss.","Para o Ivan, a Farofa é quem manda.","false","O Ivan diz: No! I am the boss!"]
+],
+"guess":[
+["south",1,["sul","centro","fim"]],
+["visitors",2,["visitantes","garçons","vizinhos"]],
+["job",3,["trabalho","nome","país"]],
+["only",3,["só","nunca","também"]]
+],
+"talk":[
+["What is a good restaurant in your city?","Qual é um bom restaurante na sua cidade?","Bella is a good restaurant. It's small, and the chef is Japanese.","O Bella é um bom restaurante. É pequeno, e o chef é japonês."],
+["Who is famous in your city?","Quem é famoso na sua cidade?","A singer is famous here. She's young and really great.","Uma cantora é famosa aqui. Ela é jovem e muito boa."]
+]
+},
+"writing":{
+"kind":"profile",
+"title":["A profile for a language exchange","Um perfil para um intercâmbio de idiomas"],
+"situation":["Bruno wants to practice English online. He writes a short profile, so that people from other countries can say hello.","O Bruno quer praticar inglês pela internet. Ele escreve um perfil curto para que pessoas de outros países puxem conversa."],
+"model":[
+["Start with a hello and your name.","Comece com um oi e o seu nome.","Hi, everybody! I'm Bruno."],
+["Say your country, your city and where it is.","Diga o país, a cidade e onde ela fica.","I'm Brazilian, from Manaus, a big city in the north of Brazil."],
+["Say what you do.","Diga o que você faz.","I'm a waiter in a small hotel, and I'm a student too."],
+["Add one surprising thing.","Conte uma coisa que surpreende.","My city is very hot, and my favorite thing is a cold, cold room!"],
+["Ask about the reader and finish.","Pergunte sobre quem lê e termine.","What about you? Where are you from? Nice to meet you!"]
+],
+"modelPt":"Oi, pessoal! Eu sou o Bruno. Sou brasileiro, de Manaus, uma cidade grande no norte do Brasil. Sou garçom em um hotel pequeno e também sou estudante. Minha cidade é muito quente, e a minha coisa favorita é uma sala bem, bem fria! E você? De onde você é? Muito prazer!",
+"phrases":[
+["I'm from..., in the south of Brazil.","Sou de..., no sul do Brasil."],
+["I'm Brazilian.","Sou brasileiro / brasileira."],
+["I'm a... and a... too.","Sou... e também..."],
+["My city is famous for...","Minha cidade é famosa por..."],
+["My favorite thing is...","Minha coisa favorita é..."],
+["What about you?","E você?"],
+["What do you do?","O que você faz?"],
+["Nice to meet you!","Muito prazer!"]
+],
+"correct":[
+["I'm from Brazilian.",["I'm from Brazil.","I'm Brazilian."],"Depois de from vem o país: from Brazil. Ou diga só I'm Brazilian."],
+["I'm from a city famous.",["I'm from a famous city.","I am from a famous city."],"O adjetivo vem antes do substantivo: a famous city."],
+["They're Italians chefs.",["They're Italian chefs.","They are Italian chefs."],"Antes do substantivo, a nacionalidade é adjetivo e não vai para o plural."],
+["I am waiter.",["I'm a waiter.","I am a waiter."],"Profissão no singular pede a ou an."],
+["The people here is very nice.",["The people here are very nice."],"People é plural: use are."],
+["We are two womans.",["We're two women.","We are two women."],"O plural de woman é women."]
+],
+"change":[
+{
+"do":["Make it plural.","Passe para o plural."],
+"items":[
+["He is a pilot.",["They're pilots.","They are pilots."]],
+["She is a young actress.",["They're young actresses.","They are young actresses."]],
+["I am a new student.",["We're new students.","We are new students."]]
+]
+},
+{
+"do":["Make one short sentence. Put the adjective before the noun.","Faça uma frase curta, com o adjetivo ou a nacionalidade antes do substantivo."],
+"items":[
+["He's a chef. He's Japanese.",["He's a Japanese chef.","He is a Japanese chef."]],
+["It's a city. It's famous.",["It's a famous city.","It is a famous city."]],
+["She's a writer. She's Canadian.",["She's a Canadian writer.","She is a Canadian writer."]]
+]
+}
+],
+"plan":[
+["What is your name? What do people call you?","Qual é o seu nome? Como as pessoas chamam você?"],
+["Where is your city: north, south, east or west?","Onde fica a sua cidade: norte, sul, leste ou oeste?"],
+["What do you do: job or school?","O que você faz: trabalho ou escola?"],
+["What is one surprising thing about you or your city?","O que há de surpreendente em você ou na sua cidade?"]
+],
+"task":["You are new in an online game with players from many countries. Write your profile: name, country, city, job or school, and one surprising thing.","Você acabou de entrar num jogo online com jogadores de muitos países. Escreva o seu perfil: nome, país, cidade, trabalho ou escola e uma coisa surpreendente."],
+"length":[25,50],
+"use":["I'm from","I'm Brazilian","my city","too","What about you?"],
+"check":[
+["Do Brazil and Brazilian start with a big letter?","Brazil e Brazilian começam com letra maiúscula?"],
+["Is the adjective before the noun?","O adjetivo vem antes do substantivo?"],
+["Is there a or an before your job?","Tem a ou an antes da sua profissão?"],
+["Is there one surprising thing?","Tem uma coisa surpreendente?"],
+["Is there a question for the reader?","Tem uma pergunta para quem lê?"]
+],
+"sample":"Hi! I'm Bia, but in the game I'm DragonGirl. I'm Brazilian, and I'm from a small city in the south. I'm a student. Surprise: my teacher is a player too, and she's really great!\n\nMy city is very cold. What about you?",
+"samplePt":"Oi! Eu sou a Bia, mas no jogo sou a DragonGirl. Sou brasileira, de uma cidade pequena no sul. Sou estudante. Surpresa: minha professora também joga, e ela é muito boa!\n\nMinha cidade é muito fria. E você?"
+},
+"conversations":[
+{
+"title":["A new roommate","Gente nova no quarto"],
+"partner":"kate",
+"name":"Kate",
+"as":"Pedro",
+"place":["You are at a youth hostel in Brazil. You have a new roommate.","Você está num albergue no Brasil. Tem gente nova no seu quarto."],
+"goal":["Meet your roommate and talk about home.","Conheça quem vai dividir o quarto e falem de onde vocês são."],
+"turns":[
+["Hello! Excuse me, are you my roommate?","Olá! Com licença, é você que vai dividir o quarto comigo?",["Say hello and say yes.","Diga olá e diga que sim."],"Hi! Yes, I am.","Oi! Sou eu, sim."],
+["Great! I'm Kate. And you are...?","Que ótimo! Eu sou a Kate. E você é...?",["Say your name. Say it's nice to meet her.","Diga o seu nome. Diga que é um prazer."],"I'm Pedro. Nice to meet you, Kate.","Eu sou o Pedro. Prazer, Kate."],
+["Nice to meet you too! Are you Brazilian?","O prazer é meu! Você é do Brasil?",["Answer. Say your city.","Responda. Diga a sua cidade."],"Yes, I am. I'm from Curitiba.","Sou, sim. Sou de Curitiba."],
+["Cool! Where is that? In the north?","Legal! Onde fica? No norte?",["Say where your city is in your country.","Diga em que parte do país fica a sua cidade."],"It's in the south of Brazil.","Fica no sul do Brasil."],
+["Sorry, one more time? Where is it?","Desculpe, mais uma vez? Onde fica?",["Say your answer again.","Repita a sua resposta."],"In the south. It isn't in the north.","No sul. Não fica no norte."],
+["Okay, thank you! Now ask about me!","Ah, tá, obrigada! Agora pergunte sobre mim!",["Ask where she is from.","Pergunte de onde ela é."],"Where are you from, Kate?","De onde você é, Kate?"],
+["I'm Australian. My city is in the east.","Sou australiana. Minha cidade fica no leste.",["Say something nice. Ask what she does.","Diga algo legal. Pergunte o que ela faz."],"Great! And what do you do?","Que legal! E o que você faz?"],
+["I'm a surf teacher. What about you?","Sou professora de surfe. E você?",["Say what you do.","Diga o que você faz."],"I'm a student. I'm a waiter too.","Sou estudante. Também sou garçom."]
+],
+"end":["Cool! We're great roommates. See you later!","Legal! Vamos nos dar muito bem. Até mais tarde!"]
+},
+{
+"title":["In the line at the airport","Na fila do aeroporto"],
+"partner":"george",
+"name":"George",
+"place":["You are in a line at the airport. A man is in a big hurry.","Você está numa fila no aeroporto. Um homem está com muita pressa."],
+"goal":["Say who you are and find out about him.","Diga quem você é e descubra quem ele é."],
+"turns":[
+["Excuse me! Is this the line for Madrid?","Com licença! Esta é a fila para Madri?",["Say no, sorry. It's the line for Brazil.","Diga que não e peça desculpa. É a fila para o Brasil."],"No, sorry. It's the line for Brazil.","Não, desculpe. É a fila para o Brasil."],
+["Oh. But you're Spanish, right?","Ah. Mas você é da Espanha, né?",["Say no. Say your nationality.","Diga que não. Diga a sua nacionalidade."],"No, I'm not. I'm Brazilian.","Não. Sou do Brasil."],
+["Brazilian! Sorry. From Rio, of course?","Do Brasil! Desculpe. Do Rio, claro?",["Say your city.","Diga a sua cidade."],"No, I'm from Salvador.","Não, sou de Salvador."],
+["Nice! Is it great, or really great?","Que bom! A cidade é ótima ou ótima mesmo?",["Say how your city is. Say something about the people.","Diga como é a sua cidade. Fale das pessoas."],"It's really great! The people are very nice.","É ótima mesmo! As pessoas são muito legais."],
+["Good, good. Sorry, I'm in a hurry today.","Que bom, que bom. Desculpe, hoje estou com pressa.",["Say no problem. Ask what he does.","Diga que não tem problema. Pergunte o que ele faz."],"No problem. What do you do?","Sem problema. O que você faz?"],
+["I'm a pilot. The pilot for Madrid!","Sou piloto. O piloto do voo para Madri!",["Say wow. Ask if he's British.","Diga uau. Pergunte se ele é britânico."],"Wow, a pilot! Are you British?","Uau, piloto! Você é britânico?"],
+["Yes, I am! Is it my English?","Sou! É o meu inglês que entrega?",["Say yes and say something about his English.","Diga que sim e fale do inglês dele."],"Yes, it is. Your English is very British!","É, sim. Seu inglês é muito britânico!"],
+["Thank you! So this isn't my line?","Obrigado! Então esta não é a minha fila?",["Say no, sorry, and say goodbye nicely.","Diga que não, com jeitinho, e se despeça."],"No, it isn't. Sorry! Have a nice day!","Não é, não. Desculpe! Tenha um bom dia!"]
+],
+"end":["Okay, thank you! Nice to meet you. Bye!","Certo, obrigado! Foi um prazer. Tchau!"]
+}
+],
+"fluency":{
+"questions":[
+["What's the capital of your country?","Qual é a capital do seu país?","It's Brasília. It isn't Rio!","É Brasília. Não é o Rio!"],
+["Is your city famous?","A sua cidade é famosa?","No, but the pizza here is famous.","Não, mas a pizza daqui é famosa."],
+["What's a really great country?","Qual é um país muito legal?","Japan! The people are really nice.","O Japão! As pessoas são muito legais."],
+["What do you do?","O que você faz da vida?","I'm a student, and I'm a waitress.","Sou estudante e sou garçonete."],
+["Is your best friend Brazilian?","O seu melhor amigo é brasileiro?","No, she's Italian, from the north.","Não, é uma amiga italiana, do norte."],
+["Who's a really great singer?","Quem canta muito bem?","My friend Julia. She's really great!","Minha amiga Julia. Ela é demais!"],
+["Is your city good for foreign visitors?","A sua cidade é boa para visitantes estrangeiros?","Yes, it is. The food is great.","É, sim. A comida é ótima."],
+["What's a really good job?","Qual é um trabalho bom mesmo?","A scientist! It's a really great job.","Cientista! É um trabalho muito bom mesmo."]
+],
+"talk":{
+"topic":["A person from another country","Uma pessoa de outro país"],
+"points":[
+["Who the person is","Quem é a pessoa"],
+["The country and the city","O país e a cidade"],
+["The person's job","O trabalho da pessoa"],
+["One funny or special thing","Uma coisa engraçada ou especial"]
+],
+"useful":[
+["My friend is from...","Meu amigo é de..."],
+["She's a... / He's a...","Ela é... / Ele é..."],
+["It's a city in the north of...","É uma cidade no norte de..."],
+["I think she's...","Acho que ela é..."],
+["But there's one problem.","Mas tem um problema."]
+],
+"model":"This is my friend Maria. She's Italian, from Milan, a great city in the north of Italy. Now she's in São Paulo. She's a great chef, and her pasta is famous. But there's one problem. In Brazil, chocolate pizza is very famous. For Maria, it isn't pizza. Her answer is always \"No, no, no!\"",
+"modelPt":"Esta é a minha amiga Maria. Ela é italiana, de Milão, uma cidade ótima no norte da Itália. Agora ela está em São Paulo. É uma ótima chef, e a massa dela é famosa. Mas tem um problema. No Brasil, pizza de chocolate é muito famosa. Para a Maria, isso não é pizza. A resposta dela é sempre \"Não, não, não!\""
+}
+},
 "speak":{
-"teen":{"task":"You are in an online game. A new player says hello. Ask and answer about where you are from.","pt":"Você está num jogo online. Um jogador novo diz oi. Pergunte e responda de onde vocês são.","ask":["Hi! Where are you from?","Is your city big?","Who is your best friend?"],"model":"Hi! I'm from Brazil. I live in a city in Bahia. It's very big and really nice. My best friend is Pedro. He's a great guy. And you?","askPt":["Oi! De onde você é?","A sua cidade é grande?","Quem é o seu melhor amigo?"],"modelPt":"Oi! Sou do Brasil. Moro numa cidade na Bahia. É muito grande e muito legal. Meu melhor amigo é o Pedro. Ele é um cara ótimo. E você?"},
-"adult":{"task":"You are on a trip. A person at the hotel wants to talk.","pt":"Você está viajando. Uma pessoa no hotel quer conversar.","ask":["Excuse me, where are you from?","What is your city like?","Who is that with you?"],"model":"I'm from Brazil. I live in Belo Horizonte. It's a big city, and the people are very nice. That's my friend Carla. She's from Brazil too.","askPt":["Com licença, de onde você é?","Como é a sua cidade?","Quem é essa pessoa com você?"],"modelPt":"Sou do Brasil. Moro em Belo Horizonte. É uma cidade grande, e as pessoas são muito legais. Aquela é a minha amiga Carla. Ela também é do Brasil."},
+"teen":{
+"task":"You are in an online game. A new player says hello. Ask and answer about where you are from.",
+"pt":"Você está num jogo online. Um jogador novo diz oi. Pergunte e responda de onde vocês são.",
+"ask":["Hi! Where are you from?","Is your city big?","Who is your best friend?"],
+"model":"Hi! I'm from Brazil. I live in a city in Bahia. It's very big and really nice. My best friend is Pedro. He's a great guy. And you?",
+"askPt":["Oi! De onde você é?","A sua cidade é grande?","Quem é o seu melhor amigo?"],
+"modelPt":"Oi! Sou do Brasil. Moro numa cidade na Bahia. É muito grande e muito legal. Meu melhor amigo é o Pedro. Ele é um cara ótimo. E você?"
+},
+"adult":{
+"task":"You are on a trip. A person at the hotel wants to talk.",
+"pt":"Você está viajando. Uma pessoa no hotel quer conversar.",
+"ask":["Excuse me, where are you from?","What is your city like?","Who is that with you?"],
+"model":"I'm from Brazil. I live in Belo Horizonte. It's a big city, and the people are very nice. That's my friend Carla. She's from Brazil too.",
+"askPt":["Com licença, de onde você é?","Como é a sua cidade?","Quem é essa pessoa com você?"],
+"modelPt":"Sou do Brasil. Moro em Belo Horizonte. É uma cidade grande, e as pessoas são muito legais. Aquela é a minha amiga Carla. Ela também é do Brasil."
+},
 "role":["a new person at a café","the woman who works at the café","ask who people are and say where you are from"]
 },
-"write":["Write about a friend: the name, the country and the city.","Escreva sobre um amigo ou uma amiga: o nome, o país e a cidade.","This is my friend Julia. She is from Brazil. She lives in a big city. She is really great, and her dog is too.","Esta é a minha amiga Julia. Ela é do Brasil. Mora numa cidade grande. Ela é ótima, e o cachorro dela também."]
+"write":["Write about a friend: the name, the country and the city.","Escreva sobre um amigo ou uma amiga: o nome, o país e a cidade.","This is my friend Julia. She is from Brazil. She lives in a big city. She is really great, and her dog is too.","Esta é a minha amiga Julia. Ela é do Brasil. Mora numa cidade grande. Ela é ótima, e o cachorro dela também."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"The man with two coffees",
+"voice":"nina",
+"sofar":["Ella has a new job. A yellow umbrella with a small key in its handle is number fifty-two.","A Ella tem um emprego novo. Um guarda-chuva amarelo com uma chavinha no cabo é o número cinquenta e dois."],
+"text":[
+["It's Tuesday. The key is in the handle again. In a box of old umbrellas, it's very, very yellow.","É terça. A chave está no cabo de novo. Numa caixa de guarda-chuvas velhos, ele é muito, muito amarelo."],
+["Mrs. Stone is not here. But here is a man. He's very tall, and he's a nice guy, with a big smile and two coffees.","A sra. Stone não está. Mas chega um homem. Ele é muito alto, um cara simpático, com um sorrisão e dois cafés."],
+["\"Hello! Are you the new girl?\"","\"Oi! Você é a moça nova?\""],
+["\"Yes, I am.\"","\"Sou.\""],
+["\"Where are you from? Italy? France? Are you an actress?\"","\"De onde você é? Da Itália? Da França? Você é atriz?\""],
+["\"No, I'm not. I'm from here. I'm new at this job.\"","\"Não. Sou daqui. Sou nova neste emprego.\""],
+["\"A great worker, I'm sure. This coffee is for you. And the yellow umbrella is for me. It's my umbrella.\"","\"Uma ótima funcionária, com certeza. Este café é para você. E o guarda-chuva amarelo é para mim. É o meu guarda-chuva.\""],
+["\"What's your name, sir?\"","\"Qual é o seu nome, senhor?\""],
+["\"Victor.\"","\"Victor.\""],
+["\"And is it a new umbrella, Victor?\"","\"E é um guarda-chuva novo, Victor?\""],
+["\"No, it's old. It's yellow. It's an umbrella!\"","\"Não, é velho. É amarelo. É um guarda-chuva!\""],
+["That's not proof. Everybody sees that it's yellow. And Mrs. Stone has a rule: NO PROOF, NO UMBRELLA.","Isso não é prova. Todo mundo vê que é amarelo. E a sra. Stone tem uma regra: SEM PROVA, SEM GUARDA-CHUVA."],
+["\"Sorry. Tell me one thing about your umbrella. One thing that I don't see.\"","\"Desculpe. Me conte uma coisa sobre o seu guarda-chuva. Uma coisa que eu não estou vendo.\""],
+["Victor is not happy now. He looks at the door. He comes very close, and he asks very quietly, \"Is the key in it?\"","O Victor não está feliz agora. Ele olha para a porta. Chega bem perto e ele pergunta bem baixinho: \"A chave está nele?\""]
+],
+"words":[
+["yellow umbrella","guarda-chuva amarelo","a thing in the color of a banana that you use in the rain"],
+["handle","cabo","the part that you hold in your hand"],
+["coffees","cafés","cups of a hot, dark drink"],
+["proof","prova","something that shows that it is true"],
+["looks at","olha para","has the eyes on something"],
+["close","perto","very near"]
+],
+"quiz":[
+["What does Victor have with him?",["Two coffees","Two oranges","Two umbrellas"],"O que o Victor traz?",1],
+["What does Victor want?",["The yellow umbrella","A job in the office","An old box"],"O que o Victor quer?",6],
+["Why does Ella not give it to him?",["He has no real proof","He has no nice smile","He is not a worker there"],"Por que a Ella não entrega a ele?",11],
+["What is Mrs. Stone's rule?",["No umbrella without proof","No coffee for new workers","No bags near the boxes"],"Qual é a regra da sra. Stone?",11],
+["What does Victor know about?",["The key","The picture","The pen"],"O Victor sabe de quê?",13]
+],
+"next":["How does Victor know about the key?","Como o Victor sabe da chave?"]
+}
 }

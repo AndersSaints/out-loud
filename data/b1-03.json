@@ -1,6 +1,12 @@
 {
 "id":"b1-03",
-"can":[["describe how somebody looks","descrever a aparência de alguém"],["say what somebody is like","dizer como é o jeito de alguém"],["explain which person or thing you mean","explicar de que pessoa ou coisa você está falando"]],
+"voices":{"wa":"leo","fm":"leo"},
+"can":[
+["describe how somebody looks","descrever a aparência de alguém"],
+["say what somebody is like","dizer como é o jeito de alguém"],
+["explain which person or thing you mean","explicar de que pessoa ou coisa você está falando"]
+],
+"first":28,
 "words":[
 ["describe","descrever","Can you describe the man who took your bag?","Você consegue descrever o homem que pegou a sua bolsa?"],
 ["look like","parecer, ter a aparência de","You look like your mother. You have the same eyes.","Você se parece com a sua mãe. Vocês têm os mesmos olhos."],
@@ -9,7 +15,7 @@
 ["thin","magro; fino","The dog was very thin, so we gave him food.","O cachorro estava muito magro, então demos comida para ele."],
 ["heavy","pesado; gordo, forte","This box is too heavy. Help me carry it.","Esta caixa está pesada demais. Me ajuda a carregar."],
 ["handsome","bonito (homem)","Your grandpa was very handsome in this photo.","Seu avô era muito bonito nesta foto."],
-["shy","tímido","I was shy and didn't talk to anybody at the party.","Eu fiquei tímido e não falei com ninguém na festa."],
+["shy","tímido","I was shy and didn't talk to anybody at the party.","Eu fiquei tímida e não falei com ninguém na festa."],
 ["confident","confiante","She feels confident because she has practiced a lot.","Ela se sente confiante porque treinou muito."],
 ["brave","corajoso","The brave girl jumped into the river to save the dog.","A menina corajosa pulou no rio para salvar o cachorro."],
 ["generous","generoso","He's generous: he always pays for everybody's lunch.","Ele é generoso: sempre paga o almoço de todo mundo."],
@@ -29,7 +35,57 @@
 ["whole","inteiro","I ate the whole pizza, and now I can't move.","Comi a pizza inteira e agora não consigo me mexer."],
 ["huge","enorme","They live in a huge house with ten rooms.","Eles moram numa casa enorme com dez cômodos."],
 ["cute","fofo, bonitinho","Look at that cute puppy!","Olha que cachorrinho fofo!"],
-["whose","de quem; cujo","Whose keys are these? Are they yours?","De quem são estas chaves? São suas?"]
+["whose","de quem; cujo","Whose keys are these? Are they yours?","De quem são estas chaves? São suas?"],
+["bracelet","pulseira","This bracelet keeps falling off my wrist into the soup.","Esta pulseira vive caindo do meu pulso dentro da sopa."],
+["chin","queixo","You've got toothpaste on your chin. Right there, under your mouth!","Você está com pasta de dente no queixo. Bem aí, embaixo da boca!"],
+["leather","couro","Is that jacket real leather? It smells like a new car seat.","Essa jaqueta é de couro de verdade? Tem cheiro de banco de carro novo."],
+["shiny","brilhante, reluzente","His shoes are so shiny that I can see my face in them.","Os sapatos dele são tão brilhantes que vejo meu rosto neles."],
+["impress","impressionar","He wore a tie to impress her parents. It had ducks on it.","Ele pôs uma gravata para impressionar os pais dela. Tinha patinhos."],
+["second-hand","de segunda mão","My coat is second-hand, and there was still a bus ticket in the pocket.","Meu casaco é de segunda mão, e ainda tinha uma passagem de ônibus no bolso."],
+["necklace","colar","She came down to breakfast in pajamas and a pearl necklace.","Ela desceu para o café da manhã de pijama e colar de pérolas."],
+["haircut","corte de cabelo","Nice haircut! Did your little brother do it with his eyes closed?","Belo corte de cabelo! Foi seu irmãozinho que fez de olhos fechados?"],
+["sleeve","manga (da roupa)","One sleeve is longer than the other, so wave with the short one.","Uma manga é mais comprida que a outra, então dê tchau com o braço da curta."],
+["portrait","retrato","Grandma painted my portrait. I look like a worried potato.","A vovó pintou meu retrato. Eu pareço uma batata preocupada."],
+["identical","idêntico","The twins wear identical glasses just to confuse the teachers.","As gêmeas usam óculos idênticos só para confundir os professores."],
+["dress up","vestir-se com elegância","Do we have to dress up, or are flip-flops fine?","A gente tem que se vestir com elegância, ou pode ir de chinelo?"],
+["cheek","bochecha","My aunt left red lips on my cheek, and I walked around like that.","Minha tia deixou a marca do batom na minha bochecha, e eu andei assim por aí."],
+["cotton","algodão","Wear something made of cotton, or you'll melt in this heat.","Vista alguma coisa de algodão, ou você vai derreter neste calor."],
+["zipper","zíper","Help! The zipper on my dress is stuck halfway up my back.","Socorro! O zíper do meu vestido emperrou no meio das costas."],
+["fur","pelo (de animal)","My black pants are covered in white fur. Thank you, cat.","Minha calça preta está coberta de pelo branco. Valeu, gato."],
+["deaf","surdo","Turn the music down, or we'll all go deaf!","Abaixe a música, ou vamos todos ficar surdos!"],
+["in fashion","na moda","Are socks with sandals in fashion again, or is Dad just confused?","Meia com sandália está na moda de novo, ou meu pai só se confundiu?"],
+["lipstick","batom","You have red lipstick on your teeth. Smile again.","Tem batom vermelho nos seus dentes. Sorria de novo."],
+["clothing","vestuário, roupas","The store sells clothing for babies and, strangely, for chickens.","A loja vende vestuário para bebês e, por estranho que pareça, para galinhas."],
+["wardrobe","guarda-roupa","My wardrobe is full, and I have nothing to wear.","Meu guarda-roupa está lotado, e não tenho nada para vestir."],
+["expression","expressão (do rosto)","You should've seen the expression on his face when the wig flew off!","Você precisava ter visto a expressão no rosto dele quando a peruca voou!"],
+["crown","coroa","The queen lost her golden crown, so she's wearing a bicycle helmet.","A rainha perdeu a coroa de ouro, então está usando um capacete de bicicleta."],
+["try something on for size","experimentar algo (para ver se serve)","Go on, try something on for size. The fitting room is free.","Vá em frente, experimente algo para ver se serve. O provador está livre."],
+["perfume","perfume","Who's wearing all that perfume? I can't breathe in this elevator!","Quem passou tanto perfume? Não consigo respirar neste elevador!"],
+["fabric","tecido","I love this soft fabric. Is it for a shirt or a curtain?","Adoro este tecido macio. É para camisa ou para cortina?"],
+["label","etiqueta","The label says to wash it by hand. My washing machine can't read.","A etiqueta diz para lavar à mão. Minha máquina de lavar não sabe ler."],
+["description","descrição","The police asked for a description of the thief: tall, bearded, carrying a goose.","A polícia pediu uma descrição do ladrão: alto, barbudo, carregando um ganso."],
+["fold","dobrar","Please fold your shirts. Don't just throw them on the chair.","Por favor, dobre suas camisas. Não jogue simplesmente na cadeira."],
+["stand out from the crowd","destacar-se na multidão","With that orange hat, you'll really stand out from the crowd.","Com esse chapéu laranja, você vai se destacar na multidão com certeza."],
+["tattoo","tatuagem","His tattoo was supposed to be a lion, but it looks like a mop.","A tatuagem dele era para ser um leão, mas parece um esfregão."],
+["violet","violeta (a cor)","Her hair was brown yesterday, and today it's bright violet.","O cabelo dela era castanho ontem, e hoje está violeta vivo."],
+["disguise","disfarce","A fake mustache isn't a good disguise if you wear your name tag.","Bigode falso não é um bom disfarce se você continua de crachá."],
+["feather","pena (de ave)","There's a feather in your hair. Have you been fighting a pigeon?","Tem uma pena no seu cabelo. Você andou brigando com um pombo?"],
+["spot","mancha","There's a coffee spot right in the middle of my white shirt.","Tem uma mancha de café bem no meio da minha camisa branca."],
+["at first sight","à primeira vista","At first sight, the man in the window seemed real. He was plastic.","À primeira vista, o homem na vitrine parecia de verdade. Era de plástico."],
+["length","comprimento","The length is perfect, if you're two meters tall.","O comprimento está perfeito, se você tiver dois metros de altura."],
+["jewel","joia, pedra preciosa","The thief took one tiny jewel and left the expensive sofa.","O ladrão levou uma joia minúscula e deixou o sofá caro."],
+["confusion","confusão","There was some confusion at the wedding: both mothers wore the same dress.","Houve uma certa confusão no casamento: as duas mães foram com o mesmo vestido."],
+["tan","bronzeado","Where did you get that tan? You said you were studying!","Onde você pegou esse bronzeado? Você disse que estava estudando!"],
+["ideal","ideal","This bag is ideal for school: big, light and hard to lose.","Esta mochila é ideal para a escola: grande, leve e difícil de perder."],
+["take a close look","olhar bem de perto","Take a close look at this photo. Is that your dad in a skirt?","Olhe bem de perto esta foto. É o seu pai de saia?"],
+["champagne","champanhe","The waiter dropped the bottle, and the bride got a champagne shower.","O garçom deixou a garrafa cair, e a noiva tomou um banho de champanhe."],
+["accurate","preciso, exato","The drawing is very accurate: it even shows the gap in his teeth.","O desenho é muito preciso: mostra até a falha nos dentes dele."],
+["butler","mordomo","The butler opened the door and politely asked us to remove our muddy boots.","O mordomo abriu a porta e pediu educadamente que tirássemos as botas enlameadas."],
+["pirate","pirata","I'm going to the party as a pirate, with a parrot on my shoulder.","Vou à festa de pirata, com um papagaio no ombro."],
+["go well together","combinar entre si","Do a green tie and a pink shirt go well together? Be honest.","Gravata verde e camisa rosa costumam combinar entre si? Fale a verdade."],
+["narrow","estreito, apertado","These shoes are too narrow. My toes are having a meeting.","Estes sapatos são apertados demais. Meus dedos estão fazendo uma reunião."],
+["metal","metal","The airport alarm rang because my belt has a metal star on it.","O alarme do aeroporto tocou porque meu cinto tem uma estrela de metal."],
+["suit you","ficar bem em você","Those round glasses really suit you. You look clever!","Esses óculos redondos ficam muito bem em você. Que cara de inteligente!"]
 ],
 "chunks":[
 ["What's she like?","Como ela é? (o jeito)"],
@@ -65,12 +121,20 @@
 ["What does Nina want Leo to do?",["Draw the woman while she describes her","Take a new photo of the door","Read the description on the radio"],"O que a Nina quer que o Leo faça?"],
 ["What is the woman in the photo holding?",["A cup","A key","A potato"],"O que a mulher da foto está segurando?"],
 ["What is Leo's drawing like?",["It looks like a potato.","It looks just like the photo.","It looks like Grace."],"Como é o desenho do Leo?"]
-]},
+]
+},
 "pattern":{
 "name":"who, that, which, where",
 "en":"Use who for people, which for things and where for places. That often works for people and things. Whose shows that something belongs to somebody.",
 "pt":"Em português, o \"que\" serve para pessoas e coisas: a mulher que trabalha, o carro que quebrou. Em inglês, para pessoas use who (that também aparece na fala) e para coisas use that ou which. Para lugares use where: the café where I work. Whose é o \"cujo\", só que todo mundo usa na conversa: a man whose dog sings.",
-"table":[["She's a woman who works here.","Ela é uma mulher que trabalha aqui."],["It's a door that's painted blue.","É uma porta que é pintada de azul."],["This is the café where I have breakfast.","Este é o café onde eu tomo café da manhã."],["He's the man whose bike was red.","Ele é o homem cuja bicicleta era vermelha."],["I have a photo which shows her face.","Tenho uma foto que mostra o rosto dela."],["Do you know anyone who speaks Japanese?","Você conhece alguém que fala japonês?"]],
+"table":[
+["She's a woman who works here.","Ela é uma mulher que trabalha aqui."],
+["It's a door that's painted blue.","É uma porta que é pintada de azul."],
+["This is the café where I have breakfast.","Este é o café onde eu tomo café da manhã."],
+["He's the man whose bike was red.","Ele é o homem cuja bicicleta era vermelha."],
+["I have a photo which shows her face.","Tenho uma foto que mostra o rosto dela."],
+["Do you know anyone who speaks Japanese?","Você conhece alguém que fala japonês?"]
+],
 "traps":[
 ["The girl which sits next to me is shy.","The girl who sits next to me is shy.","Which é só para coisas e animais. Para pessoas, use who."],
 ["I have a friend that he plays the drums.","I have a friend who plays the drums.","Who já faz o papel de \"ele\". Não coloque he depois."],
@@ -87,12 +151,150 @@
 ["It's a machine ___ makes ice cream.",["which","who","where"]],
 ["She has a dog that ___ all day.",["sleeps","it sleeps","sleeping"]],
 ["Do you remember the restaurant where we ___?",["had dinner","had dinner in it","had it dinner"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"You look tired, he looks like a pirate",
+"en":"After look, sound, smell, taste and feel, use an adjective alone: you look tired. Before a noun, add like: he looks like a pirate. Pretty, quite, fairly and extremely say how much.",
+"pt":"Em português dizemos: você está com cara de cansado, ele parece um pirata. Em inglês, com adjetivo é look direto: You look tired. Com nome de coisa ou pessoa, é look like: He looks like a pirate. O mesmo vale para sound, smell, taste e feel. Para dosar, use quite ou fairly (bem, razoavelmente), pretty (bem, informal) e extremely (extremamente).",
+"table":[
+["You look pretty tired today.","Você está com uma cara bem cansada hoje."],
+["Your brother looks like a pirate.","Seu irmão está parecendo um pirata."],
+["That sounds like a great idea.","Essa parece uma ótima ideia."],
+["This perfume smells quite strange.","Esse perfume tem um cheiro bem estranho."],
+["The jacket feels like real leather.","Essa jaqueta parece couro de verdade no toque."],
+["You sound extremely happy.","Você parece extremamente feliz pela voz."],
+["The soup tastes fairly good.","A sopa está razoavelmente boa."]
+],
+"traps":[
+["You look like tired.","You look tired.","Antes de adjetivo não vai like."],
+["He looks as a clown.","He looks like a clown.","Parecer com alguém ou algo é look like, não look as."],
+["This shampoo smells to coconut.","This shampoo smells like coconut.","Cheiro de alguma coisa é smell like."]
+],
+"drills":[
+["Is that new lipstick? You look ___!",["great","greatly","like great"]],
+["With that long coat and hat, you look ___ a detective.",["like","as","to"]],
+["A: I got the job! B: You ___ really excited.",["sound","sound like","hear"]],
+["This fabric feels ___ cotton, but the label says it isn't.",["like","as","to"]],
+["Mmm, something in the kitchen smells ___.",["wonderful","wonderfully","like wonderful"]],
+["Your uncle with the white beard looks ___ Santa.",["like","as","with"]],
+["The shoes are ___ expensive, so I'm going to think about it.",["pretty","much","very much"]],
+["A: How do I look in this hat? B: You ___ a farmer.",["look like","look","look as"]],
+["My cheek feels ___ after the dentist. I can't smile properly.",["strange","strangely","like strange"]],
+["That song on the radio sounds ___ jazz to me.",["like","as","to"]],
+["The museum guard said the two portraits look extremely ___.",["similar","similarly","like similar"]],
+["We've been trying on hats ___ an hour, and you still look silly.",["for","since","during"]]
+],
+"change":[
+{
+"do":["Say how the person looks. Use You look or You look like.","Diga como a pessoa parece estar. Use You look ou You look like."],
+"items":[
+["I think you are tired.",["You look tired."]],
+["I think you are worried.",["You look worried."]],
+["I think you are a new person.",["You look like a new person."]]
+]
+},
+{
+"do":["Add pretty before the adjective.","Acrescente pretty antes do adjetivo."],
+"items":[
+["This sleeve looks long.",["This sleeve looks pretty long."]],
+["The necklace looks expensive.",["The necklace looks pretty expensive."]],
+["Your plan sounds good.",["Your plan sounds pretty good."]]
+]
+}
+],
+"oral":{
+"do":["Agree with That's true and use look.","Concorde com That's true e use look."],
+"items":[
+["Jack is tired.","That's true. He looks tired.","É verdade. Ele está com cara de cansado."],
+["Sofia is happy.","That's true. She looks happy.","É verdade. Ela parece feliz."],
+["This coat is warm.","That's true. It looks warm.","É verdade. Parece quente."],
+["Your sisters are identical.","That's true. They look identical.","É verdade. Elas parecem idênticas."],
+["The dog is hungry.","That's true. It looks hungry.","É verdade. Ele está com cara de fome."],
+["Mr. Baker is angry.","That's true. He looks angry.","É verdade. Ele está com cara de bravo."],
+["These boots are new.","That's true. They look new.","É verdade. Parecem novas."],
+["Aunt Ruth is surprised.","That's true. She looks surprised.","É verdade. Ela está com cara de surpresa."]
+]
+}
+},
+{
+"name":"a small round wooden table",
+"en":"Adjectives come before the noun in this order: opinion, size, age, shape, color, origin, material. A noun can also go before another noun and describe it: a leather jacket, a shoe shop. The first noun is usually singular.",
+"pt":"Em português o adjetivo costuma vir depois: uma mesa redonda de madeira. Em inglês vem tudo antes, e em fila: primeiro a opinião (nice), depois tamanho, idade, forma, cor, origem e material. O material não precisa da palavra de: jaqueta de couro é a leather jacket. Quando um substantivo descreve outro, ele fica no singular: loja de sapatos é a shoe shop. Na prática, raramente se usam mais de três.",
+"table":[
+["a small round wooden table","uma mesinha redonda de madeira"],
+["a beautiful long silver necklace","um lindo colar comprido de prata"],
+["an old black leather jacket","uma velha jaqueta preta de couro"],
+["a big new Italian wardrobe","um guarda-roupa italiano novo e grande"],
+["She bought a cotton shirt.","Ela comprou uma camisa de algodão."],
+["There's a shoe shop on the corner.","Tem uma loja de sapatos na esquina."],
+["I lost my house keys.","Perdi as chaves de casa."]
+],
+"traps":[
+["She has a jacket of leather.","She has a leather jacket.","O material vai antes, sem of."],
+["I work at a shoes shop.","I work at a shoe shop.","O substantivo que descreve fica no singular."],
+["He wore a red big hat.","He wore a big red hat.","Tamanho vem antes da cor."]
+],
+"drills":[
+["At the party Kim wore a ___ dress.",["long violet","violet long","long and of violet"]],
+["The butler carried the lemonade on a ___ tray.",["big silver","silver big","big of silver"]],
+["My grandfather keeps his coins in a ___ box.",["small metal","metal small","small of metal"]],
+["The pirate had a ___ hat with a feather.",["huge old black","black old huge","old black huge"]],
+["I'm looking for the ___. I need new boots.",["shoe store","shoes store","store of shoe"]],
+["She has a ___ tattoo on her arm.",["beautiful little","little beautiful","little and of beauty"]],
+["Is there a ___ near here? I want a haircut.",["hair salon","hairs salon","salon of hair"]],
+["He gave his wife a ___ bracelet.",["lovely narrow gold","gold narrow lovely","narrow gold lovely"]],
+["They sell ___ in that little shop downtown.",["wedding dresses","dresses of wedding","weddings dresses"]],
+["My sister has a ___ car. You can see it from far away.",["shiny yellow Japanese","Japanese yellow shiny","yellow Japanese shiny"]],
+["A: You look ___ a queen in that crown! B: It's paper.",["like","as","to"]],
+["The painting shows a man with a ___ nose.",["long thin","thin of long","long thinly"]]
+],
+"change":[
+{
+"do":["Make it shorter: put everything before the noun.","Encurte: coloque tudo antes do substantivo."],
+"items":[
+["a bag made of leather",["a leather bag"]],
+["a shop that sells books",["a book shop","a bookshop","a bookstore","a book store"]],
+["a shirt made of cotton",["a cotton shirt"]]
+]
+},
+{
+"do":["Now the adjective goes before the noun. Start with It's.","Agora o adjetivo vai antes do substantivo. Comece com It's."],
+"items":[
+["The black hat is big.",["It's a big black hat.","It is a big black hat."]],
+["The wooden chair is old.",["It's an old wooden chair.","It is an old wooden chair."]],
+["The silk scarf is red.",["It's a red silk scarf.","It is a red silk scarf."]]
+]
+}
+],
+"oral":{
+"do":["Say it in one phrase: It's a ... ...","Diga em uma expressão só: It's a ..."],
+"items":[
+["The bag is small. It's also red.","It's a small red bag.","É uma bolsinha vermelha."],
+["The coat is long. It's also black.","It's a long black coat.","É um casaco preto comprido."],
+["The box is old. It's made of wood.","It's an old wooden box.","É uma caixa de madeira antiga."],
+["The ring is beautiful. It's made of gold.","It's a beautiful gold ring.","É um lindo anel de ouro."],
+["The jacket is new. It's made of leather.","It's a new leather jacket.","É uma jaqueta de couro nova."],
+["The table is big. It's also round.","It's a big round table.","É uma mesa redonda grande."],
+["The shirt is white. It's made of cotton.","It's a white cotton shirt.","É uma camisa branca de algodão."],
+["The hat is funny. It's also green.","It's a funny green hat.","É um chapéu verde engraçado."]
+]
+}
+}
+],
 "sound":{
 "name":"Words that look alike",
 "en":"One letter can change the whole sound. Listen to the vowel and to the number of syllables.",
 "pt":"Não confie na escrita. Quiet tem duas batidas, \"kuái-ât\", e quite tem só uma, \"kuáit\". Though tem a língua entre os dentes com voz e termina em \"ou\"; through sopra entre os dentes e termina em \"u\". Lose tem som de \"z\" e loose tem som de \"s\". E dessert tem a força no final, desert no começo.",
-"pairs":[["quiet","quite"],["though","through"],["tough","thought"],["costume","custom"],["desert","dessert"],["lose","loose"]],
+"pairs":[
+["quiet","quite"],
+["though","through"],
+["tough","thought"],
+["costume","custom"],
+["desert","dessert"],
+["lose","loose"]
+],
 "say":["It's quite quiet.","Don't lose the loose key.","I thought the test was tough.","We went through the desert, though it was hot.","It's our custom to have dessert in a quiet place."]
 },
 "story":{
@@ -110,11 +312,396 @@
 ["What was the woman wearing?",["A red coat","A blue hat","A black dress"],"O que a mulher estava usando?"],
 ["What did she buy him?",["Hot soup","A train ticket","A photo"],"O que ela comprou para ele?"],
 ["Who is the woman?",["His girlfriend's mother","His father's sister","His old teacher"],"Quem é a mulher?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"phone call",
+"title":"Five men in gray jackets",
+"intro":["George has just landed, and a driver he has never seen is waiting for him somewhere in the airport. They talk on the phone. Find out: why is it so hard to find each other?","O George acabou de pousar, e um motorista que ele nunca viu está esperando em algum lugar do aeroporto. Eles se falam por telefone. Descubra: por que é tão difícil um achar o outro?"],
+"people":{"George":"george","Driver":"walter"},
+"before":[
+["arrivals","desembarque"],
+["sleeves","mangas"],
+["chin","queixo"],
+["beard","barba"],
+["sign","placa"]
+],
+"lines":[
+["George","Hello, is that my driver? It's George Ellis. I've just landed.","Alô, é o meu motorista? Aqui é George Ellis. Acabei de pousar."],
+["Driver","That's me. I'm standing in arrivals. What do you look like?","Sou eu. Estou no desembarque. Como o senhor é?"],
+["George","Fairly tall, short dark hair, and I'm wearing a pilot's uniform. Navy blue.","Até que sou alto, tenho cabelo curto e escuro, e estou de uniforme de piloto. Azul-marinho."],
+["Driver","Mister, there's a whole crew of you walking past me right now.","Senhor, tem uma tripulação inteira igual ao senhor passando por mim agora."],
+["George","Do any of them have a mustache? I don't.","Algum deles tem bigode? Eu não."],
+["Driver","One does. Is that a no?","Um tem. Então não é?"],
+["George","Fine. Forget me. I'll find you. What are you wearing?","Tudo bem. Esqueça de mim. Eu acho você. O que você está vestindo?"],
+["Driver","A gray jacket. Gray cotton. Blue shirt.","Jaqueta cinza. Cinza, de algodão. Camisa azul."],
+["George","Gray jacket. Right. I can see one. Is that you by the flower shop?","Jaqueta cinza. Certo. Estou vendo uma. É você perto da floricultura?"],
+["Driver","No, I'm not near any flowers.","Não, não estou perto de flor nenhuma."],
+["George","Are you the one by the coffee bar, with a big black suitcase?","Você é aquele no café, com uma mala preta grande?"],
+["Driver","I'm a driver. Why would I have a suitcase?","Eu sou motorista. Por que eu estaria com uma mala?"],
+["George","Good point. There are five of you here! Five gray jackets.","Bem pensado. Tem cinco iguais a você aqui! Cinco jaquetas cinza."],
+["Driver","Well, it's in fashion, I guess. My daughter chose it.","Deve estar na moda. Foi minha filha que escolheu."],
+["Driver","She says the sleeves are too long. I say my arms are too short.","Ela diz que as mangas são compridas demais. Eu digo que meus braços é que são curtos."],
+["George","Help me, then. Anything else? A hat? A beard?","Então me ajude. Mais alguma coisa? Chapéu? Barba?"],
+["Driver","No hat. White beard, very short. Glasses on a string.","Sem chapéu. Barba branca, bem curta. Óculos num cordão."],
+["Driver","A round chin, my wife says. You can't see it, because of the beard.","Queixo redondo, diz minha mulher. Não dá para ver, por causa da barba."],
+["George","Glasses, glasses. There's a man with a beard, but he looks about twenty.","Óculos, óculos. Tem um homem de barba, mas parece ter uns vinte anos."],
+["Driver","That's not me. I haven't looked twenty for a long, long time.","Não sou eu. Faz muito, muito tempo que não pareço ter vinte."],
+["George","Could you wave, please?","Você pode acenar, por favor?"],
+["Driver","I can't. I've got the sign in one hand and the phone in the other.","Não posso. Estou com a placa numa mão e o telefone na outra."],
+["George","A sign! Why didn't you say? What does it say?","Uma placa! Por que não disse antes? O que está escrito?"],
+["Driver","What it's supposed to say. Mrs. Alice Green.","O que tem que estar escrito. Sra. Alice Green."],
+["George","Alice Green? Who on earth is Alice Green?","Alice Green? Quem raios é Alice Green?"],
+["Driver","Isn't that you?","Não é o senhor?"],
+["George","Do I sound like an Alice?","Eu tenho voz de Alice?"],
+["Driver","I don't judge. Hold on. Let me take a close look at this paper.","Eu não julgo ninguém. Um momento. Deixa eu olhar esse papel direito."],
+["Driver","Oh. Alice Green is tomorrow. You're on the back of my list.","Ih. Alice Green é amanhã. O senhor está no verso da minha lista."],
+["George","Then please write my name. Quickly.","Então escreva meu nome, por favor. Rápido."],
+["Driver","With what? I haven't got anything to write with.","Com o quê? Não tenho nada para escrever."],
+["George","Never mind. I can see Alice Green. Don't move. I'm right behind you.","Deixa pra lá. Estou vendo Alice Green. Não se mexa. Estou bem atrás de você."],
+["Driver","Well, look at that. You do look like a pilot.","Olha só. O senhor tem mesmo cara de piloto."]
+],
+"gist":[
+["Why can't George find the driver at first?",["Several men there look like him.","The driver is at another airport.","The driver has already gone home."],"Por que o George não acha o motorista no começo?"],
+["How does George finally find him?",["by the wrong name on his sign","by the hat that he is wearing","by the flowers in his other hand"],"Como o George finalmente o encontra?"]
+],
+"detail":[
+["Why doesn't George's description help?",["Many people are dressed like him.","He is much shorter than he says.","The driver can't hear him well."],"Por que a descrição do George não ajuda?",1,6],
+["What happens when George spots gray jackets?",["He keeps picking the wrong man.","He finds the driver by the flowers.","He finds the driver at the coffee bar."],"O que acontece quando o George vê jaquetas cinza?",7,11],
+["Who chose the driver's jacket?",["his daughter","his company","his wife"],"Quem escolheu a jaqueta do motorista?",12,16],
+["Why can't the driver wave?",["Both his hands are busy.","His arm has been hurting.","He is holding a suitcase."],"Por que o motorista não consegue acenar?",18,21],
+["Whose name is on the sign?",["a passenger for tomorrow","George's wife","the driver's daughter"],"De quem é o nome na placa?",22,28],
+["What does George tell the driver at the end?",["to stay where he is","to wait by the taxis","to walk to the exit"],"O que o George pede ao motorista no final?",29,32]
+],
+"catch":[
+[0,"I've just"],
+[3,"walking past me"],
+[9,"near any"],
+[22,"didn't you"],
+[23,"supposed to"],
+[30,"got anything"]
+],
+"fast":[
+[8,"I can see one","ai-kan-si-uan","Can é fraco, soa como kan bem curtinho, e a força fica em see."],
+[22,"didn't you","di-dan-tchu","O t de didn't encontra o y de you e vira um som de tch."],
+[23,"supposed to","sa-pous-ta","O d de supposed some dentro do t de to: fica um t só."]
+],
+"talk":[
+["Imagine someone has to find you in a crowd. What do you look like today?","Imagine que alguém precisa te achar numa multidão. Como é você, e o que está usando hoje?","I'm quite short and I've got curly brown hair. Today I'm wearing blue jeans, a yellow cotton shirt and white sneakers. You can't miss the shirt, it's really bright.","Sou bem baixinho e tenho cabelo castanho cacheado. Hoje estou de calça jeans azul, camisa amarela de algodão e tênis branco. A camisa não tem como não ver, é muito chamativa."],
+["Have you ever confused one person with another?","Você já confundiu uma pessoa com outra?","Yes, once I hugged a woman in a supermarket because she looked like my aunt from behind. She had the same haircut. She was very kind about it, but I wanted to disappear.","Já, uma vez abracei uma mulher no mercado porque de costas ela parecia minha tia. Tinha o mesmo corte de cabelo. Ela levou numa boa, mas eu queria sumir."]
+]
+},
+{
+"kind":"announcement",
+"title":"A small pirate is waiting",
+"intro":["You are shopping in a big store on a busy Saturday, and you hear a young man over the loudspeakers. Find out: who is he looking for, and what goes wrong?","Você está fazendo compras numa loja grande num sábado cheio e ouve um rapaz no alto-falante. Descubra: quem ele está procurando e o que dá errado?"],
+"people":{"Store announcer":"leo"},
+"before":[
+["pirate","pirata"],
+["information desk","balcão de informações"],
+["eye patch","tapa-olho"],
+["parrot","papagaio"],
+["feather","pena"]
+],
+"lines":[
+["Store announcer","Good afternoon, shoppers. Sorry to interrupt. We have a lost child at the information desk.","Boa tarde, clientes. Desculpem interromper. Temos uma criança perdida no balcão de informações."],
+["Store announcer","He's a little boy, about five years old, and he's dressed as a pirate.","É um menino de uns cinco anos, vestido de pirata."],
+["Store announcer","He's got a black hat, a striped shirt and an eye patch on the left.","Ele está com um chapéu preto, camisa listrada e um tapa-olho no olho esquerdo."],
+["Store announcer","He says his name is Captain. So, um, if you've lost a captain, please come to the desk.","Ele diz que o nome dele é Capitão. Então, hum, quem perdeu um capitão, venha ao balcão."],
+["Store announcer","It's next to the elevators, on the ground floor. Thank you.","Fica ao lado dos elevadores, no térreo. Obrigado."],
+["Store announcer","We've tried to ask him for more details, but he only answers questions about treasure.","Tentamos pedir mais detalhes, mas ele só responde perguntas sobre tesouro."],
+["Store announcer","Hello again. A small correction about our pirate. It isn't his left eye. It's his right eye.","Olá de novo. Uma pequena correção sobre o nosso pirata. Não é o olho esquerdo. É o direito."],
+["Store announcer","No, wait. Now it's on his forehead. He keeps moving it.","Não, peraí. Agora está na testa. Ele fica mexendo."],
+["Store announcer","Also, the hat isn't his. It belongs to our toy department, and we'd like it back.","Além disso, o chapéu não é dele. É do setor de brinquedos, e queremos de volta."],
+["Store announcer","What he does have is red rubber boots and a parrot on his shoulder.","O que ele tem mesmo são botas vermelhas de borracha e um papagaio no ombro."],
+["Store announcer","It's not a real parrot. It's a sock with two feathers on it. Very nice work, actually.","Não é um papagaio de verdade. É uma meia com duas penas. Muito bem feito, aliás."],
+["Store announcer","His grown-up can collect him at the desk. He's eating a cookie and he seems fine.","O responsável pode buscá-lo no balcão. Ele está comendo um biscoito e parece bem."],
+["Store announcer","Attention, please. It's me again. I've got some good news and, well, some other news.","Atenção, por favor. Sou eu de novo. Tenho uma boa notícia e, bem, outra notícia."],
+["Store announcer","The good news is that several parents have come to the desk.","A boa notícia é que vários pais vieram ao balcão."],
+["Store announcer","The other news is that they've brought pirates. We now have three.","A outra é que eles trouxeram piratas. Agora temos três."],
+["Store announcer","Apparently there's a children's party on the fourth floor, and it has escaped.","Parece que tem uma festa infantil no quarto andar, e ela fugiu."],
+["Store announcer","All three are about five. All three say their name is Captain.","Os três têm uns cinco anos. Os três dizem que se chamam Capitão."],
+["Store announcer","I asked which one was here first. They all put their hands up.","Perguntei qual chegou primeiro. Todos levantaram a mão."],
+["Store announcer","So here's what we're going to do. Parents, please don't just look for a hat.","Então vamos fazer o seguinte. Pais, por favor, não procurem só um chapéu."],
+["Store announcer","Take a close look at the face, and count your pirates before you leave.","Olhem bem o rosto e contem seus piratas antes de ir embora."],
+["Store announcer","And if anybody is looking for a princess with a toy sword, she's here too. That's new.","E se alguém está procurando uma princesa com espada de brinquedo, ela também está aqui. Essa é novidade."],
+["Store announcer","Could another staff member please come to the desk? Quickly. Thank you.","Algum outro funcionário pode vir ao balcão, por favor? Rápido. Obrigado."]
+],
+"gist":[
+["What is the first announcement about?",["a child who has lost his family","a party that is about to start","a sale of clothes for children"],"Sobre o que é o primeiro aviso?"],
+["How is the situation changing for the announcer?",["It's getting harder to control.","It's getting easier to solve.","It's completely finished now."],"Como a situação está mudando para o locutor?"]
+],
+"detail":[
+["What name does the boy give?",["Captain","Parrot","Pirate"],"Que nome o menino dá?",0,4],
+["Where is the eye patch in the end?",["on his forehead","on his left eye","on his right eye"],"Onde está o tapa-olho no final?",6,7],
+["What is true about the hat?",["It's the store's, not the boy's.","It's red, like the boy's boots.","It's made of a sock and feathers."],"O que é verdade sobre o chapéu?",8,8],
+["What is the boy's parrot?",["a sock with two feathers","a real bird on his shoulder","a toy from the toy department"],"O que é o papagaio do menino?",9,11],
+["Why are there three pirates now?",["They've come from a party upstairs.","They've come from the toy department.","They're brothers looking for their mother."],"Por que agora há três piratas?",12,16],
+["What does the announcer ask for at the end?",["help from another worker","a new hat for the boy","a sword for the princess"],"O que o locutor pede no final?",18,21]
+],
+"catch":[
+[2,"got a"],
+[7,"moving it"],
+[8,"we'd like"],
+[9,"on his"],
+[12,"I've got some"],
+[19,"look at the"]
+],
+"fast":[
+[3,"if you've lost a","i-fiu-vlós-ta","If e you've grudam, e o t de lost se liga ao a."],
+[7,"keeps moving it","kips-mu-vi-nit","O ing e o it saem juntos: mu-vi-nit."],
+[19,"look at the","lu-kat-da","O k de look passa para at, que é fraco."]
+],
+"talk":[
+["Did you ever get lost when you were little?","Você já se perdeu quando era criança?","Yes, at a beach in Salvador when I was about six. All the umbrellas looked identical. A woman who sold corn took my hand and walked with me until we found my mom.","Sim, numa praia em Salvador quando eu tinha uns seis anos. Todos os guarda-sóis pareciam iguais. Uma mulher que vendia milho pegou minha mão e andou comigo até acharmos minha mãe."],
+["Do you like dressing up? What did you last dress up as?","Você gosta de se fantasiar? Qual foi sua última fantasia?","I love it, but I never have time to make anything. At the last party I dressed up as a butler. I borrowed a black jacket from my father, and the sleeves were far too long.","Adoro, mas nunca tenho tempo de fazer nada. Na última festa me fantasiei de mordomo. Peguei um paletó preto do meu pai, e as mangas ficaram compridas demais."]
+]
+}
+],
+"reading":{
+"kind":"ad",
+"title":"Three jackets for Ivan",
+"voice":"kate",
+"text":[
+["Message from Ivan: Help! My sister's engagement party is on Saturday, and I have to look sharp. I can spend forty dollars. I'm tall, I've got really long arms, and wool makes my neck itch like crazy. I can pick something up any day until Friday. I've found three. Which one should I buy?","Mensagem do Ivan: Socorro! A festa de noivado da minha irmã é no sábado, e eu preciso ir bem arrumado. Posso gastar quarenta dólares. Sou alto, tenho braços muito compridos, e lã faz meu pescoço coçar loucamente. Posso ir buscar alguma coisa até sexta. Achei três. Qual eu compro?"],
+["Ad 1. Elegant dark green wool jacket, $30. Size large. Long sleeves. Bought in London, worn twice. I'm only selling it because it hasn't fit me since the holidays. It has beautiful metal buttons and looks very expensive. One button is new and doesn't quite match the others. Pick up any evening.","Anúncio 1. Elegante paletó de lã verde-escuro, $30. Tamanho G. Mangas compridas. Comprado em Londres, usado duas vezes. Só estou vendendo porque não me serve desde as festas de fim de ano. Tem lindos botões de metal e parece muito caro. Um botão é novo e não combina muito com os outros. Retirada em qualquer noite."],
+["Ad 2. Black cotton jacket with narrow shoulders, $12. Size large. This is a great jacket with a small story. The left sleeve is shorter than the right one, about two inches. My uncle tried to fix it, and he stopped halfway. If you stand with your left hand in your pocket, nobody will notice. Pick up today or tomorrow, please. I never want to see it again.","Anúncio 2. Paletó preto de algodão, de ombros estreitos, $12. Tamanho G. É um ótimo paletó com uma pequena história. A manga esquerda é mais curta que a direita, uns cinco centímetros. Meu tio tentou consertar e parou na metade. Se você ficar com a mão esquerda no bolso, ninguém vai notar. Retirada hoje ou amanhã, por favor. Não quero vê-lo nunca mais."],
+["Ad 3. Light gray cotton jacket with a blue silk lining, $38. Size extra large. Very long sleeves. It was my husband's, and he wore it to one wedding. There's a small ink spot inside the pocket, which you can't see from outside. It goes well with dark pants and a white shirt. I work late, so you can only pick it up on Thursday evening.","Anúncio 3. Paletó de algodão cinza-claro com forro de seda azul, $38. Tamanho GG. Mangas bem compridas. Era do meu marido, que o usou num casamento. Tem uma manchinha de tinta dentro do bolso, que não se vê por fora. Fica bem com calça escura e camisa branca. Trabalho até tarde, então só dá para retirar na quinta à noite."],
+["Questions from buyers","Perguntas de compradores"],
+["About ad 1: \"Is it real wool?\" Seller: \"Yes, one hundred percent! Very warm.\"","Sobre o anúncio 1: \"É lã de verdade?\" Vendedor: \"Sim, cem por cento! Muito quentinho.\""],
+["About ad 2: \"Can your uncle finish the sleeve?\" Seller: \"My uncle has a new hobby now. He cuts hair. I don't think you want that.\"","Sobre o anúncio 2: \"Seu tio pode terminar a manga?\" Vendedor: \"Meu tio tem um novo passatempo. Agora ele corta cabelo. Acho que você não vai querer.\""],
+["About ad 3: \"Would you take thirty?\" Seller: \"No, sorry. The lining alone is worth that.\"","Sobre o anúncio 3: \"Faz por trinta?\" Vendedora: \"Não, desculpe. Só o forro já vale isso.\""],
+["Your answer to Ivan: I've taken a close look at all three. The gray one is perfect for you. It's great for a party, the sleeves are long enough, there's no wool, and it's under forty dollars. Just go on Thursday evening and don't worry about the spot.","Sua resposta para o Ivan: Olhei bem os três. O cinza é perfeito para você. Combina com festa, as mangas são compridas o bastante, não tem lã e custa menos de quarenta dólares. É só ir na quinta à noite e não se preocupar com a mancha."],
+["Ivan, on Friday: Thanks, that was great advice. I bought the black one.","Ivan, na sexta: Valeu, foi um ótimo conselho. Comprei o preto."],
+["It was only twelve dollars! I tried it on, and I look amazing from the right side. From the left side I look like somebody who's growing very fast. So on Saturday I'm going to hold a plate in my left hand all night, close to my body. My sister has already asked why I'm practicing with a plate. I told her it's a new dance.","Eram só doze dólares! Experimentei, e do lado direito estou um espetáculo. Do lado esquerdo pareço alguém que está crescendo muito rápido. Então, no sábado, vou segurar um prato na mão esquerda a noite inteira, junto do corpo. Minha irmã já perguntou por que eu estou treinando com um prato. Eu disse que é uma dança nova."]
+],
+"before":[
+["sleeve","manga"],
+["button","botão"],
+["lining","forro"],
+["itch","coçar"],
+["pick up","ir buscar"],
+["engagement party","festa de noivado"]
+],
+"gist":[
+["What does Ivan want?",["Help choosing something to wear","Help selling some old clothes","Help planning a party for his sister"],"O que o Ivan quer?"],
+["What does Ivan do in the end?",["He ignores the advice to save money.","He follows the advice and buys the best one.","He stays at home because nothing fits him."],"O que o Ivan faz no final?"]
+],
+"detail":[
+["Why is the first jacket a bad idea for Ivan?",["It is made of a material that bothers him.","It costs more money than he can spend.","It can't be picked up before the party."],"Por que o primeiro paletó é má ideia para o Ivan?",1],
+["Why does the second jacket have sleeves of different lengths?",["A relative didn't finish a repair.","It was made like that in the factory.","The owner washed it in very hot water."],"Por que o segundo paletó tem mangas de comprimentos diferentes?",2],
+["How does the second seller feel about the jacket?",["Eager to get rid of it","Sad to see it go","Sure it is worth more"],"Como o segundo vendedor se sente em relação ao paletó?",2],
+["Who used to wear the gray jacket?",["The seller's husband","The seller's uncle","The seller's brother"],"Quem usava o paletó cinza?",3],
+["Why doesn't the seller of ad 2 want the uncle to finish the sleeve?",["The seller doesn't trust the uncle's work.","The uncle lives too far away from them now.","The uncle charges a lot of money for his work."],"Por que o vendedor do anúncio 2 não quer que o tio termine a manga?",6],
+["When is the only time to get the gray jacket?",["Thursday, after the seller's work","Friday, before the seller's work","Any evening before Saturday"],"Quando é o único momento para pegar o paletó cinza?",3],
+["What is the plate for?",["To hide the problem with one arm","To carry food to the other guests","To cover a spot on the jacket"],"Para que serve o prato?",10]
+],
+"truth":[
+["The cheapest jacket costs less than half of what Ivan can spend.","O paletó mais barato custa menos da metade do que o Ivan pode gastar.","true","Custa doze dólares, e ele pode gastar quarenta."],
+["The seller of the gray jacket will lower the price.","A vendedora do paletó cinza vai baixar o preço.","false","Ela responde que não e que o forro sozinho vale isso."],
+["Ivan's sister chose the date of the party herself.","A irmã do Ivan escolheu sozinha a data da festa.","not said","O texto só diz que a festa é no sábado."],
+["The ink spot is easy to notice when somebody wears the jacket.","É fácil notar a mancha de tinta quando alguém usa o paletó.","false","Ela fica dentro do bolso e não se vê por fora."],
+["The green jacket has a button that is different from the rest.","O paletó verde tem um botão diferente dos outros.","true","Um botão é novo e não combina com os outros."]
+],
+"guess":[
+["match",1,["look the same or go well with","be cheaper or easier than","stay closed or fixed to"]],
+["narrow",2,["not wide","not new","not warm"]],
+["halfway",2,["before it was finished","without asking anyone","in a very short time"]],
+["silk",3,["a soft, smooth, expensive cloth","a thick, hard kind of leather","a warm hair from sheep"]]
+],
+"talk":[
+["Have you ever bought something second-hand?","Você já comprou alguma coisa de segunda mão?","Yes, I bought an old leather bag at a street market. It was cheap and it looked great, but there was a hole in the bottom. I didn't notice until my keys fell out on the bus.","Sim, comprei uma bolsa de couro antiga numa feira. Era barata e parecia ótima, mas tinha um furo no fundo. Só percebi quando minhas chaves caíram no ônibus."],
+["What do you wear when you have to dress up?","O que você veste quando precisa se arrumar para uma ocasião especial?","I usually wear dark pants, a plain white shirt and clean black shoes. I don't have many formal clothes, so it's always the same thing. My friends know my party shirt very well.","Geralmente uso calça escura, uma camisa branca lisa e sapatos pretos limpos. Não tenho muita roupa formal, então é sempre a mesma coisa. Meus amigos conhecem bem minha camisa de festa."]
+]
+},
+"writing":{
+"kind":"message",
+"title":["How you'll know me","Como você vai me reconhecer"],
+"situation":["Felipe is going to spend a month in the US. Mrs. Adams, from his host family, will meet him at the train station, and they have never seen each other.","O Felipe vai passar um mês nos Estados Unidos. A sra. Adams, da família que vai recebê-lo, vai buscá-lo na estação de trem, e eles nunca se viram."],
+"model":[
+["Greet the person and say when you arrive.","Cumprimente a pessoa e diga quando chega.","Hi Mrs. Adams! My train gets in at 6:15 on Friday, so here is how to find me."],
+["Say what you look like.","Diga como você é.","I'm seventeen, quite tall and pretty thin, with short curly black hair and round glasses. People say I look like a tired giraffe."],
+["Describe what you'll be wearing.","Descreva a roupa que vai estar usando.","I'll be wearing a long dark green jacket, blue jeans and white sneakers. I'll also have a big red backpack, so it should be easy to spot me."],
+["Say exactly where you'll stand.","Diga exatamente onde vai ficar.","I'll wait next to the flower shop, under the big station clock."],
+["Give a plan in case something goes wrong.","Combine o que fazer se algo der errado.","If you can't see me, please call my cell phone. My English sounds better in person, I promise! See you on Friday, Felipe"]
+],
+"modelPt":"Oi, sra. Adams! Meu trem chega às 6:15 na sexta, então aqui vai como me achar. Tenho dezessete anos, sou bem alto e bastante magro, com cabelo preto curto e cacheado e óculos redondos. O pessoal diz que eu pareço uma girafa cansada. Vou estar usando uma jaqueta comprida verde-escura, calça jeans e tênis branco. Também vou estar com uma mochila vermelha grande, então deve ser fácil me ver. Vou esperar ao lado da floricultura, embaixo do relógio grande da estação. Se a senhora não me vir, por favor ligue no meu celular. Meu inglês soa melhor pessoalmente, eu juro! Até sexta, Felipe",
+"phrases":[
+["Here is how to find me.","Aqui vai como me achar."],
+["I'm quite tall, with... hair.","Sou bem alto(a), com cabelo..."],
+["People say I look like...","Dizem que eu pareço..."],
+["I'll be wearing...","Vou estar usando..."],
+["I'll have a... with me.","Vou estar com um(a)..."],
+["It should be easy to spot me.","Deve ser fácil me ver."],
+["I'll wait next to...","Vou esperar ao lado de..."],
+["If you can't see me, ...","Se você não me vir, ..."]
+],
+"correct":[
+["I have seventeen years.",["I am seventeen.","I am seventeen years old.","I am 17.","I am 17 years old."],"Idade em inglês é com o verbo be, e não have."],
+["I have the hair black and curly.",["I have black curly hair.","I have curly black hair.","I have black, curly hair.","I've got black curly hair.","I've got curly black hair.","My hair is black and curly.","My hair is curly and black."],"Sem the, e os adjetivos vêm antes de hair."],
+["I'll use a brown leather jacket.",["I'll wear a brown leather jacket.","I'll be wearing a brown leather jacket.","I'm going to wear a brown leather jacket."],"Usar roupa é wear, e não use."],
+["He looks as a pirate.",["He looks like a pirate."],"Antes de um substantivo, parecer é look like."],
+["I look like tired in the morning.",["I look tired in the morning."],"Antes de um adjetivo, use só look, sem like."],
+["I'll wait you next to the shoe shop.",["I'll wait for you next to the shoe shop.","I'll wait for you next to the shoe store.","I'll be waiting for you next to the shoe shop.","I'll be waiting for you next to the shoe store.","I'm going to wait for you next to the shoe shop.","I'm going to wait for you next to the shoe store."],"Esperar alguém é wait for."]
+],
+"change":[
+{
+"do":["Put the words after the colon before the noun, in the right order.","Coloque as palavras depois dos dois-pontos antes do substantivo, na ordem certa."],
+"items":[
+["I have a bag: leather, small, black.",["I have a small black leather bag.","I've got a small black leather bag."]],
+["She's wearing a dress: cotton, long, blue.",["She's wearing a long blue cotton dress."]],
+["Look for a man with a hat: brown, old, big.",["Look for a man with a big old brown hat."]]
+]
+},
+{
+"do":["Say it in a shorter way with look, sound or look like.","Diga de um jeito mais curto com look, sound ou look like."],
+"items":[
+["When you see my brother, you think he's a rock singer.",["My brother looks like a rock singer.","He looks like a rock singer."]],
+["When you hear Anna, you think she's happy.",["Anna sounds happy.","She sounds happy."]],
+["When I see your face, I think you're worried.",["You look worried."]]
+]
+}
+],
+"plan":[
+["How old are you? How tall are you? What is your hair like?","Quantos anos você tem? Qual é a sua altura? Como é o seu cabelo?"],
+["What are you wearing today, from top to bottom?","O que você está usando hoje, de cima a baixo?"],
+["What thing can people see from far away?","Que coisa dá para ver de longe?"],
+["Where will you stand, and what will you do if you don't meet?","Onde você vai ficar, e o que fazer se vocês não se acharem?"]
+],
+"task":["A friend of your aunt, who doesn't know you, is going to give you a package outside a busy mall. Write a message so that this person can find you.","Uma amiga da sua tia, que não conhece você, vai te entregar um pacote na frente de um shopping movimentado. Escreva uma mensagem para essa pessoa conseguir achar você."],
+"length":[90,130],
+"use":["I'm","hair","wearing","look","next to"],
+"check":[
+["Could a stranger draw you after reading it?","Um desconhecido conseguiria desenhar você depois de ler?"],
+["Are the adjectives in order: size, age, color, material?","Os adjetivos estão em ordem: tamanho, idade, cor, material?"],
+["Is it look plus adjective, and look like plus noun?","É look com adjetivo e look like com substantivo?"],
+["Is there one detail that almost nobody else will have?","Tem um detalhe que quase ninguém mais vai ter?"],
+["Do you give the exact place?","Você diz o lugar exato?"]
+],
+"sample":"Hello!\n\nThis is Camila, Lucia's niece. I'm not very tall, and I have long straight brown hair. Today I'm wearing a yellow cotton dress and a short denim jacket, so I look pretty bright. I also have a huge purple bag. It looks like a pillow, but it's very useful.\n\nI'll be standing next to the main entrance, on the left, near the ice cream cart. If it rains, I'll wait inside the bookstore, and I'll probably look a little wet.\n\nWhat do you look like? Send me a short description too, please, because I don't want to say hello to the wrong person again!",
+"samplePt":"Olá!\n\nAqui é a Camila, sobrinha da Lucia. Não sou muito alta e tenho cabelo castanho comprido e liso. Hoje estou usando um vestido amarelo de algodão e uma jaqueta jeans curta, então estou bem chamativa. Também estou com uma bolsa roxa enorme. Parece um travesseiro, mas é muito útil.\n\nVou ficar ao lado da entrada principal, à esquerda, perto do carrinho de sorvete. Se chover, espero dentro da livraria, e provavelmente vou estar com cara de quem se molhou.\n\nComo você é? Me mande uma descrição curta também, por favor, porque não quero cumprimentar a pessoa errada de novo!"
+},
+"conversations":[
+{
+"title":["What to wear to the wedding","Com que roupa ir ao casamento"],
+"partner":"kate",
+"name":"Kate",
+"place":["You're in a fitting room. You show Kate the clothes on a video call.","Você está no provador e mostra as roupas para a Kate numa chamada de vídeo."],
+"goal":["Choose clothes for your cousin's wedding.","Escolha a roupa para o casamento de alguém da família."],
+"turns":[
+["Hi! Is that a fitting room? What are you shopping for?","Oi! Isso é um provador? Você está procurando roupa para quê?",["Say it's for your cousin's wedding and ask for help.","Diga que é para o casamento de alguém e peça ajuda."],"My cousin's getting married, and I need your honest opinion.","Minha prima vai casar e preciso da sua opinião sincera."],
+["A wedding, how fun! So what have you got on right now?","Casamento, que legal! E o que você está vestindo agora?",["Describe the clothes: color, fabric, style.","Descreva a roupa: cor, tecido, estilo."],"It's a long green cotton dress with short sleeves.","É um vestido verde comprido, de algodão, de manga curta."],
+["Okay, turn around for me. Hmm. How does it feel?","Certo, dá uma voltinha. Hum. Como você se sente nessa roupa?",["Say how it feels.","Diga como é a sensação."],"It feels pretty comfortable, but it's a bit tight here.","É bem confortável, mas aperta um pouco aqui."],
+["Remember, you'll be in it all day. Is there anything else you could try?","Lembra que você vai passar o dia com ela. Tem mais alguma opção para provar?",["Describe a second option.","Descreva uma segunda opção."],"Yes, there's also a dark blue linen suit. It looks quite elegant.","Tem também um conjunto azul-escuro de linho. Parece bem elegante."],
+["Hold that one up to your face. What shoes are you going to wear?","Põe essa perto do rosto. Que sapato você vai usar?",["Say what shoes you're going to wear.","Diga que sapato você vai usar."],"I've got some black leather shoes that I wear to parties.","Tenho um sapato preto de couro que uso em festas."],
+["That could work. Do you want to stand out, or just look nice in the photos?","Pode funcionar. Você quer chamar atenção ou só sair bem nas fotos?",["Say what you want.","Diga o que você quer."],"I just want to look nice. It's my cousin's big day, not mine.","Só quero sair bem. O grande dia não é meu."],
+["Honestly? I think the second one suits you better. What do you think?","Sinceramente? Acho que a segunda combina mais com você. O que você acha?",["Agree or disagree politely.","Concorde ou discorde com educação."],"You're probably right, but I really like the color of the first one.","Você deve ter razão, mas gosto muito da cor da primeira."],
+["Fair enough, you're the one wearing it. Wait, what does the price tag say?","Justo, quem vai usar é você. Espera, o que diz a etiqueta do preço?",["Say the price and what you think of it.","Diga o preço e o que acha dele."],"Oh, wow, it says ninety dollars. That's more than I wanted to spend.","Nossa, diz noventa dólares. É mais do que eu queria gastar."]
+],
+"end":["Think about it over a coffee. And send me a photo from the wedding!","Pensa tomando um café. E me manda uma foto do casamento!"]
+},
+{
+"title":["Where's my friend?","Cadê quem veio comigo?"],
+"partner":"walter",
+"name":"Walter",
+"place":["You're at a bus station on a trip. Your friend has both tickets and isn't there.","Você está numa rodoviária, viajando. Quem está com você levou as duas passagens e sumiu."],
+"goal":["Describe your friend and find him or her.","Descreva a pessoa e tente encontrá-la."],
+"turns":[
+["You look worried. Did you lose something, or somebody?","Você parece aflito. Perdeu alguma coisa ou alguém?",["Say your friend has disappeared with both tickets.","Diga que a pessoa sumiu com as duas passagens."],"My friend's disappeared, with both our tickets!","Quem estava comigo sumiu com as nossas duas passagens!"],
+["Both tickets, huh? That's not good. What does this friend look like?","As duas, é? Isso não é bom. Como é essa pessoa?",["Describe your friend: height, hair, face.","Descreva altura, cabelo e rosto."],"My friend's quite tall, with short curly hair and glasses.","É bem alta, de cabelo curto e cacheado, e usa óculos."],
+["Hmm. I've seen about six people like that today. What's your friend wearing?","Hum. Já vi umas seis pessoas assim hoje. Que roupa está usando?",["Describe the clothes.","Descreva a roupa."],"A red cotton T-shirt, black shorts and an old leather bracelet.","Uma camiseta vermelha de algodão, short preto e uma pulseira velha de couro."],
+["I did see somebody trying on a big fur hat at that shop. Could that be your friend?","Vi alguém experimentando um chapelão de pele naquela loja. Será que é quem você está procurando?",["Say if that sounds like your friend, and why.","Diga se parece coisa dessa pessoa, e por quê."],"A fur hat in summer? That sounds exactly like my friend!","Chapéu de pele no verão? Isso é a cara dessa pessoa!"],
+["Let me think. Is your friend carrying any kind of bag?","Deixa eu pensar. Essa pessoa está com alguma bolsa ou mochila?",["Answer and describe the bag, if there is one.","Responda e descreva a bolsa, se houver."],"Yes, a small yellow backpack with a lot of stickers on it.","Sim, uma mochilinha amarela cheia de adesivos."],
+["And what does your friend usually do with time to spare?","E o que essa pessoa costuma fazer quando sobra tempo?",["Say what your friend usually does.","Diga o que a pessoa costuma fazer."],"My friend usually looks for food, or sleeps somewhere.","Costuma procurar comida ou dormir em algum canto."],
+["Hold on. Take a look at that bench by gate two. Is that your friend asleep there?","Espera. Olha aquele banco perto do portão dois. É quem você procura, dormindo ali?",["Look and answer. Say what makes you sure or unsure.","Olhe e responda. Diga por que tem certeza ou dúvida."],"I'm not sure. I can't see the face. It looks like my friend's backpack, though.","Não sei. Não dá para ver o rosto. Mas parece a mochila."],
+["Well, that bus of yours leaves in five minutes. What are you going to do?","Bom, o seu ônibus sai em cinco minutos. O que você vai fazer?",["Say what you're going to do now.","Diga o que você vai fazer agora."],"I'm going to run over there and take a close look. Thanks!","Vou correr até lá e olhar de perto. Valeu!"]
+],
+"end":["Good luck. And next time, hang on to your own ticket!","Boa sorte. E da próxima vez, fica com a sua própria passagem!"]
+}
+],
+"fluency":{
+"questions":[
+["What do you usually wear when you want to feel good?","O que você costuma vestir quando quer se sentir bem?","My old denim jacket. It's been with me through a lot of things.","Minha velha jaqueta jeans. Ela já passou por muita coisa comigo."],
+["What's the first thing you notice about a new person?","O que você repara primeiro em alguém que acabou de conhecer?","The smile, and then the shoes, but I don't know why.","O sorriso, e depois o sapato, mas não sei por quê."],
+["Have you ever been wrong about somebody at first sight?","Você já se enganou com alguém à primeira vista?","Yes! I thought my best friend looked really unfriendly. She was just shy.","Já! Achei que minha melhor amiga tinha cara de antipática. Era só timidez."],
+["Is there anything in your closet that you never wear?","Tem alguma coisa no seu armário que você nunca usa?","A bright violet sweater. It was a present, so I can't throw it out.","Um suéter violeta bem vivo. Foi presente, então não posso jogar fora."],
+["Do you buy second-hand things?","Você compra coisas de segunda mão?","All the time. Half of my clothes used to belong to somebody else.","O tempo todo. Metade das minhas roupas já foi de outra pessoa."],
+["How long does it take you to get ready to go out?","Quanto tempo você leva para se arrumar para sair?","Ten minutes, plus twenty more looking for my keys.","Dez minutos, mais vinte procurando a chave."],
+["Do you like dressing up?","Você gosta de se produzir?","Once in a while. After two hours I want to be in shorts again.","De vez em quando. Depois de duas horas já quero voltar para o short."],
+["Have you ever had a haircut you didn't like?","Você já fez um corte de cabelo de que não gostou?","Yes! I asked for just a little off, and I didn't recognize myself afterwards.","Já! Pedi para tirar só um pouquinho e depois nem me reconheci."]
+],
+"talk":{
+"topic":["The strangest thing I've ever worn","A coisa mais estranha que já vesti"],
+"points":[
+["What it was and what it looked like","O que era e como era"],
+["Why you had to wear it","Por que você teve que usar"],
+["How people looked at you","Como as pessoas te olhavam"],
+["What happened in the end","Como terminou"]
+],
+"useful":[
+["It was made of...","Era feito de..."],
+["It looked like...","Parecia..."],
+["I had to wear it because...","Tive que usar porque..."],
+["Everybody was looking at me.","Todo mundo estava me olhando."],
+["The funny thing is that...","O engraçado é que..."]
+],
+"model":"When I was nineteen, I needed money, so I got a weekend job outside a seafood restaurant in Santos. I'm Lucas, by the way. My job was to wear a huge pink shrimp costume. It was made of some thick shiny fabric, it was terribly hot, and I could only see through a small round hole in its neck. I felt really stupid, and I hoped that nobody would recognize me. On the second Saturday, the girl I liked walked past with her parents. She took a close look and said, \"Lucas? Is that you in there?\" I didn't move. Then she said, \"I know your sneakers.\" We've been together for six years now, and she still has a photo.",
+"modelPt":"Quando eu tinha dezenove anos, precisava de dinheiro e arrumei um bico de fim de semana na porta de um restaurante de frutos do mar em Santos. Aliás, meu nome é Lucas. Meu trabalho era usar uma fantasia enorme de camarão cor-de-rosa. Era de um tecido grosso e brilhante, esquentava demais, e eu só enxergava por um buraquinho redondo no pescoço dela. Eu me sentia ridículo e torcia para ninguém me reconhecer. No segundo sábado, a menina de quem eu gostava passou com os pais. Ela olhou bem de perto e disse: \"Lucas? É você aí dentro?\" Não me mexi. Aí ela disse: \"Conheço o seu tênis.\" Estamos juntos há seis anos, e ela ainda tem uma foto."
+}
+},
 "speak":{
-"teen":{"task":"Your friend has to meet your cousin at the bus station. Describe your cousin.","pt":"Seu amigo precisa encontrar o seu primo na rodoviária. Descreva o seu primo.","ask":["What does your cousin look like?","What's he or she like as a person?","How will I know it's the right one?"],"model":"My cousin is tall and thin, and he has curly brown hair. He's sixteen, but he looks like he's twenty. He seems quiet, but he's actually very funny. He's the type who talks to everybody after five minutes. His style is a bit weird: he wears shorts when it's cold. Look for a boy who has a huge red backpack and a big smile. You can't miss him."},
-"adult":{"task":"A new coworker asks what your manager is like.","pt":"Um colega novo pergunta como é o seu gerente.","ask":["I haven't met the manager yet. What does she look like?","And what is she like to work with?","Is there anything that she really doesn't like?"],"model":"She's tall, with red hair, and she wears glasses that she loses all the time. She seems serious, but she's actually very patient and generous. She's proud of the team, and she's brave enough to say no to the big boss. The only thing that she can't stand is a lazy person. She's also the one who brings cake on Fridays, so be nice to her."},
+"teen":{
+"task":"Your friend has to meet your cousin at the bus station. Describe your cousin.",
+"pt":"Seu amigo precisa encontrar o seu primo na rodoviária. Descreva o seu primo.",
+"ask":["What does your cousin look like?","What's he or she like as a person?","How will I know it's the right one?"],
+"model":"My cousin is tall and thin, and he has curly brown hair. He's sixteen, but he looks like he's twenty. He seems quiet, but he's actually very funny. He's the type who talks to everybody after five minutes. His style is a bit weird: he wears shorts when it's cold. Look for a boy who has a huge red backpack and a big smile. You can't miss him."
+},
+"adult":{
+"task":"A new coworker asks what your manager is like.",
+"pt":"Um colega novo pergunta como é o seu gerente.",
+"ask":["I haven't met the manager yet. What does she look like?","And what is she like to work with?","Is there anything that she really doesn't like?"],
+"model":"She's tall, with red hair, and she wears glasses that she loses all the time. She seems serious, but she's actually very patient and generous. She's proud of the team, and she's brave enough to say no to the big boss. The only thing that she can't stand is a lazy person. She's also the one who brings cake on Fridays, so be nice to her."
+},
 "role":["a person describing somebody","a friend who has to find that person and draws them in their head","describe the look and the personality, using who or that at least twice"]
 },
-"write":["Describe a person you know well, without saying the name.","Descreva uma pessoa que você conhece bem, sem dizer o nome.","This is a person who I see every day. She's short and a bit heavy, and she has white hair and soft skin. When there's a spider in the house, she's the brave one. She drives a huge old car, and she never gets tired of my questions. She's the one whose house always smells of coffee. I'm proud to look like her. Who is she?"]
+"write":["Describe a person you know well, without saying the name.","Descreva uma pessoa que você conhece bem, sem dizer o nome.","This is a person who I see every day. She's short and a bit heavy, and she has white hair and soft skin. When there's a spider in the house, she's the brave one. She drives a huge old car, and she never gets tired of my questions. She's the one whose house always smells of coffee. I'm proud to look like her. Who is she?"],
+"book":{
+"book":"Room 9",
+"chapter":"Mostly",
+"voice":"grace",
+"sofar":["The guest in room nine has been at the hotel since October. Before it gets light he goes out and stands in the snow, watching Oscar cook.","O hóspede do quarto nove está no hotel desde outubro. Antes de clarear, ele sai e fica parado na neve, olhando o Oscar cozinhar."],
+"text":[
+["On Friday I decided that a person who eats my food can also answer my questions. It wasn't really my food, of course. I wrote a note on yellow paper: \"Hello. I'm Olivia, the new girl. Are you real?\" I put it under the soup bowl, where Mrs. Novak wouldn't see it.",""],
+["For an hour I was terribly nervous. I dropped a fork, two spoons and Mr. Parker's toast. When I finally went up, the tray was there, with the clean plates and the little boat. There was blue writing on the side of the boat. It said, \"Mostly.\"",""],
+["I sat on the top stair and laughed. Then I put the boat in my pocket before Oscar could throw it out. Downstairs, he looked at the empty tray. \"No napkin?\" \"I guess he kept it,\" I said. Oscar didn't say anything, but he burned the potatoes.",""],
+["At dinner I tried again. \"What do you look like? I'm asking because Mrs. Parker thinks you're a woman.\" The answer came back on the boat in very small letters. \"Tell Mrs. Parker I'm a tall, dark, handsome stranger. Two of those things are lies.\"",""],
+["Mrs. Parker caught me on the stairs. \"Your cheeks are red,\" she said. \"Have you seen her?\" \"I haven't seen anybody,\" I said. \"Then it's the stove,\" said Mr. Parker from his armchair. \"Or love,\" said his wife. \"With a tray?\" said Mr. Parker. They were still discussing it when I escaped.",""],
+["\"Which two?\" I wrote at breakfast. \"Your turn first,\" said the boat. So I described myself. Short brown hair, which I cut myself and shouldn't have. A round face. Big green wool socks. I wrote that I looked like somebody who had slept badly, because I had.",""],
+["While I was waiting, I took a close look at the photos in the dining room. I'd dusted them, but I hadn't really seen them. A small black wooden frame was hiding behind a vase. In it there were two boys of about eighteen, standing in the snow.",""],
+["Behind them was a wooden hut with a green door, and above it the long cables of an old ski lift. I knew that hut. You could see it from the back yard, two miles up the mountain. The lift didn't work anymore, and the green paint had turned almost gray.",""],
+["One of the boys was slim and very handsome, with a medal around his neck and a big silly smile. The other one was tall and serious, and he wore little round metal glasses. He didn't look at the camera. He was looking at his friend, the way you look at somebody who's always doing something crazy.",""],
+["\"Who are these two?\" I asked. Mrs. Novak came over with the sugar bowl in her hand. She had been counting the sugar. \"Boys,\" she said. \"What boys?\" I asked. \"Old ones.\" She took the frame and put it back behind the vase, with the picture to the wall.",""],
+["I asked Oscar too. He was peeling carrots. \"I don't look at those,\" he said. \"The one with the medal looks fun,\" I said. The knife stopped for a moment. \"He was an idiot,\" said Oscar, and went on peeling.",""],
+["\"Did he win many medals?\" I asked. \"Six.\" \"And the one with the glasses?\" \"He did the homework.\" Oscar pushed a bowl of carrots across the table. \"Here. If you've got time to ask, you've got time to peel.\" We peeled in silence, and he didn't sing once.",""],
+["That afternoon I put on my violet sweater for the first time, because the hotel was freezing and it's the warmest thing I own. I carried up the dinner at seven as usual. Knock, knock. I didn't write anything. I wanted to see if he would write first.",""],
+["He did. The boat was waiting on the plate at eight. I turned it over, and then I had to hold on to the wall. There was no window in that door, and there was no hole. I'd checked. On the side of the boat he had written, \"Nice sweater. Violet suits you.\"",""]
+],
+"words":[
+["nervous","nervoso, ansioso","worried about what is going to happen"],
+["pocket","bolso","a small bag that is part of your clothes"],
+["slim","magro, esguio","thin in a nice way"],
+["frame","porta-retrato, moldura","the thing around a picture"],
+["vase","vaso","a pot for flowers"],
+["peeling","descascando","taking the skin off fruit or vegetables"]
+],
+"quiz":[
+["What is the guest's first answer?",["One short and funny word","A long letter about himself","A drawing of a boat"],"Qual é a primeira resposta do hóspede?",1],
+["How does the boy with glasses look at his friend?",["As if his friend often did crazy things","As if he didn't know his friend at all","As if he wanted to take the medal"],"Como o menino de óculos olha para o amigo?",8],
+["What does Mrs. Novak do with the old photo?",["She turns the picture to the wall","She gives it to Olivia to clean","She puts it next to the postcard"],"O que a sra. Novak faz com a foto antiga?",9],
+["What does Oscar say about the boy with the medal?",["That he was an idiot","That he was his brother","That he moved to Australia"],"O que o Oscar diz sobre o menino da medalha?",10],
+["Why is Olivia shocked at the end?",["He knows what she is wearing","He has opened the door","He has sent back the food"],"Por que a Olivia fica chocada no final?",13]
+],
+"next":["How does he know about the violet sweater?","Como ele sabe do suéter violeta?"]
+}
 }

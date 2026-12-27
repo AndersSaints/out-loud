@@ -1,23 +1,15 @@
 {
 "id":"k-01",
-"words":[["hello","👋","oi","Hello, Max!"],["bye","🚶","tchau","Bye, Tico!"],["yes","👍","sim","Yes! It's me!"],["no","👎","não","No, thank you."],["please","🥺","por favor","Help me, please!"],["thank you","🙏","obrigado, obrigada","Thank you, Tico!"],["friend","🤝","amigo, amiga","Tico is a good friend."],["name","🏷️","nome","What a nice name!"],["I","🙋","eu","I am a robot!"],["you","👉","você","I like you!"]],
+"voices":{"c0":"tico","c1":"max","c2":"tico","c3":"max","h1":"max","x0":"tico","x1":"max","x2":"girl","x3":"boy","x4":"girl","x5":"max","x6":"max","x7":"tico","x8":"max","x9":"boy","g5":"max"},
+"words":[["hello","oi","Hello, Max!"],["bye","tchau","Bye, Tico!"],["yes","sim","Yes! It's me!"],["no","não","No, thank you."],["please","por favor","Help me, please!"],["thank you","obrigado, obrigada","Thank you, Tico!"],["friend","amigo, amiga","Tico is a good friend."],["name","nome","What a nice name!"],["I","eu","I am a robot!"],["you","você","I like you!"]],
 "phrases":[["What's your name?","Qual é o seu nome?"],["My name is Max.","Meu nome é Max."],["Nice to meet you!","Prazer em conhecer você!"],["You are my friend!","Você é meu amigo!"]],
-"story":{"lines":[
-["Story","This is Tico. He is a bird.","Este é o Tico. Ele é um pássaro.","🌳🐦"],
-["Tico","Oh! A box!","Ah! Uma caixa!","📦"],
-["Tico","Hello? Who is it?","Oi? Quem é?","👋📦"],
-["Max","Beep?","Bip?","🤖❓"],
-["Tico","Don't beep! Say hello!","Nada de bip! Diga oi!","🐦👋"],
-["Max","Hello!","Oi!","🤖👋"],
-["Tico","Yes! My name is Tico. What's your name?","Isso! Meu nome é Tico. Qual é o seu nome?","🐦🏷️"],
-["Max","My name is... Hello!","Meu nome é... Oi!","🤖😅"],
-["Tico","No! Your name is Max. Look at the box!","Não! Seu nome é Max. Olha a caixa!","📦🏷️"],
-["Max","My name is Max! You are my friend!","Meu nome é Max! Você é meu amigo!","🤖🤝🐦"]
-],"quiz":[["Who is in the box?","Quem está na caixa?",["🤖","🐶","🍎"]],["What is Tico?","O que o Tico é?",["🐦","🐟","🐱"]],["What word does Max learn?","Que palavra o Max aprende?",["👋","👎","🍌"]]]},
-"move":[["Wave hello!","Dê um oi com a mão!","👋"],["Nod and say yes!","Mexa a cabeça para cima e para baixo e diga sim!","👍"],["Shake your head and say no!","Mexa a cabeça para os lados e diga não!","👎"],["Give me a high five!","Bate aqui!","🖐️"],["Wave goodbye!","Dê tchau com a mão!","👋"]],
+"story":{"lines":[["Story","This is Tico. He is a bird.","Este é o Tico. Ele é um pássaro."],["Tico","Oh! A box!","Ah! Uma caixa!"],["Tico","Hello? Who is it?","Oi? Quem é?"],["Max","Beep?","Bip?"],["Tico","Don't beep! Say hello!","Nada de bip! Diga oi!"],["Max","Hello!","Oi!"],["Tico","Yes! My name is Tico. What's your name?","Isso! Meu nome é Tico. Qual é o seu nome?"],["Max","My name is... Hello!","Meu nome é... Oi!"],["Tico","No! Your name is Max. Look at the box!","Não! Seu nome é Max. Olha a caixa!"],["Max","My name is Max! You are my friend!","Meu nome é Max! Você é meu amigo!"]],"quiz":[["Who is in the box?","Quem está na caixa?",["Max","dog","apple"]],["What is Tico?","O que o Tico é?",["bird","fish","cat"]],["What word does Max learn?","Que palavra o Max aprende?",["hello","no","banana"]]]},
+"move":[["Wave hello!","Dê um oi com a mão!"],["Nod and say yes!","Mexa a cabeça para cima e para baixo e diga sim!"],["Shake your head and say no!","Mexa a cabeça para os lados e diga não!"],["Give me a high five!","Bate aqui!"],["Wave goodbye!","Dê tchau com a mão!"]],
 "chant":["Hello, friend! What's your name?","I am Max! Let's play a game!","How are you? I'm happy too!","Say goodbye, I'll wave to you!"],
 "chantPt":"Oi, amigo! Qual é o seu nome? Eu sou o Max! Vamos brincar! Como você está? Eu também estou feliz! Diga tchau, eu aceno para você!",
-"sound":{"pt":"O h do inglês é o nosso rr bem fraquinho, como em \"carro\". Sopre um arzinho na mão: hello, hand, happy.","words":[["hello","👋"],["hand","✋"],["hat","🎩"],["happy","😀"]],"say":"Hello, happy hat!"},
-"talk":[["Hello! What's your name?","Oi! Qual é o seu nome?","Hi! I'm Max."],["How are you?","Como você está?","I am happy!"],["Are you my friend?","Você é meu amigo?","Yes! I am your friend!"]],
+"sound":{"pt":"O h do inglês é o nosso rr bem fraquinho, como em \"carro\". Sopre um arzinho na mão: hello, hand, happy.","words":["hello","hand","hat","happy"],"say":"Hello, happy hat!"},
+"talk":[["Hello! What's your name?","Oi! Qual é o seu nome?","Hi! I'm Bia."],["How are you?","Como você está?","I am happy!"],["Are you my friend?","Você é meu amigo?","Yes! I am your friend!"]],
+"riddles":[["Hello? Hello? Is Max in there?","Oi? Oi? O Max está aí dentro?","hello"],["Help me with this box, please!","Me ajuda com essa caixa, por favor!","please"],["A box for me? Thank you, Tico!","Uma caixa para mim? Obrigado, Tico!","thank you"],["Bye, Max! Bye, box! Bye, bird!","Tchau, Max! Tchau, caixa! Tchau, pássaro!","bye"],["Is your name Box?","O seu nome é Caixa?","name"],["The box is my new friend.","A caixa é a minha nova amiga.","friend"]],
+"read":{"title":["A note from Max","Um bilhete do Max"],"voice":"max","lines":[["Tico, I have a new friend!","Tico, eu tenho um amigo novo!"],["My friend is not a bird.","O meu amigo não é um pássaro."],["He never says hello or bye.","Ele nunca diz oi nem tchau."],["His name is... Box!","O nome dele é... Caixa!"]],"quiz":[["Who is the note for?","Para quem é o bilhete?",["Tico","Max","bird"]],["What is the friend's name?","Qual é o nome do amigo?",["Box","Max","Tico"]],["What is the new friend NOT?","O que o amigo novo NÃO é?",[["a bird","bird"],["a box","box"],["a dog","dog"]]]]},
 "parents":"Durante a semana, diga hello e bye em inglês quando a criança chegar e sair. Logo ela responde sem pensar."
 }

@@ -1,571 +1,803 @@
 {
-  "id": "c2-05",
-  "can": [
-    [
-      "follow fast gossip where words go missing",
-      "acompanhar uma fofoca rápida em que palavras somem"
-    ],
-    [
-      "drop words the way friends do, and know when not to",
-      "omitir palavras como amigos fazem, e saber quando não fazer"
-    ],
-    [
-      "use today's casual expressions naturally",
-      "usar expressões informais atuais com naturalidade"
-    ]
-  ],
-  "words": [
-    [
-      "spill the beans",
-      "contar o segredo",
-      "Come on, spill the beans! Who's she dating?",
-      "tell a secret"
-    ],
-    [
-      "vent",
-      "desabafar",
-      "Sorry, I just need to vent about my boss.",
-      "let out your anger by talking"
-    ],
-    [
-      "chill",
-      "relaxar; ficar de boa",
-      "We're just gonna chill at home tonight.",
-      "relax and do nothing much"
-    ],
-    [
-      "ghost someone",
-      "sumir sem dar resposta",
-      "We had two dates, then he ghosted me.",
-      "suddenly stop answering a person"
-    ],
-    [
-      "no big deal",
-      "nada de mais",
-      "You're ten minutes late. No big deal.",
-      "not a problem"
-    ],
-    [
-      "my bad",
-      "foi mal",
-      "Oh, that's your chair? My bad.",
-      "sorry, that was my mistake"
-    ],
-    [
-      "hit me up",
-      "me dá um toque",
-      "If you're in town, hit me up.",
-      "send me a message or call me"
-    ],
-    [
-      "I'm down",
-      "tô dentro",
-      "Tacos on Friday? I'm down.",
-      "I want to join"
-    ],
-    [
-      "sketchy",
-      "suspeito, estranho",
-      "That website looks sketchy. Don't pay there.",
-      "not safe or not honest"
-    ],
-    [
-      "bail",
-      "dar o cano, pular fora",
-      "Don't bail on me again. I bought the tickets.",
-      "leave or cancel, often suddenly"
-    ],
-    [
-      "wing it",
-      "improvisar",
-      "I didn't prepare, so I'll just wing it.",
-      "do something without a plan"
-    ],
-    [
-      "be over it",
-      "já ter superado, estar de saco cheio",
-      "She was angry last week, but she's over it now.",
-      "no longer care, or be tired of something"
-    ],
-    [
-      "cringe",
-      "morrer de vergonha",
-      "My old videos make me cringe.",
-      "feel embarrassed just watching or hearing"
-    ],
-    [
-      "nail it",
-      "mandar muito bem",
-      "You practiced a lot. You're gonna nail it.",
-      "do something perfectly"
-    ],
-    [
-      "off the record",
-      "cá entre nós",
-      "Off the record, I didn't like the movie either.",
-      "not to be repeated to anyone"
-    ],
-    [
-      "juicy",
-      "cabeludo, quente (fofoca)",
-      "Sit down. I've got some juicy news.",
-      "very interesting and a bit secret"
-    ],
-    [
-      "catch you later",
-      "até mais",
-      "Gotta run. Catch you later!",
-      "a casual way to say goodbye"
-    ],
-    [
-      "tell me about it",
-      "nem me fale",
-      "\"Mondays are so long.\" \"Tell me about it.\"",
-      "I know exactly what you mean"
-    ],
-    [
-      "you do you",
-      "faça como quiser",
-      "Pineapple on rice? Hey, you do you.",
-      "do what you like, I won't judge"
-    ],
-    [
-      "for real",
-      "sério mesmo",
-      "For real? You met him in person?",
-      "truly, seriously"
-    ]
-  ],
-  "chunks": [
-    [
-      "You in?",
-      "Topa?"
-    ],
-    [
-      "Been there.",
-      "Já passei por isso."
-    ],
-    [
-      "Works for me.",
-      "Por mim, fechado."
-    ],
-    [
-      "Wanna hear something?",
-      "Quer ouvir uma coisa?"
-    ],
-    [
-      "Lemme guess.",
-      "Deixa eu adivinhar."
-    ],
-    [
-      "You didn't hear it from me.",
-      "Não fui eu que te contei."
-    ],
-    [
-      "Could be worse.",
-      "Podia ser pior."
-    ],
-    [
-      "Gotta go.",
-      "Tenho que ir."
-    ]
-  ],
-  "scene": {
-    "place": "The café after closing. The chairs are up, and there are three takeaway cups on the only free table.",
-    "placePt": "O café depois de fechar. As cadeiras estão em cima das mesas, e há três copos para viagem na única mesa livre.",
-    "lines": [
-      [
-        "Leo",
-        "You guys wanna hear something juicy?",
-        ""
-      ],
-      [
-        "Nina",
-        "Always. Spill.",
-        ""
-      ],
-      [
-        "Leo",
-        "Ms. Reed. Baker's. Six a.m. Three days running.",
-        ""
-      ],
-      [
-        "Grace",
-        "So? Woman likes bread.",
-        ""
-      ],
-      [
-        "Leo",
-        "Went in the back door.",
-        ""
-      ],
-      [
-        "Grace",
-        "Sit down. Tell me everything.",
-        ""
-      ],
-      [
-        "Nina",
-        "Sketchy. You think they're doing some deal? About the building?",
-        ""
-      ],
-      [
-        "Leo",
-        "Could be. Or they're dating.",
-        ""
-      ],
-      [
-        "Grace",
-        "Him? He ghosted the flour man.",
-        ""
-      ],
-      [
-        "Nina",
-        "Wait. Saw her yesterday. Flour all over her blazer.",
-        ""
-      ],
-      [
-        "Leo",
-        "No way. For real?",
-        ""
-      ],
-      [
-        "Grace",
-        "Right, off the record. He told me Monday. She's taking lessons.",
-        ""
-      ],
-      [
-        "Nina",
-        "Lessons? Bread lessons?",
-        ""
-      ],
-      [
-        "Grace",
-        "Keeps burning it. Wants to bail every morning, never does.",
-        ""
-      ],
-      [
-        "Leo",
-        "You knew? Whole time? And you let me do the back door thing?",
-        ""
-      ],
-      [
-        "Grace",
-        "You were having such a nice time.",
-        ""
-      ],
-      [
-        "Nina",
-        "Honestly? Kinda cute. Ms. Reed, winging a baguette.",
-        ""
-      ],
-      [
-        "Leo",
-        "She any good?",
-        ""
-      ],
-      [
-        "Grace",
-        "Gave me one. Still haven't got through it.",
-        ""
-      ],
-      [
-        "Nina",
-        "Tell me about it. Think that's what's holding our back door open.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why has Ms. Reed been going to the baker's so early?",
-        [
-          "She's learning to make bread.",
-          "She's buying the bakery.",
-          "She works there now."
-        ],
-        ""
-      ],
-      [
-        "Who already knew the truth?",
-        [
-          "Grace",
-          "Leo",
-          "Nina"
-        ],
-        ""
-      ],
-      [
-        "What does Nina's last line tell us about the bread?",
-        [
-          "It's extremely hard.",
-          "It's delicious.",
-          "It's still warm."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Words that disappear in casual speech",
-    "en": "In relaxed talk, people drop the first words when the meaning is obvious: You coming? (Are you coming?) Been there. (I've been there.) Sounds good. (That sounds good.) Use it with friends, not in a job interview or a formal email.",
-    "pt": "Na conversa solta, o começo da frase some: o verbo auxiliar, o I, o it, o that. You coming? é Are you coming? e Been there é I've been there. A gente faz parecido em português com \"tá vindo?\". Repare no que some e no que fica: o verbo principal continua na forma certa, como been ou coming. Guarde para amigos, porque num e-mail de trabalho soa descuidado.",
-    "table": [
-      [
-        "You coming?",
-        "Você vem?"
-      ],
-      [
-        "Been waiting long?",
-        "Tá esperando há muito tempo?"
-      ],
-      [
-        "Sounds good.",
-        "Parece ótimo."
-      ],
-      [
-        "Never heard of him.",
-        "Nunca ouvi falar dele."
-      ],
-      [
-        "Got a minute?",
-        "Tem um minutinho?"
-      ],
-      [
-        "Want some?",
-        "Quer um pouco?"
-      ]
-    ],
-    "traps": [
-      [
-        "Is perfect!",
-        "Sounds perfect!",
-        "O nosso \"é perfeito\" não vira Is perfect, porque em inglês o is não fica no começo sozinho. Ao combinar algo, o natural é Sounds perfect ou That's perfect. Is perfect sozinho soa como erro de iniciante."
-      ],
-      [
-        "Is raining. You has umbrella?",
-        "Raining. You got an umbrella?",
-        "Na fala informal, o it e o is somem juntos. Deixar só o is soa errado. E com you o verbo nunca é has."
-      ],
-      [
-        "Dear Mr. Lee, got your email. Sounds good.",
-        "Dear Mr. Lee, I received your email. That sounds good.",
-        "Cortar palavras é coisa de conversa e mensagem entre amigos. Em e-mail formal, escreva a frase inteira."
-      ]
-    ],
-    "drills": [
-      [
-        "___ busy all week. Sorry I didn't call.",
-        [
-          "Been",
-          "Being",
-          "Be"
-        ]
-      ],
-      [
-        "A: Movie at eight? B: ___ fun.",
-        [
-          "Sounds",
-          "Sound",
-          "Sounding"
-        ]
-      ],
-      [
-        "___ seen my keys? I left them right here.",
-        [
-          "You",
-          "Are you",
-          "Do you"
-        ]
-      ],
-      [
-        "You ___ tonight, or are you bailing?",
-        [
-          "coming",
-          "come to",
-          "comes"
-        ]
-      ],
-      [
-        "___ seen that guy before. Who is he?",
-        [
-          "Never",
-          "No",
-          "Not never"
-        ]
-      ],
-      [
-        "A: How's the new job? B: Can't ___.",
-        [
-          "complain",
-          "complaining",
-          "to complain"
-        ]
-      ],
-      [
-        "___ any gum? I just had garlic bread.",
-        [
-          "Got",
-          "Getting",
-          "Gets"
-        ]
-      ],
-      [
-        "___ you tomorrow, yeah?",
-        [
-          "Catch",
-          "Catching",
-          "Caught"
-        ]
-      ],
-      [
-        "Long day. ___ to chill for a bit?",
-        [
-          "Want",
-          "Wanna",
-          "Likes"
-        ]
-      ],
-      [
-        "A: He ghosted me. B: ___ there. It gets better.",
-        [
-          "Been",
-          "Being",
-          "Have"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "whaddaya, gotcha, lemme, I'mma",
-    "en": "Common words melt together: what do you becomes whaddaya, got you becomes gotcha, let me becomes lemme, I'm going to becomes I'mma. You need to hear them more than you need to say them. Never write them in formal messages.",
-    "pt": "Essas formas são como o nosso \"cê\" e \"peraí\". No som, o t vira um toque rápido, some ou, junto do you, vira \"tch\", e as palavras pequenas perdem a vogal forte. Lemme é let me, gotcha é got you, whaddaya é what do you. Treine para entender séries e amigos. Se usar, deixe sair naturalmente, sem forçar sotaque.",
-    "pairs": [
-      [
-        "Let me see.",
-        "Let me be."
-      ],
-      [
-        "Got you.",
-        "Got two."
-      ],
-      [
-        "What do you say?",
-        "What did you say?"
-      ],
-      [
-        "I'm going to go.",
-        "I'm going to grow."
-      ],
-      [
-        "Want to eat?",
-        "Want to meet?"
-      ],
-      [
-        "Give me that.",
-        "Give me a hat."
-      ]
-    ],
-    "say": [
-      "Gotcha.",
-      "Lemme think.",
-      "Whaddaya want for dinner?",
-      "I'mma head out. Gimme a call tonight.",
-      "Lemme guess, you gotta go and you're gonna call me later."
-    ]
-  },
-  "story": {
-    "title": "What's said in the chair",
-    "text": [
-      [
-        "This week's story comes from Delroy, 45, who has cut hair in Kingston, Jamaica, for twenty years. He has one rule, painted above the mirror: what's said in the chair stays in the chair. People vent about their bosses. They spill the beans about engagements. A man once practiced quitting his job three times while Delroy did the back of his neck.",
-        ""
-      ],
-      [
-        "Delroy never repeats a word. So he figured he was owed a secret of his own, and last year he got one. On Monday nights, after closing, he took salsa lessons across town. He told his customers he was doing inventory. He told his mother he was doing inventory. A barber has about forty things to count, and he'd now been counting them for eight months.",
-        ""
-      ],
-      [
-        "In December the dance school announced a show. He thought about bailing. Then he thought, no big deal, nobody I know goes to that part of town, and he put on a shirt with sleeves like two sails.",
-        ""
-      ],
-      [
-        "The lights came up. In the first three rows sat his mother, his nephew, the man who practiced quitting, and most of his Saturday customers. They'd known since April. A customer's wife taught at the school, and she'd mentioned it in the chair of another barber, who had no sign on his wall.",
-        ""
-      ],
-      [
-        "Delroy says he nailed about half of it. His mother says it was lovely and that he should count things more often. The man who practiced quitting filmed the whole performance. He says it's off the record, but he plays it to anyone who asks.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Delroy's rule?",
-        [
-          "Nothing said in the chair gets repeated",
-          "Nobody talks while he cuts",
-          "Customers can't film in the shop"
-        ],
-        ""
-      ],
-      [
-        "Where did people think he was on Monday nights?",
-        [
-          "In the shop, counting stock",
-          "At his mother's house",
-          "At another barber's"
-        ],
-        ""
-      ],
-      [
-        "How did his customers find out?",
-        [
-          "Through gossip from a different barbershop",
-          "Delroy told them in the chair",
-          "They saw a poster with his face"
-        ],
-        ""
-      ],
-      [
-        "What happened at the show?",
-        [
-          "Many people he knew were watching.",
-          "He bailed before it started.",
-          "His mother was upset with him."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "You've got some harmless, juicy news about a school event. Tell your best friend in a very casual way.",
-      "pt": "Você tem uma fofoca leve e quente sobre um evento da escola. Conte para seu melhor amigo de um jeito bem informal.",
-      "ask": [
-        "Okay, what's the big news?",
-        "For real? How do you know?",
-        "So you going or what?"
-      ],
-      "model": "Okay, sit down, this is juicy. You know the talent show? Mr. Ortiz is in it. For real. Heard him practicing in the music room, singing his heart out, and it wasn't even cringe. He kinda nailed it. How do I know? Went back for my jacket, door was open. He saw me and froze, and I was like, my bad, never saw a thing. So this is off the record, okay? Don't spill the beans or he'll bail. Me, going? Obviously. I'm down to sit in the front row. You coming? Could be the best night of the year. Could be a disaster. Either way, I'm not missing it. Gotta run, catch you later, and not a word, for real."
-    },
-    "adult": {
-      "task": "After work, a close coworker wants to vent about a messy week. Chat with them casually.",
-      "pt": "Depois do trabalho, um colega próximo quer desabafar sobre uma semana caótica. Converse de forma informal.",
-      "ask": [
-        "Got a minute? Can I vent?",
-        "Can you believe he just didn't show up?",
-        "Wanna grab something to eat and chill?"
-      ],
-      "model": "Yeah, sure. Lemme grab my bag. Vent away. Sounds like a rough one. He bailed again? Third time this month, right? Been there. Had a guy like that at my old job, ghosted a whole client meeting and then sent a thumbs up. Honestly, I was over it in a week, but the client wasn't. Off the record, I'd write down the dates. Doesn't have to be a big deal, just so you've got it. And hey, you nailed that presentation on Wednesday, even winging the last part. Wanna hear about my week? No? Smart. Food? I'm down. Tacos? Sounds good. Hit me up if he calls, though. Actually, no. Don't answer. Chill."
-    },
-    "role": [
-      "a friend who is dying to share some news",
-      "a friend who wants every detail",
-      "gossip kindly, using short casual sentences"
-    ]
-  },
-  "write": [
-    "Write the casual messages you'd send a friend to plan the weekend and vent a little.",
-    "Escreva mensagens informais para um amigo combinando o fim de semana e desabafando um pouco.",
-    "Hey! You free Saturday? Thinking beach, then food, then zero effort. Been a week. Boss moved the deadline twice, then asked why I looked tired. Sorry, needed to vent. Anyway, Marco says he's down, but you know Marco. Might bail. Might show up with a cousin and a kite. No big deal either way. Saw that new place by the pier, looks a bit sketchy, smells amazing. Wanna try it? Never heard a thing about it, good or bad. Your call, you do you. Bring the speaker if it still works. Last time it died halfway through your favorite song, which, honestly, wasn't a loss. Kidding! Kinda. Hit me up when you're up. Gotta sleep. Catch you later."
-  ]
+"id":"c2-05",
+"voices":{"wa":"kate","fm":"maya"},
+"can":[
+["follow fast gossip where words go missing","acompanhar uma fofoca rápida em que palavras somem"],
+["drop words the way friends do, and know when not to","omitir palavras como amigos fazem, e saber quando não fazer"],
+["use today's casual expressions naturally","usar expressões informais atuais com naturalidade"]
+],
+"first":20,
+"words":[
+["spill the beans","contar o segredo","Come on, spill the beans! Who's she dating?","tell a secret","Vai, conta o segredo! Com quem ela está saindo?"],
+["vent","desabafar","Sorry, I just need to vent about my boss.","let out your anger by talking","Desculpa, eu só preciso desabafar sobre o meu chefe."],
+["chill","relaxar; ficar de boa","We're just gonna chill at home tonight.","relax and do nothing much","A gente só vai ficar de boa em casa hoje à noite."],
+["ghost someone","sumir sem dar resposta","We had two dates, then he ghosted me.","suddenly stop answering a person","A gente saiu duas vezes, e aí ele sumiu sem dar resposta."],
+["no big deal","nada de mais","You're ten minutes late. No big deal.","not a problem","Você está dez minutos atrasado. Nada de mais."],
+["my bad","foi mal","Oh, that's your chair? My bad.","sorry, that was my mistake","Ah, essa cadeira é sua? Foi mal."],
+["hit me up","me dá um toque","If you're in town, hit me up.","send me a message or call me","Se você estiver na cidade, me dá um toque."],
+["I'm down","tô dentro","Tacos on Friday? I'm down.","I want to join","Tacos na sexta? Tô dentro."],
+["sketchy","suspeito, estranho","That website looks sketchy. Don't pay there.","not safe or not honest","Esse site parece suspeito. Não pague nada lá."],
+["bail","dar o cano, pular fora","Don't bail on me again. I bought the tickets.","leave or cancel, often suddenly","Não me dá o cano de novo. Eu comprei os ingressos."],
+["wing it","improvisar","I didn't prepare, so I'll just wing it.","do something without a plan","Eu não me preparei, então vou só improvisar."],
+["be over it","já ter superado, estar de saco cheio","She was angry last week, but she's over it now.","no longer care, or be tired of something","Ela estava brava semana passada, mas agora já superou."],
+["cringe","morrer de vergonha","My old videos make me cringe.","feel embarrassed just watching or hearing","Meus vídeos antigos me fazem morrer de vergonha."],
+["nail it","mandar muito bem","You practiced a lot. You're gonna nail it.","do something perfectly","Você treinou muito. Você vai mandar muito bem."],
+["off the record","cá entre nós","Off the record, I didn't like the movie either.","not to be repeated to anyone","Cá entre nós, eu também não gostei do filme."],
+["juicy","cabeludo, quente (fofoca)","Sit down. I've got some juicy news.","very interesting and a bit secret","Senta aí. Tenho uma fofoca cabeluda."],
+["catch you later","até mais","Gotta run. Catch you later!","a casual way to say goodbye","Tenho que correr. Até mais!"],
+["tell me about it","nem me fale","\"Mondays are so long.\" \"Tell me about it.\"","I know exactly what you mean","\"As segundas são tão longas.\" \"Nem me fale.\""],
+["you do you","faça como quiser","Pineapple on rice? Hey, you do you.","do what you like, I won't judge","Abacaxi no arroz? Olha, faça como quiser."],
+["for real","sério mesmo","For real? You met him in person?","truly, seriously","Sério mesmo? Você conheceu ele pessoalmente?"],
+["sneak","entrar de fininho","Twenty minutes late, and you thought you could sneak past the boss with a surfboard?","move quietly so that nobody notices","Vinte minutos atrasado, e você achou que dava para passar de fininho pela chefe com uma prancha?"],
+["paycheck","salário (contracheque)","Payday at last! My paycheck lasted a whole afternoon.","the money you regularly get for your job","Finalmente dia de pagamento! Meu salário durou uma tarde inteira."],
+["hypocrite","hipócrita","He lectured us about plastic cups while holding one. What a hypocrite!","someone who does what they criticize","Ele deu sermão sobre copo de plástico segurando um. Que hipócrita!"],
+["sip","golinho","Take one sip of my smoothie and tell me if that's banana or soap.","a very small drink","Tome um golinho da minha vitamina e me diga se é banana ou sabão."],
+["shack","barraco","The \"beach office\" turned out to be a shack with a kettle and a broken chair.","a small, roughly built hut","O \"escritório na praia\" era, no fim, um barraco com uma chaleira e uma cadeira quebrada."],
+["keep it to yourself","não contar para ninguém","I'm getting a new job, but keep it to yourself until Friday.","not tell anyone","Vou mudar de emprego, mas não conte para ninguém até sexta."],
+["peek","espiada","I took a tiny peek at the schedule, and you're working on your birthday.","a quick, secret look","Dei uma espiadinha na escala, e você vai trabalhar no seu aniversário."],
+["janitor","zelador","Ask the janitor; he has every key and knows who cries in the supply closet.","the person who cleans and looks after a building","Pergunte ao zelador; ele tem todas as chaves e sabe quem chora no armário de limpeza."],
+["smug","convencido, cheio de si","Look at that smug little smile; she definitely got the window desk.","too pleased with yourself","Olha esse sorrisinho convencido; com certeza ela ganhou a mesa da janela."],
+["batch","fornada","I made a fresh batch of cheese bread, so now tell me everything.","a number of things made at one time","Fiz uma fornada de pão de queijo, então agora me conte tudo."],
+["juvenile","infantil, imaturo","Sticking googly eyes on the manager's photo is juvenile. Do it again.","silly in a childish way","Colar olhinhos de plástico na foto do gerente é infantil. Faz de novo."],
+["through the grapevine","pela rádio corredor","I heard through the grapevine that we're getting a coffee machine that works.","from people's talk, not officially","Ouvi pela rádio corredor que vamos ganhar uma máquina de café que funciona."],
+["tabloid","jornal de fofoca","According to the tabloid at the checkout, our mayor was raised by penguins.","a newspaper full of gossip","Segundo o jornal de fofoca do caixa, nosso prefeito foi criado por pinguins."],
+["intern","estagiário","Poor intern: first day, and they've sent her to find the left-handed stapler.","a student or new worker learning a job","Coitada da estagiária: primeiro dia, e mandaram procurar o grampeador para canhotos."],
+["hunch","palpite, pressentimento","I've got a hunch it was Oscar; he's got yogurt on his tie.","a feeling that something is true","Tenho um palpite de que foi o Oscar; ele está com iogurte na gravata."],
+["loft","sótão (loft)","The boss keeps the old Christmas decorations up in the loft, along with one raccoon.","a room or space just under the roof","A chefe guarda os enfeites de Natal velhos lá no sótão, junto com um guaxinim."],
+["lone","solitário, único","One lone donut sat in the box, and five people pretended not to see it.","only one, with no others","Um donut solitário ficou na caixa, e cinco pessoas fingiram que não viram."],
+["call in sick","avisar que está doente","You can't call in sick and then post a photo from the beach.","phone work to say you are ill","Você não pode avisar que está doente e depois postar uma foto na praia."],
+["creep","esquisitão (desagradável)","That guy who reads your screen over your shoulder is such a creep.","an unpleasant person who makes others uneasy","Aquele cara que lê sua tela por cima do seu ombro é um esquisitão."],
+["payroll","folha de pagamento","We have twelve people on the payroll and about thirty opinions per minute.","the list of workers a company pays","Temos doze pessoas na folha de pagamento e umas trinta opiniões por minuto."],
+["gut","instinto (frio na barriga)","My gut says the new manager is nice, but it also liked that old sushi.","the feeling inside that tells you something","Meu instinto diz que o novo gerente é legal, mas ele também gostou daquele sushi velho."],
+["specialty","especialidade","Office gossip is Karen's specialty; accounting is more of a hobby.","what a person does best","Fofoca de escritório é a especialidade da Karen; contabilidade é mais um hobby."],
+["casino","cassino","Our break room sounds like a casino since someone started betting cookies on everything.","a building where people play games for money","Nossa sala de descanso parece um cassino desde que começaram a apostar biscoitos em tudo."],
+["what's the deal with","qual é a história de","So what's the deal with the two chairs chained together by the door?","what is the explanation for","Então, qual é a história das duas cadeiras acorrentadas uma na outra perto da porta?"],
+["ditch","largar, abandonar","Are you really going to ditch our lunch for people who eat salad?","leave a person or plan because you prefer something else","Você vai mesmo largar nosso almoço por gente que come salada?"],
+["foreman","encarregado, mestre de obras","The foreman on the building site says the wall is straight if you tilt your head.","the boss of a group of manual workers","O encarregado da obra diz que a parede está reta se você inclinar a cabeça."],
+["supposedly","supostamente","The printer has supposedly been fixed, so why is it eating my report?","according to what people say","A impressora foi supostamente consertada, então por que está comendo o meu relatório?"],
+["rag","pano velho, trapo","Grab a rag, quick, before the coffee reaches her keyboard!","an old piece of cloth for cleaning","Pegue um pano velho, rápido, antes que o café chegue ao teclado dela!"],
+["dip","molho para petisco","Somebody double-dipped, so I'm not touching that dip.","a thick sauce for chips","Alguém mergulhou o salgadinho duas vezes no molho, então nesse molho eu não encosto."],
+["get off your chest","desabafar","Sit down and tell me what you need to get off your chest.","finally say something that worries you","Sente aí e me conte o que você precisa desabafar."],
+["bluff","blefe","He says he'll quit if they move his desk, but it's a bluff.","a threat that someone won't carry out","Ele diz que vai pedir demissão se mudarem a mesa dele, mas é blefe."],
+["personnel","pessoal (os funcionários)","The sign says \"Authorized personnel only\", so naturally everybody has a look.","the people who work for an organization","A placa diz \"Somente pessoal autorizado\", então é claro que todo mundo vai olhar."],
+["evidently","pelo visto","Evidently nobody read my note, because the fridge still smells of fish.","clearly, from what can be seen","Pelo visto ninguém leu meu bilhete, porque a geladeira continua cheirando a peixe."],
+["stake","interesse em jogo","I've got a personal stake in this: it's my chair they want.","something you can win or lose","Eu tenho um interesse pessoal em jogo nisso: é a minha cadeira que eles querem."],
+["tab","conta pendurada","Put the muffins on my tab, and don't tell anyone how long it's gotten.","a bill you pay later","Pendure os muffins na minha conta, e não conte a ninguém o tamanho dela."],
+["behind someone's back","pelas costas","I'd never say that behind someone's back; I'd wait for them to leave first. Kidding!","without the person knowing","Eu nunca diria isso pelas costas de ninguém; eu esperaria a pessoa sair primeiro. Brincadeira!"],
+["sneaky","sorrateiro","Changing the meeting time without telling me was a very sneaky move.","secretly dishonest","Mudar o horário da reunião sem me avisar foi uma jogada bem sorrateira."],
+["sack","saco grande","The delivery guy left a sack of potatoes on your desk. Any idea why?","a large, strong bag","O entregador deixou um saco grande de batatas na sua mesa. Sabe por quê?"],
+["fellow","colega (companheiro)","As a fellow night-shift worker, I swear I won't tell anyone you nap.","someone in the same situation as you","Como colega do turno da noite, juro que não conto a ninguém que você cochila."],
+["caffeine","cafeína","Don't talk to me yet; the caffeine hasn't reached my brain.","what makes coffee wake you up","Não fale comigo ainda; a cafeína não chegou ao meu cérebro."],
+["manly","másculo, viril","He thinks carrying all the boxes at once looks manly, until they fall.","having qualities people expect of a man","Ele acha que carregar todas as caixas de uma vez é coisa bem máscula, até elas caírem."],
+["hang on a sec","peraí um segundinho","Hang on a sec, let me close the door before you finish that sentence.","wait a moment","Peraí um segundinho, deixa eu fechar a porta antes de você terminar essa frase."],
+["slick","cheio de lábia","The new salesman is so slick he sold Maya her own umbrella.","smooth and clever, but hard to trust","O vendedor novo é tão cheio de lábia que vendeu para a Maya o próprio guarda-chuva dela."],
+["frankly","sinceramente","Frankly, I don't care who kissed whom; I care who took my charger.","speaking honestly and directly","Sinceramente, não me importa quem beijou quem; me importa quem pegou meu carregador."],
+["macho","machão","Stop the macho act and admit the spider scared you.","showing off strength in a silly way","Para com essa pose de machão e admita que a aranha te assustou."],
+["plead","implorar","I had to plead with Sam not to tell the whole team about my haircut.","ask very strongly and emotionally","Tive que implorar ao Sam para não contar ao time inteiro sobre o meu corte de cabelo."],
+["you'll never guess","você não vai acreditar","Oh, you'll never guess who got stuck in the elevator with the director!","said before surprising news","Ah, você não vai acreditar em quem ficou preso no elevador com o diretor!"],
+["make a big deal out of","fazer um escândalo por","Why make a big deal out of one borrowed mug? It's only my favorite.","treat something as very important","Por que fazer um escândalo por uma caneca emprestada? É só a minha favorita."]
+],
+"chunks":[
+["You in?","Topa?"],
+["Been there.","Já passei por isso."],
+["Works for me.","Por mim, fechado."],
+["Wanna hear something?","Quer ouvir uma coisa?"],
+["Lemme guess.","Deixa eu adivinhar."],
+["You didn't hear it from me.","Não fui eu que te contei."],
+["Could be worse.","Podia ser pior."],
+["Gotta go.","Tenho que ir."]
+],
+"scene":{
+"place":"The café after closing. There are three takeaway cups on the table.",
+"placePt":"O café depois de fechar. Há três copos para viagem na mesa.",
+"lines":[
+["Leo","You guys wanna hear something juicy?",""],
+["Nina","Always. Spill.",""],
+["Leo","Ms. Reed. Baker's. Six a.m. Three days running.",""],
+["Grace","So? Woman likes bread.",""],
+["Leo","Went in the back door.",""],
+["Grace","Sit down. Tell me everything.",""],
+["Nina","Sketchy. You think they're doing some deal? About the building?",""],
+["Leo","Could be. Or they're dating.",""],
+["Grace","Him? He ghosted the flour man.",""],
+["Nina","Wait. Saw her yesterday. Flour all over her blazer.",""],
+["Leo","No way. For real?",""],
+["Grace","Right, off the record. He told me Monday. She's taking lessons.",""],
+["Nina","Lessons? Bread lessons?",""],
+["Grace","Keeps burning it. Wants to bail every morning, never does.",""],
+["Leo","You knew? Whole time? And you let me do the back door thing?",""],
+["Grace","You were having such a nice time.",""],
+["Nina","Honestly? Kinda cute. Ms. Reed, winging a baguette.",""],
+["Leo","She any good?",""],
+["Grace","Gave me one. Still haven't got through it.",""],
+["Nina","Tell me about it. Think that's what's holding our back door open.",""]
+],
+"quiz":[
+["Why has Ms. Reed been going to the baker's so early?",["She's learning to make bread.","She's buying the bakery.","She works there now."],""],
+["Who already knew the truth?",["Grace","Leo","Nina"],""],
+["What does Nina's last line tell us about the bread?",["It's extremely hard.","It's delicious.","It's still warm."],""]
+]
+},
+"pattern":{
+"name":"Words that disappear in casual speech",
+"en":"In relaxed talk, people drop the first words when the meaning is obvious: You coming? (Are you coming?) Been there. (I've been there.) Sounds good. (That sounds good.) Use it with friends, not in a job interview or a formal email.",
+"pt":"Na conversa solta, o começo da frase some: o verbo auxiliar, o I, o it, o that. You coming? é Are you coming? e Been there é I've been there. A gente faz parecido em português com \"tá vindo?\". Repare no que some e no que fica: o verbo principal continua na forma certa, como been ou coming. Guarde para amigos, porque num e-mail de trabalho soa descuidado.",
+"table":[
+["You coming?","Você vem?"],
+["Been waiting long?","Tá esperando há muito tempo?"],
+["Sounds good.","Parece ótimo."],
+["Never heard of him.","Nunca ouvi falar dele."],
+["Got a minute?","Tem um minutinho?"],
+["Want some?","Quer um pouco?"]
+],
+"traps":[
+["Is perfect!","Sounds perfect!","O nosso \"é perfeito\" não vira Is perfect, porque em inglês o is não fica no começo sozinho. Ao combinar algo, o natural é Sounds perfect ou That's perfect. Is perfect sozinho soa como erro de iniciante."],
+["Is raining. You has umbrella?","Raining. You got an umbrella?","Na fala informal, o it e o is somem juntos. Deixar só o is soa errado. E com you o verbo nunca é has."],
+["Dear Mr. Lee, got your email. Sounds good.","Dear Mr. Lee, I received your email. That sounds good.","Cortar palavras é coisa de conversa e mensagem entre amigos. Em e-mail formal, escreva a frase inteira."]
+],
+"drills":[
+["___ busy all week. Sorry I didn't call.",["Been","Being","Be"]],
+["A: Movie at eight? B: ___ fun.",["Sounds","Sound","Sounding"]],
+["___ seen my keys? I left them right here.",["You","Are you","Do you"]],
+["You ___ tonight, or are you bailing?",["coming","come to","comes"]],
+["___ seen that guy before. Who is he?",["Never","No","Not never"]],
+["A: How's the new job? B: Can't ___.",["complain","complaining","to complain"]],
+["___ any gum? I just had garlic bread.",["Got","Getting","Gets"]],
+["___ you tomorrow, yeah?",["Catch","Catching","Caught"]],
+["Long day. ___ to chill for a bit?",["Want","Wanna","Likes"]],
+["A: He ghosted me. B: ___ there. It gets better.",["Been","Being","Have"]]
+]
+},
+"grammar":[
+{
+"name":"He's like forty-ish or something",
+"en":"Among friends, being too exact can sound like a police report. Add -ish or or so to a number, or something and or anything to a guess, and stuff to a list, and kind of or sort of before a verb or adjective. Vagueness also protects you: you hint without accusing.",
+"pt":"Na fofoca, precisão demais soa estranho. Ish é o nosso lá pelos: fortyish, sevenish, e também serve para cor e adjetivo, reddish, tallish. Or something é sei lá, and stuff é e tal, sort of é meio que. A diferença para o português é o lugar: or so vem depois do número (twenty people or so), nunca antes. E não empilhe tudo na mesma frase: more or less around about fica pesado.",
+"table":[
+["He's fortyish, I'd say.","Ele tem uns quarenta, eu diria."],
+["Come round sevenish.","Passa lá pelas sete."],
+["Twenty people or so got the email.","Umas vinte pessoas receberam o e-mail."],
+["She's in marketing or something.","Ela é do marketing, sei lá."],
+["They were arguing about money and stuff.","Estavam discutindo sobre dinheiro e tal."],
+["I sort of saw his payslip.","Eu meio que vi o contracheque dele."],
+["Give or take a week, he's been gone a month.","Uma semana a mais ou a menos, faz um mês que ele sumiu."]
+],
+"traps":[
+["There were or so thirty people.","There were thirty people or so.","Or so vem depois do número."],
+["I was kind that hoping you'd tell me.","I was kind of hoping you'd tell me.","Meio que é kind of, sempre com of."],
+["He makes videos or something so.","He makes videos or something.","Sei lá é or something, sem so no final."]
+],
+"drills":[
+["The new intern is twenty___, I reckon. Too young to remember that song.",["ish","ly","ful"]],
+["We had about a dozen complaints, give or ___.",["take","give","leave"]],
+["A: When does the foreman get in? B: Eight or ___. It depends on the traffic.",["so","such","as"]],
+["She said she had a dentist or ___ and ran out.",["something","somewhat","everything"]],
+["The office was full of boxes, cables and ___.",["stuff","a stuff","stuffs"]],
+["I ___ of promised I wouldn't tell, so you didn't hear it from me.",["sort","type","class"]],
+["His jacket is a sort of green___ color, the one he wears to every meeting.",["ish","ic","ness"]],
+["The raise was a hundred dollars, more or ___.",["less","fewer","minus"]],
+["Did he say anything about the payroll or ___? You were in there for ages.",["anything","nothing","everyone"]],
+["He's a bit of a know-it-___, but he makes great coffee.",["all","everything","whole"]],
+["A: Is Grace upset? B: Not upset, more like ___ quiet.",["kind of","kind","a kind"]],
+["There's this what's-his-___ from accounting who keeps asking about you.",["name","call","word"]]
+],
+"change":[
+{
+"do":["Make the time or number vague with -ish.","Deixe a hora ou o número vagos com -ish."],
+"items":[
+["I'll call you at about six.",["I'll call you sixish.","I'll call you at sixish.","I'll call you at six-ish.","I'll call you six-ish.","I'll call you around sixish.","I'll call you around six-ish."]],
+["My boss is about fifty.",["My boss is fiftyish.","My boss is fifty-ish."]],
+["We're having lunch at around noon.",["We're having lunch noonish.","We're having lunch at noonish.","We're having lunch at noon-ish.","We're having lunch noon-ish.","We're having lunch around noonish."]]
+]
+},
+{
+"do":["Make it sound less certain. Use: sort of.","Deixe menos categórico. Use: sort of."],
+"items":[
+["I heard your conversation.",["I sort of heard your conversation.","I heard your conversation, sort of."]],
+["I like the new manager.",["I sort of like the new manager.","I like the new manager, sort of."]],
+["She apologized.",["She sort of apologized.","She apologized, sort of."]]
+]
+}
+],
+"oral":{
+"do":["You're only guessing. Answer with: or something.","Você está só chutando. Responda com: or something."],
+"items":[
+["What does he do? Maybe he's a lawyer.","He's a lawyer or something.","Ele é advogado, sei lá."],
+["Who's the woman with him? Possibly his cousin.","She's his cousin or something.","Ela é prima dele, sei lá."],
+["Why is he only eating carrots? A diet, maybe.","He's on a diet or something.","Ele está de dieta, sei lá."],
+["Why is he wearing that hat? Perhaps he's a chef.","He's a chef or something.","Ele é chef, sei lá."],
+["How do they know each other? Business partners, probably.","They're business partners or something.","Eles são sócios, sei lá."],
+["Why all the balloons? A surprise party, possibly.","It's a surprise party or something.","É uma festa surpresa, sei lá."],
+["Why was she hiding behind the plant? A spy, who knows?","She's a spy or something.","Ela é espiã, sei lá."],
+["Why do those two look exactly alike? Twins, perhaps.","They're twins or something.","Eles são gêmeos, sei lá."]
+]
+}
+},
+{
+"name":"He's always eating my lunch",
+"en":"The -ing form with always or forever turns a habit into a complaint or a fond joke. You'll be wanting a coffee is a friendly guess. I'm loving it shows a feeling that's fresh right now. And in a story, the present brings the scene to life: So she walks in and says...",
+"pt":"He eats my lunch é informação. He's always eating my lunch é reclamação: a forma com -ing carrega o ai, que raiva, parecido com o nosso vive comendo. Forever e constantly fazem o mesmo efeito. You'll be wanting... é um palpite simpático sobre o que a pessoa vai querer. E para contar causo, o inglês falado pula para o presente, como a gente: aí ela chega e fala. Só não misture presente e passado na mesma ação sem motivo.",
+"table":[
+["He's always eating my lunch.","Ele vive comendo meu almoço."],
+["She's forever losing her badge.","Ela está sempre perdendo o crachá."],
+["You're constantly checking your phone!","Você não para de olhar o celular!"],
+["You'll be wanting a coffee after that meeting.","Depois dessa reunião você vai querer um café."],
+["I'm loving the new chairs.","Estou amando as cadeiras novas."],
+["So he walks in, looks at me and sits on the cake.","Aí ele entra, olha para mim e senta no bolo."],
+["I was wondering if you'd heard.","Eu estava aqui pensando se você já ficou sabendo."]
+],
+"traps":[
+["He always is borrowing my charger.","He's always borrowing my charger.","Always vai entre o be e o verbo com -ing."],
+["She's forever to complain about the coffee.","She's forever complaining about the coffee.","Forever nesse sentido pede be mais verbo com -ing."],
+["So she go and tells the whole office.","So she goes and tells the whole office.","No presente de contar causo, he e she continuam pedindo s."]
+],
+"drills":[
+["He's forever ___ other people's mugs, and then he denies it.",["taking","takes","to take"]],
+["You're ___ saying you'll quit, and you're still here.",["always","all time","yet"]],
+["You'll be ___ the gossip, I suppose. Sit down.",["wanting","want","to want"]],
+["So I open the break room door, and there ___ is, asleep on the sofa.",["he","him","his"]],
+["A: How's the new job? B: I'm ___ it! Ask me again in a month.",["loving","love","loved of"]],
+["My desk neighbor is constantly ___ sunflower seeds, and I'm losing my mind.",["cracking","cracks","crack"]],
+["So she goes, 'Who told you?', and I ___, 'You did!'",["go","goes","going"]],
+["I was ___ if you could keep something to yourself.",["wondering","wonder","wondered about"]],
+["Why is the janitor always ___ up just when we're talking about the boss?",["turning","turns","turned"]],
+["You won't be ___ that cookie, will you? I skipped breakfast.",["needing","need","needed to"]],
+["And then what does Sam do? He ___ replies to everyone!",["only goes and","only going","only to go"]],
+["They're forever having lunch together, those two. They ___ been since June.",["have","are","do"]]
+],
+"change":[
+{
+"do":["Turn the habit into a complaint. Use: always and -ing.","Transforme o hábito em reclamação. Use: always e -ing."],
+"items":[
+["He interrupts me.",["He's always interrupting me."]],
+["She forgets the password.",["She's always forgetting the password."]],
+["They leave the lights on.",["They're always leaving the lights on."]]
+]
+},
+{
+"do":["Tell it live, in the present.","Conte ao vivo, no presente."],
+"items":[
+["So he came in and asked for money.",["So he comes in and asks for money."]],
+["And she looked at me and laughed.",["And she looks at me and laughs."]],
+["Then the phone rang, and it was the boss.",["Then the phone rings, and it's the boss."]]
+]
+}
+],
+"oral":{
+"do":["Join in the complaint: I know! He's / She's / They're always...","Reclame junto: I know! He's / She's / They're always..."],
+"items":[
+["Paul borrows other people's pens.","I know! He's always borrowing other people's pens.","Pois é! Ele vive pegando caneta dos outros."],
+["Susan eats other people's yogurt.","I know! She's always eating other people's yogurt.","Pois é! Ela vive comendo o iogurte dos outros."],
+["Paul loses the office keys.","I know! He's always losing the office keys.","Pois é! Ele vive perdendo as chaves do escritório."],
+["The managers sing in meetings.","I know! They're always singing in meetings.","Pois é! Eles vivem cantando em reunião."],
+["Paul breaks the printer.","I know! He's always breaking the printer.","Pois é! Ele vive quebrando a impressora."],
+["Julia turns up late.","I know! She's always turning up late.","Pois é! Ela vive chegando atrasada."],
+["Paul talks with his mouth full.","I know! He's always talking with his mouth full.","Pois é! Ele vive falando de boca cheia."],
+["Mike and Olivia fall asleep at their desks.","I know! They're always falling asleep at their desks.","Pois é! Eles vivem dormindo na mesa."]
+]
+}
+}
+],
+"sound":{
+"name":"whaddaya, gotcha, lemme, I'mma",
+"en":"Common words melt together: what do you becomes whaddaya, got you becomes gotcha, let me becomes lemme, I'm going to becomes I'mma. You need to hear them more than you need to say them. Never write them in formal messages.",
+"pt":"Essas formas são como o nosso \"cê\" e \"peraí\". No som, o t vira um toque rápido, some ou, junto do you, vira \"tch\", e as palavras pequenas perdem a vogal forte. Lemme é let me, gotcha é got you, whaddaya é what do you. Treine para entender séries e amigos. Se usar, deixe sair naturalmente, sem forçar sotaque.",
+"pairs":[
+["Let me see.","Let me be."],
+["Got you.","Got two."],
+["What do you say?","What did you say?"],
+["I'm going to go.","I'm going to grow."],
+["Want to eat?","Want to meet?"],
+["Give me that.","Give me a hat."]
+],
+"say":["Gotcha.","Lemme think.","Whaddaya want for dinner?","I'mma head out. Gimme a call tonight.","Lemme guess, you gotta go and you're gonna call me later."]
+},
+"story":{
+"title":"What's said in the chair",
+"text":[
+["This week's story comes from Delroy, 45, who has cut hair in Kingston, Jamaica, for twenty years. He has one rule, painted above the mirror: what's said in the chair stays in the chair. People vent about their bosses. They spill the beans about engagements. A man once practiced quitting his job three times while Delroy did the back of his neck.",""],
+["Delroy never repeats a word. So he figured he was owed a secret of his own, and last year he got one. On Monday nights, after closing, he took salsa lessons across town. He told his customers he was doing inventory. He told his mother he was doing inventory. A barber has about forty things to count, and he'd now been counting them for eight months.",""],
+["In December the dance school announced a show. He thought about bailing. Then he thought, no big deal, nobody I know goes to that part of town, and he put on a shirt with sleeves like two sails.",""],
+["The lights came up. In the first three rows sat his mother, his nephew, the man who practiced quitting, and most of his Saturday customers. They'd known since April. A customer's wife taught at the school, and she'd mentioned it in the chair of another barber, who had no sign on his wall.",""],
+["Delroy says he nailed about half of it. His mother says it was lovely and that he should count things more often. The man who practiced quitting filmed the whole performance. He says it's off the record, but he plays it to anyone who asks.",""]
+],
+"quiz":[
+["What is Delroy's rule?",["Nothing said in the chair gets repeated","Nobody talks while he cuts","Customers can't film in the shop"],""],
+["Where did people think he was on Monday nights?",["In the shop, counting stock","At his mother's house","At another barber's"],""],
+["How did his customers find out?",["Through gossip from a different barbershop","Delroy told them in the chair","They saw a poster with his face"],""],
+["What happened at the show?",["Many people he knew were watching.","He bailed before it started.","His mother was upset with him."],""]
+]
+},
+"listening":[
+{
+"kind":"at work",
+"title":"Boxes in the break room",
+"intro":["In the break room of a delivery depot, Sam and a coworker are sure that something bad is going on. The janitor is mopping nearby. Find out what the boxes are really for.","Na copa de um centro de entregas, Sam e uma colega têm certeza de que alguma coisa ruim está acontecendo. O zelador está passando pano ali perto. Descubra para que são as caixas de verdade."],
+"people":{"Sam":"sam","Rita":"kate","Mr. Baker":"walter"},
+"before":[
+["through the grapevine","pela rádio corredor, por boatos"],
+["payroll","folha de pagamento"],
+["janitor","zelador, faxineiro"],
+["hunch","palpite, pressentimento"],
+["depot","centro de distribuição, garagem"]
+],
+"lines":[
+["Rita","Shut the door. No, shut it. Have you seen the hallway?",""],
+["Sam","The boxes? I nearly broke my neck on one. What's the deal with that?",""],
+["Rita","Forty-something of them. They were flat this morning, leaning on the wall, and now they're, like, full and taped up and stuff.",""],
+["Sam","Maybe somebody's cleaning out.",""],
+["Rita","Forty people's junk? In one morning? With labels? Nobody here has ever labeled anything. The fridge is full of mystery yogurt.",""],
+["Mr. Baker","Don't mind me. Just doing under the table.",""],
+["Sam","You're fine, Mr. Baker. Lift our feet?",""],
+["Mr. Baker","If it's no trouble.",""],
+["Rita","So you'll never guess what I heard. Supposedly, and you didn't get this from me, payroll's been told to close the books early.",""],
+["Sam","Who says?",""],
+["Rita","The intern's roommate's cousin, or something.",""],
+["Sam","Oh, well, if it's gone through official channels.",""],
+["Rita","It came through the grapevine, okay? The grapevine's usually right. It was right about the Christmas party.",""],
+["Sam","The grapevine said there'd be a band. It was the janitor with a speaker.",""],
+["Mr. Baker","Good speaker, though.",""],
+["Rita","Laugh if you want. And Mrs. Parker's been in and out of her office all week with some slick guy in a suit. Measuring things.",""],
+["Sam","Measuring what?",""],
+["Rita","The walls. The windows. He had one of those little laser gadgets.",""],
+["Sam","That's a buyer. That's a guy working out what he can get for the place. I've had a hunch, and my gut's been telling me the same since Monday.",""],
+["Rita","Your gut told you the vending machine was haunted.",""],
+["Sam","It was giving out soup at random. Anyway, she's forever saying we're a family here. When did she last say it?",""],
+["Rita","Oh. Not all week.",""],
+["Rita","So what, we're just gonna sit here sipping bad coffee while some guy with a laser sells off the whole depot, desk by desk?",""],
+["Sam","Not necessarily. Hang on a sec. Keep this to yourself, all right?",""],
+["Rita","Obviously.",""],
+["Sam","Lone Star Parcels offered me a job. The money's so-so, the hours are kind of horrible, but I'd still have a paycheck in January.",""],
+["Rita","No way. When do you have to tell them?",""],
+["Sam","Five o'clock.",""],
+["Rita","Five o'clock today? It's twenty to.",""],
+["Sam","I've got the message written, saved and everything. I was gonna sip my coffee, have one last little think, and send it.",""],
+["Mr. Baker","Lift your cup for me.",""],
+["Sam","Sorry.",""],
+["Rita","Send it. Seriously. And frankly, if she's doing this behind our backs, I'm gonna march in there and tell her what I think of her.",""],
+["Sam","Which is what?",""],
+["Mr. Baker","Janitor coming through. Watch the wet spot.",""],
+["Rita","I'll think of something on the way. She's always bringing us those sad little muffins, for a start.",""],
+["Sam","And if she cries?",""],
+["Rita","She won't cry. People who say we're a family never cry. They send a long email.",""],
+["Sam","Do it. I'll hold your coffee.",""],
+["Mr. Baker","Before anybody marches anywhere. Did you say you'd had a look at those boxes?",""],
+["Rita","A look? I nearly broke a toe on one. Why?",""],
+["Mr. Baker","They've got numbers on them. Three oh one, three oh two. You ever seen a room three oh one in this building?",""],
+["Sam","It's only got two floors.",""],
+["Mr. Baker","Huh. So it does.",""],
+["Rita","Mr. Baker. What do you know?",""],
+["Mr. Baker","I empty the wastebaskets. I don't read what's in them. But sometimes a floor plan lands face up.",""],
+["Sam","A floor plan of what?",""],
+["Mr. Baker","That new building by the bridge. Third floor. About twice the size of this, with windows that open and a parking lot you can actually park in.",""],
+["Rita","We're moving? We're not closing, we're moving?",""],
+["Mr. Baker","She means to tell you Friday. There's a cake ordered. So when she does, you're gonna be amazed.",""],
+["Sam","I'm amazed now. I was two taps away from a job with horrible hours. I'm deleting this. Deleted.",""],
+["Rita","And the guy with the laser?",""],
+["Mr. Baker","Seeing if her desk'll fit.",""],
+["Sam","So you're coming too, right? Who else is gonna tell us to lift our feet?",""],
+["Mr. Baker","New place has its own cleaning company. There's a box out there with my name on it.",""],
+["Rita","Oh. Oh, that's not right. Does she know you've been here, what, fifteen years?",""],
+["Mr. Baker","Sixteen, give or take.",""],
+["Sam","Okay. Rita, you still wanna march in there?",""],
+["Rita","Yeah. Different speech.",""],
+["Mr. Baker","You're not supposed to know anything till Friday.",""],
+["Sam","Then it's gonna be a very surprising conversation. Lift your feet, Mr. Baker. You've done enough.",""]
+],
+"gist":[
+["What are the boxes for?",["The company is moving to a larger office.","The company is closing before the new year.","The company has been bought by a rival."],"Para que são as caixas?"],
+["What do Sam and Rita decide at the end?",["To speak up for the janitor before the announcement.","To tell their boss that they're both leaving.","To wait quietly until the cake arrives."],"O que Sam e Rita decidem no final?"]
+],
+"detail":[
+["How did Rita hear about the payroll?",["Through a chain of people starting with an intern.","Straight from someone who works in payroll.","From a paper she saw on her boss's desk."],"Como Rita soube da folha de pagamento?",8,14],
+["What makes Sam think that the place is being sold?",["A man in a suit has been measuring the rooms.","Their boss has stopped bringing them muffins.","The vending machine has not been repaired."],"O que faz Sam achar que o lugar está sendo vendido?",15,21],
+["What has Sam been keeping to himself?",["He has a job offer that he must answer today.","He has already started working for another firm.","He has been asked to leave the company in January."],"O que Sam vinha guardando para si?",23,29],
+["What does Mr. Baker point out about the numbers?",["They belong to a floor this building hasn't got.","They show in what order the boxes are thrown away.","They match the rooms on the second floor."],"O que o sr. Baker observa sobre os números?",39,43],
+["What is the man with the laser really doing?",["Checking whether a piece of furniture will fit.","Working out how much the building is worth.","Planning new windows for the old offices."],"O que o homem com o laser está fazendo de verdade?",45,52],
+["What happens to Mr. Baker?",["He isn't going to the new building with them.","He's going to retire after the party on Friday.","He's going to manage a cleaning company."],"O que acontece com o sr. Baker?",53,58]
+],
+"catch":[
+[18,"gut's been"],
+[29,"was gonna sip"],
+[32,"gonna march in"],
+[39,"did you say"],
+[52,"desk'll fit"],
+[57,"you still wanna"]
+],
+"fast":[
+[26,"do you have to","da-iu-héf-ta","Em fala rápida, do fica fraco, e have to vira héf-ta."],
+[30,"Lift your cup","lif-tchor-câp","O t de lift com o y de your vira tch."],
+[39,"did you say","di-dju-sêi","O d de did com o y de you vira um dj."]
+],
+"talk":[
+["Have you ever been sure of a rumor that turned out to be wrong? What was it?","","Our whole street was convinced that the bakery was closing, because the windows had been covered with paper and the owner was being sort of mysterious. People bought bread as if there were a war coming. My mother filled the freezer. Then the paper came down and they'd just painted the place. I think it was the best month of sales they ever had.",""],
+["If you were Sam, would you have told Rita about the job offer? Why?","","Probably not in a break room, and not before I'd answered. It isn't that I wouldn't trust her. It's that a secret like that is heavy, and you're asking the other person to carry it while they're looking at your boss. Having said that, with a quarter of an hour left, I'd have told anyone, the mop included.",""]
+]
+},
+{
+"kind":"voice message",
+"title":"Kate and the smug one",
+"intro":["Kate, who teaches surfing, is leaving her friend Zoe a long voice message about a coworker who gets on her nerves. Find out what she discovers while she's still talking.","Kate, que dá aulas de surfe, está deixando para a amiga Zoe uma longa mensagem de voz sobre um colega que a tira do sério. Descubra o que ela percebe enquanto ainda está falando."],
+"people":{"Kate":"kate"},
+"before":[
+["smug","convencido, cheio de si"],
+["vent","desabafar"],
+["hang on a sec","espera um segundo"],
+["behind his back","pelas costas dele"],
+["towel","toalha"]
+],
+"lines":[
+["Kate","Zoe, me again. Sorry. Part two. If you haven't listened to part one yet, do that first, it's got the background and most of the good adjectives.",""],
+["Kate","So where was I? Victor. Victor and his whistle. Who brings a whistle to a surf lesson? We're in the water. There's nothing to referee.",""],
+["Kate","Anyway, this arvo I've got my beginners, six of them, lovely people, one very nervous dentist, and we're finally getting somewhere.",""],
+["Kate","And he wanders over, hair all perfect, and goes, mind if I jump in? And before I can say yes, I do, actually, he's jumped.",""],
+["Kate","Then it's, what Kate's trying to say is. Mate. What Kate's trying to say is what Kate just said.",""],
+["Kate","He's forever doing it. He did it at the staff thing, he did it to the pizza guy, he'll be doing it at my funeral, I reckon.",""],
+["Kate","And the little smug smile. You know the one. Sort of kind-ish. Like he's donating it.",""],
+["Kate","I don't wanna make a big deal out of it. I really don't. I'm a relaxed person. Ask anyone. Don't ask Victor.",""],
+["Kate","It's just, if he's got a problem with how I teach, he can say so, instead of being all helpful at me in front of my own students.",""],
+["Kate","Because frankly, and this stays with us, the man stands on a board like he's waiting for a bus. I've seen him fall off in ankle deep water.",""],
+["Kate","And he wears a wetsuit that's about two sizes too small, on purpose, or something, so that we'll all notice his, I don't know, shoulders.",""],
+["Kate","Whereas I would never say anything about anyone behind their back. This is different. This is venting. This is basically medical.",""],
+["Kate","So then the dentist goes, is he your boss? And I nearly swallowed half the ocean.",""],
+["Kate","My boss. He started in August. I taught him where the towels live.",""],
+["Kate","Hang on. Hang on a sec. Something's weird. Why can't I see part one?",""],
+["Kate","I'm looking at our chat while I'm talking to you, and the last thing here is your photo of that cat. There's no part one.",""],
+["Kate","I definitely sent it. I heard the little swoosh. Three minutes forty. So it's gone somewhere.",""],
+["Kate","Oh, no. Please not the instructors' group. There's fifteen of us in there. The owner's in there. The owner's mum is in there.",""],
+["Kate","Zoe, I might need you to be a lawyer in a minute. Okay. Opening the group. Not looking. Looking.",""],
+["Kate","Nothing. Just someone asking who's got the spare key. Oh, you beauty. I am never complaining about anybody again. I'm a changed woman.",""],
+["Kate","Wait, but then where is it? It can't have just evaporated.",""],
+["Kate","Who did I message this morning? Mum. No. The dentist. No. The lady about the car.",""],
+["Kate","Oh.",""],
+["Kate","Zoe, it's worse. It's not in the group. It's in a chat with one person in it. It's in Victor.",""],
+["Kate","I mean it's in Victor's messages. Because he sent me the timetable at lunch, so he was right there at the top, being helpful.",""],
+["Kate","And it's got the little blue ticks. He's played it. All three minutes forty.",""],
+["Kate","Can I delete it? I can delete it. What's the point, it's in his head now. Shoulders and everything.",""],
+["Kate","Right. I could say it was a joke. I could say my phone was stolen by someone with my exact voice and a strong opinion.",""],
+["Kate","He's typing. Zoe, he's typing. He's stopped. He's typing again. This is the longest anybody's ever taken to type anything.",""],
+["Kate","Okay, it's here. I'm gonna read it to you, because I can't read it by myself.",""],
+["Kate","Fair point about the whistle. I didn't know I was doing the other thing. I get nervous around good teachers and I talk.",""],
+["Kate","Then there's a second one. Any chance you'd show me how to stand up properly? Not in front of people.",""],
+["Kate","Well, that's just sneaky. You can't be decent at someone who's in the middle of hating you. It's cheating.",""],
+["Kate","So now I've gotta teach him, early, Saturday, with no witnesses. And be nice. For a whole hour.",""],
+["Kate","Don't you dare laugh. I can hear you, and you haven't even got this yet. Call me. Bring chocolate.",""]
+],
+"gist":[
+["What has happened to Kate's first message?",["It went to the very person she was complaining about.","It went to a group that all the instructors belong to.","It never left her phone because the signal was bad."],"O que aconteceu com a primeira mensagem da Kate?"],
+["How does Victor react?",["He takes it calmly and asks her for help.","He's hurt and says he'll report her to the owner.","He makes a joke and carries on as before."],"Como o Victor reage?"]
+],
+"detail":[
+["What did Victor do during the lesson?",["He joined in without waiting for an answer.","He blew his whistle and stopped the class.","He asked Kate whether he could take over later."],"O que o Victor fez durante a aula?",1,5],
+["What does Kate say about Victor's surfing?",["He isn't nearly as good as he acts.","He's very good but far too careful.","He only goes in when people are watching."],"O que Kate diz sobre o surfe do Victor?",7,13],
+["What makes Kate stop in the middle of her story?",["Her earlier message isn't where it should be.","Zoe sends her a photo of a cat.","Someone in the group asks about a key."],"O que faz Kate parar no meio da história?",14,19],
+["Why was Victor's chat at the top?",["He had sent her the timetable that day.","She had been messaging him all morning.","He had just asked her about the spare key."],"Por que a conversa com o Victor estava no topo?",20,27],
+["What explanation does Victor give for his behavior?",["Good teachers make him nervous, so he talks.","He was told to check how she runs her lessons.","He thought she wanted someone to help her."],"Que explicação o Victor dá para o seu comportamento?",28,32],
+["Why is Kate not happy with his answer?",["It's so decent that she can't go on hating him.","It's so long that she doesn't believe any of it.","It means she has to teach him in front of others."],"Por que Kate não fica feliz com a resposta dele?",32,34]
+],
+"catch":[
+[3,"he's jumped"],
+[10,"that we'll all"],
+[16,"So it's gone"],
+[20,"can't have just"],
+[26,"it's in his"],
+[33,"I've gotta teach"]
+],
+"fast":[
+[8,"if he's got a problem","i-fiz-gó-ra-pró-blem","O h de he's quase não aparece, e o t de got vira um r rápido antes de a."],
+[14,"Hang on a sec","héng-o-na-sék","As três primeiras palavras se emendam como se fossem uma."],
+[20,"can't have just","ként-ef-djâst","Have fica quase só um ef ou af, sem o h."]
+],
+"talk":[
+["Have you ever sent a message to the wrong person? What happened?","","I once wrote to my aunt to say that the sweater she'd given me was, let's say, not my cup of tea, and that it made me look like a sofa. I meant to send it to my sister. My aunt replied that she was sorry, and that it had been on sale. I've worn it to every family lunch since, in all weathers.",""],
+["Is venting about someone behind their back harmless? Where's the line?","","I'd say it's fine when it helps you calm down and go back to being civil. If I moan to one friend for ten minutes and then stop, no harm done. The line, for me, is when I start collecting an audience. Telling three people in the office isn't venting anymore. It's sort of a campaign, and the other person doesn't even know there's one.",""]
+]
+}
+],
+"reading":{
+"kind":"group chat",
+"title":"The fridge tribunal",
+"voice":"kate",
+"text":[
+["THIRD FLOOR, NO BOSSES. Group chat, eight members.",""],
+["Olivia: ok who ate my noodles. the ones with my initials on. O.L. in huge letters, on the lid AND the side. I'm not mad. I'm extremely mad. I had a whole morning of meetings and those noodles were the only thing getting me through it. I've been living on caffeine since nine. whoever you are, confess now and it'll go easier on you",""],
+["Omar: not me. I've been living on vending machine crackers since Monday, ask my paycheck. frankly I couldn't swipe a noodle off anyone, my stomach would give me away. I can't even sneak a peek at your screen without it growling",""],
+["Zoe: you'll never guess. my soup went Tuesday. the whole batch. three tubs. I didn't say anything because I thought I was losing it",""],
+["Ben: hang on a sec. same?? half a tray of cheese bread. my mom's. she made it just for me and asked how it was, and I had to bluff. I said 'incredible'. she's asking again tonight and she wants details. what was the texture like. did I dip it in anything. I'm running out of lies and she can smell a bluff from two states away",""],
+["Olivia: so we've got a serial. a fridge creep. somebody on this floor is opening boxes with other people's names on them and going yeah, lovely, mine now",""],
+["Omar: or it's the janitor? he's here at night",""],
+["Karen: Leave Mr. Costa out of it. He brings his own food in a tin, he eats it on the loading dock, and he's the one person in this building who's never once complained about us. Frankly we don't deserve him.",""],
+["Omar: ok ok. withdrawn. sorry Mr. Costa, who isn't here",""],
+["Zoe: my money's on Jack. just a hunch. a strong one",""],
+["Olivia: why Jack",""],
+["Zoe: he's smug. and he said my soup 'looked interesting' on Monday, and then it disappeared, and he's been acting all sort of innocent ever since. honestly if this were a tabloid the headline would be LOCAL MAN SLICK, SOUP GONE. I'm not saying anything behind your back that I wouldn't say to your face",""],
+["Jack: hi. I'm in the chat, Zoe. I've been in the chat the entire time.",""],
+["Zoe: oh. awkward. well did you",""],
+["Jack: I'm allergic to half of what's in that soup. I said it looked interesting because I was being polite. won't happen again, believe me",""],
+["Ben: supposedly the intern was seen at the fridge around eight. heard it through the grapevine. don't quote me",""],
+["Sofia: the intern is also in the chat",""],
+["Ben: who added the intern to no bosses",""],
+["Sofia: you did. and yes I was at the fridge at eight. getting ice for a plant. I'm literally scared of all of you, I'm not going to steal from people who argue about staplers",""],
+["Olivia: fair. ok what do we actually know. gut feeling vs evidence. Karen you label everything, you're the detective. and no more going after whoever's easiest to blame. we've done the janitor, the intern and Jack and it isn't even lunchtime. somebody give me a fact",""],
+["Karen: Things go on Mondays, Tuesdays and Wednesdays. Never Thursdays. Only home cooking, never anything from a shop. The containers come back washed. Dried. Stacked, smallest on top. I've kept a list since the second week, with dates. I didn't mention it because last time I mentioned a list, somebody on this floor called me intense",""],
+["Omar: a thief who does the dishes. that's so much creepier",""],
+["Zoe: it's also not Omar then",""],
+["Omar: hurtful. accurate, but hurtful",""],
+["Olivia: who's in late mon to wed and never thursday. think. evidently it's someone who works late, can't cook and is weirdly good at washing dishes. that narrows it, no?",""],
+["Jack: payroll?? they're here till like nine-ish at month end or something. and the new guy in personnel. and Frank, obviously, Frank's always here",""],
+["Ben: not Frank. Frank WROTE the fridge rules. Frank sent that email with the bold bits. 'Theft of a colleague's lunch is theft.' he's not going to ditch his own rules, the man irons his socks",""],
+["Karen: While we're getting things off our chests. Somebody in this chat said, behind my back, that my labels were 'a bit much.' I don't want to make a big deal out of it. I'd just like it noted that the labels are now evidence.",""],
+["Omar: noted. it was me. they're great labels. very beautiful",""],
+["Frank: Good evening.",""],
+["Zoe: who added FRANK",""],
+["Sofia: not me this time",""],
+["Frank: Olivia did, in February, to ask about a parking space. I have never posted. I've had no wish to. I'm afraid I now have to. It was me. All of it. I plead guilty to the noodles, the soup and, with real regret, the cheese bread, which was in fact incredible.",""],
+["Frank: In March the catering company started leaving spare meals in the fridge after client lunches, marked 'O.L.' for office leftovers. Anyone could have them. I announced it. I don't suppose anybody read it. I've been staying late, and I don't cook, and I've been taking the O.L. boxes home with a clear conscience. Twenty minutes ago I learned what else those letters can stand for.",""],
+["Olivia: Frank. my initials are on every single one in PURPLE",""],
+["Frank: Yes. I did think the caterers had become very cheerful. As for the soup and the bread, they were sitting next to yours, and I evidently drew a conclusion about the whole shelf. I washed everything. I can see that isn't the point. Ben, please tell your mother nothing. Or tell her the truth, which is that a grown man ate it standing up and nearly wept.",""],
+["Frank: I'll bring lunch on Friday for all of you, and Mr. Costa, and I will not be cooking it. I'd be grateful if this stayed on the third floor. I'm the author of a rule about this.",""],
+["Olivia: your secret's safe. supposedly",""],
+["Omar: keeping it to myself. me and the other seven",""]
+],
+"before":[
+["initials","iniciais"],
+["loading dock","área de carga e descarga"],
+["allergic","alérgico"],
+["leftovers","sobras"],
+["catering","serviço de bufê"],
+["plead guilty","declarar-se culpado"]
+],
+"gist":[
+["What is the chat about?",["Finding out who has been taking food that belongs to others","Planning a shared lunch for everyone on the floor","Complaining about new rules for using the fridge"],"Sobre o que é a conversa?"],
+["Why is the confession surprising?",["It comes from the man who insisted most on the rules.","It comes from someone who was not even a member of the group chat.","It reveals that no food was actually missing."],"Por que a confissão é surpreendente?"]
+],
+"detail":[
+["Why did Ben have to bluff to his mother?",["He never got to taste what she asked about.","He did not like the bread she had made.","He had left the bread at home by mistake."],"Por que o Ben teve que blefar para a mãe?",4],
+["What does Karen think of Mr. Costa?",["He is better than the people around him deserve.","He is too quiet to be trusted completely.","He ought to eat indoors with everyone else."],"O que a Karen pensa do sr. Costa?",7],
+["Why had Jack called the soup 'interesting'?",["He was saying something nice about food he would not eat.","He wanted to find out who had cooked it.","He was thinking of taking one of the tubs."],"Por que o Jack chamou a sopa de 'interessante'?",14],
+["Which detail makes the thief seem unusual?",["The boxes are returned clean and in order.","The food is taken only on Thursdays.","Only meals bought in shops disappear."],"Que detalhe faz o ladrão parecer incomum?",20],
+["What does Karen mean when she says the labels are now evidence?",["They matter after all, whatever was said about them.","Someone has been copying them onto other boxes.","She is going to show the chat to personnel."],"O que a Karen quer dizer com os rótulos agora serem prova?",27],
+["How did the mistake begin?",["Two different meanings shared the same two letters.","The caterers took boxes belonging to the staff.","Olivia wrote her name on food that was not hers."],"Como o engano começou?",33],
+["When Frank says the caterers 'had become very cheerful', what is he referring to?",["The bright color of the writing on the boxes","The friendly notes left inside the meals","The songs the caterers sang while working"],"A que Frank se refere ao dizer que o bufê 'tinha ficado muito alegre'?",35]
+],
+"truth":[
+["Zoe reported the loss of her soup as soon as it happened.","","false","She said nothing because she thought she was losing her mind."],
+["Sofia knew that Frank could read the chat.","","not said","She only says that she did not add him this time."],
+["Frank had told staff that the spare meals were free to take.","","true","He says he announced it, though he doubts anyone read it."],
+["Frank had written in the chat several times before.","","false","He says he has never posted."],
+["Frank intends to buy, not make, Friday's lunch.","","true","He will bring lunch and will not be cooking it."]
+],
+"guess":[
+["vending machine",2,["a machine that sells snacks","a machine that heats food","a machine that washes dishes"]],
+["tubs",3,["small containers with lids","large flat plates","cloth shopping bags"]],
+["withdrawn",8,["I take back what I suggested","I have left the group","I refuse to discuss it"]],
+["conscience",33,["the sense of having done right or wrong","a very good appetite after work","a note signed by a manager"]]
+],
+"talk":[
+["Do you think Frank deserves to be forgiven? What would you do in Olivia's place?","","I'd forgive him, but I'd milk it for a bit first. He didn't sneak around on purpose, and he owned up the minute he understood, when he could have simply stayed quiet. That counts. Still, those were my initials in purple, so he's buying me noodles. And I'd probably frame the email about theft and hang it over the fridge, or something.",""],
+["How do rumors start where you study or work? Give an example, without naming anybody.","","Usually with half a sentence and a hunch. Somebody sees a teacher carrying boxes, and by lunchtime she's supposedly been fired. It turned out she was just moving rooms. The thing is, nobody's lying, exactly. Each person adds a little 'I think' and the next one drops it. I've done it myself, and I'm not proud of it.",""]
+]
+},
+"writing":{
+"kind":"group message",
+"title":["Taking something back with tact","Voltar atrás com tato"],
+"situation":["Anna made a joke in a group chat about a friend who left early. Now she knows she was wrong, and she writes to the group before the joke reaches him.","A Anna fez uma piada num grupo sobre um amigo que foi embora cedo. Agora ela sabe que estava errada e escreve ao grupo antes que a piada chegue até ele."],
+"model":[
+["Bring the subject back openly.","Retome o assunto abertamente.","Hi all, can I drag us back to Friday for a minute? It's about something I said in here, and I'd rather not wait for it to sink quietly under forty pictures of Kim's cat."],
+["Say what you said and why, without excusing yourself.","Diga o que você falou e por quê, sem se desculpar demais.","When Paul vanished halfway through movie night without saying goodbye, I wrote that he'd evidently found a better party. I even added a little waving hand. I was annoyed, because I'd picked that film for him. I had no idea what had happened, so I filled the gap with the least generous story available."],
+["Correct the record and protect the other person's privacy.","Corrija a história e preserve a privacidade da outra pessoa.","I've since learned that he had a very good reason. It's his to tell, so I'm not going to, and I'd be grateful if nobody went fishing. All you need to know is that there was nothing casual about his leaving and that my joke was wrong. I don't mean a bit unfair, or open to interpretation. I mean wrong."],
+["Ask the group to stop it, and say what you will do.","Peça que o grupo não espalhe e diga o que você vai fazer.","So please let it end here. If you've already passed it on, could you pass this on too? Paul isn't in this group, but screenshots travel, and I want him to hear it from me first. I'm calling him tonight. I'll apologize, offer to host again and, as a penalty, sit through whatever he chooses, very possibly the four-hour one about the submarine. Thanks for putting up with me, and Kim, give the cat my regards. Anna"]
+],
+"modelPt":"",
+"phrases":[
+["Can I drag us back to... for a minute?","Posso voltar um minutinho a...?"],
+["It's about something I said in here.","É sobre uma coisa que eu falei aqui."],
+["I had no idea what had happened.","Eu não fazia ideia do que tinha acontecido."],
+["I've since learned that...","Depois fiquei sabendo que..."],
+["It's their story to tell.","Quem deve contar isso é a própria pessoa."],
+["I'd be grateful if nobody...","Agradeço se ninguém..."],
+["If you've already passed it on, ...","Se você já passou adiante, ..."],
+["I want them to hear it from me.","Quero que a pessoa ouça isso de mim."]
+],
+"correct":[
+["I should never have wrote that.",["I should never have written that.","I should have never written that."],"Depois de have vem o particípio: written."],
+["If I would have known, I wouldn't have said it.",["If I had known, I wouldn't have said it.","Had I known, I wouldn't have said it."],"Depois de if, no passado irreal, use had known, sem would."],
+["I pretend to apologize to him tonight.",["I intend to apologize to him tonight.","I plan to apologize to him tonight.","I'm going to apologize to him tonight.","I mean to apologize to him tonight.","I'm planning to apologize to him tonight.","I am going to apologize to him tonight.","I will apologize to him tonight."],"Pretend é fingir. Pretender é intend ou plan."],
+["I really regret of what I wrote.",["I really regret what I wrote."],"Regret vem direto, sem of."],
+["Please avoid to repeat it.",["Please avoid repeating it.","Please don't repeat it."],"Depois de avoid vem o verbo com -ing."],
+["I said you that he had another party to go to.",["I told you that he had another party to go to.","I said to you that he had another party to go to.","I told you he had another party to go to.","I said to you he had another party to go to."],"Say não vem direto com a pessoa: tell you ou say to you."]
+],
+"change":[
+{
+"do":["Say what you failed to do. Start with: I should have...","Diga o que você deixou de fazer. Comece com: I should have..."],
+"items":[
+["I didn't ask him first.",["I should have asked him first."]],
+["I didn't keep my mouth shut.",["I should have kept my mouth shut."]],
+["I didn't give him the benefit of the doubt.",["I should have given him the benefit of the doubt."]]
+]
+},
+{
+"do":["Ask tactfully. Start with: I'd rather you didn't...","Peça com tato. Comece com: I'd rather you didn't..."],
+"items":[
+["Don't repeat it.",["I'd rather you didn't repeat it."]],
+["Don't ask him about it.",["I'd rather you didn't ask him about it."]],
+["Don't send anyone a screenshot.",["I'd rather you didn't send anyone a screenshot.","I'd rather you didn't send a screenshot to anyone."]]
+]
+}
+],
+"plan":[
+["What exactly did you say, and where?","O que exatamente você disse, e onde?"],
+["What do you know now, and how much of it can you share?","O que você sabe agora, e quanto disso pode contar?"],
+["What do you want the others to do?","O que você quer que os outros façam?"],
+["How will you make it up to the person?","Como você vai compensar a pessoa?"]
+],
+"task":["In a group chat you said something unfair about a friend who isn't in it. Now you know you were wrong. Write to the group and take it back before it reaches your friend.","Num grupo, você disse algo injusto sobre um amigo que não está nele. Agora você sabe que errou. Escreva ao grupo e volte atrás antes que isso chegue até o seu amigo."],
+"length":[220,300],
+"use":["I said","wrong","If","please","from me"],
+"check":[
+["Do you say clearly that you were wrong, without a \"but\"?","Você diz claramente que errou, sem um \"but\"?"],
+["Is anything private about your friend still private?","O que é particular do seu amigo continua particular?"],
+["Do you avoid repeating the insult more than once?","Você evitou repetir a ofensa mais de uma vez?"],
+["Do you say what the others should do now?","Você diz o que os outros devem fazer agora?"],
+["Is it light enough for a chat, and not a public drama?","Está leve o bastante para um grupo, sem virar um drama público?"]
+],
+"sample":"Right, everyone, confession time, and it concerns a lemon cake.\n\nOn Sunday, after Sofia had left to catch her train, I said in here that her \"homemade\" cake was about as homemade as a bus. My evidence was a bakery box in her kitchen, and I was extremely pleased with myself for spotting it. Sherlock had arrived.\n\nSherlock was wrong. I've just been talking to her neighbor, who gave her that box, empty, because she had nothing else to carry a cake in. Sofia made it herself. Apparently it was her third attempt, the first two having collapsed, and she was up until one in the morning. That's why she was yawning, which I'm fairly sure I also made a comment about.\n\nThere isn't a clever way out of this. I made it up from a cardboard box, and it was mean. A few of you laughed, which is entirely my fault and none of yours. Could you please not mention it to her, or forward it, or quote it back at me in front of her? If it's already reached anyone outside this group, tell me who and I'll set them straight. I'd like her to hear about it from me, if she hears about it at all, with a proper apology attached.\n\nIn the meantime, I've ordered myself to bake her something. Lower your expectations now. There may well be a box involved.\n\nTom",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Thirty seconds, double parked","Trinta segundos em fila dupla"],
+"partner":"sam",
+"name":"Sam",
+"place":["Sam calls from his van, which is double parked. He's got half a story about your friend Nick.","Sam liga da van, parada em fila dupla. Ele tem uma história pela metade sobre o seu amigo Nick."],
+"goal":["Get the facts fast and tell him what not to repeat.","Descubra rápido o que é fato e diga o que ele não deve repetir."],
+"swap":["Say you're badly parked with half a minute, and you have big news about Nick.","Say Nick sold his car, collected boxes and spent ages at the bank. Hint why.","Say you saw the boxes, a sandwich seller mentioned the car, and the bank is guessing.","Reveal that Nick told Rosa he's beginning something new elsewhere. Then she stopped talking.","Admit Rosa maybe asked for secrecy, but say they don't count. Mention someone honking.","Agree, but worry Nick might leave without a party, and they'd feel awful.","Like it. Ask what you may tell people, fast, because a parking officer is coming.","Promise silence, but admit you'll give in if Rosa asks directly. Ask what to answer.","Love the advice. Say goodbye and tell the officer you're already driving off."],
+"turns":[
+["Listen, I've got like thirty seconds, I'm parked in, um, a creative way. You will never guess what I just heard about Nick.","",["Tell him to get straight to the point.",""],"Okay, skip the buildup and give me the headline. What's he done?",""],
+["So, he's sold his car, he's been collecting boxes, and he was at the bank for like forever. You see where this is going?","",["Make a guess, then ask what he actually knows.",""],"Sounds like he's moving, I guess. But hang on, how much of that did you see for yourself?",""],
+["Uh, the boxes I saw. The car, I got from the guy at the sandwich place. The bank is more of a gut thing.","",["Sum up what's fact and what's guesswork.",""],"Right, so we've got some boxes, one secondhand rumor and your gut. That's hardly case closed.",""],
+["Okay, Detective. Here's the juicy bit. He told Rosa he's starting something new somewhere. Somewhere else! Then she clammed up.","",["Ask what Rosa said exactly, and whether it was private.",""],"What were her actual words? And did she give you the impression you weren't supposed to pass them on?",""],
+["Um. She might've said, quote, don't breathe a word, unquote. But you're not a word, you're you. Oh, man, a guy's honking.","",["Tell him tactfully not to pass it on.",""],"I'm flattered, but that's where it stops, okay? If Rosa asked you to keep it quiet, it isn't ours to spread.",""],
+["Yeah, yeah, fair. But what if he just takes off and we never even throw him anything? You'd feel terrible.","",["Suggest how to find out without letting on.",""],"We could ask him to dinner next week, all casual, and give him plenty of openings to tell us himself.",""],
+["That could work. So for the record, what am I actually allowed to repeat? Quick, there's a parking lady coming.","",["Say exactly what he can and can't repeat.",""],"You can say we're having dinner with him. Nothing about boxes, banks, Rosa or anything starting anywhere.",""],
+["Got it. Zip. Unless Rosa asks me point blank, in which case I fold like a lawn chair. Help me out, what do I say?","",["Give him a line to use.",""],"Just tell her, 'You'd have to ask him,' and then start talking about sandwiches. You're great at that.",""]
+],
+"end":["Love it. Gotta go, she's writing. No, ma'am, I'm leaving, I'm literally leaving!",""]
+},
+{
+"title":["Fishing by the coffee machine","Jogando verde no café"],
+"partner":"maya",
+"name":"Maya",
+"place":["At work, Maya catches you at the coffee machine. You had lunch with Oscar yesterday, and he told you something private.","No trabalho, Maya te pega na máquina de café. Você almoçou com o Oscar ontem, e ele te contou algo particular."],
+"goal":["Stay warm and casual without giving anything away.","Converse com simpatia e naturalidade, sem entregar nada."],
+"swap":["Complain the machine took your coins. Ask why Oscar's door was closed all morning.","Say someone saw them at lunch with Oscar yesterday, looking very serious.","Doubt it was just lunch. Ask if he's leaving, and say they can blink twice.","Give up on blinking. Say you're only worried about him, and you never gossip.","Say he'd just claim he's fine, but they obviously know the truth.","Call them a locked safe. Offer an accounting secret in exchange for theirs.","Call them no fun, kindly. He's coming, so ask what you were talking about.","Say he's gone. Ask if your questions made them angry.","Accept that. Promise to buy the coffee and simply ask Oscar how he is."],
+"turns":[
+["Oh, perfect timing. This thing's eating my coins again. So, Oscar. Door shut all morning. What's all that about?","",["Stay friendly and give nothing away.",""],"Is it? I hadn't noticed, to be honest. Want me to give the machine a little thump for you?",""],
+["Sure, sure. Only you two had lunch yesterday, didn't you? Somebody saw. It looked pretty intense from across the street.","",["Admit the lunch and play it down.",""],"Guilty, we had lunch. Intense is a strong word, though. He was mostly fighting with a very tall sandwich.",""],
+["Nobody looks that serious just having lunch. Come on. Is he leaving? You can just blink twice.","",["Dodge it with a bit of humor.",""],"I'd better keep my eyes wide open, then. You'd read something into it even if I had dust in them.",""],
+["Fine, no blinking. I'm only asking because I'm worried about him. You know me, I'm the last person to gossip.","",["Take her concern seriously and suggest what she could do.",""],"If you're worried, that's nice of you. I'd just ask him how he's doing, without any theories attached.",""],
+["I could. But he'd say he's fine, and then where would I be? Whereas you obviously know whether he is.","",["Say that anything private is his to tell.",""],"Whatever people tell me over lunch stays at lunch. If there's something to share, it'll have to come from him.",""],
+["Wow. A vault. A real human vault. Okay, try this: I tell you something juicy about accounting, and you tell me yours.","",["Turn down the trade, warmly.",""],"Tempting, but I'm not in the market. Besides, if I swapped his, you'd know exactly what I'd do with yours.",""],
+["You're no fun, and I mean that fondly. Uh-oh, here he comes. Quick, we were talking about something. What was it?","",["Supply a believable, harmless topic.",""],"The coffee machine, obviously. You were saying it owes you a small fortune and you're thinking of suing.",""],
+["Very natural. He's gone past. Seriously, though, are you mad at me for digging?","",["Reassure her and set a gentle limit.",""],"Not mad at all. You're curious, that's allowed. Just don't expect me to be your shovel.",""]
+],
+"end":["Noted. Your coffee's on me, if this thing ever gives my coins back. And I'll just ask him how he is.",""]
+}
+],
+"fluency":{
+"questions":[
+["Can you keep a secret, honestly?","","A big one, to the grave. A small, juicy one can expect to live until roughly lunchtime.",""],
+["How do people find things out where you study or work?","","Through the man at the snack counter. He hears everything, and he hands out news with the change.",""],
+["What's the most harmless thing people have said about you?","","That I'd dyed my hair. I hadn't, I'd just washed it for once, which is frankly more embarrassing.",""],
+["Do you say something when a friend's talking behind someone's back?","","I ask, 'Have you told her that?' It's mild enough not to start a war, and it usually changes the subject.",""],
+["What's your excuse when you don't feel like chatting?","","Headphones, with nothing playing. It's a bit sneaky, and I've been caught when somebody saw the loose cable.",""],
+["Who's the first person you tell good news?","","My brother, because he makes a huge deal out of it, and then I can pretend to be modest.",""],
+["Has anybody ever caught you talking about them?","","Once, on the stairs. I was saying how loud she was, she was one floor below, and she shouted up, 'I heard that!'",""],
+["Which group chat would you leave if you could get away with it?","","The building one. It's forty messages a day about a wet towel that nobody will claim.",""]
+],
+"talk":{
+"topic":["A rumor I believed that was completely upside down","Um boato em que acreditei, e a verdade era o contrário"],
+"points":[
+["What you heard, and from whom","O que você ouviu e de quem"],
+["Why it seemed to fit","Por que parecia fazer sentido"],
+["How the truth came out","Como a verdade apareceu"],
+["What you did about it","O que você fez a respeito"]
+],
+"useful":[
+["I heard it through the grapevine.","Fiquei sabendo pela rádio corredor."],
+["Supposedly...","Dizem que..."],
+["It all added up.","Tudo batia."],
+["It turned out to be the other way round.","No fim era o contrário."],
+["I felt about this small.","Me senti deste tamanhinho."]
+],
+"model":"I'm Diana, I'm thirty-four, and I coach a kids' volleyball team in Curitiba. There's another coach, Paul, very smug, or so I thought. Word was that he'd been sneaking around to our players' parents and getting them to switch to his club. A mother had seen him at two front doors. Another had heard him say \"Wednesdays,\" which is our day. It all added up beautifully, and I enjoyed it, to be honest. I gave him the cold shoulder for a whole month. Then one Wednesday our gym flooded, and who turned up with keys to another one? It turns out he'd been going around asking parents for rides, so that girls who couldn't afford the bus could get to our practice. Ours. Not his. He'd kept it quiet so the girls wouldn't feel awkward. I had to apologize in a parking lot. He was very gracious about it, which I still find extremely annoying.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"You've got some harmless, juicy news about a school event. Tell your best friend in a very casual way.",
+"pt":"Você tem uma fofoca leve e quente sobre um evento da escola. Conte para seu melhor amigo de um jeito bem informal.",
+"ask":["Okay, what's the big news?","For real? How do you know?","So you going or what?"],
+"model":"Okay, sit down, this is juicy. You know the talent show? Mr. Ortiz is in it. For real. Heard him practicing in the music room, singing his heart out, and it wasn't even cringe. He kinda nailed it. How do I know? Went back for my jacket, door was open. He saw me and froze, and I was like, my bad, never saw a thing. So this is off the record, okay? Don't spill the beans or he'll bail. Me, going? Obviously. I'm down to sit in the front row. You coming? Could be the best night of the year. Could be a disaster. Either way, I'm not missing it. Gotta run, catch you later, and not a word, for real."
+},
+"adult":{
+"task":"After work, a close coworker wants to vent about a messy week. Chat with them casually.",
+"pt":"Depois do trabalho, um colega próximo quer desabafar sobre uma semana caótica. Converse de forma informal.",
+"ask":["Got a minute? Can I vent?","Can you believe he just didn't show up?","Wanna grab something to eat and chill?"],
+"model":"Yeah, sure. Lemme grab my bag. Vent away. Sounds like a rough one. He bailed again? Third time this month, right? Been there. Had a guy like that at my old job, ghosted a whole client meeting and then sent a thumbs up. Honestly, I was over it in a week, but the client wasn't. Off the record, I'd write down the dates. Doesn't have to be a big deal, just so you've got it. And hey, you nailed that presentation on Wednesday, even winging the last part. Wanna hear about my week? No? Smart. Food? I'm down. Tacos? Sounds good. Hit me up if he calls, though. Actually, no. Don't answer. Chill."
+},
+"role":["a friend who is dying to share some news","a friend who wants every detail","gossip kindly, using short casual sentences"]
+},
+"write":["Write the casual messages you'd send a friend to plan the weekend and vent a little.","Escreva mensagens informais para um amigo combinando o fim de semana e desabafando um pouco.","Hey! You free Saturday? Thinking beach, then food, then zero effort. Been a week. Boss moved the deadline twice, then asked why I looked tired. Sorry, needed to vent. Anyway, Marco says he's down, but you know Marco. Might bail. Might show up with a cousin and a kite. No big deal either way. Saw that new place by the pier, looks a bit sketchy, smells amazing. Wanna try it? Never heard a thing about it, good or bad. Your call, you do you. Bring the speaker if it still works. Last time it died halfway through your favorite song, which, honestly, wasn't a loss. Kidding! Kinda. Hit me up when you're up. Gotta sleep. Catch you later."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"Spelled by ear",
+"voice":"nina",
+"sofar":["In 1942 Rosa, a young servant who couldn't sign her name, \"bought\" her employers' mill and land for almost nothing. Now Helena's cousin Sergio has arrived and found the letters.","Em 1942, Rosa, uma jovem empregada que não sabia assinar o nome, \"comprou\" o moinho e as terras dos patrões por quase nada. Agora Sergio, primo de Helena, chegou e encontrou as cartas."],
+"text":[
+["Sergio stayed, naturally. He brought in from the car a suitcase, a pillow, a bag of free samples from a company that makes foot cream, and an electric blanket, and he took the bedroom before I could mention that I was in it. I got the sofa, which has a shape.",""],
+["Within an hour he had moved the table to get a better phone signal, hung a wet shirt over the stove rail and asked whether there was any way of making the river quieter. He also lit the stove without the handle, and we spent some time coughing in the yard.",""],
+["I told him the letters were from a neighbor. I told him they were about beans, washing and the price of kerosene, and I read him three in a row to prove it, choosing with some care. He listened with his mouth slightly open. By the third one he was asleep.",""],
+["I used the peace to work. I got eleven pages of dishwasher done, and very good pages they were, and I didn't think about the thumb, the stove or the handle more than once a paragraph.",""],
+["On Friday morning he went to the bakery for bread and was gone for two hours. When he came back he didn't have any bread.",""],
+["\"You'll never guess,\" he said, and shut the door behind him, and looked out of the window, and shut the curtain. \"Do you know what they call us in this village? Don't guess. The one-mil-reis Silvas.\"",""],
+["\"Who does?\"",""],
+["\"Everybody. The woman at the bakery. Her mother. Some man buying rope. I thought they were being friendly, Helena. I've been answering to it for years. At Grandma's funeral somebody said it and I thought it was a sort of compliment about thrift.\"",""],
+["\"How did it come up today?\"",""],
+["He sat down. According to the bakery, he said, with the man buying rope as a second source, it went like this. There was a German family, very respectable. They took in a little girl out of charity and brought her up like their own. In the war she went to the police and reported the father for something or other, they marched him off, and by the time he got back she had the house, the mill and the land, and the wife and daughter were living across the river in a shed.",""],
+["\"A ferry house,\" I said.",""],
+["\"You knew.\"",""],
+["\"I knew about the house.\"",""],
+["\"She turned him in and got the house. Our grandmother. The woman who made me walk back to the store because they'd given me too much change.\"",""],
+["He took the framed photograph of her down from the shelf, the one where she's turning away, and studied it as though it might now look different. \"Ten centavos,\" he said. \"It was ten centavos of extra change. I cried.\" He put the picture back, face out, and then, after a moment, turned it a little toward the wall.",""],
+["I said that village gossip was a poor source. I said that people who sell rope have their own motives. Everything I said was correct and none of it helped, because I was thinking of a sentence pressed so hard that the pen had gone through the paper.",""],
+["\"Burn them,\" said Sergio.",""],
+["\"No.\"",""],
+["\"Helena. Listen to me. Frankly. Who in this valley can read German?\"",""],
+["\"I can.\"",""],
+["\"Who else?\"",""],
+["\"A woman of ninety-five.\"",""],
+["\"So in a few years, nobody, and in eleven weeks the whole place is at the bottom of a lake with the fish. It's finished. It was finished before we were born. You've got a stove. You've got two hundred bits of paper. What's the problem?\"",""],
+["\"And think about her,\" he said, pointing across the river without knowing where to point. \"You keep that stuff, somebody finds it, it's on the radio. Old woman, on the radio. Is that kind?\" It was the only good argument he produced all evening, and he produced it by accident, on the way to looking for something to eat.",""],
+["The problem, though I didn't put it to him, was that I'm not able to destroy them. I have translated a lease for a nightclub, the confession of a man who stole garden furniture and a novel so bad that I apologized to it. I've never destroyed an original. It's the one thing in my trade that nearly counts as a sin.",""],
+["I took the box of letters next door for the night. Cida accepted it without a word and put it under Odete, who was sitting.",""],
+["Then I asked her for the truth. She didn't pretend to misunderstand, which I appreciated. She poured coffee. \"My mother had it from the priest's cook,\" she said, giving me her credentials, \"and the priest's cook heard Frieda Kessler with her own ears, the week they moved. Frieda was on the ferry with the mattresses. She said, I won't take a spoon from that mouth.\"",""],
+["\"Which mouth?\"",""],
+["\"How many do you think? Rosa stood at the landing with the deeds in her apron, saying take it back, take it, and Frieda said what she said, and pushed off.\"",""],
+["I did the arithmetic on my fingers. The priest's cook had been dead since before the moon landing. Cida's mother had heard it from her and improved things, as a rule, and Cida had it from her mother at about seven. It was third hand at the very least. I've thrown out documents with better pedigrees.",""],
+["\"So my grandmother offered to give it back.\"",""],
+["\"Once you've sent a man to prison you can offer what you like.\"",""],
+["\"And did she? Send him?\"",""],
+["Cida looked at me for a long time. \"She said she did,\" she answered, and got up to see about the hens.",""],
+["I stayed for a while after she'd gone out, with the cold coffee. She said she did. It's a perfectly ordinary construction. A translator passes through fifty like it in a morning. I turned it into German and back again, and it stayed where it was, very slightly crooked, like a picture somebody has bumped.",""],
+["That night Sergio's blanket blew the fuse twice. After the second time I gave up on the sofa, lit a candle and, for want of anything better, started on the drawer of the sewing machine. It's the sort of thing you do at one in the morning. I sorted buttons by color. I tested the scissors. I threw out a report card which said that Helena was able but argued.",""],
+["At the very back, folded small and stuck under the lining, was a sheet torn from a grocery notebook, with blue squares. The writing wasn't round or flowing. Every letter stood alone, pressed down, the writing of someone who had learned late and didn't trust the letters to hang on to one another.",""],
+["At first I couldn't place the language. It looked like nonsense. Hör uff, it said. Then, Isch wars. I read it aloud, and as soon as I heard it I had it. It was German spelled by someone who had never once seen German written down. She had put it on paper exactly as it sounded in a farm kitchen, with Portuguese spellings, no grammar book and no cassette.",""],
+["Hör auf. Stop it. Ich war es. It was me.",""],
+["\"Stop writing it,\" the whole thing said, as near as I can put it. \"It was me. I have said it was me. It was me then and it is me now and it will be me when the roof falls in. Keep your forgiving and your not forgiving. It was me.\"",""],
+["There was no signature and no date. It had never been sent. I sat on the floor among the buttons with the candle going down and read it until there was no other way to read it.",""],
+["Who it was that wouldn't stop writing was clear enough. So was the roof. I knew that roof. It came in over the back bedroom in the rains of 1984, and she stood under it with a basin, swearing that it had picked its moment. I was eleven. I held the other basin.",""],
+["It's a rare thing in my work to get a text with no ambiguity at all. I'd have given a month's fees for one. I had never wanted a mistranslation so badly in my life.",""],
+["From the bedroom, in the dark, my cousin spoke. \"Lena,\" he said. \"Are you still up? I was thinking. If there's nothing about it anywhere, if it's just gossip, then it isn't a claim, is it? We sign, we get paid, and nobody's done anything wrong.\"",""],
+["I looked at the sheet with the blue squares. I could feel the heat of the stove on my back, and it was her stove, or somebody's. \"Go to sleep,\" I told him.",""],
+["\"But is it anywhere? In writing?\"",""]
+],
+"words":[
+["free samples","amostras grátis","small amounts of a product given away so that people try it"],
+["thrift","economia, parcimônia","the habit of being very careful with money"],
+["turned him in","denunciou-o à polícia","told the police about him"],
+["deeds","escritura","the legal papers that show who owns a house or land"],
+["lining","forro","the cloth or paper that covers the inside of something"],
+["ambiguity","ambiguidade","the possibility of understanding something in two ways"]
+],
+"quiz":[
+["What has Sergio learned at the bakery?",["The village believes their grandmother informed on the man","The village thinks the letters are worth a lot of money","The baker's mother once worked for the Kessler family"],"O que o Sergio ficou sabendo na padaria?",9],
+["Why won't Helena burn the letters?",["Destroying an original goes against everything in her job","She is sure that a museum will want to buy them","She has promised Anni that she will return them"],"Por que a Helena não quer queimar as cartas?",24],
+["According to Cida, what did Rosa do on the day the family moved?",["She tried to give the property back to them","She helped them to carry the mattresses home","She told Frieda that the police had lied"],"Segundo a Cida, o que a Rosa fez no dia da mudança da família?",28],
+["Why is the note hard to understand at first?",["The German is written the way it sounded to the writer","The paper has been damaged by water and candle wax","The writer has mixed it with words from a secret code"],"Por que o bilhete é difícil de entender no começo?",37],
+["What does Sergio suggest at the end?",["Without written proof they can sign and take the money","They should give Anni half of whatever they receive","They ought to ask a lawyer before doing anything"],"O que o Sergio sugere no final?",43]
+],
+"next":["The note seems perfectly clear. Is there any way it could be false?","O bilhete parece perfeitamente claro. Há algum jeito de ele ser falso?"]
+}
 }

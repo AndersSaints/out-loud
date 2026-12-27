@@ -39,6 +39,11 @@ def ipa_maker():
         return re.sub('[ˈˌ]', '', out) if len(re.findall(rf'(?:aɪ|eɪ|oʊ|aʊ|ɔɪ|[{vowels}])', out)) == 1 else out
     return ipa
 
+def longer(u):   # the names of the extra steps of a unit with six lessons
+    if 'first' not in u: return {}
+    return {'first': u['first'], 'more': {'listen': [l['title'] for l in u['listening']], 'grammar': [g['name'] for g in u['grammar']], 'read': u['reading']['title'], 'write': u['writing']['title'],
+            'talk': [c['title'] for c in u['conversations']], 'topic': u['fluency']['talk']['topic'], 'book': [u['book']['book'], u['book']['chapter']]}}
+
 def main():
     ipa = ipa_maker(); known, units, first = set(), [], {}
     levels = json.load(open(f'{HERE}/levels.json')); names = dict(l.rstrip('\n').split(' | ', 1) for l in open(f'{HERE}/titles.txt', encoding='utf8') if '|' in l)
@@ -46,7 +51,9 @@ def main():
         ok = lambda k: all(x in known for x in SHORT.get(k[1:], '?').split()) if k.startswith("'") else k in known
         return 100 * sum(c for k, c in COUNT.items() if ok(k)) / TOTAL
     for f in sorted(glob.glob(f'{ROOT}/data/*-[0-9][0-9].json')):
-        u = json.load(open(f, encoding='utf8')); kid = u['id'][0] == 'k'
+        try: u = json.load(open(f, encoding='utf8'))
+        except json.JSONDecodeError as e: sys.exit(f'{f}: {e}')
+        kid = u['id'][0] == 'k'
         if kid and units and units[-1]['id'][0] != 'k': known.clear()
         words = []
         for i, w in enumerate(u['words']):
@@ -57,16 +64,16 @@ def main():
             for t in [*parts, w[0].lower()]:
                 for x in SPOKEN.get(t, []): known.add(lemma(x)); first.setdefault(lemma(x), f"{u['id']}/{i}")
             one = len(parts) == 1 and '/' not in w[0]
-            words.append([w[0], w[2] if kid else w[1], RANK.get(lemma(parts[0])) if one else None, round(covered() - before, 3), None if kid or not one else ipa(w[0])] + ([w[1]] if kid else []))
+            words.append([w[0], w[1], RANK.get(lemma(parts[0])) if one else None, round(covered() - before, 3), None if kid or not one else ipa(w[0])])
         title, pt = names[u['id']].split(' | ')
         units.append({'id': u['id'], 'title': title, 'pt': pt, 'words': words, 'can': u.get('can'), 'pattern': u.get('pattern', {}).get('name'),
-                      'sound': u['sound']['say'] if kid else u['sound']['name'], 'parents': u.get('parents')})
+                      'sound': u['sound']['say'] if kid else u['sound']['name'], 'parents': u.get('parents'), **longer(u)})
         level = next(l for l in levels if l['id'] == (f"k{(int(u['id'][2:]) + 7) // 8}" if kid else u['id'][:2])); level['coverage'] = round(covered())
     tape = []
     for t in open(f'{HERE}/tape.txt', encoding='utf8').read().split():
         ks = [k for x in tokens(t) for k in (SHORT[x].split() if x in SHORT else [lemma(x)])]
         keys = [first.get(k) for k in ks if k not in ('clara', 'arthur')]
-        if None in keys: print('tape word not taught:', t)
+        if None in keys: print(f'Note: "{t}" on the tape is not a word of the course, so its page always shows it.')
         tape.append([t, max([k for k in keys if k], default=None)])
     units = [{k: v for k, v in u.items() if v is not None} for u in units]
     json.dump({'levels': levels, 'units': units, 'tape': tape}, open(f'{ROOT}/data/course.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))

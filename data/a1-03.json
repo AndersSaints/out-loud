@@ -1,6 +1,12 @@
 {
 "id":"a1-03",
-"can":[["name the rooms and things in a home","dar nome aos cômodos e às coisas de uma casa"],["say what you have","dizer o que você tem"],["point to things near and far","apontar para coisas perto e longe"]],
+"voices":{"r":"nina","ea":"leo","wa":"nina","fm":"priya"},
+"can":[
+["name the rooms and things in a home","dar nome aos cômodos e às coisas de uma casa"],
+["say what you have","dizer o que você tem"],
+["point to things near and far","apontar para coisas perto e longe"]
+],
+"first":27,
 "words":[
 ["apartment","apartamento","My apartment is small but very nice.","Meu apartamento é pequeno, mas muito legal."],
 ["house","casa (o imóvel)","They have a big house with a red door.","Eles têm uma casa grande com porta vermelha."],
@@ -28,7 +34,44 @@
 ["little","pequeno, pouco","The little boy is my brother.","O menininho é meu irmão."],
 ["under","embaixo de","My bag is under the chair.","Minha bolsa está embaixo da cadeira."],
 ["something","alguma coisa","I have something for you. Look!","Tenho uma coisa para você. Olha!"],
-["move","mover, mexer, mudar","Move your bag, please. It's on my chair.","Tire a sua bolsa daí, por favor. Está na minha cadeira."]
+["move","mover, mexer, mudar","Move your bag, please. It's on my chair.","Tire a sua bolsa daí, por favor. Está na minha cadeira."],
+["bedroom","quarto","My bed is in the bedroom, not the kitchen!","Minha cama fica no quarto, não na cozinha!"],
+["living room","sala de estar","The family is on the sofa in the living room.","A família está no sofá da sala de estar."],
+["garage","garagem","The car is inside, in the garage.","O carro está lá dentro, na garagem."],
+["garden","jardim","What a beautiful garden! Look, flowers!","Que jardim lindo! Olha, flores!"],
+["stair","degrau","Don't sit on the first stair, please.","Não sente no primeiro degrau, por favor."],
+["furniture","móveis","A bed, a table, chairs: that's my furniture.","Uma cama, uma mesa, cadeiras: esses são os meus móveis."],
+["toilet","vaso sanitário","No, Max! Don't drink from the toilet!","Não, Max! Não beba do vaso sanitário!"],
+["bath","banheira, banho","No! The dog is in my bath!","Não! O cachorro está na minha banheira!"],
+["mirror","espelho","Look in the mirror. Is that you?","Olhe no espelho. Esse aí é você?"],
+["towel","toalha","I'm really wet! Where's my towel?","Estou muito molhado! Cadê a minha toalha?"],
+["soap","sabonete, sabão","Where's the soap? I'm very dirty!","Cadê o sabonete? Estou muito suja!"],
+["brush","escova","Your hair! Here, have my brush.","Que cabelo! Toma, fica com a minha escova."],
+["sofa","sofá","Three people and a dog on one sofa!","Três pessoas e um cachorro em um sofá só!"],
+["pillow","travesseiro","I'm in bed. Where's my pillow?","Estou na cama. Cadê o meu travesseiro?"],
+["drawer","gaveta","Where are your keys? In that drawer.","Cadê suas chaves? Naquela gaveta."],
+["clock","relógio (de parede)","Look at the clock! It's very late.","Olha o relógio! Está muito tarde."],
+["television","televisão","Look! You're on television!","Olha! Você está na televisão!"],
+["telephone","telefone","The telephone! Who is it now?","O telefone! Quem é agora?"],
+["toy","brinquedo","This little robot is a great toy.","Este robozinho é um ótimo brinquedo."],
+["doll","boneca","Is that a baby? No, it's a doll.","Aquilo é um bebê? Não, é uma boneca."],
+["poster","pôster","A really big poster is above my bed.","Um pôster bem grande fica acima da minha cama."],
+["CD","CD","My dad has an old music CD in his car.","Meu pai tem um CD de música antigo no carro."],
+["diary","diário","Don't open that! It's my diary.","Não abra isso! É o meu diário."],
+["plastic","plástico","A paper bag? No, a plastic one, please.","Uma sacola de papel? Não, uma de plástico, por favor."],
+["spider","aranha","Help! A big spider is under my chair!","Socorro! Uma aranha enorme está debaixo da minha cadeira!"],
+["dirty","sujo","Your shoes are dirty. Not on the sofa!","Seus sapatos estão sujos. No sofá não!"],
+["comfortable","confortável","These shoes are ugly, but they're really comfortable.","Estes sapatos são feios, mas são confortáveis mesmo."],
+["soft","macio","This new towel is very soft.","Esta toalha nova é muito macia."],
+["ugly","feio","Oh, no! What an ugly poster!","Ah, não! Que pôster feio!"],
+["large","grande, amplo (tamanho L)","Not small, not medium. A large one, please!","Nem pequeno nem médio. Um grande, por favor!"],
+["above","acima de","Look up! The clock is above the door.","Olha para cima! O relógio está acima da porta."],
+["below","abaixo de","Look down! The dog is below the window.","Olha para baixo! O cachorro está abaixo da janela."],
+["beside","ao lado de","Come and sit beside me on the sofa.","Vem sentar ao meu lado no sofá."],
+["TV","TV","Is something good on TV tonight?","Tem alguma coisa boa na TV hoje à noite?"],
+["come in","entre","Hi, Leo! Come in, the door is open.","Oi, Leo! Entre, a porta está aberta."],
+["have a seat","sente-se","Please have a seat. This chair is good.","Por favor, sente-se. Esta cadeira é boa."],
+["next to the window","ao lado da janela","I want the bed next to the window!","Eu quero a cama ao lado da janela!"]
 ],
 "chunks":[
 ["Come in!","Entra!"],
@@ -64,12 +107,20 @@
 ["What is in the big box?",["Books","A piano","A tape"],"O que tem na caixa grande?"],
 ["Where is the little box?",["Under the bed","On the chair","In the bathroom"],"Onde está a caixinha?"],
 ["What is in the little box?",["A tape","A rat","A key"],"O que tem na caixinha?"]
-]},
+]
+},
 "pattern":{
 "name":"a, an, the; this, that, these, those",
 "en":"Use a or an for one thing, any one. Use the when we know which one. This and these are near. That and those are far.",
 "pt":"A e an são \"um\" e \"uma\". An vem antes de som de vogal: an apartment, an old box. The serve para o, a, os, as. Perto de você, use this (um) e these (mais de um). Longe, use that e those. No inglês o plural muda a palavra: this box, these boxes.",
-"table":[["This is a box.","Esta é uma caixa."],["It's an old tape.","É uma fita antiga."],["The key is in the door.","A chave está na porta."],["That is my room.","Aquele é o meu quarto."],["These are my bags.","Estas são as minhas bolsas."],["Those chairs are old.","Aquelas cadeiras são velhas."]],
+"table":[
+["This is a box.","Esta é uma caixa."],
+["It's an old tape.","É uma fita antiga."],
+["The key is in the door.","A chave está na porta."],
+["That is my room.","Aquele é o meu quarto."],
+["These are my bags.","Estas são as minhas bolsas."],
+["Those chairs are old.","Aquelas cadeiras são velhas."]
+],
 "traps":[
 ["He has apartment.","He has an apartment.","Em português dá para dizer \"ele tem apartamento\". Em inglês, uma coisa no singular pede a ou an."],
 ["These is my keys.","These are my keys.","These é plural, então o verbo é are."],
@@ -86,12 +137,150 @@
 ["This is ___ apartment, not a house.",["an","a","those"]],
 ["These ___ very big boxes.",["are","is","am"]],
 ["A: Where's the key? B: It's in ___ door.",["the","an","these"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"It's in the drawer, on the left.",
+"en":"Use in for inside something: in the box, in the kitchen. Use on for on top or on a side: on the table, on the left. Use at for a point: at the door, at home.",
+"pt":"Em português, em serve para quase tudo: na caixa, na mesa, na porta. Em inglês são três palavras. In é dentro: in the drawer. On é em cima, encostado: on the bed. At é um ponto, o lugar onde alguém está: at the door. Estar em casa é at home, sem the.",
+"table":[
+["The towel is in the bathroom.","A toalha está no banheiro."],
+["Your phone is in the drawer.","Seu celular está na gaveta."],
+["The clock is on the table.","O relógio está em cima da mesa."],
+["The toys are in the living room.","Os brinquedos estão na sala."],
+["It's on the left.","É à esquerda."],
+["Somebody's at the door.","Tem alguém na porta."],
+["I'm at home with my friend.","Estou em casa com meu amigo."]
+],
+"traps":[
+["I'm in home.","I'm at home.","Em casa é at home. É uma expressão fixa."],
+["The diary is in the table.","The diary is on the table.","Em cima da mesa é on. In the table seria dentro da madeira."],
+["Nina is in the door.","Nina is at the door.","Quem está na porta está naquele ponto: at."]
+],
+"drills":[
+["Nina isn't here. She's ___ home.",["at","in","on"]],
+["The soap isn't here. It's ___ the bathroom.",["in","on","of"]],
+["The key is ___ your bag. Look!",["in","at","of"]],
+["The TV is ___ the little table.",["on","in","of"]],
+["A: Who's ___ the door? B: It's me!",["at","in","of"]],
+["The big box is ___ the garage.",["in","of","to"]],
+["The kitchen is ___ the left.",["on","in","at"]],
+["The spider is ___ my bed! Help!",["on","at","of"]],
+["The children are ___ the garden.",["in","of","to"]],
+["The pillows are ___ the sofa, not under it.",["on","at","of"]],
+["They're ___ from China. They're from Japan.",["not","don't","no"]],
+["The two ___ are in the living room.",["women","womans","woman"]]
+],
+"change":[
+{
+"do":["Say No and give the new place.","Corrija: diga No e o lugar novo."],
+"items":[
+["The doll is on the bed. No: the drawer.",["No, it's in the drawer.","No, it isn't. It's in the drawer.","It's in the drawer.","No, the doll is in the drawer.","The doll is in the drawer."]],
+["The book is in the bag. No: the chair.",["No, it's on the chair.","No, it isn't. It's on the chair.","It's on the chair.","No, the book is on the chair.","The book is on the chair."]],
+["Leo is in the garden. No: home.",["No, he's at home.","No, he isn't. He's at home.","He's at home.","No, Leo is at home.","Leo is at home."]]
+]
+},
+{
+"do":["Start the sentence with It's.","Comece a frase com It's."],
+"items":[
+["The mirror is in the bedroom.",["It's in the bedroom."]],
+["The brush is on the sofa.",["It's on the sofa."]],
+["The poster is above the bed.",["It's above the bed."]]
+]
+}
+],
+"oral":{
+"do":["Answer with in, on or at. Use the word you hear.","Responda com in, on ou at, usando o lugar que você ouvir."],
+"items":[
+["Where's the towel? Chair.","It's on the chair.","Está em cima da cadeira."],
+["Where's the clock? Table.","It's on the table.","Está em cima da mesa."],
+["Where's Nina? Home.","She's at home.","Ela está em casa."],
+["Where's the key? Drawer.","It's in the drawer.","Está na gaveta."],
+["Where's Leo? Door.","He's at the door.","Ele está na porta."],
+["Where's my diary? Bed.","It's on the bed.","Está em cima da cama."],
+["Where's the toy? Box.","It's in the box.","Está na caixa."],
+["Where's the soap? Bathroom.","It's in the bathroom.","Está no banheiro."]
+]
+}
+},
+{
+"name":"Whose towel is this? It's mine.",
+"en":"Whose asks who is the owner. My, your, his and her come before a thing: my towel. Mine, yours, his and hers stand alone: It's mine.",
+"pt":"Whose quer dizer de quem. Ele vem junto com a coisa: Whose towel is this? Para responder, há duas formas. Se você diz o nome da coisa, use my, your, his, her: It's my towel. Se não diz, use mine, yours, his, hers: It's mine. Nunca coloque the antes, como fazemos em o meu.",
+"table":[
+["Whose towel is this?","De quem é esta toalha?"],
+["It's mine.","É minha."],
+["Is this pillow yours?","Este travesseiro é seu?"],
+["That isn't my bag. It's hers.","Aquela não é a minha bolsa. É a dela."],
+["His room is very large.","O quarto dele é bem grande."],
+["Her bed is next to the window.","A cama dela fica ao lado da janela."],
+["The dirty towel is his.","A toalha suja é dele."]
+],
+"traps":[
+["It's the mine.","It's mine.","O meu é só mine. Não se usa the."],
+["Of who is this diary?","Whose diary is this?","De quem é uma palavra só: whose, no começo da pergunta."],
+["This phone is my.","This phone is mine.","My precisa de uma coisa depois. Sozinho, o certo é mine."]
+],
+"drills":[
+["A: ___ diary is this? B: It's Nina's... no, it's mine!",["Whose","Who's","Who"]],
+["A: Is this your towel? B: Yes, it's ___.",["mine","my","me"]],
+["This isn't my pillow. Is it ___?",["yours","your","you"]],
+["That's Grace. And this is ___ bedroom.",["her","hers","she"]],
+["The poster isn't Leo's. It isn't ___.",["his","he","he's"]],
+["My bed is here, and ___ is next to the door.",["yours","your","you're"]],
+["A: Whose toys are these? B: They're ___.",["hers","her","she"]],
+["Don't open that! It's ___ diary.",["my","mine","me"]],
+["___ is that? A new roommate?",["Who","Whose","Which of"]],
+["A: Is the sofa new? B: Yes, ___.",["it is","is it","it's"]],
+["My clock is ___ the drawer.",["in","at","of"]],
+["Is this chair ___? No? Great, have a seat.",["yours","your","you"]]
+],
+"change":[
+{
+"do":["Say it in a shorter way: mine, yours, his or hers.","Diga de um jeito mais curto: mine, yours, his ou hers."],
+"items":[
+["It's my towel.",["It's mine."]],
+["It's her brush.",["It's hers."]],
+["Is it your soap?",["Is it yours?"]]
+]
+},
+{
+"do":["Ask the question with Whose.","Faça a pergunta com Whose."],
+"items":[
+["This is Sam's bag.",["Whose bag is this?"]],
+["That is her key.",["Whose key is that?"]],
+["These are his toys.",["Whose toys are these?"]]
+]
+}
+],
+"oral":{
+"do":["Say yes with mine, yours, his or hers.","Diga que sim usando mine, yours, his ou hers."],
+"items":[
+["Is this your towel?","Yes, it's mine.","Sim, é minha."],
+["Is this my pillow?","Yes, it's yours.","Sim, é seu."],
+["Is this Leo's poster?","Yes, it's his.","Sim, é dele."],
+["Is this Nina's diary?","Yes, it's hers.","Sim, é dela."],
+["Is this Walter's clock?","Yes, it's his.","Sim, é dele."],
+["Is this Maya's mirror?","Yes, it's hers.","Sim, é dela."],
+["Is this the doll in your room?","Yes, it's mine.","Sim, é minha."],
+["Is this the phone in my bag?","Yes, it's yours.","Sim, é seu."]
+]
+}
+}
+],
 "sound":{
 "name":"The soft TH: this, that",
 "en":"Put the tip of your tongue between your teeth, or just behind the top teeth. Push air and use your voice. You feel a buzz.",
 "pt":"Esse som não existe em português, por isso a gente troca por D: \"dis\", \"dat\". Coloque a ponta da língua entre os dentes, sem morder, deixe o ar passar e use a voz. A língua vibra um pouco e faz cócega. No D a língua bate e corta o ar. No TH o ar continua saindo.",
-"pairs":[["they","day"],["then","den"],["those","doze"],["there","dare"],["though","dough"],["breathe","breed"]],
+"pairs":[
+["they","day"],
+["then","den"],
+["those","doze"],
+["there","dare"],
+["though","dough"],
+["breathe","breed"]
+],
 "say":["This.","That is the door.","These are those books.","My mother is over there.","This is the other one, not that one there."]
 },
 "story":{
@@ -106,11 +295,373 @@
 ["How many chairs does Nina have?",["One","Three","Two"],"Quantas cadeiras a Nina tem?"],
 ["What is the problem with the chair?",["It has three legs.","It's under the bed.","It's in the kitchen."],"Qual é o problema da cadeira?"],
 ["Who is in that house?",["People with a phone","Davi","Leo"],"Quem está naquela casa?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"video call",
+"title":"A tour of Kate's room",
+"intro":["Kate has a new room in another city. She shows it to her friend Leo on video. Find out what Leo sees.","A Kate tem um quarto novo em outra cidade. Ela mostra o quarto para o amigo Leo por vídeo. Descubra o que o Leo vê."],
+"people":{"Kate":"kate","Leo":"leo"},
+"before":[
+["spider","aranha"],
+["pillow","travesseiro"],
+["drawer","gaveta"],
+["mirror","espelho"],
+["comfortable","confortável"]
+],
+"lines":[
+["Kate","Leo! Look! This is my new bedroom.","Leo! Olha! Este é o meu quarto novo."],
+["Leo","Nice! It's really big.","Legal! É bem grande."],
+["Kate","This is the window, and that's my mirror.","Esta é a janela, e aquele é o meu espelho."],
+["Leo","And the little table with the drawer?","E a mesinha com gaveta?"],
+["Kate","That's from my old house. My bed is here.","É da minha casa antiga. A minha cama fica aqui."],
+["Leo","Um, Kate? What's that above the bed?","Hum, Kate? O que é aquilo em cima da cama?"],
+["Kate","It's a poster. A Japanese movie.","É um pôster. Um filme japonês."],
+["Leo","No, no. Beside the poster. The black thing.","Não, não. Ao lado do pôster. A coisa preta."],
+["Kate","Oh, that's Gary. He's a spider.","Ah, esse é o Gary. Ele é uma aranha."],
+["Leo","He's very big! Is he a toy?","Ele é muito grande! É de brinquedo?"],
+["Kate","No. Gary is my roommate.","Não. O Gary mora comigo."],
+["Leo","Kate! Close the door. Open the window. Do something!","Kate! Fecha a porta. Abre a janela. Faz alguma coisa!"],
+["Kate","Why? He's very nice. Look, he's on the move.","Por quê? Ele é muito bonzinho. Olha, ele está se mexendo."],
+["Leo","Where is he? Under your pillow?","Onde ele está? Embaixo do seu travesseiro?"],
+["Kate","Yeah. It's very comfortable there.","É. Lá é bem confortável."],
+["Kate","Oh, Leo. What's that on your wall?","Ah, Leo. O que é isso na sua parede?"],
+["Leo","Where? Where?!","Onde? Onde?!"]
+],
+"gist":[
+["What is Leo's problem in this call?",["He's afraid of the spider.","He can't see the room.","He wants a new bed."],"Qual é o problema do Leo nesta chamada?"],
+["How does Kate feel about the spider?",["She's very calm.","She's very afraid.","She's very sad."],"Como a Kate se sente em relação à aranha?"]
+],
+"detail":[
+["What does Kate show first?",["Her new bedroom","Her new kitchen","Her old house"],"O que a Kate mostra primeiro?",0,2],
+["The little table is from...",["her old house.","a Japanese shop.","Leo's room."],"A mesinha veio de onde?",3,4],
+["What is above the bed?",["A poster and a spider","A mirror and a window","A table and a drawer"],"O que há em cima da cama?",5,8],
+["Who is Gary?",["A spider","A toy","A man in the house"],"Quem é o Gary?",8,10],
+["Where is Gary at the end?",["Under the pillow","Behind the door","In the drawer"],"Onde o Gary está no final?",12,14],
+["Why does Leo say \"Where?\" at the end?",["Now he's afraid of his own wall.","He can't find Kate's pillow.","He wants to see Kate's poster."],"Por que o Leo diz \"Where?\" no final?",14,16]
+],
+"catch":[
+[2,"and that's"],
+[5,"What's that"],
+[9,"Is he a"],
+[11,"Close the"],
+[12,"on the"],
+[15,"on your"]
+],
+"fast":[
+[9,"Is he a","i-zi-a","O h de he quase não se ouve aqui, e as três palavras saem juntas."],
+[12,"on the","on-dâ","The é fraco e gruda em on."],
+[15,"on your","o-nhor","O n de on liga em your, que fica curtinho."]
+],
+"talk":[
+["What is in your bedroom?","O que tem no seu quarto?","In my bedroom I have a bed, a little table and a big window.","No meu quarto tenho uma cama, uma mesinha e uma janela grande."],
+["A spider is in your room. What do you do?","Tem uma aranha no seu quarto. O que você faz?","I open the window and say, please, spider, your house isn't here!","Abro a janela e digo: por favor, aranha, sua casa não é aqui!"]
+]
+},
+{
+"kind":"voice message",
+"title":"A message from your host",
+"intro":["You are at an apartment for some days. The woman who lives there left you a message. Find out where things are.","Você vai passar uns dias em um apartamento. A dona deixou um recado para você. Descubra onde estão as coisas."],
+"people":{"Host":"priya"},
+"before":[
+["towel","toalha"],
+["soap","sabonete"],
+["sofa","sofá"],
+["drawer","gaveta"],
+["cat","gato"]
+],
+"lines":[
+["Host","Hi! This is Priya. Welcome!","Oi! Aqui é a Priya. Boas-vindas!"],
+["Host","The key isn't by the door. Sorry!","A chave não está perto da porta. Desculpe!"],
+["Host","It's under the big toy beside the stairs.","Está embaixo do brinquedo grande, ao lado da escada."],
+["Host","The toy is a very ugly doll. Really.","O brinquedo é uma boneca bem feia. Sério."],
+["Host","Okay, you're in. This is the living room.","Pronto, você entrou. Esta é a sala."],
+["Host","The bathroom is beside the kitchen.","O banheiro fica ao lado da cozinha."],
+["Host","The towels are in the drawer below the mirror.","As toalhas estão na gaveta embaixo do espelho."],
+["Host","The big towels, please. Not the little one.","As toalhas grandes, por favor. A pequena não."],
+["Host","The little one is Tico's.","A pequena é do Tico."],
+["Host","The soap is in a plastic box above the bath.","O sabonete está numa caixa de plástico acima da banheira."],
+["Host","Your bed is the sofa. It's very comfortable.","Sua cama é o sofá. É muito confortável."],
+["Host","It has two big pillows and one little rule.","Ele tem dois travesseiros grandes e uma regrinha."],
+["Host","First, it's Tico's sofa.","Primeiro, o sofá é do Tico."],
+["Host","Who's Tico? Look at the sofa. He's my cat.","Quem é o Tico? Olhe para o sofá. É o meu gato."],
+["Host","Don't move him. Please. Have a nice day!","Não tire ele daí. Por favor. Tenha um bom dia!"]
+],
+"gist":[
+["What is this message for?",["To help a person in the apartment","To sell the apartment","To ask for a new key"],"Para que serve este recado?"],
+["What is the rule about the sofa?",["The cat is first.","No shoes on it.","No pillows on it."],"Qual é a regra do sofá?"]
+],
+"detail":[
+["Where is the key?",["Under a toy","By the door","In a drawer"],"Onde está a chave?",1,3],
+["Where is the bathroom?",["Beside the kitchen","Above the living room","Below the stairs"],"Onde fica o banheiro?",4,5],
+["Where are the towels?",["In a drawer","In a plastic box","Beside the bath"],"Onde estão as toalhas?",6,8],
+["Where is the soap?",["In a box above the bath","In the drawer below the mirror","On the big table"],"Onde está o sabonete?",9,9],
+["What is your bed?",["The sofa","A big bed in a bedroom","The cat's little box"],"Qual é a sua cama?",10,12],
+["Who is Tico?",["Priya's cat","Priya's son","A very ugly doll"],"Quem é o Tico?",12,14]
+],
+"catch":[
+[1,"isn't by"],
+[2,"It's under"],
+[8,"one is"],
+[9,"in a"],
+[11,"and one"],
+[14,"Don't move"]
+],
+"fast":[
+[2,"It's under","it-san-der","O s de it's gruda em under."],
+[9,"box above","bok-sa-bâv","O x de box liga no a de above."],
+[11,"and one","an-uãn","O d de and quase não se ouve antes de one."]
+],
+"talk":[
+["Where are your towels and your soap at home?","Onde ficam as toalhas e o sabonete na sua casa?","My towels are in a drawer. The soap is in the bathroom, beside the bath.","Minhas toalhas ficam numa gaveta. O sabonete fica no banheiro, ao lado da banheira."],
+["What's one rule in your house?","Qual é uma regra da sua casa?","In my house, close the bathroom door, please. Always!","Na minha casa, feche a porta do banheiro, por favor. Sempre!"]
+]
+}
+],
+"reading":{
+"kind":"ad",
+"title":"Three rooms, one problem",
+"voice":"walter",
+"text":[
+["ROOMS FOR RENT. Look at these three rooms!","QUARTOS PARA ALUGAR. Olhe estes três quartos!"],
+["Room 1. A large room in a house with a garden. You have a bed, a chair, a big mirror and a table with three drawers. The bathroom is below your room, next to the kitchen. $300 a month.","Quarto 1. Um quarto amplo em uma casa com jardim. Você tem uma cama, uma cadeira, um espelho grande e uma mesa com três gavetas. O banheiro fica embaixo do seu quarto, ao lado da cozinha. 300 dólares por mês.","Room 1. A large room in a house with a garden. You have a bed, a chair, a big mirror and a table with three drawers. The bathroom is below your room, next to the kitchen. Three hundred dollars a month."],
+["Room 2. A little room above a toy store. A sofa bed, a TV and a clock. Very soft pillows! The toilet and the bath are across the hall. $250 a month.","Quarto 2. Um quartinho em cima de uma loja de brinquedos. Um sofá-cama, uma TV e um relógio. Travesseiros muito macios! O vaso e a banheira ficam do outro lado do corredor. 250 dólares por mês.","Room 2. A little room above a toy store. A sofa bed, a TV and a clock. Very soft pillows! The toilet and the bath are across the hall. Two hundred and fifty dollars a month."],
+["Room 3. VERY comfortable! A big bed, a soft chair, towels, soap, and your own door. Only $90 a month!","Quarto 3. MUITO confortável! Uma cama grande, uma poltrona macia, toalhas, sabonete e uma porta só sua. Só 90 dólares por mês!"],
+["Small print, Room 3: The bed is in the garage. The car is in the garage too. The door is the garage door. The spiders are free.","Letras miúdas, Quarto 3: A cama fica na garagem. O carro também fica na garagem. A porta é o portão da garagem. As aranhas são de graça."]
+],
+"before":[
+["for rent","para alugar"],
+["month","mês"],
+["next to","ao lado de"],
+["across the hall","do outro lado do corredor"],
+["own","próprio, só seu"],
+["free","de graça"]
+],
+"gist":[
+["What can you do with these ads?",["Find a place to live","Buy a new house","Sell old furniture"],"O que dá para fazer com estes anúncios?"],
+["What is the problem with Room 3?",["It is in a garage.","It has no bed.","It costs a lot."],"Qual é o problema do Quarto 3?"]
+],
+"detail":[
+["Which room is good for a person with a lot of small things?",["Room 1","Room 2","Room 3"],"Qual quarto é bom para quem tem muitas coisas pequenas?",1],
+["In Room 1, where is the bathroom?",["Under the bedroom","Above the bedroom","In the garden"],"No Quarto 1, onde fica o banheiro?",1],
+["What is under Room 2?",["A store with toys","A big kitchen","A car in a garage"],"O que há embaixo do Quarto 2?",2],
+["You want to watch movies in bed. Which room has a TV?",["Room 2","Room 1","Room 3"],"Você quer ver filmes na cama. Qual quarto tem TV?",2],
+["How much is the cheap room?",["$90 a month","$250 a month","$300 a month"],"Quanto custa o quarto barato?",3],
+["Who lives with the car?",["The person in Room 3","The person in Room 2","The person in Room 1"],"Quem mora com o carro?",4],
+["\"The spiders are free.\" What is the idea?",["The garage has spiders.","The garage is very clean.","The spiders are for rent."],"\"The spiders are free.\" O que isso quer dizer?",4]
+],
+"truth":[
+["Room 1 is the most expensive.","O Quarto 1 é o mais caro.","true","Ele custa 300 dólares; os outros custam 250 e 90."],
+["The bathroom of Room 2 is in the room.","O banheiro do Quarto 2 fica dentro do quarto.","false","The toilet and the bath are across the hall: ficam do outro lado do corredor."],
+["The toy store is open at night.","A loja de brinquedos abre à noite.","not said","O texto não diz o horário da loja."],
+["Room 3 has towels.","O Quarto 3 tem toalhas.","true","O anúncio diz: towels, soap, and your own door."],
+["In Room 3, the car is in a different place from the bed.","No Quarto 3, o carro fica em um lugar diferente da cama.","false","A cama e o carro ficam na garagem: the car is in the garage too."]
+],
+"guess":[
+["large",1,["grande","pequeno","sujo"]],
+["drawers",1,["gavetas","janelas","chaves"]],
+["above",2,["em cima de","longe de","dentro de"]],
+["garage",4,["garagem","jardim","escada"]]
+],
+"talk":[
+["Is your bedroom big or small?","O seu quarto é grande ou pequeno?","It's small, but it's nice. The window is big.","É pequeno, mas é bom. A janela é grande."],
+["Which room in the ads is good for you?","Qual quarto dos anúncios é bom para você?","Room 1 is good for me, because I like the garden.","O Quarto 1 é bom para mim, porque eu gosto do jardim."]
+]
+},
+"writing":{
+"kind":"list",
+"title":["A list for a new room","Uma lista para o quarto novo"],
+"situation":["Camila has a new room in another city. She writes a list for her mother: what is there, where it is, and what she needs.","A Camila tem um quarto novo em outra cidade. Ela escreve uma lista para a mãe: o que há lá, onde está e do que ela precisa."],
+"model":[
+["Say what the list is about.","Diga do que trata a lista.","Mom, this is my new room!"],
+["Write what is in the room and where.","Escreva o que há no quarto e onde.","In the room: a bed under the window, a table beside the door, and a big mirror on the door."],
+["Add a good thing and a bad thing.","Acrescente uma coisa boa e uma ruim.","The bed is very soft. The sofa is really ugly."],
+["Write three things you need.","Escreva três coisas de que você precisa.","I need three things: a pillow, two towels and a clock."],
+["Finish with something just for the reader.","Termine com algo só para quem lê.","And my old doll, please. Don't laugh!"]
+],
+"modelPt":"Mãe, este é o meu quarto novo! No quarto: uma cama embaixo da janela, uma mesa ao lado da porta e um espelho grande na porta. A cama é muito macia. O sofá é feio mesmo. Preciso de três coisas: um travesseiro, duas toalhas e um relógio. E a minha boneca velha, por favor. Não ria!",
+"phrases":[
+["In the room:...","No quarto:..."],
+["... under the window","... embaixo da janela"],
+["... beside the door","... ao lado da porta"],
+["... on the wall","... na parede"],
+["... in the drawer","... na gaveta"],
+["I have...","Eu tenho..."],
+["I need three things:...","Preciso de três coisas:..."],
+["Don't laugh!","Não ria!"]
+],
+"correct":[
+["The poster is in the wall.",["The poster is on the wall.","The poster's on the wall."],"Na parede é on the wall: a coisa está sobre a superfície."],
+["The towels is in the drawer.",["The towels are in the drawer.","The towel is in the drawer."],"Towels é plural: use are."],
+["I have a furniture new.",["I have new furniture.","I have some new furniture.","I have a new piece of furniture."],"Furniture não tem plural nem leva a, e o adjetivo vem antes."],
+["Is a ugly sofa.",["It's an ugly sofa.","It is an ugly sofa.","This is an ugly sofa.","That's an ugly sofa.","That is an ugly sofa."],"Falta o it, e antes de som de vogal se usa an."],
+["The bed is in the side of the door.",["The bed is beside the door.","The bed is next to the door.","The bed's beside the door.","The bed's next to the door.","The bed is at the side of the door.","The bed is by the side of the door.","The bed is on the side of the door."],"Ao lado de é beside ou next to."],
+["This is the room of me.",["This is my room.","It's my room.","It is my room."],"Para dizer meu, use my antes da coisa."]
+],
+"change":[
+{
+"do":["Say the opposite place.","Diga o lugar contrário."],
+"items":[
+["The box is under the bed.",["The box is on the bed.","The box is above the bed.","The box is over the bed."]],
+["The clock is below the mirror.",["The clock is above the mirror.","The clock is over the mirror."]],
+["The bathroom is above the kitchen.",["The bathroom is below the kitchen.","The bathroom is under the kitchen."]]
+]
+},
+{
+"do":["Say whose it is. Use mine, yours or hers.","Diga de quem é. Use mine, yours ou hers."],
+"items":[
+["It's my towel.",["It's mine.","The towel is mine."]],
+["It's your pillow.",["It's yours.","The pillow is yours."]],
+["It's her diary.",["It's hers.","The diary is hers."]]
+]
+}
+],
+"plan":[
+["What is in your room? Write five things.","O que há no seu quarto? Escreva cinco coisas."],
+["Where is each thing?","Onde está cada coisa?"],
+["What is comfortable, and what is ugly?","O que é confortável, e o que é feio?"],
+["What three things do you need?","De quais três coisas você precisa?"]
+],
+"task":["A friend is in a store and wants to give you a present for your room. Write what you have, where it is, and three things you need.","Um amigo está em uma loja e quer dar um presente para o seu quarto. Escreva o que você tem, onde está e três coisas de que precisa."],
+"length":[25,50],
+"use":["In my room","I have","on the","I need","please"],
+"check":[
+["Does every thing have a place?","Cada coisa tem um lugar?"],
+["Is it in, on, under or beside?","Você usou in, on, under ou beside no lugar certo?"],
+["Is there a or an before one thing?","Tem a ou an antes de uma coisa só?"],
+["Do two or more things end in s?","Duas coisas ou mais terminam em s?"],
+["Are there three things you need?","Há três coisas de que você precisa?"]
+],
+"sample":"Hi, Carlos!\n\nIn my room I have a bed, a chair and a TV on the table. My books are under the bed.\n\nI need a clock, a poster and a soft pillow. No toys, please. I'm an adult now!",
+"samplePt":"Oi, Carlos!\n\nNo meu quarto tenho uma cama, uma cadeira e uma TV em cima da mesa. Meus livros estão embaixo da cama.\n\nPreciso de um relógio, um pôster e um travesseiro macio. Nada de brinquedos, por favor. Eu já cresci!"
+},
+"conversations":[
+{
+"title":["A room on the phone","Um quarto por telefone"],
+"partner":"walter",
+"name":"Walter",
+"as":"Lucas",
+"place":["You are on the phone. A man named Walter has a room for you.","Você está ao telefone. Um senhor chamado Walter tem um quarto para alugar."],
+"goal":["Find out what is in the room and in the house.","Descubra o que tem no quarto e na casa."],
+"turns":[
+["Hello, this is Walter.","Alô, aqui é o Walter.",["Say hello, your name, and that it's about the room.","Diga alô, o seu nome e que é sobre o quarto."],"Hello! This is Lucas. It's about the room.","Alô! Aqui é o Lucas. É sobre o quarto."],
+["Oh, the room! It's a nice bedroom.","Ah, o quarto! É um quarto muito bom.",["Ask if there is a bed.","Pergunte se tem cama."],"Is there a bed in the room?","Tem cama no quarto?"],
+["Yes, a large bed with two soft pillows.","Tem, uma cama grande com dois travesseiros macios.",["Ask what furniture is in the room.","Pergunte que móveis tem no quarto."],"Great! What furniture is in the room?","Que ótimo! Que móveis tem no quarto?"],
+["Table-chair-sofa-and-that's-all!","Mesacadeirasofá-e-é-só!",["He's very fast. Ask him to say it again.","Ele fala muito rápido. Peça para repetir."],"Sorry? One more time, please.","Como? Mais uma vez, por favor."],
+["Sorry! A table, a chair and a sofa.","Desculpe! Uma mesa, uma cadeira e um sofá.",["Ask where the bathroom is.","Pergunte onde fica o banheiro."],"Okay. And where's the bathroom?","Certo. E onde fica o banheiro?"],
+["It's next to the bedroom, under the stairs.","Fica ao lado do quarto, embaixo da escada.",["Ask if the bathroom is large.","Pergunte se o banheiro é grande."],"Is the bathroom large?","O banheiro é grande?"],
+["No, it's little. But it has a bath!","Não, é pequeno. Mas tem banheira!",["Say that's okay. Ask if there is a garden.","Diga que tudo bem. Pergunte se tem jardim."],"That's okay. Is there a garden?","Tudo bem. Tem jardim?"],
+["Yes, with one big spider. Is that okay?","Tem, com uma aranha grande. Tudo bem para você?",["Answer. Say if a spider is a problem.","Responda. Diga se aranha é um problema."],"Oh! No, it isn't. Spiders are ugly!","Ah! Não, não tá. Aranha é um bicho feio!"]
+],
+"end":["Well, her name is Lily. Say hello! Bye!","Bom, o nome dela é Lily. Diga oi para ela! Tchau!"]
+},
+{
+"title":["Whose things are these?","De quem são essas coisas?"],
+"partner":"maya",
+"name":"Maya",
+"place":["It's the morning after a party at home. Maya has a box of things.","É a manhã depois de uma festa em casa. A Maya está com uma caixa de coisas."],
+"goal":["Say what is yours and whose the other things are.","Diga o que é seu e de quem são as outras coisas."],
+"turns":[
+["Good morning! Look! The living room!","Bom dia! Olha só a sala!",["Say good morning and say the room is dirty.","Diga bom dia e diga que a sala está suja."],"Good morning! Wow, it's really dirty!","Bom dia! Nossa, está muito suja!"],
+["Whose phone is this? Is it yours?","De quem é este celular? É seu?",["Say no. It's Sam's phone.","Diga que não. É o celular do Sam."],"No, it isn't mine. It's Sam's phone.","Não, não é meu. É o celular do Sam."],
+["Okay. And this doll? It's really ugly!","Tá. E esta boneca? É muito feia!",["The doll is yours! Say so, and say it isn't ugly.","A boneca é sua! Diga isso e diga que ela não é feia."],"Hey, it's mine! And it isn't ugly!","Ei, é minha! E não é feia!"],
+["Okay, okay! It's a really nice doll.","Tá bom, tá bom! É uma boneca muito bonita.",["Ask where your bag is.","Pergunte onde está a sua bolsa."],"Thank you. Where's my bag?","Obrigado(a). Cadê a minha bolsa?"],
+["Look under the sofa. Is that yours?","Olha embaixo do sofá. Aquela é a sua?",["Answer. Say something about the bag.","Responda. Diga algo sobre a bolsa."],"Yes, it is. My big old bag!","É, sim. Minha bolsona velha!"],
+["Okay. And whose towel is on the TV?","Certo. E de quem é a toalha em cima da TV?",["Say it isn't yours. It's Kate's towel.","Diga que não é sua. A toalha é da Kate."],"It isn't mine. It's Kate's towel.","Minha não é. A toalha é da Kate."],
+["A towel on my TV! And this CD?","Uma toalha na minha TV! E este CD?",["Ask if the CD is hers.","Pergunte se o CD é dela."],"Is it yours, Maya?","É seu, Maya?"],
+["Oh! Yes, it's mine. It's very old music.","Ah! É, é meu. É música bem antiga.",["Say something nice about the CD.","Diga algo legal sobre o CD."],"It's a really nice CD!","É um CD muito bom!"]
+],
+"end":["Thank you! Now, where's the soap?","Obrigada! Agora, cadê o sabonete?"]
+}
+],
+"fluency":{
+"questions":[
+["Is your home big or little?","A sua casa é grande ou pequena?","It's little, but it's very comfortable.","É pequena, mas bem confortável."],
+["What's in your bedroom?","O que tem no seu quarto?","A bed, a table and a big mirror.","Uma cama, uma mesa e um espelho grande."],
+["Where's your phone right now?","Onde está o seu celular agora?","It's under my pillow.","Está embaixo do meu travesseiro."],
+["Is your sofa comfortable?","O seu sofá é confortável?","Yes, it is. It's very soft.","É, sim. É bem macio."],
+["What's under your bed?","O que tem embaixo da sua cama?","Two boxes and a very old toy.","Duas caixas e um brinquedo bem antigo."],
+["Is your bathroom near your bedroom?","O seu banheiro fica perto do quarto?","Yes, it's next to my bedroom.","Fica, é do lado do meu quarto."],
+["Are spiders okay in your house?","Aranhas são bem-vindas na sua casa?","No! Only in the garden, please.","Não! Só no jardim, por favor."],
+["Do you have a poster at home?","Você tem um pôster em casa?","Yes, a big poster of an old car.","Tenho, um pôster grande de um carro antigo."]
+],
+"talk":{
+"topic":["My favorite place at home","Meu lugar favorito em casa"],
+"points":[
+["The place","O lugar"],
+["What is in it","O que tem lá"],
+["Why you like it","Por que você gosta dele"],
+["One problem or one funny thing","Um problema ou uma coisa engraçada"]
+],
+"useful":[
+["My favorite place is...","Meu lugar favorito é..."],
+["It's next to...","Fica ao lado de..."],
+["It has a...","Lá tem um..."],
+["It's very comfortable.","É muito confortável."],
+["But not for long!","Mas não por muito tempo!"]
+],
+"model":"I'm Laura, and my favorite place at home is the bathroom. Why? The door has a key! My house is little, and I have three children. In the bathroom, it's only me, a soft towel, some nice soap and my book. It's very comfortable. But not for long. \"Mom! Where's my toy?\" It's under your bed! \"Mom! There's a spider!\" Okay, okay. Open the door.",
+"modelPt":"Eu sou a Laura, e meu lugar favorito em casa é o banheiro. Por quê? A porta tem chave! Minha casa é pequena e eu tenho três filhos. No banheiro, sou só eu, uma toalha macia, um sabonete gostoso e o meu livro. É muito confortável. Mas não por muito tempo. \"Mãe! Cadê meu brinquedo?\" Está embaixo da sua cama! \"Mãe! Tem uma aranha!\" Tá, tá. Vou abrir a porta."
+}
+},
 "speak":{
-"teen":{"task":"Show your room to an online friend.","pt":"Mostre seu quarto para um amigo online.","ask":["Is your room big or little?","What's on your table?","What's under your bed?"],"model":"My room is little, but it's very nice. My books are on the table. Under the bed? That's my bag, and that's my dog! He's old, but he's a good friend.","askPt":["O seu quarto é grande ou pequeno?","O que tem em cima da sua mesa?","O que tem embaixo da sua cama?"],"modelPt":"Meu quarto é pequeno, mas é muito legal. Meus livros estão na mesa. Embaixo da cama? Aquela é a minha mochila, e aquele é o meu cachorro! Ele é velho, mas é um bom amigo."},
-"adult":{"task":"A friend is going to stay at your place. Show your home.","pt":"Um amigo vai ficar na sua casa. Mostre a casa.","ask":["Do you have a house or an apartment?","Where's the bathroom?","What do you have in the kitchen?"],"model":"Come in! It's a small apartment, and it's very old. This is your room, and the bathroom is near that door. The coffee is on the kitchen table. These are your keys. Make yourself at home.","askPt":["Você tem casa ou apartamento?","Onde fica o banheiro?","O que você tem na cozinha?"],"modelPt":"Pode entrar! É um apartamento pequeno e bem velho. Este é o seu quarto, e o banheiro fica perto daquela porta. O café está na mesa da cozinha. Estas são as suas chaves. Fique à vontade."},
+"teen":{
+"task":"Show your room to an online friend.",
+"pt":"Mostre seu quarto para um amigo online.",
+"ask":["Is your room big or little?","What's on your table?","What's under your bed?"],
+"model":"My room is little, but it's very nice. My books are on the table. Under the bed? That's my bag, and that's my dog! He's old, but he's a good friend.",
+"askPt":["O seu quarto é grande ou pequeno?","O que tem em cima da sua mesa?","O que tem embaixo da sua cama?"],
+"modelPt":"Meu quarto é pequeno, mas é muito legal. Meus livros estão na mesa. Embaixo da cama? Aquela é a minha mochila, e aquele é o meu cachorro! Ele é velho, mas é um bom amigo."
+},
+"adult":{
+"task":"A friend is going to stay at your place. Show your home.",
+"pt":"Um amigo vai ficar na sua casa. Mostre a casa.",
+"ask":["Do you have a house or an apartment?","Where's the bathroom?","What do you have in the kitchen?"],
+"model":"Come in! It's a small apartment, and it's very old. This is your room, and the bathroom is near that door. The coffee is on the kitchen table. These are your keys. Make yourself at home.",
+"askPt":["Você tem casa ou apartamento?","Onde fica o banheiro?","O que você tem na cozinha?"],
+"modelPt":"Pode entrar! É um apartamento pequeno e bem velho. Este é o seu quarto, e o banheiro fica perto daquela porta. O café está na mesa da cozinha. Estas são as suas chaves. Fique à vontade."
+},
 "role":["a person in a new apartment","a neighbor who helps with the boxes","say what is in the boxes and where to put the things"]
 },
-"write":["Write about your home: what do you have in your room?","Escreva sobre a sua casa: o que você tem no quarto?","This is my home. It's an apartment in Santos. I have a big bed and a little table. Those are my books, under the window.","Esta é a minha casa. É um apartamento em Santos. Tenho uma cama grande e uma mesa pequena. Aqueles são os meus livros, embaixo da janela."]
+"write":["Write about your home: what do you have in your room?","Escreva sobre a sua casa: o que você tem no quarto?","This is my home. It's an apartment in Santos. I have a big bed and a little table. Those are my books, under the window.","Esta é a minha casa. É um apartamento em Santos. Tenho uma cama grande e uma mesa pequena. Aqueles são os meus livros, embaixo da janela."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Twelve dollars and soup",
+"voice":"nina",
+"sofar":["A man called Victor wants the umbrella. He has no proof, but he knows about the key.","Um homem chamado Victor quer o guarda-chuva. Ele não tem prova, mas sabe da chave."],
+"text":[
+["It's Wednesday, and the room smells of soup. An old woman is by the door with a big bag and a pot.","É quarta, e a sala cheira a sopa. Uma senhora está na porta com uma bolsa grande e uma panela."],
+["\"Is that soup for me?\"","\"Essa sopa é para mim?\""],
+["\"No, it isn't. That yellow umbrella in the box is my umbrella.\"","\"Não é. Aquele guarda-chuva amarelo na caixa é o meu guarda-chuva.\""],
+["Her name is Rosa Martin. The pot goes on my table, and she opens the big bag. In it she has a towel, soap, three spoons, a brush and a little paper.","O nome dela é Rosa Martin. A panela vai para a minha mesa, e ela abre a bolsa grande. Dentro tem uma toalha, sabonete, três colheres, uma escova e um papelzinho."],
+["\"Look. This is my proof. A yellow umbrella, twelve dollars.\"","\"Veja. Esta é a minha prova. Um guarda-chuva amarelo, doze dólares.\""],
+["The paper is okay. But a shop has many yellow umbrellas.","O papel parece certo. Mas uma loja tem muitos guarda-chuvas amarelos."],
+["\"What is in your umbrella?\"","\"O que há no seu guarda-chuva?\""],
+["\"A little key in the handle. Number seventeen.\"","\"Uma chavinha no cabo. Número dezessete.\""],
+["That's correct! Victor knows about the key, but this woman knows the number. I take the umbrella. Rosa looks under the table and under the chairs.","Está certo! O Victor sabe da chave, mas esta mulher sabe o número. Eu pego o guarda-chuva. A Rosa olha debaixo da mesa e debaixo das cadeiras."],
+["\"Is he here?\"","\"Ele está aqui?\""],
+["\"Who?\"","\"Quem?\""],
+["\"Nobody. Please, it's my umbrella.\"","\"Ninguém. Por favor, é o meu guarda-chuva.\""],
+["\"No, it isn't!\"","\"Não é, não!\""],
+["The little voice comes from under the big coats next to the door. I see two dirty shoes, a school bag and a girl.","A vozinha vem de baixo dos casacos grandes ao lado da porta. Vejo dois sapatos sujos, uma mochila e uma menina."],
+["\"That's my grandpa's umbrella.\"","\"Esse guarda-chuva é do meu avô.\""]
+],
+"words":[
+["yellow umbrella","guarda-chuva amarelo","a thing in the color of a banana that you use in the rain"],
+["pot","panela","you cook soup in it"],
+["twelve dollars","doze dólares","$12"],
+["proof","prova","something that shows that it is true"],
+["number seventeen","número dezessete","the number 17"],
+["grandpa's","do avô","of the father of your mother or father"]
+],
+"quiz":[
+["What is Rosa's proof?",["A paper from a shop","A photo of the key","A letter from Victor"],"Qual é a prova da Rosa?",4],
+["How much is on the paper?",["Twelve dollars","Two dollars","Twenty dollars"],"Quanto está no papel?",4],
+["Why is the paper not enough?",["A shop has many umbrellas","The paper is very dirty","It is not from a shop"],"Por que o papel não basta?",5],
+["What does Rosa know about the key?",["Its number","Its color","Its price"],"O que a Rosa sabe sobre a chave?",8],
+["Where is the girl?",["Under the coats","In the big box","Under the table"],"Onde está a menina?",13]
+],
+"next":["Who is the girl's grandpa?","Quem é o avô da menina?"]
+}
 }

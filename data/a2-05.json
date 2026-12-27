@@ -1,6 +1,12 @@
 {
 "id":"a2-05",
-"can":[["plan a party with a friend","planejar uma festa com um amigo"],["ask how much and how many","perguntar quanto e quantos"],["invite people and offer food","convidar pessoas e oferecer comida"]],
+"voices":{"wa":"george","fm":"maya"},
+"can":[
+["plan a party with a friend","planejar uma festa com um amigo"],
+["ask how much and how many","perguntar quanto e quantos"],
+["invite people and offer food","convidar pessoas e oferecer comida"]
+],
+"first":28,
 "words":[
 ["birthday","aniversário","Happy birthday! How old are you today?","Feliz aniversário! Quantos anos você faz hoje?"],
 ["cake","bolo","There are fifteen candles on the cake.","Tem quinze velas no bolo."],
@@ -29,7 +35,51 @@
 ["dance","dançar","I love this music. Come and dance!","Adoro essa música. Vem dançar!"],
 ["sing","cantar","We always sing for her on her birthday.","A gente sempre canta para ela no aniversário."],
 ["Christmas","Natal","We eat turkey with my family at Christmas.","No Natal a gente come peru com a família."],
-["stuff","coisas, tralha","My bag is full of stuff.","Minha mochila está cheia de coisas."]
+["stuff","coisas, tralha","My bag is full of stuff.","Minha mochila está cheia de coisas."],
+["April","abril","My birthday is in April, right after March.","Meu aniversário é em abril, logo depois de março."],
+["occasion","ocasião","I only wear this tie for a special occasion.","Só uso essa gravata em uma ocasião especial."],
+["bride","noiva","The bride looks beautiful in her white dress.","A noiva está linda de vestido branco."],
+["flag","bandeira","The Brazilian flag is green and yellow.","A bandeira do Brasil é verde e amarela."],
+["possibility","possibilidade","Rain tomorrow? Yes, there's a possibility.","Chuva amanhã? Sim, existe essa possibilidade."],
+["attach","anexar","I forgot to attach the photo to the email.","Esqueci de anexar a foto no email."],
+["Thanksgiving","Dia de Ação de Graças","We eat turkey with the family on Thanksgiving.","A gente come peru com a família no Dia de Ação de Graças."],
+["candle","vela","Look, only one candle on your birthday cake!","Olha, só uma vela no seu bolo de aniversário!"],
+["honeymoon","lua de mel","They got married, and now they're on their honeymoon.","Eles se casaram e agora estão em lua de mel."],
+["dancer","dançarino, dançarina","He's a great dancer. Look how he moves!","Ele é um ótimo dançarino. Olha como ele se mexe!"],
+["amount","quantia, quantidade","That's a big amount of money for one party.","É uma quantia grande de dinheiro para uma festa só."],
+["count","contar (números)","Close your eyes and count to ten.","Feche os olhos e conte até dez."],
+["Valentine","namorado (no Valentine's Day)","Will you be my Valentine this year?","Você quer ser meu namorado este ano?"],
+["costume","fantasia","My Carnival costume is a giant banana.","Minha fantasia de Carnaval é uma banana gigante."],
+["wish","desejo, pedido","Close your eyes and make a wish!","Feche os olhos e faça um pedido!"],
+["plenty","bastante, de sobra","Don't worry, we have plenty of chairs for everybody.","Não se preocupe, temos cadeiras de sobra para todo mundo."],
+["hall","salão","The school hall is big enough for the dance.","O salão da escola é grande o bastante para o baile."],
+["clown","palhaço","The clown has a red nose and very big shoes.","O palhaço tem um nariz vermelho e sapatos enormes."],
+["reception","recepção (festa)","The wedding is at the church, and the reception is at a hotel.","O casamento é na igreja, e a recepção é em um hotel."],
+["fairy","fada","The little girl is a fairy today, with a magic star.","A menininha hoje é uma fada, com uma estrela mágica."],
+["magic","mágica, magia","The card was in my pocket! Is it magic?","A carta estava no meu bolso! É mágica?"],
+["charity","instituição de caridade","All the money goes to a charity for sick children.","Todo o dinheiro vai para uma instituição para crianças doentes."],
+["cover","cobrir","Cover the cake before the dog sees it!","Cubra o bolo antes que o cachorro veja!"],
+["mask","máscara","Take off your mask. I don't know who you are!","Tire a máscara. Não sei quem você é!"],
+["magical","mágico, encantado","With all these little lights, the garden looks magical.","Com todas essas luzinhas, o jardim parece mágico."],
+["angel","anjo","The baby sleeps like a little angel.","O bebê dorme como um anjinho."],
+["collection","coleção","I have a big collection of old postcards.","Tenho uma coleção grande de cartões-postais antigos."],
+["rope","corda","The boat is tied to the tree with a rope.","O barco está amarrado na árvore com uma corda."],
+["sometime","algum dia, qualquer hora","Come and have coffee with us sometime!","Venha tomar um café com a gente qualquer hora!"],
+["classic","clássico","A chocolate birthday cake is a classic.","Bolo de chocolate de aniversário é um clássico."],
+["several","vários","I called you several times. Where were you?","Liguei para você várias vezes. Onde você estava?"],
+["decision","decisão","Red dress or blue? It's a hard decision.","Vestido vermelho ou azul? É uma decisão difícil."],
+["Eve","véspera","We open our gifts on Christmas Eve.","A gente abre os presentes na véspera de Natal."],
+["heaven","céu, paraíso","This dessert is so good. I'm in heaven!","Essa sobremesa é tão boa. Estou no paraíso!"],
+["contest","concurso","She sang so well that she won the contest.","Ela cantou tão bem que ganhou o concurso."],
+["throw a party","dar uma festa","Let's throw a party for Grandma's birthday!","Vamos dar uma festa no aniversário da vovó!"],
+["nearly","quase","Run! It's nearly twelve, and the store closes then!","Corra! São quase doze horas, e a loja fecha nessa hora!"],
+["society","sociedade","Phones are changing our society.","O celular está mudando a nossa sociedade."],
+["witch","bruxa","A witch with a black hat is flying outside!","Uma bruxa de chapéu preto está voando lá fora!"],
+["award","prêmio (homenagem)","She got an award for the best song of the year.","Ela recebeu um prêmio pela melhor música do ano."],
+["tape","fita adesiva","I need some tape to close this gift.","Preciso de fita adesiva para fechar este presente."],
+["chip in","fazer vaquinha, contribuir","Let's all chip in five dollars for his gift.","Vamos todos contribuir com cinco dólares para o presente dele."],
+["New Year's Eve","véspera de Ano-Novo","On New Year's Eve, we wear white and count to midnight.","Na véspera de Ano-Novo, usamos branco e contamos até a meia-noite."],
+["have a great time","se divertir muito","Enjoy the party! I hope you have a great time!","Aproveite a festa! Espero que se divirta muito!"]
 ],
 "chunks":[
 ["It's a secret.","É segredo."],
@@ -65,12 +115,20 @@
 ["What are Nina and Leo planning?",["A birthday party","A Christmas dinner","A trip"],"O que a Nina e o Leo estão planejando?"],
 ["How many guests did Leo invite?",["Almost forty","Only five","Twelve"],"Quantas pessoas o Leo convidou?"],
 ["What is the problem with the secret?",["Grace hears everything.","Leo tells the bus driver.","Nina forgets the date."],"Qual é o problema com o segredo?"]
-]},
+]
+},
 "pattern":{
 "name":"some, any, much, many, a few, a lot of",
 "en":"Use many and a few with things you can count: chairs, guests. Use much with things you can't count, mostly in questions and with not: milk, money. Use a lot of and some with both. Use any in most questions and after don't or isn't.",
 "pt":"Em inglês importa se dá para contar a coisa. Cadeiras e convidados a gente conta: use many e a few. Leite, dinheiro e ajuda não se contam um por um: use much, principalmente em perguntas e com not (na afirmativa, o natural é a lot of). A lot of e some servem para os dois. Any aparece em perguntas e com not: Do you have any plates? We don't have any milk.",
-"table":[["How many chairs do we have?","Quantas cadeiras a gente tem?"],["How much money do you need?","De quanto dinheiro você precisa?"],["We have a few glasses.","Temos alguns copos."],["There's a lot of food.","Tem muita comida."],["I want some cake.","Quero um pouco de bolo."],["We don't have any milk.","Não temos leite."]],
+"table":[
+["How many chairs do we have?","Quantas cadeiras a gente tem?"],
+["How much money do you need?","De quanto dinheiro você precisa?"],
+["We have a few glasses.","Temos alguns copos."],
+["There's a lot of food.","Tem muita comida."],
+["I want some cake.","Quero um pouco de bolo."],
+["We don't have any milk.","Não temos leite."]
+],
 "traps":[
 ["How much sandwiches did you make?","How many sandwiches did you make?","Sanduíche dá para contar, então é many, não much."],
 ["I need an information.","I need some information.","Information não se conta em inglês: não leva a, an nem plural."],
@@ -87,12 +145,150 @@
 ["I finished my cake. Can I have ___ piece?",["another","other","others"]],
 ["There isn't ___ sugar in the kitchen.",["much","many","a few"]],
 ["There are ten guests, and ___ guest gets a piece.",["each","all","many"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I'm meeting them on Saturday.",
+"en":"Use am, is or are with the -ing verb for plans you already arranged. There is usually a time word, like tonight, on Friday or next week. Somebody else often knows about the plan too.",
+"pt":"Quando o plano já está combinado, com hora marcada ou convite aceito, o inglês usa am, is ou are mais o verbo com -ing: I'm meeting them on Saturday. Em português a gente usa o presente, vou amanhã ou encontro eles sábado, mas o presente simples não serve aqui. A palavra de tempo mostra que é futuro. É a mesma forma de I'm working now, e o tempo faz a diferença.",
+"table":[
+["I'm meeting my cousins on Saturday.","Vou encontrar meus primos no sábado."],
+["We're having a party on New Year's Eve.","Vamos fazer uma festa na véspera de Ano-Novo."],
+["Julia is having a big party in April.","A Julia vai dar uma festona em abril."],
+["I'm not working on Thanksgiving.","Não vou trabalhar no Dia de Ação de Graças."],
+["Are you coming to the dance tonight?","Você vem ao baile hoje à noite?"],
+["What are you doing this weekend?","O que você vai fazer neste fim de semana?"],
+["The dancers are starting at eight.","Os dançarinos vão começar às oito."]
+],
+"traps":[
+["I go to a wedding tomorrow.","I'm going to a wedding tomorrow.","Plano combinado pede am, is ou are com -ing."],
+["What do you do this Saturday night?","What are you doing this Saturday night?","What do you do pergunta o que você costuma fazer. Para este sábado, use are you doing."],
+["We having dinner with her on Friday.","We're having dinner with her on Friday.","Sem o am, is ou are a frase fica pela metade."]
+],
+"drills":[
+["I can't come tomorrow. I ___ the doctor at three.",["am seeing","seeing","saw"]],
+["A: What are you ___ for Carnival? B: I'm going to Salvador.",["doing","do","did"]],
+["My sister ___ a party next month, and I don't have a dress!",["is having","have","had"]],
+["___ you bringing the candles tonight, or am I?",["Are","Do","Did"]],
+["We ___ a party on Friday, because Frank has an exam on Saturday.",["aren't having","don't having","not having"]],
+["A: Is Carlos coming to the contest? B: No, he ___. He's working.",["isn't","doesn't","don't"]],
+["Every year my aunt ___ a big cake for my birthday.",["makes","is making","making"]],
+["Listen, I have the costumes! We ___ the dancers on Sunday.",["are seeing","saw","seeing"]],
+["What time ___ the guests arriving tonight?",["are","do","is"]],
+["The kids are very happy: a magic clown ___ to the party this afternoon.",["is coming","come","coming"]],
+["Do you have another ___ for the costume contest?",["mask","masks","any mask"]],
+["I'm meeting Sofia ___ Friday at seven.",["on","in","at"]]
+],
+"change":[
+{
+"do":["Make it a plan for tomorrow. Use am, is or are with -ing.","Faça um plano para amanhã. Use am, is ou are com -ing."],
+"items":[
+["I visit my uncle.",["I'm visiting my uncle tomorrow.","Tomorrow I'm visiting my uncle."]],
+["They have lunch at the hall.",["They're having lunch at the hall tomorrow.","Tomorrow they're having lunch at the hall."]],
+["She buys the costume.",["She's buying the costume tomorrow.","Tomorrow she's buying the costume."]]
+]
+},
+{
+"do":["Ask about the plan.","Pergunte sobre o plano."],
+"items":[
+["You're inviting Omar.",["Are you inviting Omar?"]],
+["Linda is singing on Saturday.",["Is Linda singing on Saturday?"]],
+["We're meeting at the church.",["Are we meeting at the church?","Are you meeting at the church?"]]
+]
+}
+],
+"oral":{
+"do":["Say no, and say it's tomorrow: No, I'm ... tomorrow.","Diga que não, é amanhã: No, I'm ... tomorrow."],
+"items":[
+["Are you baking the cake today?","No, I'm baking it tomorrow.","Não, vou assar amanhã."],
+["Are you buying the flag today?","No, I'm buying it tomorrow.","Não, vou comprar amanhã."],
+["Are you wearing the costume today?","No, I'm wearing it tomorrow.","Não, vou usar amanhã."],
+["Are you calling the bride today?","No, I'm calling her tomorrow.","Não, vou ligar para ela amanhã."],
+["Are you meeting your cousins today?","No, I'm meeting them tomorrow.","Não, vou encontrar com eles amanhã."],
+["Are you sending the cards today?","No, I'm sending them tomorrow.","Não, vou mandar amanhã."],
+["Are you cleaning the hall today?","No, I'm cleaning it tomorrow.","Não, vou limpar amanhã."],
+["Are you visiting your friend Victor today?","No, I'm visiting him tomorrow.","Não, vou visitar ele amanhã."]
+]
+}
+},
+{
+"name":"Send me the photo. Send it to me.",
+"en":"Give, send, show, bring and lend can take two things. Say the person first: Send me the photo. Or say the thing first and add to: Send it to me. With explain, always use to: Explain it to me.",
+"pt":"Estes verbos têm uma coisa e uma pessoa. Há duas ordens: pessoa antes, sem to, como em Send me the photo; ou coisa antes e to na frente da pessoa, como em Send the photo to me. Quando a coisa é it ou them, fique com a segunda ordem: Give it to me. O verbo explain não aceita a pessoa logo depois: é sempre explain something to somebody.",
+"table":[
+["Can you send me the photo?","Você pode me mandar a foto?"],
+["Send it to me tonight.","Manda para mim hoje à noite."],
+["I'm giving my mom a candle.","Vou dar uma vela para a minha mãe."],
+["I'm giving a candle to my mom.","Vou dar uma vela para a minha mãe."],
+["Show us your costume!","Mostra a sua fantasia para a gente!"],
+["Can you lend them your mask?","Você pode emprestar sua máscara para eles?"],
+["Please explain this game to me.","Por favor, me explique esse jogo."]
+],
+"traps":[
+["Explain me this.","Explain this to me.","Explain pede a coisa primeiro e depois to me."],
+["Send to me the address.","Send me the address.","Com a pessoa logo depois do verbo, não use to."],
+["She gave to him a present.","She gave him a present.","Ou gave him a present, ou gave a present to him."]
+],
+"drills":[
+["That's a great photo! Can you send ___?",["it to me","to me it","me to it"]],
+["My grandma always gives ___ money on my birthday.",["me","to me","for me"]],
+["I showed my witch costume ___ the guests, and they loved it.",["to","at","for"]],
+["I don't understand this dance. Can you explain it ___ me?",["to","at","of"]],
+["A: Where's my tape? B: Sorry! I lent it ___ Maria.",["to","at","of"]],
+["Please bring ___ some juice. The kids are thirsty.",["us","to us","our"]],
+["Tom has a secret, but he isn't telling ___ anyone.",["it to","to it","to"]],
+["Nick sent ___ a love letter on Valentine's Day. She doesn't understand why.",["her","to her","hers"]],
+["These flowers are for your mother. Give ___ to her.",["them","they","their"]],
+["The bride is writing ___ a thank-you card.",["every guest","to every guest it","for every guest to"]],
+["Can you explain ___ me?",["this game to","to this game","this game at"]],
+["We ___ a cake to the party on Saturday. It's all planned.",["are bringing","bringing","brought"]]
+],
+"change":[
+{
+"do":["Change the order. Use to.","Mude a ordem. Use to."],
+"items":[
+["Show me the list.",["Show the list to me."]],
+["I sent Rosa a card.",["I sent a card to Rosa."]],
+["He lent us his flag.",["He lent his flag to us."]]
+]
+},
+{
+"do":["Say the person first, without to.","Diga a pessoa primeiro, sem to."],
+"items":[
+["Give the prize to the winner.",["Give the winner the prize."]],
+["She showed the ring to me.",["She showed me the ring."]],
+["We're buying a cake for Dad.",["We're buying Dad a cake."]]
+]
+}
+],
+"oral":{
+"do":["Ask for it: Can you ... it to me, please?","Peça: Can you ... it to me, please?"],
+"items":[
+["You want him to send the card.","Can you send it to me, please?","Pode mandar para mim, por favor?"],
+["You want her to show the ring.","Can you show it to me, please?","Pode me mostrar, por favor?"],
+["You want him to give you the candle.","Can you give it to me, please?","Pode me dar, por favor?"],
+["You want her to lend you the costume.","Can you lend it to me, please?","Pode me emprestar, por favor?"],
+["You want him to bring the flag.","Can you bring it to me, please?","Pode trazer para mim, por favor?"],
+["You want her to explain the joke.","Can you explain it to me, please?","Pode me explicar, por favor?"],
+["You want him to read the card.","Can you read it to me, please?","Pode ler para mim, por favor?"],
+["You want her to sell you the mask.","Can you sell it to me, please?","Pode vender para mim, por favor?"]
+]
+}
+}
+],
 "sound":{
 "name":"S or Z at the end",
 "en":"In price, the last sound is a clear S. In prize, your voice stays on and it sounds like Z. The vowel before Z is longer.",
 "pt":"Para o s, só ar: \"sss\". Para o z, ligue a voz e sinta a garganta vibrar: \"zzz\". Antes do z a vogal fica mais comprida. No Brasil a gente costuma trocar um pelo outro conforme a palavra seguinte. Em inglês, segure o som certo até o fim: price é preço, prize é prêmio.",
-"pairs":[["price","prize"],["ice","eyes"],["place","plays"],["rice","rise"],["race","raise"],["peace","peas"]],
+"pairs":[
+["price","prize"],
+["ice","eyes"],
+["place","plays"],
+["rice","rise"],
+["race","raise"],
+["peace","peas"]
+],
 "say":["Nice price!","Close your eyes.","He plays at my place.","I'd like some rice and peas, please.","She has blue eyes, and she always wins a prize at the race."]
 },
 "story":{
@@ -110,11 +306,397 @@
 ["What didn't Ivana make?",["A list","A party","A call"],"O que a Ivana não fez?"],
 ["What did the guests bring?",["Eight cakes","Twelve bottles","A lot of plates"],"O que os convidados levaram?"],
 ["What did Marko think of the party?",["It was the best of his life.","It was terrible.","There wasn't enough cake."],"O que o Marko achou da festa?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"voice message",
+"title":"Are you sitting down?",
+"intro":["Grace leaves a long voice message for her friend Maya about Saturday. Something happens while she is talking. Find out what Maya has to do.","A Grace deixa um áudio longo para a amiga Maya sobre sábado. Acontece uma coisa enquanto ela está falando. Descubra o que a Maya precisa fazer."],
+"people":{"Grace":"grace"},
+"before":[
+["wedding","casamento"],
+["bride","noiva"],
+["get married","casar-se"],
+["umbrella","guarda-chuva"],
+["knees","joelhos"]
+],
+"lines":[
+["Grace","Maya, hi! It's me. I'm calling about Saturday.","Maya, oi! Sou eu. Estou ligando por causa de sábado."],
+["Grace","My cousin's getting married, and you're coming with me. Yes?","Minha prima vai casar, e você vai comigo. Certo?"],
+["Grace","So, here's the plan. I'm picking you up at ten.","Então, o plano é este. Passo para te pegar às dez."],
+["Grace","The wedding's at eleven, and the reception starts at one.","O casamento é às onze, e a festa começa à uma."],
+["Grace","Wear something nice, but not white. White is for the bride.","Vista algo bonito, mas não branco. Branco é da noiva."],
+["Grace","And bring a warm coat. The hall's really cold.","E leve um casaco quente. O salão é bem frio."],
+["Grace","Oh, and can you lend me your black shoes? Mine are too small.","Ah, e você me empresta os seus sapatos pretos? Os meus estão pequenos."],
+["Grace","I'm giving them a lamp. You don't have to give them anything.","Vou dar um abajur para eles. Você não precisa dar nada."],
+["Grace","Hang on. My phone's buzzing. It's the bride.","Espera aí. Meu celular está vibrando. É a noiva."],
+["Grace","Okay. Maya. Are you sitting down?","Certo. Maya. Você está sentada?"],
+["Grace","No? Then please sit down. I can wait.","Não? Então sente, por favor. Eu espero."],
+["Grace","They're not getting married here. They're doing it in Green Hill.","Eles não vão casar aqui. Vai ser em Green Hill."],
+["Grace","That's two hours away! By train!","Fica a duas horas daqui! De trem!"],
+["Grace","She says there's a problem with the hall. There's a hole in the roof.","Ela diz que houve um problema com o salão. Tem um buraco no telhado."],
+["Grace","So we're taking the seven o'clock train. Seven!","Então vamos pegar o trem das sete. Sete!"],
+["Grace","I'm sending you the address now.","Estou te mandando o endereço agora."],
+["Grace","And there's one more thing. I'm making the cake.","E tem mais uma coisa. Eu vou fazer o bolo."],
+["Grace","It's a very big cake. It's taller than my cat.","É um bolo bem grande. É mais alto que o meu gato."],
+["Grace","So on the train, it's going to sit on your knees.","Então, no trem, ele vai no seu colo."],
+["Grace","Bring an umbrella, too. For the cake, not for you.","Leve um guarda-chuva também. Para o bolo, não para você."],
+["Grace","You're a wonderful friend. Don't call me back to say no.","Você é uma amiga maravilhosa. Não me ligue de volta para dizer não."]
+],
+"gist":[
+["Why is Grace calling?",["To give the plan for a wedding","To invite Maya to her own wedding","To say that the party is off"],"Por que a Grace está ligando?"],
+["What has changed?",["The place of the wedding","The day of the wedding","The color of the dress"],"O que mudou?"]
+],
+"detail":[
+["What time is Grace picking Maya up at first?",["Ten","Eleven","One"],"No começo, a que horas a Grace vai buscar a Maya?",2,3],
+["What color can't Maya wear?",["White","Black","Green"],"Que cor a Maya não pode usar?",4,5],
+["What does Grace want to borrow?",["Black shoes","A warm coat","A lamp"],"O que a Grace quer pegar emprestado?",6,7],
+["Why is the wedding in another place?",["The hall has a hole in the roof.","The bride is moving to Green Hill.","The hall is too cold."],"Por que o casamento mudou de lugar?",8,13],
+["How are they going there?",["By train","By car","By bus"],"Como elas vão para lá?",12,15],
+["What is Maya going to carry on her knees?",["The cake","The cat","The present"],"O que a Maya vai levar no colo?",16,20]
+],
+"catch":[
+[1,"coming with me"],
+[2,"picking you up"],
+[6,"lend me your"],
+[7,"have to give"],
+[12,"two hours away"],
+[15,"sending you the"]
+],
+"fast":[
+[2,"picking you up","pi-king-iu-âp","O som de ng liga em you, e you liga em up."],
+[6,"lend me your","lend-mi-ia","Your é fraco quando não é a palavra importante."],
+[9,"Are you sitting down","a-iu-si-tin-daun","Are fica bem fraco. Na voz britânica da Grace, o tt de sitting continua um t."]
+],
+"talk":[
+["What are you doing next weekend?","O que você vai fazer no próximo fim de semana?","On Saturday I'm meeting my friends at the mall. On Sunday we're having lunch at my grandmother's house. I'm making the dessert.","No sábado vou encontrar meus amigos no shopping. No domingo vamos almoçar na casa da minha avó. Eu vou fazer a sobremesa."],
+["What do you wear to a wedding or a big party?","O que você usa num casamento ou numa festa grande?","I wear my best pants and a blue shirt. I don't like new shoes, because they always hurt my feet.","Uso minha melhor calça e uma camisa azul. Não gosto de sapato novo, porque sempre machuca."]
+]
+},
+{
+"kind":"story told at a table",
+"title":"I was a bride at eight",
+"intro":["Nina and Leo are at a table, and Nina has a surprising story for him. Find out what Leo doesn't understand.","A Nina e o Leo estão numa mesa, e a Nina tem uma história surpreendente para contar. Descubra o que o Leo não entende."],
+"people":{"Nina":"nina","Leo":"leo"},
+"before":[
+["get married","casar-se"],
+["straw hat","chapéu de palha"],
+["mustache","bigode"],
+["uncle","tio"],
+["pretend","de mentira, fingir"]
+],
+"lines":[
+["Nina","Did I tell you? I got married when I was eight.","Eu te contei? Eu casei quando tinha oito anos."],
+["Leo","You did what? Eight?","Você o quê? Oito?"],
+["Nina","It was in June. I had a white dress and a straw hat.","Foi em junho. Eu estava de vestido branco e chapéu de palha."],
+["Leo","A white dress! And who was the man?","Vestido branco! E quem era o homem?"],
+["Nina","Pedro. He was nine. He had a painted mustache.","O Pedro. Ele tinha nove. Estava com um bigode pintado."],
+["Leo","Nina, that's terrible. What did your mother say?","Nina, que horror. O que a sua mãe disse?"],
+["Nina","She was very happy. She made the dress!","Ficou muito feliz. Ela fez o vestido!"],
+["Nina","There were flags everywhere, a big fire and a lot of cake.","Tinha bandeirinhas por todo lado, uma fogueira grande e muito bolo."],
+["Leo","Okay, but did Pedro want to get married?","Tá, mas o Pedro queria casar?"],
+["Nina","No! He cried, and then he ran away.","Não! Ele chorou e depois fugiu."],
+["Nina","So my father ran after him and brought him back.","Aí meu pai correu atrás e trouxe ele de volta."],
+["Leo","Did you kiss him?","Você beijou ele?"],
+["Nina","No way! I gave him my candy, and he stopped crying.","Nem pensar! Dei minha bala para ele, e ele parou de chorar."],
+["Leo","Candy! Oh, come on. Was there a police officer too?","Bala! Ah, para. Tinha um policial também?"],
+["Nina","Yes! My uncle. With a big black mustache.","Tinha! Meu tio. Com um bigodão preto."],
+["Nina","Then everybody danced. Pedro and I went first.","Depois todo mundo dançou. O Pedro e eu fomos na frente."],
+["Leo","Do you have a photo?","Você tem foto?"],
+["Nina","A lot. Pedro's crying in all of them.","Várias. O Pedro está chorando em todas."],
+["Leo","And where's Pedro now? Is he still your husband?","E cadê o Pedro agora? Ele ainda é seu marido?"],
+["Nina","Leo. It's a dance. It's a pretend wedding.","Leo. É uma dança. É um casamento de mentira."],
+["Leo","Pretend?","De mentira?"],
+["Nina","Every school does it. It's part of the party.","Toda escola faz. Faz parte da festa."],
+["Leo","So you're not married.","Então você não é casada."],
+["Nina","No. But Pedro sends me a message every June.","Não. Mas o Pedro me manda uma mensagem todo mês de junho."],
+["Leo","What does it say?","O que diz?"],
+["Nina","Happy anniversary. And then, please don't tell your father.","Feliz aniversário de casamento. E depois: por favor, não conte ao seu pai."]
+],
+"gist":[
+["How does Nina feel about her story today?",["She thinks it's a funny memory.","She is still very sad about it.","She doesn't want to talk about it."],"Como a Nina se sente hoje em relação à história?"],
+["What does Leo think for a long time?",["That the wedding was real","That Pedro was her cousin","That Nina didn't have a dress"],"O que o Leo pensa por muito tempo?"]
+],
+"detail":[
+["What did Nina wear?",["A white dress and a straw hat","A blue dress and a flower","A white shirt and a mask"],"O que a Nina vestiu?",0,2],
+["What did Pedro have on his face?",["A painted mustache","A paper mask","A long beard"],"O que o Pedro tinha no rosto?",3,5],
+["What was at the party?",["Flags, a fire and cake","Candles, music and clowns","Flags, a band and pizza"],"O que tinha na festa?",6,7],
+["Who brought Pedro back?",["Nina's father","Nina's uncle","Pedro's mother"],"Quem trouxe o Pedro de volta?",8,12],
+["Who was the police officer?",["Nina's uncle","Nina's father","A real officer"],"Quem era o policial?",13,15],
+["What does Pedro do every June?",["He sends her a message.","He dances with her.","He visits her father."],"O que o Pedro faz todo mês de junho?",18,25]
+],
+"catch":[
+[0,"got married"],
+[1,"You did what"],
+[6,"made the dress"],
+[10,"ran after him"],
+[19,"It's a dance"],
+[23,"sends me a"]
+],
+"fast":[
+[0,"got married","gót-mé-rid","O t de got quase não solta antes do m."],
+[10,"after him","é-fte-rim","O h de him quase some, e o r de after liga em im."],
+[19,"It's a dance","it-sa-dens","O a é fraco e gruda em it's."]
+],
+"talk":[
+["Is there a party from your childhood that you remember?","Tem alguma festa da sua infância de que você se lembra?","Yes, my sixth birthday. There was a clown, and I was afraid of him. I hid under the table with the cake.","Sim, meu aniversário de seis anos. Tinha um palhaço, e eu fiquei com medo dele. Me escondi embaixo da mesa com o bolo."],
+["Did you dance at a June festival? Tell me about it.","Você já dançou numa festa junina? Conte como foi.","Yes, at school. I was ten. I had a blue shirt and a straw hat, and I danced with my best friend.","Já, na escola. Eu tinha dez anos. Estava de camisa azul e chapéu de palha e dancei com meu melhor amigo."]
+]
+}
+],
+"reading":{
+"kind":"leaflet",
+"title":"Carnival on our streets",
+"voice":"sam",
+"text":[
+["MANGO STREET CARNIVAL, Recife. Saturday, February 6th. Everybody can come, from babies to great-grandmothers.","CARNAVAL DA RUA DAS MANGUEIRAS, Recife. Sábado, 6 de fevereiro. Todo mundo pode vir, de bebês a bisavós."],
+["THE PARADE","O DESFILE"],
+["We meet at 3:00 next to the bakery. The parade leaves at 4:00. It goes down Mango Street, turns left at the school and finishes in Central Square at about 6:00.","A concentração é às 15h ao lado da padaria. O desfile sai às 16h. Desce a Rua das Mangueiras, vira à esquerda na escola e termina na Praça Central por volta das 18h."],
+["After that, there are drums and dancing until 10:00. Mrs. Rosa, from the yellow house, is making her famous cakes. Please chip in a little.","Depois disso, tem batuque e dança até as 22h. A dona Rosa, da casa amarela, vai fazer os famosos bolos dela. Contribua com um pouco, por favor."],
+["Please wear comfortable shoes and bring a bottle of water. It is going to be very hot, and the street is long.","Use sapatos confortáveis e leve uma garrafa de água. Vai fazer muito calor, e a rua é comprida."],
+["THE COSTUME CONTEST","O CONCURSO DE FANTASIAS"],
+["Sign up at the blue table before 3:30. Make your costume at home. You can wear a costume from a store in the parade, but you can't get a prize with it.","Inscreva-se na mesa azul antes das 15h30. Faça a fantasia em casa. Fantasia de loja pode desfilar, mas não pode ganhar prêmio."],
+["There are three prizes: the strangest, the most beautiful and the most magical. The winners get a dinner for two.","São três prêmios: a mais esquisita, a mais bonita e a mais mágica. Quem vencer ganha um jantar para duas pessoas."],
+["PLEASE, NO","POR FAVOR, NADA DE"],
+["Glass bottles. Foam sprays. Water guns. We love water, but our drums don't.","Garrafas de vidro. Espuma em spray. Pistolas de água. A gente adora água, mas nossos tambores não."],
+["LOST CHILDREN","CRIANÇAS PERDIDAS"],
+["Before you leave home, write your phone number on your child's arm. We take lost children to the yellow tent next to the school. There are clowns, juice and chairs there.","Antes de sair de casa, escreva o seu telefone no braço da criança. Levamos as crianças perdidas para a tenda amarela ao lado da escola. Lá tem palhaços, suco e cadeiras."],
+["Last year, three fathers got lost too. They are welcome in the tent, but there is no juice for them.","No ano passado, três pais também se perderam. Eles são bem-vindos na tenda, mas não tem suco para eles."],
+["DOGS AND CATS","CACHORROS E GATOS"],
+["Last year's winner was a dog in a bride's dress. Many people were not happy. This year, dogs have their own contest at 2:00. No cats, please. We asked them, and they said no.","Quem venceu no ano passado foi um cachorro vestido de noiva. Muita gente não gostou. Este ano, os cachorros têm o seu próprio concurso às 14h. Sem gatos, por favor. Perguntamos, e eles disseram que não."]
+],
+"before":[
+["parade","desfile"],
+["drums","tambores, batuque"],
+["prizes","prêmios"],
+["tent","tenda"],
+["sign up","inscreva-se"],
+["arm","braço"]
+],
+"gist":[
+["What is this leaflet about?",["A party in the streets of one area","A show in a theater for children","A sale of costumes in a square"],"Sobre o que é este folheto?"],
+["What was a problem last year?",["Who won the costume contest","Where the parade finished","How much the cakes cost"],"Qual foi um problema no ano passado?"]
+],
+"detail":[
+["You want to walk with the parade from the start. When is the last moment to arrive?",["4:00","6:00","10:00"],"Você quer acompanhar o desfile desde o começo. Qual é o último momento para chegar?",2],
+["Where does the walk end?",["In a square","At the school","At the bakery"],"Onde termina a caminhada?",2],
+["What happens after six?",["People play music and dance.","The contest starts at a table.","Everybody goes home to eat."],"O que acontece depois das seis?",3],
+["Lucas bought a pirate costume at a store. What can he do?",["Walk in the parade with it","Win the prize for the funniest","Sign up after four"],"O Lucas comprou uma fantasia de pirata numa loja. O que ele pode fazer?",6],
+["Why are water guns not allowed?",["Water is bad for the instruments.","Children don't like getting wet.","There isn't much water this year."],"Por que pistolas de água são proibidas?",9],
+["What should parents do before the party?",["Put their number on the child","Take juice and a chair with them","Sign the child's name at a tent"],"O que os pais devem fazer antes da festa?",11],
+["\"We asked them, and they said no.\" Who are \"they\"?",["The cats","The dogs","The judges"],"\"We asked them, and they said no.\" Quem são \"they\"?",14]
+],
+"truth":[
+["The parade goes past a school.","O desfile passa por uma escola.","true","Ele vira à esquerda na escola: turns left at the school."],
+["Mrs. Rosa's cakes are free.","Os bolos da dona Rosa são de graça.","false","Pedem uma ajuda: chip in a little."],
+["Mrs. Rosa won the contest last year.","A dona Rosa ganhou o concurso no ano passado.","false","Quem ganhou foi um cachorro."],
+["The winners can take one person to dinner with them.","Quem vence pode levar uma pessoa para jantar.","true","O prêmio é um jantar para duas pessoas: for two."],
+["It rained at last year's party.","Choveu na festa do ano passado.","not said","O folheto não fala do tempo."]
+],
+"guess":[
+["finishes",2,["termina","começa","espera"]],
+["leaves",2,["sai","acaba","para"]],
+["winners",7,["vencedores","vizinhos","vendedores"]],
+["great-grandmothers",0,["bisavós","madrinhas","vizinhas"]]
+],
+"talk":[
+["What costume would you make for this contest?","Que fantasia você faria para este concurso?","I'd be a mailbox. I only need a big red box, and my friends can put letters in it.","Eu seria uma caixa de correio. Só preciso de uma caixa vermelha grande, e meus amigos podem pôr cartas nela."],
+["How does your family celebrate Carnival?","Como a sua família comemora o Carnaval?","We don't go out much. We visit my grandmother, eat a lot and watch the parades on TV.","A gente não sai muito. Visita a minha avó, come bastante e vê os desfiles na TV."]
+]
+},
+"writing":{
+"kind":"email",
+"title":["Come for New Year's Eve","Venha passar o Réveillon"],
+"situation":["Pedro's friend Kate is visiting Brazil in December. He explains how his family spends the last night of the year.","A Kate, amiga do Pedro, vem ao Brasil em dezembro. Ele explica como a família dele passa a última noite do ano."],
+"model":[
+["Say hello and why you are writing.","Cumprimente e diga por que está escrevendo.","Hi, Kate! I'm so happy that you're coming. Here is our plan for New Year's Eve."],
+["Say what your family always does.","Diga o que a família sempre faz.","We usually have a big dinner, and then we walk to the beach. Everybody wears white."],
+["Say what you are doing this time.","Diga o que vão fazer desta vez.","This year my aunt is making the dinner, and we're meeting my cousins next to the lighthouse at eleven. At midnight we jump over seven waves and make a wish at each one."],
+["Say what to bring.","Diga o que levar.","Bring white clothes, sandals and some fruit for the table. Don't bring a coat!"],
+["End warmly.","Termine com carinho.","See you soon, Pedro"]
+],
+"modelPt":"Oi, Kate! Que bom que você vem. Aqui está o nosso plano para o Réveillon. Geralmente fazemos um jantar grande e depois vamos a pé até a praia. Todo mundo usa branco. Este ano minha tia vai fazer o jantar, e vamos encontrar meus primos ao lado do farol às onze. À meia-noite pulamos sete ondas e fazemos um pedido em cada uma. Traga roupa branca, sandálias e umas frutas para a mesa. Não traga casaco! Até breve, Pedro",
+"phrases":[
+["I'm so happy that you're coming.","Que bom que você vem."],
+["We usually...","A gente costuma..."],
+["This year we're...ing...","Este ano a gente vai..."],
+["We're meeting... at...","Vamos encontrar... às..."],
+["Everybody wears...","Todo mundo usa..."],
+["At midnight we...","À meia-noite a gente..."],
+["Could you bring...?","Você pode trazer...?"],
+["I can't wait to see you!","Não vejo a hora de te ver!"]
+],
+"correct":[
+["Tonight my family makes a big dinner.",["Tonight my family is making a big dinner.","My family is making a big dinner tonight.","Tonight my family is going to make a big dinner.","My family is going to make a big dinner tonight.","Tonight my family will make a big dinner.","My family will make a big dinner tonight."],"Plano já combinado pede am, is ou are com o verbo em -ing."],
+["We are going to pass New Year's Eve at the beach.",["We are going to spend New Year's Eve at the beach.","We're spending New Year's Eve at the beach.","We will spend New Year's Eve at the beach."],"Passar um dia ou um tempo é spend."],
+["I'm waiting you at the airport.",["I'm waiting for you at the airport.","I'll be waiting for you at the airport.","I'll wait for you at the airport.","I'm going to wait for you at the airport."],"Esperar alguém é wait for."],
+["My mother is going to explain you the party.",["My mother is going to explain the party to you."],"Depois de explain: a coisa, depois to you."],
+["Can you bring to me a white shirt?",["Can you bring me a white shirt?","Can you bring a white shirt to me?","Can you bring a white shirt for me?"],"Com a pessoa antes da coisa, sem to: bring me a shirt."],
+["Everybody in my family have white clothes.",["Everybody in my family has white clothes."],"Everybody pede o verbo no singular: has."]
+],
+"change":[
+{
+"do":["Say it is already arranged. Use am, is or are with -ing.","Diga que já está combinado. Use am, is ou are com -ing."],
+"items":[
+["I meet my cousins tonight.",["I'm meeting my cousins tonight.","Tonight I'm meeting my cousins."]],
+["We have a party on Saturday.",["We're having a party on Saturday.","On Saturday we're having a party."]],
+["Rosa flies to Recife tomorrow.",["Rosa is flying to Recife tomorrow.","Tomorrow Rosa is flying to Recife."]]
+]
+},
+{
+"do":["Say it again with it or them and to.","Diga de novo usando it ou them e to."],
+"items":[
+["Send me the photo.",["Send it to me."]],
+["Give Anna the flowers.",["Give them to Anna.","Give them to her."]],
+["Show your dad the video.",["Show it to your dad.","Show it to him."]]
+]
+}
+],
+"plan":[
+["Which day do you want to explain?","Que dia você quer explicar?"],
+["What does your family always do?","O que a sua família sempre faz?"],
+["What is the plan this time?","Qual é o plano desta vez?"],
+["What can your friend bring or wear?","O que seu amigo pode levar ou vestir?"]
+],
+"task":["A friend from another country is coming for a day that is special for your family: a June party, a birthday or Mother's Day. Write an email about it.","Um amigo de outro país vem para um dia especial da sua família: festa junina, aniversário ou Dia das Mães. Escreva um e-mail sobre esse dia."],
+"length":[50,80],
+"use":["We usually","This year","we're","Bring","See you"],
+"check":[
+["Is it clear which day it is?","Está claro que dia é?"],
+["Do family habits use the simple verb, like we eat?","Os costumes da família usam o verbo simples, como em we eat?"],
+["Do this year's plans use am, is or are with -ing?","Os planos deste ano usam am, is ou are com -ing?"],
+["Does your friend know what to bring?","Seu amigo sabe o que levar?"],
+["Is there a warm first and last line?","Há um começo e um fim simpáticos?"]
+],
+"sample":"Hi, Emma!\n\nMy grandma is having her birthday party on Sunday, and you're coming with us. We usually eat at her house, and everybody talks at the same time.\n\nThis year we're having a barbecue in her yard. My uncle is bringing his guitar.\n\nCould you bring a dessert? She loves anything with coconut. Wear something comfortable, because she always makes us dance.\n\nSee you on Sunday!",
+"samplePt":"Oi, Emma!\n\nMinha avó vai fazer a festa de aniversário no domingo, e você vai com a gente. Costumamos comer na casa dela, e todo mundo fala ao mesmo tempo.\n\nEste ano vai ter churrasco no quintal. Meu tio vai levar o violão.\n\nVocê pode levar uma sobremesa? Ela adora qualquer coisa com coco. Vá com uma roupa confortável, porque ela sempre faz a gente dançar.\n\nAté domingo!"
+},
+"conversations":[
+{
+"title":["Come to our party!","Venha para a nossa festa!"],
+"partner":"maya",
+"name":"Maya",
+"place":["You are on a video call with Maya, a friend from another country.","Você está numa chamada de vídeo com a Maya, sua amiga de outro país."],
+"goal":["Invite her to a celebration in Brazil and tell her the plans.","Convide a Maya para uma festa no Brasil e conte os planos."],
+"turns":[
+["Hi! It's so good to see you! What's new?","Oi! Que bom ver você! Alguma novidade?",["Invite her to a celebration. Say which one and when.","Convide para uma comemoração. Diga qual e quando."],"We're having a big party for New Year's Eve. Can you come?","Vamos fazer um festão de Ano-Novo. Você pode vir?"],
+["Wow, really? I'd love to! What are you doing that day?","Nossa, sério? Eu adoraria! O que vocês vão fazer nesse dia?",["Say your plans for the day.","Conte os planos para o dia."],"In the afternoon we're cooking, and at night we're going to the beach.","À tarde vamos cozinhar e à noite vamos para a praia."],
+["Amazing. And the day after that, are you busy?","Que demais. E no dia seguinte, vocês vão estar ocupados?",["Say what you are doing the next day.","Diga o que vão fazer no dia seguinte."],"Not really. We're having lunch at my grandma's house.","Não muito. Vamos almoçar na casa da minha avó."],
+["Nice. What's the weather like there at that time?","Que bom. Como é o tempo aí nessa época?",["Describe the weather.","Descreva o tempo."],"It's very hot, and sometimes it rains at night.","É muito quente, e às vezes chove à noite."],
+["Okay. So what clothes do I bring?","Certo. Então que roupas eu levo?",["Tell her what to bring.","Diga o que ela deve levar."],"Bring light clothes, a hat and something white.","Traga roupas leves, um chapéu e alguma coisa branca."],
+["Got it. Can I bring a present for your family?","Anotado. Posso levar um presente para a sua família?",["Answer. Say what they like.","Responda. Diga do que eles gostam."],"You don't need to, but my mom loves chocolate.","Não precisa, mas minha mãe adora chocolate."],
+["Oh, wait. I'm looking at tickets. This plane arrives at three in the morning!","Ih, peraí. Estou olhando as passagens. Este avião chega às três da manhã!",["React and solve the problem.","Reaja e resolva o problema."],"No problem! My brother and I can pick you up.","Sem problema! Meu irmão e eu podemos buscar você."],
+["You're so kind. Can you send me the address?","Você é um amor. Pode me mandar o endereço?",["Say yes and when you are sending it.","Diga que sim e quando vai mandar."],"Sure, I'm sending it to you tonight.","Claro, mando para você hoje à noite."]
+],
+"end":["Great! I'm so excited. I'm counting the days!","Ótimo! Estou muito animada. Já estou contando os dias!"]
+},
+{
+"title":["One present from everybody","Um presente de todo mundo"],
+"partner":"sam",
+"name":"Sam",
+"place":["You are at school or at work. Sam is collecting money for Ms. Parker's birthday.","Você está na escola ou no trabalho. O Sam está juntando dinheiro para o aniversário da Ms. Parker."],
+"goal":["Choose a present together and decide who pays and who buys it.","Escolham juntos um presente e decidam quem paga e quem compra."],
+"turns":[
+["Hey! It's Ms. Parker's birthday on Friday. Are you chipping in?","Oi! Sexta é aniversário da Ms. Parker. Você vai entrar na vaquinha?",["Say yes and how much you can give.","Diga que sim e quanto você pode dar."],"Sure, I'm in. I can give five dollars.","Claro, tô dentro. Posso dar cinco dólares."],
+["Okay. Do you have any ideas for a present?","Certo. Tem alguma ideia de presente?",["Suggest a present.","Sugira um presente."],"How about a nice plant and a cake?","Que tal uma planta bonita e um bolo?"],
+["Okay. And how much money do we need?","Certo. E de quanto dinheiro a gente precisa?",["Guess a price.","Calcule um preço."],"About forty dollars, I think.","Uns quarenta dólares, acho."],
+["Hmm. Not everybody can pay a lot. What do we do?","Hum. Nem todo mundo pode dar muito. O que a gente faz?",["Suggest a solution.","Sugira uma solução."],"Let's ask the others, or buy a smaller cake.","Vamos pedir aos outros, ou comprar um bolo menor."],
+["Good idea. And who's buying it? I'm busy all week.","Boa ideia. E quem vai comprar? Estou ocupado a semana inteira.",["Offer to buy it, or suggest a person.","Ofereça-se para comprar ou sugira alguém."],"I can buy it. I'm going downtown on Thursday.","Eu compro. Vou ao centro na quinta."],
+["Okay. Then there's Nick. He never pays.","Certo. Aí tem o Nick. Ele nunca paga.",["Say what to do about Nick.","Diga o que fazer com o Nick."],"Maybe he can carry the cake or make the card.","Talvez ele possa carregar o bolo ou fazer o cartão."],
+["Ha! Okay. When are we giving it to her?","Rá! Tá bom. Quando a gente vai entregar?",["Say the day and the time.","Diga o dia e a hora."],"On Friday at twelve, after lunch.","Na sexta ao meio-dia, depois do almoço."],
+["Oh, no. She's coming. Quick, say something!","Ih, não. Ela está vindo. Rápido, fala alguma coisa!",["Talk about something very different.","Fale de um assunto bem diferente."],"So, did you watch the game last night?","E aí, você viu o jogo ontem à noite?"]
+],
+"end":["Yes, yes, very interesting! Okay, she's gone. Phew!","Sim, sim, muito interessante! Pronto, ela já foi. Ufa!"]
+}
+],
+"fluency":{
+"questions":[
+["Which celebration do you like the most?","De que festa do ano você mais gosta?","Carnival! I dance for four days.","Carnaval! Danço quatro dias seguidos."],
+["What are you doing on New Year's Eve?","O que você vai fazer na véspera de Ano-Novo?","We're going to the beach, all in white.","Vamos para a praia, todo mundo de branco."],
+["What was the last present you got?","Qual foi o último presente que você ganhou?","A cup with a photo of my cat on it.","Uma xícara com uma foto do meu gato."],
+["Do you like surprise parties?","Você gosta de festa surpresa?","For other people, yes. For me, never!","Para os outros, sim. Para mim, nunca!"],
+["Are you going to any party soon?","Você vai a alguma festa em breve?","Yes, my friend's birthday is in April.","Vou, o aniversário de alguém da turma é em abril."],
+["Who do you usually spend Christmas with?","Com quem você costuma passar o Natal?","With all my family, at my grandma's house.","Com toda a família, na casa da minha avó."],
+["How do you usually celebrate your birthday?","Como você costuma comemorar o seu aniversário?","With pizza, three friends and one terrible song.","Com pizza, três amigos e uma música horrível."],
+["What do you give your best friend for their birthday?","O que você costuma dar de aniversário para um amigo?","Usually a book and a card with a bad joke.","Geralmente um livro e um cartão com uma piada ruim."]
+],
+"talk":{
+"topic":["My favorite day of the year","Meu dia preferido do ano"],
+"points":[
+["Which day it is","Que dia é"],
+["What your family or friends do","O que a sua família ou seus amigos fazem"],
+["What you eat or wear","O que vocês comem ou vestem"],
+["Why it is special for you","Por que é especial para você"]
+],
+"useful":[
+["My favorite day isn't...","Meu dia preferido não é..."],
+["Every year we...","Todo ano a gente..."],
+["Nobody has to...","Ninguém precisa..."],
+["There are always...","Sempre tem..."],
+["This year I'm...","Este ano eu vou..."]
+],
+"model":"My favorite day of the year isn't Christmas. It's the day after. At Christmas I cook for twenty people and I never sit down. But on the twenty-sixth, nobody comes. My husband and I stay in old clothes, and we eat cold turkey and pie on the couch. Nobody washes a single plate. We watch classic movies and sleep. This year my children want to come that day too. I love them, but I'm going to lock the door.",
+"modelPt":"Meu dia preferido do ano não é o Natal. É o dia seguinte. No Natal cozinho para vinte pessoas e nunca me sento. Mas no dia vinte e seis não aparece ninguém. Meu marido e eu ficamos de roupa velha e comemos peru frio e torta no sofá. Ninguém lava um prato sequer. Vemos filmes clássicos e dormimos. Este ano meus filhos querem vir nesse dia também. Amo meus filhos, mas vou trancar a porta."
+}
+},
 "speak":{
-"teen":{"task":"Plan a surprise party for a friend from school.","pt":"Planeje uma festa surpresa para um amigo da escola.","ask":["It's Ben's birthday on Friday. How many people can we invite?","What food do we need?","Do you have any ideas for a gift?"],"model":"Let's invite a few friends, maybe ten. It's a secret, so don't tell anyone! We need a chocolate cake, some pizza and a lot of juice. I don't have much money, but we can share the cost of a gift. He likes games, so let's buy one.","askPt":["O aniversário do Ben é na sexta. Quantas pessoas podemos convidar?","De que comida a gente precisa?","Você tem alguma ideia de presente?"],"modelPt":"Vamos convidar alguns amigos, talvez dez. É segredo, então não conte para ninguém! Precisamos de um bolo de chocolate, pizza e muito suco. Não tenho muito dinheiro, mas podemos dividir o preço de um presente. Ele gosta de jogos, então vamos comprar um."},
-"adult":{"task":"Plan a small party at work for a coworker.","pt":"Planeje uma festinha no trabalho para um colega.","ask":["It's Sara's birthday tomorrow. What do we need?","How much money can each person give?","Who's going to clean up after the party?"],"model":"We need a cake, a few bottles of juice and enough plates for every guest. Each person can give five dollars. That's not much, but it's enough for a cake and a gift. I can carry the stuff to the office. Can we all clean up together? It's faster.","askPt":["O aniversário da Sara é amanhã. Do que a gente precisa?","Quanto dinheiro cada pessoa pode dar?","Quem vai limpar depois da festa?"],"modelPt":"Precisamos de um bolo, algumas garrafas de suco e pratos suficientes para todos os convidados. Cada pessoa pode dar cinco dólares. Não é muito, mas dá para um bolo e um presente. Eu posso levar as coisas para o escritório. Podemos limpar todos juntos? É mais rápido."},
+"teen":{
+"task":"Plan a surprise party for a friend from school.",
+"pt":"Planeje uma festa surpresa para um amigo da escola.",
+"ask":["It's Ben's birthday on Friday. How many people can we invite?","What food do we need?","Do you have any ideas for a gift?"],
+"model":"Let's invite a few friends, maybe ten. It's a secret, so don't tell anyone! We need a chocolate cake, some pizza and a lot of juice. I don't have much money, but we can share the cost of a gift. He likes games, so let's buy one.",
+"askPt":["O aniversário do Ben é na sexta. Quantas pessoas podemos convidar?","De que comida a gente precisa?","Você tem alguma ideia de presente?"],
+"modelPt":"Vamos convidar alguns amigos, talvez dez. É segredo, então não conte para ninguém! Precisamos de um bolo de chocolate, pizza e muito suco. Não tenho muito dinheiro, mas podemos dividir o preço de um presente. Ele gosta de jogos, então vamos comprar um."
+},
+"adult":{
+"task":"Plan a small party at work for a coworker.",
+"pt":"Planeje uma festinha no trabalho para um colega.",
+"ask":["It's Sara's birthday tomorrow. What do we need?","How much money can each person give?","Who's going to clean up after the party?"],
+"model":"We need a cake, a few bottles of juice and enough plates for every guest. Each person can give five dollars. That's not much, but it's enough for a cake and a gift. I can carry the stuff to the office. Can we all clean up together? It's faster.",
+"askPt":["O aniversário da Sara é amanhã. Do que a gente precisa?","Quanto dinheiro cada pessoa pode dar?","Quem vai limpar depois da festa?"],
+"modelPt":"Precisamos de um bolo, algumas garrafas de suco e pratos suficientes para todos os convidados. Cada pessoa pode dar cinco dólares. Não é muito, mas dá para um bolo e um presente. Eu posso levar as coisas para o escritório. Podemos limpar todos juntos? É mais rápido."
+},
 "role":["a friend who is planning a party","another friend who worries about money","decide the guests, the food, the price and a gift"]
 },
-"write":["Write an invitation to a birthday party.","Escreva um convite para uma festa de aniversário.","Hi! I want to invite you to my birthday party on Saturday at six. There's going to be a lot of food and a big chocolate cake. You don't need to bring a gift. Just bring your music, because we're going to dance. How many people are coming with you?","Oi! Quero convidar você para a minha festa de aniversário no sábado às seis. Vai ter muita comida e um bolo de chocolate bem grande. Não precisa trazer presente. Só traga as suas músicas, porque a gente vai dançar. Quantas pessoas vêm com você?"]
+"write":["Write an invitation to a birthday party.","Escreva um convite para uma festa de aniversário.","Hi! I want to invite you to my birthday party on Saturday at six. There's going to be a lot of food and a big chocolate cake. You don't need to bring a gift. Just bring your music, because we're going to dance. How many people are coming with you?","Oi! Quero convidar você para a minha festa de aniversário no sábado às seis. Vai ter muita comida e um bolo de chocolate bem grande. Não precisa trazer presente. Só traga as suas músicas, porque a gente vai dançar. Quantas pessoas vêm com você?"],
+"book":{
+"book":"The Night Baker",
+"chapter":"River Day",
+"voice":"leo",
+"sofar":["Mrs. Carter says that Danny Diaz took the bakery's money and disappeared thirty years ago, on the night of the flood.","A sra. Carter diz que o Danny Diaz pegou o dinheiro da padaria e sumiu há trinta anos, na noite da enchente."],
+"text":[
+["\"What are you doing on Saturday?\" asked Julia.","\"O que você vai fazer no sábado?\", perguntou a Julia."],
+["\"I'm sleeping.\"","\"Vou dormir.\""],
+["\"No, you're not. It's River Day. We're meeting at the bridge at six, and you're bringing the bread.\"","\"Não vai, não. É o Dia do Rio. A gente vai se encontrar na ponte às seis, e você vai levar o pão.\""],
+["River Day is our big festival. Every July, all of us go to the river. There are flags, candles in paper cups, a band, a clown and a long table of pies. This year, there was also a wall of old photos. It was thirty years after the flood.","O Dia do Rio é a nossa grande festa. Todo mês de julho, todo mundo vai para o rio. Tem bandeiras, velas em copos de papel, uma banda, um palhaço e uma mesa comprida de tortas. Este ano também tinha um mural de fotos antigas. Fazia trinta anos da enchente."],
+["Julia took me to the wall. There were cars under water and a cow on a church roof. There was a man with black hair in a small green boat. He had a long rope in his hands and a child on each side.","A Julia me levou até o mural. Havia carros debaixo d'água e uma vaca no telhado de uma igreja. Havia um homem de cabelo preto num barquinho verde. Ele tinha uma corda comprida nas mãos e uma criança de cada lado."],
+["At seven, Officer Kim took the microphone. Before that, he was dancing, and he dances like a fridge. Now he was a police officer again.","Às sete, o policial Kim pegou o microfone. Antes disso ele estava dançando, e ele dança como uma geladeira. Agora era policial de novo."],
+["\"Some of us are here tonight because of one man,\" he said. \"He had a little boat. He went out again and again, all night, and he saved eleven people. My mother was number six. Theo Carter!\"","\"Alguns de nós estão aqui esta noite por causa de um homem\", ele disse. \"Ele tinha um barquinho. Saiu várias e várias vezes, a noite toda, e salvou onze pessoas. Minha mãe foi a número seis. Theo Carter!\""],
+["Everyone clapped and looked for him. Mrs. Carter was behind the pie table. \"Theo's traveling,\" she said, and she cut a pie very quickly. She didn't look up from the pie for a long time.","Todo mundo aplaudiu e procurou por ele. A sra. Carter estava atrás da mesa de tortas. \"O Theo está viajando\", ela disse, e cortou uma torta bem depressa. Ficou um tempão sem tirar os olhos da torta."],
+["\"Oh, we love him,\" said a woman. \"Say hello to him from all of us.\"","\"Ah, a gente adora o Theo\", disse uma mulher. \"Mande um abraço nosso para ele.\""],
+["\"I'm calling him tonight,\" said Mrs. Carter.","\"Vou ligar para ele hoje à noite\", disse a sra. Carter."],
+["\"When did this trip start?\" I asked Julia.","\"Quando foi que essa viagem começou?\", perguntei à Julia."],
+["She thought about it. \"Five years?\" Then she was quiet. \"That's a very long trip,\" she said. \"Nobody asks now.\"","Ela pensou. \"Cinco anos?\" Aí ficou quieta. \"É uma viagem muito longa\", ela disse. \"Ninguém mais pergunta.\""],
+["I looked at the photo again. In one corner, a boy was tying the boat to a street sign. He was wearing a white apron, the same apron that I wore every night.","Olhei a foto de novo. Num canto, um garoto amarrava o barco numa placa de rua. Ele usava um avental branco, o mesmo avental que eu usava toda noite."],
+["At nine thirty, I walked to work. River Street was empty, because the whole town was at the river. The bakery was dark, and Mrs. Carter was still selling pies. But upstairs, there was a light.","Às nove e meia, fui andando para o trabalho. A River Street estava vazia, porque a cidade inteira estava no rio. A padaria estava escura, e a sra. Carter ainda estava vendendo tortas. Mas no andar de cima havia uma luz."],
+["A man stood at the window. He had white hair, and he was wearing blue pajamas. He looked down at me like an old friend, smiled and put his hand on the glass. When he took it away, there was a white hand on the window.","Um homem estava na janela. Tinha cabelo branco e usava um pijama azul. Olhou para mim lá embaixo como um velho amigo, sorriu e encostou a mão no vidro. Quando tirou, ficou uma mão branca na janela."]
+],
+"words":[
+["River Day","Dia do Rio","a festival for the river in Omar's town"],
+["flood","enchente","a lot of water where there is usually dry ground"],
+["boat","barco","you use it to go on water"],
+["saved","salvou","took people away from danger"],
+["apron","avental","you wear it in front of your clothes when you cook"],
+["clapped","aplaudiu","hit the hands together to say that something is good"]
+],
+"quiz":[
+["What is different about River Day this year?",["There is a wall of old photos","There is no table of pies","There is a new bridge"],"O que há de diferente no Dia do Rio este ano?",3],
+["What did Theo Carter do in the flood?",["He saved people with a boat","He built the bridge again","He gave bread to the town"],"O que o Theo Carter fez na enchente?",6],
+["What does Mrs. Carter say about Theo?",["He is on a trip","He is at the bakery","He is very sick"],"O que a sra. Carter diz sobre o Theo?",7],
+["What did Omar see in the corner of the photo?",["A boy in a baker's apron","A man with a bag of money","A woman next to a lamp"],"O que o Omar viu no canto da foto?",12],
+["What happens when Omar arrives at work?",["A man looks at him from upstairs","Mrs. Carter opens the door for him","Somebody turns off all the lights"],"O que acontece quando o Omar chega ao trabalho?",14]
+],
+"next":["Who is the man at the window, and why does Mrs. Carter lie about him?","Quem é o homem na janela, e por que a sra. Carter mente sobre ele?"]
+}
 }

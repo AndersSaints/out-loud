@@ -1,0 +1,270 @@
+{
+"id":"b1-test",
+"voices":{"fm":"sam"},
+"listening":[
+{
+"kind":"at the barber's",
+"title":"Just a little off the top",
+"intro":["Sam is at the barber's, and he only wants a small change. Find out how the haircut goes.","O Sam está no barbeiro e só quer uma mudança pequena. Descubra como vai o corte."],
+"people":{"Barber":"leo","Sam":"sam"},
+"lines":[
+["Barber","Have a seat. So what are we doing today?","Pode sentar. E aí, o que vamos fazer hoje?"],
+["Sam","Just a trim, please. A little off the top, and don't touch the beard.","Só aparar, por favor. Um pouco em cima, e não mexa na barba."],
+["Barber","A trim. Easy. Special occasion?","Aparar. Fácil. Alguma ocasião especial?"],
+["Sam","Sort of. They're taking new photos at work tomorrow, for our badges.","Mais ou menos. Amanhã vão tirar fotos novas no trabalho, para os crachás."],
+["Barber","Badges, huh? So people are going to look at this picture all year.","Crachá, é? Então vão ficar olhando essa foto o ano inteiro."],
+["Sam","Every single day. So please, nothing creative.","Todo santo dia. Então, por favor, nada de criatividade."],
+["Barber","Ah, then we want you looking sharp. You watch soccer?","Ah, então a gente quer você bem alinhado. Você vê futebol?"],
+["Sam","Not much. I work all day and I study at night.","Não muito. Trabalho o dia todo e estudo à noite."],
+["Barber","My daughter played in the city final on Saturday. Twelve years old. You should've seen her.","Minha filha jogou a final da cidade no sábado. Doze anos. Você tinha que ter visto."],
+["Sam","Oh, nice. Did they win?","Que legal. Elas ganharam?"],
+["Barber","It's one to one, one minute left. She gets the ball, she runs past one, past two...","Um a um, faltando um minuto. Ela pega a bola, passa por uma, passa por duas..."],
+["Barber","My wife's yelling, I'm yelling, the man next to me can't even look.","Minha mulher gritando, eu gritando, o homem do meu lado sem coragem de olhar."],
+["Sam","Um, excuse me. That sounded like a lot of hair.","Hum, com licença. Pelo barulho, foi muito cabelo."],
+["Barber","...past three, and boom! Top corner! I jumped so high I lost a shoe.","...passa por três, e bum! No ângulo! Pulei tão alto que perdi um sapato."],
+["Sam","That's great. Really. But could you look at the left side for a second?","Que ótimo. Sério. Mas você pode olhar o lado esquerdo um segundo?"],
+["Barber","Oh. Oh, I see. Okay. Don't panic.","Ah. Ah, entendi. Tá. Não entra em pânico."],
+["Sam","When a barber says don't panic, I panic.","Quando um barbeiro diz para não entrar em pânico, eu entro."],
+["Barber","It's a bit shorter than the right side. I mean, quite a bit.","Está um pouco mais curto que o lado direito. Quer dizer, bem mais."],
+["Sam","Can you put it back?","Dá para pôr de volta?"],
+["Barber","If I were you, I'd go short all over. It'll look like you planned it.","No seu lugar, eu deixaria curto tudo. Vai parecer que foi de propósito."],
+["Sam","I haven't had hair that short in years.","Faz anos que não uso o cabelo tão curto."],
+["Barber","Very short on the sides, a bit longer on top. Very clean. Very grown-up.","Bem curto dos lados, um pouco mais comprido em cima. Bem arrumado. Bem adulto."],
+["Barber","Well, you'd better decide, because you can't go out like this.","Bom, é melhor decidir, porque assim você não pode sair."],
+["Sam","Fine. Short. But tell me one thing. Why do you think they want new photos?","Tá. Curto. Mas me diz uma coisa. Por que você acha que querem fotos novas?"],
+["Barber","No idea. New company?","Sei lá. Empresa nova?"],
+["Sam","I deliver packages. In my old photo I've got very short hair, and people don't believe it's me.","Eu entrego encomendas. Na foto antiga estou de cabelo bem curto, e as pessoas não acreditam que sou eu."],
+["Barber","So tomorrow you'll look like the old photo.","Então amanhã você vai ficar igual à foto antiga."],
+["Sam","Exactly. And they'll take a new one, and in a month I won't look like that either.","Exato. E vão tirar uma nova, e daqui a um mês também não vou estar assim."],
+["Barber","Tell you what. This one's on the house. Just don't tell anybody who did it.","Vamos fazer o seguinte. Esse é por conta da casa. Só não conte para ninguém quem cortou."]
+],
+"gist":[
+["What goes wrong at the barber's?",["The barber cuts too much while telling a story.","The barber cuts off the beard by mistake.","The barber is late and has to rush the haircut."],"O que dá errado no barbeiro?"],
+["How does the barber feel at the end?",["Sorry enough to give the haircut for free","Angry because Sam keeps complaining","Sure that his work is perfect"],"Como o barbeiro se sente no final?"]
+],
+"detail":[
+["Why does Sam want a haircut today?",["He is going to be photographed at work.","He has a job interview in the morning.","He is going to watch a final."],"Por que o Sam quer cortar o cabelo hoje?",0,3],
+["What is the barber excited about?",["His daughter's goal","His own team's new player","A pair of shoes he won"],"Com o que o barbeiro está empolgado?",6,13],
+["What is the problem with Sam's hair now?",["One side is much shorter than the other.","The top is longer than before.","It has been cut too short at the front."],"Qual é o problema no cabelo do Sam agora?",14,18],
+["What does the barber think Sam should do?",["Have all of it cut short","Wait a week for it to grow","Wear a hat for the photo"],"O que o barbeiro acha que o Sam deve fazer?",19,23],
+["What problem has Sam had with his old badge photo?",["People don't believe that it's really him.","His boss says that the picture is too dark.","He lost it while he was delivering packages."],"Que problema o Sam teve com a foto antiga do crachá?",23,25],
+["What is funny about the new haircut?",["Sam will look like his old photo again.","The barber used to have the same one.","The company only accepts long hair."],"O que tem de engraçado no corte novo?",26,28]
+],
+"catch":[
+[0,"are we doing"],
+[8,"should've seen"],
+[14,"for a second"],
+[17,"quite a bit"],
+[19,"all over"],
+[22,"you'd better"]
+]
+},
+{
+"kind":"talk to visitors",
+"title":"The lost property room",
+"intro":["Mr. Turner works for the city bus company. He is showing a group of visitors the room where lost things are kept.","O senhor Turner trabalha na empresa de ônibus da cidade. Ele mostra a um grupo de visitantes a sala onde ficam as coisas perdidas."],
+"people":{"Mr. Turner":"walter"},
+"lines":[
+["Mr. Turner","Come in, come in. Watch your heads, and please don't sit on the drum.","Entrem, entrem. Cuidado com a cabeça e, por favor, não sentem no tambor."],
+["Mr. Turner","This is where everything goes when people leave it on a bus.","É para cá que vem tudo o que o pessoal esquece no ônibus."],
+["Mr. Turner","We get about forty things a day, and more when it rains.","Chegam umas quarenta coisas por dia, e mais quando chove."],
+["Mr. Turner","Can you guess what we get most? Everybody says umbrellas. It's actually gloves.","Adivinham o que mais chega? Todo mundo diz guarda-chuva. Na verdade são luvas."],
+["Mr. Turner","Single gloves. Hundreds of them. I've never understood why people keep the other one.","Luvas sem par. Centenas. Nunca entendi por que as pessoas guardam a outra."],
+["Mr. Turner","We've also had a wedding dress, a fishing rod and a door. Just a door.","Já chegou também um vestido de noiva, uma vara de pescar e uma porta. Só a porta."],
+["Mr. Turner","Phones usually go home the same day, because they ring and somebody shouts at me.","Celular geralmente volta para casa no mesmo dia, porque toca e alguém grita comigo."],
+["Mr. Turner","Everything else waits here for sixty days. After that, we give it to people who need it.","Todo o resto espera aqui sessenta dias. Depois disso, a gente doa para quem precisa."],
+["Mr. Turner","Now, look at this little fellow on my desk. Red hat, white beard, about this tall.","Agora olhem este rapazinho na minha mesa. Gorro vermelho, barba branca, mais ou menos desta altura."],
+["Mr. Turner","A driver found him on the number twelve last spring, sitting by the window.","Um motorista o encontrou no número doze na primavera passada, sentado na janela."],
+["Mr. Turner","A week later, an old lady came and took him home. Very polite. Lovely. End of story, I thought.","Uma semana depois, uma senhora veio e o levou para casa. Muito educada. Um amor. Fim da história, pensei."],
+["Mr. Turner","Then he came back. Same bus, same window. She picked him up, and he came back again.","Aí ele voltou. Mesmo ônibus, mesma janela. Ela veio buscar, e ele voltou de novo."],
+["Mr. Turner","The fifth time, I said, ma'am, forgive me, but are you doing this on purpose?","Na quinta vez eu disse: senhora, me desculpe, mas a senhora está fazendo isso de propósito?"],
+["Mr. Turner","And she said, of course I am. My knees are bad and I can't travel anymore.","E ela disse: claro que estou. Meus joelhos estão ruins e não consigo mais viajar."],
+["Mr. Turner","So he goes for me, she said. And you folks take very good care of him.","Então ele vai por mim, ela disse. E vocês cuidam muito bem dele."],
+["Mr. Turner","Well, what could I say? It's against the rules. I'm supposed to stop it.","Bom, o que eu podia dizer? É contra as regras. Eu deveria acabar com isso."],
+["Mr. Turner","I've worked here for nineteen years, and I've never broken a rule in this room.","Trabalho aqui há dezenove anos e nunca quebrei uma regra nesta sala."],
+["Mr. Turner","But then the drivers started taking pictures of him. At the beach, at the market, at the stadium.","Mas aí os motoristas começaram a tirar fotos dele. Na praia, na feira, no estádio."],
+["Mr. Turner","We put them in an envelope, and she gets it when she picks him up.","A gente põe as fotos num envelope, e ela recebe quando vem buscá-lo."],
+["Mr. Turner","My boss found out in June. He was very serious. He closed the door.","Meu chefe descobriu em junho. Ficou muito sério. Fechou a porta."],
+["Mr. Turner","Then he asked if the little man could go on his bus on Fridays.","Aí perguntou se o homenzinho podia ir no ônibus dele às sextas."],
+["Mr. Turner","So if you see him on your way home, don't bring him to me. Just say hello.","Então, se vocês o virem no caminho de casa, não me tragam. Só digam oi."]
+],
+"gist":[
+["What is most of the talk about?",["A thing that is left on the bus again and again","A new rule for people who lose their phones","A collection of gloves that nobody wants"],"Sobre o que é a maior parte da fala?"],
+["How does the speaker feel about the old lady's habit?",["He likes it, although it's against the rules.","He is annoyed, because it wastes his time.","He is worried, because she seems confused."],"Como o palestrante se sente sobre o hábito da senhora?"]
+],
+"detail":[
+["What do people lose most often?",["Gloves","Umbrellas","Phones"],"O que as pessoas mais perdem?",2,4],
+["What happens to most things after sixty days?",["They are given away.","They are thrown out.","They are sold to the drivers."],"O que acontece com a maioria das coisas depois de sessenta dias?",6,7],
+["What did he think when the lady first took the little man home?",["That he wouldn't see it again","That it wasn't really hers","That she would complain later"],"O que ele pensou quando a senhora levou o boneco pela primeira vez?",8,11],
+["Why does she keep leaving the little man on the bus?",["So that he can travel when she can't","So that the drivers will visit her","So that someone will repair him"],"Por que ela o deixa no ônibus?",12,14],
+["What do the drivers do for her now?",["Take pictures of him","Keep him in the office","Take him to her house"],"O que os motoristas fazem por ela agora?",15,18],
+["What did the boss want when he found out?",["To have him on his own bus sometimes","To stop the drivers from taking pictures","To send him back to the lady for good"],"O que o chefe queria quando descobriu?",19,21]
+],
+"catch":[
+[2,"about forty"],
+[4,"the other one"],
+[7,"give it to"],
+[10,"took him home"],
+[12,"are you doing"],
+[15,"I'm supposed to"]
+]
+}
+],
+"reading":{
+"kind":"magazine column",
+"title":"Twenty-six Januaries",
+"voice":"maya",
+"text":[
+["Last month my mother decided to sell her house, and she asked me to empty my old bedroom. I found three school jackets, a tennis racket with no strings and, under the bed, a book from the Elm Street Library. It was called Cooking for Very Small Kitchens. I had borrowed it when I was eighteen, to impress a boy.","No mês passado minha mãe decidiu vender a casa e me pediu para esvaziar meu antigo quarto. Achei três jaquetas da escola, uma raquete de tênis sem cordas e, debaixo da cama, um livro da biblioteca da rua Elm. Chamava-se Cozinhando em cozinhas muito pequenas. Eu o tinha pegado aos dezoito anos, para impressionar um garoto."],
+["The boy didn't stay. Apparently the book did, for twenty-six years. I did a quick calculation of what I might owe, and it came to about the price of a small car. I thought of leaving the book outside the library at night and running away. In the end I put on a serious jacket and walked in during the day, like an adult.","O garoto não ficou. O livro, pelo visto, sim, por vinte e seis anos. Fiz uma conta rápida de quanto eu poderia estar devendo, e deu mais ou menos o preço de um carro pequeno. Pensei em largar o livro na porta da biblioteca à noite e sair correndo. No fim, vesti um casaco sério e entrei de dia, como uma adulta."],
+["The woman at the desk didn't even look surprised. \"We stopped charging for late books years ago,\" she said. I was so relieved that I wanted to hug her. Then she typed the number into her computer, stopped, and read something twice. \"Oh,\" she said. \"It's you. You've got the Kitchens book. Please don't go anywhere.\"","A mulher do balcão nem pareceu surpresa. \"Paramos de cobrar por livros atrasados faz anos\", ela disse. Fiquei tão aliviada que quis abraçá-la. Aí ela digitou o número no computador, parou e leu alguma coisa duas vezes. \"Ah\", disse. \"É você. Você está com o livro das cozinhas. Por favor, não vá embora.\""],
+["It turned out that a man named Mr. Lee had been asking for that book every January since the year I took it. The library had offered him other cookbooks. He didn't want other cookbooks. He had borrowed this one just before me, and he had left something inside.","Acontece que um homem chamado Sr. Lee vinha pedindo aquele livro todo mês de janeiro desde o ano em que eu o levei. A biblioteca tinha oferecido outros livros de receitas. Ele não queria outros. Ele tinha pegado este logo antes de mim e tinha deixado uma coisa dentro."],
+["I shook the book over the desk. A small piece of yellow paper fell out, covered in tiny handwriting. It was his grandmother's recipe for lemon cake, the only copy in the world. I'm not going to lie: I wanted the floor to open up and swallow me. A man had waited twenty-six years for a cake because I wanted to look like someone who could cook.","Sacudi o livro em cima do balcão. Caiu um papelzinho amarelo, coberto de letras minúsculas. Era a receita de bolo de limão da avó dele, a única cópia do mundo. Não vou mentir: eu quis que o chão se abrisse e me engolisse. Um homem tinha esperado vinte e seis anos por um bolo porque eu queria parecer alguém que sabia cozinhar."],
+["The librarian called him, and he came on the number twelve bus. He is eighty now, thin, with very large glasses. I started to apologize before he had sat down. He held up one hand, took the paper and read it slowly, from top to bottom. I waited for him to cry. I was ready to cry too.","A bibliotecária ligou para ele, e ele veio no ônibus número doze. Hoje ele tem oitenta anos, é magro e usa óculos enormes. Comecei a pedir desculpa antes de ele sentar. Ele levantou uma mão, pegou o papel e leu devagar, de cima a baixo. Esperei que ele chorasse. Eu estava pronta para chorar também."],
+["\"Three eggs,\" he said at last. \"Three! I've been using five.\" He had been making the cake from memory all that time, for every birthday in his family, and they all loved it. His daughter says it's the best thing he makes. Now he doesn't know whether to change it.","\"Três ovos\", ele disse por fim. \"Três! Eu venho usando cinco.\" Ele tinha feito o bolo de memória todo aquele tempo, em todos os aniversários da família, e todos adoravam. A filha dele diz que é a melhor coisa que ele faz. Agora ele não sabe se muda."],
+["Last Sunday he invited me to try both. I preferred the one with five eggs, and I told him so. He looked pleased and then a little sad. \"Don't tell my grandmother,\" he said. After that he asked if he could borrow the book again. He hadn't finished it.","No domingo passado ele me convidou para provar os dois. Preferi o de cinco ovos e disse isso a ele. Ele ficou contente e depois um pouco triste. \"Não conte para a minha avó\", disse. Depois perguntou se podia pegar o livro emprestado de novo. Ele não tinha terminado."]
+],
+"gist":[
+["What happens to the writer?",["An old library book leads her to someone who was waiting for it.","She has to pay a lot of money for a book she lost years ago.","She finds her mother's old recipe while emptying a bedroom."],"O que acontece com a autora?"],
+["How does the writer tell the story?",["She laughs at herself and feels sorry too.","She is angry with the library and its rules.","She is proud of herself and her cooking."],"Como a autora conta a história?"]
+],
+"detail":[
+["Why did the writer first take the book?",["She wanted someone to think well of her.","She had just moved into a tiny apartment.","Her mother wanted to learn new dishes."],"Por que a autora pegou o livro?",0],
+["Why did she think of leaving the book at night?",["She was afraid of how much she would have to pay.","She was busy at work all day.","She knew the library was closed for good."],"Por que ela pensou em deixar o livro à noite?",1],
+["Why did the woman at the desk ask her to stay?",["Somebody had been wanting that book for years.","There was a large amount of money to pay.","The book was the only one of its kind."],"Por que a mulher do balcão pediu que ela ficasse?",2],
+["What was Mr. Lee really looking for?",["Something of his own that was inside the book","A better recipe than the one he had","A book that his grandmother had written"],"O que o Sr. Lee realmente procurava?",3],
+["Why did she want the floor to swallow her?",["She was very ashamed.","She was very tired.","She was very surprised by his age."],"Por que ela quis que o chão a engolisse?",4],
+["What did Mr. Lee discover when he read the paper?",["He had been putting in too many eggs.","He had forgotten to add the lemon.","The paper was not his grandmother's."],"O que o Sr. Lee descobriu ao ler o papel?",6],
+["What does \"it\" stand for in \"whether to change it\"?",["The way he makes the cake","The day of the birthday","The paper with the recipe"],"A que se refere \"it\" em \"whether to change it\"?",6]
+],
+"truth":[
+["The writer's mother is going to leave her house.","A mãe da autora vai deixar a casa.","true","Ela decidiu vender a casa."],
+["The library made the writer pay for being late.","A biblioteca fez a autora pagar pelo atraso.","false","A biblioteca parou de cobrar por atraso há anos."],
+["Mr. Lee used to work in a restaurant.","O Sr. Lee trabalhava num restaurante.","not said","O texto não fala do trabalho dele."],
+["Mr. Lee's family complained about his cake for years.","A família do Sr. Lee reclamou do bolo dele por anos.","false","Todos adoravam o bolo."],
+["The writer liked the cake with three eggs better than the one with five.","A autora gostou mais do bolo com três ovos do que do bolo com cinco.","false","Ela preferiu o de cinco ovos."]
+],
+"guess":[
+["strings",0,["tight cords that you hit the ball with","small balls for playing a game","the part that you hold in your hand"]],
+["relieved",2,["happy that a worry is gone","angry about a mistake","too shy to speak"]],
+["handwriting",4,["words written with a pen by a person","pictures printed by a machine","marks left by dirty fingers"]],
+["pleased",7,["happy","bored","afraid"]]
+]
+},
+"writing":{
+"kind":"email asking for a reference",
+"title":["Would you say a good word for me?","Você falaria bem de mim?"],
+"plan":[
+["Who are you writing to, and how does this person know you?","Para quem você escreve, e de onde essa pessoa conhece você?"],
+["What are you applying for, and why do you want it?","Para o que você vai se inscrever, e por que quer isso?"],
+["What could this person say about you? Give one example.","O que essa pessoa poderia dizer sobre você? Dê um exemplo."],
+["What exactly do you need, and by what date?","Do que exatamente você precisa, e até que data?"]
+],
+"task":["You're applying for an exchange program, a course, a team or a volunteer position, and you need a reference. Write to a former teacher, coach or boss: remind them who you are, explain what it's for and ask politely.","Você vai se inscrever num intercâmbio, curso, time ou trabalho voluntário e precisa de uma recomendação. Escreva para um antigo professor, treinador ou chefe: lembre quem você é, explique para que é e peça com educação."],
+"length":[90,130],
+"use":["applying","Would you","If","because","by"],
+"check":[
+["Will the person know who you are after the first two lines?","A pessoa vai saber quem você é depois das duas primeiras linhas?"],
+["Did you say what the reference is for?","Você disse para que é a recomendação?"],
+["Did you give one real example of something you did?","Você deu um exemplo real de algo que fez?"],
+["Is there a clear date?","Tem uma data clara?"],
+["Is it easy for the person to say no?","É fácil para a pessoa dizer não?"]
+],
+"correct":[
+["I have worked in your bakery since two years.",["I worked in your bakery for two years.","I have worked in your bakery for two years.","I've been working in your bakery for two years.","I have been working in your bakery for two years."],"Para dizer há quanto tempo, é for: for two years. Since vem com o ponto de partida: since 2024."],
+["If I would get the spot, I would be very happy.",["If I got the spot, I would be very happy.","If I got the spot, I'd be very happy.","If I get the spot, I will be very happy.","If I get the spot, I'll be very happy."],"Depois de if não se usa would: If I got, I would."],
+["You are the person which knows my work best.",["You are the person who knows my work best.","You are the person that knows my work best."],"Para pessoas é who ou that. Which é para coisas."],
+["Could you tell me what do you need from me?",["Could you tell me what you need from me?"],"Numa pergunta dentro de outra, a ordem é normal: what you need."],
+["I am very interested for this course.",["I am very interested in this course.","I am very interested in the course.","I am very interested in that course."],"Interessado em é interested in."],
+["Thank you for take the time to read this.",["Thank you for taking the time to read this.","Thank you for taking time to read this.","Thank you for taking time to read it.","Thank you for taking the time to read it."],"Depois de preposição, o verbo vai com -ing: for taking."]
+],
+"change":[
+{
+"do":["Make it more polite. Start with: Would you mind...","Deixe mais educado. Comece com: Would you mind..."],
+"items":[
+["Write a reference for me.",["Would you mind writing a reference for me?","Would you mind writing me a reference?"]],
+["Send it by Friday.",["Would you mind sending it by Friday?","Would you mind sending it to me by Friday?"]],
+["Check my dates.",["Would you mind checking my dates?"]]
+]
+},
+{
+"do":["Join the two sentences with who or where, between commas.","Junte as duas frases com who ou where, entre vírgulas."],
+"items":[
+["Mr. Adams was my coach. He lives near me now.",["Mr. Adams, who was my coach, lives near me now.","Mr. Adams, who lives near me now, was my coach."]],
+["The program is in Curitiba. My aunt lives there.",["The program is in Curitiba, where my aunt lives."]],
+["My old school has a new library. I studied there for six years.",["My old school, where I studied for six years, has a new library."]]
+]
+}
+],
+"sample":"Dear Mr. Adams,\n\nI hope you're well. I'm Julia Silva, and I played on your volleyball team for three years. I was the one who always forgot her knee pads.\n\nI'm writing because I'm applying to be a volunteer at a summer camp for children. The camp needs a reference from an adult who has seen me work with others. Would you mind writing one? If you remember the day when I helped the younger girls before the final, that might be useful. You don't need to write much, and I'll understand if you're too busy. I have to send everything by March 10th.\n\nThank you for teaching me to keep trying.\n\nBest wishes,\nJulia\n\nP.S. I've bought my own knee pads.",
+"samplePt":"Prezado professor Adams,\n\nEspero que o senhor esteja bem. Sou a Julia Silva e joguei três anos no seu time de vôlei. Eu era a que sempre esquecia a joelheira.\n\nEscrevo porque vou me inscrever como voluntária num acampamento de férias para crianças. O acampamento pede a recomendação de um adulto que já me viu trabalhando com outras pessoas. O senhor se importaria de escrever uma? Se o senhor se lembra do dia em que ajudei as meninas mais novas antes da final, isso pode ser útil. Não precisa escrever muito, e vou entender se estiver sem tempo. Tenho que mandar tudo até 10 de março.\n\nObrigada por me ensinar a não desistir.\n\nUm abraço,\nJulia\n\nP.S.: já comprei minha própria joelheira."
+},
+"conversations":[
+{
+"title":["One wrong letter","Uma letra errada"],
+"partner":"maya",
+"name":"Rita",
+"place":["You ordered twenty blue T-shirts for your volleyball team, the Rockets. At the print shop, you see that they all say ROCKERS. Your tournament is tomorrow morning.","Você encomendou vinte camisetas azuis para o seu time de vôlei, os Rockets. Na gráfica, você vê que em todas está escrito ROCKERS. O torneio é amanhã de manhã."],
+"goal":["Explain the mistake and get shirts your team can wear in time.","Explique o erro e consiga a tempo camisetas que o time possa usar."],
+"turns":[
+["Hi! Here for the volleyball shirts? They came out great. Take a look!","Oi! Veio buscar as camisetas de vôlei? Ficaram ótimas. Dá uma olhada!",["Say what's wrong with them.","Diga o que há de errado com elas."],"Um, there's a problem. They say Rockers, but we're the Rockets, with a T.","Hum, tem um problema. Está escrito Rockers, mas somos os Rockets, com T."],
+["Oh, no. So you're not a rock band, I guess. How did you order them?","Ah, não. Então vocês não são uma banda de rock, né? Como você fez o pedido?",["Say how you ordered them.","Diga como fez o pedido."],"I filled out the form on your website, and I checked it twice.","Preenchi o formulário no site de vocês e conferi duas vezes."],
+["Let me check. Yep, the order says Rockets. That's our mistake. When do you need them?","Deixa eu ver. É, no pedido está Rockets. O erro foi nosso. Para quando você precisa delas?",["Say when you need them and why.","Diga para quando precisa e por quê."],"Tomorrow morning. We're playing in the city tournament at nine.","Para amanhã de manhã. Vamos jogar o torneio da cidade às nove."],
+["Tomorrow? Oh, boy. I've only got twelve blue shirts left. What can we do?","Amanhã? Puxa vida. Só me restam doze camisetas azuis. O que a gente pode fazer?",["Suggest a solution.","Sugira uma solução."],"Could you print twelve today? We've only got twelve players coming tomorrow.","Você pode estampar doze hoje? Só doze jogadores vão amanhã."],
+["Hmm, maybe. But if you want all twenty, I've only got white. Would white work?","Hum, pode ser. Mas, se você quer as vinte, só tenho brancas. Branca serve?",["Say if white is okay, and why.","Diga se branca serve e por quê."],"I'd rather not. The team we're playing against always wears white.","Prefiro que não. O time contra o qual vamos jogar sempre usa branco."],
+["Okay. Either way, let me see what else I can find. Can you come back at seven tonight?","Certo. De qualquer jeito, vou ver o que mais eu consigo achar. Você consegue voltar às sete da noite?",["Say if you can, or suggest another time.","Diga se consegue ou sugira outro horário."],"I've got practice until seven. Could I come at seven thirty?","Tenho treino até as sete. Posso vir às sete e meia?"],
+["All right. Oh, hang on. Look what was in the back! Eight more blue ones, all extra large.","Tudo bem. Ah, espera aí. Olha só o que estava lá no fundo! Mais oito azuis, todas GG.",["Say if you can use them.","Diga se dá para usar."],"That's better than nothing. Our tall players can wear them.","É melhor do que nada. Nossos jogadores altos podem usar."],
+["Okay. Well, we messed up, so how can I make it up to you?","Certo. Olha, a gente pisou na bola. Como posso compensar vocês?",["Ask for something.","Peça alguma coisa."],"Could we get some money back, since you made the mistake?","Vocês podem devolver parte do dinheiro, já que o erro foi de vocês?"]
+],
+"end":["You've got it. And take the Rockers shirts, too. You never know, you might start a band!","Pode deixar. E leve também as camisetas Rockers. Vai que vocês montam uma banda!"]
+},
+{
+"title":["Your interview with Dr. Nair","Sua entrevista com a doutora Nair"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["It's the speaking interview at the end of your course. Dr. Nair is your examiner.","É a entrevista oral no fim do curso. A doutora Nair é a sua examinadora."],
+"goal":["Talk about your life, your plans and your opinions, and give reasons.","Fale da sua vida, dos seus planos e das suas opiniões, e dê motivos."],
+"turns":[
+["Hello, come in. To start with, what do you do, and what's a normal day like?","Olá, entre. Para começar, o que você faz, e como é um dia normal?",["Say what you do and describe your day.","Diga o que faz e descreva seu dia."],"I'm a student. I go to school in the morning, and I help my dad in the afternoon.","Sou estudante. Vou à escola de manhã e ajudo meu pai à tarde."],
+["And when you're free, what are you really into? How long have you been doing it?","E no tempo livre, do que você gosta mesmo? Há quanto tempo faz isso?",["Name a free time activity and say since when.","Diga uma atividade e desde quando."],"I'm into drawing. I've been doing it since I was seven, mostly on the bus.","Gosto de desenhar. Faço isso desde os sete anos, principalmente no ônibus."],
+["Lovely. Now, tell me about somebody who's taught you something important.","Que ótimo. Agora, fale de alguém que ensinou uma coisa importante a você.",["Say who it is and what you learned.","Diga quem é e o que aprendeu."],"My aunt, who's a nurse, taught me to listen before I answer.","Minha tia, que é enfermeira, me ensinou a ouvir antes de responder."],
+["Oh, my pen's stopped working. Never mind. What's changed in your neighborhood lately?","Ah, minha caneta parou de funcionar. Não tem problema. O que mudou no seu bairro ultimamente?",["Describe one change and say what you think of it.","Descreva uma mudança e diga o que acha."],"The square's been fixed up, and now people sit there at night. I like it.","A praça foi reformada, e agora o pessoal senta lá à noite. Eu gosto."],
+["All right. If you could live anywhere for a year, where would you go, and why?","Certo. Se pudesse morar em qualquer lugar por um ano, aonde iria, e por quê?",["Choose a place and give a reason.","Escolha um lugar e dê um motivo."],"I'd go to Canada, because I've never seen snow and I could practice my English.","Eu iria para o Canadá, porque nunca vi neve e poderia praticar meu inglês."],
+["Some people say schools should ban phones completely. What's your opinion?","Há quem diga que as escolas deveriam proibir o celular por completo. Qual é a sua opinião?",["Give your opinion with one point for and one against.","Dê sua opinião com um ponto a favor e um contra."],"On the one hand, they distract us. On the other hand, they're useful for research, so I wouldn't ban them completely.","Por um lado, eles distraem. Por outro, são úteis para pesquisar, então eu não proibiria por completo."],
+["I see. And what do you think you'll be able to do in ten years?","Entendo. E o que você acha que vai conseguir fazer daqui a dez anos?",["Make a prediction about yourself.","Faça uma previsão sobre você."],"I hope I'll be able to work abroad, but I'll have to save up first.","Espero conseguir trabalhar fora, mas antes vou ter que juntar dinheiro."],
+["Last one. What advice would you give somebody who's just starting to learn English?","A última. Que conselho você daria a quem está começando a aprender inglês?",["Give advice and explain it.","Dê um conselho e explique."],"I'd tell them to speak from the first day, so that they're not so scared.","Eu diria para falar desde o primeiro dia, para não ter tanto medo."]
+],
+"end":["That's everything. Thank you, I enjoyed that. Now I'm off to find a new pen.","É isso. Obrigada, gostei muito. Agora vou procurar outra caneta."]
+}
+],
+"fluency":{
+"questions":[
+["It's your first day at a new job. What do you need to know?","É o seu primeiro dia num emprego novo. O que você precisa saber?","Who to ask for help, and what time the lunch break is.","A quem pedir ajuda, e a que horas é o intervalo do almoço."],
+["Who do you take after in your family?","A quem você puxou na sua família?","My grandpa, I think. We both talk to dogs on the street.","Ao meu avô, eu acho. Nós dois conversamos com cachorros na rua."],
+["What did your parents make you do when you were little?","O que seus pais obrigavam você a fazer quando era criança?","They made me take out the trash, even when it was raining.","Eles me faziam levar o lixo para fora, até com chuva."],
+["What do you remember doing on your last vacation?","O que você se lembra de ter feito nas últimas férias?","I remember swimming in a river that was much colder than I expected.","Lembro de nadar num rio muito mais frio do que eu esperava."],
+["What would you do if you found a wallet on the bus?","O que você faria se achasse uma carteira no ônibus?","I'd give it to the driver, or look for a name inside.","Eu entregaria ao motorista, ou procuraria um nome dentro."],
+["What did a friend ask you to do recently?","O que um amigo pediu para você fazer recentemente?","She asked me to water her plants and not to tell her mom about the dry one.","Ela me pediu para regar as plantas dela e não contar para a mãe sobre a que secou."],
+["What's something at home that needs fixing?","O que na sua casa está precisando de conserto?","The shower. It only gets hot if you don't want it to.","O chuveiro. Ele só esquenta quando a gente não quer."],
+["Think of a bad day. What had already happened before you even got up?","Pense num dia ruim. O que já tinha acontecido antes mesmo de você se levantar?","My phone had died in the night, so the alarm hadn't gone off.","Meu celular tinha descarregado à noite, então o alarme não tinha tocado."]
+],
+"talk":{
+"topic":["Something I can do now that I couldn't do before","Algo que sei fazer agora e antes não sabia"],
+"points":[
+["What it is","O que é"],
+["Why you couldn't do it before","Por que você não conseguia antes"],
+["How you learned, and who helped","Como aprendeu, e quem ajudou"],
+["What you'll be able to do next","O que vai conseguir fazer depois"]
+],
+"useful":[
+["I used to think I'd never...","Eu achava que nunca..."],
+["What helped me most was...","O que mais me ajudou foi..."],
+["The more I..., the more I...","Quanto mais eu..., mais eu..."],
+["In the end, I managed to...","No fim, consegui..."],
+["Next, I want to be able to...","Depois, quero conseguir..."]
+],
+"model":"A year ago I couldn't ride a bike, and I was thirty-six. I used to tell people that I preferred walking, which was a lie. Then my daughter, who was five, got her first bike and asked me to teach her. I had to say something, so I told her the truth. She wasn't surprised at all. We learned together in a parking lot on Sunday mornings. I fell off much more often than she did, and she always clapped. The more I practiced, the less I looked at my feet. In May I managed to ride all the way to the bakery without stopping. Now I want to be able to turn left without getting off.",
+"modelPt":"Há um ano eu não sabia andar de bicicleta, e tinha trinta e seis anos. Eu dizia para as pessoas que preferia andar a pé, o que era mentira. Aí minha filha, que tinha cinco anos, ganhou a primeira bicicleta e me pediu para ensiná-la. Eu tinha que dizer alguma coisa, então contei a verdade. Ela não ficou nem um pouco surpresa. Aprendemos juntos num estacionamento, nas manhãs de domingo. Eu caía muito mais do que ela, e ela sempre batia palmas. Quanto mais eu treinava, menos olhava para os pés. Em maio consegui ir pedalando até a padaria sem parar. Agora quero conseguir virar à esquerda sem descer."
+}
+}
+}

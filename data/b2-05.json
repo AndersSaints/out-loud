@@ -1,35 +1,90 @@
 {
 "id":"b2-05",
-"can":[["talk about the news and where it comes from","falar sobre notícias e de onde elas vêm"],["report what people say without promising it is true","contar o que dizem sem garantir que é verdade"],["question a story and correct wrong facts","questionar uma história e corrigir fatos errados"]],
+"voices":{"wa":"walter","fm":"nina"},
+"can":[
+["talk about the news and where it comes from","falar sobre notícias e de onde elas vêm"],
+["report what people say without promising it is true","contar o que dizem sem garantir que é verdade"],
+["question a story and correct wrong facts","questionar uma história e corrigir fatos errados"]
+],
+"first":28,
 "words":[
-["headline","manchete","I only read the headline, not the whole article.","the title of a news story, in big letters"],
-["source","fonte","A good reporter always checks the source.","the person or place information comes from"],
-["reporter","repórter","A reporter asked the mayor a difficult question.","a person who finds and tells the news"],
-["viral","viral","The video of the dancing grandpa went viral.","shared by huge numbers of people very fast"],
-["post","postagem; postar","Think twice before you post that photo.","to put something online for others to see"],
-["claim","afirmar; alegação","The ad claims the cream makes you look younger.","to say something is true, maybe without proof"],
-["reveal","revelar","The chef refused to reveal her secret ingredient.","to make something known that was secret"],
-["witness","testemunha","The only witness said the car was blue.","a person who saw what happened"],
-["investigate","investigar","The police will investigate how the fire started.","to look for the facts about something"],
-["victim","vítima","The bank returned the money to the victim.","a person who was hurt or cheated"],
-["suspect","suspeito; desconfiar","The main suspect says he was at the movies.","a person who may have done something wrong"],
-["reliable","confiável","My old car isn't very reliable. It stops when it rains.","that you can trust"],
-["fake","falso","That ticket is fake. The real ones have a number.","not real"],
-["bias","viés, parcialidade","The article shows a clear bias against young drivers.","an unfair preference for one side"],
-["privacy","privacidade","I closed the curtains because I want some privacy.","your right to keep things to yourself"],
-["spread","espalhar; se espalhar","Bad news can spread through a school in minutes.","to reach more and more people"],
-["reaction","reação","Her reaction to the gift was a huge smile.","what you do or say when something happens"],
-["take it with a grain of salt","não levar ao pé da letra, desconfiar","Grandpa says he once met a king, but take it with a grain of salt.","don't believe it completely"],
-["make headlines","virar notícia","The tiny town made headlines when a whale swam up the river.","to be an important story in the news"],
-["according to","segundo, de acordo com","According to the forecast, it will snow tonight.","as somebody or something says"],
-["rumor","boato","There's a rumor that the teacher is leaving.","a story people repeat that may not be true"],
-["arrest","prender; prisão","The police arrested a man for stealing bikes.","to take somebody to the police station by law"],
-["crime","crime","Stealing a phone is a crime.","something that is against the law"],
-["jail","cadeia","The thief spent two years in jail.","the place where people are locked up"],
-["attack","ataque; atacar","The goalkeeper stopped every attack.","an attempt to hurt or beat someone"],
-["war","guerra","My great-grandfather was a cook during the war.","fighting between countries or groups"],
-["president","presidente","The president of our club is only sixteen.","the leader of a country or organization"],
-["security","segurança","Airport security took my scissors.","protection against danger or crime"]
+["headline","manchete","I only read the headline, not the whole article.","the title of a news story, in big letters","Só li a manchete, não a matéria inteira."],
+["source","fonte","A good reporter always checks the source.","the person or place information comes from","Um bom repórter sempre checa a fonte."],
+["reporter","repórter","A reporter asked the mayor a difficult question.","a person who finds and tells the news","Um repórter fez uma pergunta difícil ao prefeito."],
+["viral","viral","The video of the dancing grandpa went viral.","shared by huge numbers of people very fast","O vídeo do vovô dançando viralizou."],
+["post","postagem; postar","Think twice before you post that photo.","to put something online for others to see","Pense duas vezes antes de postar essa foto."],
+["claim","afirmar; alegação","The ad claims the cream makes you look younger.","to say something is true, maybe without proof","O anúncio afirma que o creme faz você parecer mais jovem."],
+["reveal","revelar","The chef refused to reveal her secret ingredient.","to make something known that was secret","A chef se recusou a revelar o ingrediente secreto dela."],
+["witness","testemunha","The only witness said the car was blue.","a person who saw what happened","A única testemunha disse que o carro era azul."],
+["investigate","investigar","The police will investigate how the fire started.","to look for the facts about something","A polícia vai investigar como o incêndio começou."],
+["victim","vítima","The bank returned the money to the victim.","a person who was hurt or cheated","O banco devolveu o dinheiro à vítima."],
+["suspect","suspeito; desconfiar","The main suspect says he was at the movies.","a person who may have done something wrong","O principal suspeito diz que estava no cinema."],
+["reliable","confiável","My old car isn't very reliable. It stops when it rains.","that you can trust","Meu carro velho não é muito confiável. Ele morre quando chove."],
+["fake","falso","That ticket is fake. The real ones have a number.","not real","Esse ingresso é falso. Os verdadeiros têm um número."],
+["bias","viés, parcialidade","The article shows a clear bias against young drivers.","an unfair preference for one side","A matéria mostra um viés claro contra motoristas jovens."],
+["privacy","privacidade","I closed the curtains because I want some privacy.","your right to keep things to yourself","Fechei as cortinas porque quero um pouco de privacidade."],
+["spread","espalhar; se espalhar","Bad news can spread through a school in minutes.","to reach more and more people","Notícia ruim pode se espalhar por uma escola em minutos."],
+["reaction","reação","Her reaction to the gift was a huge smile.","what you do or say when something happens","A reação dela ao presente foi um sorrisão."],
+["take it with a grain of salt","não levar ao pé da letra, desconfiar","Grandpa says he once met a king, but take it with a grain of salt.","don't believe it completely","O vovô diz que uma vez conheceu um rei, mas não leve isso ao pé da letra."],
+["make headlines","virar notícia","The tiny town made headlines when a whale swam up the river.","to be an important story in the news","A cidadezinha virou notícia quando uma baleia subiu o rio nadando."],
+["according to","segundo, de acordo com","According to the forecast, it will snow tonight.","as somebody or something says","Segundo a previsão do tempo, vai nevar hoje à noite."],
+["rumor","boato","There's a rumor that the teacher is leaving.","a story people repeat that may not be true","Tem um boato de que a professora vai sair."],
+["arrest","prender; prisão","The police arrested a man for stealing bikes.","to take somebody to the police station by law","A polícia prendeu um homem por roubar bicicletas."],
+["crime","crime","Stealing a phone is a crime.","something that is against the law","Roubar um celular é crime."],
+["jail","cadeia","The thief spent two years in jail.","the place where people are locked up","O ladrão passou dois anos na cadeia."],
+["attack","ataque; atacar","The goalkeeper stopped every attack.","an attempt to hurt or beat someone","O goleiro defendeu todos os ataques."],
+["war","guerra","My great-grandfather was a cook during the war.","fighting between countries or groups","Meu bisavô foi cozinheiro durante a guerra."],
+["president","presidente","The president of our club is only sixteen.","the leader of a country or organization","O presidente do nosso clube tem só dezesseis anos."],
+["security","segurança","Airport security took my scissors.","protection against danger or crime","A segurança do aeroporto ficou com a minha tesoura."],
+["poison","veneno","The mushroom looked delicious, but it was full of poison.","a substance that can kill or harm you","O cogumelo parecia delicioso, mas estava cheio de veneno."],
+["suspicious","suspeito","A man in sunglasses at midnight? That's a bit suspicious.","making you think something is wrong","Um homem de óculos escuros à meia-noite? Isso é meio suspeito."],
+["gang","gangue, bando","A gang of seagulls stole my fries and didn't even run.","a group that acts together, often badly","Uma gangue de gaivotas roubou minhas batatas fritas e nem fugiu."],
+["smash","quebrar, espatifar","The firefighter had to smash the window to get the baby out.","to break something violently","O bombeiro teve que quebrar a janela para tirar o bebê."],
+["flame","chama","One small flame from the candle, and there go your eyebrows.","the bright moving part of a fire","Uma pequena chama da vela, e lá se vão suas sobrancelhas."],
+["editor","editor","My editor cut the story about my own cat. Too personal, she said.","the person who decides what a paper prints","Minha editora cortou a matéria sobre o meu próprio gato. Pessoal demais, ela disse."],
+["alien","alienígena","My neighbor swears an alien borrowed his lawn mower.","a creature from another planet","Meu vizinho jura que um alienígena pegou o cortador de grama dele emprestado."],
+["military","militar","The roads are closed for a military parade with tanks and trumpets.","connected with the army, navy or air force","As ruas estão fechadas para um desfile militar com tanques e trompetes."],
+["union","sindicato","The bus drivers' union says there will be no buses on Friday.","an organization that defends workers","O sindicato dos motoristas de ônibus diz que não vai ter ônibus na sexta."],
+["march","marcha, passeata","Thousands joined the march for cleaner beaches, many of them in flip-flops.","an organized walk to show opinion","Milhares participaram da marcha por praias mais limpas, muitos de chinelo."],
+["darkness","escuridão","When the power failed, we ate dinner in total darkness and missed our mouths.","the state of having no light","Quando a energia caiu, jantamos na escuridão total e erramos a boca."],
+["column","coluna (de jornal)","Aunt Rosa writes a weekly column about how to get rid of snails.","a regular piece by the same writer","A tia Rosa escreve uma coluna semanal sobre como se livrar de caracóis."],
+["curious","curioso","I'm curious about that locked box. Aren't you?","wanting to know something","Estou curiosa sobre aquela caixa trancada. Você não?"],
+["spy","espião","My little brother thinks he's a spy, but he giggles under the bed.","a person who secretly collects information","Meu irmãozinho acha que é um espião, mas fica dando risadinha debaixo da cama."],
+["identify","identificar","Can you identify the man in this photo, or only his hat?","to say who or what somebody or something is","Você consegue identificar o homem desta foto, ou só o chapéu dele?"],
+["headquarters","sede, quartel-general","The newspaper's headquarters is a huge glass building with one broken elevator.","the main office of an organization","A sede do jornal é um prédio enorme de vidro com um elevador quebrado."],
+["violent","violento","The storm was so violent that our trampoline flew to the next street.","using or showing great force","A tempestade foi tão violenta que nosso pula-pula voou para a rua do lado."],
+["journal","revista científica","The study about sleepy teenagers came out in a medical journal.","a serious magazine about one field","O estudo sobre adolescentes com sono saiu numa revista científica de medicina."],
+["battle","batalha","The battle for the last slice of cake ended with no survivors.","a serious fight","A batalha pela última fatia de bolo terminou sem sobreviventes."],
+["cruel","cruel","Eating ice cream in front of someone with a toothache is just cruel.","causing pain on purpose","Tomar sorvete na frente de quem está com dor de dente é simplesmente cruel."],
+["zone","zona, área","Sorry, you can't park here. It's a school zone.","an area with a special use","Desculpe, não pode estacionar aqui. É zona escolar."],
+["vehicle","veículo","The police asked about my vehicle, so I described my skateboard.","any machine that carries people or things","A polícia perguntou sobre o meu veículo, então descrevi meu skate."],
+["explode","explodir","Don't microwave that egg! It's going to explode.","to burst suddenly with a loud noise","Não ponha esse ovo no micro-ondas! Ele vai explodir."],
+["content","conteúdo","His channel has millions of views, and the only content is him eating soup.","what a video, book or site contains","O canal dele tem milhões de visualizações, e o único conteúdo é ele tomando sopa."],
+["shot","tiro","The witness thought she heard a shot, but it was a balloon.","the firing of a gun, or its noise","A testemunha achou que ouviu um tiro, mas era um balão."],
+["harm","mal, dano","The dog's very old, has three teeth and wouldn't do you any harm.","damage or injury","O cachorro é muito velho, tem três dentes e não faria mal nenhum a você."],
+["intelligence","serviço secreto, inteligência","According to military intelligence, the enemy ship was actually a whale.","secret information, or the people who collect it","Segundo a inteligência militar, o navio inimigo era na verdade uma baleia."],
+["nation","nação","The whole nation stopped to watch the final, even the dentists.","a country and its people","A nação inteira parou para ver a final, até os dentistas."],
+["urgent","urgente","Call me back, it's urgent! I've locked myself on the balcony.","needing attention right now","Me ligue de volta, é urgente! Fiquei trancada na varanda."],
+["constantly","constantemente","That reporter is constantly checking her phone, even while she's asking questions.","all the time","Aquela repórter fica constantemente olhando o celular, até enquanto faz perguntas."],
+["violence","violência","The film has no violence at all, just two hours of people gardening.","actions meant to hurt people","O filme não tem violência nenhuma, só duas horas de gente cuidando do jardim."],
+["political","político","She refused to answer political questions and talked about her cat instead.","connected with government and elections","Ela se recusou a responder perguntas sobre temas políticos e falou do gato."],
+["tragic","trágico","Don't expect a happy ending. It's a tragic love story.","very sad, with death or great loss","Não espere um final feliz. É uma trágica história de amor."],
+["declare","declarar","Do you have anything to declare? Only that I'm exhausted.","to say something officially","Algo a declarar? Só que estou exausta."],
+["upsetting","perturbador, chocante","Some viewers may find these pictures upsetting, said the news, and showed a man cutting spaghetti.","making you unhappy or worried","Algumas pessoas podem achar as imagens perturbadoras, disse o telejornal, e mostrou um homem cortando o espaguete."],
+["unbelievable","inacreditável","Your grandpa drove the tractor to the mall? That's unbelievable!","very hard to accept as true","Seu avô foi de trator até o shopping? Isso é inacreditável!"],
+["invisible","invisível","The thief wasn't invisible. The camera was just switched off.","impossible to see","O ladrão não era invisível. A câmera só estava desligada."],
+["massive","gigantesco","A massive tree fell across the road and blocked all four lanes.","extremely big","Uma árvore gigantesca caiu na pista e bloqueou as quatro faixas."],
+["unknown","desconhecido","I got a text from an unknown number that just said, I saw that.","not known, or not familiar","Recebi uma mensagem de um número desconhecido que só dizia: eu vi."],
+["panic","pânico","There was total panic in the office when someone shouted that there was no more coffee.","sudden fear that stops clear thinking","Houve pânico total no escritório quando alguém gritou que o café tinha acabado."],
+["fact-check","checar os fatos de","Before you share it, fact-check that story about the singing shark.","to make sure information is true","Antes de compartilhar, cheque os fatos dessa história do tubarão cantor."],
+["press conference","coletiva de imprensa","The coach called a press conference just to deny the new haircut was a wig.","a meeting where reporters ask questions","O técnico convocou uma coletiva de imprensa só para negar que o cabelo novo fosse peruca."],
+["false alarm","alarme falso","Everyone ran outside, but it was a false alarm: just burnt toast.","a warning about a danger that isn't there","Todo mundo correu para fora, mas era alarme falso: só uma torrada queimada."],
+["blow out of proportion","fazer tempestade em copo d'água","Newspapers love to blow out of proportion every tiny thing a prince does.","to make something seem much worse than it is","Os jornais adoram fazer tempestade em copo d'água com qualquer coisinha que um príncipe faz."],
+["front page","primeira página","My dog ate the mayor's hat and made the front page.","the first page of a newspaper","Meu cachorro comeu o chapéu do prefeito e saiu na primeira página."],
+["eyewitness account","relato de testemunha","We have an eyewitness account from a lady who saw it all without her glasses.","a story from someone who saw it happen","Temos o relato de uma testemunha ocular: uma senhora que viu tudo sem os óculos."],
+["behind the scenes","nos bastidores","The show looks calm, but behind the scenes everyone is running around.","where the public can't see","O programa parece tranquilo, mas nos bastidores está todo mundo correndo."],
+["stay tuned","não saia daí","Stay tuned: after the break, the parrot that called the police.","keep watching or listening","Não saia daí: depois do intervalo, o papagaio que chamou a polícia."],
+["get the facts straight","apurar direito os fatos","Let's get the facts straight before we accuse the poor mailman.","to make sure what really happened","Vamos apurar direito os fatos antes de acusar o coitado do carteiro."]
 ],
 "chunks":[
 ["Did you see the news?","Você viu a notícia?"],
@@ -42,7 +97,7 @@
 ["Let's set the record straight.","Vamos esclarecer as coisas."]
 ],
 "scene":{
-"place":"The café in the morning. Two reporters are waiting outside the window. Leo reads from his phone in a serious voice.",
+"place":"The café in the morning. Two reporters are waiting in the doorway. Leo reads from his phone in a serious voice.",
 "placePt":"O café de manhã. Dois repórteres esperam do lado de fora da janela. O Leo lê no celular com voz séria.",
 "lines":[
 ["Leo","Headline number one. \"Secret love tape found in harbor café.\"",""],
@@ -68,12 +123,20 @@
 ["Where was the tape really found?",["Under Nina's bed","In the café kitchen","In Arthur's house"],""],
 ["Why is Nina worried about Clara?",["Clara doesn't know about the story.","Clara is a famous singer.","Clara posted the headlines."],""],
 ["How did the word million get into the news?",["Leo said something that a reporter changed.","Arthur showed his bank account.","Nina said it on the radio."],""]
-]},
+]
+},
 "pattern":{
 "name":"It is said that…, He is believed to…",
 "en":"News uses these when nobody wants to say who is talking: It is said that the man is rich. Or start with the person: The man is said to be rich. Use to have + past participle for the past.",
 "pt":"É o nosso \"dizem que\" ou \"acredita-se que\", muito comum em notícias. Há duas formas: It is said that he... ou He is said to... Na segunda, depois do to vem o verbo simples, ou to have mais particípio se o fato é passado. Serve para contar algo sem garantir que é verdade.",
-"table":[["It is said that the house is empty.","Dizem que a casa está vazia."],["He is said to be very rich.","Dizem que ele é muito rico."],["She is believed to live in Brazil.","Acredita-se que ela mora no Brasil."],["They are thought to have left.","Acredita-se que eles foram embora."],["It was reported that nobody was hurt.","Informaram que ninguém se feriu."],["The thief is known to be dangerous.","Sabe-se que o ladrão é perigoso."]],
+"table":[
+["It is said that the house is empty.","Dizem que a casa está vazia."],
+["He is said to be very rich.","Dizem que ele é muito rico."],
+["She is believed to live in Brazil.","Acredita-se que ela mora no Brasil."],
+["They are thought to have left.","Acredita-se que eles foram embora."],
+["It was reported that nobody was hurt.","Informaram que ninguém se feriu."],
+["The thief is known to be dangerous.","Sabe-se que o ladrão é perigoso."]
+],
 "traps":[
 ["Is said that he's rich.","It is said that he's rich.","A frase precisa de um sujeito. Aqui é o it."],
 ["He is said that he lives alone.","He is said to live alone.","Se começa com a pessoa, continue com to e o verbo, sem that."],
@@ -90,12 +153,152 @@
 ["Sharks are known ___ for a very long time.",["to live","living","that they live"]],
 ["The missing dogs are believed ___ together.",["to be","be","that they are"]],
 ["It ___ that this café is over forty years old.",["is said","is saying","said to"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"We were told to stay inside",
+"en":"Verbs like tell, give, show, send and offer can have two objects. In the passive, the person usually goes first and becomes the subject: I was told, she was given, they were shown. Say I was told, never to me was told.",
+"pt":"Em português dizemos me disseram, me deram, me mostraram, com um sujeito escondido. O inglês pega o me e promove a sujeito: I was told, I was given, I was shown. Parece estranho, porque ninguém disse eu, mas é o jeito mais natural. Depois de told, o que mandaram fazer vem com to: we were told to stay inside. Para dar essa ordem, nunca diga was told to us.",
+"table":[
+["We were told to stay inside.","Mandaram a gente ficar dentro de casa."],
+["I was given a case number.","Me deram um número de ocorrência."],
+["She was shown the video twice.","Mostraram o vídeo para ela duas vezes."],
+["He was offered police protection.","Ofereceram proteção policial para ele."],
+["They weren't told the truth.","Não contaram a verdade para eles."],
+["You'll be sent a copy of the report.","Vão te mandar uma cópia do boletim."],
+["Were you asked any questions?","Fizeram alguma pergunta para você?"],
+["The reporters were promised an answer.","Prometeram uma resposta aos repórteres."]
+],
+"traps":[
+["Was told to us to leave the building.","We were told to leave the building.","Quem ouviu a ordem é o sujeito: we were told."],
+["To me was given a ticket.","I was given a ticket.","Me deram é I was given. A frase não começa com to me."],
+["The witness was said to wait outside.","The witness was told to wait outside.","Mandaram a testemunha esperar: told. Said to não serve para dar ordem."]
+],
+"drills":[
+["We ___ told to close all the windows because of the smoke.",["were","have","did"]],
+["A: How did you know about the false alarm? B: I ___ a message by the school.",["was sent","sent to","was send"]],
+["The neighbors were ___ not to panic.",["told","said","telling"]],
+["___ given a reason when they closed the bridge?",["Were you","Did you","Have you"]],
+["The night guard was ___ a photo of the suspect.",["shown","show","showed"]],
+["I ___ never been asked for my ID so many times in one day.",["have","was","am"]],
+["She was ___ a job at the paper the same week she proved the story was fake.",["offered","offer","offers"]],
+["A: Why are the reporters still waiting? B: They were ___ a statement at noon, and it's three.",["promised","promises","promise"]],
+["The drivers got ___ on the highway because of the fog and spent the night there.",["stuck","stick","sticking"]],
+["They must ___ been told the wrong address, because there's no fire here.",["have","had","to have"]],
+["My cousin ___ her phone stolen while she was filming the parade.",["had","did","was"]],
+["If the message looks strange, you ___ to check who sent it. That's what we were taught.",["ought","should","must"]]
+],
+"change":[
+{
+"do":["Start with the person. Use was or were.","Comece pela pessoa. Use was ou were."],
+"items":[
+["They told us to stay calm.",["We were told to stay calm."]],
+["Somebody gave me a false name.",["I was given a false name."]],
+["They showed the jury the message.",["The jury was shown the message.","The jury were shown the message."]]
+]
+},
+{
+"do":["Start with the person, and leave out somebody or they.","Comece pela pessoa, sem somebody nem they."],
+"items":[
+["Somebody has sent Laura a strange letter.",["Laura has been sent a strange letter."]],
+["They will ask you for your name.",["You will be asked for your name.","You will be asked your name."]],
+["Nobody told me anything about it.",["I wasn't told anything about it.","I was told nothing about it."]]
+]
+}
+],
+"oral":{
+"do":["Say it from your side. Start with: I was...","Diga do seu ponto de vista. Comece com: I was..."],
+"items":[
+["They told you to wait.","I was told to wait.","Me mandaram esperar."],
+["They gave you a map.","I was given a map.","Me deram um mapa."],
+["They showed you the exit.","I was shown the exit.","Me mostraram a saída."],
+["They offered you a ride.","I was offered a ride.","Me ofereceram carona."],
+["They asked you to leave.","I was asked to leave.","Pediram para eu sair."],
+["They sent you the video.","I was sent the video.","Me mandaram o vídeo."],
+["They paid you in cash.","I was paid in cash.","Me pagaram em dinheiro."],
+["They warned you about the dog.","I was warned about the dog.","Me avisaram sobre o cachorro."]
+]
+}
+},
+{
+"name":"Only two people even saw it",
+"en":"Only and even usually go just before the word they're about, but in speech they often come before the main verb: I only saw the end. Probably and hardly usually go before the main verb, but after be, will or can. In negatives, probably comes first: probably won't. Hardly means almost not, so don't add not.",
+"pt":"Em português, só e até passeiam pela frase. Em inglês, o mais claro é colar na palavra a que se referem: only Kate saw it é só a Kate viu, e Kate only saw it é a Kate só viu, não fez mais nada. Na fala, muitas vezes only vem antes do verbo mesmo falando de outra palavra, e a voz mostra qual é. Nem sequer é didn't even. Provavelmente não vai é probably won't, com o probably antes da negativa. E hardly já quer dizer quase não, então não leva not.",
+"table":[
+["Only Kate filmed the lights.","Só a Kate filmou as luzes."],
+["Kate only filmed the lights.","A Kate só filmou as luzes, não fez mais nada."],
+["Even the mayor believed it.","Até o prefeito acreditou."],
+["He didn't even call the police.","Ele nem chamou a polícia."],
+["It's probably a false alarm.","Provavelmente é alarme falso."],
+["They probably won't answer.","Provavelmente eles não vão responder."],
+["I could hardly see the car.","Eu mal conseguia ver o carro."],
+["Hardly anybody reads the whole article.","Quase ninguém lê a matéria inteira."]
+],
+"traps":[
+["I didn't even do nothing.","I didn't even do anything.","Depois de didn't vem anything, não nothing: em inglês as duas negativas não se somam."],
+["He won't probably come to the press conference.","He probably won't come to the press conference.","Probably vem antes do won't."],
+["I couldn't hardly hear the announcement.","I could hardly hear the announcement.","Hardly já é negativo. Com couldn't vira negação dupla."]
+],
+"drills":[
+["The photo is so dark that you can ___ see the car.",["hardly","hard","almost not to"]],
+["Everybody fell for that story. ___ my science teacher shared it!",["Even","Too","Ever"]],
+["He's so busy that he didn't ___ look at my evidence.",["even","neither","also to"]],
+["They ___ find the owner of the drone. It's too late now.",["probably won't","won't probably","don't probably will"]],
+["A: Did many people go to the meeting? B: No, ___ anybody.",["hardly","nearly not","only"]],
+["It happened ___ two blocks from here, and I still didn't hear a thing.",["only","ever","so"]],
+["Sorry, I can't tell you more. I ___ know the first part of the story.",["only","even","just not"]],
+["The thief didn't take the laptop or the cash. He took ___ the sandwich.",["only","even","hardly"]],
+["A: Is the news true? B: It's ___ not. Look at the date.",["probably","hardly","even"]],
+["I wasn't ___ near the harbor that night, so don't look at me.",["even","neither","too much"]],
+["We were told ___ to open the door to anyone.",["not","don't","no to"]],
+["She ___ ever watches the news; she says it keeps her awake.",["hardly","hard","only not"]]
+],
+"change":[
+{
+"do":["Put the adverb in its natural place in the sentence: probably.","Coloque probably no lugar natural da frase."],
+"items":[
+["They will cancel the march. Add: probably.",["They will probably cancel the march.","They probably will cancel the march.","Probably they will cancel the march."]],
+["The video is fake. Add: probably.",["The video is probably fake.","The video probably is fake.","Probably the video is fake."]],
+["He won't admit it. Add: probably.",["He probably won't admit it.","Probably he won't admit it."]]
+]
+},
+{
+"do":["Say the same with hardly.","Diga a mesma coisa com hardly."],
+"items":[
+["I almost couldn't sleep.",["I could hardly sleep.","I hardly slept.","I hardly could sleep."]],
+["Almost nobody noticed the smoke.",["Hardly anybody noticed the smoke.","Hardly anyone noticed the smoke."]],
+["We almost never lock the door.",["We hardly ever lock the door."]]
+]
+}
+],
+"oral":{
+"do":["Say: No, he didn't even...","Responda: No, he didn't even..."],
+"items":[
+["Did he call the police?","No, he didn't even call them.","Não, ele nem ligou para a polícia."],
+["Did he read the report?","No, he didn't even read it.","Não, ele nem leu."],
+["Did he check the source?","No, he didn't even check it.","Não, ele nem conferiu."],
+["Did he see the flames?","No, he didn't even see them.","Não, ele nem viu as chamas."],
+["Did he wake up his neighbors?","No, he didn't even wake them up.","Não, ele nem acordou os vizinhos."],
+["Did he apologize to the editor?","No, he didn't even apologize.","Não, ele nem pediu desculpa."],
+["Did he delete the post?","No, he didn't even delete it.","Não, ele nem apagou."],
+["Did he answer the reporter?","No, he didn't even answer her.","Não, ele nem respondeu para ela."]
+]
+}
+}
+],
 "sound":{
 "name":"Words in -ATE",
 "en":"In verbs, -ate sounds like the word eight. In most nouns and adjectives it sounds weak, like it.",
 "pt":"No verbo, diga o final inteiro, como \"êit\": to sépar-êit. Na maioria dos substantivos e adjetivos, o final encolhe para um \"at\" ou \"it\" bem rápido: sép-rit. Termine no t, sem acrescentar \"i\", e não diga \"ati\" como em português.",
-"pairs":[["to estimate","an estimate"],["to separate","separate rooms"],["to graduate","a graduate"],["to duplicate","a duplicate"],["to associate","an associate"],["to moderate","a moderate price"]],
+"pairs":[
+["to estimate","an estimate"],
+["to separate","separate rooms"],
+["to graduate","a graduate"],
+["to duplicate","a duplicate"],
+["to associate","an associate"],
+["to moderate","a moderate price"]
+],
 "say":["I can't estimate it.","We have separate rooms.","She's going to graduate in June.","Don't duplicate the post, separate the facts.","The graduate estimates that she'll need two separate desks."]
 },
 "story":{
@@ -112,11 +315,422 @@
 ["What was the roar, probably?",["The driver's stomach","The dentist's dog","A goose"],""],
 ["Why did the dog look like a lion?",["Because of its haircut","Because he was covered in mud","Because it wore a costume"],""],
 ["How does Bruno feel about it now?",["He loves the attention.","He hides from people.","He stays away from the bakery."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"breaking news",
+"title":"Lights over the harbor",
+"intro":["A radio news reader interrupts the program with a breaking story, and a woman who saw everything is on the line. Find out: what was in the sky?","Um locutor de rádio interrompe a programação com uma notícia de última hora, e uma mulher que viu tudo está na linha. Descubra: o que havia no céu?"],
+"people":{"News reader":"george","Witness":"kate"},
+"before":[
+["witness","testemunha"],
+["balcony","sacada, varanda"],
+["spaceships","naves espaciais"],
+["rehearsal","ensaio"],
+["drone","drone"]
+],
+"lines":[
+["News reader","We interrupt this program with some breaking news. Dozens of people are reporting strange lights over the harbor.",""],
+["News reader","The police say there's no reason to panic. I have a witness on the line. Good evening. What did you see?",""],
+["Witness","Spaceships. Alien spaceships. And I'm not someone who says that sort of thing, okay? I teach people to surf.",""],
+["News reader","I'm sure you're not. Where were you?",""],
+["Witness","On my balcony, hanging up my wetsuit. It was about twenty to ten.",""],
+["News reader","And how many lights were there?",""],
+["Witness","Hundreds. First they were just sort of floating, all white. Then they turned green and made a shape.",""],
+["News reader","What sort of shape?",""],
+["Witness","A fish. A massive fish. It even opened its mouth.",""],
+["News reader","You're certain it wasn't just the lights on the bridge?",""],
+["Witness","Does the bridge swim? Because this thing was swimming.",""],
+["News reader","Fair point.",""],
+["News reader","A fish. Right. Could you hear anything? Engines?",""],
+["Witness","Hardly anything. A kind of buzz, like a fridge. That's what's so creepy. Military helicopters make a racket.",""],
+["News reader","Did anybody else see it?",""],
+["Witness","My neighbor. He was told by his daughter to stay indoors, but he came out in his slippers.",""],
+["News reader","Stay tuned, listeners. The harbor authority has apparently been asked for a statement and hasn't...",""],
+["News reader","Hold on. I've just been handed a note.",""],
+["Witness","Is it from the government?",""],
+["News reader","It's from a company called Bright Night. It says, \"We were given permission to rehearse our drone show tonight.\"",""],
+["Witness","Drones? No. No way.",""],
+["News reader","\"Two hundred drones. The show is for the harbor festival. We're sorry for any alarm.\"",""],
+["Witness","That is exactly what they'd want us to think.",""],
+["News reader","Who would, exactly?",""],
+["Witness","The aliens! Or the company! I saw that fish look at me.",""],
+["News reader","I'm afraid it's been programmed to look at everybody.",""],
+["News reader","It says the fish is the symbol of the festival. It was on all the posters.",""],
+["Witness","I don't read posters!",""],
+["Witness","So it's a false alarm. Great. I rang my mum in Perth. I told her I loved her.",""],
+["News reader","Well, that's hardly a waste.",""],
+["Witness","She asked if I needed money.",""],
+["News reader","There's a little more here. \"The rehearsal finished at nine fifteen, and the drones were packed away.\"",""],
+["Witness","Nine fifteen? I told you. I came out at twenty to ten.",""],
+["News reader","Are you quite sure about the time?",""],
+["Witness","Positive. My washing machine had just beeped.",""],
+["News reader","Ah. There's one more sentence. \"We are still looking for one drone, last seen heading towards Palm Street.\"",""],
+["Witness","I live on Palm Street.",""],
+["News reader","Do you, now?",""],
+["Witness","One drone. I saw hundreds of lights. You can't turn one drone into hundreds.",""],
+["News reader","No, you can't. Unless, perhaps, you got the time wrong by half an hour or so?",""],
+["Witness","My washing machine doesn't lie.",""],
+["News reader","We'll try to get the facts straight and come back to you. Meanwhile, the weather.",""],
+["Witness","Wait, something's tapping on my window.",""]
+],
+"gist":[
+["What does the witness first think she saw?",["Visitors from another planet","Soldiers training at night","Fireworks for a holiday"],"O que a testemunha acha primeiro que viu?"],
+["How does the story end?",["With part of it still unexplained","With the witness admitting a joke","With the company denying everything"],"Como a história termina?"]
+],
+"detail":[
+["What was the witness doing when she saw the lights?",["Hanging up her wetsuit","Teaching a surfing class","Walking by the harbor"],"O que a testemunha estava fazendo quando viu as luzes?",2,4],
+["What did the lights do?",["They formed an animal","They landed on the water","They flashed and vanished"],"O que as luzes fizeram?",5,11],
+["Why did the quietness seem strange to her?",["Army aircraft are usually very loud","The whole street was usually noisy","She could hardly hear her neighbor"],"Por que o silêncio pareceu estranho para ela?",12,15],
+["What does the company's note explain?",["It was practicing for a show","It was testing for the police","It was filming an advertisement"],"O que o recado da empresa explica?",17,22],
+["What did her mother ask her?",["Whether she was short of money","Whether she was coming home","Whether she had called the police"],"O que a mãe dela perguntou?",28,30],
+["Why isn't the witness satisfied?",["Her sighting was after the show ended","The company's address is on her street","She saw the drones being packed away"],"Por que a testemunha não está satisfeita?",31,38]
+],
+"catch":[
+[1,"on the line"],
+[6,"sort of"],
+[17,"I've just been"],
+[22,"they'd want us"],
+[34,"had just beeped"],
+[42,"something's tapping on"]
+],
+"fast":[
+[6,"sort of","sór-da","Sort of soa como sór-da: o t fica parecido com um r bem rápido, e o of vira só um a fraco."],
+[17,"Hold on","houl-don","O d de hold gruda em on."],
+[33,"quite sure","kuait-chor","O t de quite quase não se solta antes do sh de sure."]
+],
+"talk":[
+["Have you ever seen or heard something you couldn't explain? What happened?","","Once I saw a row of lights moving across the sky at my uncle's farm. Everyone ran outside, and my cousin was sure they were military planes. Later we fact-checked it and found out they were satellites. I was a little disappointed, to be honest.",""],
+["If you saw something unbelievable, what would you do before telling people?","","First I'd try to film it, although my videos are usually terrible. Then I'd ask somebody else what they could see, without telling them what I thought. And I'd check the local news, so I didn't cause a panic over a balloon.",""]
+]
+},
+{
+"kind":"documentary",
+"title":"The night the river rose",
+"intro":["In a short documentary, a calm voice tells what happened in a small river town when a play on the radio was taken as real news. Find out: what happened the following spring?","Num pequeno documentário, uma voz calma conta o que aconteceu numa cidadezinha à beira de um rio quando uma peça de rádio foi confundida com notícia de verdade. Descubra: o que aconteceu na primavera seguinte?"],
+"people":{"Narrator":"walter"},
+"before":[
+["flood","enchente"],
+["dam","barragem"],
+["to announce","anunciar"],
+["porch","varanda da frente"],
+["upstairs","no andar de cima"]
+],
+"lines":[
+["Narrator","The town was called Miller's Bend. It had one bridge, one school and about two thousand people, and nearly all of them owned a radio.",""],
+["Narrator","One evening in March, nineteen forty-nine, the local station put on a play about a flood. It was called \"The Night the River Rose.\"",""],
+["Narrator","Listeners were told it was a play. It was announced once, at eight o'clock, just before the music.",""],
+["Narrator","The trouble is, at eight o'clock most of Miller's Bend was still washing the dishes.",""],
+["Narrator","So at ten past eight, people switched on and heard a man shouting, \"The dam has broken! I can see the water from here!\"",""],
+["Narrator","He sounded exactly like the man who read the weather. In fact, he was the man who read the weather.",""],
+["Narrator","And the real river had been high all week. Everybody had been looking at it on the way to work.",""],
+["Narrator","So they didn't stop to ask questions. Would you?",""],
+["Narrator","Mrs. Dora Evans carried twelve chickens upstairs to her bedroom. A barber drove his family to the top of Cherry Hill with a mattress on the roof.",""],
+["Narrator","The school principal rang the bell. One farmer was told by his wife to save the good furniture, and he saved the cow.",""],
+["Narrator","He put her on the porch. She stayed there until Friday.",""],
+["Narrator","People tried to phone the station, but there was only one operator, and she had already gone up the hill.",""],
+["Narrator","The play lasted half an hour. Not one drop of water came out of that river.",""],
+["Narrator","When the truth came out, people were furious. The station was forced to apologize, every night, for a week.",""],
+["Narrator","The weather man couldn't even buy bread without somebody asking him if his socks were dry.",""],
+["Narrator","You'd think that's the funny story, and the town told it that way all year. But there's a second part.",""],
+["Narrator","The following April it rained for nine days. And late one night, the weather man came on the air.",""],
+["Narrator","He said the water was coming over the bank, and everyone on Front Street should leave immediately.",""],
+["Narrator","This time there was no music and no play. He said so. He said it twice.",""],
+["Narrator","And a great many people smiled, turned him off and went to bed.",""],
+["Narrator","They'd been fooled once, and they weren't going to be fooled twice.",""],
+["Narrator","Only the farmer's wife believed him. She'd lost her porch to that cow, and she wasn't taking any chances.",""],
+["Narrator","She went from door to door in her nightgown, banging a pan. Some people only got up to tell her to be quiet, and saw the water.",""],
+["Narrator","Everybody got out. Front Street was under three feet of mud for a month.",""],
+["Narrator","My grandmother lived at number six. She always said she didn't believe a word on the radio after that.",""],
+["Narrator","She said it every evening, as she turned it on.",""]
+],
+"gist":[
+["How does the narrator tell the story?",["With humor first, and then a serious turn","With anger at the people at the station","With doubt that any of it ever happened"],"Como o narrador conta a história?"],
+["What was the bad effect of the play later?",["People ignored a real warning","People stopped buying radios","People moved away from the river"],"Qual foi o efeito ruim da peça mais tarde?"]
+],
+"detail":[
+["Why did so many people miss that it was a play?",["It was only announced before they tuned in","It was announced by someone they didn't know","It was announced after the story had finished"],"Por que tanta gente não percebeu que era uma peça?",2,4],
+["What made the story especially easy to believe?",["The voice and the state of the river","The bell and the sound of the water","The bridge and the lights going out"],"O que tornou a história especialmente fácil de acreditar?",5,7],
+["What did the farmer save?",["An animal","His furniture","Some chickens"],"O que o fazendeiro salvou?",8,10],
+["What happened to the station afterwards?",["It had to say sorry several nights","It was closed down for one week","It had to pay for damaged things"],"O que aconteceu com a rádio depois?",13,14],
+["What did many people do when the real warning came?",["They went to sleep","They drove up the hill","They phoned the station"],"O que muita gente fez quando veio o aviso de verdade?",16,20],
+["How did people find out the water was really coming?",["A woman woke them up with a pan","The school bell rang all night long","The weather man knocked on doors"],"Como as pessoas descobriram que a água estava mesmo vindo?",21,23]
+],
+"catch":[
+[2,"was announced"],
+[6,"had been looking"],
+[11,"had already gone"],
+[14,"couldn't even"],
+[18,"He said so"],
+[20,"They'd been"]
+],
+"fast":[
+[6,"had been","hâd-bin","O h de had fica fraco no meio da frase, e been soa como bin."],
+[25,"turned it on","târn-di-don","O ed de turned e o t de it viram sons rápidos que grudam na vogal seguinte."],
+[4,"switched on","suítch-ton","O ed de switched soa como t e gruda em on."]
+],
+"talk":[
+["Why do you think people believed the play? Would it happen today?","","They heard a voice they trusted, and the river was already high, so it fitted what they expected. I think it happens even more today. A video gets shared thousands of times, and people hardly ever check who made it before they panic.",""],
+["Have you ever ignored a warning because an earlier one was wrong?","","Yes, at school the fire alarm went off by mistake three times in one month. The fourth time, nobody even stood up until the teacher shouted. It was a drill, luckily, but we got a twenty-minute lecture, and we deserved it.",""]
+]
+}
+],
+"reading":{
+"kind":"article",
+"title":"The shark that took the subway",
+"voice":"grace",
+"text":[
+["You have almost certainly seen it. A subway station is filled with brown water up to the third step, commuters stand on the stairs holding their shoes, and in the middle of the picture, as calm as you please, a gray fin and the dark shape of a very large shark. \"Line two, this morning,\" says the caption. \"Stay safe, everyone.\"",""],
+["By lunchtime last Tuesday it had been shared more than two hundred thousand times. By Wednesday morning it was on page five of the Morning Courier, a newspaper that has been printed in this city for ninety years. I spent three days finding out how it got there.",""],
+["I am not going to laugh at anyone who believed it. I wanted to understand it. Who made the picture, what gives it away, and how does something like this travel from a phone to a printed page without anybody stopping it?",""],
+["The first thing to say is that there really was a flood. Heavy rain closed two stations, and several people were told to leave the platforms. That part is true, and it is the reason the rest was so easy to believe.",""],
+["The shark is another matter. Look at the water around the fin. A large animal moving through a station would push waves against the walls, but the surface is as flat as a table. The people on the stairs are not even looking at it. And the light on the shark comes from above and is slightly blue, while everything else in the station is yellow.",""],
+["A simple image search did the rest. The station photograph was taken during a different flood, seven years ago, by a passenger who had no idea it was being used again. The shark comes from a tourist's picture of an aquarium. Someone cut it out, turned it around and placed it in the water.",""],
+["That someone turned out to be a nineteen-year-old design student named Lucas. He was easy to find, because he had posted it first, to a group of eight friends, with the words \"my commute.\" He showed me the original message and the time on it. \"I only made it because I was late for class and needed an excuse,\" he said. One of the eight friends sent it on without the joke.",""],
+["From then on, nobody who shared it invented anything. They simply added something. One account added \"this morning.\" Another added the name of the line. A third wrote that the station had been evacuated. Each addition made the story sound as though it came from somebody who had been there.",""],
+["Soon the story had a life of its own. A radio listener called to say that a cousin had seen the animal. A restaurant near the station offered a free soup to anyone who had escaped it. By mid-afternoon the company that runs the subway had received sixty calls, and one woman wanted to know whether it was safe to send her son to school by train.",""],
+["So how did the Courier fall for it? The editor, Susan Turner, agreed to explain, which is to her credit. A junior reporter had thirty minutes before the page closed. He saw the picture on three different news sites and took that as three confirmations. In fact all three had copied it from the same account. Nobody telephoned the subway company. Nobody asked who had taken it.",""],
+["\"We didn't check it, we counted it,\" Ms. Turner said. She has since introduced a rule: no photograph from the internet is printed until someone can name the person who took it.",""],
+["It would be comforting to say that only careless people are caught. I don't believe it. I sent the picture to my own sister before I looked at it properly. I didn't even read the caption twice. It was upsetting, it was about my city and it took one second to pass on.",""],
+["So before you share the next unbelievable thing, ask where it was before it reached you. If the answer is \"everywhere,\" that is not an answer.",""],
+["The Courier printed its correction on Thursday, on page fourteen. So far the online version has been shared forty times. Lucas, meanwhile, has been offered two summer jobs.",""]
+],
+"before":[
+["fin","barbatana"],
+["caption","legenda"],
+["commuters","passageiros do dia a dia"],
+["aquarium","aquário"],
+["evacuated","evacuada"],
+["correction","correção, errata"]
+],
+"gist":[
+["What does the article investigate?",["How a made-up picture came to be treated as news","How a dangerous animal ended up in a flooded station","How the city failed to prepare for the heavy rain"],"O que a reportagem investiga?"],
+["What is the writer's view of people who are fooled?",["It can happen to anyone, the writer included.","It mostly happens to people who are careless.","It is the fault of newspapers and nobody else."],"Qual é a opinião do autor sobre quem é enganado?"]
+],
+"detail":[
+["Why did people find the picture easy to believe?",["Part of the story had actually happened.","Sharks had been seen in the harbor before.","The subway company had posted a warning."],"Por que as pessoas acreditaram tão facilmente na imagem?",3],
+["Which clue suggests that the shark was added later?",["The water is not moving as it should.","The fin is too small for such a big animal.","The people on the stairs are pointing at it."],"Qual pista sugere que o tubarão foi colocado depois?",4],
+["What was Lucas's reason for making the picture?",["He wanted to explain why he hadn't arrived on time.","He wanted to show his teacher what he had learned.","He wanted to see how many strangers he could fool."],"Qual foi o motivo do Lucas para fazer a imagem?",6],
+["What happened as the picture traveled?",["Small details made it seem more real.","People gradually changed the image itself.","Most people added that it was a joke."],"O que aconteceu enquanto a imagem circulava?",7],
+["What was wrong with the reporter's three sources?",["They were really only one.","They were all written by Lucas.","They all belonged to the subway company."],"Qual era o problema com as três fontes do repórter?",9],
+["What does Ms. Turner mean by \"we counted it\"?",["They took the number of copies as proof.","They only cared how popular it was with readers.","They calculated the size of the shark from the photo."],"O que a sra. Turner quer dizer com \"nós contamos\"?",10],
+["Why does the writer mention page fourteen and forty shares?",["To show that the truth traveled far less than the joke","To show that the newspaper refused to admit the error","To show that readers had stopped buying the Courier"],"Por que o autor menciona a página catorze e os quarenta compartilhamentos?",13]
+],
+"truth":[
+["Two subway stations were shut because of the rain.","","true","Heavy rain closed two stations."],
+["Lucas used a photo of the station that he had taken himself.","","false","It was taken seven years ago by a passenger."],
+["The junior reporter lost his job because of the mistake.","","not said","The text says nothing about what happened to him."],
+["The writer passed the picture on to a relative.","","true","The writer sent it to a sister before looking at it properly."],
+["The correction became as popular as the original picture.","","false","It was shared forty times, compared with over two hundred thousand."]
+],
+"guess":[
+["as flat as",4,["completely smooth, like","much deeper than","dirty in the same way as"]],
+["excuse",6,["reason given to avoid blame","story written for a class","ticket for a late train"]],
+["confirmations",9,["pieces of proof that something is true","requests to publish a story","questions from worried readers"]],
+["comforting",11,["making us feel better","hard to understand","likely to cause a fight"]]
+],
+"talk":[
+["Have you ever shared something that turned out to be false?","","I have, unfortunately. Last year I forwarded a message saying that school was canceled because of a storm. I didn't even check who had written it. It was from another city! My mother almost didn't go to work because of me, so now I always look for the source.",""],
+["Should people be punished for making fake pictures as a joke?","","Not if it's clearly a joke between friends. Lucas probably didn't mean any harm. But if somebody makes a fake picture to scare people or make money, that's different. I think the problem is that a joke can lose its context in seconds, and then nobody knows.",""]
+]
+},
+"writing":{
+"kind":"report",
+"title":["What I saw outside the market","O que eu vi na frente do mercado"],
+"situation":["A shopping cart rolled into a parked car. Victor Diaz saw part of it, and the police ask him for a written witness report.","Um carrinho de supermercado desceu rolando e bateu num carro estacionado. O Victor Diaz viu parte da cena, e a polícia pede a ele um relato escrito de testemunha."],
+"model":[
+["Say who you are, when and where.","Diga quem você é, quando e onde.","Witness report by Victor Diaz. On Saturday, May 4th, at about 11:20 in the morning, I was waiting at the bus stop opposite the Green Street market."],
+["Describe only what you saw.","Descreva só o que você viu.","I saw a woman leave a full shopping cart at the top of the parking lot while she answered her phone. Then I checked the bus times. When I looked up, the cart was rolling fast. It hit the back door of a parked white car, leaving a long scratch."],
+["Say what you heard.","Diga o que você ouviu.","I heard a loud bang, and then a man shouted, \"Who did that?\" The woman answered that a boy on a bike had pushed the cart."],
+["Separate your guesses from the facts.","Separe os palpites dos fatos.","I did not see anyone touch it. A boy did ride past, but he was at least five meters away. I think the wind or the slope probably moved the cart, although I cannot be sure."],
+["Add what you did not see and how to reach you.","Acrescente o que você não viu e como falar com você.","I was reading the bus times when it began to move, so I cannot say how it started. I can be contacted at the phone number on this form."]
+],
+"modelPt":"",
+"phrases":[
+["At about..., I was... when...","Por volta das..., eu estava... quando..."],
+["I saw someone leave / push / take...","Vi alguém deixar / empurrar / pegar..."],
+["I heard someone shout...","Ouvi alguém gritar..."],
+["I did not actually see...","Na verdade, não vi..."],
+["It looked as if...","Parecia que..."],
+["I think..., but I cannot be sure.","Acho que..., mas não tenho certeza."],
+["From where I was standing, ...","De onde eu estava, ..."],
+["I was told later that...","Depois me disseram que..."]
+],
+"correct":[
+["I was in the bus stop.",["I was at the bus stop."],"No ponto de ônibus é at the bus stop."],
+["I saw the man to open the door.",["I saw the man open the door.","I saw the man opening the door."],"Depois de see + pessoa, o verbo vem sem to ou com -ing."],
+["When I arrived, the driver already left.",["When I arrived, the driver had already left.","When I arrived, the driver had left already.","When I arrived, the driver already had left.","The driver had already left when I arrived."],"O que aconteceu antes de outra ação no passado vai no past perfect."],
+["The police is asking for witnesses.",["The police are asking for witnesses."],"Police é sempre plural em inglês."],
+["The driver was stolen his bag.",["The driver had his bag stolen.","The driver's bag was stolen.","Someone stole the driver's bag.","The driver's bag got stolen.","The driver got his bag stolen.","The driver was robbed of his bag.","The driver's bag has been stolen."],"Quem é roubado não vira sujeito de stolen. A coisa é que é stolen."],
+["I didn't see nothing strange.",["I didn't see anything strange.","I saw nothing strange."],"Uma negação basta: didn't ... anything ou saw nothing."]
+],
+"change":[
+{
+"do":["Put it in the passive. Start with: I was...","Passe para a voz passiva. Comece com: I was..."],
+"items":[
+["They told me to wait.",["I was told to wait."]],
+["An officer gave me a form.",["I was given a form by an officer.","I was given a form."]],
+["They showed me a photo.",["I was shown a photo."]]
+]
+},
+{
+"do":["Add the word in its natural place.","Acrescente a palavra no lugar natural da frase."],
+"items":[
+["I saw the end of it. Add only.",["I only saw the end of it.","I saw only the end of it."]],
+["I didn't hear the driver. Add even.",["I didn't even hear the driver."]],
+["He did not notice me. Add probably.",["He probably did not notice me.","He probably didn't notice me."]]
+]
+}
+],
+"plan":[
+["When and where were you, and what were you doing?","Quando e onde você estava, e o que estava fazendo?"],
+["What did you see with your own eyes, in order?","O que você viu com os próprios olhos, em ordem?"],
+["What did you only hear or hear about?","O que você só ouviu ou ouviu falar?"],
+["What are you guessing, and what did you miss?","O que é palpite seu, e o que você perdeu?"]
+],
+"task":["You saw a small accident at school, at a gym or at work: something fell, spilled or broke, and people disagree about why. Write your witness report.","Você viu um pequeno acidente na escola, na academia ou no trabalho: algo caiu, derramou ou quebrou, e as pessoas discordam sobre o motivo. Escreva seu relato de testemunha."],
+"length":[140,190],
+"use":["At about","I saw","I heard","I did not see","probably"],
+"check":[
+["Are the time and the place in the first two sentences?","A hora e o lugar estão nas duas primeiras frases?"],
+["Can the reader tell what you saw from what you guessed?","Dá para separar o que você viu do que é palpite?"],
+["Is everything in the order it happened?","Tudo está na ordem em que aconteceu?"],
+["Did you leave out angry or funny comments?","Você deixou de fora comentários irritados ou engraçados?"],
+["Did you say what you could not see?","Você disse o que não conseguiu ver?"]
+],
+"sample":"Report by Sofia Adams.\n\nOn Tuesday, at about 12:40, I was sitting at the table next to the drinks counter in the school cafeteria. I saw a boy from the other class walk past with a tray. At the same moment, Mr. Evans opened the storeroom door behind him. The boy stepped to one side, and the large water bottle on the counter fell to the floor. The lid came off, and the water reached the next two tables.\n\nI heard someone say, \"He did that on purpose!\" I do not agree. He was looking at the door, not at the counter, and he even tried to catch the bottle. The bottle was probably too close to the edge before he got there, but I did not see who put it there. I did not see whether the door actually touched him either, because a chair was in the way.\n\nAfterwards, I helped to dry the floor. I was told later that two phones had gotten wet. Mine was one of them.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The camera on the train","A câmera no trem"],
+"partner":"walter",
+"name":"Officer",
+"place":["You're at a police counter in a foreign city. Your camera disappeared from your train seat.","Você está no balcão de uma delegacia numa cidade estrangeira. A sua câmera sumiu do assento do trem."],
+"goal":["Report it, and keep what you know apart from what you guess.","Registre a ocorrência e separe o que você sabe do que você imagina."],
+"swap":["Call the next person, say the line is long, and ask what happened.","Ask for the exact time it happened.","Ask where they were when it disappeared, probably away from their seat.","Say five minutes is enough, and ask if they saw the thief.","Ask if anyone near the seat acted strangely before they left.","Ask them to describe the camera, including any special detail.","Say you heard the train's security cameras were broken. Ask what they want.","Agree, and before printing, ask them to state only what they know for sure.","Praise the facts, ask for a signature, and say to check email tonight."],
+"turns":[
+["Next! I've got a lot of people waiting, so let's be quick. What happened?","",["Say what was taken and where.",""],"My camera was taken from my seat on the train this morning.",""],
+["What time was this? Exactly, if you can.","",["Give a time and say how sure you are.",""],"It must have been around ten fifteen. I know we'd just left the second station.",""],
+["And where were you when it vanished? Not in your seat, I take it.","",["Explain where you were and for how long.",""],"I'd gone to get a coffee. I was only away for about five minutes.",""],
+["That's plenty of time. Did you see anyone take it?","",["Say honestly what you saw or didn't see.",""],"No, I didn't see anyone take it. I only noticed it was gone when I sat down.",""],
+["Anybody near your seat behaving in a suspicious way before you left?","",["Describe someone, or say there was nobody.",""],"There was a man in a gray jacket across the aisle, but I can't say he did anything.",""],
+["Can you identify the camera? Anything that makes it yours?","",["Describe it, including one special detail.",""],"It's small and black, and there's a scratch on the back and a red strap.",""],
+["Right. I was told the security cameras on that train weren't working. So what do you want me to do?","",["Ask for something: a report number, a check at a station.",""],"Could you give me a copy of the report for my insurance, and ask at the last station?",""],
+["I can manage that. Before I print it, tell me in one go what you're certain of.","",["Sum up only the facts.",""],"I had it when we left, I went for a coffee, and when I got back it wasn't there.",""]
+],
+"end":["Good. Facts only, I like that. Sign here, and check your email tonight.",""]
+},
+{
+"title":["Ten minutes to air","Dez minutos para entrar no ar"],
+"partner":"maya",
+"name":"Maya",
+"place":["You're in a radio newsroom. You and Maya have heard that the old fish market will be closed tomorrow, but nobody has confirmed it.","Você está na redação de uma rádio. Você e a Maya ouviram que o velho mercado de peixe vai fechar amanhã, mas ninguém confirmou."],
+"goal":["Argue for waiting or for publishing, and sum up what's really known.","Defenda esperar ou publicar e resuma o que se sabe de verdade."],
+"swap":["Say ten minutes remain and the fish market story is huge. Ask whether to broadcast it.","Say your only source is a woman working at a stall. Ask what she said.","Ask if she showed you any proof.","Warn that the newspaper may print it tomorrow. Ask if being second is okay.","Agree, and ask if there is time to phone someone else.","Say you called and were told to wait until the noon press conference. Ask what next.","Say every choice is risky. Ask the worst result of their plan.","Ask for a two-sentence summary of what you both really know.","Say that is clear. Tell them to call city hall while you slowly read the weather."],
+"turns":[
+["Ten minutes to air, and this fish market story is massive. Do we run it or not?","",["Give your first opinion.",""],"I think we should wait. We haven't confirmed it yet, and people could panic.",""],
+["Hmm. All we've got is a woman from one of the stalls, right? What exactly did she say?","",["Report what she told you, or say you aren't sure.",""],"She told us she'd been shown a letter, and that all the stalls would have to close.",""],
+["And did she actually show us anything?","",["Admit she didn't, and say why that matters.",""],"No, we haven't seen it, so we don't even know who wrote it.",""],
+["The newspaper might have it on the front page tomorrow. Do you want to be second?","",["Answer her pressure.",""],"Honestly, I'd rather be second than wrong. We can't take it back once it's out.",""],
+["Fair. Is there anybody we can still call in the next few minutes?","",["Suggest who to call and what to ask.",""],"We could call the city office and just ask whether the market's going to be open tomorrow.",""],
+["I just tried. I was told to wait for a press conference at noon. Now what?","",["Propose what to say or not say on air.",""],"Maybe we only say that we're checking a report, and that people should stay tuned.",""],
+["Hmm. Whatever we say, or don't say, there's a risk. What's the worst that could happen with your plan?","",["Name the risk, then defend your plan or change it.",""],"People might start a rumor, so let's not name the market until we get the facts straight.",""],
+["Okay, sum it up for me. What do we really know, in two sentences?","",["Separate what's known from what isn't.",""],"We only know that one person says the market will close. Nobody official has confirmed it.",""]
+],
+"end":["That's clear enough for me. You chase city hall, I'll read the weather slowly.",""]
+}
+],
+"fluency":{
+"questions":[
+["Where do you usually hear big news first?","","From my aunt. She sends it before anything has really happened.",""],
+["Have you ever sent on something that turned out to be fake?","","Once, about free concert tickets. My cousins still remind me.",""],
+["Do you read the whole article or only the headline?","","Only the headline, if I'm honest, unless it's about somewhere I know.",""],
+["Who do you trust when you want to know if something's true?","","A friend who checks everything. It's annoying, but she's usually right.",""],
+["Is there any kind of news you avoid on purpose?","","Violent stories before bed. I can't do anything about them at midnight.",""],
+["Would you like to be a journalist?","","I'd love the interviews, but I couldn't work with a deadline every single day.",""],
+["Have you ever seen something newsworthy happen right in front of you?","","A cow walked into a bakery. It didn't even make the local paper.",""],
+["What would you put on the front page if you could choose?","","Something good that took ten years, like a river getting clean again.",""]
+],
+"talk":{
+"topic":["A story I believed and later found out was false","Uma história em que acreditei e depois descobri que era falsa"],
+"points":[
+["What the story was","Qual era a história"],
+["Who told you and why you believed it","Quem contou e por que você acreditou"],
+["How you found out","Como você descobriu"],
+["What you felt or changed afterwards","O que você sentiu ou mudou depois"]
+],
+"useful":[
+["Everybody on my street knew that...","Todo mundo na minha rua sabia que..."],
+["He was said to be...","Diziam que ele era..."],
+["I was completely sure.","Eu tinha certeza absoluta."],
+["It turned out that...","No fim, descobri que..."],
+["I should've got the facts straight.","Eu devia ter conferido os fatos."]
+],
+"model":"When I was ten, back home in Belo Horizonte, I spent a whole summer watching a spy. The spy lived across the street. He went out only at night, he wore a long coat even when it was hot, and he carried a huge black case. My friend's brother told us there were secret machines inside. We were told never to look him in the eye. So naturally I kept a notebook. Nine forty, spy leaves. Two fifteen, spy returns, looks tired. One evening my mother found the notebook and didn't even laugh. She just took me by the hand, crossed the street and rang his bell. He opened the case on the kitchen table. It was a tuba. He played with a dance band, and the coat was part of the uniform. He offered to teach me. I still play, badly, and only at reasonable hours.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"A rumor about your school is going around. Tell a friend what people are saying and whether you believe it.","pt":"Está rolando um boato na sua escola. Conte a um amigo o que dizem e se você acredita.","ask":["Have you heard the news about the school?","Where did you get that from?","Do you think it's true?"],"model":"Yes! It's said that the school is going to start at ten next year. According to a post in our group, the president of the parents' association wants it. But I'd take it with a grain of salt. The source is Lucas, and he isn't very reliable. Last month he claimed we had no exams. I asked a teacher about it and she didn't reveal anything. I don't want to spread a rumor, so let's wait for something official. If it's true, it'll make headlines anyway."},
-"adult":{"task":"Talk about a news story that turned out to be wrong or doubtful.","pt":"Fale sobre uma notícia que se mostrou errada ou duvidosa.","ask":["What's in the news these days?","How do you know if a source is reliable?","Have you ever believed a fake story?"],"model":"Last month there was a story that went viral about a famous bakery near my house. The headline claimed that customers had become ill. Everyone shared it, including me. Then a reporter investigated and found no witness and no victim. It was a fake post by a rival. Now I check the source first. If only one page is reporting it, I take it with a grain of salt. I also look for bias, because some sites attack anyone they don't like. These days I react more slowly."},
+"teen":{
+"task":"A rumor about your school is going around. Tell a friend what people are saying and whether you believe it.",
+"pt":"Está rolando um boato na sua escola. Conte a um amigo o que dizem e se você acredita.",
+"ask":["Have you heard the news about the school?","Where did you get that from?","Do you think it's true?"],
+"model":"Yes! It's said that the school is going to start at ten next year. According to a post in our group, the president of the parents' association wants it. But I'd take it with a grain of salt. The source is Lucas, and he isn't very reliable. Last month he claimed we had no exams. I asked a teacher about it and she didn't reveal anything. I don't want to spread a rumor, so let's wait for something official. If it's true, it'll make headlines anyway."
+},
+"adult":{
+"task":"Talk about a news story that turned out to be wrong or doubtful.",
+"pt":"Fale sobre uma notícia que se mostrou errada ou duvidosa.",
+"ask":["What's in the news these days?","How do you know if a source is reliable?","Have you ever believed a fake story?"],
+"model":"Last month there was a story that went viral about a famous bakery near my house. The headline claimed that customers had become ill. Everyone shared it, including me. Then a reporter investigated and found no witness and no victim. It was a fake post by a rival. Now I check the source first. If only one page is reporting it, I take it with a grain of salt. I also look for bias, because some sites attack anyone they don't like. These days I react more slowly."
+},
 "role":["a person who read a wild headline about their own street","a reporter who has a few wrong facts","correct the facts, ask about sources and protect somebody's privacy"]
 },
-"write":["Write a short post correcting a rumor.","Escreva uma postagem curta corrigindo um boato.","Hi everyone. You may have seen a post claiming that our neighborhood market is closing forever. It's also said that the owner has been arrested. Neither story is true. According to the owner herself, the market is closed for two weeks because the roof is being repaired. Nobody has committed any crime. Please don't share the first post, because rumors like this spread fast and hurt real people. Check the source before you post. The market reopens on the 14th."]
+"write":["Write a short post correcting a rumor.","Escreva uma postagem curta corrigindo um boato.","Hi everyone. You may have seen a post claiming that our neighborhood market is closing forever. It's also said that the owner has been arrested. Neither story is true. According to the owner herself, the market is closed for two weeks because the roof is being repaired. Nobody has committed any crime. Please don't share the first post, because rumors like this spread fast and hurt real people. Check the source before you post. The market reopens on the 14th."],
+"book":{
+"book":"The Weather Station",
+"chapter":"Around the edges",
+"voice":"leo",
+"sofar":["Jack learned that the old box he had repaired sends its recording when the power fails. Then Dr. Adams came in and didn't see him in full daylight.","O Jack descobriu que a velha caixa que ele consertou envia a gravação quando a energia cai. Aí a Dra. Adams entrou e não o viu em plena luz do dia."],
+"text":[
+["\"It's me,\" I said. \"I'm on the boat.\" She turned toward my voice and then, oddly, a little away from it. \"How long have you been there?\" \"Since ninety-one.\" For a moment I thought she was going to throw the hat at me. Instead she felt behind her for a box of rope and sat down.",""],
+["\"You can't see me,\" I said. \"I can see your jacket now,\" she said. \"When I came in, I took it for rain gear that somebody had hung up. I can see the window, the door and a great deal of floor.\" She pointed at my face. \"There, where your head should be, there is a gray thumbprint.\"",""],
+["\"A thumbprint,\" I said. \"Like on a window. Where my head should be.\" \"On good days it is a small thumb,\" she said. She waited for me to say something kind, and then she seemed relieved that I couldn't think of anything. Under the floor the sea boomed.",""],
+["It had started in April, a week after we landed. A line on the barometer looked bent. By June there was a hole in the middle of everything she looked at. She could still see around the edges, so she'd learned to look beside things. I had thought it was her way of showing that I bored her.",""],
+["\"I know what it is,\" she said. \"My mother had it. It is in the genes. It does not hurt, it will not make me completely blind, and there are treatments that may slow it down. They are not available on a rock.\" \"Then you need to go home,\" I said. \"I need to finish,\" she said.",""],
+["She told me about her days. She poured tea by listening to it. She had put a rubber band around her own mug and a drop of glue on the kettle switch. She had learned the steps and the yard by counting. \"It is perfectly manageable,\" she said, \"if people do not move chairs.\"",""],
+["She had one year left before they made her retire, and she'd chosen to spend it here. If the Service knew, they'd send a helicopter. \"They would be very kind,\" she said, as if this were the worst thing that could happen to a person.",""],
+["\"So all that training,\" I said. \"All those times you told me, 'Read me the label, Miller.'\" \"I could not read the label,\" she said. I'd spent months thinking she was checking whether I could be trusted with a can of tomatoes. The whole time she'd simply wanted to know what was in it.",""],
+["I was angry. I hadn't expected to be, but I was. \"You took my key. You let Anna think I'd played a trick on you, when you knew those were your own words.\" \"I did not know how they got on the radio,\" she said. \"I thought I might be losing more than my eyes.\"",""],
+["That shut me up. I hadn't thought of it from her side. A sixty-one-year-old woman sits in the dark and hears herself saying her secret out loud, a thing she's only said to a box. So I told her about page nine. She listened without moving.",""],
+["\"You repaired it,\" she said. \"Without reading the manual.\" \"Up to page six,\" I said. She made a noise I'd never heard before, and it took me a second to recognize it as laughing. It didn't last long. It turned into something else, and I studied the fishing net very carefully until she'd finished.",""],
+["\"Also, Anna's going to work it out,\" I said. \"She saw you in August.\" \"Miss Young looks at birds,\" said Dr. Adams. \"She looks at everything,\" I said. \"She's just rude to birds first.\" The chief considered this. \"Then we shall have to move fewer chairs,\" she said.",""],
+["\"I recorded it in August,\" she said. \"Only to practice. One day I shall have to say it to Mr. Baker, and I did not want to squeak.\" She put her hat back on. \"Nobody is to know, Miller. Will you do that for me?\"",""],
+["She had never asked me for a favor like that. She'd told me to do about a thousand things, but that's different. I looked at her, looking beside me. \"Who's going to read the instruments?\" \"You are. You will read them, and I will write them down, as large as I like.\"",""],
+["\"And if I say no?\" I asked. \"Then you say no,\" she said. I said yes. It would be nice to report that I thought hard about it. I didn't. Somebody I admired needed me, and I'd have agreed to almost anything.",""],
+["We practiced on the spot. She held out the manual and asked me what was on the front. I told her. She nodded, turned it over and pretended to read it, with her eyes a little to the left, exactly the way she always had. It was very convincing. That was the awful part.",""],
+["\"Good,\" she said. \"Now switch that thing off.\" I pulled out the plug and took off the back cover to disconnect the battery. \"Is the recording erased?\" she asked. \"It's gone,\" I said. It was the first lie I told for her. The message was still in there, safe and complete, and I wasn't ready to lose the end of it.",""],
+["I climbed up behind her, all one hundred and thirty steps. She went first, with the rope running through her hand. I counted silently with her. At fifty she had to rest, and she looked out at the sea, or beside it, and asked me what color it was today.",""],
+["So that was that. No power to the box, no voice on the radio, no more mystery. I slept like a stone until something woke me, and I lay there trying to work out what. It was the silence. The clock by my bed had stopped glowing. I checked my watch: two forty-one.",""],
+["I didn't stop for boots. I crossed the yard in my socks, over the stones, without a light, and I could see the black shape of the generator shed with its door open. Inside, a flashlight was lying on the floor. Above it was a large hand, still resting on the switch.",""],
+["\"Couldn't sleep either?\" said Marco.",""]
+],
+"words":[
+["thumbprint","marca de polegar","the mark that a thumb leaves on something"],
+["treatments","tratamentos","medicine or care that helps with an illness"],
+["retire","se aposentar","stop working because of your age"],
+["squeak","falar com voz fininha","make a small high noise, like a mouse"],
+["disconnect","desconectar","take out a wire or a plug"],
+["erased","apagada","removed from a recording so that it is gone"]
+],
+"quiz":[
+["What can Dr. Adams see?",["The edges of things, but not the middle","Bright colors, but nothing that moves","Things that are near, but not far away"],"O que a Dra. Adams consegue enxergar?",1],
+["Why did she keep asking Jack to read things aloud?",["She couldn't read them herself","She was testing if he was careful","She wanted him to speak better"],"Por que ela vivia pedindo ao Jack para ler em voz alta?",7],
+["Why had she recorded the message?",["To practice saying it without her voice shaking","To leave it behind for the next chief of the station","To send it to Mr. Baker while she was asleep"],"Por que ela tinha gravado a mensagem?",12],
+["What lie does Jack tell her?",["That the recording has been erased","That he has read the whole manual","That Anna already knows the truth"],"Que mentira o Jack conta a ela?",16],
+["What does Jack find in the generator shed?",["Marco with his hand on the switch","Anna recording the noise of birds","A broken cable lying on the floor"],"O que o Jack encontra no galpão do gerador?",19]
+],
+"next":["Why would Marco turn off the power in the middle of the night?","Por que o Marco desligaria a energia no meio da noite?"]
+}
 }

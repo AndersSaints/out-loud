@@ -1,585 +1,739 @@
 {
-  "id": "b2-12",
-  "can": [
-    [
-      "describe things and people with short -ing and -ed phrases",
-      "descrever coisas e pessoas com frases curtas em -ing e -ed"
-    ],
-    [
-      "tell how you tracked something or someone down",
-      "contar como você localizou algo ou alguém"
-    ],
-    [
-      "write a warm letter to someone you've never met",
-      "escrever uma carta carinhosa a alguém que você não conhece"
-    ]
-  ],
-  "words": [
-    [
-      "envelope",
-      "envelope",
-      "Write your address on the back of the envelope.",
-      "the paper cover you put a letter in"
-    ],
-    [
-      "stamp",
-      "selo; carimbo",
-      "You need a stamp to mail this postcard.",
-      "a small paper you stick on mail to pay for it"
-    ],
-    [
-      "handwriting",
-      "letra (à mão)",
-      "My handwriting is so bad that I can't read my own notes.",
-      "the way you write with a pen"
-    ],
-    [
-      "neighborhood",
-      "bairro, vizinhança",
-      "There are three bakeries in my neighborhood.",
-      "the area around your home"
-    ],
-    [
-      "trace",
-      "rastrear; vestígio",
-      "The police couldn't trace the call.",
-      "to find where something came from"
-    ],
-    [
-      "track down",
-      "localizar, achar",
-      "It took weeks to track down my old teacher.",
-      "to find somebody after a long search"
-    ],
-    [
-      "look into",
-      "investigar, verificar",
-      "The manager promised to look into the problem.",
-      "to try to find out about something"
-    ],
-    [
-      "belong to",
-      "pertencer a",
-      "Does this jacket belong to you?",
-      "to be owned by somebody"
-    ],
-    [
-      "faded",
-      "desbotado, apagado",
-      "He wears the same faded jeans every weekend.",
-      "having lost its color"
-    ],
-    [
-      "torn",
-      "rasgado",
-      "I can't use this map. It's torn in half.",
-      "pulled apart or damaged, like paper"
-    ],
-    [
-      "reunite",
-      "reunir, reencontrar",
-      "The website helps reunite lost dogs with their owners.",
-      "to bring people together again"
-    ],
-    [
-      "long-lost",
-      "perdido há muito tempo",
-      "She met her long-lost cousin at a wedding.",
-      "not seen or found for many years"
-    ],
-    [
-      "turn up",
-      "aparecer, surgir",
-      "Don't worry, your keys will turn up.",
-      "to be found or to arrive unexpectedly"
-    ],
-    [
-      "get in touch",
-      "entrar em contato",
-      "I'd like to get in touch with my old classmates.",
-      "to contact somebody"
-    ],
-    [
-      "lose touch",
-      "perder contato",
-      "If you move away and never call, you'll lose touch.",
-      "to stop having contact"
-    ],
-    [
-      "piece together",
-      "juntar as peças",
-      "The family tried to piece together what happened that night.",
-      "to understand by joining small facts"
-    ],
-    [
-      "against all odds",
-      "contra todas as expectativas",
-      "Against all odds, the smallest team won the cup.",
-      "even though it seemed impossible"
-    ],
-    [
-      "sooner or later",
-      "mais cedo ou mais tarde",
-      "Sooner or later you'll have to tell her.",
-      "at some time, certainly"
-    ],
-    [
-      "keep your fingers crossed",
-      "ficar na torcida",
-      "The results come out today, so keep your fingers crossed.",
-      "to hope for good luck"
-    ],
-    [
-      "have no clue",
-      "não fazer ideia",
-      "I have no clue where I parked the car.",
-      "to not know at all"
-    ],
-    [
-      "ring a bell",
-      "soar familiar",
-      "Does the name Silva ring a bell?",
-      "to sound familiar"
-    ],
-    [
-      "at last",
-      "até que enfim",
-      "After three hours in line, we got in at last.",
-      "finally, after a long wait"
-    ],
-    [
-      "archive",
-      "arquivo (histórico)",
-      "The library keeps old newspapers in its archive.",
-      "a place where old records are kept"
-    ],
-    [
-      "original",
-      "original",
-      "Send a copy and keep the original document.",
-      "the first one, not a copy"
-    ]
-  ],
-  "chunks": [
-    [
-      "Does this ring a bell?",
-      "Isso te diz alguma coisa?"
-    ],
-    [
-      "I have no clue.",
-      "Não faço a menor ideia."
-    ],
-    [
-      "Fingers crossed!",
-      "Tô na torcida!"
-    ],
-    [
-      "We've got nothing to lose.",
-      "A gente não tem nada a perder."
-    ],
-    [
-      "You don't know me, but…",
-      "Você não me conhece, mas…"
-    ],
-    [
-      "I hope this letter finds you well.",
-      "Espero que esta carta encontre você bem."
-    ],
-    [
-      "Please get in touch.",
-      "Por favor, entre em contato."
-    ],
-    [
-      "There's no rush.",
-      "Não tem pressa."
-    ]
-  ],
-  "scene": {
-    "place": "The café table, covered in cups. In the middle lies an old envelope sent by a listener. Nobody is allowed to put a cup near it.",
-    "placePt": "A mesa do café, coberta de xícaras. No meio está um envelope antigo enviado por um ouvinte. Ninguém pode pôr uma xícara perto dele.",
-    "lines": [
-      [
-        "Nina",
-        "It's from the bus driver's sister. Their mom used to deliver the café's mail.",
-        ""
-      ],
-      [
-        "Leo",
-        "So she kept somebody's letter? Isn't that a crime?",
-        ""
-      ],
-      [
-        "Nina",
-        "There's no letter. It's an envelope left by Clara in 1987, so her mail could be sent on to her.",
-        ""
-      ],
-      [
-        "Grace",
-        "And there's an address written on it?",
-        ""
-      ],
-      [
-        "Nina",
-        "Her address back home. A bit faded, and torn at one corner. Rua something, number 214.",
-        ""
-      ],
-      [
-        "Leo",
-        "Rua Something. Great. That narrows it down.",
-        ""
-      ],
-      [
-        "Nina",
-        "It's Rua da Aurora. I know it! Anyone living there can see the river.",
-        ""
-      ],
-      [
-        "Grace",
-        "It's Clara's handwriting?",
-        ""
-      ],
-      [
-        "Nina",
-        "It matches the name on the box. But I have no clue if she still lives there.",
-        ""
-      ],
-      [
-        "Leo",
-        "After all that time? That'd be against all odds.",
-        ""
-      ],
-      [
-        "Grace",
-        "Arthur's changed his mind. Sooner or later somebody has to knock. Write to her.",
-        ""
-      ],
-      [
-        "Nina",
-        "Okay. \"Dear Clara. You don't know me, but I'm the girl sleeping in your old room.\"",
-        ""
-      ],
-      [
-        "Leo",
-        "Scary. That's a horror movie.",
-        ""
-      ],
-      [
-        "Grace",
-        "Try \"the woman living in your old flat.\"",
-        ""
-      ],
-      [
-        "Leo",
-        "And say there's a man called Arthur waiting by the sea, not getting any younger.",
-        ""
-      ],
-      [
-        "Nina",
-        "No. That's his news to give. I'll say we found something belonging to her.",
-        ""
-      ],
-      [
-        "Grace",
-        "Good. Keep your fingers crossed, and use a proper stamp.",
-        ""
-      ],
-      [
-        "Leo",
-        "I licked it already. It's on the sugar bag.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Who sent them the envelope?",
-        [
-          "The daughter of a mail carrier",
-          "Arthur",
-          "A woman in Recife"
-        ],
-        ""
-      ],
-      [
-        "What can they read on the old envelope?",
-        [
-          "An address",
-          "A recipe",
-          "A phone number"
-        ],
-        ""
-      ],
-      [
-        "Why doesn't Nina mention Arthur's feelings?",
-        [
-          "It's for Arthur to tell.",
-          "She has forgotten him.",
-          "Grace dislikes him."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "a letter written in 1987, people living nearby",
-    "en": "You can shorten who and which clauses. Use -ing for something active: the man waiting outside. Use the past participle for something passive: a letter written in 1987.",
-    "pt": "Em vez de \"a letter which was written\", pode dizer só a letter written. Com sentido passivo (escrita, enviada, feita), use o particípio. Com sentido ativo (quem está fazendo), use -ing: the woman living upstairs. É como o nosso \"a carta escrita\". Já \"as pessoas que moram aqui\" pode virar people living here. A frase curta vem depois do substantivo.",
-    "table": [
-      [
-        "a letter written in 1987",
-        "uma carta escrita em 1987"
-      ],
-      [
-        "people living nearby",
-        "pessoas que moram perto"
-      ],
-      [
-        "the man sitting by the door",
-        "o homem sentado perto da porta"
-      ],
-      [
-        "a photo taken in Recife",
-        "uma foto tirada em Recife"
-      ],
-      [
-        "the bag left on the bus",
-        "a bolsa deixada no ônibus"
-      ],
-      [
-        "Anyone wanting a copy can ask.",
-        "Quem quiser uma cópia pode pedir."
-      ]
-    ],
-    "traps": [
-      [
-        "the man sit at the table",
-        "the man sitting at the table",
-        "Em português dizemos \"o homem sentado\", mas em inglês a posição atual vai com -ing: sitting."
-      ],
-      [
-        "a house building in 1920",
-        "a house built in 1920",
-        "A casa foi construída, não construiu nada. Use o particípio."
-      ],
-      [
-        "the written by him letter",
-        "the letter written by him",
-        "A frase com o particípio vem depois do substantivo quando tem complemento."
-      ]
-    ],
-    "drills": [
-      [
-        "We found a photo ___ in 1987.",
-        [
-          "taken",
-          "taking",
-          "took"
-        ]
-      ],
-      [
-        "The woman ___ next door is a doctor.",
-        [
-          "living",
-          "lived",
-          "lives"
-        ]
-      ],
-      [
-        "I have a watch ___ in Switzerland.",
-        [
-          "made",
-          "making",
-          "make"
-        ]
-      ],
-      [
-        "Who is the boy ___ on the steps?",
-        [
-          "sitting",
-          "sits",
-          "sat by"
-        ]
-      ],
-      [
-        "The money ___ from the café has never been found.",
-        [
-          "stolen",
-          "stealing",
-          "stole"
-        ]
-      ],
-      [
-        "A: Which one is your aunt? B: The lady ___ a red hat.",
-        [
-          "wearing",
-          "worn",
-          "wears"
-        ]
-      ],
-      [
-        "Anyone ___ to join should sign here.",
-        [
-          "wishing",
-          "wished",
-          "wishes"
-        ]
-      ],
-      [
-        "This is a song ___ by my grandfather.",
-        [
-          "written",
-          "writing",
-          "wrote"
-        ]
-      ],
-      [
-        "The people ___ to the party didn't know each other.",
-        [
-          "invited",
-          "inviting",
-          "invite"
-        ]
-      ],
-      [
-        "The road ___ to the beach is closed.",
-        [
-          "leading",
-          "led it",
-          "leads"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Link the vowels",
-    "en": "When one word ends in a vowel sound like oh, oo or ee and the next starts with a vowel sound, link them with a little w or y: go‿out, see‿it.",
-    "pt": "Não faça uma parada entre as vogais. Depois de o ou u, deixe aparecer um w leve: go‿out soa \"gôu-wáut\". Depois de i, um y leve: see‿it soa \"sii-yit\". A ligação é suave, e as duas palavras continuam duas sílabas.",
-    "pairs": [
-      [
-        "go on",
-        "gone"
-      ],
-      [
-        "see it",
-        "seat"
-      ],
-      [
-        "go at",
-        "goat"
-      ],
-      [
-        "try it",
-        "tried"
-      ],
-      [
-        "be at",
-        "beat"
-      ],
-      [
-        "lay it",
-        "late"
-      ]
-    ],
-    "say": [
-      "Go out.",
-      "I see it.",
-      "Do you want to try it?",
-      "We'll be at the archive at two o'clock.",
-      "So I asked her to go away and see if she could try again."
-    ]
-  },
-  "story": {
-    "title": "The mailman's last round",
-    "text": [
-      [
-        "Our story comes from Rosa, a teacher living in Arequipa, Peru. Last year an old mailman came to her door. He was retiring that Friday, and he was holding an envelope torn at one end.",
-        ""
-      ],
-      [
-        "It was addressed to Miss Rosa Quispe, aged eight. The stamp was faded. It had been mailed twenty-two years earlier and had slipped behind a shelf at the post office. It only turned up when workers moved the furniture. He didn't want to leave the job with one letter still waiting, so he had decided to track her down himself, although she had moved twice.",
-        ""
-      ],
-      [
-        "The handwriting was her grandfather's. He had been working in a mine far from home. Inside was a single page with a secret. Before leaving, he wrote, he had hidden a present for her under the third stone by the lemon tree.",
-        ""
-      ],
-      [
-        "Rosa remembered the tree. The house belonged to strangers now, but they let her in, and one of them fetched a spoon. Under the stone there was a tin box holding a silver whistle.",
-        ""
-      ],
-      [
-        "Rosa dried her eyes and blew it in the garden. A very old dog, lying asleep by the wall, got up and left.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why was the letter so late?",
-        [
-          "It had fallen behind a shelf.",
-          "Her grandfather forgot to send it.",
-          "The mailman was on vacation."
-        ],
-        ""
-      ],
-      [
-        "Who had written the letter?",
-        [
-          "Her grandfather",
-          "The mailman",
-          "A former teacher"
-        ],
-        ""
-      ],
-      [
-        "Where was the present?",
-        [
-          "Under a stone near a tree",
-          "At the post office",
-          "In a mine"
-        ],
-        ""
-      ],
-      [
-        "What happened when she used the whistle?",
-        [
-          "A dog walked away.",
-          "A neighbor called the police.",
-          "It made no sound."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Tell a friend how you tried to find something or someone that was lost.",
-      "pt": "Conte a um amigo como você tentou achar algo ou alguém perdido.",
-      "ask": [
-        "Have you ever lost something that was important to you?",
-        "How did you try to track it down?",
-        "Did it turn up in the end?"
-      ],
-      "model": "Yes, a watch given to me by my grandpa. It's the only thing I have of his. One Saturday it wasn't on my wrist, and I had no clue where it was. I tried to piece together my day. I asked people living on my street and I checked the lost and found at school, where a teacher promised to look into it. Sooner or later, I thought, it'll turn up. My mom said to keep my fingers crossed. Then, two weeks later, against all odds, I found it in the pocket of some faded jeans."
-    },
-    "adult": {
-      "task": "Talk about a person you lost touch with and how you might find them.",
-      "pt": "Fale sobre uma pessoa com quem você perdeu contato e como poderia encontrá-la.",
-      "ask": [
-        "Is there anyone you've lost touch with?",
-        "How would you track that person down?",
-        "What would you say first?"
-      ],
-      "model": "There's a friend called Márcia, the girl sitting next to me in all my old class photos. Her family moved, and we lost touch. I'd start by looking into old school groups online. There may be a list kept in the school archive, and some people living in our old neighborhood might still know her family. If I managed to get in touch, I'd ask whether my name rings a bell. Then I'd say that I still have a drawing made by her, a bit faded now."
-    },
-    "role": [
-      "someone looking for a long-lost neighbor",
-      "a person who now lives at the old address",
-      "explain who you are and what you found, and ask for help to get in touch"
-    ]
-  },
-  "write": [
-    "Write a letter to someone you've never met about an object you found.",
-    "Escreva uma carta a alguém que você nunca conheceu sobre um objeto que você achou.",
-    "Dear Mr. Alves, I hope this letter finds you well. We've never met, but I moved into your old apartment last month. While painting the closet, I found a small album filled with photos taken at the beach. Your name is written on the first page, and I think it belongs to you. A man working at the bakery helped me track down your address. If you'd like to have it back, please get in touch. There's no rush. Warm wishes, Camila"
-  ]
+"id":"b2-12",
+"voices":{"wa":"george","fm":"leo"},
+"can":[
+["describe things and people with short -ing and -ed phrases","descrever coisas e pessoas com frases curtas em -ing e -ed"],
+["tell how you tracked something or someone down","contar como você localizou algo ou alguém"],
+["write a warm letter to someone you've never met","escrever uma carta carinhosa a alguém que você não conhece"]
+],
+"first":24,
+"words":[
+["envelope","envelope","Write your address on the back of the envelope.","the paper cover you put a letter in","Escreva o seu endereço no verso do envelope."],
+["stamp","selo; carimbo","You need a stamp to mail this postcard.","a small paper you stick on mail to pay for it","Você precisa de um selo para enviar este cartão-postal."],
+["handwriting","letra (à mão)","My handwriting is so bad that I can't read my own notes.","the way you write with a pen","Minha letra é tão feia que não consigo ler as minhas próprias anotações."],
+["neighborhood","bairro, vizinhança","There are three bakeries in my neighborhood.","the area around your home","Tem três padarias no meu bairro."],
+["trace","rastrear; vestígio","The police couldn't trace the call.","to find where something came from","A polícia não conseguiu rastrear a ligação."],
+["track down","localizar, achar","It took weeks to track down my old teacher.","to find somebody after a long search","Levou semanas para localizar o meu antigo professor."],
+["look into","investigar, verificar","The manager promised to look into the problem.","to try to find out about something","O gerente prometeu verificar o problema."],
+["belong to","pertencer a","Does this jacket belong to you?","to be owned by somebody","Essa jaqueta pertence a você?"],
+["faded","desbotado, apagado","He wears the same faded jeans every weekend.","having lost its color","Ele usa a mesma calça jeans desbotada todo fim de semana."],
+["torn","rasgado","I can't use this map. It's torn in half.","pulled apart or damaged, like paper","Não posso usar este mapa. Ele está rasgado ao meio."],
+["reunite","reunir, reencontrar","The website helps reunite lost dogs with their owners.","to bring people together again","O site ajuda a reunir cachorros perdidos com os donos."],
+["long-lost","perdido há muito tempo","She met her long-lost cousin at a wedding.","not seen or found for many years","Em um casamento, ela reencontrou o primo que estava sumido havia muito tempo."],
+["turn up","aparecer, surgir","Don't worry, your keys will turn up.","to be found or to arrive unexpectedly","Não se preocupe, as suas chaves vão aparecer."],
+["get in touch","entrar em contato","I'd like to get in touch with my old classmates.","to contact somebody","Eu gostaria de entrar em contato com os meus antigos colegas de turma."],
+["lose touch","perder contato","If you move away and never call, you'll lose touch.","to stop having contact","Se você se mudar e nunca ligar, vocês vão perder contato."],
+["piece together","juntar as peças","The family tried to piece together what happened that night.","to understand by joining small facts","A família tentou juntar as peças do que aconteceu naquela noite."],
+["against all odds","contra todas as expectativas","Against all odds, the smallest team won the cup.","even though it seemed impossible","Contra todas as expectativas, o menor time ganhou a taça."],
+["sooner or later","mais cedo ou mais tarde","Sooner or later you'll have to tell her.","at some time, certainly","Mais cedo ou mais tarde, você vai ter que contar para ela."],
+["keep your fingers crossed","ficar na torcida","The results come out today, so keep your fingers crossed.","to hope for good luck","Os resultados saem hoje, então fique na torcida."],
+["have no clue","não fazer ideia","I have no clue where I parked the car.","to not know at all","Não faço ideia de onde estacionei o carro."],
+["ring a bell","soar familiar","Does the name Silva ring a bell?","to sound familiar","O nome Silva te soa familiar?"],
+["at last","até que enfim","After three hours in line, we got in at last.","finally, after a long wait","Depois de três horas na fila, até que enfim a gente entrou."],
+["archive","arquivo (histórico)","The library keeps old newspapers in its archive.","a place where old records are kept","A biblioteca guarda jornais antigos no arquivo dela."],
+["original","original","Send a copy and keep the original document.","the first one, not a copy","Envie uma cópia e guarde o documento original."],
+["rescue","resgatar","The firefighters came to rescue a cat, and the cat climbed down by itself.","to save from danger","Os bombeiros vieram resgatar um gato, e o gato desceu sozinho."],
+["empire","império","The Roman empire built roads that people still walk on.","a group of lands under one ruler","O império romano construiu estradas por onde as pessoas ainda andam."],
+["treasure","tesouro","We dug for treasure behind the garage and found a plastic dinosaur.","a collection of very valuable things","Cavamos atrás da garagem procurando um tesouro e achamos um dinossauro de plástico."],
+["display","exposição","The oldest map is on display upstairs, next to a very bored guard.","an arrangement of things for people to see","O mapa mais antigo está em exposição no andar de cima, ao lado de um guarda muito entediado."],
+["fence","cerca","The museum's garden has a fence, so how did that donkey get in?","a wood or wire barrier around land","O jardim do museu tem uma cerca, então como aquele burro entrou?"],
+["refer","referir-se","In these letters, the disaster could refer to the flood or to my birth.","to talk about or mean something","Nestas cartas, o desastre pode se referir à enchente ou ao meu nascimento."],
+["elect","eleger","The town wanted to elect a new mayor, and a dog got thirty votes.","to choose by voting","A cidade queria eleger um novo prefeito, e um cachorro recebeu trinta votos."],
+["slave","escravo","The plaque honors a man born a slave who later opened the first school here.","a person owned by another and forced to work","A placa homenageia um homem que nasceu escravo e depois abriu a primeira escola daqui."],
+["grave","túmulo","Every spring someone leaves fresh flowers on the sailor's grave, and nobody knows who.","the place where a dead person is buried","Toda primavera alguém deixa flores frescas no túmulo do marinheiro, e ninguém sabe quem."],
+["complex","complexo","Our family tree is so complex that my uncle is also my neighbor's cousin.","having many connected parts, hard to understand","Nossa árvore genealógica é tão complexa que meu tio também é primo do vizinho."],
+["sword","espada","Great-grandpa's sword turned out to be a very long bread knife.","a long metal weapon with a handle","A espada do bisavô acabou sendo uma faca de pão muito comprida."],
+["influence","influência","My aunt still has a strong influence on what we all cook.","the power to affect people or things","Minha tia ainda tem uma forte influência sobre o que todos nós cozinhamos."],
+["poll","enquete, pesquisa de opinião","The library ran a poll: should the old clock stay or go?","a set of questions asking people's opinion","A biblioteca fez uma enquete: o relógio velho deve ficar ou sair?"],
+["quote","citar","May I quote you in the article, or was that a secret?","to repeat someone's exact words","Posso citar o que você disse no artigo, ou era segredo?"],
+["border","fronteira","My grandmother crossed the border with one suitcase and a sewing needle.","the line between two countries","Minha avó atravessou a fronteira com uma mala e uma agulha de costura."],
+["internal","interno","This is an internal document, so how did the baker get a copy?","for use inside an organization, or inside something","Este é um documento interno, então como o padeiro conseguiu uma cópia?"],
+["knight","cavaleiro (medieval)","The knight in the museum is so short that I could borrow his armor.","a soldier of high rank in the Middle Ages","O cavaleiro do museu é tão baixinho que eu poderia pegar a armadura dele emprestada."],
+["bay","baía","On calm days you can see the old shipwreck at the bottom of the bay.","a part of the coast where the sea curves in","Em dias calmos, dá para ver o velho navio naufragado no fundo da baía."],
+["bible","Bíblia","Inside the family bible, someone wrote every birthday since 1890.","the holy book of Christians","Dentro da Bíblia da família, alguém anotou todos os aniversários desde 1890."],
+["shelter","abrigo","When the storm hit, the whole village took shelter in the church tower.","a place that protects you","Quando a tempestade chegou, o vilarejo inteiro buscou abrigo na torre da igreja."],
+["debate","debater","The neighbors still debate whether the statue is a general or a mailman.","to argue about a question","Os vizinhos ainda debatem se a estátua é um general ou um carteiro."],
+["indicate","indicar","The stamps indicate that the letter was mailed from Salvador.","to show that something is probably true","Os selos indicam que a carta foi postada em Salvador."],
+["edge","beirada","Don't leave that antique vase so close to the edge of the table!","the line where a surface ends","Não deixe esse vaso antigo tão perto da beirada da mesa!"],
+["inspire","inspirar","Old photos inspire me to ask questions nobody wants to answer.","to make someone want to do something","Fotos antigas me inspiram a fazer perguntas que ninguém quer responder."],
+["destruction","destruição","The fire caused the destruction of every record before 1950.","the act of ruining something completely","O incêndio causou a destruição de todos os registros anteriores a 1950."],
+["closely","atentamente","Look closely: the man behind the bride is wearing slippers.","with great attention","Olhe atentamente: o homem atrás da noiva está de chinelos."],
+["specifically","especificamente","I asked specifically for the 1920 files, not for recipes.","exactly and only","Pedi especificamente os arquivos de 1920, não receitas."],
+["conclusion","conclusão","After reading fifty letters, I came to one conclusion: Aunt Ruth loved gossip.","what you decide after thinking about the facts","Depois de ler cinquenta cartas, cheguei a uma conclusão: a tia Ruth adorava fofoca."],
+["surround","cercar, rodear","Tall buildings now surround the little house that refused to be sold.","to be all around something","Prédios altos agora cercam a casinha que se recusou a ser vendida."],
+["trunk","baú","Grandma's trunk smells of mothballs and hides a wedding dress.","a large strong box for storing or carrying things","O baú da vovó cheira a naftalina e esconde um vestido de noiva."],
+["examine","examinar","The expert put on white gloves to examine a napkin.","to look at something very carefully","O especialista calçou luvas brancas para examinar um guardanapo."],
+["extraordinary","extraordinário","She led an extraordinary life: pilot, baker and, for one week, a queen's dentist.","very unusual and surprising","Ela teve uma vida extraordinária: pilota, padeira e, por uma semana, dentista de uma rainha."],
+["servant","criado","In 1890, a servant carried the hot water upstairs for the whole family.","a person who works in another's house","Em 1890, um criado levava a água quente escada acima para a família toda."],
+["publish","publicar","The newspaper refused to publish his poem about his own feet.","to print something for people to read","O jornal se recusou a publicar o poema dele sobre os próprios pés."],
+["hunter","caçador","The cave painting shows a hunter running away from a very happy animal.","a person who chases wild animals","A pintura na caverna mostra um caçador fugindo de um animal muito feliz."],
+["badge","distintivo","The old police badge in the drawer still has a number on it.","a small metal sign that shows who you are","O velho distintivo da polícia na gaveta ainda tem um número."],
+["secure","guardar em segurança, garantir","We have to secure these old papers before the roof starts leaking again.","to make something safe","Temos que guardar em segurança estes papéis antigos antes que o telhado volte a pingar."],
+["horn","chifre","Over the fireplace hangs a cow horn that my grandfather swears is from a unicorn.","the hard pointed part on an animal's head","Em cima da lareira há um chifre de vaca que meu avô jura que é de unicórnio."],
+["living memory","memória viva (de quem lembra)","It was the coldest winter in living memory, says everyone over eighty.","the time that people alive now can remember","Foi o inverno mais frio de que se tem memória viva, diz todo mundo com mais de oitenta."],
+["hand down","passar de geração em geração","In my family, we hand down recipes, but never the exact amounts.","to pass to younger people","Na minha família, passamos de geração em geração as receitas, mas nunca as medidas."],
+["once upon a time","era uma vez","Once upon a time, this parking lot was a famous dance hall.","a phrase that starts an old story","Era uma vez um salão de baile famoso, onde hoje é este estacionamento."],
+["long gone","que já se foi há muito","The factory is long gone, but we still call this Factory Corner.","that stopped existing a long time ago","A fábrica já se foi há muito tempo, mas ainda chamamos isto de Esquina da Fábrica."],
+["a trip down memory lane","uma viagem no tempo","Opening that box of cassette tapes was a trip down memory lane.","a time spent remembering the past","Abrir aquela caixa de fitas cassete foi uma viagem no tempo."],
+["dig up","desenterrar, descobrir","Where did you dig up that photo of me with braces?","to find something hidden or forgotten","Onde você foi desenterrar essa foto minha de aparelho?"],
+["date back to","datar de","The oldest stones in the wall date back to the seventeenth century.","to have existed since","As pedras mais antigas do muro datam do século dezessete."],
+["pay a visit","fazer uma visita","Let's pay a visit to the old lighthouse keeper and bring him cake.","to go and see someone","Vamos fazer uma visita ao velho faroleiro e levar um bolo."],
+["make headway","fazer progresso, avançar","I can't make headway with this research until the archive opens.","to make progress","Não consigo fazer progresso nesta pesquisa até o arquivo abrir."]
+],
+"chunks":[
+["Does this ring a bell?","Isso te diz alguma coisa?"],
+["I have no clue.","Não faço a menor ideia."],
+["Fingers crossed!","Tô na torcida!"],
+["We've got nothing to lose.","A gente não tem nada a perder."],
+["You don't know me, but…","Você não me conhece, mas…"],
+["I hope this letter finds you well.","Espero que esta carta encontre você bem."],
+["Please get in touch.","Por favor, entre em contato."],
+["There's no rush.","Não tem pressa."]
+],
+"scene":{
+"place":"The café table, covered in cups. In the middle lies an old envelope sent by a listener. Nobody is allowed to put a cup near it.",
+"placePt":"A mesa do café, coberta de xícaras. No meio está um envelope antigo enviado por um ouvinte. Ninguém pode pôr uma xícara perto dele.",
+"lines":[
+["Nina","It's from the bus driver's sister. Their mom used to deliver the café's mail.",""],
+["Leo","So she kept somebody's letter? Isn't that a crime?",""],
+["Nina","There's no letter. It's an envelope left by Clara in 1987, so her mail could be sent on to her.",""],
+["Grace","And there's an address written on it?",""],
+["Nina","Her address back home. A bit faded, and torn at one corner. Rua something, number 214.",""],
+["Leo","Rua Something. Great. That narrows it down.",""],
+["Nina","It's Rua da Aurora. I know it! Anyone living there can see the river.",""],
+["Grace","It's Clara's handwriting?",""],
+["Nina","It matches the name on the box. But I have no clue if she still lives there.",""],
+["Leo","After all that time? That'd be against all odds.",""],
+["Grace","Arthur's changed his mind. Sooner or later somebody has to knock. Write to her.",""],
+["Nina","Okay. \"Dear Clara. You don't know me, but I'm the girl sleeping in your old room.\"",""],
+["Leo","Scary. That's a horror movie.",""],
+["Grace","Try \"the woman living in your old flat.\"",""],
+["Leo","And say there's a man called Arthur waiting by the sea, not getting any younger.",""],
+["Nina","No. That's his news to give. I'll say we found something belonging to her.",""],
+["Grace","Good. Keep your fingers crossed, and use a proper stamp.",""],
+["Leo","I licked it already. It's on the sugar bag.",""]
+],
+"quiz":[
+["Who sent them the envelope?",["The daughter of a mail carrier","Arthur","A woman in Recife"],""],
+["What can they read on the old envelope?",["An address","A recipe","A phone number"],""],
+["Why doesn't Nina mention Arthur's feelings?",["It's for Arthur to tell.","She has forgotten him.","Grace dislikes him."],""]
+]
+},
+"pattern":{
+"name":"a letter written in 1987, people living nearby",
+"en":"You can shorten who and which clauses. Use -ing for something active: the man waiting outside. Use the past participle for something passive: a letter written in 1987.",
+"pt":"Em vez de \"a letter which was written\", pode dizer só a letter written. Com sentido passivo (escrita, enviada, feita), use o particípio. Com sentido ativo (quem está fazendo), use -ing: the woman living upstairs. É como o nosso \"a carta escrita\". Já \"as pessoas que moram aqui\" pode virar people living here. A frase curta vem depois do substantivo.",
+"table":[
+["a letter written in 1987","uma carta escrita em 1987"],
+["people living nearby","pessoas que moram perto"],
+["the man sitting by the door","o homem sentado perto da porta"],
+["a photo taken in Recife","uma foto tirada em Recife"],
+["the bag left on the bus","a bolsa deixada no ônibus"],
+["Anyone wanting a copy can ask.","Quem quiser uma cópia pode pedir."]
+],
+"traps":[
+["the man sit at the table","the man sitting at the table","Em português dizemos \"o homem sentado\", mas em inglês a posição atual vai com -ing: sitting."],
+["a house building in 1920","a house built in 1920","A casa foi construída, não construiu nada. Use o particípio."],
+["the written by him letter","the letter written by him","A frase com o particípio vem depois do substantivo quando tem complemento."]
+],
+"drills":[
+["We found a photo ___ in 1987.",["taken","taking","took"]],
+["The woman ___ next door is a doctor.",["living","lived","lives"]],
+["I have a watch ___ in Switzerland.",["made","making","make"]],
+["Who is the boy ___ on the steps?",["sitting","sits","sat by"]],
+["The money ___ from the café has never been found.",["stolen","stealing","stole"]],
+["A: Which one is your aunt? B: The lady ___ a red hat.",["wearing","worn","wears"]],
+["Anyone ___ to join should sign here.",["wishing","wished","wishes"]],
+["This is a song ___ by my grandfather.",["written","writing","wrote"]],
+["The people ___ to the party didn't know each other.",["invited","inviting","invite"]],
+["The road ___ to the beach is closed.",["leading","led it","leads"]]
+]
+},
+"grammar":[
+{
+"name":"He had been waiting since May",
+"en":"Had been plus -ing shows how long something had been going on before another moment in the past. In a story about the past, by the time takes a simple past, and the other half takes the past perfect. Until and ever since usually go with a simple tense after them.",
+"pt":"É o nosso ele estava esperando desde maio, quando contamos a partir de um momento do passado. Como a espera começou antes e durou até ali, o inglês usa had been waiting, e não was waiting. By the time é quando, no sentido de até a hora em que: by the time I arrived, it had closed. Until é até que, e ever since é desde então, ou desde que.",
+"table":[
+["He had been waiting since May.","Ele estava esperando desde maio."],
+["I'd been digging for an hour when I found it.","Eu estava cavando fazia uma hora quando achei."],
+["How long had they been searching?","Fazia quanto tempo que eles estavam procurando?"],
+["By the time we arrived, the guide had left.","Quando chegamos, o guia já tinha ido embora."],
+["She didn't stop until she found the grave.","Ela não parou até achar o túmulo."],
+["I've loved maps ever since I saw that one.","Adoro mapas desde que vi aquele."],
+["He hadn't been feeling well, so he stayed home.","Ele não andava se sentindo bem, então ficou em casa."]
+],
+"traps":[
+["He has been looking for the letter for years when it turned up.","He had been looking for the letter for years when it turned up.","A história está no passado (turned up), então é had been looking, e não has been looking."],
+["By the time I will get there, the archive will be closed.","By the time I get there, the archive will be closed.","Depois de by the time, o futuro se diz com o presente."],
+["Until I arrived, the museum had closed.","By the time I arrived, the museum had closed.","Quando cheguei já tinha fechado é by the time. Until é até que."]
+],
+"drills":[
+["My eyes were burning because I ___ reading old newspapers all morning.",["had been","have been","was being"]],
+["How long had you been ___ before the bus finally came?",["waiting","waited","wait"]],
+["By the time the museum opened, we ___ been standing outside for an hour.",["had","have","were"]],
+["___ the time the police arrived, the sword had disappeared.",["By","Until","Since"]],
+["We kept digging ___ it got too dark to see.",["until","by the time","ever since"]],
+["My grandpa has collected coins ___ since he was eight.",["ever","even","always"]],
+["When the clerk finally called, I ___ already given up.",["had","have","was"]],
+["She didn't recognize the house until she ___ the green door.",["saw","sees","has seen"]],
+["The treasure hunters ___ the island for weeks when they found an empty box.",["had been searching","have searched","are searching"]],
+["By the time you ___ this letter, I'll be long gone.",["read","will read","are going to read"]],
+["He started digging in April, and by June he ___ found nothing but a horn button.",["had","has been","was"]],
+["If he had asked his mother earlier, he'd ___ saved himself ten years of searching.",["have","had","has"]]
+],
+"change":[
+{
+"do":["Say how long, with had been. Start with: I had been...","Diga há quanto tempo, com had been. Comece com: I had been..."],
+"items":[
+["I started reading at two. At five I was still reading. That's three hours.",["I had been reading for three hours.","I had been reading for three hours at five.","At five, I had been reading for three hours.","By five, I had been reading for three hours.","I had been reading for three hours by five."]],
+["I started waiting in June. In August I was still waiting. That's two months.",["I had been waiting for two months.","I had been waiting for two months in August.","In August, I had been waiting for two months.","By August, I had been waiting for two months.","I had been waiting for two months by August."]],
+["I started searching on Monday. On Friday I was still searching. That's four days.",["I had been searching for four days.","I had been searching for four days on Friday.","On Friday, I had been searching for four days.","By Friday, I had been searching for four days.","I had been searching for four days by Friday."]]
+]
+},
+{
+"do":["Join them. Start with: By the time...","Junte. Comece com: By the time..."],
+"items":[
+["We arrived. The guard had locked the door.",["By the time we arrived, the guard had locked the door."]],
+["He wrote back. She had moved away.",["By the time he wrote back, she had moved away."]],
+["The photo was published. Everyone had forgotten the story.",["By the time the photo was published, everyone had forgotten the story."]]
+]
+}
+],
+"oral":{
+"do":["Say: I'd been ... for hours.","Diga: I'd been ... for hours."],
+"items":[
+["Why were you so tired? Think of the word dig.","I'd been digging for hours.","Eu estava cavando fazia horas."],
+["Why were you so hungry? Think of the word walk.","I'd been walking for hours.","Eu estava andando fazia horas."],
+["Why were your eyes red? Think of the word read.","I'd been reading for hours.","Eu estava lendo fazia horas."],
+["Why was your voice gone? Think of the word sing.","I'd been singing for hours.","Eu estava cantando fazia horas."],
+["Why were you so sweaty? Think of the word run.","I'd been running for hours.","Eu estava correndo fazia horas."],
+["Why was your hand hurting? Think of the word write.","I'd been writing for hours.","Eu estava escrevendo fazia horas."],
+["Why were you covered in dust? Think of the word clean.","I'd been cleaning for hours.","Eu estava limpando fazia horas."],
+["Why were you so sleepy? Think of the word drive.","I'd been driving for hours.","Eu estava dirigindo fazia horas."]
+]
+}
+},
+{
+"name":"the day when, the reason why, the man whose letters…",
+"en":"Use when for times, why after reason, and whose to say that something belongs to a person or a thing. Which is why gives the result of the whole idea before it. When the word is the object, you can leave it out: the people I work with.",
+"pt":"O dia em que é the day when, o motivo pelo qual é the reason why, e cujo, que a gente quase não fala, é whose, usadíssimo em inglês: the man whose letters we found. Depois de whose vem o nome direto, sem artigo. Which is why é por isso que. E na conversa o inglês deixa a preposição no fim e nem diz o who ou o that: the people I work with, as pessoas com quem trabalho.",
+"table":[
+["I remember the day when we opened the trunk.","Eu me lembro do dia em que abrimos o baú."],
+["That's the reason why she never wrote.","É por isso que ela nunca escreveu."],
+["He's the man whose letters we found.","Ele é o homem cujas cartas encontramos."],
+["The map was torn, which is why we got lost.","O mapa estava rasgado, e por isso nos perdemos."],
+["The people I work with love old things.","As pessoas com quem trabalho amam coisas antigas."],
+["That's the box I was telling you about.","Essa é a caixa de que eu estava te falando."],
+["It's a town where nothing gets thrown away.","É uma cidade onde nada vai para o lixo."]
+],
+"traps":[
+["She's the woman that her grandfather was a knight.","She's the woman whose grandfather was a knight.","Cujo avô é whose grandfather."],
+["That's the reason because he left.","That's the reason why he left.","O motivo pelo qual é the reason why."],
+["He's the clerk with I spoke.","He's the clerk I spoke with.","Na fala, a preposição vai para o fim da frase."]
+],
+"drills":[
+["The servant ___ diary we're reading was only fifteen.",["whose","who's","which"]],
+["I'll never forget the afternoon ___ Grandma showed me her badge.",["when","which","whose"]],
+["Is that the reason ___ you keep every old ticket?",["why","because","which"]],
+["The roof leaked for years, ___ half the archive is ruined.",["which is why","which is because","that is when of"]],
+["The woman ___ lives next door remembers the old harbor.",["who","whose","which"]],
+["This is the ship ___ I was telling you about.",["that","whose","what"]],
+["A: Who's that in the photo? B: A man my uncle used to work ___.",["with","at him","of him"]],
+["They found a village ___ everybody has the same last name.",["where","which","whose"]],
+["The letter, ___ was never published, is now on display.",["which","that","what"]],
+["It's a house ___ windows all face the bay.",["whose","which","that's"]],
+["We visited the town ___ my great-grandfather was born.",["where","which","when"]],
+["He ___ been hiding the sword under his bed, which is why nobody could find it.",["had","has being","was"]]
+],
+"change":[
+{
+"do":["Join them with whose.","Junte com whose."],
+"items":[
+["I know a woman. Her father was a lighthouse keeper.",["I know a woman whose father was a lighthouse keeper."]],
+["That's the boy. His drawing won the prize.",["That's the boy whose drawing won the prize.","That is the boy whose drawing won the prize."]],
+["We met a family. Their story is in the museum.",["We met a family whose story is in the museum."]]
+]
+},
+{
+"do":["Join them with which is why.","Junte com which is why."],
+"items":[
+["The ink faded. We can't read the address.",["The ink faded, which is why we can't read the address."]],
+["My aunt never throws anything away. Her garage is full.",["My aunt never throws anything away, which is why her garage is full."]],
+["The museum closes at five. We have to hurry.",["The museum closes at five, which is why we have to hurry."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Yes, that's the one I...","Responda: Yes, that's the one I..."],
+"items":[
+["Is that the box you found?","Yes, that's the one I found.","Sim, é a que eu achei."],
+["Is that the book you borrowed?","Yes, that's the one I borrowed.","Sim, é o que eu peguei emprestado."],
+["Is that the story you heard?","Yes, that's the one I heard.","Sim, é a que eu ouvi."],
+["Is that the man you wrote to?","Yes, that's the one I wrote to.","Sim, é aquele para quem escrevi."],
+["Is that the house you grew up in?","Yes, that's the one I grew up in.","Sim, é a casa onde eu cresci."],
+["Is that the song you were looking for?","Yes, that's the one I was looking for.","Sim, é a que eu estava procurando."],
+["Is that the guide you talked to?","Yes, that's the one I talked to.","Sim, é o guia com quem falei."],
+["Is that the photo you were talking about?","Yes, that's the one I was talking about.","Sim, é a foto de que eu estava falando."]
+]
+}
+}
+],
+"sound":{
+"name":"Link the vowels",
+"en":"When one word ends in a vowel sound like oh, oo or ee and the next starts with a vowel sound, link them with a little w or y: go‿out, see‿it.",
+"pt":"Não faça uma parada entre as vogais. Depois de o ou u, deixe aparecer um w leve: go‿out soa \"gôu-wáut\". Depois de i, um y leve: see‿it soa \"sii-yit\". A ligação é suave, e as duas palavras continuam duas sílabas.",
+"pairs":[
+["go on","gone"],
+["see it","seat"],
+["go at","goat"],
+["try it","tried"],
+["be at","beat"],
+["lay it","late"]
+],
+"say":["Go out.","I see it.","Do you want to try it?","We'll be at the archive at two o'clock.","So I asked her to go away and see if she could try again."]
+},
+"story":{
+"title":"The mailman's last round",
+"text":[
+["Our story comes from Rosa, a teacher living in Arequipa, Peru. Last year an old mailman came to her door. He was retiring that Friday, and he was holding an envelope torn at one end.",""],
+["It was addressed to Miss Rosa Quispe, aged eight. The stamp was faded. It had been mailed twenty-two years earlier and had slipped behind a shelf at the post office. It only turned up when workers moved the furniture. He didn't want to leave the job with one letter still waiting, so he had decided to track her down himself, although she had moved twice.",""],
+["The handwriting was her grandfather's. He had been working in a mine far from home. Inside was a single page with a secret. Before leaving, he wrote, he had hidden a present for her under the third stone by the lemon tree.",""],
+["Rosa remembered the tree. The house belonged to strangers now, but they let her in, and one of them fetched a spoon. Under the stone there was a tin box holding a silver whistle.",""],
+["Rosa dried her eyes and blew it in the garden. A very old dog, lying asleep by the wall, got up and left.",""]
+],
+"quiz":[
+["Why was the letter so late?",["It had fallen behind a shelf.","Her grandfather forgot to send it.","The mailman was on vacation."],""],
+["Who had written the letter?",["Her grandfather","The mailman","A former teacher"],""],
+["Where was the present?",["Under a stone near a tree","At the post office","In a mine"],""],
+["What happened when she used the whistle?",["A dog walked away.","A neighbor called the police.","It made no sound."],""]
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"Stop seven: the green trunk",
+"intro":["At a museum, you press number seven on your audio guide. The guide talks about an old trunk. Find out why somebody else's shoes are in it.","Num museu, você aperta o número sete no audioguia. O guia fala de um baú antigo. Descubra por que há sapatos de outra pessoa dentro dele."],
+"people":{"Guide":"george"},
+"before":[
+["trunk","baú, mala grande"],
+["border","fronteira"],
+["sewing kit","estojo de costura"],
+["customs officer","fiscal da alfândega"],
+["label","etiqueta"]
+],
+"lines":[
+["Guide","Stop number seven. In front of you there's a green trunk with leather corners. Please don't lean on the glass. Somebody always does.",""],
+["Guide","The trunk belonged to Helen Novak, a dressmaker, who was twenty-one when she packed it.",""],
+["Guide","It was 1927, and she was moving here to work. She didn't know anybody, and she spoke about ten words of English.",""],
+["Guide","We know exactly what she put in, because she made a list, which is on your left.",""],
+["Guide","Two dresses, a winter coat, a sewing kit that had been her mother's, a family bible, and a bag of dried apples.",""],
+["Guide","She'd been saving for that journey since she was sixteen. Everything she owned was in there.",""],
+["Guide","She took a train to the coast to catch her ship. At the border, all the large luggage was taken off to be examined.",""],
+["Guide","The officers told the passengers to stay in their seats. It would take ten minutes.",""],
+["Guide","It took two hours, and when the train finally left, the trunk didn't.",""],
+["Guide","For months, Helen wrote to the railway, the port, and a customs officer whose name she'd copied from his badge.",""],
+["Guide","Only one letter came back. It said, and I quote, \"No such object has ever existed.\"",""],
+["Guide","She arrived here with a handbag. She borrowed a needle from a neighbor, and that's how she started again.",""],
+["Guide","In 1977, fifty years after that train, a man knocked on the door with a delivery.",""],
+["Guide","The border station was being pulled down, and workers had found a room that wasn't on any plan.",""],
+["Guide","Inside was the trunk. Her label was still tied to the handle, and her address in the new country had been written underneath.",""],
+["Guide","Her daughter remembers that day. Helen didn't open it at once. She sat looking at it until it got dark.",""],
+["Guide","When she did open it, the coat was there, the bible was there. The apples, I'm afraid, were long gone.",""],
+["Guide","The sewing kit wasn't there. And on top of everything lay something that was not on her list.",""],
+["Guide","A pair of men's dancing shoes. Black, very shiny, hardly worn. Size nine.",""],
+["Guide","Somebody at that station had clearly opened several trunks at once and put things back in the wrong ones.",""],
+["Guide","Her daughter wanted to throw the shoes away. Helen wouldn't hear of it.",""],
+["Guide","She said, \"There's a man who has been wondering about these for fifty years.\"",""],
+["Guide","She put an advertisement in three newspapers. Nobody answered. She kept the shoes by the front door until she died.",""],
+["Guide","The family gave us the trunk in 2001, and that seemed to be that.",""],
+["Guide","Then, last spring, a visitor stood exactly where you're standing and listened to this recording. The old one.",""],
+["Guide","He waited until it finished, and then he asked at the desk what color the sewing kit was.",""],
+["Guide","His grandfather, a dance teacher, had lost his best shoes on a journey in 1927. The man had heard about it all his childhood.",""],
+["Guide","And at home, in a drawer, the family had a little red sewing kit that not one of them could explain.",""],
+["Guide","The kit is now in the small case on the right, next to the shoes. It's red. Her list says red.",""],
+["Guide","The grandson asked about taking the shoes home. In the end, he left them here.",""],
+["Guide","He said they'd been waiting by one door or another for nearly a hundred years, and they seemed used to it.",""],
+["Guide","If you have a button coming off, I'm afraid we can't lend you the kit. Stop eight is up the stairs.",""]
+],
+"gist":[
+["What is this stop mainly about?",["A trunk that came back long after it was lost","A shop that a young woman opened on a ship","A train that was stopped by police at a border"],"Do que trata principalmente esta parada?"],
+["Why were the shoes in the trunk?",["Things had been put back in the wrong luggage.","Helen had bought them for a man she knew.","A dance teacher had asked her to carry them."],"Por que os sapatos estavam no baú?"]
+],
+"detail":[
+["What had Helen been doing before the journey?",["Saving money for it for several years","Learning English with a neighbor","Working on a ship for five years"],"O que a Helen vinha fazendo antes da viagem?",0,5],
+["How did she lose the trunk?",["The train left while it was still being examined.","She got off the train and forgot to take it.","It was put on a ship that went somewhere else."],"Como ela perdeu o baú?",6,11],
+["Why was the trunk found in 1977?",["The station was being demolished.","Helen's letter had finally arrived.","A museum was looking for old luggage."],"Por que o baú foi encontrado em 1977?",12,16],
+["What did Helen do about the shoes?",["She tried to find the owner and kept them.","She gave them to her daughter to throw away.","She sold them through a newspaper advertisement."],"O que a Helen fez com os sapatos?",17,22],
+["What made the visitor's family special?",["They had a sewing kit they couldn't explain.","They had a copy of Helen's old list at home.","They had answered the newspaper in the past."],"O que a família do visitante tinha de especial?",24,27],
+["What did the grandson decide about the shoes?",["To leave them in the museum","To take them home with him","To give them to Helen's daughter"],"O que o neto decidiu sobre os sapatos?",26,31]
+],
+"catch":[
+[5,"She'd been saving"],
+[8,"took two"],
+[13,"wasn't on"],
+[17,"was not on"],
+[22,"by the front"],
+[26,"had heard about it"]
+],
+"fast":[
+[5,"She'd been saving","chid-bin-sêi-ving","O had vira só um d preso em she, e been é curto e fraco."],
+[20,"wouldn't hear of it","uúd-nt-rí-a-vit","Of fica fraco e se liga em hear e em it."],
+[25,"at the desk what","ét-dha-désk-uât","At the fica fraco e rápido, sem soltar o t."]
+],
+"talk":[
+["If you could pack one trunk for somebody to open in a hundred years, what would you put in it?","","I'd put in ordinary things, because those are the ones that disappear: a bus card, a shopping list, my headphones and a photo of our kitchen on a normal Tuesday. I'd also write a note explaining what the headphones were for.",""],
+["Is there something you lost and would love to get back?","","I once left a notebook on a bus. It had recipes my grandmother had been telling me for a whole summer. I went to the bus company the next day, but nothing had been handed in. Luckily she still remembers most of them.",""]
+]
+},
+{
+"kind":"phone call",
+"title":"Looking for Anchor Street",
+"intro":["Nina phones the city archive. She needs an old address before Saturday. Find out what is at that address now.","A Nina liga para o arquivo da cidade. Ela precisa de um endereço antigo antes de sábado. Descubra o que há nesse endereço hoje."],
+"people":{"Clerk":"priya","Nina":"nina"},
+"before":[
+["archive","arquivo (documentos antigos)"],
+["renamed","mudaram o nome de"],
+["form","formulário"],
+["map","mapa"],
+["balcony","sacada, varanda"]
+],
+"lines":[
+["Clerk","City Archive, good afternoon.",""],
+["Nina","Hi! I'm looking for a street that I can't find on any map. Fourteen Anchor Street.",""],
+["Clerk","For that you'd need to fill in a request form. We answer within three weeks.",""],
+["Nina","Three weeks? My grandma turns eighty on Saturday.",""],
+["Clerk","Happy birthday to her. What has she got to do with it?",""],
+["Nina","She lived there for one year when she was little, while her father was working at the port. Then they went back to Recife.",""],
+["Nina","She's been talking about that house ever since. I want to send her a picture of it, the day she turns eighty.",""],
+["Clerk","Anchor Street. There hasn't been an Anchor Street since 1960.",""],
+["Nina","So it's gone?",""],
+["Clerk","The name's gone. It became Victory Avenue, which nobody liked, so ten years later they renamed it again.",""],
+["Nina","To what?",""],
+["Clerk","Harbor Street.",""],
+["Nina","No! I walk down Harbor Street every day.",""],
+["Clerk","So did I. I went to school on it.",""],
+["Nina","Seriously? Then you know the house!",""],
+["Clerk","The numbers were changed at the same time as the name. That's the difficult part. Old fourteen could be anywhere.",""],
+["Clerk","What does your grandmother remember? Never mind the form for a moment.",""],
+["Nina","She says there was a bakery underneath, and she woke up to the smell every morning.",""],
+["Clerk","Half the street had a bakery. What else?",""],
+["Nina","A tiny balcony with a black rail. Her mother didn't let her go out on it.",""],
+["Clerk","Hm. Anything across the road?",""],
+["Nina","A stone lion with only one ear. She used to say good night to it from her window, so it wouldn't feel ugly.",""],
+["Clerk","...The one-eared lion. Over the door of the old bank. We used to say, \"Meet you at the ear,\" and everybody knew.",""],
+["Nina","Is it still there?",""],
+["Clerk","The bank's a shoe store now, but the lion's there. Still one ear.",""],
+["Nina","So the house is opposite!",""],
+["Clerk","Opposite the lion there's only one building with a balcony. I used to buy rolls there before class.",""],
+["Nina","What's there now?",""],
+["Clerk","Last time I went, a café. It had a very blue door.",""],
+["Nina","...",""],
+["Clerk","Hello? Are you still there?",""],
+["Nina","The Blue Door Café? I have coffee there every single morning. My friend Grace runs it!",""],
+["Clerk","Well, there you are.",""],
+["Nina","I sit under that balcony. I've been sitting under it for months, complaining that I couldn't find my grandma's house.",""],
+["Clerk","It's the sort of thing that happens more than you'd think.",""],
+["Nina","Are you sure? I don't want to tell her and be wrong.",""],
+["Clerk","Not completely. Memory isn't proof. That's the reason why we have the form.",""],
+["Nina","So I still have to fill it in?",""],
+["Clerk","I'd fill it in. In three weeks you'll get the old plan with both numbers. But if I were you, I'd send her the picture on Saturday.",""],
+["Nina","And if she says it's the wrong house?",""],
+["Clerk","Then she'll tell you what's wrong with it, and you'll have something new to look for.",""],
+["Nina","Can I ask one more thing? What's your name? She'll want to know who found it.",""],
+["Clerk","Mrs. Martin. Tell her somebody else was late for school because of that bakery.",""]
+],
+"gist":[
+["Why is Nina calling the archive?",["To find a house for her grandmother's birthday","To ask why her street has changed its name","To get a copy of her great-grandfather's job papers"],"Por que a Nina está ligando para o arquivo?"],
+["How does the clerk help her?",["She uses her own memories of the street.","She finds the answer on an old computer.","She sends the request to a faster office."],"Como a funcionária a ajuda?"]
+],
+"detail":[
+["What is the first answer Nina gets?",["She has to use a form and wait for weeks.","She has to come to the archive on Saturday.","She has to ask the port for its old papers."],"Qual é a primeira resposta que a Nina recebe?",0,6],
+["What happened to Anchor Street?",["It was given a new name two times.","It was destroyed to build the port.","It was divided into two short streets."],"O que aconteceu com a Anchor Street?",7,14],
+["Why is it hard to find number fourteen?",["The house numbers changed with the name.","The old maps of the street have been lost.","There were two houses with that number."],"Por que é difícil achar o número catorze?",15,20],
+["Which memory gives the clerk the answer?",["A stone lion with an ear missing","A bakery under the house","A black rail on the balcony"],"Que lembrança dá a resposta à funcionária?",19,26],
+["What does Nina realize?",["She visits the building every day.","Her friend Grace lives in Recife.","Her grandmother once ran a café."],"O que a Nina percebe?",27,34],
+["What does the clerk advise?",["Fill in the form, but send the picture anyway","Wait for the old plan before saying anything","Ask her grandmother to come and see the house"],"O que a funcionária aconselha?",35,42]
+],
+"catch":[
+[6,"been talking about"],
+[7,"hasn't been an"],
+[13,"went to school"],
+[22,"We used to"],
+[33,"I've been sitting"],
+[38,"I'd fill it in"]
+],
+"fast":[
+[2,"you'd need to","iúd-ní-da","O d de need se liga em to, que fica fraco: need to sai ní-da."],
+[13,"So did I","sôu-di-dái","O d final de did se liga em I."],
+[38,"fill it in","fí-li-tin","As três palavras se ligam como se fossem uma só."]
+],
+"talk":[
+["Is there a place from your childhood that you'd like to see again?","","There's a small square near the house where we lived until I was eight. I remember it as huge, with an enormous tree. My mother says the tree was really quite small. I'm not sure I want to go back and find out.",""],
+["What story has someone in your family been telling for as long as you can remember?","","My uncle has been telling us about the day he met a famous singer at a gas station. Every year the conversation gets longer. At first the man only said hello, but by now they're practically old friends.",""]
+]
+}
+],
+"reading":{
+"kind":"interview",
+"title":"The man who sends photos home",
+"voice":"maya",
+"text":[
+["For fifteen years, Victor Novak, a retired surveyor, has been buying boxes of old photographs at flea markets and trying to return them to the families they came from. So far he has managed it two hundred and six times. We met him at his kitchen table, which is completely covered.",""],
+["His wife, he explains, has allowed him the table on the condition that it is clear by Sunday lunch. It has not been clear since spring.",""],
+["How did this start?",""],
+["By accident. I had bought a trunk because I wanted the trunk. Inside was an album that began with a baby and ended with that baby's own grandchildren. Somebody had been filling it for sixty years, and it had cost me four dollars. I couldn't throw it away, and I couldn't keep it either. It wasn't mine.",""],
+["Where do you begin with a picture of strangers?",""],
+["Never with the faces. Faces tell you very little. I look at what's behind them: a shop sign, the number on a bus, the shape of a church. A car can help me guess the year. The back of the photo is even better. People write the oddest things there, such as the day when the river froze, or \"Me, before the haircut.\"",""],
+["Then I go to archives, old telephone books and local newspapers. After that I write letters. Real ones. An email from a man who says he has a photo of your grandmother sounds like a trick.",""],
+["What was your hardest case?",""],
+["A girl of about ten in a white dress, holding a hen under her arm. The only clue was part of a name painted on a door behind her. I had been looking for that door for four years when a woman at an archive noticed that I'd read one letter wrong. It wasn't an R. It was a K with mud on it.",""],
+["And then?",""],
+["Then it took three weeks. The girl had died, but I found her son. He cried on the phone. He had never seen a picture of his mother as a child, which is the reason why I still do this.",""],
+["Is there anything you refuse to do?",""],
+["I won't guess. It's tempting, because people want an answer so badly. A woman once showed me a soldier and begged me to say that it was her grandfather. The uniform was from the wrong country. I told her, and she didn't speak to me for a month. Then she sent me a better photo.",""],
+["Do people always want their photos back?",""],
+["No. Once I traced a wedding picture to a family whose daughter wrote back very quickly. Her mother had been married before, she said, and had spent forty years not mentioning it. She asked me not to send the photo and not to contact anyone else.",""],
+["What did you do?",""],
+["I did as she asked. I'd be lying if I said it was easy. I had been working on it since the previous winter, and I knew the whole story by then, or thought I did. But the photo was part of their lives, and my curiosity wasn't. It's in an envelope with her name on it, in case she changes her mind.",""],
+["Has anyone ever done this for you?",""],
+["Not for me, no. My family moved a lot. I have one picture of my father from before he was thirty, and no one left who can tell me where it was taken. He's standing by a fence, laughing. I've tried every method I know on that fence.",""],
+["Before we leave, Mr. Novak shows us the newest box. He bought it on Saturday and hasn't opened it yet. He likes, he says, to give the people inside one more quiet week before he starts asking questions about them.",""]
+],
+"before":[
+["surveyor","agrimensor"],
+["flea markets","feiras de usados"],
+["album","álbum"],
+["clue","pista"],
+["traced","rastreei, localizei"],
+["curiosity","curiosidade"]
+],
+"gist":[
+["What does Mr. Novak do with the photographs he buys?",["He tries to find the families they belong to.","He sells them to archives and local museums.","He collects the best ones for a book."],"O que o sr. Novak faz com as fotografias que compra?"],
+["What can we say about the way he works?",["He is patient and respects other people's wishes.","He gives up quickly when the clues are unclear.","He insists on returning every picture he finds."],"O que podemos dizer sobre o jeito como ele trabalha?"]
+],
+"detail":[
+["Why did he first buy the trunk?",["He was interested only in the trunk itself.","He had seen that there was an album inside.","He was looking for pictures of his father."],"Por que ele comprou o baú da primeira vez?",3],
+["What does he study first in a photograph?",["The things around the people","The expressions on the faces","The quality of the paper"],"O que ele analisa primeiro numa fotografia?",5],
+["Why does he write letters instead of emails?",["An email from him could seem dishonest.","Most of the families don't have computers.","Letters are cheaper than searching online."],"Por que ele escreve cartas em vez de e-mails?",6],
+["What had delayed the search for the girl with the hen?",["He had mistaken one letter for another.","The door had been painted a new color.","The woman at the archive had lost a file."],"O que tinha atrasado a busca pela menina com a galinha?",8],
+["Why does the son's reaction matter so much to Mr. Novak?",["It shows him what a single picture can give someone.","It proves that his methods never lead him wrong.","It was the first time a family offered to pay him."],"Por que a reação do filho importa tanto para o sr. Novak?",10],
+["Why did the daughter not want the wedding photo?",["It showed a part of her mother's life that was kept private.","She was sure that the woman in it was not her mother.","She already had a better copy of the same picture."],"Por que a filha não quis a foto de casamento?",14],
+["What is unusual about Mr. Novak's own family photo?",["The expert cannot solve this case himself.","It was found in a box from a flea market.","His father refuses to say where he was."],"O que há de incomum na foto da família do próprio sr. Novak?",18]
+],
+"truth":[
+["Mr. Novak has succeeded in returning photos more than two hundred times.","","true","He has managed it two hundred and six times."],
+["His wife helps him with the research.","","not said","His wife is only mentioned because of the table, not the research."],
+["The girl with the hen was still alive when he solved the case.","","false","She had died, and he found her son."],
+["He destroyed the wedding picture after the daughter's answer.","","false","It is in an envelope with her name on it."],
+["He has not yet looked inside the box he bought on Saturday.","","true","He hasn't opened it yet."]
+],
+"guess":[
+["oddest",5,["strangest","saddest","longest"]],
+["a trick",6,["an attempt to cheat you","a very kind offer","an old family joke"]],
+["mud",8,["wet dirt","fresh paint","a dark shadow"]],
+["method",18,["way of doing something","tool for measuring land","question to ask a stranger"]]
+],
+"talk":[
+["Is there an old photo in your family that you're curious about?","","There's one of my great-grandmother standing next to a truck full of bananas. Nobody knows whose truck it was or why she looks so proud. My grandpa says she'd been selling fruit since she was twelve, but my aunt says that's nonsense. I should ask them before it's too late.",""],
+["Should Mr. Novak have respected the daughter's request?","","Yes, I think so. It wasn't his secret to share. Maybe there were other relatives who would've liked the picture, and that's a pity. But the mother had been keeping quiet for forty years, and she must have had a reason. He did the right thing by waiting.",""]
+]
+},
+"writing":{
+"kind":"article",
+"title":["The hooks by the baker's door","Os ganchos na porta da padaria"],
+"situation":["Sofia, who works in an office across from an old bakery, writes a short article for the company magazine about something most people walk past.","A Sofia, que trabalha num escritório em frente a uma padaria antiga, escreve para a revista da empresa um pequeno artigo sobre uma coisa pela qual quase todo mundo passa sem ver."],
+"model":[
+["Open by pointing at something people have missed.","Comece apontando algo que as pessoas não notaram.","Have you ever noticed the row of iron hooks beside the door of Stone's Bakery? I had walked past them for two years before one of them caught my sleeve."],
+["Give what is known and who says so.","Diga o que se sabe e quem diz.","Mrs. Stone, whose grandfather opened the shop, says the hooks were there on the day he got the keys. A photo dating back to 1931 shows the same doorway, with five bags hanging from it."],
+["Separate what is guessed.","Separe o que é suposição.","What was in the bags is less certain. According to the family, customers left them there the night before, with coins inside, and found bread in them at dawn. A local teacher thinks the hooks may be older and were probably used by a butcher. So far, nothing in the town records settles it."],
+["Say why it matters now.","Diga por que isso importa hoje.","Either story tells us something about a street where people trusted a bag of money to a hook on the wall. That is why I hope the hooks survive the new paint job planned for spring."],
+["Invite the reader to act.","Convide o leitor a fazer algo.","Next time you pay the bakery a visit, look to the left of the door. And if your grandparents remember the bags, please write to me."]
+],
+"modelPt":"",
+"phrases":[
+["Have you ever noticed...?","Você já reparou em...?"],
+["... dating back to...","... que data de..."],
+["According to..., ...","Segundo..., ..."],
+["What is less certain is...","O que não se sabe ao certo é..."],
+["It was probably used for / by...","Provavelmente era usado para / por..."],
+["So far, nobody has been able to...","Até agora, ninguém conseguiu..."],
+["That is why...","É por isso que..."],
+["Next time you pass..., look at...","Da próxima vez que passar por..., olhe para..."]
+],
+"correct":[
+["This building dates of 1900.",["This building dates from 1900.","This building dates back to 1900.","This building dates to 1900."],"Datar de é date from ou date back to."],
+["The woman that her father built the house still lives there.",["The woman whose father built the house still lives there."],"Cujo, cuja é whose, seguido direto do substantivo."],
+["Nobody knows the reason because it was closed.",["Nobody knows the reason why it was closed.","Nobody knows the reason it was closed.","Nobody knows why it was closed.","Nobody knows the reason that it was closed."],"A razão pela qual é the reason why."],
+["When we found the letter, it was in the trunk since 1950.",["When we found the letter, it had been in the trunk since 1950."],"O que vinha acontecendo antes de outro momento passado pede had been."],
+["According with my grandmother, it was a school.",["According to my grandmother, it was a school."],"De acordo com é according to."],
+["The museum keeps an old sword in exposition.",["The museum keeps an old sword on display.","The museum keeps an old sword on show.","The museum keeps an old sword on exhibition.","The museum keeps an old sword on exhibit."],"Em exposição é on display. Exposition não serve aqui."]
+],
+"change":[
+{
+"do":["Join them with whose.","Junte com whose."],
+"items":[
+["I met a man. His father made this clock.",["I met a man whose father made this clock."]],
+["There is a family. Their name is still on the door.",["There is a family whose name is still on the door."]],
+["She is the teacher. Her photos saved the story.",["She is the teacher whose photos saved the story."]]
+]
+},
+{
+"do":["Use had been and since or for. Start with: By 1990...","Use had been com since ou for. Comece com: By 1990..."],
+"items":[
+["The shop opened in 1950 and was still selling hats in 1990.",["By 1990, the shop had been selling hats for forty years.","By 1990, the shop had been selling hats since 1950.","By 1990, the shop had been selling hats for 40 years."]],
+["He started collecting coins in 1970 and was still doing it in 1990.",["By 1990, he had been collecting coins for twenty years.","By 1990, he had been collecting coins since 1970.","By 1990, he had been collecting coins for 20 years."]],
+["The clock stopped in 1980 and was still not working in 1990.",["By 1990, the clock had not been working for ten years.","By 1990, the clock had not been working since 1980.","By 1990, the clock had not been working for 10 years.","By 1990, the clock had been stopped for ten years.","By 1990, the clock had been stopped for 10 years.","By 1990, the clock had been stopped since 1980."]]
+]
+}
+],
+"plan":[
+["Which object or place near you has a past?","Que objeto ou lugar perto de você tem um passado?"],
+["What do you know for sure, and from whom or what?","O que você sabe com certeza, e por quem ou pelo quê?"],
+["What do people only guess or tell?","O que as pessoas só supõem ou contam?"],
+["Why should anyone care today?","Por que alguém deveria se importar hoje?"]
+],
+"task":["Write a short article for a school or company magazine about an old object or place near you: what is known, what is guessed and why it matters.","Escreva um pequeno artigo para a revista da escola ou da empresa sobre um objeto ou lugar antigo perto de você: o que se sabe, o que se supõe e por que importa."],
+"length":[140,190],
+"use":["According to","dating back to","probably","whose","That is why"],
+"check":[
+["Does the opening make the reader picture the object?","O começo faz o leitor imaginar o objeto?"],
+["Does every fact have a source?","Cada fato tem uma fonte?"],
+["Are the guesses marked with may, probably or people say?","As suposições estão marcadas com may, probably ou people say?"],
+["Did you say why it matters now?","Você disse por que isso importa hoje?"],
+["Could a reader go and see it?","Um leitor conseguiria ir lá ver?"]
+],
+"sample":"There is a brass bell above the gym door at our school, and nobody under fifty has heard it ring.\n\nAccording to the oldest photo in the library, dating back to 1958, it once hung in the yard. Mr. Silva, whose mother was a student here, says it marked the end of every break. She used to hide behind the mango tree and pretend she had not heard it.\n\nWhy it was moved is less clear. Some people say it cracked. Others believe that neighbors complained, which is probably closer to the truth, since there is no crack that I can see. I climbed a ladder to check, with permission.\n\nWhat we do know is that for years children ran when they heard it. That is why our class would like it cleaned and rung once a year, on the last day of school. If someone in your family remembers the sound, please ask them to describe it and leave a note at the library desk.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The old map","O mapa antigo"],
+"partner":"arthur",
+"name":"Arthur",
+"place":["You're at a table with Arthur and an old map of the harbor. His memory of one street doesn't match it.","Você está numa mesa com o Arthur e um mapa antigo do porto. A lembrança que ele tem de uma rua não bate com o mapa."],
+"goal":["Check the facts politely, guess what happened and sum up his story.","Confira os fatos com educação, dê um palpite sobre o que aconteceu e resuma a história dele."],
+"swap":["Say a bakery stood on this corner, but the silly map shows water.","Say you were about seven, sent for bread with a coin in your sock.","Say you can't read the date. Ask if they think you imagined the bakery.","Remember a big storm, followed by months of men filling the bay.","Say then you and the map are both correct. Invite another question.","Describe a woman with floury eyebrows who gave you broken cookies, name unknown.","Ask if they would truly search, since it was so long ago.","Ask them to repeat your story, to check they understood it.","Praise them, and joke that the sock must stay a secret between you."],
+"turns":[
+["Now, look at this. There was a bakery right here on the corner, and this silly map says it's water.","",["React politely and ask when he means.",""],"Really? That's strange. When was the bakery there, do you remember?",""],
+["When? I was seven or eight. My mother used to send me there with a coin in my sock.","",["Check what year the map is from.",""],"And do you know when this map was made? Is there a date anywhere on it?",""],
+["Somewhere at the bottom. My glasses aren't good enough. Surely you don't think I dreamed a whole bakery?","",["Reassure him and suggest what may have happened.",""],"Of course not. The map may be older than the bakery, or the shore might have changed.",""],
+["Hm. Well, there was a big storm, and afterwards men were filling in the bay for months.","",["Connect that with the map.",""],"That could be the reason why. They must have built the new street on top of the water.",""],
+["Hm. So the map's right and I'm right. What else would you like to know?","",["Ask about the people in the bakery.",""],"Who used to work there? Was there anyone you remember especially well?",""],
+["A woman with flour in her eyebrows. She'd give me the broken cookies. I never knew her name.","",["Suggest how you could find her name.",""],"We could ask at the city archive. There may be a list of shop owners.",""],
+["Would you really do that? It's all so long gone.","",["Say why it's worth doing.",""],"Sure, I would. If nobody writes it down now, it'll probably be forgotten.",""],
+["Then tell it back to me, so I know you've got it right.","",["Sum up his story.",""],"As a child, you'd buy bread there after the shore was filled in, and a kind woman gave you cookies.",""]
+],
+"end":["Not bad at all. If you ever write it down, the sock stays between us.",""]
+},
+{
+"title":["Ten minutes before closing","Dez minutos antes de fechar"],
+"partner":"george",
+"name":"Guard",
+"place":["You're at a small town museum on a trip. A great-grandparent of yours once passed through this town, and the museum closes in ten minutes.","Você está no museu de uma cidadezinha, numa viagem. Um bisavô ou uma bisavó sua passou por essa cidade, e o museu fecha em dez minutos."],
+"goal":["Explain what you know and persuade the guard to let you see one book.","Explique o que você sabe e convença o guarda a deixar você ver um livro."],
+"swap":["Say closing is in ten minutes, and any swords are on the left.","Sound curious, and ask what they know about this family member.","Ask when that was, since your shelves cover many years.","Ask why they think your museum has information about it.","Say the old inn's book of guests is locked up, and it's almost five.","Say quick looks often last until dinner. Ask their plan for the book.","Complain that you have a bus to catch.","Agree to one book only. Ask what they'll do if the name appears.","Say you'll take a later bus. Tell them to wash hands while you get the key."],
+"turns":[
+["We close in ten minutes, I'm afraid. If it's the swords you're after, they're on your left.","",["Say what you're really looking for.",""],"Actually, I'm looking for a trace of someone in my family who passed through this town.",""],
+["Are you now? And what do you know about this relative?","",["Give the facts you have.",""],"It's my great-grandmother. She'd been traveling for weeks when she stopped here for one winter.",""],
+["And when would that have been? We've got a great many years on these shelves.","",["Give a rough date and say how sure you are.",""],"It must have been around 1920. The family isn't sure of the exact year.",""],
+["Hmm. What makes you think this museum's got anything about it?","",["Explain your clue.",""],"There's an old letter in which this town is mentioned, and something about working at an inn.",""],
+["There is a guest book from the old inn. But it's locked in a cabinet, and it's nearly five.","",["Ask politely to see it.",""],"Could I please look at it? I'd only need a few minutes.",""],
+["People ask for one quick look, and they're here till supper. What would you do with it?","",["Say exactly what you'd do, and promise to be careful.",""],"I'd only check the pages for that winter, and I won't touch anything if you turn them.",""],
+["I've got a bus to catch, you know.","",["Persuade him: say why it matters.",""],"I understand, but I'm leaving tonight, and this may be my only chance. Please.",""],
+["Oh, all right. One book. And if we find the name, what then?","",["Say what you'll do with what you find.",""],"I'd take a photo and show my family. Nobody's ever seen anything she wrote there.",""]
+],
+"end":["Then I'll take the next bus. Wash your hands, and I'll fetch the key.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you know how your grandparents met?","","In line at a bank, according to her. He says it was a dance.",""],
+["What's the oldest thing you own?","","A coin my uncle dug up in his yard. It may be worth nothing.",""],
+["Which story does your family tell again and again?","","The day my dad locked the bride in the bathroom. She still brings it up.",""],
+["Do you keep things or throw them away?","","I keep them. I've got bus tickets from places I can't even remember.",""],
+["Would you like to live in another century?","","Just for a weekend, and only if I could come home for a hot shower.",""],
+["Do you look like anybody in the old family photos?","","My great-grandfather, unfortunately. He had the same ears.",""],
+["What should be put in a museum to show how we live now?","","A drawer full of old phone chargers. That says everything.",""],
+["Is there something you wish you'd asked an older relative?","","What my grandma sang while she cooked. I never asked for the words.",""]
+],
+"talk":{
+"topic":["An object in my family that has a story","Um objeto da minha família que tem história"],
+"points":[
+["What it is and what it looks like","O que é e como é"],
+["Who had it first","Quem teve primeiro"],
+["The story behind it","A história por trás"],
+["Where it is now and who'll get it","Onde está hoje e quem vai ficar com ele"]
+],
+"useful":[
+["It's been handed down from...","Passou de geração em geração desde..."],
+["It dates back to...","É da época de..."],
+["By that time, he'd been... for years.","Nessa época, já fazia anos que ele..."],
+["That's the reason why...","É por isso que..."],
+["One day it'll go to...","Um dia vai ficar com..."]
+],
+"model":"There's a whistle hanging by our front door. I'm Tom, I'm fourteen, I live near Glasgow, and it was my granddad's. He'd been refereeing kids' soccer for twenty-six years when he got to the game that my gran still talks about. It was a cup final, one goal each. A small dog ran onto the field, then a swan came after the dog, and Granddad, who was scared of swans, blew the final whistle seven minutes early and ran. Both teams were furious. The swan stayed. One of the mothers was so angry that she waited for him in the parking lot to tell him what she thought. It took her a long time, and at the end of it he asked her out for coffee. That's my gran. So if that swan hadn't turned up, I wouldn't be here. I'm getting the whistle. I've checked.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Tell a friend how you tried to find something or someone that was lost.",
+"pt":"Conte a um amigo como você tentou achar algo ou alguém perdido.",
+"ask":["Have you ever lost something that was important to you?","How did you try to track it down?","Did it turn up in the end?"],
+"model":"Yes, a watch given to me by my grandpa. It's the only thing I have of his. One Saturday it wasn't on my wrist, and I had no clue where it was. I tried to piece together my day. I asked people living on my street and I checked the lost and found at school, where a teacher promised to look into it. Sooner or later, I thought, it'll turn up. My mom said to keep my fingers crossed. Then, two weeks later, against all odds, I found it in the pocket of some faded jeans."
+},
+"adult":{
+"task":"Talk about a person you lost touch with and how you might find them.",
+"pt":"Fale sobre uma pessoa com quem você perdeu contato e como poderia encontrá-la.",
+"ask":["Is there anyone you've lost touch with?","How would you track that person down?","What would you say first?"],
+"model":"There's a friend called Márcia, the girl sitting next to me in all my old class photos. Her family moved, and we lost touch. I'd start by looking into old school groups online. There may be a list kept in the school archive, and some people living in our old neighborhood might still know her family. If I managed to get in touch, I'd ask whether my name rings a bell. Then I'd say that I still have a drawing made by her, a bit faded now."
+},
+"role":["someone looking for a long-lost neighbor","a person who now lives at the old address","explain who you are and what you found, and ask for help to get in touch"]
+},
+"write":["Write a letter to someone you've never met about an object you found.","Escreva uma carta a alguém que você nunca conheceu sobre um objeto que você achou.","Dear Mr. Alves, I hope this letter finds you well. We've never met, but I moved into your old apartment last month. While painting the closet, I found a small album filled with photos taken at the beach. Your name is written on the first page, and I think it belongs to you. A man working at the bakery helped me track down your address. If you'd like to have it back, please get in touch. There's no rush. Warm wishes, Camila"],
+"book":{
+"book":"The Weather Station",
+"chapter":"Second recording",
+"voice":"leo",
+"sofar":["Jack heard the end of the message: the chief had thought he was ready. His own call for help reached a fishing boat, and Marco is getting better.","O Jack ouviu o final da mensagem: a chefe achava que ele estava pronto. O pedido de socorro chegou a um barco de pesca, e o Marco está melhorando."],
+"text":[
+["The Dora came on the eighth of April, when we were down to the bottom of the tank and the last of the flour. We heard her horn before we saw her. Marco ran to the cliff and waved his bad hand, which didn't close all the way anymore.",""],
+["It's strange to see new faces after a year. They looked at us as if we smelled, which we did. We'd forgotten how to talk to strangers. Anna shook a sailor's hand for so long that he began to look around for help.",""],
+["The Dora brought oranges, diesel, a new mast in three pieces and a fat envelope from the Service. Mr. Baker had been busy. Dr. Adams was retired as of that day, for medical reasons, with a letter thanking her for thirty years. She asked me to read it to her. Then she asked me to skip the thanking.",""],
+["Marco would get half his bonus. He did the math on a flour bag and said that half plus a job would get Laura through, and the captain of the Dora happened to need a cook. \"Has he tried your soup?\" asked Anna. Marco said that the captain would find out on the way, when it was too late.",""],
+["Anna was staying. She said it was for the petrels, which weren't even there. There was a page about me in the envelope, too. I was to be acting chief for one year, and I was strongly advised to read all manuals to the end. Somebody had underlined \"all.\"",""],
+["The chief had spent her last weeks teaching me things at a terrible speed. Where the frost gets in. Which of the thermometers sticks. That Mr. Baker is more likely to say yes on a Friday if you let him talk about his cold first. I wrote it all down, in my own waterproof notebook.",""],
+["Marco made a cake on her last night, with fresh eggs from the ship. The chief stood up and gave a speech of one sentence. \"You have all been extremely difficult,\" she said. Then she asked Anna what our faces were doing. Anna looked around the table and took her time. \"Something stupid,\" she said. \"All three.\"",""],
+["On the last morning the chief asked if she might go down to the boathouse. \"Alone,\" she said. She was gone ten minutes. I watched her red coat going down the rock and coming up again, one hand on the blue rope, and I didn't ask. I'd learned that much.",""],
+["At the landing she shook hands with Anna. Marco, who would follow in the next boat with his pans, hugged her, which she bore. Then it was my turn. I'd prepared something. It was about four sentences long, and it was good. \"Your sevens still look like ones, Miller,\" she said, and got into the boat.",""],
+["She sat very straight in the stern. I waved until it was silly. She couldn't possibly have seen it, not with me right in the middle. Then, just before the boat reached the ship, she turned her head to one side and lifted her hand.",""],
+["Anna stood next to me, eating an orange, stringy white bits and all. \"She's going to stay with a niece,\" she said. \"Near a doctor. And a library with those recorded books.\" I said that she'd correct the people reading them. \"Obviously,\" said Anna.",""],
+["In May the petrels came back, all on the same night, and started purring under the yard. Two new people had arrived with the Dora. One was a boy of twenty-one who had brought a very expensive jacket. I examined it and told him the birds would be delighted.",""],
+["I made him read me the barometer. He asked why, since I was standing right next to it. \"Training,\" I said. I heard it come out of my mouth, in exactly her voice, and had to go outside for a while.",""],
+["The boy was all right, actually. He talked too much, to fill the silences. He held thermometers badly, and he wanted someone to notice every single thing he did. It was extremely annoying. I couldn't think who it reminded me of.",""],
+["One night, later that month, there was a gale, and the generator coughed and stopped. I woke in the dark, and before I could find my boots, the radio clicked on the other side of the wall. There was the long hiss. I suddenly remembered the box, still plugged in, with my own squeaky voice in it, ready to tell every boat for miles that we were dying.",""],
+["\"Gannet Island,\" said the radio, calm and slow, \"this is Adams. Second recording.\" I stood in the hall in my socks. \"Miller, you left a distress call in my box. I have removed it. You are welcome.\"",""],
+["There was no bird behind her this time, only the small sound of the sea under the boathouse floor. \"You will be hearing this,\" she went on, \"because you have allowed the power to fail. Do not stand there. Write down the time.\"",""],
+["The boy came out of his room, very pale, clutching a blanket. \"Who's that? Is that a real person?\" \"Very,\" I said. \"Is she here?\" he asked. \"On the island?\" I told him to go and find Marco's old switch in the generator shed, and to take the rope.",""],
+["The radio hissed a little longer. I waited, in case there was anything more, anything she didn't want me to be told. There was a cough, and a click. After that there was nothing, not even the hiss.",""],
+["I found the pencil and opened the log. My watch said seventeen minutes past one. I wrote it very slowly, and I put a line through the middle of the seven, so that anyone could read it.",""]
+],
+"words":[
+["horn","buzina","the thing on a ship or a car that makes a loud warning noise"],
+["underlined","sublinhou","drew a line under a word"],
+["stern","popa","the back part of a boat"],
+["distress call","pedido de socorro","a radio message from people in danger"],
+["clutching","agarrando","holding something very tightly"],
+["pale","pálido","with very little color in the face"]
+],
+"quiz":[
+["What happens to Dr. Adams when the ship comes?",["She is retired because of her health","She is given one more year as chief","She gets a new job on the Dora"],"O que acontece com a Dra. Adams quando o navio chega?",2],
+["What is Marco going to do?",["Work as a cook on the supply ship","Stay another winter with Anna","Go to nursing school with Laura"],"O que o Marco vai fazer?",3],
+["Why does Jack have to go outside?",["He has just sounded exactly like the chief","The new boy has broken the old barometer","He is angry about the boy's expensive jacket"],"Por que o Jack precisa sair um pouco?",12],
+["What did the chief do during her ten minutes in the boathouse?",["She recorded a new message for him","She took the old box away with her","She erased the sound of the petrels"],"O que a chefe fez nos dez minutos na casa de barcos?",15],
+["Why does Jack cross the seven?",["She had told him his sevens looked like ones","The new boy cannot read any kind of numbers","Mr. Baker asked for it in the letter he sent"],"Por que o Jack corta o número sete?",19]
+],
+"next":["Would you keep the box plugged in? Why?","Você deixaria a caixa ligada na tomada? Por quê?"]
+}
 }

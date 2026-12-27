@@ -1,573 +1,743 @@
 {
-  "id": "c1-07",
-  "can": [
-    [
-      "understand the main points of a contract",
-      "entender os pontos principais de um contrato"
-    ],
-    [
-      "ask about rights and obligations before you sign",
-      "perguntar sobre direitos e obrigações antes de assinar"
-    ],
-    [
-      "use formal English in letters and documents",
-      "usar um inglês formal em cartas e documentos"
-    ]
-  ],
-  "words": [
-    [
-      "clause",
-      "cláusula",
-      "There's a clause in the lease about pets.",
-      "one numbered part of a contract"
-    ],
-    [
-      "binding",
-      "obrigatório, com força legal",
-      "Once you both sign, the agreement is binding.",
-      "that you must obey by law"
-    ],
-    [
-      "liable",
-      "legalmente responsável",
-      "If you break the window, you're liable for the cost.",
-      "legally responsible"
-    ],
-    [
-      "prior to",
-      "antes de",
-      "Please turn off your phone prior to the exam.",
-      "before"
-    ],
-    [
-      "in accordance with",
-      "de acordo com",
-      "The work was done in accordance with safety rules.",
-      "following a rule or plan"
-    ],
-    [
-      "comply with",
-      "cumprir, seguir",
-      "All restaurants must comply with health laws.",
-      "to obey a rule"
-    ],
-    [
-      "breach",
-      "quebra, violação",
-      "Sharing the password is a breach of our agreement.",
-      "an act that breaks a rule or contract"
-    ],
-    [
-      "terminate",
-      "rescindir, encerrar",
-      "Either side can terminate the contract with a month's notice.",
-      "to end something officially"
-    ],
-    [
-      "obligation",
-      "obrigação",
-      "You can look around the apartment with no obligation to rent it.",
-      "something you must do"
-    ],
-    [
-      "entitled to",
-      "ter direito a",
-      "Workers are entitled to paid vacation.",
-      "having the right to have or do something"
-    ],
-    [
-      "subject to",
-      "sujeito a",
-      "The price is subject to change without notice.",
-      "depending on something"
-    ],
-    [
-      "loophole",
-      "brecha",
-      "He found a loophole and paid no parking fine.",
-      "a gap that lets you avoid a rule"
-    ],
-    [
-      "waive",
-      "abrir mão de, isentar",
-      "The bank agreed to waive the fee this month.",
-      "to give up a right or not ask for payment"
-    ],
-    [
-      "draft",
-      "rascunho, minuta",
-      "This is only a draft, so feel free to make changes.",
-      "a first version of a text"
-    ],
-    [
-      "amend",
-      "alterar, emendar",
-      "We'll amend the contract and send you a new copy.",
-      "to change a text officially"
-    ],
-    [
-      "fine print",
-      "letras miúdas",
-      "The extra charges were hidden in the fine print.",
-      "the small details that are easy to miss"
-    ],
-    [
-      "in writing",
-      "por escrito",
-      "Don't trust a promise. Get it in writing.",
-      "written down, not only spoken"
-    ],
-    [
-      "bureaucracy",
-      "burocracia",
-      "Opening a shop means dealing with a lot of bureaucracy.",
-      "a slow system of official rules"
-    ],
-    [
-      "red tape",
-      "burocracia, papelada (desnecessária)",
-      "The project was delayed for a year by red tape.",
-      "unnecessary official rules that slow things down"
-    ],
-    [
-      "paperwork",
-      "papelada",
-      "I spent the whole morning on paperwork for the visa.",
-      "forms and documents you must deal with"
-    ],
-    [
-      "void",
-      "nulo",
-      "Without both signatures, the contract is void.",
-      "having no legal value"
-    ],
-    [
-      "hereby",
-      "por meio deste",
-      "I hereby resign from my position.",
-      "by this document or statement, in formal English"
-    ]
-  ],
-  "chunks": [
-    [
-      "Is this legally binding?",
-      "Isso tem valor legal?"
-    ],
-    [
-      "What does this clause mean?",
-      "O que essa cláusula quer dizer?"
-    ],
-    [
-      "Can we amend that?",
-      "A gente pode alterar isso?"
-    ],
-    [
-      "I'd like that in writing.",
-      "Quero isso por escrito."
-    ],
-    [
-      "Always read the fine print.",
-      "Sempre leia as letras miúdas."
-    ],
-    [
-      "Who's liable if something breaks?",
-      "Quem paga se alguma coisa quebrar?"
-    ],
-    [
-      "Am I entitled to a refund?",
-      "Tenho direito a reembolso?"
-    ],
-    [
-      "It's subject to approval.",
-      "Depende de aprovação."
-    ]
-  ],
-  "scene": {
-    "place": "The café, with thirty pages on the table. Ms. Reed's company has given them a new lease, so Priya can have her party in July. Now the café is becoming a cooperative, and Nina and Grace are reading the contract before anyone signs.",
-    "placePt": "O café, com trinta páginas sobre a mesa. A empresa da Ms. Reed deu um novo contrato de aluguel, então a Priya vai poder fazer a festa dela em julho. Agora o café vai virar uma cooperativa, e a Nina e a Grace estão lendo o contrato antes que alguém assine.",
-    "lines": [
-      [
-        "Nina",
-        "Clause one. \"The undersigned hereby agree to the establishment of a cooperative.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "In English, please. I've only had one pot of tea.",
-        ""
-      ],
-      [
-        "Nina",
-        "We're starting it. Next: every member is entitled to one vote, subject to payment of the annual fee.",
-        ""
-      ],
-      [
-        "Grace",
-        "So no fee, no vote. Fine. What's clause eight?",
-        ""
-      ],
-      [
-        "Nina",
-        "\"Any member may terminate membership with thirty days' notice, in writing.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Good. And if the roof falls in, who's liable?",
-        ""
-      ],
-      [
-        "Nina",
-        "The cooperative, not us personally. Unless there's a breach of clause twelve.",
-        ""
-      ],
-      [
-        "Grace",
-        "Which says?",
-        ""
-      ],
-      [
-        "Nina",
-        "\"The playing of stringed instruments after ten p.m. shall constitute a breach.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Marvelous. Very well drafted, I thought.",
-        ""
-      ],
-      [
-        "Nina",
-        "Grace, you can't put Leo in the fine print.",
-        ""
-      ],
-      [
-        "Grace",
-        "His name isn't in it. It could apply to any violinist.",
-        ""
-      ],
-      [
-        "Nina",
-        "We don't have a violinist. Also, there's a loophole. It doesn't mention singing.",
-        ""
-      ],
-      [
-        "Grace",
-        "Oh, drat. Amend it. \"Playing or singing.\"",
-        ""
-      ],
-      [
-        "Nina",
-        "Wait. Clause thirteen. \"The founding member shall be on the premises at five a.m. daily.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "That's just paperwork. I do that anyway.",
-        ""
-      ],
-      [
-        "Nina",
-        "It's binding, Grace. According to this, you can never sleep in again. Not even at Christmas.",
-        ""
-      ],
-      [
-        "Grace",
-        "...Pass me the pen. No, the other one. The one that crosses things out.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What rule did Grace add to stop Leo's late music?",
-        [
-          "A clause about playing instruments after ten",
-          "A fee for every song he plays",
-          "A rule that members can't sing"
-        ],
-        ""
-      ],
-      [
-        "What is the problem with her clause?",
-        [
-          "It says nothing about singing.",
-          "It uses Leo's full name.",
-          "It isn't written in formal English."
-        ],
-        ""
-      ],
-      [
-        "Why does Grace want to change clause thirteen?",
-        [
-          "It would force her to get up early forever.",
-          "It would stop her opening at five.",
-          "It would make her pay the annual fee."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "the completion of, on receipt of",
-    "en": "Formal English likes nouns where speech uses verbs. \"When we receive your payment\" becomes \"on receipt of your payment\". \"Before you sign\" becomes \"prior to signing\". Use it in contracts and official letters, not with friends.",
-    "pt": "Em documentos, o inglês troca verbos por substantivos: receive vira receipt, complete vira completion, approve vira approval. Depois de on, upon ou prior to vem um substantivo ou um verbo com -ing. O português formal faz o mesmo (\"mediante o recebimento\"), mas cuidado com a preposição, que muitas vezes não bate. Numa conversa, prefira o verbo.",
-    "table": [
-      [
-        "on receipt of payment",
-        "mediante o recebimento do pagamento"
-      ],
-      [
-        "upon completion of the work",
-        "após a conclusão da obra"
-      ],
-      [
-        "prior to signing",
-        "antes da assinatura"
-      ],
-      [
-        "in the event of a breach",
-        "em caso de violação"
-      ],
-      [
-        "subject to availability",
-        "sujeito à disponibilidade"
-      ],
-      [
-        "Failure to comply may void it.",
-        "O descumprimento pode anulá-lo."
-      ]
-    ],
-    "traps": [
-      [
-        "You must comply the rules.",
-        "You must comply with the rules.",
-        "\"Cumprir\" não pede preposição, mas comply pede with."
-      ],
-      [
-        "Prior to sign, read it.",
-        "Prior to signing, read it.",
-        "O to de prior to é preposição, então o verbo leva -ing."
-      ],
-      [
-        "It depends of the contract.",
-        "It depends on the contract.",
-        "Em inglês se depende on, nunca of, apesar do nosso \"depende de\"."
-      ]
-    ],
-    "drills": [
-      [
-        "On ___ of your application, we will call you.",
-        [
-          "receipt",
-          "receive",
-          "received"
-        ]
-      ],
-      [
-        "Please read it prior ___ signing.",
-        [
-          "to",
-          "of",
-          "than"
-        ]
-      ],
-      [
-        "Everything was arranged in accordance ___ her wishes.",
-        [
-          "with",
-          "of",
-          "for"
-        ]
-      ],
-      [
-        "Guests are entitled ___ a free breakfast.",
-        [
-          "to",
-          "of",
-          "at"
-        ]
-      ],
-      [
-        "New staff must comply ___ the dress code.",
-        [
-          "with",
-          "of",
-          "for"
-        ]
-      ],
-      [
-        "The offer is subject ___ a reference check.",
-        [
-          "to",
-          "of",
-          "at"
-        ]
-      ],
-      [
-        "Upon ___ of the course, you will get a certificate.",
-        [
-          "completion",
-          "complete",
-          "completely"
-        ]
-      ],
-      [
-        "We need your ___ in writing.",
-        [
-          "approval",
-          "approve",
-          "approved"
-        ]
-      ],
-      [
-        "You are liable ___ any damage.",
-        [
-          "for",
-          "of",
-          "from"
-        ]
-      ],
-      [
-        "Failure ___ pay will end the agreement.",
-        [
-          "to",
-          "of",
-          "for"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Formal words that sound alike",
-    "en": "Some formal words differ by a single sound or by where the stress falls. Listen for the stressed syllable in PERsonal and personNEL, MORal and moRALE. In proceed and precede, the difference is small and comes before the stress.",
-    "pt": "Essas palavras confundem até falantes nativos, então capriche na sílaba forte: PÂR-se-nal (pessoal) e pâr-se-NÉL (equipe); MÓ-ral (moral, ético) e mâ-RÉL (o ânimo de um grupo). Em affect e effect, a primeira vogal é fraquinha nas duas, então deixe o contexto ajudar. Em adapt, a vogal forte é um \"é\" bem aberto; em adopt, um \"á\".",
-    "pairs": [
-      [
-        "access",
-        "excess"
-      ],
-      [
-        "adapt",
-        "adopt"
-      ],
-      [
-        "proceed",
-        "precede"
-      ],
-      [
-        "personal",
-        "personnel"
-      ],
-      [
-        "moral",
-        "morale"
-      ],
-      [
-        "eligible",
-        "legible"
-      ]
-    ],
-    "say": [
-      "Please proceed.",
-      "Morale is very high.",
-      "It doesn't affect my personal life.",
-      "All personnel are eligible for the plan.",
-      "We'll adopt the rule, then adapt it if it has a bad effect."
-    ]
-  },
-  "story": {
-    "title": "Story of the week: Clause nineteen",
-    "text": [
-      [
-        "Arjun Nair works for an insurance company in Pune, in India, and he reads everything. He has read the terms of his phone plan, his gym and a free app that turns on the flashlight. At his friends' request he has read theirs too. His proudest moment was finding a loophole in the rules of a wedding hall.",
-        ""
-      ],
-      [
-        "Then, last monsoon, he needed an apartment in a hurry. His own lease had been terminated with two weeks' notice, the rain was pouring and the new landlady, a retired judge, had tea waiting. Prior to signing, he meant to read all six pages. He read two. The tea was excellent.",
-        ""
-      ],
-      [
-        "A month later she knocked at his door with a large cage. In accordance with clause nineteen, she explained, the tenant was obliged to care for Mithu, her parrot, whenever she traveled. She traveled a great deal. Arjun asked for the contract, went through it twice and found no way out. It was carefully drafted. It was, as far as he could tell, completely binding.",
-        ""
-      ],
-      [
-        "Mithu turned out to have a small vocabulary and a long memory. It said \"Good morning,\" it imitated the doorbell and it shouted one more sentence, in the judge's own dry voice, every time somebody picked up a pen: \"Read it first!\"",
-        ""
-      ],
-      [
-        "The lease came up for renewal in August. This time the landlady offered to waive the parrot clause. Arjun read all six pages, slowly, and then asked her, in writing, to leave it in.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What was unusual about Arjun?",
-        [
-          "He read every contract and set of rules.",
-          "He wrote contracts for wedding halls.",
-          "He never signed anything."
-        ],
-        ""
-      ],
-      [
-        "Why didn't he read the whole lease?",
-        [
-          "He was in a hurry and felt comfortable.",
-          "The landlady wouldn't let him.",
-          "The pages were too wet to read."
-        ],
-        ""
-      ],
-      [
-        "What did clause nineteen require?",
-        [
-          "Looking after a parrot",
-          "Making tea for the landlady",
-          "Traveling with the judge"
-        ],
-        ""
-      ],
-      [
-        "What did he do at renewal time?",
-        [
-          "He asked to keep the clause.",
-          "He terminated the lease.",
-          "He asked her to waive the rent."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "You're joining a sports club or a course. Ask about the rules before you agree.",
-      "pt": "Você vai entrar num clube ou curso. Pergunte sobre as regras antes de aceitar.",
-      "ask": [
-        "Here's the form. Any questions before you sign?",
-        "Why do you want to know about leaving early?",
-        "Is there anything you'd like us to change?"
-      ],
-      "model": "Yes, a few, thanks. Is this binding as soon as I sign, or do my parents have to sign too? I'd also like to know about clause four. It says members must comply with all club rules, but I can't find the rules anywhere. Could I have them in writing? About leaving early: it's nothing against the club. My family might move, and I want to know if I can terminate it, or if we're still liable for the whole year. Am I entitled to some money back? As for changes, training starts at six in the morning, before school. Could you amend that for younger members, or waive the fee for missed sessions? I hate paperwork, but I'd rather read the fine print now."
-    },
-    "adult": {
-      "task": "You're about to sign a lease. Ask the agent about the clauses that worry you.",
-      "pt": "Você vai assinar um contrato de aluguel. Pergunte ao corretor sobre as cláusulas que preocupam você.",
-      "ask": [
-        "So, shall we go ahead and sign?",
-        "Which part are you not happy with?",
-        "If we change that, is there anything else?"
-      ],
-      "model": "Not just yet, if you don't mind. Prior to signing, I'd like to go through a couple of points. Clause seven says the tenant is liable for all repairs. Does that include the roof? I'd be surprised if that were in accordance with the law, and I'd like it amended. Then there's clause ten. The rent is subject to review at any time, which worries me. I'd prefer once a year. I'd also like to know whether I'm entitled to my deposit if the owner decides to terminate early. Finally, you mentioned on the phone that you would waive the agency fee. Could I have that in writing? Once we have a new draft, I'll read it tonight and sign tomorrow."
-    },
-    "role": [
-      "a person about to sign a contract",
-      "someone in a hurry who wants the signature",
-      "understand the fine print and ask for one change"
-    ]
-  },
-  "write": [
-    "Write a formal letter asking to change or end a contract.",
-    "Escreva uma carta formal pedindo a alteração ou o encerramento de um contrato.",
-    "Dear Sir or Madam, I am writing with regard to my membership, number 4417. In accordance with clause 9 of the agreement, I hereby give thirty days' notice of my wish to terminate it. I understand that members are entitled to cancel without a fee in the event of a change of address, and I attach proof of my move. I would therefore ask you to waive the final charge. Please note that the fine print on my copy differs slightly from the version on your website. I would be grateful for your confirmation in writing on receipt of this letter. Sincerely, R. Almeida"
-  ]
+"id":"c1-07",
+"voices":{"wa":"grace","fm":"george"},
+"can":[
+["understand the main points of a contract","entender os pontos principais de um contrato"],
+["ask about rights and obligations before you sign","perguntar sobre direitos e obrigações antes de assinar"],
+["use formal English in letters and documents","usar um inglês formal em cartas e documentos"]
+],
+"first":22,
+"words":[
+["clause","cláusula","There's a clause in the lease about pets.","one numbered part of a contract","Tem uma cláusula no contrato de aluguel sobre animais de estimação."],
+["binding","obrigatório, com força legal","Once you both sign, the agreement is binding.","that you must obey by law","Depois que vocês dois assinarem, o acordo passa a ter força legal."],
+["liable","legalmente responsável","If you break the window, you're liable for the cost.","legally responsible","Se você quebrar a janela, é legalmente responsável pelo custo."],
+["prior to","antes de","Please turn off your phone prior to the exam.","before","Por favor, desligue o celular antes da prova."],
+["in accordance with","de acordo com","The work was done in accordance with safety rules.","following a rule or plan","O trabalho foi feito de acordo com as normas de segurança."],
+["comply with","cumprir, seguir","All restaurants must comply with health laws.","to obey a rule","Todos os restaurantes precisam cumprir as leis sanitárias."],
+["breach","quebra, violação","Sharing the password is a breach of our agreement.","an act that breaks a rule or contract","Compartilhar a senha é uma quebra do nosso acordo."],
+["terminate","rescindir, encerrar","Either side can terminate the contract with a month's notice.","to end something officially","Qualquer uma das partes pode rescindir o contrato com um mês de aviso prévio."],
+["obligation","obrigação","You can look around the apartment with no obligation to rent it.","something you must do","Você pode visitar o apartamento sem nenhuma obrigação de alugar."],
+["entitled to","ter direito a","Workers are entitled to paid vacation.","having the right to have or do something","Os trabalhadores têm direito a férias remuneradas."],
+["subject to","sujeito a","The price is subject to change without notice.","depending on something","O preço está sujeito a alteração sem aviso prévio."],
+["loophole","brecha","He found a loophole and paid no parking fine.","a gap that lets you avoid a rule","Ele achou uma brecha e não pagou nenhuma multa de estacionamento."],
+["waive","abrir mão de, isentar","The bank agreed to waive the fee this month.","to give up a right or not ask for payment","O banco concordou em isentar a taxa este mês."],
+["draft","rascunho, minuta","This is only a draft, so feel free to make changes.","a first version of a text","Isto é só um rascunho, então fique à vontade para fazer mudanças."],
+["amend","alterar, emendar","We'll amend the contract and send you a new copy.","to change a text officially","Vamos alterar o contrato e mandar uma nova cópia para você."],
+["fine print","letras miúdas","The extra charges were hidden in the fine print.","the small details that are easy to miss","As cobranças extras estavam escondidas nas letras miúdas."],
+["in writing","por escrito","Don't trust a promise. Get it in writing.","written down, not only spoken","Não confie numa promessa. Peça por escrito."],
+["bureaucracy","burocracia","Opening a shop means dealing with a lot of bureaucracy.","a slow system of official rules","Abrir uma loja significa lidar com muita burocracia."],
+["red tape","burocracia, papelada (desnecessária)","The project was delayed for a year by red tape.","unnecessary official rules that slow things down","O projeto ficou um ano atrasado por causa de burocracia desnecessária."],
+["paperwork","papelada","I spent the whole morning on paperwork for the visa.","forms and documents you must deal with","Passei a manhã inteira cuidando da papelada do visto."],
+["void","nulo","Without both signatures, the contract is void.","having no legal value","Sem as duas assinaturas, o contrato é nulo."],
+["hereby","por meio deste","I hereby resign from my position.","by this document or statement, in formal English","Por meio deste, peço demissão do meu cargo."],
+["file a report","registrar um boletim de ocorrência","You should file a report about your stolen bike, not just cry on the sidewalk.","officially tell the police what happened","Você deveria registrar um boletim de ocorrência da bicicleta roubada, não só chorar na calçada."],
+["confidential","confidencial","The envelope says \"confidential\", so why is the whole office reading it?","secret, only for certain people","O envelope diz \"confidencial\", então por que o escritório inteiro está lendo?"],
+["trial","julgamento","The dog's owner goes on trial on Monday over the missing sausages.","a court process to decide guilt","O dono do cachorro vai a julgamento na segunda por causa das salsichas sumidas."],
+["theft","furto","He reported the theft of a garden gnome that was very dear to him.","the crime of stealing","Ele comunicou o furto de um anão de jardim que era muito querido para ele."],
+["embassy","embaixada","If you lose your passport abroad, call your embassy first.","your country's office in another country","Se você perder o passaporte no exterior, ligue primeiro para a embaixada."],
+["locate","localizar","Police managed to locate the missing parrot because it kept shouting its address.","find where something is","A polícia conseguiu localizar o papagaio sumido porque ele gritava o próprio endereço."],
+["press charges","prestar queixa","He ate my lunch, but I'm not going to press charges this time.","formally accuse someone so they go to court","Ele comeu o meu almoço, mas não vou prestar queixa desta vez."],
+["valid","válido","Your ticket is valid until midnight, so run!","legally acceptable","Sua passagem é válida até a meia-noite, então corra!"],
+["jury","júri","The jury took eight hours, mostly to decide what to order for lunch.","ordinary people who decide a case","O júri levou oito horas, principalmente para decidir o que pedir no almoço."],
+["fraud","fraude","The painting was a fraud; the paint was still wet.","a trick to get money dishonestly","O quadro era uma fraude; a tinta ainda estava molhada."],
+["assure","garantir","I assure you, officer, this is my own window I'm climbing through.","say firmly that something is true","Eu garanto ao senhor, policial, que esta janela por onde estou entrando é minha."],
+["abuse","maus-tratos","The neighbor called the police about the abuse of the dog next door.","cruel treatment","O vizinho chamou a polícia por causa dos maus-tratos ao cachorro da casa ao lado."],
+["a paper trail","um rastro de documentos","Always ask for a receipt, because you'll want a paper trail later.","documents that prove what happened","Peça sempre recibo, porque depois você vai querer um rastro de documentos."],
+["protocol","protocolo","Sorry, it's protocol: even the mayor has to empty his pockets.","the official rules of how to act","Desculpe, é o protocolo: até o prefeito precisa esvaziar os bolsos."],
+["courtroom","sala do tribunal","When the witness's phone played a duck sound, the whole courtroom laughed.","the room where a court meets","Quando o celular da testemunha fez som de pato, a sala do tribunal inteira riu."],
+["scam","golpe","\"You've won a yacht, just send fifty dollars.\" Grandpa, it's a scam!","a dishonest trick to take money","\"Você ganhou um iate, é só mandar cinquenta dólares.\" Vovô, é golpe!"],
+["determine","apurar","Experts are trying to determine who drew a mustache on the judge's portrait.","find out the facts","Os peritos estão tentando apurar quem desenhou um bigode no retrato do juiz."],
+["alert","alertar","Alert the guard, someone's walking out with the fire extinguisher!","warn someone of danger","Alerte o segurança, tem alguém saindo com o extintor!"],
+["fill in the blanks","preencher as lacunas","I heard \"police\" and \"your brother\", and you can fill in the blanks.","guess or add the missing information","Ouvi \"polícia\" e \"seu irmão\", e você pode preencher as lacunas."],
+["procedure","procedimento","What's the procedure for reporting a lost wallet, a form or three forms?","the official steps for doing something","Qual é o procedimento para comunicar uma carteira perdida, um formulário ou três?"],
+["judgment","sentença","The judge will give her judgment next week, after the holiday.","the official decision of a court","A juíza vai dar a sentença na semana que vem, depois do feriado."],
+["intruder","invasor","The alarm went off, but the intruder was only a very confident raccoon.","a person who enters without permission","O alarme disparou, mas o invasor era só um guaxinim muito confiante."],
+["prior","prévio","No prior experience is needed to stand in this line, sir.","earlier, before","Não é preciso experiência prévia para ficar nesta fila, senhor."],
+["compound","complexo murado","The guards won't let pizza deliveries into the embassy compound.","a group of buildings inside a fence","Os guardas não deixam entrar entregas de pizza no complexo murado da embaixada."],
+["under investigation","sob investigação","The disappearance of the last slice of pie is still under investigation.","being examined by officials","O desaparecimento da última fatia de torta ainda está sob investigação."],
+["confession","confissão","The police got a full confession after offering him a second sandwich.","a statement admitting you did it","A polícia conseguiu uma confissão completa depois de oferecer a ele um segundo sanduíche."],
+["sue","processar","She's going to sue the gym because the sauna locked her in.","take someone to court","Ela vai processar a academia porque a sauna a deixou trancada."],
+["investigator","investigador","The insurance investigator asked why the fish tank had a fire alarm.","a person whose job is to find out the truth","O investigador do seguro perguntou por que o aquário tinha alarme de incêndio."],
+["upon","ao (formal)","Please show your papers upon arrival at the border.","a formal word for on","Por favor, apresente os documentos ao chegar à fronteira."],
+["seal","lacre","Don't open the box if the seal is already broken.","something that shows a thing was not opened","Não abra a caixa se o lacre já estiver rompido."],
+["give a statement","prestar depoimento","Could you give a statement about what you saw, without the sound effects?","tell the police officially what you know","Você poderia prestar depoimento sobre o que viu, sem os efeitos sonoros?"],
+["confess","confessar","Fine, I confess: I parked in the judge's spot.","admit that you did something wrong","Tá bom, vou confessar: estacionei na vaga do juiz."],
+["proceed","prosseguir","You may proceed to window three, where you'll be sent back to window one.","go on, continue","Pode prosseguir até o guichê três, onde vão mandar você de volta ao um."],
+["eyewitness","testemunha ocular","One eyewitness says the thief was tall; the other says he was a dog.","a person who saw what happened","Uma testemunha ocular diz que o ladrão era alto; a outra diz que era um cachorro."],
+["technically","tecnicamente","Technically, I didn't enter the park; only my arm did.","according to the exact rules","Tecnicamente, eu não entrei no parque; só o meu braço entrou."],
+["aid","auxílio","He ran to the aid of an old man who turned out to be a judge.","help","Ele correu em auxílio de um senhor que acabou sendo um juiz."],
+["a case of mistaken identity","um caso de identidade trocada","They arrested my twin, but it was a case of mistaken identity.","when one person is taken for another","Prenderam o meu gêmeo, mas era um caso de identidade trocada."],
+["convict","condenar","You can't convict a man just because he owns a striped shirt.","decide officially that someone is guilty","Não se pode condenar um homem só porque ele tem uma camisa listrada."],
+["violation","infração","Feeding the pigeons here is a violation, and the pigeons know it.","the breaking of a rule or law","Dar comida aos pombos aqui é uma infração, e os pombos sabem disso."],
+["handcuff","algemar","Are you really going to handcuff me over an overdue library book?","lock someone's wrists together","Você vai mesmo me algemar por causa de um livro atrasado da biblioteca?"],
+["confirmation","comprovante","I never received a confirmation, so the bank says I don't exist.","a message that proves something is arranged","Nunca recebi um comprovante, então o banco diz que eu não existo."],
+["assist","auxiliar","How may I assist you today, apart from printing the whole internet?","help, formally","Como posso auxiliar o senhor hoje, além de imprimir a internet inteira?"],
+["within your rights","no seu direito","You're within your rights to ask the officer for his name.","legally allowed","Você está no seu direito de pedir o nome do policial."],
+["freeze an account","bloquear uma conta","The bank can freeze an account if it sees something strange, like you saving money.","stop all money from going in or out","O banco pode bloquear uma conta se vir algo estranho, como você economizando."],
+["conviction","condenação","With no evidence and no witness, a conviction is very unlikely.","being found guilty in court","Sem provas e sem testemunha, uma condenação é muito improvável."],
+["harassment","assédio","If you keep calling me twelve times a day, I'll report you for harassment!","repeated behavior that bothers or frightens","Se você continuar me ligando doze vezes por dia, vou te denunciar por assédio!"],
+["bodyguard","guarda-costas","The singer's bodyguard is huge and cries at dog videos.","a person who protects someone","O guarda-costas do cantor é enorme e chora com vídeos de cachorro."],
+["unacceptable","inaceitável","I've waited three hours for one stamp, and that's unacceptable!","too bad to be allowed","Esperei três horas por um carimbo, e isso é inaceitável!"],
+["fall for it","cair nessa","The caller said he was a prince, and I didn't fall for it.","believe a trick","O homem no telefone disse que era um príncipe, e eu não caí nessa."]
+],
+"chunks":[
+["Is this legally binding?","Isso tem valor legal?"],
+["What does this clause mean?","O que essa cláusula quer dizer?"],
+["Can we amend that?","A gente pode alterar isso?"],
+["I'd like that in writing.","Quero isso por escrito."],
+["Always read the fine print.","Sempre leia as letras miúdas."],
+["Who's liable if something breaks?","Quem paga se alguma coisa quebrar?"],
+["Am I entitled to a refund?","Tenho direito a reembolso?"],
+["It's subject to approval.","Depende de aprovação."]
+],
+"scene":{
+"place":"The café, with thirty pages on the table. Ms. Reed's company has given them a new lease, so Priya can have her party in July. Now the café is becoming a cooperative, and Nina and Grace are reading the contract before anyone signs.",
+"placePt":"O café, com trinta páginas sobre a mesa. A empresa da Ms. Reed deu um novo contrato de aluguel, então a Priya vai poder fazer a festa dela em julho. Agora o café vai virar uma cooperativa, e a Nina e a Grace estão lendo o contrato antes que alguém assine.",
+"lines":[
+["Nina","Clause one. \"The undersigned hereby agree to the establishment of a cooperative.\"",""],
+["Grace","In English, please. I've only had one pot of tea.",""],
+["Nina","We're starting it. Next: every member is entitled to one vote, subject to payment of the annual fee.",""],
+["Grace","So no fee, no vote. Fine. What's clause eight?",""],
+["Nina","\"Any member may terminate membership with thirty days' notice, in writing.\"",""],
+["Grace","Good. And if the roof falls in, who's liable?",""],
+["Nina","The cooperative, not us personally. Unless there's a breach of clause twelve.",""],
+["Grace","Which says?",""],
+["Nina","\"The playing of stringed instruments after ten p.m. shall constitute a breach.\"",""],
+["Grace","Marvelous. Very well drafted, I thought.",""],
+["Nina","Grace, you can't put Leo in the fine print.",""],
+["Grace","His name isn't in it. It could apply to any violinist.",""],
+["Nina","We don't have a violinist. Also, there's a loophole. It doesn't mention singing.",""],
+["Grace","Oh, drat. Amend it. \"Playing or singing.\"",""],
+["Nina","Wait. Clause thirteen. \"The founding member shall be on the premises at five a.m. daily.\"",""],
+["Grace","That's just paperwork. I do that anyway.",""],
+["Nina","It's binding, Grace. According to this, you can never sleep in again. Not even at Christmas.",""],
+["Grace","...Pass me the pen. No, the other one. The one that crosses things out.",""]
+],
+"quiz":[
+["What rule did Grace add to stop Leo's late music?",["A clause about playing instruments after ten","A fee for every song he plays","A rule that members can't sing"],""],
+["What is the problem with her clause?",["It says nothing about singing.","It uses Leo's full name.","It isn't written in formal English."],""],
+["Why does Grace want to change clause thirteen?",["It would force her to get up early forever.","It would stop her opening at five.","It would make her pay the annual fee."],""]
+]
+},
+"pattern":{
+"name":"the completion of, on receipt of",
+"en":"Formal English likes nouns where speech uses verbs. \"When we receive your payment\" becomes \"on receipt of your payment\". \"Before you sign\" becomes \"prior to signing\". Use it in contracts and official letters, not with friends.",
+"pt":"Em documentos, o inglês troca verbos por substantivos: receive vira receipt, complete vira completion, approve vira approval. Depois de on, upon ou prior to vem um substantivo ou um verbo com -ing. O português formal faz o mesmo (\"mediante o recebimento\"), mas cuidado com a preposição, que muitas vezes não bate. Numa conversa, prefira o verbo.",
+"table":[
+["on receipt of payment","mediante o recebimento do pagamento"],
+["upon completion of the work","após a conclusão da obra"],
+["prior to signing","antes da assinatura"],
+["in the event of a breach","em caso de violação"],
+["subject to availability","sujeito à disponibilidade"],
+["Failure to comply may void it.","O descumprimento pode anulá-lo."]
+],
+"traps":[
+["You must comply the rules.","You must comply with the rules.","\"Cumprir\" não pede preposição, mas comply pede with."],
+["Prior to sign, read it.","Prior to signing, read it.","O to de prior to é preposição, então o verbo leva -ing."],
+["It depends of the contract.","It depends on the contract.","Em inglês se depende on, nunca of, apesar do nosso \"depende de\"."]
+],
+"drills":[
+["On ___ of your application, we will call you.",["receipt","receive","received"]],
+["Please read it prior ___ signing.",["to","of","than"]],
+["Everything was arranged in accordance ___ her wishes.",["with","of","for"]],
+["Guests are entitled ___ a free breakfast.",["to","of","at"]],
+["New staff must comply ___ the dress code.",["with","of","for"]],
+["The offer is subject ___ a reference check.",["to","of","at"]],
+["Upon ___ of the course, you will get a certificate.",["completion","complete","completely"]],
+["We need your ___ in writing.",["approval","approve","approved"]],
+["You are liable ___ any damage.",["for","of","from"]],
+["Failure ___ pay will end the agreement.",["to","of","for"]]
+]
+},
+"grammar":[
+{
+"name":"The man is thought to have been waiting outside",
+"en":"News and police language reports what isn't proven: He is said to be, is thought to have left, is believed to have been waiting. Use to plus the verb for now, to have plus the past form for before, and to have been plus -ing for something that was going on. Being plus the past form means receiving an action.",
+"pt":"Quando nada está provado, o inglês sério põe a pessoa como sujeito: The man is thought to be, ou seja, acredita-se que o homem seja. Para um fato anterior, is thought to have left. Para algo que estava em andamento, is thought to have been waiting. Também dá para dizer It is thought that he left, com frase completa depois de that, sem misturar as duas formas. E quando um verbo como hate ou enjoy vem antes, ser avisado ou ser mandado vira being mais o verbo: I hate being told what to do.",
+"table":[
+["The man is thought to have been waiting outside.","Acredita-se que o homem estivesse esperando do lado de fora."],
+["The thief is believed to have used a fake name.","Acredita-se que o ladrão tenha usado um nome falso."],
+["The painting is said to be worth a fortune.","Dizem que o quadro vale uma fortuna."],
+["She is reported to be helping the investigators.","Segundo relatos, ela está ajudando os investigadores."],
+["It is alleged that the guard was asleep.","Alega-se que o segurança estava dormindo."],
+["Nobody likes being accused without proof.","Ninguém gosta de ser acusado sem provas."],
+["He was lucky to have been chosen for the jury.","Ele teve a sorte de ter sido escolhido para o júri."]
+],
+"traps":[
+["It is thought that the intruder to be a tourist.","It is thought that the intruder is a tourist.","Depois de It is thought that vem uma frase normal, com verbo conjugado."],
+["I hate being said what to do.","I hate being told what to do.","Say não leva a pessoa como sujeito da passiva. Use tell."],
+["The suspect is believed that he has left the country.","The suspect is believed to have left the country.","Com a pessoa como sujeito, vem to have, sem that."]
+],
+"drills":[
+["The burglar is thought to ___ through the kitchen window last night.",["have climbed","climbing","climbed"]],
+["The missing clerk is believed to ___ living in Portugal now.",["be","being","have"]],
+["The witness is said to have been ___ her dog when she saw the van.",["walking","walk","to walk"]],
+["Nobody enjoys ___ questioned at midnight.",["being","be","to being"]],
+["It ___ that the documents were never sealed.",["is claimed","claimed of","is claim"]],
+["A: Where is Mr. Novak? B: He is reported ___ left for the embassy at noon.",["to have","having","that he"]],
+["The coins are thought to have ___ stolen before the museum opened.",["been","being","be"]],
+["The judge is expected ___ her decision on Friday.",["to announce","announcing","that announces"]],
+["How come the fraud team ___ called you yet?",["hasn't","isn't","doesn't"]],
+["My uncle claims to have been ___ by a very polite scammer.",["called","calling","call"]],
+["___ the bank can prove it was me, I'm not paying.",["Unless","Except","Without"]],
+["The number of fake calls ___ risen sharply this year.",["has","have","are"]]
+],
+"change":[
+{
+"do":["Start with the person: He is thought to ...","Comece com a pessoa: He is thought to ..."],
+"items":[
+["It is thought that he lives nearby.",["He is thought to live nearby."]],
+["It is thought that he took the money.",["He is thought to have taken the money."]],
+["It is thought that he was hiding in the garage.",["He is thought to have been hiding in the garage."]]
+]
+},
+{
+"do":["Start with I hate being.","Comece com I hate being."],
+"items":[
+["I hate it when people interrupt me.",["I hate being interrupted."]],
+["I hate it when people lie to me.",["I hate being lied to."]],
+["I hate it when people treat me like a suspect.",["I hate being treated like a suspect."]]
+]
+}
+],
+"oral":{
+"do":["You aren't sure. Report it with is said to be.","Você não tem certeza. Relate com is said to be."],
+"items":[
+["People say he's rich.","He is said to be rich.","Dizem que ele é rico."],
+["People say she's a lawyer.","She is said to be a lawyer.","Dizem que ela é advogada."],
+["People say the lock is broken.","The lock is said to be broken.","Dizem que a fechadura está quebrada."],
+["People say the judge is strict.","The judge is said to be strict.","Dizem que o juiz é rigoroso."],
+["People say the letter is a fake.","The letter is said to be a fake.","Dizem que a carta é falsa."],
+["People say the building is empty.","The building is said to be empty.","Dizem que o prédio está vazio."],
+["People say the witness is nervous.","The witness is said to be nervous.","Dizem que a testemunha está nervosa."],
+["People say the ambassador is away.","The ambassador is said to be away.","Dizem que o embaixador está viajando."]
+]
+}
+},
+{
+"name":"Whatever the reason may be, should it happen again, call us",
+"en":"Formal notices try to cover every case. Whatever the reason may be means it doesn't matter why. Should it happen means if it happens, and should comes first. In case prepares for something possible. The phrase so that he might gives a purpose in a formal or old style.",
+"pt":"É a língua dos contratos, avisos e balcões oficiais, que tenta prever tudo. Whatever the reason may be é seja qual for o motivo, e a ordem é whatever, o assunto, may be. Should it happen é caso aconteça: substitui o if e passa o should para a frente. In case é para o caso de, algo que se faz antes, por precaução, e o verbo fica no presente, sem will. So that he might é para que ele pudesse, mais formal que so he could.",
+"table":[
+["Whatever the reason may be, you must report it.","Seja qual for o motivo, você precisa comunicar."],
+["Should you lose your card, call this number.","Caso perca o cartão, ligue para este número."],
+["Should there be any delay, we will inform you.","Caso haja algum atraso, nós avisaremos."],
+["Keep a copy in case the original goes missing.","Guarde uma cópia para o caso de o original sumir."],
+["However long it takes, don't sign in a hurry.","Demore o quanto demorar, não assine com pressa."],
+["Whoever you are, you need a valid pass.","Seja você quem for, precisa de um crachá válido."],
+["He left the light on so that we might find the door.","Ele deixou a luz acesa para que achássemos a porta."]
+],
+"traps":[
+["Whatever is the reason, fill in the form.","Whatever the reason, fill in the form.","Seja qual for é whatever mais o assunto. O verbo, se vier, vai no fim: whatever the reason may be."],
+["Take your passport in case they will ask for it.","Take your passport in case they ask for it.","Depois de in case, o futuro se diz com o presente."],
+["Should it happens again, call the police.","Should it happen again, call the police.","Depois de should o verbo não muda."]
+],
+"drills":[
+["___ you need assistance, press the blue button.",["Should","Would","Might"]],
+["___ the outcome may be, we'll accept the judgment.",["Whatever","However","Whenever"]],
+["Should the alarm ___, leave the building at once.",["ring","rings","will ring"]],
+["Bring a second photo in case the first one ___ rejected.",["is","will be","be"]],
+["___ hard I try, I can't understand clause nine.",["However","Whatever","How much"]],
+["Whatever the reason may ___, late forms are not accepted.",["be","is","being"]],
+["She spoke slowly so that the clerk ___ take down every word.",["might","may to","must to"]],
+["A: What if the consul is out? B: Should that happen, we ___ back tomorrow.",["will come","would have come","came"]],
+["___ calls you, don't give them the code.",["Whoever","However","Whenever"]],
+["Scammers are said ___ targeting people who live alone.",["to be","being","that are"]],
+["___ your signature be missing, the form will be returned.",["Should","Would","Did"]],
+["Given ___ he has no witnesses, the case is weak.",["that","of","what"]]
+],
+"change":[
+{
+"do":["Make it formal. Start with Should.","Deixe formal. Comece com Should."],
+"items":[
+["If you see anything, call us.",["Should you see anything, call us.","Should you see anything, please call us."]],
+["If the office is closed, use the side door.",["Should the office be closed, use the side door."]],
+["If your passport is stolen, file a report.",["Should your passport be stolen, file a report."]]
+]
+},
+{
+"do":["Start with Whatever.","Comece com Whatever."],
+"items":[
+["It doesn't matter what he says. I don't believe him.",["Whatever he says, I don't believe him.","Whatever he may say, I don't believe him."]],
+["It doesn't matter what happens. Stay calm.",["Whatever happens, stay calm."]],
+["It doesn't matter what the price is. We need a lawyer.",["Whatever the price, we need a lawyer.","Whatever the price is, we need a lawyer.","Whatever the price may be, we need a lawyer."]]
+]
+}
+],
+"oral":{
+"do":["Give the formal warning: Should you lose it, tell us.","Dê o aviso formal: Should you ... it, tell us."],
+"items":[
+["What if I lose it?","Should you lose it, tell us.","Caso perca, avise-nos."],
+["What if I find it?","Should you find it, tell us.","Caso encontre, avise-nos."],
+["What if I break it?","Should you break it, tell us.","Caso quebre, avise-nos."],
+["What if I forget it?","Should you forget it, tell us.","Caso esqueça, avise-nos."],
+["What if I damage it?","Should you damage it, tell us.","Caso danifique, avise-nos."],
+["What if I sell it?","Should you sell it, tell us.","Caso venda, avise-nos."],
+["What if I change it?","Should you change it, tell us.","Caso mude, avise-nos."],
+["What if I cancel it?","Should you cancel it, tell us.","Caso cancele, avise-nos."]
+]
+}
+}
+],
+"sound":{
+"name":"Formal words that sound alike",
+"en":"Some formal words differ by a single sound or by where the stress falls. Listen for the stressed syllable in PERsonal and personNEL, MORal and moRALE. In proceed and precede, the difference is small and comes before the stress.",
+"pt":"Essas palavras confundem até falantes nativos, então capriche na sílaba forte: PÂR-se-nal (pessoal) e pâr-se-NÉL (equipe); MÓ-ral (moral, ético) e mâ-RÉL (o ânimo de um grupo). Em affect e effect, a primeira vogal é fraquinha nas duas, então deixe o contexto ajudar. Em adapt, a vogal forte é um \"é\" bem aberto; em adopt, um \"á\".",
+"pairs":[
+["access","excess"],
+["adapt","adopt"],
+["proceed","precede"],
+["personal","personnel"],
+["moral","morale"],
+["eligible","legible"]
+],
+"say":["Please proceed.","Morale is very high.","It doesn't affect my personal life.","All personnel are eligible for the plan.","We'll adopt the rule, then adapt it if it has a bad effect."]
+},
+"story":{
+"title":"Story of the week: Clause nineteen",
+"text":[
+["Arjun Nair works for an insurance company in Pune, in India, and he reads everything. He has read the terms of his phone plan, his gym and a free app that turns on the flashlight. At his friends' request he has read theirs too. His proudest moment was finding a loophole in the rules of a wedding hall.",""],
+["Then, last monsoon, he needed an apartment in a hurry. His own lease had been terminated with two weeks' notice, the rain was pouring and the new landlady, a retired judge, had tea waiting. Prior to signing, he meant to read all six pages. He read two. The tea was excellent.",""],
+["A month later she knocked at his door with a large cage. In accordance with clause nineteen, she explained, the tenant was obliged to care for Mithu, her parrot, whenever she traveled. She traveled a great deal. Arjun asked for the contract, went through it twice and found no way out. It was carefully drafted. It was, as far as he could tell, completely binding.",""],
+["Mithu turned out to have a small vocabulary and a long memory. It said \"Good morning,\" it imitated the doorbell and it shouted one more sentence, in the judge's own dry voice, every time somebody picked up a pen: \"Read it first!\"",""],
+["The lease came up for renewal in August. This time the landlady offered to waive the parrot clause. Arjun read all six pages, slowly, and then asked her, in writing, to leave it in.",""]
+],
+"quiz":[
+["What was unusual about Arjun?",["He read every contract and set of rules.","He wrote contracts for wedding halls.","He never signed anything."],""],
+["Why didn't he read the whole lease?",["He was in a hurry and felt comfortable.","The landlady wouldn't let him.","The pages were too wet to read."],""],
+["What did clause nineteen require?",["Looking after a parrot","Making tea for the landlady","Traveling with the judge"],""],
+["What did he do at renewal time?",["He asked to keep the clause.","He terminated the lease.","He asked her to waive the rent."],""]
+]
+},
+"listening":[
+{
+"kind":"phone call",
+"title":"Your account is in danger",
+"intro":["It's closing time at the Blue Door Café when Grace's phone rings. A very polite man says he's calling from her bank. Find out how she deals with him.","Está na hora de fechar o Blue Door Café quando o celular da Grace toca. Um homem muito educado diz que está ligando do banco dela. Descubra como ela lida com ele."],
+"people":{"Caller":"sam","Grace":"grace"},
+"before":[
+["fraud","fraude"],
+["freeze your account","bloquear a sua conta"],
+["verification code","código de verificação"],
+["branch","agência (de banco)"],
+["prize draw","sorteio"]
+],
+"lines":[
+["Caller","Good evening. Am I speaking with Mrs. Grace Whitfield?",""],
+["Grace","Ms. But yes, that's me. Who's this?",""],
+["Caller","My apologies, Ms. Whitfield. My name's Daniel, and I'm calling from the fraud department at your bank. Is this a convenient moment?",""],
+["Grace","Well, I'm stacking chairs, but go on.",""],
+["Caller","I'll be brief. A few minutes ago, somebody attempted to pay twelve hundred dollars for a laptop using your card. Was that you?",""],
+["Grace","Twelve hundred? On a laptop? I can barely work the one I've got.",""],
+["Caller","That's what we thought. We've managed to stop it, but I'm afraid the intruder is still inside your account.",""],
+["Grace","Inside it? Now? That's horrible.",""],
+["Caller","Please don't worry. We're going to protect you. All I need is to confirm your identity, and then we can freeze the account.",""],
+["Grace","Freeze it. Does that mean my card stops working? Only I've got the milk to pay for in the morning.",""],
+["Caller","Just temporarily. We'll send you a new one, completely free of charge, within three working days.",""],
+["Grace","Right. Yes. Okay. What do you need?",""],
+["Caller","You're about to receive a text with a verification code. When it arrives, just read it out to me.",""],
+["Grace","Hang on, it's here. It's, um... oh. It says, never share this code with anyone, including bank staff.",""],
+["Caller","Yes, that's our standard message. It refers to other members of staff. I'm from the fraud department, so technically it doesn't apply to me.",""],
+["Grace","Technically. I see. Sorry, Daniel, what did you say your surname was?",""],
+["Caller","Carter. Daniel Carter. Ms. Whitfield, I don't want to alarm you, but every second counts here.",""],
+["Grace","I'm sure it does. And have you got a reference number for me? I like to have things on paper.",""],
+["Caller","Of course. It's, er, seven, seven, four, one, B.",""],
+["Grace","Lovely. And which branch is my account with?",""],
+["Caller","For security reasons, I'm not able to say that over the phone.",""],
+["Grace","But it's my branch. I queue there every Friday.",""],
+["Caller","Then you'll understand why we have procedures.",""],
+["Grace","I do, I love a procedure. What was the last thing I paid for? You can see that, surely.",""],
+["Caller","The system's a little slow this evening.",""],
+["Grace","Only I've been with them twelve years. They usually start with, how's the café, Grace?",""],
+["Caller","We're all very fond of the café.",""],
+["Grace","Are you? What's it called?",""],
+["Caller","I'm afraid that's confidential.",""],
+["Grace","Is it? How did you get my name, then?",""],
+["Caller","It's in your file. Along with your favorite color, which is blue, and your first pet, a rabbit called Toffee.",""],
+["Grace","Toffee! I put that in a prize draw online last month. Win a weekend by the sea. That was you, wasn't it?",""],
+["Caller","I... I really don't know what you mean. Look, if you don't give me that code in the next sixty seconds, you could lose everything.",""],
+["Grace","Everything is about forty dollars until Friday, love, but I take your point. I've had a marvelous idea.",""],
+["Caller","What idea?",""],
+["Grace","The branch is five minutes from here. I'll pop over, show them my face, and they can freeze whatever they like.",""],
+["Caller","No! No, that isn't necessary. The branch is closed.",""],
+["Grace","On Thursdays they're open late. You stay on the line, and I'll pass you to the manager. What was it again? Daniel Carter, fraud department?",""],
+["Caller","Ms. Whitfield, please, there's really no need to...",""],
+["Grace","Oh, it's no trouble. I'm putting my coat on. Can you hear? That's the door.",""],
+["Caller","Please don't.",""],
+["Grace","Walking now. Tell me, do you enjoy this job? You've got a very nice voice for it. Daniel? Hello?",""],
+["Grace","Gone. And we were getting on so well.",""],
+["Grace","Right. I still haven't got my coat on. But I am going to ring the number on the back of my card, and then I'm changing that rabbit.",""]
+],
+"gist":[
+["What is the caller really after?",["A code that would let him into her account","Payment for a laptop she ordered","An answer to a survey about the bank"],"O que o homem realmente quer?"],
+["How does Grace handle him?",["She slows him down with questions until he gives up.","She loses her temper and hangs up on him.","She believes him to the end and does as he says."],"Como a Grace lida com ele?"]
+],
+"detail":[
+["Why does the man say he's calling?",["Someone tried to use her card for an expensive purchase.","Her card is about to expire at the end of the day.","A laptop she paid for couldn't be delivered."],"Por que o homem diz que está ligando?",2,6],
+["What happens when the text arrives?",["Grace reads out its warning instead of the code.","Grace reads him the code and then regrets it.","The text never reaches her phone."],"O que acontece quando a mensagem chega?",12,14],
+["What can't the caller tell her?",["Which branch her account is with","What his own surname is","A reference number for the call"],"O que o homem não consegue dizer a ela?",19,24],
+["How did the man probably learn about Toffee?",["Grace typed it into an online prize draw.","Grace told the branch manager about it.","It was written on the back of her card."],"Como o homem provavelmente soube do Toffee?",29,31],
+["What does Grace say she'll do?",["Walk to the branch and hand him to the manager","Send the manager the code he asked for","Wait until Friday and then call the police"],"O que a Grace diz que vai fazer?",33,37],
+["What does Grace admit after he's gone?",["She never actually put her coat on.","She gave him the code after all.","She really does have only one pet."],"O que a Grace admite depois que ele desliga?",39,43]
+],
+"catch":[
+[3,"but go on"],
+[6,"what we thought"],
+[13,"Hang on"],
+[17,"have you got"],
+[33,"about forty dollars"],
+[35,"I'll pop over"]
+],
+"fast":[
+[13,"Hang on","réng-on","Hang termina num som nasal, sem um g forte, que liga direto em on."],
+[23,"I love a procedure","ai-lâ-va-prâ-ci-djâ","O v de love gruda no a, que é bem fraquinho."],
+[35,"pop over","pó-pôu-vâ","O p final de pop começa a palavra seguinte."]
+],
+"talk":[
+["Have you or someone you know ever had a suspicious call or message? What happened?","","My dad got a message saying a package was stuck and he had to pay a small fee. He was actually expecting a delivery, so he nearly fell for it. What saved him was the address of the website, which looked really strange. He called the company directly, and they had no record of anything. Since then, he's been sending me screenshots of every message he gets, including the genuine ones.",""],
+["Was Grace right to keep him on the phone? What would you have done?","","It was fun to listen to, but I wouldn't have done it. The longer you talk, the more they can find out about you, even from small jokes. I'd have said I'd call the bank back myself and hung up straight away. I suppose I'd feel a bit rude, which is exactly what these people count on. Politeness is probably the thing they use most.",""]
+]
+},
+{
+"kind":"lecture",
+"title":"What color was his jacket?",
+"intro":["A law professor is starting her class on witnesses when a stranger walks into the room. Find out what she wants her students to learn from it.","Uma professora de Direito está começando a aula sobre testemunhas quando um estranho entra na sala. Descubra o que ela quer que os alunos aprendam com isso."],
+"people":{"Professor":"priya"},
+"before":[
+["eyewitness","testemunha ocular"],
+["jury","júri"],
+["conviction","condenação"],
+["lineup","reconhecimento (fila de suspeitos)"],
+["confidence","certeza, confiança"]
+],
+"lines":[
+["Professor","Settle down, please. Today we're talking about eyewitnesses, and I'd like to begin with...",""],
+["Professor","Excuse me? Can I help you? Sir, this is a closed class. Sir! That's my bag!",""],
+["Professor","All right, everyone, sit back down. Nobody's going to chase him. He works here, he's harmless, and he's bringing my bag back in a few minutes.",""],
+["Professor","I'm sorry. Well, I'm slightly sorry. Now take out a sheet of paper, and don't talk to each other. Not a word.",""],
+["Professor","You've just witnessed a theft. It took, I'd say, twelve seconds. Write down what the man looked like, and in particular, the color of his jacket.",""],
+["Professor","I'll give you two minutes. No peeking. Yes, I can see you at the back.",""],
+["Professor","Time's up. Let's have a show of hands. Who's got a black jacket? A good number of you. Blue? Quite a few. Gray? Green?",""],
+["Professor","Brown leather! That's very precise. You saw the leather? Wonderful. And how sure are you, out of ten? Nine.",""],
+["Professor","Hold on to that nine. We'll come back to it.",""],
+["Professor","Because here's the uncomfortable part. You're all intelligent. You were awake, or most of you were. It was broad daylight, and nobody was frightened for very long.",""],
+["Professor","And yet, between you, you've dressed one man in five different colors.",""],
+["Professor","So what happened? Many people imagine that memory works like a camera. You record, you store it, and later you press play.",""],
+["Professor","It doesn't work like that. It's much closer to telling a story. Each time you recall something, you build it again, out of whatever's lying around.",""],
+["Professor","And what's lying around? Your expectations. What your neighbor whispered. And very often, the question somebody asked you.",""],
+["Professor","There's a classic experiment from the nineteen seventies. People watched a film of a car accident. Some were asked how fast the cars were going when they hit each other.",""],
+["Professor","Others were asked the same thing with one change. Not hit. Smashed. Same film. The people who heard smashed gave higher speeds.",""],
+["Professor","A week later, they were also more likely to remember broken glass. There was no broken glass.",""],
+["Professor","Now imagine that isn't a film. Imagine it's a police officer asking you, was the man with the knife tall? You may never have seen a knife.",""],
+["Professor","In some countries, when convictions have later been overturned by DNA evidence, mistaken eyewitnesses turn up again and again. More often than false confessions.",""],
+["Professor","These weren't liars. That's the point I want you to take to any courtroom. They were honest, they were certain, and they were wrong.",""],
+["Professor","And juries love certainty. A witness who says, I think it might have been him, is soon forgotten.",""],
+["Professor","A witness who points and says, that's the man, is very hard to forget. That's how people get convicted.",""],
+["Professor","So what can be done? Quite a lot, actually. The officer running a lineup shouldn't know who the suspect is, so nobody can nod or smile at the right moment.",""],
+["Professor","The witness should be told that the person may not be there at all. Otherwise people simply choose whoever looks closest.",""],
+["Professor","And, this matters enormously, you write down their level of confidence on that very first day.",""],
+["Professor","Not eight months later, at the trial, when they've told the story fifty times.",""],
+["Professor","Now, back to your papers. Where's my nine? Brown leather. Still nine? Seven. Very wise.",""],
+["Professor","Would you like to meet him again? Martin, you can come in now.",""],
+["Professor","Thank you, Martin. Turn around for them, please. What do you notice?",""],
+["Professor","Exactly. No jacket. He's wearing a dark green sweater, and he has been all morning.",""],
+["Professor","Some of you are about to tell me he must have taken it off. He hasn't got one. He doesn't own a leather one, do you, Martin? No.",""],
+["Professor","And where did the jacket come from? From me. I asked you for the color of his jacket, and every single person in this room supplied one.",""],
+["Professor","Not one of you wrote, what jacket?",""],
+["Professor","That's your reading for next week: what a question can put into a head. Martin, my bag, please. This isn't my bag.",""]
+],
+"gist":[
+["What is the lecture's main point?",["Honest, confident witnesses can still be badly mistaken.","Most witnesses in court aren't telling the truth.","Juries should never listen to anybody who saw a crime."],"Qual é a ideia principal da aula?"],
+["What was the man who walked in?",["Part of a demonstration the professor had arranged","A thief who's been bothering the law school","A former student who wanted to make a complaint"],"O que era o homem que entrou na sala?"]
+],
+"detail":[
+["What does the professor ask the students to do first?",["Write down what the man looked like, without talking","Run after the man and get her bag back","Discuss with a neighbor what they've just seen"],"O que a professora pede primeiro aos alunos?",2,5],
+["What do the students' answers about the jacket show?",["They don't agree, although some are very sure.","They agree on the color but not on the material.","Most of them say they didn't see it clearly."],"O que as respostas sobre a jaqueta mostram?",6,10],
+["According to her, what is remembering like?",["Building a story again each time","Pressing play on a camera","Looking for a file in a drawer"],"Segundo ela, lembrar é parecido com o quê?",11,13],
+["What did the word 'smashed' do in the experiment?",["It made people report higher speeds and glass that wasn't there.","It made people forget that they had seen an accident.","It made people blame one of the two drivers."],"Qual foi o efeito da palavra 'smashed' no experimento?",14,16],
+["Which change does she recommend for lineups?",["The officer in charge shouldn't know who the suspect is.","The witness should be told the suspect is definitely there.","Confidence should be recorded at the trial itself."],"Que mudança ela recomenda para o reconhecimento de suspeitos?",22,25],
+["What does the class discover when Martin comes back?",["He never had a jacket on.","He changed his jacket over lunch.","His jacket is green, not brown."],"O que a turma descobre quando o Martin volta?",27,32]
+],
+"catch":[
+[8,"Hold on to"],
+[12,"out of whatever's"],
+[18,"turn up again"],
+[25,"they've told"],
+[30,"must have taken"],
+[33,"This isn't"]
+],
+"fast":[
+[8,"Hold on to","rôul-don-tu","O d de hold liga em on, e to é fraco."],
+[30,"must have taken","mãs-taf-têi-kan","Have depois de must fica reduzido a um af bem curto."],
+[26,"back to your papers","bék-ta-ier-pêi-pers","To e your são palavras fracas, ditas muito depressa."]
+],
+"talk":[
+["Have you ever been completely sure of a memory that turned out to be wrong?","","Yes, and it still annoys me. For years I was certain that my tenth birthday party was at a park, with a red bicycle waiting under a tree. Then my mother showed me the photos. It was at my grandmother's apartment, and the bicycle arrived two weeks later. I think I'd merged two good days into one better one. I can still see that tree, though, which is the strange part.",""],
+["Should a person be convicted on the word of a single witness? Why?","","I don't think so, especially for a serious crime. After hearing this, I'd want something else alongside it, such as a video, a message or physical evidence. That doesn't mean the witness is lying or useless. It means their account is a starting point for the investigators. The difficulty is that some crimes happen with nobody and nothing else around, and it would be unfair to those victims to say their word counts for nothing.",""]
+]
+}
+],
+"reading":{
+"kind":"embassy leaflet",
+"title":"Passport stolen? Start here",
+"voice":"george",
+"text":[
+["EMBASSY OF THE REPUBLIC OF VALMORA. Consular Section. Information for Valmoran citizens whose passport has been stolen abroad.",""],
+["First, are you safe? If you are hurt, or if someone is threatening you, call the local emergency number before you read any further. A passport can be replaced. Please do not chase the thief. We say this because last year two of our citizens did, and one of them caught the wrong man.",""],
+["STEP ONE. File a report with the police, in person, within forty-eight hours of noticing the theft. Ask for a stamped copy. You will need it at every later stage, and it starts the paper trail that protects you if someone else uses your name.",""],
+["Say what you saw and only what you saw. \"A man in a gray coat was standing near my bag\" is useful. \"The man in the gray coat took it\" is useful only if you watched him do it. If you are not sure whether the passport was stolen or simply lost, tell the officer. You will not be in trouble for being uncertain.",""],
+["STEP TWO. Call our emergency line, at any hour, so that your old passport can be canceled. Be warned: once canceled, it stays canceled, even if it turns up an hour later in your other jacket. Technically, it is then a souvenir.",""],
+["STEP THREE. Come to the Consular Section, Monday to Friday, 8:30 to 12:00, with: the police report; two recent photographs; any other document with your name and photograph; and the fee of $60. If everything you owned was in the same bag, come anyway. We can assist you by other means, which may include calling your mother.",""],
+["IF YOUR WALLET WENT TOO. Contact your bank first and ask it to freeze your accounts. This takes minutes and can usually be done from any phone, including ours. Then list what else was in the bag. House keys together with a document that shows your address deserve a second call, to a neighbor.",""],
+["Should you have no document at all, we will need to determine that you are who you say you are. Staff will ask you questions that a stranger could not easily answer. Please do not be offended. Whatever the reason may be for your visit, the person at the window is required to be sure.",""],
+["WHAT YOU WILL RECEIVE. An Emergency Travel Document, valid for one journey home, usually within two working days. It is not a passport. You cannot use it for a holiday on the way, and it will be taken from you on arrival. A full passport must be applied for at home.",""],
+["WARNING. The Embassy will never telephone you to ask for a password, a bank code or a payment to \"release\" your documents. Fraud of this kind usually begins within days of a theft, sometimes with a caller who already knows your name. If you receive such a call, hang up. You are within your rights to be rude.",""],
+["WHAT WE CANNOT DO. We cannot investigate the theft, question suspects or press charges for you. These are matters for the local police, however slowly they may proceed. Nor can we lend you money for a hotel, although we can help you locate someone at home who will. Our staff are patient, but they are not detectives.",""],
+["BEFORE YOU FLY HOME. This is the step that travelers miss. Your entry stamp was in the stolen passport. Local law requires you to prove that you entered the country legally, and you will not be allowed to leave until the Immigration Department has issued an exit permit. Our embassy cannot issue it, sign it or hurry it.",""],
+["The Exit Permit Office is on the fourth floor of the Immigration Department, Harbor Road. It is open on Wednesdays only, from 9:00 to 1:00. It is closed on public holidays, including those that fall on a Wednesday, of which there are several. Numbers are given out at the door and have been known to run out by 9:20.",""],
+["Bring your Emergency Travel Document, the police report, one photograph, proof of your flight home and $25 in cash. The permit is valid for seven days. If your flight is more than seven days away, wait. If it is before the next Wednesday, you will have to change it.",""],
+["EXCEPTIONS. Travelers under sixteen do not need to attend the Exit Permit Office; a parent may go for them. Those with a serious medical reason may ask us for a letter, which the Office will consider, though it is under no obligation to accept it. There is no exception for weddings, examinations or people who have been assured by a friend that it will be fine.",""],
+["IF YOUR PASSPORT IS FOUND. Please bring it to us. Do not travel on it. It is thought that several airport delays each year are caused by travelers who decided that a canceled passport would probably pass. It did not.",""],
+["Finally, a request. Kindly do not post a photograph of your new document to celebrate. It contains everything a thief could wish for, and we would hate to see you again so soon.",""]
+],
+"before":[
+["file a report","registrar ocorrência"],
+["paper trail","rastro documental"],
+["fee","taxa"],
+["permit","autorização"],
+["obligation","obrigação"],
+["assured","que ouviu uma garantia"]
+],
+"gist":[
+["What is the main thing travelers might not expect?",["Another office must allow them to leave the country.","The embassy will not replace any stolen document.","The police report has to be written in advance."],"Qual é a principal coisa que o viajante pode não esperar?"],
+["How does the leaflet sound?",["Official, but with a dry sense of humor","Cold and threatening from start to finish","Casual, like a message between friends"],"Qual é o tom do folheto?"]
+],
+"detail":[
+["What is the point of the story about the two citizens?",["Running after a thief can easily go wrong.","Reporting a theft quickly usually pays off.","Passports are often taken by two people."],"Para que serve a história dos dois cidadãos?",1],
+["What should you do if you only suspect that someone took your passport?",["Tell the police exactly how unsure you are.","Name the person, so that they can check.","Wait until you are certain before reporting."],"O que fazer se você só desconfia que alguém pegou o passaporte?",3],
+["What does \"it is then a souvenir\" mean?",["The old passport can no longer be used to travel.","The old passport is sent home to you as a gift.","The old passport becomes valid again after an hour."],"O que significa \"it is then a souvenir\"?",4],
+["Why might the person at the window ask odd personal questions?",["To check the identity of someone without papers","To find out whether the theft was your own fault","To decide how much money you will have to pay"],"Por que o atendente faria perguntas pessoais estranhas?",7],
+["What kind of call should make you suspicious?",["One asking for money to give you your papers","One asking you to come back to the police","One telling you that the office is closed"],"Que tipo de ligação deve levantar suspeita?",9],
+["Your flight leaves on Monday and today is Thursday. What follows?",["You will have to book a later flight.","You can get the permit at the embassy.","You can leave and send the permit later."],"O voo é segunda e hoje é quinta. O que acontece?",13],
+["Who may stay away from the Exit Permit Office?",["A fifteen-year-old whose mother goes there instead","A student who has an important exam that week","A bride whose wedding is on the same Wednesday"],"Quem pode deixar de ir ao escritório?",14]
+],
+"truth":[
+["The police report is needed more than once.","","true","You will need it at every later stage."],
+["The emergency document can be used for several trips.","","false","It is valid for one journey home."],
+["Valmora has few embassies around the world.","","not said","The leaflet says nothing about how many there are."],
+["The exit permit office sometimes skips a whole week.","","true","It is closed on holidays, including those on a Wednesday."],
+["A medical letter from the embassy guarantees that you may skip the visit.","","false","The office is under no obligation to accept it."]
+],
+"guess":[
+["turns up",4,["is found","is broken","is stolen again"]],
+["fall on",12,["happen to be on","cause damage to","be moved away from"]],
+["run out",12,["be all gone","leave the building","become useless"]],
+["pass",15,["be accepted","go by quickly","be handed over"]]
+],
+"talk":[
+["Which part of this process would worry you most?","","The Wednesday office, without a doubt. Everything else sounds tiring but logical. But imagine losing your passport on a Thursday, waiting almost a week, getting there at half past nine and hearing that there are no more numbers. I'd probably sleep outside the door. I'd also be worried about changing my flight, because that can cost more than the whole trip.",""],
+["What would you do before a trip so that a theft hurt less?","","I'd take a photo of my passport and keep it somewhere I can reach without my phone, for instance in an email. I'd carry another document separately, in a different bag. And I'd write down one or two numbers on paper, like the embassy and my parents, because I honestly don't know anyone's number by heart. It takes ten minutes, and it could save days.",""]
+]
+},
+"writing":{
+"kind":"complaint",
+"title":["A formal complaint to an office","Uma reclamação formal a um órgão"],
+"situation":["Ruth Adams complains to the city permits office, which has sent her from desk to desk and lost her application for a street party.","Ruth Adams reclama com o setor de licenças da prefeitura, que a mandou de guichê em guichê e perdeu o pedido dela para uma festa de rua."],
+"model":[
+["Say why you are writing and give a reference.","Diga por que está escrevendo e dê uma referência.","Dear Sir or Madam, I am writing to complain about the handling of my application for a permit to hold a street party on Linden Street, reference number four seven two six."],
+["Set out the facts in order.","Apresente os fatos em ordem.","On October 3, I handed in the form, with a map and thirty signatures, at your main counter and received a stamped copy. When I called two weeks later, I was sent to the traffic desk. The traffic desk sent me to the parks desk, and the parks desk sent me back to the main counter, where I was told that no application had ever been received."],
+["Say what you were promised.","Diga o que prometeram.","On November 10, a supervisor, Mr. Young, examined my stamped copy and assured me in writing that the file would be located and a decision sent within ten working days. That period expired last Friday. I have heard nothing since."],
+["Explain why it matters.","Explique por que isso é importante.","The party is planned for December 19, and the neighbors have already ordered food and hired a very small brass band. Whatever the cause of the delay may be, it should not be the residents who pay for it."],
+["Say exactly what you expect, and by when.","Diga exatamente o que espera, e até quando.","I would therefore ask you to confirm in writing by December 1 whether the permit has been granted, and to name one person who is responsible for the file. Should the original be unrecoverable, please accept the enclosed copy in its place. Sincerely, Ruth Adams"]
+],
+"modelPt":"",
+"phrases":[
+["I am writing to complain about...","Escrevo para registrar uma reclamação sobre..."],
+["On..., I handed in... and received...","No dia..., entreguei... e recebi..."],
+["I was assured that...","Garantiram-me que..."],
+["That period expired...","Esse prazo venceu..."],
+["Whatever the cause may be,...","Seja qual for a causa, ..."],
+["I would therefore ask you to... by...","Peço, portanto, que... até..."],
+["Should..., please...","Caso..., por favor..."],
+["I enclose a copy of...","Segue em anexo uma cópia de..."]
+],
+"correct":[
+["I am writing for complain about your service.",["I am writing to complain about your service."],"A finalidade se diz com to e o verbo."],
+["I handed in the form in October 3.",["I handed in the form on October 3.","I handed the form in on October 3."],"Com dia e mês, use on."],
+["Until now I did not receive any answer.",["Until now I have not received any answer.","So far I have not received any answer.","Until now I have not received an answer.","I have not received any answer yet.","So far I have not received an answer.","I have not received an answer yet.","I still have not received any answer.","I still have not received an answer.","Up to now I have not received any answer.","So far I have received no answer.","I have received no answer yet.","Up to now I have not received an answer."],"O que vale até agora pede present perfect: I have not received."],
+["They sent me to another desks.",["They sent me to another desk.","They sent me to other desks."],"Another é só para o singular. No plural, other."],
+["I demand a solution until Friday.",["I demand a solution by Friday.","I demand a solution before Friday."],"Prazo máximo é by. Until é continuar até."],
+["The clerk assured to me that it would be solved.",["The clerk assured me that it would be solved.","The clerk assured me it would be solved."],"Assure vem direto com a pessoa, sem to."]
+],
+"change":[
+{
+"do":["Make it formal: start with Should instead of If.","Deixe formal: comece com Should no lugar de If."],
+"items":[
+["If the file is lost, please use this copy.",["Should the file be lost, please use this copy."]],
+["If you need more information, please call me.",["Should you need more information, please call me."]],
+["If I do not receive a reply, I will write to the mayor.",["Should I not receive a reply, I will write to the mayor."]]
+]
+},
+{
+"do":["Start with I was.","Comece com I was."],
+"items":[
+["They told me to wait.",["I was told to wait."]],
+["They sent me to another desk.",["I was sent to another desk."]],
+["Somebody assured me that it would arrive.",["I was assured that it would arrive.","I was assured it would arrive."]]
+]
+}
+],
+"plan":[
+["What went wrong, and which office is responsible?","O que deu errado, e qual órgão é responsável?"],
+["What happened on which date? What can you prove?","O que aconteceu em cada data? O que você pode provar?"],
+["What were you promised, and by whom?","O que prometeram, e quem prometeu?"],
+["What do you want now, and by what date?","O que você quer agora, e até quando?"]
+],
+"task":["Write a complaint to an office that sent you from desk to desk and lost your document: facts in order, what was promised and what you now expect.","Escreva uma reclamação para um órgão que mandou você de guichê em guichê e perdeu um documento seu: fatos em ordem, o que prometeram e o que você espera agora."],
+"length":[180,250],
+"use":["complain","assured me","Whatever","Should","I expect"],
+"check":[
+["Could a stranger follow the story by the dates alone?","Alguém de fora entenderia a história só pelas datas?"],
+["Is every angry feeling turned into a fact?","Todo sentimento de raiva virou um fato?"],
+["Did you name the promise and who made it?","Você citou a promessa e quem a fez?"],
+["Is there one clear request with a deadline?","Tem um pedido claro, com prazo?"],
+["Would you be happy to hear it read out in court?","Você ficaria tranquilo(a) se ela fosse lida num tribunal?"]
+],
+"sample":"Dear Customer Service Manager,\n\nI wish to complain about the delay in renewing my student transit pass and the loss of a document that I submitted to your office.\n\nOn February 5, I delivered the renewal form and my original enrollment certificate to window two at the central station. The clerk assured me that the new pass would arrive by mail within a week. It did not. On February 19, I returned and was directed to the online help desk, which told me to visit my school office, which in turn sent me back to window two. There it was confirmed that the form had been scanned but that the certificate, apparently, had not survived the journey from one desk to the next.\n\nSince then I have been paying full fare, which comes to $46 so far. Whatever the reason for the mistake may be, I do not believe that I should have to cover it. I expect to receive my pass by March 10, together with a refund of the extra fares.\n\nShould you require a new certificate, I can provide one, provided that I am given a written receipt for it. I enclose copies of my tickets and look forward to your reply.\n\nSincerely,\nDiana Miller",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Closing time at the embassy","Na embaixada, na hora de fechar"],
+"partner":"walter",
+"name":"Clerk",
+"place":["Your passport has been stolen on a trip. You reach the embassy window just before closing.","Roubaram o seu passaporte numa viagem. Você chega ao guichê da embaixada quase na hora de fechar."],
+"goal":["Correct the clerk's mistakes and get an emergency travel paper.","Corrija os erros do atendente e consiga um documento de emergência."],
+"swap":["Say you close in ten minutes, and ask what the problem is.","Ask if they went to the police or came directly to you.","Say your record shows the bag disappeared in a museum, which is not theft.","Accept that, and ask them to guess the time of the theft.","Ask them to confirm they were born on May 2, 1950.","Say it is corrected, but you still need something proving their identity.","Accept the proof. Say emergency papers need three days, and ask about their flight.","Say today is possible, but your printer seems haunted. Request patience.","Say they only need the police report and new paper. Shout at your printer."],
+"turns":[
+["Window closes in ten minutes. What seems to be the trouble?","",["Explain what happened to your passport.",""],"Good afternoon. My passport's been stolen, and I'm supposed to fly home very soon.",""],
+["Stolen. Have you filed a report with the police, or did you come straight here?","",["Say what you've done about the police.",""],"I filed a report this morning. I've got a copy of it right here.",""],
+["Hmm. It says here your bag was lost in a museum. Lost isn't stolen, you know.","",["Correct him politely.",""],"I'm afraid there's been a mistake. It was taken from my bag on a bus, not lost in a museum.",""],
+["Right. Noted. When is this thought to have happened? Give me your best guess.","",["Say when you think it happened.",""],"It must have happened around nine. Whatever the exact time was, I noticed it when I got off.",""],
+["And I've typed your date of birth as the second of May, nineteen fifty. Is that correct?","",["Say it isn't and give a date.",""],"Not quite. It's the third of June, two thousand and six. Could you check the screen again, please?",""],
+["Fixed. Now, I need proof of who you are. You can see the difficulty.","",["Say what other proof you have.",""],"I've got a photo of my passport on my phone, and a student card. Would that be enough?",""],
+["It'll have to do. An emergency paper takes three days. When exactly is your flight?","",["Stress how urgent it is and ask for help.",""],"It's tomorrow morning. Is there any way it could be issued today, should there be an extra fee?",""],
+["Technically, I can do it today. But my printer is thought to be possessed. Will you wait while I fight it?","",["Agree, thank him and check what comes next.",""],"Of course I'll wait, thank you so much. Is there anything I should show at the airport with it?",""]
+],
+"end":["Just the police report and that paper. Guard them with your life. Come on, printer!",""]
+},
+{
+"title":["The broken window","A janela quebrada"],
+"partner":"grace",
+"name":"Principal",
+"place":["In the principal's office. A window is broken, and a classmate is being blamed.","Na sala da direção. Quebraram uma janela e estão culpando um colega seu."],
+"goal":["Say exactly what you saw and what you only guess.","Diga exatamente o que você viu e o que é só suposição."],
+"swap":["Offer a seat. Ask what they witnessed when the gym window was smashed.","Say many students blame Lucas, who often plays ball there. Ask if it was him.","Say others noticed a dark shirt, like the one Lucas wore. Call that convincing.","Ask for everything that happened, step by step, after they arrived.","Ask if they agree that running away shows the person felt guilty.","Warn that the class may miss its trip unless you get a name by Friday.","Respect that, and ask how they would discover the truth if they were you.","Reveal a new camera at that door. Ask if they want to add anything first.","Agree, and promise to apologize to all if a strong pigeon did it."],
+"turns":[
+["Sit down, please. You were near the gym when the window broke. What did you see?","",["Say you saw something, but not clearly.",""],"I did see someone, but not very clearly. I was quite far away and the sun was in my eyes.",""],
+["Several people say it was Lucas. He's known to kick a ball around there. Was it him?","",["Say you can't be sure.",""],"I honestly couldn't say. It might have been anyone. All I saw was someone in a dark shirt.",""],
+["Others say they saw a dark shirt, and Lucas was wearing one. That seems rather convincing, doesn't it?","",["Explain why it isn't proof.",""],"Not really. Half the school was wearing one. It could easily be a case of mistaken identity.",""],
+["Very well. Tell me, in order, what happened from the moment you got there.","",["Give the order of events.",""],"First I heard a ball, then the glass, and when I turned around somebody was running behind the gym.",""],
+["Someone was seen running off. So whoever it was knew they had done something wrong, don't you think?","",["Say that this is only a guess.",""],"They're thought to be guilty because they ran, but that's a guess. They might have run for help.",""],
+["If I don't have a name by Friday, the whole class may lose the trip. Think hard.","",["Say you won't name someone you aren't sure of.",""],"Whatever the consequences may be, I don't want to accuse somebody unless I'm certain.",""],
+["I respect that. But how would you go about finding the truth, in my position?","",["Suggest what else could be checked.",""],"I'd check whether there's a camera by the door, and ask Lucas to give his own statement.",""],
+["Good idea. As it happens, there's a camera by that door, installed last week. Is there anything you'd like to add before I look?","",["Add something fair and ask what happens next.",""],"Only that Lucas should be treated as innocent until you've seen it. Will you let us know?",""]
+],
+"end":["I will. And should it show a pigeon with a very strong kick, I'll apologize to everyone.",""]
+}
+],
+"fluency":{
+"questions":[
+["Which rule do you break without feeling the least bit guilty?","","Eating in the library. I've mastered the silent cracker, and so far nobody's been harmed by it.",""],
+["Have you ever had to file a report or make an official complaint?","","I reported a stolen bike once. They were very kind, took every detail, and that was the last I heard.",""],
+["How careful are you with your passwords?","","Less careful than I should be. I use the name of my first pet with a number, so please don't tell anyone.",""],
+["What would you do if you found a wallet full of cash?","","Hand it in, though I'd spend a few seconds imagining the other possibility. I'm only human.",""],
+["Do you actually read the terms before you click accept?","","Never. For all I know, I've promised some company my house and my firstborn.",""],
+["Has a scam ever nearly fooled you?","","A text said my music account was blocked. I'd nearly typed my password when I remembered I don't have one.",""],
+["Would you make a good member of a jury?","","I doubt it. I'd believe whoever spoke last and then lie awake wondering whether I'd got it wrong.",""],
+["Which kind of waiting in line tries your patience the most?","","The one where you wait an hour and then learn that you need a different form from another building.",""]
+],
+"talk":{
+"topic":["A rule I would change and what should happen instead","Uma regra que eu mudaria e o que deveria acontecer no lugar"],
+"points":[
+["The rule and where it applies","A regra e onde ela vale"],
+["A time it caused trouble","Uma vez em que ela causou problema"],
+["Why somebody might defend it","Por que alguém a defenderia"],
+["What you propose instead","O que você propõe no lugar"]
+],
+"useful":[
+["As things stand,...","Do jeito que está,..."],
+["It's supposed to..., but...","Era para..., mas..."],
+["Whatever the reason may be,...","Seja qual for o motivo,..."],
+["I'm not saying..., only that...","Não estou dizendo que..., só que..."],
+["What I'd put in its place is...","No lugar, eu colocaria..."]
+],
+"model":"My neighbors in Lisbon know me as Ben, the man with the socks. In my building you're not allowed to hang washing on the balcony. It's thought to make the place look untidy. I don't have a dryer, so my socks live on chairs, lamps and, once, the television. Last month I had an important visitor, someone from the bank, and she sat on a wet towel. She was very polite about it. Now, I can understand the rule. Nobody wants to be admiring the view and suddenly find a stranger's underwear in it. Whatever the reason may be, though, there's plenty of sun out there doing nothing. What I'd suggest is simple. Allow washing on weekdays, below the railing, where it can't be seen from the street. I put this to the residents' committee in writing. They're still considering it. It's been under consideration since a very damp spring.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"You're joining a sports club or a course. Ask about the rules before you agree.",
+"pt":"Você vai entrar num clube ou curso. Pergunte sobre as regras antes de aceitar.",
+"ask":["Here's the form. Any questions before you sign?","Why do you want to know about leaving early?","Is there anything you'd like us to change?"],
+"model":"Yes, a few, thanks. Is this binding as soon as I sign, or do my parents have to sign too? I'd also like to know about clause four. It says members must comply with all club rules, but I can't find the rules anywhere. Could I have them in writing? About leaving early: it's nothing against the club. My family might move, and I want to know if I can terminate it, or if we're still liable for the whole year. Am I entitled to some money back? As for changes, training starts at six in the morning, before school. Could you amend that for younger members, or waive the fee for missed sessions? I hate paperwork, but I'd rather read the fine print now."
+},
+"adult":{
+"task":"You're about to sign a lease. Ask the agent about the clauses that worry you.",
+"pt":"Você vai assinar um contrato de aluguel. Pergunte ao corretor sobre as cláusulas que preocupam você.",
+"ask":["So, shall we go ahead and sign?","Which part are you not happy with?","If we change that, is there anything else?"],
+"model":"Not just yet, if you don't mind. Prior to signing, I'd like to go through a couple of points. Clause seven says the tenant is liable for all repairs. Does that include the roof? I'd be surprised if that were in accordance with the law, and I'd like it amended. Then there's clause ten. The rent is subject to review at any time, which worries me. I'd prefer once a year. I'd also like to know whether I'm entitled to my deposit if the owner decides to terminate early. Finally, you mentioned on the phone that you would waive the agency fee. Could I have that in writing? Once we have a new draft, I'll read it tonight and sign tomorrow."
+},
+"role":["a person about to sign a contract","someone in a hurry who wants the signature","understand the fine print and ask for one change"]
+},
+"write":["Write a formal letter asking to change or end a contract.","Escreva uma carta formal pedindo a alteração ou o encerramento de um contrato.","Dear Sir or Madam, I am writing with regard to my membership, number 4417. In accordance with clause 9 of the agreement, I hereby give thirty days' notice of my wish to terminate it. I understand that members are entitled to cancel without a fee in the event of a change of address, and I attach proof of my move. I would therefore ask you to waive the final charge. Please note that the fine print on my copy differs slightly from the version on your website. I would be grateful for your confirmation in writing on receipt of this letter. Sincerely, R. Almeida"],
+"book":{
+"book":"The Understudy",
+"chapter":"A very fine performance",
+"voice":"grace",
+"sofar":["Dot has confessed that Conrad's disappearance was planned, and Ruth has promised to keep quiet. She told Margo that she did not know whether he was alive.","A Dot confessou que o sumiço do Conrad foi planejado, e a Ruth prometeu ficar calada. Ela disse à Margo que não sabia se ele estava vivo."],
+"text":[
+["In Hadley I ran the company. Nobody appointed me. It isn't the kind of thing that gets announced. It's just that Dot was on the telephone, and someone had to decide when we rehearsed and who got the dressing room with the window, and it turned out that people would do what I suggested if I suggested it correctly.",""],
+["I'd stopped pretending to myself about the notebook. I no longer put the rubber band back between visits. I read it in the mornings, the way other people check the weather.",""],
+["I hadn't opened my own page. I want that on record too. I was saving it. I had a fairly clear idea that once I'd played him all the way through, and really got it right, I would take off the clip and find something there that would make the three years worthwhile.",""],
+["Gus was easy. The basil had a yellow leaf. I was sorry about the yellow leaf, and after we'd discussed it he stayed up until one rebuilding the fog machine. I gave Pilar a problem. \"I can't see how we'll get the widow's black dress dry between the afternoon and the evening,\" I said, and went away, and she solved it so fiercely that you couldn't get near the radiator.",""],
+["Dot had a saving to make every day, supplied by me. Benny had the lady from Channel Six, who was thought to have been seen at a gas station near Hadley. I hardly had to do anything. He now spread the rumor himself.",""],
+["And Margo had me, on her right, at all times. At the hotel, at lunch, on the bus. I'd arranged the chairs in the green room so that everyone who spoke to her did it from that side. She remarked that people had stopped mumbling. She put it down to the success. \"They've pulled themselves together,\" she said. She looked ten years younger, and that part I can't feel bad about, though I've tried.",""],
+["Was it wicked? I asked myself that once, brushing my teeth. Everybody was happier. Nobody had been asked to do anything they didn't like. On behalf of the company I'd like to say that we had never been so pleasant. Still, I noticed that I'd started to watch people's hands while they talked, and to stop listening a little before they'd finished, because I already knew what would work.",""],
+["The Hadley theater holds five hundred. It was built by a man who made his money in buttons, and there are stone buttons over the doors. On Tuesday night every seat was taken, and people were standing at the back, which I believe is against the rules.",""],
+["An hour before the show I looked through the curtain, something I used to do for Conrad, to tell him where the coughers were. There was a long pale face near the back that made my heart turn over. It was somebody's aunt. I'd been seeing him for days, in gas stations, at bus stops, behind a newspaper. Would he come? Would he sit there and watch me do it?",""],
+["I can't describe it properly, and I've noticed that people who try are very boring. It was one of those nights. The fog rolled in exactly when it should. Margo's basket, the boy under the sacks, the rail that wobbles: everything was where it had to be, and I walked about among it as though I owned the boat. I didn't think about my hands once. I hadn't thought about them in days.",""],
+["When the widow asked her question, I waited. Eleven seconds is a very long time. You can hear a person in row M deciding whether to cough. I touched the brim. \"Cast off.\"",""],
+["There was such a silence that Gus thought something had happened to me. Then the whole building got to its feet. Margo squeezed my hand so hard that her ring left a mark. A man with buttons on his blazer, a descendant, I suppose, came round afterwards and told me he'd had to use his wife's handkerchief.",""],
+["I hardly slept. I sat up with the lamp on, going through it again, moment by moment, and at seven I was waiting on the sidewalk in my pajama top and a sweater when the newsstand took its shutters down.",""],
+["The Hadley Courier had given us half a page. There was a picture of me in the cap. UNDERSTUDY TAKES THE HELM, it said. I read it standing up, very fast, then sitting on the curb, slowly. The fog was \"atmospheric.\" Mr. Cole was \"a discovery.\" Ms. Lane was \"as ever, the heart of the evening.\" I came last.",""],
+["\"Those who have driven to Hadley hoping to see Detective Sunday,\" wrote the critic, a Mrs. Ogden, \"need not be altogether disappointed. Miss Ellery gives a very fine Conrad Vail. She has his stillness, his way with a cap and above all his famous pause, delivered to the second. One would be interested, some other evening, to meet Miss Ellery.\"",""],
+["I read the last sentence five or six times. A street sweeper asked me to lift my feet.",""],
+["It's not uncommon, I believe, to want to argue with a newspaper. I argued with this one all the way back to the hotel. I'd learned from Conrad, naturally. Who else was I to learn from? The pause was in the play. Well, it wasn't in the script. But it was in the production. Had she expected me to rush it? By the time I reached the stairs I had her completely defeated, and I felt no better at all.",""],
+["Should anyone else open that notebook, I thought, going up the stairs, I'd simply have to explain. I had always supposed that this was a risk for later.",""],
+["My bag was on the bed where I'd left it, open. I'm careful about that bag. It has the prompt script, three colors of pencil, safety pins, throat candy, spare laces, and at the very bottom, under a sweater, a black notebook with a rubber band.",""],
+["I took out the sweater. I took out everything else. I turned the bag upside down and shook it, which produced a hairpin that wasn't mine. I looked under the bed, behind the curtain, inside the pillowcase. Then I made myself stand still and think.",""],
+["The door locked badly. Half the company had been in and out of my room since I came to power: Pilar for the laundry, Dot for receipts, Gus with a question about the blue light, Margo to borrow toothpaste. Benny had come for a phone charger and stayed to talk about himself.",""],
+["Who would want it? Dot, if she knew of it, to keep it quiet. Margo, if she'd seen me looking something up. Any of them, if they'd happened to read the top line of their own page. I couldn't rule anyone out, and I knew exactly how each one would look while denying it, which was no help at all.",""],
+["From downstairs came Gus's horn, two long blasts, which means that the bus leaves in five minutes with or without you. And under the horn, from the parking lot, I heard a high, clear, delighted voice. Benny was practicing something. He was doing it with great feeling, to an audience that didn't exist, and I caught only the end.",""],
+["\"Holds his cup,\" said Benny, in a slow, wondering tone, \"in both hands.\"",""]
+],
+"words":[
+["appointed","nomeou","officially gave someone a job"],
+["rumor","boato","a story that people repeat and that may not be true"],
+["wobbles","balança, bambeia","moves from side to side because it is not firm"],
+["descendant","descendente","a grandchild or great-grandchild of somebody"],
+["helm","leme","the wheel that steers a boat"],
+["defeated","derrotada","beaten in a fight or an argument"]
+],
+"quiz":[
+["How does Ruth get things done in Hadley?",["By using what the notebook says about each person","By reading Dot's written orders to the company","By offering the others part of her own pay"],"Como a Ruth consegue que as coisas sejam feitas em Hadley?",3],
+["What does Margo think has happened to the others?",["They have finally started speaking clearly","They have been told that she is deaf","They have begun to feel sorry for her"],"O que a Margo acha que aconteceu com os outros?",5],
+["What is the critic really saying about Ruth?",["She copies Conrad and hasn't shown herself yet","She is much better than Conrad ever was","She should not have been given the part"],"O que a crítica está realmente dizendo sobre a Ruth?",14],
+["What does Ruth discover in her room?",["The notebook is not in her bag","Somebody has taken the captain's cap","The prompt script has been torn"],"O que a Ruth descobre no quarto?",19],
+["How do we know who has the notebook?",["Benny is quoting from it outside","Gus honks the horn of the bus twice","Pilar has left a note on the bed"],"Como sabemos quem está com o caderno?",23]
+],
+"next":["Benny has the notebook. What will happen on the bus?","O Benny está com o caderno. O que vai acontecer no ônibus?"]
+}
 }

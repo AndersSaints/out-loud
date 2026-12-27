@@ -1,43 +1,55 @@
 // The pages around the lessons.
-import { html, node, both, icon, picture, pic, homeScreen } from './ui.js';
-import { state, save, dueWords, streak, today as day, answerWord, finishStep, PASS } from './store.js';
-import { course, isKid, levels, unitsOf, levelOf, unitById, stepsOf, finished, nextStep, nextUnit, wordOf, speechKnown, load, rounds } from './course.js';
+import { html, node, both, icon, cover, square, face, wordPicture, homeScreen, GO_ON } from './ui.js';
+import { state, save, loadCopy, dueWords, streak, today as day, answerWord, finishStep, PASS } from './store.js';
+import { course, isKid, levels, unitsOf, levelOf, unitById, stepsOf, finished, nextStep, stepOk, nextUnit, wordOf, own, speechKnown, load, rounds, lessonsOf, practised, testSteps, testName, testReady, SKILLS } from './course.js';
 import { player } from './lesson.js';
-import { screensFor, meaning, spelling, dictation, tap } from './screens.js';
+import { meaning, spelling, dictation, tap } from './screens.js';
+import { screensFor } from './skills.js';
 import { shuffle } from './text.js';
 
 const number = u => Number(u.id.split('-')[1]);
+const place = u => `${levelOf(u.id).name}, ${u.id[0] === 'k' ? 'lesson' : 'unit'} ${number(u)}`;
 const done = (u, s) => state.steps[u.id]?.[s.id];
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const learnedIn = u => u.words.filter((_, i) => state.words[`${u.id}/${i}`]).length;
 
-// The sticker of a unit: in colour once it has been earned, an empty numbered place before that.
-const special = (u, extra = '') => html`<span class="special ${finished(u) ? 'won' : ''} ${extra}">${picture(u.id)}${finished(u) ? html`<span class="sr">Done.</span>` : html`<span class="slot">${number(u)}</span>`}</span>`;
+// The picture of a unit, with a green check once the unit is finished.
+const sticker = (u, more = '') => html`<span class="sticker ${more}">${cover(u.id)}${finished(u) && html`<span class="won">${icon('check')}<span class="sr">Done.</span></span>`}</span>`;
+
+export const loadButton = (label, look = 'btn plain') => html`<label class="${look}">${label}<input type="file" name="copy" accept="application/json,.json" class="sr"></label>`;
 
 export function welcome() {
-  const page = node(html`<section class="welcome">
-    <div><h1>Speak English from day one</h1><p class="lead" lang="pt-BR">Comece falando inglês no primeiro dia. Quem vai aprender?</p>
+  const page = node(html`<section class="welcome"><div>
+    <p class="logo">Out Loud</p>
+    ${cover('page/cast')}
+    <h1>Speak English from day one</h1><p class="lead" lang="pt-BR">Comece falando inglês no primeiro dia. Quem vai aprender?</p>
     <div class="who">
-      <button type="button" class="btn who-btn" data-age="kid">${picture('tico')}${both('Kids', '6 a 11 anos')}</button>
-      <button type="button" class="btn who-btn" data-age="teen">${picture('nina')}${both('Teens', '12 a 17 anos')}</button>
-      <button type="button" class="btn who-btn" data-age="adult">${picture('leo')}${both('Adults', '18 anos ou mais')}</button>
-    </div>${homeScreen()}</div></section>`);
+      <button type="button" class="who-btn" data-age="kid"><span class="faces">${face('max')}${face('tico')}</span>${both('Kids', '6 a 11 anos')}</button>
+      <button type="button" class="who-btn" data-age="teen"><span class="faces">${face('nina')}</span>${both('Teens', '12 a 17 anos')}</button>
+      <button type="button" class="who-btn" data-age="adult"><span class="faces">${face('grace')}${face('leo')}</span>${both('Adults', '18 anos ou mais')}</button>
+    </div>
+    ${!state.age && html`<p class="again">${loadButton(both('I already have a saved copy', 'Já tenho uma cópia do meu progresso'), 'link')}</p><p role="status"></p>`}${homeScreen()}</div></section>`);
+  const go = to => { location.hash = to; dispatchEvent(new Event('hashchange')); }; // the address may be the right one already
   page.onclick = e => {
     const b = e.target.closest('[data-age]');
     if (!b) return;
     state.age = b.dataset.age;
     save();
-    location.hash = state.age === 'kid' || state.level ? '#/' : '#/start';
-    dispatchEvent(new Event('hashchange')); // the address may be the right one already
+    go(state.age === 'kid' || state.level ? '#/' : '#/start');
+  };
+  page.onchange = async e => {
+    if (await loadCopy(e.target.files[0]) && state.age) return go('#/');
+    page.querySelector('[role=status]').innerHTML = both('This file is not a copy of your progress.', 'Este arquivo não é uma cópia do seu progresso.');
   };
   return page;
 }
 
 export function start() {
-  const page = node(html`<section class="narrow"><h1>${both('Where do you want to start?', 'Por onde você quer começar?')}</h1>
-    <div class="options"><a class="option" href="#/" data-level="a1"><span>${both('From zero', 'Do zero: nunca estudei ou esqueci tudo')}</span></a>
-    <a class="option" href="#/test"><span>${both('Find my level', 'Fazer um teste curto e descobrir meu nível')}</span></a></div>
+  const choice = (href, level, body) => html`<a class="option" href="${href}" ${level && html`data-level="${level}"`}><span class="label">${body}</span>${icon('next')}</a>`;
+  const page = node(html`<section class="narrow page"><h1>${both('Where do you want to start?', 'Por onde você quer começar?')}</h1>
+    <div class="options">${choice('#/', 'a1', both('From zero', 'Do zero: nunca estudei ou esqueci tudo'))}${choice('#/test', null, both('Find my level', 'Fazer um teste curto e descobrir meu nível'))}</div>
     <h2>${both('Or choose a level', 'Ou escolha um nível')}</h2>
-    <div class="options">${levels(false).map(l => html`<a class="option" href="#/" data-level="${l.id}"><span>${both(l.name, l.does[1])}</span></a>`)}</div></section>`);
+    <div class="options levels">${levels(false).map(l => choice('#/', l.id, both(l.name, l.does[1])))}</div></section>`);
   page.onclick = e => {
     const l = e.target.closest('[data-level]')?.dataset.level;
     if (l) { state.level = l; save(); }
@@ -45,75 +57,95 @@ export function start() {
   return page;
 }
 
+const SIGN = { listening: 'sound', reading: 'album', writing: 'pen', speaking: 'mic', words: 'blocks' };
+export const row = (href, ok, text, end, more = '', skill) => html`<li class="${ok ? 'done' : ''} ${more}"><a href="${href}"><span class="tick">${ok ? html`${icon('check')}<span class="sr">Done.</span>` : skill && html`${icon(SIGN[skill])}<span class="sr">${SKILLS[skill][0]}.</span>`}</span><span>${text}</span><small>${end}</small></a></li>`;
+const time = min => (min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${min % 60 ? `${min % 60} min` : ''}`);
+const lessonNow = (u, s) => s && lessonsOf(u)[s.lesson - 1];
+const named = (u, n) => (u.id[0] === 'k' ? [`Part ${n}`, `Parte ${n}`] : [`Lesson ${n}`, `Lição ${n}`]);
+
 function routine(u, s) {
-  const d = state.days[day()] ?? {}, due = dueWords(state.words).length, lesson = d.step || d.talk;
+  const d = state.days[day()] ?? {}, due = dueWords(state.words).filter(own).length, l = lessonNow(u, s), ok = l ? d.lesson : d.step || d.talk;
+  const test = !isKid() && levels(false).find(l => unitsOf(l.id).every(finished) && testSteps(l.id).some(x => state.steps[`${l.id}-test`]?.[x.id] == null)), [name, namePt] = testName(test?.id ?? '');
   const rows = [
     [due || d.review, d.review ? 'Review words' : `Review ${plural(Math.min(due, 20), 'word')}`, 'Revisar palavras', '#/review', 3, d.review],
-    [true, lesson ? "Today's lesson step" : s?.en ?? 'Choose a unit', lesson ? 'A etapa de hoje' : s?.pt ?? 'Escolha uma unidade', s ? `#/u/${u.id}/${s.id}` : '#/course', s?.min ?? 1, lesson],
+    l ? [true, `${ok ? `One more ${u.more ? 'lesson' : 'part'}` : named(u, l.n)[0]}: ${l.en}`, l.pt, `#/u/${u.id}/${s.id}`, l.left, ok]
+      : [true, ok ? "Today's lesson step" : 'Choose a unit', ok ? 'A etapa de hoje' : 'Escolha uma unidade', '#/course', 1, ok],
+    [test, name, namePt, `#/final/${test?.id}`, test && testSteps(test.id).reduce((n, x) => n + (state.steps[`${test.id}-test`]?.[x.id] == null ? x.min : 0), 0)],
     [true, 'Shadow one video', 'Repetir um vídeo', '#/videos', 5, d.video],
     [!isKid(), 'Talk with an AI for five minutes', 'Conversar com uma IA', `#/u/${u.id}/speak`, 5, d.talk],
   ];
-  return html`<ol class="routine">${rows.filter(r => r[0]).map(([, en, pt, href, min, ok]) => html`<li class="${ok ? 'done' : ''}"><a href="${href}"><span class="tick">${ok ? icon('check') : ''}</span><span>${both(en, pt)}</span><small>${ok ? 'done' : `${min} min`}</small></a></li>`)}</ol>`;
+  return html`<ol class="routine panel">${rows.filter(r => r[0]).map(([, en, pt, href, min, done]) => row(href, done, both(en, pt), `${min} min`))}</ol>`;
+}
+
+// How long each skill was practised, as bars that can be compared.
+function skills() {
+  const sum = practised(), most = Math.max(...Object.values(sum));
+  return most > 0 && html`<section class="four"><h2>${both('Your four skills', 'Suas quatro habilidades')}</h2><dl class="panel skills">${Object.entries(SKILLS).map(([k, name]) => html`<div><dt>${icon(SIGN[k])}${both(...name)}</dt><dd><span class="track" aria-hidden="true"><i style="width:${(100 * sum[k]) / most}%"></i></span><small>${time(sum[k])}</small></dd></div>`)}</dl></section>`;
 }
 
 export function home() {
-  const u = nextUnit(), s = nextStep(u), known = Object.keys(state.words).length, days = streak(state.days), share = speechKnown();
+  const u = nextUnit(), s = nextStep(u), l = lessonNow(u, s), known = Object.keys(state.words).filter(own).length, days = streak(state.days), share = speechKnown(), begun = state.steps[u.id];
   return node(html`<div>
     <section class="next" data-level="${levelOf(u.id).id}"><div class="wrap">
-      <div><h1 lang="en">${u.title}</h1><p lang="pt-BR">${u.pt}</p><p>${levelOf(u.id).name}, ${isKid() ? 'lesson' : 'unit'} ${number(u)}</p>
-        <a class="btn light" href="#/u/${u.id}${s ? `/${s.id}` : ''}">${icon('play')}${s ? both(state.steps[u.id] ? `Continue: ${s.en}` : 'Start', s.pt) : both('You finished the course. Open it again', 'Você terminou o curso. Abrir de novo')}</a>
-        <a class="quiet" href="#/u/${u.id}">${isKid() ? both('See the whole lesson', 'Ver a lição toda') : both('See the whole unit', 'Ver a unidade toda')}</a></div>
-      ${special(u, 'big')}</div></section>
-    <div class="wrap columns">
+      ${sticker(u)}
+      <div><h1 lang="en">${u.title}</h1><p class="pt" lang="pt-BR">${u.pt}</p><p>${place(u)}${l && html`, ${named(u, l.n)[0].toLowerCase()} of ${lessonsOf(u).length}: <span class="keep">${l.left} minutes left</span>`}</p>
+        <p class="go"><a class="btn light" href="#/u/${u.id}${s ? `/${s.id}` : ''}">${icon('play')}${s ? both(begun ? `Continue: ${s.en}` : 'Start', begun ? s.pt : 'Começar') : both('You finished the course. Open it again', 'Você terminou o curso. Abrir de novo')}</a>
+        <a class="quiet" href="#/u/${u.id}">${isKid() ? both('See the whole lesson', 'Ver a lição toda') : both('See the whole unit', 'Ver a unidade toda')}</a></p></div></div></section>
+    <div class="wrap columns today">
       <section><h2>${both('Your plan for today', 'Seu plano de hoje')}</h2>${routine(u, s)}</section>
-      <section><h2>${both('Your English so far', 'Seu inglês até agora')}</h2>
+      <section class="far"><h2>${both('Your English so far', 'Seu inglês até agora')}</h2><div class="panel">
         ${share >= 1 && html`<p class="share"><b>${share.toFixed(0)}%</b> ${both('of the words people say every day are words you have learned here.', 'das palavras que as pessoas falam no dia a dia você já aprendeu aqui.')}</p>
           <div class="track" role="img" aria-label="${share.toFixed(0)} percent"><i style="width:${share}%"></i></div>`}
-        ${known ? html`<p>${both(`${plural(known, 'word')} in your album.${days ? ` ${plural(days, 'day')} in a row.` : ''}`, `${plural(known, 'palavra')} no seu álbum.${days ? ` ${plural(days, 'dia')} em seguida.` : ''}`)}</p>`
+        ${known ? html`<p>${both(`${plural(known, 'word')} in your album.${days ? ` ${plural(days, 'day')} in a row.` : ''}`, `${plural(known, 'palavra')} no seu álbum.${days ? ` ${plural(days, 'dia seguido', 'dias seguidos')}.` : ''}`)}</p>`
           : html`<p>${both('Your first words will appear here after the first lesson.', 'Suas primeiras palavras vão aparecer aqui depois da primeira lição.')}</p>`}
-        <p><a href="#/plan">${both('How long until I speak well?', 'Quanto tempo até falar bem?')}</a></p></section>
-    </div></div>`);
+        ${!isKid() && Object.values(state.texts).some(t => t.text) && html`<p><a href="#/texts">${both('Read my own texts', 'Ler meus próprios textos')}</a></p>`}
+        <p><a href="#/plan">${isKid() ? both('For parents: how does this course work?', 'Para os pais: como o curso funciona?') : both('How long until I speak well?', 'Quanto tempo até falar bem?')}</a></p></div></section>
+      ${!isKid() && skills()}</div></div>`);
 }
 
 export function album() {
-  return node(html`<div class="album">${levels(isKid()).map(l => html`<section class="level" data-level="${l.id}"><div class="wrap">
-    <header><h2>${l.name}</h2><p>${both(...l.does)}</p></header>
-    <ol class="slots">${unitsOf(l.id).map(u => html`<li><a href="#/u/${u.id}" ${u === nextUnit() && html`class="here" aria-current="true"`}>${special(u)}<span lang="en">${u.title}</span></a></li>`)}</ol></div></section>`)}
-    <div class="wrap"><p>${isKid() ? html`<a href="#/settings">${both('Ready for the teen and adult course?', 'Terminou? Mude para o curso de adolescentes.')}</a>` : html`<a href="#/settings">${both('Is this for a child? Change to the kids course.', 'É para uma criança? Mude para o curso infantil.')}</a>`}</p></div></div>`);
+  const here = nextUnit();
+  return node(html`<div class="album"><h1 class="sr">Course</h1>${levels(isKid()).map(l => html`<section class="level" data-level="${l.id}">
+    <header><div class="wrap"><h2>${l.name}</h2><p>${both(...l.does)}</p></div></header>
+    <ol class="slots wrap">${unitsOf(l.id).map(u => html`<li><a href="#/u/${u.id}" ${u === here && html`class="here" aria-current="true"`}>${sticker(u)}<span class="name"><span lang="en">${number(u)}. ${u.title}</span><span class="pt" lang="pt-BR">${u.pt}</span></span>${u === here && html`<span class="pill">${both('You are here', 'Você está aqui')}</span>`}</a></li>`)}${l.id[0] !== 'k' && html`<li><a href="#/final/${l.id}"><span class="sticker">${cover('page/final')}${testReady(l.id) && html`<span class="won">${icon('check')}<span class="sr">Done.</span></span>`}</span><span class="name"><span lang="en">${testName(l.id)[0]}</span><span class="pt" lang="pt-BR">${testName(l.id)[1]}</span></span></a></li>`}</ol></section>`)}
+    <div class="wrap page"><p>${isKid() ? html`<a href="#/settings">${both('Ready for the teen and adult course?', 'Terminou? Mude para o curso de adolescentes.')}</a>` : html`<a href="#/settings">${both('Is this for a child? Change to the kids course.', 'É para uma criança? Mude para o curso infantil.')}</a>`}</p></div></div>`);
 }
 
 export function unit(id) {
   const u = unitById(id);
   if (!u) return album();
-  const next = nextStep(u);
+  const next = nextStep(u), steps = list => html`<ol class="steps">${list.map(s => {
+    const score = done(u, s);
+    return row(`#/u/${id}/${s.id}`, stepOk(u, s), both(s.en, s.pt), score != null && s.id === 'check' ? `${score}%` : `${s.min} min`, s.id === next?.id && 'now', s.skill);
+  })}</ol>`;
   return node(html`<article data-level="${levelOf(id).id}">
-    <header class="unit-head"><div class="wrap"><div><h1 lang="en">${u.title}</h1><p lang="pt-BR">${u.pt}</p><p><a href="#/course">${levelOf(id).name}</a>, ${id[0] === 'k' ? 'lesson' : 'unit'} ${number(u)}</p></div>${special(u, 'big')}</div></header>
+    <header class="unit-head"><div class="wrap">${sticker(u)}<div><h1 lang="en">${u.title}</h1><p class="pt" lang="pt-BR">${u.pt}</p><p><a href="#/course">${place(u)}</a></p></div></div></header>
     <div class="wrap columns">
-      <section><h2>${both('Steps', 'Etapas')}</h2><ol class="steps">${stepsOf(u).map(s => {
-        const score = done(u, s), ok = score != null && (s.id !== 'check' || score >= PASS);
-        return html`<li class="${ok ? 'done' : ''} ${s === next || s.id === next?.id ? 'now' : ''}"><a href="#/u/${id}/${s.id}"><span class="tick">${ok && html`${icon('check')}<span class="sr">Done.</span>`}</span><span>${both(s.en, s.pt)}</span><small>${score != null && s.id === 'check' ? `${score}%` : `${s.min} min`}</small></a></li>`;
-      })}</ol></section>
-      <section>${u.can && html`<h2>${both('After this unit you can', 'Depois desta unidade você consegue')}</h2><ul class="can">${u.can.map(c => html`<li>${both(...c)}</li>`)}</ul>`}
-        ${u.parents && html`<h2>Para os pais</h2><p lang="pt-BR">${u.parents}</p>`}
-        <h2>${both('Words', 'Palavras')}</h2><div class="stickers">${u.words.map((w, i) => sticker(`${id}/${i}`))}</div></section>
+      <section><h2>${u.more ? both('Six lessons', 'Seis lições') : both('Two parts', 'Duas partes')}</h2>${lessonsOf(u).map(l => html`<details class="panel lesson" ${(next?.lesson ?? 1) === l.n && html`open`}><summary>
+          <span class="number ${l.left === 0 && 'full'}">${l.left ? l.n : html`${icon('check')}<span class="sr">Done.</span>`}</span>${both(l.en, l.pt)}<small>${l.left ? `${l.done ? `${l.done} of ${l.steps.length}, ` : ''}${l.left} min` : `${l.steps.length} of ${l.steps.length}`}</small></summary>${steps(l.steps)}</details>`)}</section>
+      <section>${u.can && html`<h2>${both('After this unit you can', 'Depois desta unidade você consegue')}</h2><ul class="can panel">${u.can.map(c => html`<li>${both(...c)}</li>`)}</ul>`}
+        ${u.parents && html`<h2>${both('For parents', 'Para os pais')}</h2><p class="panel" lang="pt-BR">${u.parents}</p>`}</section>
+      <section class="all"><h2>${both('Words', 'Palavras')}</h2><div class="cards">${u.words.map((w, i) => wordCard(`${id}/${i}`))}</div></section>
     </div></article>`);
 }
 
-export function sticker(key) {
+// A word of the album. Tapping it plays the word.
+export function wordCard(key) {
   const w = wordOf(key), got = state.words[key], label = w.rank ? `No. ${w.rank}` : /^\S+ [^/]/.test(w.en) && 'phrase';
-  return html`<button type="button" class="sticker ${got ? 'got' : ''}" data-play="${w.audio}" lang="en">${w.pic ? pic(w.pic) : label && html`<small>${label}</small>`}<b>${w.en}</b><span class="pt" lang="pt-BR">${w.pt}</span>${got && html`<span class="sr">In your album.</span>`}</button>`;
+  return html`<button type="button" class="card ${w.kid ? 'drawn' : ''} ${got ? 'got' : ''}" data-play="${w.audio}">${w.kid ? square(wordPicture(w.en)) : html`<small>${label}</small>`}<b lang="en">${w.en}</b><span class="pt" lang="pt-BR">${w.pt}</span>${got && html`<span class="won">${icon('check')}<span class="sr">In your album.</span></span>`}</button>`;
 }
 
 export async function step(id, name) {
   const u = unitById(id), here = u && stepsOf(u).find(s => s.id === name);
   if (!here) return unit(id);
-  const screens = screensFor(await load(id), name, u);
-  return player({ title: `${u.title}: ${here.en}`, back: `#/u/${id}`, level: levelOf(id).id, screens, finish: (score, results) => stepDone(u, here, score, results) });
+  const last = ['warm1', 'again'].includes(name) && course.units[course.units.indexOf(u) - 1];   // the first lesson brings back the unit before
+  const screens = screensFor(await load(id), name, u, last && await load(last.id));
+  return player({ title: `${u.title}: ${here.en}`, name: [here.en, here.pt].map(t => t.split(':')[0]), back: `#/u/${id}`, level: levelOf(id).id, screens, finish: (score, results) => stepDone(u, here, score, results) });
 }
 
 function learned(u, s, results) {
-  const n = +s.id.slice(-1), all = u.words.map((_, i) => `${u.id}/${i}`);
-  const mine = s.id.startsWith('words') ? all.slice(...rounds(u.words.length)[n - 1]) : s.id.startsWith('meet') ? (n === 1 ? all.slice(0, 5) : all.slice(5)) : [];
+  const n = +s.id.replace(/\D/g, ''), all = u.words.map((_, i) => `${u.id}/${i}`);
+  const mine = s.id.startsWith('words') ? all.slice(...rounds(u.words.length, u.first)[n - 1]) : s.id.startsWith('meet') ? (n === 1 ? all.slice(0, 5) : all.slice(5)) : [];
   const fresh = mine.filter(k => !state.words[k]);
   mine.forEach(k => {
     const ok = !results.some(r => r.word === k && !r.ok);
@@ -122,43 +154,41 @@ function learned(u, s, results) {
   return fresh;
 }
 function stepDone(u, s, score, results) {
-  const before = finished(u), fresh = learned(u, s, results), kind = s.id === 'speak' || s.id === 'talk' ? 'talk' : 'step';
-  finishStep(u.id, s.id, score, kind);
-  const passed = s.id !== 'check' || score >= PASS, next = nextStep(u);
-  const prize = !before && finished(u);
+  const before = finished(u), fresh = learned(u, s, results), kid = u.id[0] === 'k', first = results.filter(r => r.ok).length, lesson = lessonsOf(u)[s.lesson - 1], last = lesson.left && lesson.steps.every(x => x.id === s.id || stepOk(u, x)) && (s.id !== 'check' || score >= PASS);
+  finishStep(u.id, s.id, score, s.id === 'speak' || s.id === 'talk' ? 'talk' : 'step', ...(last ? ['lesson'] : []));
+  const passed = s.id !== 'check' || score >= PASS, next = passed ? nextStep(u) : s, prize = !before && finished(u);
   return node(html`<div class="done-page" data-level="${levelOf(u.id).id}">
-    ${prize ? html`<div class="stick">${special(u, 'big')}</div><h2>${both('A new sticker for your album!', 'Uma figurinha nova no seu álbum!')}</h2>`
-      : html`<h2>${passed ? both('Done!', 'Pronto!') : both('Almost there', 'Quase lá')}</h2>`}
-    ${results.length > 0 && html`<p>${both(`${results.filter(r => r.ok).length} of ${results.length} right the first time`, `${results.filter(r => r.ok).length} de ${results.length} certas de primeira`)}</p>`}
+    ${prize ? html`<div class="prize">${sticker(u)}<span class="confetti">${Array(16).fill(html`<i></i>`)}</span></div><h2>${both('A new sticker for your album!', 'Uma figurinha nova no seu álbum!')}</h2>`
+      : html`${kid ? square('face/tico-yes', 'party') : passed && html`<span class="mark">${icon('check')}</span>`}<h2>${last ? both(`${named(u, lesson.n)[0]} is done!`, `${named(u, lesson.n)[1]} completa!`) : passed ? both('Done!', 'Pronto!') : both('Almost there', 'Quase lá')}</h2>`}
+    ${results.length > 1 && (first || !kid) && html`<p>${both(`${first} of ${results.length} right the first time`, `${first} de ${results.length} certas de primeira`)}</p>`}
     ${!passed && html`<p>${both('You need 80% for the sticker. Review the words and the pattern, then try again.', 'Você precisa de 80% para ganhar a figurinha. Reveja as palavras e o padrão e tente de novo.')}</p>`}
-    ${fresh.length > 0 && html`<p>${both('New in your album. The hard ones come back for review today, the others tomorrow.', 'Novas no seu álbum. As difíceis voltam para revisão ainda hoje, as outras amanhã.')}</p><div class="stickers stick">${fresh.map(sticker)}</div>`}
-    ${prize && /-12$/.test(u.id) && html`<p><a class="btn plain" href="#/tape">${icon('play')}${both('Listen to the tape again', 'Ouvir a fita de novo')}</a></p>`}
-    <p class="after">${next ? html`<a class="btn" href="#/u/${u.id}/${next.id}">${next.id === s.id ? both('Try again', 'Tentar de novo') : both(`Next: ${next.en}`, next.pt)}</a>` : html`<a class="btn" href="#/">${both('Continue', 'Continuar')}</a>`}<a class="btn plain" href="#/u/${u.id}">${both('Stop here', 'Parar por aqui')}</a></p></div>`);
+    ${fresh.length > 0 && html`<p>${both('New in your album. The hard ones come back for review today, the others tomorrow.', 'Novas no seu álbum. As difíceis voltam para revisão ainda hoje, as outras amanhã.')}</p><div class="cards">${fresh.map(wordCard)}</div>`}
+    ${prize && !kid && /-12$/.test(u.id) && html`<p><a class="btn plain" href="#/tape">${icon('play')}${both('Listen to the tape again', 'Ouvir a fita de novo')}</a></p>`}
+    <p class="after">${next ? html`<a class="btn" href="#/u/${u.id}/${next.id}">${next.id === s.id ? both('Try again', 'Tentar de novo') : both(`Next: ${next.en}`, next.pt)}</a>` : !kid && /-12$/.test(u.id) ? html`<a class="btn" href="#/final/${levelOf(u.id).id}">${both(`Next: ${testName(levelOf(u.id).id)[0]}`, testName(levelOf(u.id).id)[1])}</a>` : html`<a class="btn" href="#/">${GO_ON}</a>`}<a class="btn plain" href="#/u/${u.id}">${both('Stop here', 'Parar por aqui')}</a></p></div>`);
 }
 
 export function words() {
-  const kid = isKid(), here = id => (id[0] === 'k') === kid, due = dueWords(state.words).length;
-  const known = Object.keys(state.words).filter(here).length, total = course.units.filter(u => here(u.id)).reduce((n, u) => n + u.words.length, 0);
-  const page = node(html`<div class="wrap page"><h1>${both('Your word album', 'Seu álbum de palavras')}</h1>
-    <p>${both(`${known} of ${total} words.${kid ? '' : ' The number on each sticker is its place among the most spoken words in English.'}`, `${known} de ${total} palavras.${kid ? '' : ' O número de cada figurinha é a posição dela entre as palavras mais faladas do inglês.'}`)}</p>
-    <p>${due ? html`<a class="btn" href="#/review">${both(`Review ${plural(Math.min(due, 20), 'word')}`, 'Revisar palavras')}</a>` : known ? both('Nothing to review now. Come back tomorrow.', 'Nada para revisar agora. Volte amanhã.') : both('The first stickers arrive with your first lesson.', 'As primeiras figurinhas chegam com a primeira lição.')}</p>
-    ${levels(kid).map(l => html`<section data-level="${l.id}"><h2>${l.name}</h2>${unitsOf(l.id).map(u => html`<details ${u === nextUnit() || u.words.some((_, i) => state.words[`${u.id}/${i}`]) ? html`open` : ''}><summary><span lang="en">${u.title}</span><small>${u.words.filter((_, i) => state.words[`${u.id}/${i}`]).length}/${u.words.length}</small></summary><div class="stickers">${u.words.map((_, i) => sticker(`${u.id}/${i}`))}</div></details>`)}</section>`)}</div>`);
-  return page;
+  const kid = isKid(), due = dueWords(state.words).filter(own).length, now = nextUnit();
+  const known = Object.keys(state.words).filter(own).length, total = course.units.filter(u => own(u.id)).reduce((n, u) => n + u.words.length, 0);
+  return node(html`<div class="wrap page"><h1>${both('Your word album', 'Seu álbum de palavras')}</h1>
+    <p class="lead">${both(`${known} of ${total} words.${kid ? '' : ' The number on each card is its place among the most spoken words in English.'}`, `${known} de ${total} palavras.${kid ? '' : ' O número de cada cartão é a posição da palavra entre as mais faladas do inglês.'}`)}</p>
+    <p>${due ? html`<a class="btn" href="#/review">${both(`Review ${plural(Math.min(due, 20), 'word')}`, 'Revisar palavras')}</a>` : known ? both('Nothing to review now. Come back tomorrow.', 'Nada para revisar agora. Volte amanhã.') : both('The first words arrive with your first lesson.', 'As primeiras palavras chegam com a primeira lição.')}</p>
+    ${levels(kid).map(l => html`<section class="book" data-level="${l.id}"><h2>${l.name}</h2>${unitsOf(l.id).map(u => { const n = learnedIn(u); return html`<details class="panel" ${(u === now || n > 0) && html`open`}><summary>${cover(u.id)}<span class="name"><span lang="en">${u.title}</span><span class="track"><i style="width:${(100 * n) / u.words.length}%"></i></span></span><small>${n} / ${u.words.length}</small></summary><div class="cards">${u.words.map((_, i) => wordCard(`${u.id}/${i}`))}</div></details>`; })}</section>`)}</div>`);
 }
 
 export function review() {
-  const keys = dueWords(state.words).slice(0, 20);
+  const keys = dueWords(state.words).filter(own).slice(0, 20);
   if (!keys.length) return node(html`<section class="narrow page"><h1>${both('Nothing to review now', 'Nada para revisar agora')}</h1><p>${both('Words come back one day after you learn them, then after 3, 7, 16, 35 and 90 days.', 'As palavras voltam um dia depois que você aprende, e depois em 3, 7, 16, 35 e 90 dias.')}</p><p><a class="btn" href="#/">${both('Back to today', 'Voltar para hoje')}</a></p></section>`);
   const u = nextUnit(), all = keys.map(wordOf).filter(Boolean);
   const pool = shuffle([...new Set([...Object.keys(state.words), ...u.words.map((_, i) => `${u.id}/${i}`)])].map(wordOf).filter(Boolean));
   const screens = all.map(w => {
     const box = state.words[w.key][0];
-    return w.pic ? tap(w, pool.filter(x => x.pic)) : box > 3 && !w.en.includes('/') ? dictation(w) : box > 1 ? spelling(w, pool) : meaning(w, pool);
+    return w.kid ? tap(w, pool.filter(x => x.kid)) : box > 3 && !w.en.includes('/') ? dictation(w) : box > 1 ? spelling(w, pool) : meaning(w, pool);
   });
-  return player({ title: 'Review', back: '#/', screens, finish: (score, results) => {
+  return player({ title: 'Review', name: ['Review', 'Revisão'], back: '#/', level: levelOf(u.id).id, screens, finish: (score, results) => {
     results.filter(r => r.word).forEach(r => answerWord(r.word, r.ok));
     finishStep(null, null, 0, 'review');
     const ok = results.filter(r => r.ok).length;
-    return node(html`<div class="done-page"><h2>${both('Review done', 'Revisão feita')}</h2><p>${both(`${ok} of ${results.length} words remembered`, `${ok} de ${results.length} palavras lembradas`)}</p><p class="after"><a class="btn" href="#/">${both('Continue', 'Continuar')}</a></p></div>`);
+    return node(html`<div class="done-page"><span class="mark">${icon('check')}</span><h2>${both('Review done', 'Revisão feita')}</h2><p>${both(`${ok} of ${results.length} words remembered`, `${ok} de ${results.length} palavras lembradas`)}</p><p class="after"><a class="btn" href="#/">${GO_ON}</a></p></div>`);
   } });
 }

@@ -1,6 +1,12 @@
 {
 "id":"a2-06",
-"can":[["say where it hurts","dizer onde está doendo"],["give advice with should","dar conselhos com should"],["make an appointment with a doctor","marcar uma consulta médica"]],
+"voices":{"wa":"nina","fm":"walter"},
+"can":[
+["say where it hurts","dizer onde está doendo"],
+["give advice with should","dar conselhos com should"],
+["make an appointment with a doctor","marcar uma consulta médica"]
+],
+"first":27,
 "words":[
 ["doctor","médico","The doctor says I have to stay in bed.","O médico diz que eu tenho que ficar de cama."],
 ["nurse","enfermeiro, enfermeira","The nurse at the hospital took my blood.","A enfermeira do hospital tirou meu sangue."],
@@ -28,7 +34,52 @@
 ["better","melhor","I slept well and now I feel better.","Dormi bem e agora estou me sentindo melhor."],
 ["worry","preocupar-se","Don't worry. It's not a big problem.","Não se preocupe. Não é um problema grande."],
 ["strong","forte","She's very strong. She can carry two chairs.","Ela é muito forte. Consegue carregar duas cadeiras."],
-["breathe","respirar","It's very hot in here. I can't breathe!","Está muito quente aqui dentro. Não consigo respirar!"]
+["breathe","respirar","It's very hot in here. I can't breathe!","Está muito quente aqui dentro. Não consigo respirar!"],
+["hockey","hóquei","In hockey, you play on ice with a long stick.","No hóquei, você joga no gelo com um taco comprido."],
+["coach","treinador, técnico","Our coach makes us run before every game.","Nosso treinador faz a gente correr antes de todo jogo."],
+["toe","dedo do pé","I hit my little toe on the bed!","Bati o dedinho do pé na cama!"],
+["lip","lábio","The cold wind is bad for my lower lip.","O vento frio faz mal para o meu lábio de baixo."],
+["cough","tosse, tossir","That's a bad cough. Drink something hot.","Essa tosse está feia. Beba algo quente."],
+["health","saúde","Fruit and sleep are good for your health.","Fruta e sono fazem bem para a saúde."],
+["soccer","futebol","In soccer, you usually can't use your hands.","No futebol, normalmente não se pode usar as mãos."],
+["field","campo","Our team can't play: there are cows on the field!","Nosso time não pode jogar: tem vacas no campo!"],
+["muscle","músculo","My legs! Every muscle hurts after the gym.","Minhas pernas! Todos os músculos doem depois da academia."],
+["throat","garganta","I can't sing today. My throat hurts.","Não posso cantar hoje. Minha garganta está doendo."],
+["fever","febre","You're very hot. I think you have a fever.","Você está muito quente. Acho que está com febre."],
+["stress","estresse","Too much work gives me a lot of stress.","Trabalho demais me dá muito estresse."],
+["beat","vencer (alguém), derrotar","We're going to beat your school on Saturday!","Vamos vencer a sua escola no sábado!"],
+["level","nível","I'm on level ten of this video game.","Estou no nível dez deste videogame."],
+["bone","osso","The dog has a big bone in his mouth.","O cachorro está com um ossão na boca."],
+["forehead","testa","Mom put her hand on my forehead. Too hot!","A mamãe pôs a mão na minha testa. Quente demais!"],
+["virus","vírus","Everybody at work is sick. It's a virus.","Todo mundo no trabalho está doente. É um vírus."],
+["uncomfortable","desconfortável","This chair is so uncomfortable that my back hurts.","Essa cadeira é tão desconfortável que minhas costas doem."],
+["round","redondo","The moon looks round and white tonight.","A lua parece redonda e branca hoje à noite."],
+["tongue","língua","The soup was too hot, and now my tongue hurts.","A sopa estava quente demais, e agora minha língua dói."],
+["shoulder","ombro","Carry the bag on your other shoulder.","Leve a bolsa no outro ombro."],
+["disease","doença (grave)","It's a serious disease, but there's good medicine now.","É uma doença séria, mas agora existem bons remédios."],
+["ambulance","ambulância","He can't move! Call an ambulance, now!","Ele não consegue se mexer! Chame uma ambulância, já!"],
+["dentist","dentista","My tooth hurts, so I'm going to the dentist.","Meu dente está doendo, então vou ao dentista."],
+["medical","médico (relativo à medicina)","She's a medical student. She wants to be a doctor.","Ela é estudante de medicina. Quer ser médica."],
+["alcohol","álcool","Clean the cut with a little alcohol.","Limpe o corte com um pouco de álcool."],
+["effort","esforço","Come on! Just a little more effort!","Vamos lá! Só mais um pouco de esforço!"],
+["necessary","necessário","Is it necessary to run? We have plenty of time.","É necessário correr? Temos tempo de sobra."],
+["attitude","atitude","I like your attitude. You never give up!","Gosto da sua atitude. Você nunca desiste!"],
+["kick","chutar","Kick the ball to me! I'm free!","Chuta a bola para mim! Estou livre!"],
+["avoid","evitar","To sleep better, avoid coffee at night.","Para dormir melhor, evite café à noite."],
+["react","reagir","How did your mom react when she saw your hair?","Como sua mãe reagiu quando viu seu cabelo?"],
+["condition","estado, condição","My bike is old, but it's in good condition.","Minha bike é velha, mas está em bom estado."],
+["weight","peso","The doctor wants to know my age and weight.","O médico quer saber minha idade e meu peso."],
+["lately","ultimamente","I've been very tired lately. I need a vacation.","Tenho sentido muito cansaço ultimamente. Preciso de férias."],
+["regular","regular, frequente","Make regular visits to the dentist, twice a year.","Faça visitas regulares ao dentista, duas por ano."],
+["shake","sacudir, agitar","Shake the bottle before you take the medicine.","Agite o frasco antes de tomar o remédio."],
+["tick","carrapato","After our walk, I found a tick on my leg.","Depois do passeio, achei um carrapato na perna."],
+["period","período, tempo (de jogo)","They scored two times in the first period.","Eles marcaram duas vezes no primeiro tempo."],
+["likely","provável","Look at those clouds. Rain is very likely.","Olha aquelas nuvens. É muito provável que chova."],
+["immediately","imediatamente","Don't wait! Call the police immediately!","Não espere! Chame a polícia imediatamente!"],
+["first aid","primeiros socorros","She cleaned my knee. She knows first aid.","Ela limpou meu joelho. Ela sabe primeiros socorros."],
+["get some rest","descansar um pouco","You look exhausted. Go home and get some rest.","Você está com cara de exausto. Vá para casa descansar um pouco."],
+["keep fit","manter a forma","I walk a lot and ride my bike to keep fit.","Caminho muito e ando de bike para manter a forma."],
+["take a pill","tomar um comprimido","If your head still hurts, take a pill.","Se a cabeça ainda doer, tome um comprimido."]
 ],
 "chunks":[
 ["You look terrible.","Você está com uma cara péssima."],
@@ -64,12 +115,20 @@
 ["What does Leo say about his body?",["It's strong, like a machine.","It's very old.","It needs a lot of coffee."],"O que o Leo diz sobre o corpo dele?"],
 ["What did Leo put in his coffee?",["Salt","Medicine","Milk"],"O que o Leo colocou no café?"],
 ["When is the appointment?",["At four o'clock","On Friday","At five o'clock"],"Quando é a consulta?"]
-]},
+]
+},
 "pattern":{
 "name":"should, have to, don't have to, must",
 "en":"Should is advice. Have to is something necessary (he has to). Don't have to means it isn't necessary. Must is very strong and you see it in rules. After should and must, there is no to.",
 "pt":"Should é conselho, o nosso \"você devia\". Have to é obrigação, \"ter que\" (com he e she, has to). Don't have to quer dizer \"não precisa\", e não \"não pode\". Para proibir, use must not ou can't. Should e must vêm direto antes do verbo, sem to, e não mudam com he e she: she should go.",
-"table":[["You should rest.","Você devia descansar."],["You shouldn't go to work.","Você não devia ir trabalhar."],["I have to take this medicine.","Tenho que tomar este remédio."],["She has to see a doctor.","Ela tem que ir ao médico."],["You don't have to worry.","Não precisa se preocupar."],["You must not drive today.","Você não pode dirigir hoje."]],
+"table":[
+["You should rest.","Você devia descansar."],
+["You shouldn't go to work.","Você não devia ir trabalhar."],
+["I have to take this medicine.","Tenho que tomar este remédio."],
+["She has to see a doctor.","Ela tem que ir ao médico."],
+["You don't have to worry.","Não precisa se preocupar."],
+["You must not drive today.","Você não pode dirigir hoje."]
+],
 "traps":[
 ["You should to drink water.","You should drink water.","Depois de should vem o verbo direto, sem to."],
 ["I have cold.","I have a cold.","Resfriado leva a em inglês: a cold."],
@@ -86,12 +145,152 @@
 ["He should ___ at home today.",["stay","to stay","stays"]],
 ["Nurses ___ wash their hands. It's the rule.",["have to","has to","should to"]],
 ["A: My arm ___. B: You shouldn't carry that box.",["hurts","hurting","is hurt me"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I got home and took a shower.",
+"en":"Get plus a word like tired or better means become: I got tired. Get can also mean receive, and get home means arrive. Use take for medicine, a pill, a rest, a shower, a photo or a bus.",
+"pt":"Get é um coringa: com um adjetivo, quer dizer ficar (get tired, get sick); com uma coisa, receber (get a message); com home ou um lugar, chegar (get home). Na dúvida entre get e stay para ficar: stay é continuar onde ou como está, get é mudar. Take é o nosso tomar para remédio e banho, mas também vale para pegar o ônibus e tirar foto. E com comida e bebida o inglês prefere have ou eat.",
+"table":[
+["I got very tired after the game.","Cansei muito depois do jogo."],
+["Get better soon!","Melhoras!"],
+["Did you get my message?","Você recebeu minha mensagem?"],
+["We got home at nine.","Chegamos em casa às nove."],
+["Take a pill and get some rest.","Tome um comprimido e descanse um pouco."],
+["I take a shower after practice.","Tomo banho depois do treino."],
+["She took the bus to the dentist.","Ela pegou o ônibus para o dentista."],
+["The coach took a photo of the team.","O treinador tirou uma foto do time."]
+],
+"traps":[
+["I stayed nervous when I saw the score.","I got nervous when I saw the score.","Passar a ficar nervoso é get. Stay é continuar."],
+["I drink one pill after lunch.","I take one pill after lunch.","Comprimido e remédio se tomam com take, e não com drink."],
+["I arrived in home at ten.","I got home at ten.","Chegar em casa é get home, sem in e sem to."]
+],
+"drills":[
+["It was a long match, and the players ___ very tired.",["got","took","stayed to"]],
+["You have a fever. ___ this pill and go to bed.",["Take","Get","Drink"]],
+["A: Did you ___ my message? B: No, my phone is dead.",["get","take","stay"]],
+["I always ___ a shower after soccer. My mom says thank you.",["take","make","do"]],
+["What time do you ___ home from practice?",["get","arrive in","come to"]],
+["My brother ___ sick on the night before the final.",["got","took","made"]],
+["Can you ___ a photo of me with the coach?",["take","get from","make"]],
+["Sit down and ___ a rest. Your face is red.",["take","do","stay"]],
+["It's ___ late. Let's go to the dentist tomorrow.",["getting","taking","making"]],
+["Take these flowers to Ben. I hope he ___ better soon.",["gets","takes","makes"]],
+["The road was full, so I ___ the train to the stadium.",["took","got to","did"]],
+["Our team lost, and the coach ___ very angry.",["got","took","made"]]
+],
+"change":[
+{
+"do":["Say it with got.","Diga com got."],
+"items":[
+["I was tired after class.",["I got tired after class."]],
+["She was angry with the coach.",["She got angry with the coach."]],
+["We arrived home late.",["We got home late."]]
+]
+},
+{
+"do":["Change the past to a question with Did you.","Transforme em pergunta com Did you."],
+"items":[
+["You took the medicine.",["Did you take the medicine?"]],
+["You got a prize.",["Did you get a prize?"]],
+["You took a taxi to the hospital.",["Did you take a taxi to the hospital?"]]
+]
+}
+],
+"oral":{
+"do":["Give advice: Why don't you take ...?","Dê uma sugestão: Why don't you take ...?"],
+"items":[
+["I have a bad headache. A pill?","Why don't you take a pill?","Por que você não toma um comprimido?"],
+["I'm so tired. A nap?","Why don't you take a nap?","Por que você não tira um cochilo?"],
+["I'm hot and dirty. A shower?","Why don't you take a shower?","Por que você não toma um banho?"],
+["My legs hurt. A rest?","Why don't you take a rest?","Por que você não descansa um pouco?"],
+["I have a cough. Some medicine?","Why don't you take some medicine?","Por que você não toma um remédio?"],
+["The stadium is far. A bus?","Why don't you take a bus?","Por que você não pega um ônibus?"],
+["The team looks great. A photo?","Why don't you take a photo?","Por que você não tira uma foto?"],
+["My head is heavy. A walk?","Why don't you take a walk?","Por que você não dá uma caminhada?"]
+]
+}
+},
+{
+"name":"Take your shoes off and lie down.",
+"en":"Some verbs have two parts, like take off, put on and turn down. A noun can go in the middle or at the end. It and them always go in the middle: Take them off.",
+"pt":"Muitos verbos em inglês vêm em duas partes, e a segunda muda o sentido: take off é tirar, put on é vestir ou colocar, turn down é abaixar o volume. Com o nome da coisa, tanto faz: Take off your shoes ou Take your shoes off. Com it ou them, só existe um jeito: no meio. Dizer take off it é o erro mais comum.",
+"table":[
+["Take off your shoes, please.","Tire os sapatos, por favor."],
+["Take your shoes off, please.","Tire os sapatos, por favor."],
+["They're wet. Take them off.","Estão molhados. Tire."],
+["It's cold. Put your coat on.","Está frio. Vista o casaco."],
+["The music is too loud. Turn it down.","A música está alta demais. Abaixe."],
+["Don't throw it away.","Não jogue fora."],
+["Lie down and relax.","Deite e relaxe."],
+["Please sit down and fill in this form.","Sente, por favor, e preencha este formulário."]
+],
+"traps":[
+["Take off it.","Take it off.","It fica no meio do verbo."],
+["Here are the pills. Don't throw away them.","Here are the pills. Don't throw them away.","Them também vai no meio."],
+["Put your cap in, it's very sunny.","Put your cap on, it's very sunny.","Vestir ou pôr no corpo é put on."]
+],
+"drills":[
+["Your socks are wet. ___ before you get sick.",["Take them off","Take off them","Take off it"]],
+["It's cold on the field. Put your sweater ___.",["on","of","in"]],
+["The radio is very loud. Can you turn ___ down?",["it","him","them"]],
+["I can't sleep with this light. Please ___.",["turn it off","turn off it","turn it of"]],
+["You have a fever. Go and lie ___.",["down","off","away"]],
+["This is your medicine. Don't throw ___!",["it away","away it","it of"]],
+["A: Your phone is ringing. B: Please ___ for me. My hands are dirty.",["pick it up","pick up it","pick it on"]],
+["Please ___ your name and age on this form.",["fill in","fill on","fill off"]],
+["A: Do you need your glasses? B: Yes, I need to ___.",["put them on","put on them","put it on"]],
+["Your shoulder hurts. Take your backpack ___.",["off","out to","of"]],
+["I ___ sick on the bus, so I went home.",["got","took","made"]],
+["The game is on TV! Turn it ___.",["on","in","at"]]
+],
+"change":[
+{
+"do":["Change the thing to it or them.","Troque a coisa por it ou them."],
+"items":[
+["Take off your jacket.",["Take it off."]],
+["Put on your boots.",["Put them on."]],
+["Turn down the TV.",["Turn it down."]]
+]
+},
+{
+"do":["Put the thing in the middle.","Coloque a coisa no meio."],
+"items":[
+["Turn on the lamp.",["Turn the lamp on."]],
+["Pick up your socks.",["Pick your socks up."]],
+["Put on your helmet.",["Put your helmet on."]]
+]
+}
+],
+"oral":{
+"do":["Say you're doing it: OK, I'm ... now. Put it or them in the middle.","Responda: OK, I'm ... now, com it ou them no meio."],
+"items":[
+["Please take off your shoes.","OK, I'm taking them off now.","Tá, estou tirando."],
+["Please turn off the TV.","OK, I'm turning it off now.","Tá, estou desligando."],
+["Please put on your coat.","OK, I'm putting it on now.","Tá, estou vestindo."],
+["Please turn down the music.","OK, I'm turning it down now.","Tá, estou abaixando."],
+["Please pick up your socks.","OK, I'm picking them up now.","Tá, estou pegando."],
+["Please put away your sneakers.","OK, I'm putting them away now.","Tá, estou guardando."],
+["Please throw away the old milk.","OK, I'm throwing it away now.","Tá, estou jogando fora."],
+["Please fill in the form.","OK, I'm filling it in now.","Tá, estou preenchendo."]
+]
+}
+}
+],
 "sound":{
 "name":"SH and CH",
 "en":"SH is a long, soft sound that you can continue. CH starts with your tongue closing, like a T, and then opens into SH.",
 "pt":"O sh é o nosso \"x\" de \"xícara\": dá para esticar, \"xxx\". O ch em inglês é \"tch\", como o \"t\" de \"tia\" na fala carioca: a língua encosta no céu da boca e solta. Não dá para esticar. Cuidado porque o ch em português soa como sh: chair é \"tchér\", e share é \"xér\".",
-"pairs":[["share","chair"],["shoes","choose"],["wash","watch"],["sheep","cheap"],["cash","catch"],["shop","chop"]],
+"pairs":[
+["share","chair"],
+["shoes","choose"],
+["wash","watch"],
+["sheep","cheap"],
+["cash","catch"],
+["shop","chop"]
+],
 "say":["Sit in the chair.","Choose your shoes.","Wash your watch? No!","She eats chicken and fish for lunch.","The chef chose a cheap fish at the shop and washed it in the kitchen."]
 },
 "story":{
@@ -109,11 +308,391 @@
 ["How did Tereza take him to the clinic?",["She drove him there.","They walked there.","They went by train."],"Como a Tereza o levou à clínica?"],
 ["Who was the doctor?",["His old friend from school","His granddaughter","A neighbor"],"Quem era o médico?"],
 ["What does Pavel do now?",["He visits every week.","He never goes back.","He sells ice cream."],"O que o Pavel faz agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"sports commentary",
+"title":"The last minute",
+"intro":["Sam and Kate are on the local radio. There is only one minute left. Find out who scores, and why that is a problem.","O Sam e a Kate estão na rádio local. Falta só um minuto. Descubra quem faz o gol e por que isso é um problema."],
+"people":{"Sam":"sam","Kate":"kate"},
+"before":[
+["coach","treinador, treinadora"],
+["score","marcar (gol)"],
+["goalkeeper","goleiro"],
+["goal","gol"],
+["knee","joelho"]
+],
+"lines":[
+["Sam","One minute to go, and it's one to one.","Falta um minuto, e está um a um."],
+["Kate","The Blue team has the ball. Diana's running across the field.","O time azul está com a bola. A Diana atravessa o campo correndo."],
+["Sam","She's the best player in the school. She's going to score!","É a melhor jogadora da escola. Ela vai marcar!"],
+["Kate","Ouch! She's down. That was a very hard kick.","Ai! Ela caiu. Que chute forte."],
+["Sam","She's holding her knee. The coach is running to her.","Ela está segurando o joelho. A treinadora vai correndo até ela."],
+["Kate","Diana wants to get up. No, she can't.","A Diana quer se levantar. Não, não consegue."],
+["Sam","So who's coming on? The Blue team has nobody else.","Então quem vai entrar? O time azul não tem mais ninguém."],
+["Kate","Wait. The coach is talking to a very small girl.","Espera. A treinadora está falando com uma menina bem pequena."],
+["Sam","Who is that? She's got a sandwich.","Quem é essa? Ela está com um sanduíche."],
+["Kate","That's Zoe, the goalkeeper's little sister. She's ten.","É a Zoe, irmãzinha do goleiro. Ela tem dez anos."],
+["Sam","She's putting on a shirt. It goes down to her knees.","Ela está vestindo uma camisa. Vai até o joelho."],
+["Kate","Take off your backpack, Zoe! Take it off!","Tira a mochila, Zoe! Tira!"],
+["Sam","Okay, she's on the field. Twenty seconds.","Certo, ela está em campo. Vinte segundos."],
+["Kate","The ball goes to Zoe. She's looking at it.","A bola vai para a Zoe. Ela está olhando para a bola."],
+["Sam","Kick it! Kick it, Zoe!","Chuta! Chuta, Zoe!"],
+["Kate","She kicks it. It's very slow.","Ela chuta. Vai bem devagar."],
+["Sam","The goalkeeper's waiting. He's smiling at her.","O goleiro está esperando. Está sorrindo para ela."],
+["Kate","The ball goes under his arm. It's in!","A bola passa por baixo do braço dele. Entrou!"],
+["Sam","Goal! Two to one! The little sister wins the game!","Gol! Dois a um! A irmãzinha ganha o jogo!"],
+["Kate","Hold on. Her brother is the White team's goalkeeper.","Peraí. O irmão dela é o goleiro do time branco."],
+["Sam","She plays against her own brother?","Ela joga contra o próprio irmão?"],
+["Kate","She does now. He brought her to the game.","Agora joga. Foi ele que trouxe ela para o jogo."],
+["Sam","How is she going to get home?","Como é que ela vai voltar para casa?"],
+["Kate","Not in his car, I think.","No carro dele é que não, eu acho."]
+],
+"gist":[
+["How does the game go?",["A goal at the very end wins it.","It ends with one goal for each team.","It stops early because of the rain."],"Como vai o jogo?"],
+["Why is the goal funny?",["She scores against her own brother.","She kicks it into her own goal.","The game was already over."],"Por que o gol é engraçado?"]
+],
+"detail":[
+["What happens to Diana?",["She hurts her knee.","She scores a goal.","She hurts her arm."],"O que acontece com a Diana?",1,5],
+["Who is Zoe?",["A goalkeeper's little sister","The coach's daughter","The best player in school"],"Quem é a Zoe?",6,9],
+["What does Zoe have to take off?",["Her backpack","Her shirt","Her shoes"],"O que a Zoe precisa tirar?",10,12],
+["How does she kick the ball?",["Very slowly","Very high","With her left foot"],"Como ela chuta a bola?",13,15],
+["Where does the ball go?",["Under the goalkeeper's arm","Over the goalkeeper's head","Next to the goal"],"Por onde a bola passa?",16,18],
+["What did her brother do before the game?",["He brought her there.","He gave her a shirt.","He made her sandwich."],"O que o irmão dela fez antes do jogo?",19,23]
+],
+"catch":[
+[0,"to go"],
+[4,"holding her knee"],
+[6,"coming on"],
+[10,"putting on a"],
+[11,"Take it off"],
+[22,"going to get"]
+],
+"fast":[
+[10,"putting on a","pu-ding-ó-na","O tt vira um som rápido, como o r de caro, e on liga em a."],
+[11,"Take it off","tei-ki-tóf","As três palavras saem como uma só."],
+[14,"Kick it","ki-kit","O ck liga em it."]
+],
+"talk":[
+["Do you play or watch any sport?","Você pratica ou assiste algum esporte?","I play volleyball on Tuesdays. I'm not very good, but I get better every month, and my team is great.","Jogo vôlei às terças. Não mando muito bem, mas melhoro a cada mês, e meu time é ótimo."],
+["What do you take to a game or to the gym?","O que você leva para um jogo ou para a academia?","I take a bottle of water, a clean shirt and a sandwich. After the game I take a long shower.","Levo uma garrafa de água, uma camisa limpa e um sanduíche. Depois do jogo tomo um banho demorado."]
+]
+},
+{
+"kind":"at the dentist's",
+"title":"Open wide and tell me",
+"intro":["Leo is in the dentist's chair with a bad tooth. Listen to the two of them. Find out which tooth the dentist checks.","O Leo está na cadeira do dentista com um dente ruim. Ouça a conversa dos dois. Descubra qual dente o dentista examina."],
+"people":{"Dentist":"george","Leo":"leo"},
+"before":[
+["candy","doce, bala"],
+["tooth","dente"],
+["wide","bem aberto"],
+["mouth","boca"],
+["left","esquerdo"]
+],
+"lines":[
+["Dentist","Good afternoon! Sit down, get comfortable. Any problems?","Boa tarde! Sente-se, fique à vontade. Algum problema?"],
+["Leo","Yes, it's a tooth on the left side, and it really hurts.","Sim, é um dente do lado esquerdo, e dói muito."],
+["Dentist","Left side. Very good. I never forget.","Lado esquerdo. Muito bem. Eu nunca esqueço."],
+["Dentist","Okay. Open wide. So, what do you do, Leo?","Certo. Abra bem. Então, o que você faz, Leo?"],
+["Leo","Ah... ah... bikes.","Á... á... bicicletas."],
+["Dentist","Bikes! I love bikes. Do you have a blue one?","Bicicletas! Adoro. Você tem uma azul?"],
+["Leo","Uh? Ah-eh!","Hã? Á-é!"],
+["Dentist","Don't move your tongue. Oh, look. Here's a little hole.","Não mexa a língua. Ah, olha. Aqui tem um buraquinho."],
+["Leo","Uh-uh! Uh-uh!","Ã-ã! Ã-ã!"],
+["Dentist","Yes, I know, it's not nice. It doesn't hurt now.","É, eu sei, não é legal. Agora não dói."],
+["Dentist","Do you eat a lot of candy? You do, don't you?","Você come muito doce? Come, não é?"],
+["Leo","Oh! Uh! Eh!","Ô! Ã! É!"],
+["Dentist","Listen to me. Every morning, brush. Every night, brush.","Escute o que eu digo. De manhã, escove. À noite, escove."],
+["Dentist","My sister ate candy all day. She has four teeth now.","Minha irmã comia doce o dia todo. Agora ela tem quatro dentes."],
+["Leo","Uh... eft!","Ã... erdo!"],
+["Dentist","Leave? No, no. We're not finished.","Ir embora? Não, não. Ainda não terminamos."],
+["Leo","Eft! Ide!","Erdo! Ado!"],
+["Dentist","Outside? It's raining outside. Stay here.","Lá fora? Está chovendo lá fora. Fique aqui."],
+["Dentist","There. All done! You can close your mouth now.","Pronto. Acabamos! Pode fechar a boca."],
+["Leo","The left side! The bad tooth is on the left side!","O lado esquerdo! O dente ruim é do lado esquerdo!"],
+["Dentist","And this is the right side. Why didn't you say?","E este é o lado direito. Por que você não disse?"],
+["Leo","I did say! Before you put your hand in my mouth!","Eu disse! Antes de o senhor botar a mão na minha boca!"],
+["Dentist","Well, the good part is, your right side is perfect now.","Bom, a parte boa é que o seu lado direito agora está perfeito."],
+["Leo","And the bad part?","E a parte ruim?"],
+["Dentist","Now we have to do it all again.","Então agora temos que fazer tudo de novo."],
+["Dentist","Open wide. So, how's your family?","Abra bem. Então, como vai a família?"]
+],
+"gist":[
+["What is the dentist's problem?",["He talks a lot and doesn't listen.","He is in a hurry to go home.","He is afraid of hurting Leo."],"Qual é o problema do dentista?"],
+["What does Leo want to say with his mouth open?",["It's the other side.","He wants to go outside.","He doesn't like candy."],"O que o Leo quer dizer de boca aberta?"]
+],
+"detail":[
+["Where is the bad tooth?",["On the left side","On the right side","At the front"],"Onde fica o dente ruim?",0,2],
+["What does Leo work with?",["Bikes","Candy","Coffee"],"Com o que o Leo trabalha?",3,5],
+["What does the dentist find?",["A little hole","A broken tooth","A very white tooth"],"O que o dentista encontra?",7,9],
+["What is his advice?",["Brush every morning and night.","Don't eat candy or drink coffee.","Come back after lunch."],"Qual é o conselho dele?",10,12],
+["What does the dentist think Leo says?",["That he wants to go out","That his family is fine","That the tooth hurts"],"O que o dentista acha que o Leo está dizendo?",14,17],
+["Which side did the dentist work on?",["The right side","The left side","Both sides"],"Em que lado o dentista mexeu?",18,25]
+],
+"catch":[
+[5,"Do you have"],
+[10,"a lot of"],
+[15,"We're not"],
+[18,"close your mouth"],
+[20,"didn't you say"],
+[21,"put your hand"]
+],
+"fast":[
+[3,"what do you do","ua-da-iu-du","What do you vira quase uma palavra só."],
+[10,"a lot of","a-ló-tav","O t de lot liga em of. Na voz britânica do George, ele continua um t."],
+[20,"didn't you","di-dant-iu","Antes de you, o t pode soar como tch: di-dan-tchu."]
+],
+"talk":[
+["Do you like going to the dentist? Why?","Você gosta de ir ao dentista? Por quê?","Not really. My dentist is nice, but I get nervous in the chair. I feel much better when I get home.","Não muito. Meu dentista é legal, mas me dá um nervoso na cadeira. Me sinto bem melhor quando chego em casa."],
+["What do you do to take care of your teeth?","O que você faz para cuidar dos dentes?","I brush them in the morning and before bed. I try not to eat too much candy, but it's very hard.","Escovo de manhã e antes de dormir. Tento não comer muito doce, mas é bem difícil."]
+]
+}
+],
+"reading":{
+"kind":"article",
+"title":"Your chair is too comfortable",
+"voice":"priya",
+"text":[
+["I am a family doctor, and every week somebody tells me, \"I'm so tired, but I don't know why. I don't do anything all day!\" Well, that is often the problem. We sit in the car or on the bus. We sit at school or at work. Then we get home and sit down to rest from all the sitting.","Sou médica de família, e toda semana alguém me diz: \"Estou tão cansado, mas não sei por quê. Não faço nada o dia inteiro!\" Pois é, muitas vezes o problema é esse. Sentamos no carro ou no ônibus. Sentamos na escola ou no trabalho. Depois chegamos em casa e sentamos para descansar de tanto ficar sentados."],
+["Here is a number for you. Do you work at a desk eight hours a day, five days a week? Then you sit there for about two thousand hours a year. That is more than eighty days and nights in a chair. Your muscles and bones don't like it. Your back and shoulders don't like it either.","Aqui vai um número. Você trabalha numa mesa oito horas por dia, cinco dias por semana? Então fica sentado ali umas duas mil horas por ano. São mais de oitenta dias e noites numa cadeira. Seus músculos e ossos não gostam disso. Suas costas e ombros também não."],
+["You don't need an expensive gym. Try four easy habits. First, stand up when you talk on the phone. Second, get off the bus one stop early and walk. Third, use the stairs, not the elevator. Fourth, set an alarm on your phone. When it rings, get up, take off your headphones and walk for two minutes. Get some water. Look out the window.","Você não precisa de uma academia cara. Experimente quatro hábitos fáceis. Primeiro, fique de pé quando falar ao telefone. Segundo, desça do ônibus um ponto antes e caminhe. Terceiro, use a escada, não o elevador. Quarto, ponha um alarme no celular. Quando tocar, levante, tire os fones e caminhe por dois minutos. Pegue um pouco de água. Olhe pela janela."],
+["Now a warning. Some people read an article like this and get very excited. They buy new sneakers and run ten kilometers on the first day. On the second day they can't walk, and on the third day they are in my office with a bad knee. Please don't do that. Start slowly. Walk for twenty minutes, three times a week. After a month, run for one minute, then walk for two.","Agora um aviso. Algumas pessoas leem um artigo assim e ficam muito animadas. Compram um tênis novo e correm dez quilômetros no primeiro dia. No segundo dia não conseguem andar, e no terceiro estão no meu consultório com o joelho ruim. Por favor, não faça isso. Comece devagar. Caminhe vinte minutos, três vezes por semana. Depois de um mês, corra um minuto e caminhe dois."],
+["And if something hurts a lot, stop. See a doctor. We are nice people, most of the time.","E se alguma coisa doer muito, pare. Procure um médico. Somos gente boa, na maior parte do tempo."],
+["Now excuse me. My alarm is ringing, and I wrote all of this sitting down.","Agora, com licença. Meu alarme está tocando, e escrevi tudo isso sentada."]
+],
+"before":[
+["desk","mesa de trabalho"],
+["gym","academia"],
+["habits","hábitos"],
+["stairs","escada"],
+["warning","aviso"],
+["knee","joelho"]
+],
+"gist":[
+["What does the doctor want readers to do?",["Move a little more every day","Sleep more hours every night","Buy a better chair for work"],"O que a médica quer que os leitores façam?"],
+["What worries her about some new runners?",["They do too much at once.","They buy the wrong shoes.","They never go to a doctor."],"O que a preocupa em alguns novos corredores?"]
+],
+"detail":[
+["Why does the doctor think many of her patients are tired?",["They don't move enough.","They work too many hours.","They don't get enough sleep."],"Por que a médica acha que muitos pacientes estão cansados?",0],
+["What is the number \"two thousand\" about?",["Time in a chair in one year","Steps from home to work","Days at a desk in a life"],"O número \"two thousand\" se refere a quê?",1],
+["What does \"it\" mean in \"Your muscles and bones don't like it\"?",["Sitting so much","Working five days","Walking to the bus"],"O que significa \"it\" em \"Your muscles and bones don't like it\"?",1],
+["How can a bus trip help you?",["Get off before your usual stop","Stand up for the whole trip","Run after the bus to the stop"],"Como uma viagem de ônibus pode ajudar?",2],
+["What should you do when the phone alarm rings?",["Leave your chair for a short walk","Turn it off and drink some coffee","Call a friend and sit by the window"],"O que fazer quando o alarme do celular tocar?",2],
+["Nick is a new runner. What is good for him in the first week?",["Walking three times","Running ten kilometers","Running every morning"],"O Nick está começando a correr. O que é bom para ele na primeira semana?",3],
+["Why is the last line funny?",["She didn't follow her own advice.","She forgot to finish the article.","Her phone rings in the office."],"Por que a última linha é engraçada?",5]
+],
+"truth":[
+["The writer is a doctor.","Quem escreve é médica.","true","Ela diz: I am a family doctor."],
+["You have to pay for a gym to be healthy.","É preciso pagar academia para ter saúde.","false","You don't need an expensive gym."],
+["The doctor goes running on weekends.","A médica corre nos fins de semana.","not said","O texto não diz nada sobre os exercícios dela no fim de semana."],
+["Your back suffers when you sit a lot.","As costas sofrem quando se fica muito sentado.","true","Your back and shoulders don't like it either."],
+["New runners should start with ten kilometers.","Quem começa deve correr dez quilômetros.","false","Ela diz para começar devagar: Start slowly."]
+],
+"guess":[
+["elevator",2,["elevador","escritório","estacionamento"]],
+["headphones",2,["fones de ouvido","óculos","sapatos"]],
+["excited",3,["animadas","doentes","com sono"]],
+["office",3,["consultório","quarto","carro"]]
+],
+"talk":[
+["How many hours do you sit on a normal day?","Quantas horas você passa numa cadeira num dia normal?","About nine, I think. I sit at school, on the bus and at home with my phone.","Umas nove, acho. Eu me sento na escola, no ônibus e em casa com o celular."],
+["Which of the four habits can you try? Why?","Qual dos quatro hábitos você pode experimentar? Por quê?","I can use the stairs, because I live on the third floor and the elevator is very slow.","Posso usar a escada, porque moro no terceiro andar e o elevador é muito lento."]
+]
+},
+"writing":{
+"kind":"message",
+"title":["A message to the coach","Uma mensagem para o técnico"],
+"situation":["Karen plays volleyball. Her foot hurts, and she writes to her coach before Tuesday's practice.","A Karen joga vôlei. Está com dor no pé e escreve ao técnico antes do treino de terça."],
+"model":[
+["Say hello and the news first.","Cumprimente e dê logo a notícia.","Hi, Coach Carter. I'm sorry, but I can't come to practice on Tuesday."],
+["Say what happened and what hurts.","Diga o que aconteceu e o que dói.","I fell on the stairs yesterday, and my left foot hurts a lot. It's big and blue."],
+["Say what the doctor said.","Diga o que o médico falou.","I went to the doctor this morning. She said that nothing is broken, but I have to rest it for two weeks."],
+["Say when you are coming back and offer something.","Diga quando volta e ofereça algo.","I can come back on the 20th. I'll go to Saturday's game and take care of the water bottles. Good luck to everybody!"]
+],
+"modelPt":"Oi, treinador Carter. Desculpe, mas não posso ir ao treino na terça. Caí na escada ontem, e meu pé esquerdo está doendo muito. Está inchado e roxo. Fui à médica hoje de manhã. Ela disse que não quebrou nada, mas preciso ficar duas semanas sem forçar. Posso voltar no dia 20. Vou ao jogo de sábado e cuido das garrafas de água. Boa sorte, pessoal!",
+"phrases":[
+["I'm sorry, but I can't come to practice.","Desculpe, mas não posso ir ao treino."],
+["My... hurts.","Meu/minha... está doendo."],
+["I have a fever / a bad cough.","Estou com febre / muita tosse."],
+["I went to the doctor, and she said...","Fui à médica, e ela disse..."],
+["I have to rest for...","Preciso descansar por..."],
+["I can't run or jump.","Não posso correr nem pular."],
+["I can come back on...","Posso voltar no dia..."],
+["See you next week.","Até a semana que vem."]
+],
+"correct":[
+["I'm with a fever today.",["I have a fever today.","I've got a fever today.","I have a temperature today.","I've got a temperature today."],"Estar com febre é have a fever."],
+["The doctor said that I need take a rest.",["The doctor said that I need to take a rest.","The doctor said that I need to rest.","The doctor said I need to rest.","The doctor said I need to take a rest."],"Depois de need vai to."],
+["My head is paining.",["My head hurts.","I have a headache.","My head is hurting.","My head is aching.","My head aches."],"Doer é hurt. Ou use have a headache."],
+["I'm going to stay better soon.",["I'm going to get better soon.","I'm going to be better soon.","I'll get better soon.","I'm going to feel better soon.","I'll feel better soon.","I'll be better soon."],"Ficar melhor é get better."],
+["I broke the finger yesterday.",["I broke my finger yesterday.","I broke a finger yesterday.","I broke one finger yesterday."],"Com parte do corpo, use my, não the."],
+["I can't to run this week.",["I can't run this week."],"Depois de can't não vai to."]
+],
+"change":[
+{
+"do":["Use it or them and the same verb.","Use it ou them com o mesmo verbo."],
+"items":[
+["Take off your shoes.",["Take them off."]],
+["Turn down the music.",["Turn it down."]],
+["Put on your jacket.",["Put it on."]]
+]
+},
+{
+"do":["Say it with get.","Diga com get."],
+"items":[
+["I become tired very fast.",["I get tired very fast."]],
+["She arrives home at six.",["She gets home at six."]],
+["He receives many messages.",["He gets many messages.","He gets a lot of messages.","He gets lots of messages."]]
+]
+}
+],
+"plan":[
+["What can't you go to?","Aonde você não pode ir?"],
+["What hurts, or how do you feel?","O que dói, ou como você se sente?"],
+["What did a doctor or your family say?","O que o médico ou a família disse?"],
+["When are you coming back?","Quando você volta?"]
+],
+"task":["You can't go to your dance, soccer or theater class. Write to the teacher: how you feel, what the doctor said and when you are coming back.","Você não pode ir à aula de dança, futebol ou teatro. Escreva ao professor: como se sente, o que o médico disse e quando volta."],
+"length":[50,80],
+"use":["I'm sorry","I have","doctor","rest","come back"],
+"check":[
+["Is the news in the first two lines?","A notícia está nas duas primeiras linhas?"],
+["Is it clear what hurts?","Está claro o que dói?"],
+["Did you say for how long you have to stop?","Você disse por quanto tempo precisa parar?"],
+["Is there a day for coming back?","Há um dia para voltar?"],
+["Is it short and polite?","Está curta e educada?"]
+],
+"sample":"Hi, Ms. Evans.\n\nI'm sorry, but I can't go to theater class this week. My throat hurts, and I have a cough and a fever. I can speak, but I sound like an old door.\n\nThe doctor said that I have to rest and drink warm water. I can come back next Monday.\n\nCould you send me the new lines? I'll learn them in bed.",
+"samplePt":"Oi, professora Evans.\n\nDesculpe, mas não posso ir à aula de teatro esta semana. Minha garganta dói, e estou com tosse e febre. Consigo falar, mas pareço uma porta velha.\n\nO médico disse que preciso descansar e beber água morna. Posso voltar na segunda que vem.\n\nPode me mandar as falas novas? Vou decorar na cama."
+},
+"conversations":[
+{
+"title":["At the pharmacy after a walk","Na farmácia depois de um passeio"],
+"partner":"priya",
+"name":"Pharmacist",
+"place":["You are on a trip. After a long walk, your leg is red, and you go into a pharmacy.","Você está viajando. Depois de uma longa caminhada, sua perna está vermelha, e você entra numa farmácia."],
+"goal":["Explain the problem, answer the questions and find out what to do.","Explique o problema, responda às perguntas e descubra o que fazer."],
+"turns":[
+["Good afternoon. You don't look very happy. What's wrong?","Boa tarde. Você não está com uma cara muito boa. O que houve?",["Say there is something red on your leg.","Diga que há uma coisa vermelha na sua perna."],"Good afternoon. I have something red on my leg.","Boa tarde. Estou com uma coisa vermelha na perna."],
+["I see. When did it start?","Entendo. Quando começou?",["Say when, and what you did before that.","Diga quando e o que você fez antes."],"This morning, after a long walk in the park.","Hoje de manhã, depois de uma longa caminhada no parque."],
+["Does it hurt a lot?","Dói muito?",["Say how it feels.","Diga o que você sente."],"It doesn't hurt much, but it's very uncomfortable.","Não dói muito, mas incomoda bastante."],
+["Do you have any allergies? Are you taking any medicine?","Você tem alguma alergia? Está tomando algum remédio?",["Answer both questions.","Responda às duas perguntas."],"No, I don't have any allergies, and I'm not taking anything.","Não tenho nenhuma alergia e não estou tomando nada."],
+["Okay. This cream should help. Any questions?","Certo. Esta pomada deve ajudar. Alguma dúvida?",["Ask how often you should use it.","Pergunte quantas vezes deve usar."],"How often should I use it?","Quantas vezes devo passar?"],
+["Twice a day, after a shower. Can I see your leg, please?","Duas vezes por dia, depois do banho. Posso ver a perna, por favor?",["Say yes and show it.","Diga que sim e mostre."],"Sure. Here, just under the knee.","Claro. Aqui, logo abaixo do joelho."],
+["Wait a minute. That little black thing is a tick!","Só um minuto. Essa coisinha preta é um carrapato!",["React and ask what you should do.","Reaja e pergunte o que deve fazer."],"A tick? Oh, no! What should I do?","Um carrapato? Ah, não! O que eu faço?"],
+["Don't worry, I can take it out. Do you have a fever?","Calma, eu posso tirar. Você está com febre?",["Answer and say how you feel now.","Responda e diga como está se sentindo agora."],"No, I don't think so. I'm only a bit nervous.","Não, acho que não. Só me deu um pouco de nervoso."]
+],
+"end":["It's out! If you get a fever this week, see a doctor immediately.","Saiu! Se tiver febre esta semana, procure um médico na hora."]
+},
+{
+"title":["A new class","Uma turma nova"],
+"partner":"walter",
+"name":"Receptionist",
+"place":["You are at the desk of a sports center. You want to start a class.","Você está na recepção de um centro esportivo. Quer começar numa turma."],
+"goal":["Say your goal and your problem, choose a class and ask what to do.","Diga o seu objetivo e o seu problema, escolha uma turma e pergunte o que fazer."],
+"turns":[
+["Hi there! What can I do for you?","Olá! Em que posso ajudar?",["Say you want to start a class and why.","Diga que quer começar numa turma e por quê."],"Hello. I want to start a class because I want to keep fit.","Olá. Quero começar numa turma porque quero manter a forma."],
+["Good for you. Any health problems that I should know about?","Muito bem. Algum problema de saúde que eu deva saber?",["Say you have an old problem with your knee.","Diga que tem um problema antigo no joelho."],"Yes, I have an old problem with my left knee.","Sim, tenho um problema antigo no joelho esquerdo."],
+["Sorry to hear that. How did it happen?","Que chato. Como aconteceu?",["Explain how it happened.","Explique como aconteceu."],"I fell at a soccer game.","Caí num jogo de futebol."],
+["Right. And what days are you free?","Certo. E que dias você tem livres?",["Say your free days.","Diga seus dias livres."],"I'm free on Tuesday and Thursday nights.","Estou livre terça e quinta à noite."],
+["We have dance or soccer then. Which one?","Nesses dias temos dança ou futebol. Qual dos dois?",["Pick a class and give your reason.","Escolha uma turma e explique o motivo."],"Dance, please. It's better for my knee.","Dança, por favor. É melhor para o meu joelho."],
+["Good idea. Is there anything you want to ask?","Boa ideia. Quer perguntar alguma coisa?",["Ask what you have to bring.","Pergunte o que precisa levar."],"Yes. What do I have to bring?","Sim. O que preciso levar?"],
+["Only a towel and some water. Anything else?","Só uma toalha e água. Mais alguma dúvida?",["Ask what you should not do.","Pergunte o que você não deve fazer."],"Is there anything I should avoid?","Tem alguma coisa que eu deva evitar?"],
+["Don't eat a lot before class. Can you start this week?","Não coma muito antes da aula. Pode começar esta semana?",["Answer.","Responda."],"Yes, I can start on Thursday.","Posso, começo na quinta."]
+],
+"end":["Great. The coach is the man with ice on his leg.","Ótimo. O professor é o homem com gelo na perna."]
+}
+],
+"fluency":{
+"questions":[
+["How many hours do you usually sleep?","Quantas horas você costuma dormir?","About six, but I really need eight.","Umas seis, mas preciso mesmo é de oito."],
+["Which is better for you, running or swimming?","O que é melhor para você, correr ou nadar?","Swimming. I can do it and think about nothing.","Nadar. Dá para nadar sem pensar em nada."],
+["What do you do when you have a headache?","O que você faz quando está com dor de cabeça?","I drink some water and turn off the light.","Bebo água e apago a luz."],
+["Are you afraid of the dentist?","Você tem medo de dentista?","A little. It's the noise, not the pain.","Um pouco. É o barulho, não a dor."],
+["Do you walk enough every day?","Você anda o suficiente todo dia?","Probably not. My chair and I are very close.","Provavelmente não. Eu e minha cadeira somos muito unidos."],
+["Which team do you follow?","Para que time você torce?","My dad's team. I didn't have a choice.","O time do meu pai. Não tive escolha."],
+["How much water do you drink a day?","Quanta água você bebe por dia?","Not enough. I only remember at night.","Pouca. Só lembro à noite."],
+["What helps you when you're stressed?","O que ajuda você quando bate o estresse?","Loud music and a long, hot shower.","Música alta e um banho quente demorado."]
+],
+"talk":{
+"topic":["I got hurt at the worst moment","Eu me machuquei na pior hora"],
+"points":[
+["What day or event it was","Que dia ou evento era"],
+["How it happened","Como aconteceu"],
+["What hurt and what you did","O que doeu e o que você fez"],
+["How it ended","Como terminou"]
+],
+"useful":[
+["It was the night before...","Foi na véspera de..."],
+["I fell and...","Caí e..."],
+["My... was all blue.","Meu/minha... ficou roxo(a)."],
+["I had to...","Tive que..."],
+["Everybody noticed...","Todo mundo reparou..."]
+],
+"model":"I'm Frank, from Boston. The night before my daughter's wedding, I got up for a glass of water. I didn't turn on the light, and I kicked a suitcase. My toe was big and blue in a minute. The doctor said it was broken. My good black shoe didn't fit. So I walked my daughter into the church in one black shoe and one white sneaker. She laughed so much that she didn't cry. Her mother did both, all day.",
+"modelPt":"Sou o Frank, de Boston. Na véspera do casamento da minha filha, levantei para beber um copo de água. Não acendi a luz e chutei uma mala. Em um minuto meu dedo do pé estava enorme e roxo. O médico disse que estava quebrado. Meu sapato preto bom não entrava. Então levei minha filha ao altar com um sapato preto e um tênis branco. Ela riu tanto que não chorou. A mãe dela fez as duas coisas o dia inteiro."
+}
+},
 "speak":{
-"teen":{"task":"You feel sick at school. Talk to the school nurse.","pt":"Você está passando mal na escola. Fale com a enfermeira.","ask":["Come in and sit down. What's wrong?","When did it start? Did you eat anything strange?","Do you want to go home or rest here?"],"model":"I don't feel well. I have a headache and my stomach hurts. It started after lunch. I ate a hot dog and a lot of candy. I think I should go home and rest. Can you call my mom, please? She doesn't have to drive. We live near here.","askPt":["Entre e sente-se. O que foi?","Quando começou? Você comeu alguma coisa estranha?","Você quer ir para casa ou descansar aqui?"],"modelPt":"Não estou me sentindo bem. Estou com dor de cabeça e meu estômago está doendo. Começou depois do almoço. Comi um cachorro-quente e muito doce. Acho que eu devia ir para casa descansar. Pode ligar para a minha mãe, por favor? Ela não precisa vir de carro. A gente mora aqui perto."},
-"adult":{"task":"Call a clinic and make an appointment.","pt":"Ligue para uma clínica e marque uma consulta.","ask":["Green Street Clinic, good morning. How can I help you?","I'm sorry to hear that. Where does it hurt?","We have nine o'clock or four o'clock. Which one is better?"],"model":"Good morning. I'd like to make an appointment with a doctor. I've got a bad pain in my leg and a headache. It hurts when I walk. Four o'clock is better, because I have to work in the morning. Should I take any medicine before that?","askPt":["Clínica Green Street, bom dia. Como posso ajudar?","Sinto muito. Onde dói?","Temos às nove ou às quatro. Qual é melhor?"],"modelPt":"Bom dia. Eu gostaria de marcar uma consulta com um médico. Estou com uma dor forte na perna e com dor de cabeça. Dói quando eu ando. Às quatro é melhor, porque preciso trabalhar de manhã. Devo tomar algum remédio antes disso?"},
+"teen":{
+"task":"You feel sick at school. Talk to the school nurse.",
+"pt":"Você está passando mal na escola. Fale com a enfermeira.",
+"ask":["Come in and sit down. What's wrong?","When did it start? Did you eat anything strange?","Do you want to go home or rest here?"],
+"model":"I don't feel well. I have a headache and my stomach hurts. It started after lunch. I ate a hot dog and a lot of candy. I think I should go home and rest. Can you call my mom, please? She doesn't have to drive. We live near here.",
+"askPt":["Entre e sente-se. O que foi?","Quando começou? Você comeu alguma coisa estranha?","Você quer ir para casa ou descansar aqui?"],
+"modelPt":"Não estou me sentindo bem. Estou com dor de cabeça e meu estômago está doendo. Começou depois do almoço. Comi um cachorro-quente e muito doce. Acho que eu devia ir para casa descansar. Pode ligar para a minha mãe, por favor? Ela não precisa vir de carro. A gente mora aqui perto."
+},
+"adult":{
+"task":"Call a clinic and make an appointment.",
+"pt":"Ligue para uma clínica e marque uma consulta.",
+"ask":["Green Street Clinic, good morning. How can I help you?","I'm sorry to hear that. Where does it hurt?","We have nine o'clock or four o'clock. Which one is better?"],
+"model":"Good morning. I'd like to make an appointment with a doctor. I've got a bad pain in my leg and a headache. It hurts when I walk. Four o'clock is better, because I have to work in the morning. Should I take any medicine before that?",
+"askPt":["Clínica Green Street, bom dia. Como posso ajudar?","Sinto muito. Onde dói?","Temos às nove ou às quatro. Qual é melhor?"],
+"modelPt":"Bom dia. Eu gostaria de marcar uma consulta com um médico. Estou com uma dor forte na perna e com dor de cabeça. Dói quando eu ando. Às quatro é melhor, porque preciso trabalhar de manhã. Devo tomar algum remédio antes disso?"
+},
 "role":["a person who feels sick","a friend who gives advice","say what hurts, listen to the advice and agree or say no"]
 },
-"write":["Your friend is sick. Write a message with some advice.","Seu amigo está doente. Escreva uma mensagem com alguns conselhos.","Hi! I heard you're sick. I'm sorry! You should rest and drink a lot of water. You shouldn't go to work tomorrow. Do you have any medicine? I can bring some soup tonight. You don't have to clean the house for me. I hope you feel better!","Oi! Fiquei sabendo que você está doente. Que pena! Você devia descansar e beber muita água. Não devia ir trabalhar amanhã. Você tem algum remédio? Posso levar uma sopa hoje à noite. Não precisa limpar a casa para mim. Melhoras!"]
+"write":["Your friend is sick. Write a message with some advice.","Seu amigo está doente. Escreva uma mensagem com alguns conselhos.","Hi! I heard you're sick. I'm sorry! You should rest and drink a lot of water. You shouldn't go to work tomorrow. Do you have any medicine? I can bring some soup tonight. You don't have to clean the house for me. I hope you feel better!","Oi! Fiquei sabendo que você está doente. Que pena! Você devia descansar e beber muita água. Não devia ir trabalhar amanhã. Você tem algum remédio? Posso levar uma sopa hoje à noite. Não precisa limpar a casa para mim. Melhoras!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"Take your shoes off",
+"voice":"leo",
+"sofar":["The town says thank you to Theo Carter, who is \"traveling\". But Omar saw an old man at the window over the bakery.","A cidade agradece ao Theo Carter, que está \"viajando\". Mas o Omar viu um velho na janela em cima da padaria."],
+"text":[
+["I didn't run away. I had work to do, and dough doesn't wait. I made the bread and looked at the ceiling all the time. At about eleven, there was a terrible noise up there. Something heavy fell. Then a man said, \"Oh. Oh, oh, oh.\"","Não saí correndo. Eu tinha um serviço para fazer, e massa não espera. Fiz o pão olhando para o teto o tempo todo. Lá pelas onze, houve um barulho terrível lá em cima. Uma coisa pesada caiu. Depois um homem disse: \"Ai. Ai, ai, ai.\""],
+["Upstairs was the one thing that I couldn't ask about. But nobody said that I couldn't help. The door behind the closet was not locked. I ran up the stairs.","O andar de cima era a única coisa sobre a qual eu não podia perguntar. Mas ninguém disse que eu não podia ajudar. A porta atrás do armário não estava trancada. Subi a escada correndo."],
+["The room was full of old bags of flour. The man in the blue pajamas was on the floor, next to the square door. It was open, and my table was right there under it. Next to him was a broom. At the end of the broom, there was a wooden spoon.","O quarto estava cheio de sacos velhos de farinha. O homem de pijama azul estava no chão, ao lado da portinha quadrada. Ela estava aberta, e a minha mesa estava bem ali embaixo. Ao lado dele havia uma vassoura. Na ponta da vassoura, havia uma colher de pau."],
+["So that was it. He never came into the room. He lay up here on his stomach and drew on my table.","Então era isso. Ele nunca entrava na sala. Ficava aqui em cima, deitado de bruços, e desenhava na minha mesa."],
+["\"Can you move your legs?\" I asked. \"Does your head hurt?\"","\"O senhor consegue mexer as pernas?\", perguntei. \"Sua cabeça está doendo?\""],
+["He looked at me for a long time. His face got very happy.","Ele ficou me olhando por um bom tempo. O rosto dele se encheu de alegria."],
+["\"Danny,\" he said. \"You're late. Take your shoes off, they're wet.\"","\"Danny\", ele disse. \"Você está atrasado. Tire os sapatos, estão molhados.\""],
+["My shoes weren't wet. It was a warm night in July, and there was no rain. \"My name is Omar,\" I said. He didn't listen.","Meus sapatos não estavam molhados. Era uma noite quente de julho, e não chovia. \"Meu nome é Omar\", eu disse. Ele não escutou."],
+["\"You're cold. Put this on.\" He tried to give me an empty flour bag.","\"Você está com frio. Vista isto.\" Ele tentou me dar um saco de farinha vazio."],
+["Mrs. Carter came in with her coat still on. She didn't ask why I was there. She got down on her knees, slowly, because of her bad leg, and touched his arms, his legs and his shoulder. \"Nothing's broken,\" she said. \"Theo, you old goat. Get up.\"","A sra. Carter entrou ainda de casaco. Não perguntou por que eu estava ali. Ajoelhou-se devagar, por causa da perna ruim, e apalpou os braços, as pernas e o ombro dele. \"Não quebrou nada\", ela disse. \"Theo, seu velho teimoso. Levante.\""],
+["We took him to bed together. Then she sat down and called the doctor. After that, she sat there with the phone in her hand and didn't say anything.","Levamos o Theo para a cama juntos. Depois ela se sentou e ligou para o médico. Aí ficou ali sentada, com o telefone na mão, sem dizer nada."],
+["\"He gets lost in his head,\" she said. \"Some days he thinks I'm his sister. He forgot our street. He forgot my name in the spring.\"","\"Ele se perde dentro da própria cabeça\", ela disse. \"Tem dia que ele acha que eu sou irmã dele. Esqueceu a nossa rua. Esqueceu o meu nome na primavera.\""],
+["\"But he draws,\" I said.","\"Mas ele desenha\", eu disse."],
+["\"He draws everything.\"","\"Desenha tudo.\""],
+["When I got up to leave, Theo caught my arm. His hand was strong, and it left flour on me. His eyes were different now. He was really there, with me.","Quando me levantei para sair, o Theo agarrou o meu braço. A mão dele era forte e me deixou sujo de farinha. Os olhos dele agora estavam diferentes. Ele estava mesmo ali, comigo."],
+["\"I came back,\" he said. \"Danny, listen to me. I came back for you.\"","\"Eu voltei\", ele disse. \"Danny, me escute. Eu voltei para te buscar.\""]
+],
+"words":[
+["heavy","pesado","with a lot of weight"],
+["stairs","escada","you walk on them to go up or down"],
+["wooden spoon","colher de pau","a spoon that is made from a tree"],
+["lay","ficava deitado","had the body flat on something, the past of lie"],
+["knees","joelhos","the middle part of your legs"],
+["forgot","esqueceu","did not remember, the past of forget"]
+],
+"quiz":[
+["Why did Omar go upstairs?",["He heard somebody fall","He wanted to see the money","Mrs. Carter called him"],"Por que o Omar subiu?",0],
+["How did the man make the drawings?",["From above, with a broom and a spoon","At the table, after Omar went home","On paper, before Omar came to work"],"Como o homem fazia os desenhos?",3],
+["Who does the man think Omar is?",["The boy from thirty years ago","The doctor from the town","The husband of his sister"],"Quem o homem pensa que o Omar é?",6],
+["Why does Theo forget so many things?",["Something is wrong with his head","He has a very bad leg","He fell from the roof last spring"],"Por que o Theo esquece tantas coisas?",11],
+["What does Theo want Danny to know?",["That he returned for him","That the money is upstairs","That the bread is ready"],"O que o Theo quer que o Danny saiba?",15]
+],
+"next":["What happened between Theo and Danny on the night of the flood?","O que aconteceu entre o Theo e o Danny na noite da enchente?"]
+}
 }

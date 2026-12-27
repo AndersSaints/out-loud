@@ -1,23 +1,15 @@
 {
 "id":"k-03",
-"words":[["one","1️⃣","um","One big banana!"],["two","2️⃣","dois","You have two big eyes!"],["three","3️⃣","três","Three little birds sing."],["four","4️⃣","quatro","A dog has four legs."],["five","5️⃣","cinco","Give me five!"],["six","6️⃣","seis","I see six eggs."],["seven","7️⃣","sete","A week has seven days."],["eight","8️⃣","oito","A spider has eight legs."],["nine","9️⃣","nove","Nine frogs jump."],["ten","🔟","dez","I have ten fingers."]],
+"voices":{"c1":"max","c2":"max","c3":"max","x4":"tico","x5":"boy","x9":"girl","g3":"tico","g5":"boy"},
+"words":[["one","um","One big banana!"],["two","dois","You have two big eyes!"],["three","três","Three little birds sing."],["four","quatro","A dog has four legs."],["five","cinco","Give me five!"],["six","seis","I see six eggs."],["seven","sete","A week has seven days."],["eight","oito","A spider has eight legs."],["nine","nove","Nine frogs jump."],["ten","dez","I have ten fingers."]],
 "phrases":[["How many?","Quantos?"],["Let's count!","Vamos contar!"],["I have five bananas.","Eu tenho cinco bananas."],["Where is my banana?","Cadê a minha banana?"]],
-"story":{"lines":[
-["Story","Max has ten yellow bananas.","O Max tem dez bananas amarelas.","🤖🍌🔟"],
-["Max","Let's count! One, two, three, four, five!","Vamos contar! Um, dois, três, quatro, cinco!","🤖☝️🍌"],
-["Story","Max closes his eyes. Munch!","O Max fecha os olhos. Nhac!","🤖🙈"],
-["Max","One, two, three, four, five, six, seven?","Um, dois, três, quatro, cinco, seis, sete?","🍌❓"],
-["Tico","Seven! You had ten!","Sete! Você tinha dez!","🐦😮"],
-["Max","Where are my bananas?","Cadê as minhas bananas?","🤖🔍"],
-["Story","Munch! Now Max has two bananas.","Nhac! Agora o Max tem duas bananas.","2️⃣🍌"],
-["Max","Tico, your mouth is yellow!","Tico, sua boca está amarela!","🐦🟡"],
-["Tico","Me? No! Well... one banana.","Eu? Não! Bom... uma banana.","🐦😳1️⃣"],
-["Max","One? No! Eight bananas!","Uma? Não! Oito bananas!","8️⃣🍌😂"]
-],"quiz":[["What does Max count?","O que o Max conta?",["🍌","🍎","🥚"]],["How many bananas at the start?","Quantas bananas tinha no começo?",["🔟","3️⃣","5️⃣"]],["Who eats the bananas?","Quem come as bananas?",["🐦","🐵","🐶"]]]},
-"move":[["Jump one time!","Pule uma vez!","🦘"],["Clap two times!","Bata palmas duas vezes!","👏"],["Turn around three times!","Dê três voltas!","🔄"],["Show me five fingers!","Mostre cinco dedos!","🖐️"],["Stomp four times!","Bata o pé quatro vezes!","🦶"]],
+"story":{"lines":[["Story","Max has ten yellow bananas.","O Max tem dez bananas amarelas."],["Max","Let's count! One, two, three, four, five!","Vamos contar! Um, dois, três, quatro, cinco!"],["Story","Max closes his eyes. Munch!","O Max fecha os olhos. Nhac!"],["Max","One, two, three, four, five, six, seven?","Um, dois, três, quatro, cinco, seis, sete?"],["Tico","Seven! You had ten!","Sete! Você tinha dez!"],["Max","Where are my bananas?","Cadê as minhas bananas?"],["Story","Munch! Now Max has two bananas.","Nhac! Agora o Max tem duas bananas."],["Max","Tico, your mouth is yellow!","Tico, sua boca está amarela!"],["Tico","Me? No! Well... one banana.","Eu? Não! Bom... uma banana."],["Max","One? No! Eight bananas!","Uma? Não! Oito bananas!"]],"quiz":[["What does Max count?","O que o Max conta?",[["bananas","banana"],["apples","apple"],["eggs","egg"]]],["How many bananas at the start?","Quantas bananas tinha no começo?",["ten","three","five"]],["Who eats the bananas?","Quem come as bananas?",["Tico","monkey","dog"]]]},
+"move":[["Jump one time!","Pule uma vez!"],["Clap two times!","Bata palmas duas vezes!"],["Turn around three times!","Dê três voltas!"],["Show me five fingers!","Mostre cinco dedos!"],["Stomp four times!","Bata o pé quatro vezes!"]],
 "chant":["One, two, look at my shoe!","Three, four, knock on the door!","Five, six, pick up sticks!","Seven, eight, it's very late!","Nine, ten, count again!"],
 "chantPt":"Um, dois, olhe o meu sapato! Três, quatro, bata na porta! Cinco, seis, pegue gravetos! Sete, oito, está bem tarde! Nove, dez, conte outra vez!",
-"sound":{"pt":"Para o th de three, ponha a pontinha da língua entre os dentes e sopre. Não é \"fri\" nem \"tri\". Pode mostrar a língua, aqui pode!","words":[["three","3️⃣"],["thumb","👍"],["thank you","🙏"],["bath","🛁"]],"say":"Thank you for three things!"},
+"sound":{"pt":"Para o th de three, ponha a pontinha da língua entre os dentes e sopre. Não é \"fri\" nem \"tri\". Pode mostrar a língua, aqui pode!","words":["three","thumb","thank you","bath"],"say":"Thank you for three things!"},
 "talk":[["How old are you?","Quantos anos você tem?","I am eight."],["How many hands do you have?","Quantas mãos você tem?","I have two hands."],["Can you count to five?","Você consegue contar até cinco?","One, two, three, four, five!"]],
+"riddles":[["Only one banana? Oh no!","Só uma banana? Ah, não!","one"],["Two eyes on Tico, two on Max!","Dois olhos no Tico, dois no Max!","two"],["Three little birds sit on Max!","Três passarinhos sentados no Max!","three"],["Give me five, Max! No, not bananas!","Bate aqui com os cinco dedos, Max! Cinco bananas, não!","five"],["Help! A spider with eight legs!","Socorro! Uma aranha com oito pernas!","eight"],["I count my fingers. Ten! All here!","Eu conto os meus dedos. Dez! Todos aqui!","ten"]],
+"read":{"title":["Max's list","A lista do Max"],"voice":"max","lines":[["One: count the bananas.","Um: contar as bananas."],["Two: count the bananas again.","Dois: contar as bananas de novo."],["Three: look at Tico's mouth.","Três: olhar a boca do Tico."],["Four: no more bananas for Tico!","Quatro: chega de banana para o Tico!"]],"quiz":[["How many things are on the list?","Quantas coisas tem na lista?",["four","two","ten"]],["What does Max look at?","O que o Max vai olhar?",[["Tico's mouth","mouth"],["Tico's eyes","eye"],["Tico's legs","leg"]]],["Who gets no more bananas?","Quem não ganha mais banana?",["Tico","Max","monkey"]]]},
 "parents":"Contem os degraus da escada ou as colheradas em inglês, sempre de one a ten. Errar o three faz parte, só mostrem a língua juntos."
 }

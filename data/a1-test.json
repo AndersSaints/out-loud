@@ -1,0 +1,261 @@
+{
+"id":"a1-test",
+"voices":{"fm":"kate"},
+"listening":[
+{
+"kind":"asking a neighbor",
+"title":"A favor for a neighbor",
+"intro":["Grace talks to her neighbor Sam at his door. Listen and find out what she needs.","A Grace fala com o vizinho Sam na porta dele. Ouça e descubra do que ela precisa."],
+"people":{"Grace":"grace","Sam":"sam"},
+"lines":[
+["Grace","Sam, are you busy? I need a favor.","Sam, você está ocupado? Preciso de um favor."],
+["Sam","Not really. What's up?","Na verdade, não. O que foi?"],
+["Grace","I'm going on vacation on Friday.","Vou sair de férias na sexta."],
+["Grace","Can you take care of my plants?","Você pode cuidar das minhas plantas?"],
+["Sam","No problem. How many are there?","Sem problema. Quantas são?"],
+["Grace","Three. The big one's in the living room.","Três. A grande está na sala."],
+["Grace","Give it water on Monday and Thursday.","Dê água para ela na segunda e na quinta."],
+["Sam","Monday and Thursday. Okay.","Segunda e quinta. Certo."],
+["Grace","The small one's in the bathroom.","A pequena está no banheiro."],
+["Grace","It needs a little water every day.","Ela precisa de um pouco de água todo dia."],
+["Sam","And the third one?","E a terceira?"],
+["Grace","That's Rosa. She's next to the window.","Essa é a Rosa. Ela fica ao lado da janela."],
+["Sam","Your plant has a name?","Sua planta tem nome?"],
+["Grace","Of course. She's a present from my mom.","Claro. Foi presente da minha mãe."],
+["Grace","Don't give her water. Just say good morning.","Não dê água para ela. Só diga bom dia."],
+["Sam","No water? Grace, that's not very healthy.","Sem água? Grace, isso não é muito saudável."],
+["Grace","She's fine. She's plastic.","Ela está ótima. Ela é de plástico."],
+["Sam","Oh. So does she like music?","Ah. E ela gosta de música?"],
+["Grace","Very funny. I'm back on August fifth.","Muito engraçado. Volto no dia cinco de agosto."],
+["Grace","How about dinner at my house then?","Que tal jantar lá em casa nesse dia?"],
+["Sam","Excellent! Is Rosa going to cook?","Ótimo! A Rosa vai cozinhar?"]
+],
+"gist":[
+["What does Grace want from Sam?",["Help with her plants while she's away","Help with her suitcase on Friday","Help with a dinner for her mom"],"O que a Grace quer do Sam?"],
+["Why doesn't Rosa need water?",["She isn't a living plant.","She had water this morning.","She is a plant from the desert."],"Por que a Rosa não precisa de água?"]
+],
+"detail":[
+["When is Grace going on vacation?",["On Friday","On Monday","On Thursday"],"Quando a Grace vai sair de férias?",0,3],
+["How often does the big plant get water?",["Two days a week","Every day","Only on Friday"],"Com que frequência a planta grande recebe água?",4,7],
+["Where is the small plant?",["In the bathroom","In the living room","Next to the window"],"Onde está a planta pequena?",8,10],
+["Who gave Rosa to Grace?",["Her mother","Her sister","A neighbor"],"Quem deu a Rosa para a Grace?",11,13],
+["What does Grace ask Sam to do for Rosa?",["Only talk to her","Give her a little water","Play music for her"],"O que a Grace pede para o Sam fazer pela Rosa?",14,17],
+["What is Grace's idea for August fifth?",["Sam can eat with her.","Sam can cook for her mom.","Sam can go on vacation with her."],"Qual é a ideia da Grace para o dia cinco de agosto?",18,20]
+],
+"catch":[
+[0,"I need a"],
+[3,"take care of"],
+[5,"one's in the"],
+[6,"Give it"],
+[9,"a little"],
+[19,"How about"]
+]
+},
+{
+"kind":"talk at a travel club",
+"title":"Kate's advice",
+"intro":["Kate talks to a group at a travel club. Listen to her advice.","A Kate fala para um grupo num clube de viagens. Ouça os conselhos dela."],
+"people":{"Kate":"kate"},
+"lines":[
+["Kate","Hi, everyone. Thanks for coming tonight.","Oi, pessoal. Obrigada por virem hoje à noite."],
+["Kate","Do you want to see a desert next year?","Vocês querem conhecer um deserto no ano que vem?"],
+["Kate","I went to one last September, so listen.","Eu fui a um em setembro passado, então escutem."],
+["Kate","First, don't pack a big suitcase.","Primeiro, não façam uma mala grande."],
+["Kate","You walk a lot, and sand is everywhere.","A gente anda muito, e tem areia por todo lado."],
+["Kate","Second, take a warm sweater.","Segundo, levem um suéter quente."],
+["Kate","Yes, a sweater! Really.","Sim, um suéter! Sério."],
+["Kate","In the afternoon it's really hot.","De tarde faz muito calor."],
+["Kate","But at night it's cold. Very cold.","Mas de noite faz frio. Muito frio."],
+["Kate","On my first night, I wore two shirts.","Na primeira noite, usei duas camisas."],
+["Kate","I had jeans, socks and a cap in bed.","Fui para a cama de calça jeans, meias e boné."],
+["Kate","And I was still cold!","E mesmo assim passei frio!"],
+["Kate","Third, drink water all day.","Terceiro, bebam água o dia todo."],
+["Kate","Don't just drink when you're thirsty.","Não bebam só quando der sede."],
+["Kate","Fourth, sit outside one night and look up.","Quarto, sentem lá fora uma noite e olhem para cima."],
+["Kate","There are stars everywhere. It's fantastic.","Tem estrela por todo lado. É fantástico."],
+["Kate","That was the best part of my vacation.","Essa foi a melhor parte das minhas férias."],
+["Kate","Oh, and always wear your sunglasses.","Ah, e usem sempre óculos de sol."],
+["Kate","I have mine here. They're really good.","Os meus estão aqui. São muito bons."],
+["Kate","Hmm. Where are they? Are they in my bag?","Hum. Cadê? Estão na minha bolsa?"],
+["Kate","What? On my head?","O quê? Na minha cabeça?"],
+["Kate","Oh. Thank you. Any questions?","Ah. Obrigada. Alguma pergunta?"]
+],
+"gist":[
+["What is Kate's talk about?",["How to get ready for a desert trip","How to take good photos of the stars","How to find a cheap trip for next year"],"Sobre o que é a fala da Kate?"],
+["What happens at the end?",["She can't find her sunglasses.","She shows the group a photo of her trip.","She gives her sunglasses to another person."],"O que acontece no final?"]
+],
+"detail":[
+["When did Kate go to the desert?",["In September","In July","In January"],"Quando a Kate foi ao deserto?",0,2],
+["Why is a big suitcase a bad idea?",["People have to walk a lot there.","It is expensive on an airplane.","There is no room for it in the car."],"Por que uma mala grande é má ideia?",3,4],
+["How was Kate's first night?",["She was cold in a lot of clothes.","She was too hot to sleep.","She slept well in her new sweater."],"Como foi a primeira noite da Kate?",5,11],
+["What is Kate's advice about water?",["Drink it before you're thirsty.","Drink it only when you're thirsty.","Drink it only in the afternoon."],"Qual é o conselho da Kate sobre água?",12,13],
+["What did Kate like most on her trip?",["The sky at night","The hot afternoons","Walking on the sand"],"Do que a Kate mais gostou na viagem?",14,16],
+["Where are Kate's sunglasses?",["On her head","In her bag","At home"],"Onde estão os óculos de sol da Kate?",17,21]
+],
+"catch":[
+[2,"so listen"],
+[4,"walk a lot"],
+[11,"I was still"],
+[13,"when you're"],
+[16,"part of my"],
+[18,"They're really"]
+]
+}
+],
+"reading":{
+"kind":"web page (a small museum)",
+"title":"The Old Train Museum",
+"voice":"walter",
+"text":[
+["Welcome! Our museum is a big old train with four cars. You can walk in it, sit in it and take pictures.","Bem-vindos! O nosso museu é um trem grande e antigo com quatro vagões. Você pode andar por dentro, sentar e tirar fotos."],
+["Open: Wednesday to Sunday, from 10:00 to 4:00. Closed on Monday and Tuesday.","Aberto: de quarta a domingo, das 10h às 16h. Fechado na segunda e na terça."],
+["Tickets: adults $8, students $5. Children under six are free.","Ingressos: adultos $8, estudantes $5. Crianças com menos de seis anos não pagam."],
+["How to get here: take bus thirty to Hill Road. The museum is across from the school. Don't come by train. There are no trains here now.","Como chegar: pegue o ônibus trinta até a Hill Road. O museu fica em frente à escola. Não venha de trem. Não passa mais trem aqui."],
+["Two rules. Eat only in the café. And please don't open the windows. They are very old. You can open them, but you can't close them!","Duas regras. Coma só no café. E, por favor, não abra as janelas. Elas são muito velhas. Dá para abrir, mas não dá para fechar!"],
+["Are you hungry? Visit our café, Ten Minutes. It's in car number four. Try the chocolate cake!","Está com fome? Visite o nosso café, o Ten Minutes. Fica no vagão número quatro. Experimente o bolo de chocolate!"],
+["Why Ten Minutes? One day in 1968, the train stopped here because the driver, Mr. Parker, wanted a coffee. \"Ten minutes!\" he said. But then the train didn't start again. It's still here.","Por que Ten Minutes? Um dia, em 1968, o trem parou aqui porque o maquinista, o senhor Parker, queria um café. \"Dez minutos!\", ele disse. Mas depois o trem não ligou mais. Ele ainda está aqui."]
+],
+"gist":[
+["What is this page for?",["To help people visit a museum","To sell tickets for a train trip","To find a new driver for a train"],"Para que serve esta página?"],
+["Why is the train at this place?",["It stopped one day and didn't go again.","A school wanted a museum for its students.","A man made a café and then got a train."],"Por que o trem está nesse lugar?"]
+],
+"detail":[
+["When can't you visit the museum?",["On Tuesday","On Wednesday","On Sunday"],"Quando não dá para visitar o museu?",1],
+["A woman visits with her son. He is five. How much do they pay?",["Eight dollars","Thirteen dollars","Sixteen dollars"],"Uma mulher vai ao museu com o filho. Ele tem cinco anos. Quanto eles pagam?",2],
+["Why can't you go to the museum by train?",["Trains don't go there now.","The station is too far from it.","The train is slower than the bus."],"Por que não dá para ir ao museu de trem?",3],
+["Why is it a bad idea to open a window?",["It stays open.","It is cold in the car.","It is near the food."],"Por que é má ideia abrir uma janela?",4],
+["Where can you have a piece of cake?",["In one of the cars","At the school across the road","At a shop next to the bus stop"],"Onde dá para comer um pedaço de bolo?",5],
+["What did Mr. Parker want to do in 1968?",["Stop for a short time","Stop working on trains","Open a café in the train"],"O que o senhor Parker queria fazer em 1968?",6],
+["\"It's still here.\" What is \"it\"?",["The train","The coffee","The school"],"\"It's still here.\" A que se refere \"it\"?",6]
+],
+"truth":[
+["You can sit in the old train.","Você pode sentar no velho trem.","true","O texto diz: You can walk in it, sit in it."],
+["The museum opens every day.","O museu abre todos os dias.","false","Fecha na segunda e na terça: Closed on Monday and Tuesday."],
+["Mr. Parker works at the café now.","O senhor Parker trabalha no café hoje.","not said","O texto só conta o que aconteceu em 1968."],
+["The café has chocolate cake.","O café tem bolo de chocolate.","true","O texto diz: Try the chocolate cake!"],
+["The train was at Hill Road for only ten minutes.","O trem ficou na Hill Road só dez minutos.","false","Ele ainda está lá: It's still here."]
+],
+"guess":[
+["Closed",1,["fechado","aberto","lotado"]],
+["free",2,["de graça","com desconto","proibidas"]],
+["across from",3,["em frente a","dentro de","longe de"]],
+["driver",6,["maquinista","cozinheiro","professor"]]
+]
+},
+"writing":{
+"kind":"email (to a hotel)",
+"title":["An email to a small hotel","Um e-mail para uma pousada"],
+"correct":[
+["Can we arrive in July third?",["Can we arrive on July third?","Can we arrive on July 3rd?","Can we arrive on July 3?","Can we arrive on the third of July?"],"Com dia do mês se usa on."],
+["My brother has ten years.",["My brother is ten.","My brother is ten years old.","My brother is 10.","My brother is 10 years old.","My brother's ten.","My brother's ten years old."],"Idade em inglês é com o verbo be, e não com have."],
+["How much rooms do you have?",["How many rooms do you have?"],"Quartos a gente conta, então é how many."],
+["Is far from the beach?",["Is it far from the beach?","Is it far away from the beach?","Is that far from the beach?","Is the hotel far from the beach?","Is this far from the beach?"],"Em inglês a frase precisa de um sujeito, aqui it."],
+["Did you got my email?",["Did you get my email?","Have you got my email?","Have you gotten my email?"],"Depois de did o verbo volta à forma simples."],
+["I like very much the ocean.",["I like the ocean very much.","I really like the ocean.","I like the ocean a lot.","I very much like the ocean.","I like the ocean so much."],"Very much não fica entre o verbo e a coisa de que se gosta."]
+],
+"change":[
+{
+"do":["Make a question about the past.","Faça uma pergunta sobre o passado."],
+"items":[
+["You stayed at this hotel.",["Did you stay at this hotel?"]],
+["They ate at the cafe.",["Did they eat at the cafe?"]],
+["She came by bus.",["Did she come by bus?"]]
+]
+},
+{
+"do":["Make a suggestion with How about.","Faça uma sugestão com How about."],
+"items":[
+["Let's go to the beach.",["How about going to the beach?","How about we go to the beach?"]],
+["Let's have lunch here.",["How about having lunch here?","How about lunch here?","How about we have lunch here?"]],
+["Let's walk to the market.",["How about walking to the market?","How about we walk to the market?","How about a walk to the market?"]]
+]
+}
+],
+"plan":[
+["When do you want to arrive and leave?","Quando você quer chegar e ir embora?"],
+["Who is coming with you?","Quem vai com você?"],
+["What do you need in the room?","Do que você precisa no quarto?"],
+["What do you want to know about the hotel?","O que você quer saber sobre a pousada?"]
+],
+"task":["You want to stay at a small hotel near the ocean with your family or friends. Write an email to the hotel: the dates, who is coming, what room you need and two questions.","Você quer ficar numa pousada perto do mar com a família ou com amigos. Escreva um e-mail para a pousada: as datas, quem vai, que quarto vocês precisam e duas perguntas."],
+"length":[30,50],
+"use":["from","to","room","Is there","How much"],
+"check":[
+["Are both dates there, the first day and the last?","As duas datas estão aí, a de chegada e a de saída?"],
+["Do the months have a capital letter?","Os meses estão com letra maiúscula?"],
+["Does the hotel know how many people are coming?","A pousada fica sabendo quantas pessoas vão?"],
+["Are there two clear questions?","Há duas perguntas claras?"],
+["Is there a hello, a thank you and your name?","Tem uma saudação, um agradecimento e o seu nome?"]
+],
+"sample":"Hello!\n\nDo you have a room for three people from January third to January fifth? It's for my mom, my little sister and me. We need three beds.\n\nIs there a pool? How much is the room for one night?\n\nThank you,\nLucas",
+"samplePt":"Olá!\n\nVocês têm um quarto para três pessoas de três a cinco de janeiro? É para minha mãe, minha irmãzinha e eu. Precisamos de três camas.\n\nTem piscina? Quanto custa o quarto por noite?\n\nObrigado,\nLucas"
+},
+"conversations":[
+{
+"title":["The wrong card","O cartão errado"],
+"partner":"grace",
+"name":"Grace",
+"place":["You are at Grace's flower shop to get flowers for your mom's party.","Você está na floricultura da Grace para buscar flores para a festa da sua mãe."],
+"goal":["Get the right flowers and card in time for the party.","Consiga as flores e o cartão certos a tempo da festa."],
+"turns":[
+["Good morning! Can I help you?","Bom dia! Posso ajudar?",["Say you're here for your mom's flowers.","Diga que veio buscar as flores da sua mãe."],"Yes, please. I'm here for my mom's flowers.","Sim, por favor. Vim buscar as flores da minha mãe."],
+["Sure! What's your name, please?","Claro! Qual é o seu nome, por favor?",["Say your family name and spell it.","Diga o seu sobrenome e soletre."],"It's Silva. S, I, L, V, A.","É Silva. S, I, L, V, A."],
+["Here's the card. \"I love you, Tom!\"","Aqui está o cartão. \"Eu te amo, Tom!\"",["Say that's wrong. It isn't for Tom.","Diga que está errado. Não é para o Tom."],"Oh no, that's wrong. My mom isn't Tom!","Ah, não, está errado. Minha mãe não é o Tom!"],
+["I'm so sorry! What do you want to say?","Mil desculpas! O que você quer escrever?",["Say what you want on the card.","Diga o que você quer no cartão."],"Please write \"I love you, Mom.\"","Escreva, por favor: \"Eu te amo, mãe.\""],
+["Okay. And the roses: pink or yellow?","Certo. E as rosas: cor-de-rosa ou amarelas?",["Choose and say why.","Escolha e diga por quê."],"Pink, please. She loves pink.","Cor-de-rosa, por favor. Ela adora rosa."],
+["The card isn't ready. Can you come at five?","O cartão não está pronto. Pode vir às cinco?",["Say you can't at five. Suggest a time.","Diga que às cinco não dá. Sugira outra hora."],"Sorry, I'm working at five. How about six?","Desculpa, às cinco estou trabalhando. Que tal às seis?"],
+["No problem. When's the party?","Sem problema. Quando é a festa?",["Say the day and the time.","Diga o dia e a hora."],"It's tonight, at eight.","É hoje à noite, às oito."],
+["Sorry about Tom! Some coffee or a cookie?","Desculpe pelo Tom! Um café ou um cookie?",["Choose one and thank her.","Escolha um e agradeça."],"A cookie, please. Thank you very much!","Um cookie, por favor. Muito obrigado(a)!"]
+],
+"end":["See you later! Oh no, here comes Tom.","Até mais tarde! Ah, não, lá vem o Tom."]
+},
+{
+"title":["The interview","A entrevista"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["You are at your last English class of the year. Dr. Nair asks you some questions.","É a sua última aula de inglês do ano. A doutora Nair faz algumas perguntas."],
+"goal":["Talk about your life, your weekend and your plans.","Fale sobre a sua vida, o seu fim de semana e os seus planos."],
+"turns":[
+["Hello! I'm Dr. Nair. What's your name?","Olá! Sou a doutora Nair. Qual é o seu nome?",["Say your name and say hello.","Diga o seu nome e cumprimente."],"Hi, I'm Lucas. Nice to meet you.","Oi, eu sou o Lucas. Prazer."],
+["Nice to meet you. Where do you live?","Prazer. Onde você mora?",["Say your city and where it is.","Diga a sua cidade e onde fica."],"I live in Recife, a big city in Brazil.","Moro em Recife, uma cidade grande do Brasil."],
+["And who do you live with?","E com quem você mora?",["Say who is at home with you.","Diga quem mora com você."],"I live with my mom and my big sister.","Moro com minha mãe e minha irmã mais velha."],
+["What do you usually do on Saturdays?","O que você costuma fazer aos sábados?",["Say two things you do.","Diga duas coisas que você faz."],"I usually play tennis and then I see my friends.","Normalmente jogo tênis e depois vejo meus amigos."],
+["And what did you do last weekend?","E o que você fez no fim de semana passado?",["Say what you did.","Diga o que você fez."],"I went to the beach and I ate pizza.","Fui à praia e comi pizza."],
+["Sorry, my phone! Okay. What was my question?","Desculpa, meu celular! Pronto. Qual era a minha pergunta?",["Help her. Say the question was about your weekend.","Ajude. Diga que a pergunta era sobre o seu fim de semana."],"No problem. It was about my weekend.","Sem problema. Era sobre o meu fim de semana."],
+["Right! Now, why are you studying English?","Isso! Agora, por que você está estudando inglês?",["Give one or two reasons.","Dê um ou dois motivos."],"Because I love music and I want to visit London.","Porque amo música e quero conhecer Londres."],
+["Great. What are your plans for next year?","Ótimo. Quais são os seus planos para o ano que vem?",["Say one or two plans.","Diga um ou dois planos."],"I'm going to study a lot and visit my grandma.","Vou estudar bastante e visitar minha avó."]
+],
+"end":["Excellent! Good luck, and have a nice vacation!","Excelente! Boa sorte e boas férias!"]
+}
+],
+"fluency":{
+"questions":[
+["How do you spell your family name?","Como se soletra o seu sobrenome?","It's S, I, L, V, A.","É S, I, L, V, A."],
+["What's next to your bed?","O que tem ao lado da sua cama?","A small table with my phone.","Uma mesinha com o meu celular."],
+["What do you drink for breakfast?","O que você bebe no café da manhã?","I usually drink coffee with milk.","Normalmente tomo café com leite."],
+["Does your best friend have a pet?","O seu melhor amigo ou a sua melhor amiga tem um bicho de estimação?","Yes, she does. A very fat cat.","Tem, sim. Um gato bem gordo."],
+["How often do you go for a walk?","Com que frequência você sai para caminhar?","Two or three times a week.","Duas ou três vezes por semana."],
+["How do you get to school or work?","Como você vai para a escola ou o trabalho?","I go by bus. It's twenty minutes.","Vou de ônibus. São vinte minutos."],
+["Do you often wear sunglasses?","Você usa muito óculos de sol?","Yes, every day in the summer.","Uso, todo dia no verão."],
+["Where were you last Sunday?","Onde você estava no domingo passado?","I was at my grandma's house.","Eu estava na casa da minha avó."]
+],
+"talk":{
+"topic":["A visitor has one day in my town","Um visitante tem um dia na minha cidade"],
+"points":[
+["Where you meet and when","Onde vocês se encontram e quando"],
+["What you see in the morning","O que vocês veem de manhã"],
+["Where you have lunch and what you eat","Onde vocês almoçam e o que comem"],
+["What you do in the afternoon","O que vocês fazem à tarde"]
+],
+"useful":[
+["Let's meet at...","Vamos nos encontrar em..."],
+["We can walk to...","A gente pode ir a pé até..."],
+["How about lunch at...?","Que tal almoçar em...?"],
+["In the afternoon, it's...","À tarde, está..."],
+["Last year, my friend...","No ano passado, meu amigo..."]
+],
+"model":"Let's meet at the main square at nine. We can walk to the old market and drink orange juice there. How about lunch at my house? My dad makes excellent beans. In the afternoon it's very hot, so we can go to the beach. Last July a friend came for one day. She stayed for two weeks!",
+"modelPt":"Vamos nos encontrar na praça principal às nove. A gente pode ir a pé até o mercado antigo e tomar suco de laranja lá. Que tal almoçar na minha casa? Meu pai faz um feijão excelente. À tarde faz muito calor, então a gente pode ir à praia. Em julho passado, uma amiga veio passar um dia. Ficou duas semanas!"
+}
+}
+}

@@ -1,6 +1,12 @@
 {
 "id":"a2-10",
-"can":[["say what you were doing at a certain time","dizer o que você estava fazendo num certo momento"],["tell a short story with when and while","contar uma história curta com when e while"],["talk about a storm and stay safe","falar sobre uma tempestade e se proteger"]],
+"voices":{"wa":"leo","fm":"kate"},
+"can":[
+["say what you were doing at a certain time","dizer o que você estava fazendo num certo momento"],
+["tell a short story with when and while","contar uma história curta com when e while"],
+["talk about a storm and stay safe","falar sobre uma tempestade e se proteger"]
+],
+"first":28,
 "words":[
 ["storm","tempestade","Stay home. There's a big storm tonight.","Fique em casa. Vai ter uma tempestade forte hoje à noite."],
 ["snow","neve; nevar","The kids are playing in the snow.","As crianças estão brincando na neve."],
@@ -29,7 +35,46 @@
 ["into","para dentro de","She ran into the house because of the rain.","Ela correu para dentro de casa por causa da chuva."],
 ["power","energia, luz","The power is out, so the TV doesn't work.","Acabou a luz, então a TV não funciona."],
 ["blow","soprar","Blow out the candles and make a wish.","Sopre as velas e faça um pedido."],
-["against","contra, encostado em","Put the bike against the wall.","Encoste a bicicleta na parede."]
+["against","contra, encostado em","Put the bike against the wall.","Encoste a bicicleta na parede."],
+["temperature","temperatura","The temperature is two below zero. Wear a hat!","A temperatura está dois abaixo de zero. Ponha um gorro!"],
+["planet","planeta","Mars is called the red planet.","Marte é chamado de planeta vermelho."],
+["army","exército","My grandfather was in the army for two years.","Meu avô ficou dois anos no exército."],
+["alive","vivo","The fish is still alive. Put it in water!","O peixe ainda está vivo. Ponha na água!"],
+["research","pesquisa (científica)","Her research is about how bats sleep.","A pesquisa dela é sobre como os morcegos dormem."],
+["smoke","fumaça","I can see smoke. Is something burning?","Estou vendo fumaça. Tem alguma coisa queimando?"],
+["sunny","ensolarado","It's sunny today. Let's eat outside!","Hoje está ensolarado. Vamos comer lá fora!"],
+["helicopter","helicóptero","A helicopter is flying over the roof to save the man.","Um helicóptero está voando sobre o telhado para salvar o homem."],
+["frozen","congelado","The lake is frozen. We can walk on it!","O lago está congelado. Dá para andar em cima!"],
+["expert","especialista","Ask Sam. He's an expert on broken phones.","Pergunte ao Sam. Ele é especialista em celular quebrado."],
+["happily","alegremente, feliz","The pig is rolling happily in the mud.","O porco está rolando feliz na lama."],
+["wave","onda","A big wave took my sandals!","Uma onda grande levou minhas sandálias!"],
+["disaster","desastre","The whole kitchen is under water. What a disaster!","A cozinha inteira está debaixo d'água. Que desastre!"],
+["soldier","soldado","The young soldier carried the old lady across the water.","O jovem soldado carregou a senhora pela água."],
+["death","morte","The hero's death at the end made me cry.","A morte do herói no final me fez chorar."],
+["state","estado","Miami is in the state of Florida.","Miami fica no estado da Flórida."],
+["whenever","sempre que","My dog hides whenever there's a storm.","Meu cachorro se esconde sempre que tem tempestade."],
+["stone","pedra","There's a small stone in my shoe.","Tem uma pedrinha no meu sapato."],
+["rise","subir, aumentar","Prices rise again every January.","Os preços sobem de novo todo janeiro."],
+["afterwards","depois, em seguida","We had dinner and went for a walk afterwards.","Jantamos e fomos dar uma volta depois."],
+["central","central","The hotel is very central, right next to the main square.","O hotel é bem central, do lado da praça principal."],
+["according","de acordo (com)","According to my phone, it's raining. Look outside!","De acordo com meu celular, está chovendo. Olha lá fora!"],
+["wood","madeira","This table is made of wood, not plastic.","Esta mesa é feita de madeira, não de plástico."],
+["giant","gigante","A giant tree fell across our street.","Uma árvore gigante caiu atravessada na nossa rua."],
+["weak","fraco","I was sick all week, and I still feel weak.","Fiquei doente a semana toda e ainda me sinto fraca."],
+["involve","envolver, incluir","Does the job involve working at night?","O trabalho envolve trabalhar à noite?"],
+["net","rede (de pesca, de apanhar)","The man caught three fish in his net.","O homem pegou três peixes na rede."],
+["remove","remover, tirar","Please remove your wet boots.","Por favor, tire suas botas molhadas."],
+["ourselves","nós mesmos","Nobody helped us. We fixed the roof ourselves.","Ninguém nos ajudou. Nós mesmos consertamos o telhado."],
+["themselves","eles mesmos, sozinhos","The children made lunch all by themselves!","As crianças fizeram o almoço sozinhas!"],
+["chain","corrente","My bike stopped because the chain fell off.","Minha bike parou porque a corrente caiu."],
+["energy","energia","After a long nap, I'm full of energy!","Depois de um bom cochilo, estou cheio de energia!"],
+["directly","diretamente, direto","Come home directly after school. A storm is coming.","Venha direto para casa depois da escola. Vem tempestade."],
+["national","nacional","Soccer is the national sport of Brazil.","O futebol é o esporte nacional do Brasil."],
+["separate","separar","Please separate the paper from the food trash.","Por favor, separe o papel do lixo de comida."],
+["climate change","mudança climática","Scientists say climate change makes storms stronger.","Os cientistas dizem que a mudança climática deixa as tempestades mais fortes."],
+["global warming","aquecimento global","Because of global warming, the ice is disappearing.","Por causa do aquecimento global, o gelo está desaparecendo."],
+["pouring rain","chuva torrencial","We waited for the bus in the pouring rain.","Esperamos o ônibus debaixo de uma chuva torrencial."],
+["weather forecast","previsão do tempo","The weather forecast says snow tomorrow.","A previsão do tempo diz que vai nevar amanhã."]
 ],
 "chunks":[
 ["The power is out.","Acabou a luz."],
@@ -65,12 +110,20 @@
 ["What was Nina doing when the lights went out?",["Talking to her mom","Counting money","Walking home"],"O que a Nina estava fazendo quando a luz acabou?"],
 ["What burned?",["Leo's scarf","A table","The photo"],"O que pegou fogo?"],
 ["Where was the photo?",["Behind the mirror","Under the table","Inside a cup"],"Onde estava a foto?"]
-]},
+]
+},
 "pattern":{
 "name":"I was doing it when it happened",
 "en":"Use was or were plus -ing for something that was in progress. Use the simple past for the short action that happened in the middle. While goes with the long action, and when usually goes with the short one.",
 "pt":"É o nosso \"eu estava fazendo\". Use was com I, he, she e it, e were com you, we e they, mais o verbo com -ing. A ação curta, que interrompe, fica no passado simples: I was cooking when the lights went out. While quer dizer \"enquanto\". Para duas coisas longas ao mesmo tempo, use o -ing nas duas.",
-"table":[["I was talking to my mom.","Eu estava falando com a minha mãe."],["What were you doing?","O que você estava fazendo?"],["It was snowing when I left.","Estava nevando quando eu saí."],["The mirror fell while we were talking.","O espelho caiu enquanto a gente conversava."],["I wasn't sleeping.","Eu não estava dormindo."],["She was singing while he was cooking.","Ela cantava enquanto ele cozinhava."]],
+"table":[
+["I was talking to my mom.","Eu estava falando com a minha mãe."],
+["What were you doing?","O que você estava fazendo?"],
+["It was snowing when I left.","Estava nevando quando eu saí."],
+["The mirror fell while we were talking.","O espelho caiu enquanto a gente conversava."],
+["I wasn't sleeping.","Eu não estava dormindo."],
+["She was singing while he was cooking.","Ela cantava enquanto ele cozinhava."]
+],
 "traps":[
 ["What you were doing at eight?","What were you doing at eight?","Em português a ordem não muda na pergunta. Em inglês, was ou were vem antes da pessoa."],
 ["When I was arrive, it was raining.","When I arrived, it was raining.","Was não se junta com o verbo puro. Use arrived, ou was arriving."],
@@ -87,12 +140,152 @@
 ["It ___ raining when we left the party.",["was","were","did"]],
 ["A: Were you sleeping? B: No, we ___. We were playing cards.",["weren't","wasn't","didn't"]],
 ["When I opened the door, the dog ___ on my bed.",["was sitting","is sitting","were sitting"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The cat ran out of the house and across the street.",
+"en":"These words show movement: into goes inside, out of goes outside. Across goes from one side to the other, through goes inside something from end to end, along follows a line, past goes by, and onto goes on top.",
+"pt":"O inglês diz a direção com essas palavras, e o verbo diz o jeito: run, jump, walk. Então entrou correndo vira ran into, e saiu correndo, ran out of. Enter já significa entrar, por isso não leva into. Across é para o outro lado, numa superfície, como a rua. Through é por dentro, como numa floresta. In fala de estar dentro; into fala de ir para dentro.",
+"table":[
+["The dog ran into the kitchen.","O cachorro entrou correndo na cozinha."],
+["Smoke was coming out of the window.","Saía fumaça pela janela."],
+["We drove across the river.","Atravessamos o rio de carro."],
+["The army walked through the forest.","O exército atravessou a floresta."],
+["They walked along the river.","Eles caminharam ao longo do rio."],
+["The bus went past my stop.","O ônibus passou direto do meu ponto."],
+["The cat jumped onto the table.","O gato pulou para cima da mesa."],
+["A giant wave came onto the street.","Uma onda gigante subiu na rua."]
+],
+"traps":[
+["He entered into the car.","He got into the car.","Entrar no carro é get into. Enter vai sozinho, e não se usa para carro."],
+["She walked out from the house.","She walked out of the house.","Sair de dentro é out of, e não out from."],
+["We walked for the forest all morning.","We walked through the forest all morning.","Passar por dentro de um lugar é through. For parece com o nosso por, mas não serve aqui."]
+],
+"drills":[
+["It started to pour, so we all ran ___ the café.",["into","out of","along of"]],
+["The house was on fire, and the family got ___ it at once.",["out of","into","onto"]],
+["The soldiers went ___ the river in small boats, from one side to the other.",["across","past","along"]],
+["We walked ___ the beach for an hour. The sea was on our left.",["along","across of","into"]],
+["The boat goes ___ a long cave under the mountain.",["through","onto","out"]],
+["I walked right ___ my house in the storm. I didn't see it!",["past","into of","onto"]],
+["The wind threw our chairs ___ the neighbor's car.",["onto","along","through of"]],
+["The helicopter flew ___ the city to the hospital.",["across","out","into of"]],
+["Water came ___ a hole in the ceiling all night.",["through","past of","along"]],
+["A frog jumped ___ my bag, and I took it home without seeing it.",["into","in to the","out of"]],
+["The weather forecast said rain, but the day was ___.",["sunny","sun","sunnily"]],
+["While I was ___ along the street, a tree fell behind me.",["walking","walk","walked"]]
+],
+"change":[
+{
+"do":["Change the direction to the opposite.","Troque para a direção contrária."],
+"items":[
+["The children ran into the school.",["The children ran out of the school."]],
+["He climbed out of the boat.",["He climbed into the boat."]],
+["The horse walked into the water.",["The horse walked out of the water."]]
+]
+},
+{
+"do":["Put it in the past.","Passe para o passado."],
+"items":[
+["The plane flies across the sea.",["The plane flew across the sea."]],
+["The smoke goes through the house.",["The smoke went through the house."]],
+["The car drives past us.",["The car drove past us."]]
+]
+}
+],
+"oral":{
+"do":["Answer with He went and the right word: into, out of, across, through, along, past.","Responda com He went e a palavra certa: into, out of, across, through, along, past."],
+"items":[
+["Tom was outside. Now he's in the shop.","He went into the shop.","Ele entrou na loja."],
+["Tom was in the bank. Now he's outside.","He went out of the bank.","Ele saiu do banco."],
+["Tom walked from one side of the street to the other.","He went across the street.","Ele atravessou a rua."],
+["Tom walked from one end of the forest to the other.","He went through the forest.","Ele atravessou a floresta."],
+["Tom followed the river for an hour.","He went along the river.","Ele seguiu pela beira do rio."],
+["Tom saw the museum, but he didn't stop.","He went past the museum.","Ele passou direto pelo museu."],
+["Tom was in the garden. Now he's in the kitchen.","He went into the kitchen.","Ele entrou na cozinha."],
+["Tom was in the house. Now he's in the garden.","He went out of the house.","Ele saiu de casa."]
+]
+}
+},
+{
+"name":"He told me to stay. He said it was fine.",
+"en":"Tell usually needs a person right after it: He told me. Say doesn't: He said it was fine. If you want the person after say, add to. Some pairs are fixed: tell a story, tell the truth, say sorry, say hello.",
+"pt":"Em português usamos dizer e contar quase do mesmo jeito para tudo, mas o inglês olha o que vem depois. Tell normalmente pede a pessoa logo em seguida, sem to: She told me. Say vai direto para o que foi dito: She said no. Para incluir a pessoa com say, é say to me. Algumas duplas fixas dispensam a pessoa, então decore: tell a story, tell the truth, tell a lie, say sorry, say goodbye.",
+"table":[
+["The expert said it was a disaster.","O especialista disse que foi um desastre."],
+["He told us to stay inside.","Ele mandou a gente ficar dentro de casa."],
+["My mom said goodbye and left.","Minha mãe se despediu e saiu."],
+["Grandpa told us a story about a giant.","O vovô nos contou uma história sobre um gigante."],
+["Tell me the truth.","Me diga a verdade."],
+["You should say sorry to your sister.","Você devia pedir desculpa para a sua irmã."],
+["What did you say to him?","O que você disse para ele?"],
+["Can you tell me the temperature?","Pode me dizer a temperatura?"]
+],
+"traps":[
+["He said me to wait.","He told me to wait.","Com a pessoa logo depois, use told."],
+["She told that the roads were closed.","She said that the roads were closed.","Sem a pessoa, use said."],
+["Say me the truth.","Tell me the truth.","Dizer a verdade é tell the truth."]
+],
+"drills":[
+["The weather reporter ___ that more rain was coming.",["said","told","told to"]],
+["The soldier ___ us to leave our houses before night.",["told","said","said to"]],
+["My grandma always ___ the same story about the big flood.",["tells","says","speaks"]],
+["A: What did the doctor ___ to you? B: To rest.",["say","tell","speak"]],
+["I broke your window. I want to ___ sorry.",["say","tell","speak"]],
+["Please ___ me what happened on the news.",["tell","say","say to"]],
+["He isn't a liar. He always tells the ___.",["truth","true","right"]],
+["Nick ___ hello to everyone and sat down.",["said","told","spoke"]],
+["Did Olivia ___ you about the snow in the desert?",["tell","say","say to"]],
+["The army ___ the people about the danger.",["told","said","said to"]],
+["I called my dad and he ___, \"Don't worry about us.\"",["said","told","spoke to"]],
+["We went ___ the bridge to say goodbye to our friends.",["across","cross of","through of"]]
+],
+"change":[
+{
+"do":["Change 'said to' into 'told'.","Troque 'said to' por 'told'."],
+"items":[
+["He said to me, \"The road is closed.\"",["He told me, \"The road is closed.\"","He told me the road was closed.","He told me the road is closed."]],
+["She said to me that the river was rising.",["She told me that the river was rising.","She told me the river was rising."]],
+["They said to us that it was safe.",["They told us that it was safe.","They told us it was safe."]]
+]
+},
+{
+"do":["Ask another person to give Ben the message. Start with Please tell him to.","Peça a outra pessoa para dar o recado ao Ben. Comece com Please tell him to."],
+"items":[
+["Ben, call me back.",["Please tell him to call me back."]],
+["Ben, close the windows.",["Please tell him to close the windows."]],
+["Ben, stay at home.",["Please tell him to stay at home.","Please tell him to stay home."]]
+]
+}
+],
+"oral":{
+"do":["Report it: He told me to ...","Conte o que ele mandou: He told me to ..."],
+"items":[
+["Walter says, \"Wait here.\"","He told me to wait here.","Ele me falou para esperar aqui."],
+["George says, \"Sit down.\"","He told me to sit down.","Ele me falou para sentar."],
+["Sam says, \"Take an umbrella.\"","He told me to take an umbrella.","Ele me falou para levar um guarda-chuva."],
+["Leo says, \"Close the door.\"","He told me to close the door.","Ele me falou para fechar a porta."],
+["Walter says, \"Get out of the water.\"","He told me to get out of the water.","Ele me falou para sair da água."],
+["George says, \"Turn on the radio.\"","He told me to turn on the radio.","Ele me falou para ligar o rádio."],
+["Sam says, \"Stay away from the tree.\"","He told me to stay away from the tree.","Ele me falou para ficar longe da árvore."],
+["Leo says, \"Go home.\"","He told me to go home.","Ele me falou para ir para casa."]
+]
+}
+}
+],
 "sound":{
 "name":"The American T: water, city",
 "en":"In words like water and city, the American T between two vowels, before a weak sound, is a quick, soft tap. It sounds close to the R in the Portuguese word caro.",
 "pt":"Em water, city, little e get it, o americano não solta um \"t\" forte. A ponta da língua só dá um toque rápido atrás dos dentes, como no r de \"caro\": \"uórer\", \"síri\". Não diga \"síti\" nem \"sítchi\". O mesmo acontece entre duas palavras, quando uma termina em vogal e t e a outra começa com vogal. Dentro de uma palavra, antes de uma sílaba forte, como em hotel, o t continua forte.",
-"pairs":[["He's getting it.","He's guessing it."],["Look at the water.","Look at the washer."],["Feel the letter.","Feel the leather."],["It's bitter.","It's bigger."],["He's sitting there.","He's singing there."],["Put it away.","Push it away."]],
+"pairs":[
+["He's getting it.","He's guessing it."],
+["Look at the water.","Look at the washer."],
+["Feel the letter.","Feel the leather."],
+["It's bitter.","It's bigger."],
+["He's sitting there.","He's singing there."],
+["Put it away.","Push it away."]
+],
 "say":["Get it.","A little water.","What a pretty city!","Put it on the bottom of the bottle.","My daughter got a better sweater at a little store in the city."]
 },
 "story":{
@@ -110,11 +303,385 @@
 ["When did the elevator stop?",["When the power went out","When the man fell","When she arrived at the office"],"Quando o elevador parou?"],
 ["What was the man holding?",["A bag of oranges","A birthday cake","A candle"],"O que o homem estava segurando?"],
 ["Who was the man?",["The boss","A neighbor","Her grandfather"],"Quem era o homem?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"weather report",
+"title":"A lovely evening in Harbor City",
+"intro":["Maya is in the radio studio. Sam is out delivering packages, and he calls in from the street. Find out what the weather is really like.","A Maya está no estúdio da rádio. O Sam está fazendo entregas e entra no programa lá da rua. Descubra como o tempo está de verdade."],
+"people":{"Maya":"maya","Sam":"sam"},
+"before":[
+["studio","estúdio"],
+["lovely","linda, agradável"],
+["degrees","graus"],
+["curtain","cortina"],
+["forecast","previsão do tempo"]
+],
+"lines":[
+["Maya","It's a lovely evening in Harbor City! Sam, tell us about it.","Que noite linda em Harbor City! Sam, conta para a gente."],
+["Sam","Lovely? Maya, it's pouring! I can't feel my ears.","Linda? Maya, está caindo o mundo! Não sinto as orelhas."],
+["Maya","Really? The forecast said it was going to be nice.","Sério? A previsão disse que ia ser uma noite boa."],
+["Sam","The forecast didn't stand here. It's thirty-nine degrees.","A previsão não ficou aqui na rua. Faz quatro graus."],
+["Maya","Thirty-nine! Well, in the studio it's very pleasant.","Quatro! Bom, aqui no estúdio está muito agradável."],
+["Sam","The studio doesn't have a window, Maya.","O estúdio não tem janela, Maya."],
+["Maya","It has a curtain. Tell me about the wind.","Tem uma cortina. Me fala do vento."],
+["Sam","It's very strong. A chair just flew past me.","Está muito forte. Uma cadeira acabou de passar voando por mim."],
+["Sam","Now a man is running after it, across the street.","Agora um homem está correndo atrás dela, do outro lado da rua."],
+["Maya","And the roads? People want to get home.","E as ruas? O pessoal quer ir para casa."],
+["Sam","Don't drive along Harbor Street. There's a tree on it.","Não passem pela Harbor Street. Tem uma árvore no meio."],
+["Sam","The big bridge is closed, too. The police told me.","A ponte grande também está fechada. A polícia me disse."],
+["Maya","So how did you get there?","Então como você chegou aí?"],
+["Sam","I walked through the park. Well, I swam through the park.","Atravessei o parque andando. Quer dizer, atravessei o parque nadando."],
+["Maya","Oh, you're always so negative.","Ah, você é sempre tão negativo."],
+["Sam","A wave just came over the wall and into my shoes!","Uma onda acabou de passar por cima do muro e entrar no meu sapato!"],
+["Maya","Are you wearing your nice hat?","Você está usando o seu chapéu bonito?"],
+["Sam","I was. There it goes. Out of my hand, into the river.","Estava. Lá vai ele. Saiu da minha mão e foi para o rio."],
+["Maya","Oh, no. Is there anything good out there?","Ah, não. Tem alguma coisa boa aí fora?"],
+["Sam","One thing. The man said he got his chair back.","Uma coisa. O homem disse que recuperou a cadeira."],
+["Maya","Wonderful. And that's the weather. Now, some happy music...","Que maravilha. E esse foi o tempo. Agora, uma música alegre..."],
+["Maya","Oh! The lights! Sam, the lights just went out!","Ah! As luzes! Sam, as luzes acabaram de apagar!"],
+["Sam","Really? How's your lovely evening now?","Sério? E a sua noite linda, como vai?"]
+],
+"gist":[
+["What is the weather like in the street?",["Terrible, with rain and wind","Warm, with a little sun","Cold, but very quiet"],"Como está o tempo na rua?"],
+["Why doesn't Maya understand at first?",["She can't see outside.","She isn't listening to Sam.","She is at home in bed."],"Por que a Maya não entende no começo?"]
+],
+"detail":[
+["How cold is it?",["Thirty-nine degrees","Fifty-nine degrees","Ninety degrees"],"Quantos graus está fazendo?",0,5],
+["What flew past Sam?",["A chair","A hat","A tree"],"O que passou voando pelo Sam?",6,8],
+["Why can't people drive along Harbor Street?",["There's a tree on it.","It's full of water.","The police are parking there."],"Por que não dá para passar pela Harbor Street?",9,11],
+["How did Sam get there?",["On foot, through the park","By car, over the bridge","By bus, along the river"],"Como o Sam chegou lá?",12,14],
+["Where is Sam's hat now?",["In the river","In the park","On a wall"],"Onde está o chapéu do Sam agora?",15,17],
+["What happens in the studio at the end?",["The lights go out.","The music stops.","A window breaks."],"O que acontece no estúdio no final?",18,22]
+],
+"catch":[
+[2,"said it was"],
+[5,"doesn't have"],
+[7,"just flew past"],
+[13,"I swam"],
+[17,"Out of my"],
+[21,"went out"]
+],
+"fast":[
+[3,"didn't stand here","di-dant-sténd-rrir","O t do fim de didn't fica preso e quase não se ouve antes do s."],
+[17,"Out of my","au-da-mai","O t de out soa como um r de caro, e of fica bem fraco."],
+[21,"went out","uen-taut","O t de went liga em out."]
+],
+"talk":[
+["What is the weather like today where you are?","Como está o tempo hoje aí onde você está?","It's sunny and very hot, so I'm staying inside. The forecast said it's going to rain tonight. I hope it does, because my plants need it.","Está sol e muito calor, então estou ficando dentro de casa. A previsão disse que vai chover à noite. Tomara, porque minhas plantas precisam."],
+["What do you do when it's pouring?","O que você faz quando cai um temporal?","I stay at home, I close all the windows and I watch a movie. I never go out without an umbrella.","Fico em casa, fecho todas as janelas e vejo um filme. Nunca saio sem guarda-chuva."]
+]
+},
+{
+"kind":"news",
+"title":"News from Green Hill",
+"intro":["You are listening to the evening news on the radio. There are three short stories. Find out who has a problem because of the last one.","Você está ouvindo o jornal da noite no rádio. São três notícias curtas. Descubra quem fica com um problema por causa da última."],
+"people":{"News reader":"grace"},
+"before":[
+["flood","enchente"],
+["horse","cavalo"],
+["helicopter","helicóptero"],
+["volunteers","voluntários"],
+["roof","telhado"]
+],
+"lines":[
+["News reader","Good evening. Here is the news.","Boa noite. Estas são as notícias."],
+["News reader","First, the flood in the town of Green Hill.","Primeiro, a enchente na cidade de Green Hill."],
+["News reader","After two days of pouring rain, the river came into the streets.","Depois de dois dias de chuva forte, o rio entrou pelas ruas."],
+["News reader","Water went through the school and the post office.","A água passou pela escola e pelo correio."],
+["News reader","Nobody is hurt. Soldiers are taking people out of their houses by boat.","Ninguém se feriu. Soldados estão tirando as pessoas de casa de barco."],
+["News reader","The school is closed, and the children are not very sad.","A escola está fechada, e as crianças não estão muito tristes."],
+["News reader","Second, a horse had a very strange afternoon.","Segundo, um cavalo teve uma tarde muito estranha."],
+["News reader","It was standing on the roof of a small farm building.","Ele estava em pé no telhado de uma pequena construção de fazenda."],
+["News reader","An army helicopter picked it up with long ropes and flew it away.","Um helicóptero do exército o pegou com cordas compridas e o levou embora."],
+["News reader","The pilot told us the horse was very calm. The pilot wasn't.","O piloto nos disse que o cavalo estava muito calmo. O piloto, não."],
+["News reader","And finally, some good news for the planet.","E, por fim, uma boa notícia para o planeta."],
+["News reader","Forty volunteers removed a mountain of trash from the river.","Quarenta voluntários tiraram uma montanha de lixo do rio."],
+["News reader","They pulled out bottles, chairs, a fridge, and then a piano.","Eles puxaram garrafas, cadeiras, uma geladeira e depois um piano."],
+["News reader","Yes, a piano. It still plays. Well, three notes.","Isso mesmo, um piano. Ainda toca. Bom, três notas."],
+["News reader","Where did it come from? We asked everyone near the river.","De onde ele veio? Perguntamos a todo mundo perto do rio."],
+["News reader","One man said it was his. His house is next to the river.","Um homem disse que era dele. A casa dele fica ao lado do rio."],
+["News reader","He told us his daughter played it every night. Every night for a year.","Ele nos contou que a filha tocava toda noite. Toda noite durante um ano."],
+["News reader","She always played the same music.","Ela sempre tocava a mesma música."],
+["News reader","He also asked us not to say his name. So we won't.","Ele também pediu para a gente não falar o nome dele. Então não vamos dizer."],
+["News reader","His daughter is listening, and she thinks someone took it.","A filha dele está ouvindo e acha que alguém levou o piano."]
+],
+"gist":[
+["What are the three stories about?",["A flood, a horse and river trash","A school, a farm and a concert","A storm, a plane and a new bridge"],"Sobre o que são as três notícias?"],
+["How did the piano probably get into the river?",["A tired father put it there.","The flood took it from a school.","It fell from the helicopter."],"Como o piano provavelmente foi parar no rio?"]
+],
+"detail":[
+["Where did the river go?",["Through the school and post office","Into the farm and the church","Over the big bridge"],"Por onde o rio passou?",1,3],
+["How are people leaving their houses?",["By boat","By helicopter","On horses"],"Como as pessoas estão saindo de casa?",4,5],
+["Who was calm in the helicopter?",["The horse","The pilot","The farmer"],"Quem estava calmo no helicóptero?",6,9],
+["How many volunteers cleaned the river?",["Forty","Fourteen","Two"],"Quantos voluntários limparam o rio?",10,12],
+["What can the piano still do?",["Play three notes","Play one whole song","Stand on its legs"],"O que o piano ainda consegue fazer?",12,14],
+["What does the man's daughter think?",["That someone took the piano","That her father sold it","That the flood took it"],"O que a filha do homem pensa?",15,19]
+],
+"catch":[
+[2,"came into the"],
+[4,"out of their"],
+[7,"was standing on"],
+[9,"The pilot wasn't"],
+[12,"pulled out"],
+[15,"said it was"]
+],
+"fast":[
+[4,"out of their","au-tâv-der","O t de out liga em of, e of sai fraco, colado em their."],
+[12,"pulled out","pul-daut","O d do fim liga em out."],
+[18,"asked us not to","áskt-tâs-nót-ta","O ed de asked soa como t e liga em us."]
+],
+"talk":[
+["What news did you hear this week?","Que notícia você ouviu nesta semana?","I heard about a dog. It walked into a supermarket and came out with some bread. Everybody laughed. The dog looked very happy.","Ouvi falar de um cachorro. Ele entrou num supermercado e saiu com um pão. Todo mundo riu. O cachorro parecia muito feliz."],
+["What can you do for the planet at home?","O que você pode fazer pelo planeta em casa?","I can take short showers and turn off the lights. I also take my own bag to the store. It's easy.","Posso tomar banhos curtos e apagar as luzes. Também levo minha própria sacola à loja. É fácil."]
+]
+}
+],
+"reading":{
+"kind":"science text",
+"title":"Why is the sea getting warmer?",
+"voice":"george",
+"text":[
+["Put your hand into the sea on a summer day. It feels nice. Now here is the problem: all around the planet, the water is getting warmer, and this changes our weather.","Ponha a mão no mar num dia de verão. É gostoso. Agora, o problema: no planeta inteiro, a água está ficando mais quente, e isso muda o nosso clima."],
+["The reason is in the air. Cars, factories and many power stations send gases into the sky. These gases work like a blanket around the earth. The heat from the sun comes in, but it can't go out easily. Where does the extra heat go? According to scientists, more than 90 percent of it goes into the oceans.","O motivo está no ar. Carros, fábricas e muitas usinas soltam gases no céu. Esses gases funcionam como um cobertor em volta da Terra. O calor do sol entra, mas não consegue sair com facilidade. Para onde vai o calor a mais? Segundo os cientistas, mais de 90 por cento vai para os oceanos.","The reason is in the air. Cars, factories and many power stations send gases into the sky. These gases work like a blanket around the earth. The heat from the sun comes in, but it can't go out easily. Where does the extra heat go? According to scientists, more than ninety percent of it goes into the oceans."],
+["In the last hundred years or so, the top of the sea has become about one degree Celsius warmer. One degree sounds tiny. It isn't. Think of all the water in all the oceans. You need an enormous amount of energy to heat it.","Nos últimos cem anos, mais ou menos, a superfície do mar ficou cerca de um grau Celsius mais quente. Um grau parece pouquinho. Não é. Pense em toda a água de todos os oceanos. É preciso uma quantidade enorme de energia para esquentá-la."],
+["Warm water gives storms their power. More water goes up into the air, the clouds get heavier, and then it comes down as pouring rain. Big storms can get strong very fast. The sea also takes more space when it is warm, so it slowly climbs up beaches and into streets.","A água quente dá força às tempestades. Mais água sobe para o ar, as nuvens ficam mais pesadas, e depois tudo cai como chuva torrencial. Grandes tempestades podem ficar fortes muito depressa. O mar também ocupa mais espaço quando está quente, e por isso vai subindo devagar pelas praias até as ruas."],
+["What can a town do? First, it can keep the plants and trees along the coast. Their roots hold the land, and they make the waves weaker. Second, it can clean the drains before the rainy months, so the water can get out of the streets. A plastic bag in the wrong place can flood a whole corner.","O que uma cidade pode fazer? Primeiro, pode preservar as plantas e árvores ao longo do litoral. As raízes seguram a terra e enfraquecem as ondas. Segundo, pode limpar os bueiros antes dos meses de chuva, para a água sair das ruas. Um saco plástico no lugar errado pode alagar uma esquina inteira."],
+["Third, it can have a clear plan: a message on every phone, a safe building to go to and neighbors who check on old people.","Terceiro, pode ter um plano claro: uma mensagem em cada celular, um prédio seguro para onde ir e vizinhos que vão ver se os idosos estão bem."],
+["A town can't cool the ocean by itself. That takes the whole planet. But it can be ready when the ocean sends a storm.","Uma cidade não consegue esfriar o oceano sozinha. Isso exige o planeta inteiro. Mas pode estar preparada quando o oceano mandar uma tempestade."]
+],
+"before":[
+["gases","gases"],
+["heat","calor"],
+["degree","grau"],
+["storms","tempestades"],
+["drains","bueiros, ralos"],
+["flood","alagar, enchente"]
+],
+"gist":[
+["What does the text explain?",["How a hotter sea changes the weather","How people can swim safely in storms","Why some beaches are better than others"],"O que o texto explica?"],
+["What does the last part of the text say?",["Towns can prepare for bad weather.","Towns can make the oceans cold.","Towns have to move from the coast."],"O que diz a última parte do texto?"]
+],
+"detail":[
+["What is the \"blanket\" in the text?",["Gases that keep the heat in","Clouds that bring heavy rain","Water that covers the earth"],"O que é o \"cobertor\" do texto?",1],
+["Where does most of the extra heat end up?",["In the sea","In the air","In the land"],"Onde vai parar a maior parte do calor a mais?",1],
+["Why does the writer say one degree isn't small?",["So much water needs a lot of energy.","People feel it when they go swimming.","The number is bigger in other places."],"Por que o texto diz que um grau não é pouco?",2],
+["What happens to the level of warm sea water?",["It goes up.","It goes down.","It stays the same."],"O que acontece com o nível do mar quente?",3],
+["How do the plants by the sea help?",["They make the water hit less hard.","They make the sea water colder.","They take plastic out of the sea."],"Como as plantas à beira-mar ajudam?",4],
+["Why should people not leave plastic bags in the street?",["Rain water may not get out.","Waves may become stronger.","The sea may get warmer."],"Por que não se deve deixar saco plástico na rua?",4],
+["\"That takes the whole planet.\" What is \"that\"?",["Making the ocean less warm","Getting ready for a storm","Sending a message to phones"],"\"That takes the whole planet.\" O que é \"that\"?",6]
+],
+"truth":[
+["Most of the extra heat goes into the oceans.","A maior parte do calor a mais vai para os oceanos.","true","Mais de 90 por cento: more than 90 percent."],
+["The top of the sea is now ten degrees warmer.","A superfície do mar está dez graus mais quente.","false","É cerca de um grau: about one degree."],
+["The writer lives in a town on the coast.","O autor mora numa cidade do litoral.","not said","O texto não fala nada sobre quem escreveu."],
+["Storms can become strong quickly over warm water.","Sobre água quente, as tempestades podem ficar fortes depressa.","true","Big storms can get strong very fast."],
+["One town can solve the problem of warm oceans alone.","Uma cidade sozinha resolve o problema do mar quente.","false","A town can't cool the ocean by itself."]
+],
+"guess":[
+["easily",1,["com facilidade","de repente","com calma"]],
+["enormous",2,["enorme","pequena","estranha"]],
+["roots",4,["raízes","folhas","sombras"]],
+["cool",6,["esfriar","limpar","atravessar"]]
+],
+"talk":[
+["What happens in your town when it rains a lot?","O que acontece na sua cidade quando chove muito?","Some streets become rivers, the buses are very late and I get home completely wet.","Algumas ruas viram rios, os ônibus atrasam muito e eu chego em casa pingando."],
+["What can you do to help in your street?","O que você pode fazer para ajudar na sua rua?","I can keep the drain clean, and I can check on my old neighbor when there's a storm.","Posso manter o bueiro limpo e ver se o meu vizinho idoso está bem quando tem tempestade."]
+]
+},
+"writing":{
+"kind":"diary",
+"title":["A diary page about a storm","Uma página de diário sobre um temporal"],
+"situation":["Lucas writes in his diary after a day of very bad weather in his town.","O Lucas escreve no diário depois de um dia de tempo muito ruim na cidade dele."],
+"model":[
+["Start with the day and the weather.","Comece com o dia e o tempo.","Monday night. What a day! It started to rain at noon, and it didn't stop until ten."],
+["Say what you saw.","Diga o que você viu.","The water ran down our street like a river. I saw somebody's garbage can, a chair and a shoe go past our door."],
+["Say what people did.","Diga o que as pessoas fizeram.","Mom told us to stay upstairs. Our neighbors came into our house, because their kitchen was full of water. We ate bread by flashlight and played cards."],
+["Say how it ended.","Diga como terminou.","Now the rain has stopped. Grandpa says he won every game. He didn't. I'm going to bed."]
+],
+"modelPt":"Segunda à noite. Que dia! Começou a chover ao meio-dia e só parou às dez. A água descia a nossa rua como um rio. Vi a lixeira de alguém, uma cadeira e um sapato passarem pela nossa porta. A mamãe mandou a gente ficar no andar de cima. Nossos vizinhos vieram para a nossa casa, porque a cozinha deles estava cheia de água. Comemos pão à luz de lanterna e jogamos cartas. Agora a chuva parou. O vovô diz que ganhou todas as partidas. Não ganhou. Vou dormir.",
+"phrases":[
+["What a day!","Que dia!"],
+["It started to... at...","Começou a... às..."],
+["It didn't stop until...","Só parou às..."],
+["I saw... go past...","Vi... passar por..."],
+["... told us to...","... mandou a gente..."],
+["We went into / out of...","Entramos em / saímos de..."],
+["In the end,...","No fim,..."],
+["I was so happy when...","Fiquei tão feliz quando..."]
+],
+"correct":[
+["Made a lot of rain today.",["It rained a lot today.","There was a lot of rain today.","It rained heavily today.","It rained very hard today.","We had a lot of rain today."],"Chover é o verbo rain, com it."],
+["The water entered into our house.",["The water came into our house.","The water got into our house.","The water entered our house.","The water came inside our house.","The water got inside our house."],"Enter não leva into. Ou diga came into."],
+["Mom said us to stay upstairs.",["Mom told us to stay upstairs.","Mom said to stay upstairs."],"Com a pessoa logo depois, use told."],
+["The people was very scared.",["The people were very scared.","People were very scared."],"People é plural: were."],
+["We stayed without light all night.",["We had no light all night.","We didn't have any light all night.","We were without light all night.","We had no power all night.","We didn't have electricity all night.","We had no electricity all night.","We didn't have power all night.","We were without power all night.","We were without electricity all night.","We didn't have light all night."],"Ficar sem é have no ou be without."],
+["It was raining very much.",["It was raining a lot.","It was raining very hard.","It was raining really hard.","It was raining heavily.","It was raining very heavily."],"Com rain: a lot ou hard."]
+],
+"change":[
+{
+"do":["Report it with told me to.","Conte usando told me to."],
+"items":[
+["Dad: \"Close the window.\"",["Dad told me to close the window.","He told me to close the window."]],
+["Anna: \"Call your aunt.\"",["Anna told me to call my aunt.","She told me to call my aunt."]],
+["The police officer: \"Wait here.\"",["The police officer told me to wait there.","The police officer told me to wait here."]]
+]
+},
+{
+"do":["Say it with into, out of or across.","Diga com into, out of ou across."],
+"items":[
+["The dog entered the yard. Use ran.",["The dog ran into the yard."]],
+["The man left the car. Use got.",["The man got out of the car."]],
+["We went to the other side of the street. Use walked.",["We walked across the street."]]
+]
+}
+],
+"plan":[
+["When did the weather get bad?","Quando o tempo piorou?"],
+["What did you see from your window or your door?","O que você viu da janela ou da porta?"],
+["Where did people go, and what did they tell you?","Para onde as pessoas foram, e o que te disseram?"],
+["How did the day end?","Como o dia terminou?"]
+],
+"task":["Write a diary page about a day of very hot, windy or cold weather: what you saw, where people went and how it ended.","Escreva uma página de diário sobre um dia de muito calor, vento ou frio: o que você viu, para onde as pessoas foram e como terminou."],
+"length":[50,80],
+"use":["What a day","It was","I saw","told","Now"],
+"check":[
+["Is the day or time at the top?","O dia ou a hora está no começo?"],
+["Are the verbs in the past?","Os verbos estão no passado?"],
+["Did you use told with a person?","Você usou told com uma pessoa?"],
+["Can a reader see the movement: into, down, past?","Dá para ver o movimento: into, down, past?"],
+["Does it sound like your own private page?","Parece mesmo uma página só sua?"]
+],
+"sample":"Saturday.\n\nWhat a day! It was so hot that the street looked soft. The wind was warm, like air from an oven.\n\nI saw our dog walk into the bathroom and lie down in the shower. Everybody went to the square, because there are big trees there. The ice cream man told us to come back in an hour.\n\nNow it's night, and I'm still in front of the fan.",
+"samplePt":"Sábado.\n\nQue dia! Estava tão quente que a rua parecia mole. O vento era quente, como ar de forno.\n\nVi nosso cachorro entrar no banheiro e deitar no chuveiro. Todo mundo foi para a praça, porque lá tem árvores grandes. O sorveteiro mandou a gente voltar em uma hora.\n\nAgora é noite, e ainda estou na frente do ventilador."
+},
+"conversations":[
+{
+"title":["One more night","Mais uma noite"],
+"partner":"george",
+"name":"Receptionist",
+"place":["You are at your hotel desk on a trip. A storm has stopped all the buses, trains and planes.","Você está viajando, na recepção do hotel. Uma tempestade parou os ônibus, os trens e os aviões."],
+"goal":["Find out what happened, get a room for one more night and use the phone.","Descubra o que aconteceu, consiga um quarto por mais uma noite e use o telefone."],
+"turns":[
+["Good evening. Terrible night, isn't it? How can I help?","Boa noite. Que noite horrível, não? Em que posso ajudar?",["Ask what has happened.","Pergunte o que aconteceu."],"Good evening. What's happened? Why are there no taxis?","Boa noite. O que houve? Por que não tem táxi?"],
+["It's the storm. The airport and the roads are closed.","É a tempestade. O aeroporto e as estradas estão fechados.",["React. Say you were going to fly home.","Reaja. Diga que ia voltar para casa de avião."],"Oh, no! I was going to fly home tonight.","Ah, não! Eu ia voltar para casa de avião hoje."],
+["I'm afraid nothing is going to leave before tomorrow.","Infelizmente nada vai sair antes de amanhã.",["Ask for your room for one more night.","Peça o quarto por mais uma noite."],"Can I have my room for one more night?","Posso ficar com o meu quarto por mais uma noite?"],
+["Hmm. We're almost full. Is a very small room okay?","Hum. Estamos quase lotados. Um quarto bem pequeno serve?",["Answer and say why.","Responda e diga por quê."],"Yes, it's fine. I only need a bed.","Serve, sim. Só preciso de uma cama."],
+["Good. Did your airline tell you anything?","Ótimo. A companhia aérea avisou alguma coisa?",["Say what the airline said.","Diga o que a companhia aérea falou."],"Yes, they sent a message. I can fly tomorrow afternoon.","Sim, mandaram uma mensagem. Posso voar amanhã à tarde."],
+["I see. And do you need anything else?","Entendi. E precisa de mais alguma coisa?",["Ask to use the phone and say why.","Peça para usar o telefone e diga por quê."],"Can I use your phone? My family is waiting.","Posso usar o telefone? Minha família está esperando."],
+["Of course, here you are. Who are you calling?","Claro, pode usar. Para quem você vai ligar?",["Say who you are calling and what you are going to tell them.","Diga para quem vai ligar e o que vai contar."],"My mom. I'm going to say I'm safe.","Para a minha mãe. Vou avisar que estou em segurança."],
+["Oh, there go the lights! Do you want a candle?","Ih, lá se foi a luz! Quer uma vela?",["Answer.","Responda."],"Yes, please. Or I'm never going to find my room.","Quero, sim. Senão nunca vou achar o meu quarto."]
+],
+"end":["Here's your key. Sleep well, and stay away from the windows.","Aqui está a chave. Durma bem e fique longe das janelas."]
+},
+{
+"title":["A worried friend","Uma amiga preocupada"],
+"partner":"nina",
+"name":"Nina",
+"as":"Bruno",
+"place":["There was a big storm in your city. Your friend Nina sees the news and calls you.","Houve uma grande tempestade na sua cidade. Sua amiga Nina vê as notícias e liga."],
+"goal":["Calm her down, say what was true and what wasn't, and send a message to the others.","Tranquilize a Nina, diga o que era verdade e o que não era e mande um recado aos outros."],
+"turns":[
+["Oh, you answered! I saw the news. Are you okay?","Ah, você atendeu! Vi as notícias. Você está bem?",["Say you are fine.","Diga que está bem."],"Hi, Nina! Yes, I'm fine. Don't worry.","Oi, Nina! Estou bem, sim. Não se preocupe."],
+["Oh, good! Where were you when it started?","Ah, que bom! Onde você estava quando começou?",["Say where you were and what you were doing.","Diga onde estava e o que estava fazendo."],"I was at home. I was cooking dinner.","Eu estava em casa, fazendo o jantar."],
+["On TV, your whole city is under water. Is that right?","Na TV, a sua cidade toda está debaixo d'água. É isso mesmo?",["Say what is right and what isn't.","Diga o que está certo e o que não está."],"No, it isn't. Only two or three streets near the river.","Não é, não. Só duas ou três ruas perto do rio."],
+["Okay. And your home? Did anything happen there?","Certo. E a sua casa? Aconteceu alguma coisa?",["Say what happened, or that nothing did.","Diga o que aconteceu, ou que não aconteceu nada."],"A tree fell on the wall, but that's all.","Uma árvore caiu no muro, mas foi só isso."],
+["And the power? Do you have light now?","E a energia? Você está com luz agora?",["Answer.","Responda."],"Not yet. I'm using a candle at the moment.","Ainda não. Estou usando uma vela no momento."],
+["I couldn't eat. I was so worried about you.","Nem consegui comer. Fiquei muito preocupada com você.",["Thank her and calm her down.","Agradeça e tranquilize."],"That's so kind. We're all safe, really.","Que gentileza. Está todo mundo bem, de verdade."],
+["Good. Can I help? Do you need anything?","Que bom. Posso ajudar? Precisa de alguma coisa?",["Answer.","Responda."],"No, thanks. I only need power for my phone.","Não, obrigado(a). Só preciso de energia para o celular."],
+["Leo and Grace are asking about you. What do I tell them?","O Leo e a Grace estão perguntando por você. O que eu digo?",["Give a message for them.","Mande um recado para eles."],"Tell them I'm okay, and I'll call on Sunday.","Diga que estou bem e que ligo no domingo."]
+],
+"end":["I'll tell them right away. Now go and get some rest!","Vou falar agora mesmo. E vá descansar um pouco!"]
+}
+],
+"fluency":{
+"questions":[
+["Do you check the weather before you go out?","Você olha a previsão do tempo antes de sair?","Never. That's why I'm often wet.","Nunca. Por isso vivo me molhando."],
+["What's your favorite kind of weather?","Qual é o seu tipo de tempo preferido?","Cool and sunny, so I can wear my jacket.","Fresquinho e com sol, para usar minha jaqueta."],
+["Are you afraid of storms?","Você tem medo de tempestade?","Not me, but my dog hides in the bathtub.","Eu não, mas meu cachorro se esconde na banheira."],
+["Which is worse for you, heat or cold?","O que é pior para você, calor ou frio?","Heat. I can't think and I can't sleep.","Calor. Não consigo pensar nem dormir."],
+["Where do you usually get your news?","Onde você costuma ver as notícias?","From my grandpa. He calls me about everything.","Com o meu avô. Ele me liga por qualquer coisa."],
+["Do you separate your trash at home?","Você separa o lixo em casa?","We try. My brother always gets it wrong.","A gente tenta. Meu irmão sempre erra."],
+["Have you ever seen snow?","Você já viu neve?","Only in movies, but it's on my list.","Só em filme, mas está na minha lista."],
+["Did you read any good news this week?","Você leu alguma notícia boa esta semana?","Yes, they're planting new trees on my street.","Li, vão plantar árvores novas na minha rua."]
+],
+"talk":{
+"topic":["The worst weather I remember","O pior tempo de que eu me lembro"],
+"points":[
+["Where you were and when","Onde você estava e quando"],
+["What the weather did","O que o tempo fez"],
+["What people did","O que as pessoas fizeram"],
+["How it ended","Como terminou"]
+],
+"useful":[
+["It started while I was...","Começou enquanto eu estava..."],
+["The water came into...","A água entrou em..."],
+["We carried... out of...","Tiramos... de..."],
+["All the neighbors...","Todos os vizinhos..."],
+["When it finally stopped,...","Quando finalmente parou,..."]
+],
+"model":"I live in Recife, so I know rain. But one night in June it rained so hard that our street became a river. The water came into Mr. Silva's house downstairs. He's eighty. We carried his couch, his fridge and his bird up to our floor. Then the power went out. All the neighbors sat on the stairs with candles and ate all the food from our fridges before it got warm. At midnight Mr. Silva said, \"Best party I've been to in years.\"",
+"modelPt":"Moro em Recife, então de chuva eu entendo. Mas numa noite de junho choveu tanto que a nossa rua virou um rio. A água entrou na casa do seu Silva, no térreo. Ele tem oitenta anos. Levamos o sofá, a geladeira e o passarinho dele para o nosso andar. Aí acabou a energia. Todos os vizinhos se sentaram na escada com velas e comeram toda a comida das nossas geladeiras antes que esquentasse. À meia-noite o seu Silva disse: \"A melhor festa a que fui em muitos anos.\""
+}
+},
 "speak":{
-"teen":{"task":"Tell a friend what happened when the power went out at your house.","pt":"Conte para um amigo o que aconteceu quando acabou a luz na sua casa.","ask":["What were you doing when the power went out?","Where was your family?","Were you scared? What did you do?"],"model":"I was playing a game when the power went out. My mom was cooking and my dad was taking a shower. He started to shout! I picked up my phone and used the light. We weren't scared. We sat in the middle of the room and told stories until the lights came back.","askPt":["O que você estava fazendo quando a luz acabou?","Onde estava a sua família?","Você ficou com medo? O que você fez?"],"modelPt":"Eu estava jogando quando a luz acabou. Minha mãe estava cozinhando e meu pai estava no banho. Ele começou a gritar! Peguei meu celular e usei a luz dele. Não ficamos com medo. A gente se sentou no meio da sala e contou histórias até a luz voltar."},
-"adult":{"task":"You arrived late because of a storm. Explain what happened.","pt":"Você chegou atrasado por causa de uma tempestade. Explique o que aconteceu.","ask":["You're late. What happened?","What was the weather like when you left?","Are you all right? What did you do then?"],"model":"I'm sorry. I was driving to work when the storm started. The wind was very strong and it was snowing. Suddenly, a tree fell into the street, right in front of my car. It didn't hit me, so I'm safe. I turned around and took the other road.","askPt":["Você está atrasado. O que aconteceu?","Como estava o tempo quando você saiu?","Você está bem? O que você fez depois?"],"modelPt":"Desculpe. Eu estava indo de carro para o trabalho quando a tempestade começou. O vento estava muito forte e estava nevando. De repente, uma árvore caiu na rua, bem na frente do meu carro. Não me atingiu, então estou bem. Dei meia-volta e peguei a outra rua."},
+"teen":{
+"task":"Tell a friend what happened when the power went out at your house.",
+"pt":"Conte para um amigo o que aconteceu quando acabou a luz na sua casa.",
+"ask":["What were you doing when the power went out?","Where was your family?","Were you scared? What did you do?"],
+"model":"I was playing a game when the power went out. My mom was cooking and my dad was taking a shower. He started to shout! I picked up my phone and used the light. We weren't scared. We sat in the middle of the room and told stories until the lights came back.",
+"askPt":["O que você estava fazendo quando a luz acabou?","Onde estava a sua família?","Você ficou com medo? O que você fez?"],
+"modelPt":"Eu estava jogando quando a luz acabou. Minha mãe estava cozinhando e meu pai estava no banho. Ele começou a gritar! Peguei meu celular e usei a luz dele. Não ficamos com medo. A gente se sentou no meio da sala e contou histórias até a luz voltar."
+},
+"adult":{
+"task":"You arrived late because of a storm. Explain what happened.",
+"pt":"Você chegou atrasado por causa de uma tempestade. Explique o que aconteceu.",
+"ask":["You're late. What happened?","What was the weather like when you left?","Are you all right? What did you do then?"],
+"model":"I'm sorry. I was driving to work when the storm started. The wind was very strong and it was snowing. Suddenly, a tree fell into the street, right in front of my car. It didn't hit me, so I'm safe. I turned around and took the other road.",
+"askPt":["Você está atrasado. O que aconteceu?","Como estava o tempo quando você saiu?","Você está bem? O que você fez depois?"],
+"modelPt":"Desculpe. Eu estava indo de carro para o trabalho quando a tempestade começou. O vento estava muito forte e estava nevando. De repente, uma árvore caiu na rua, bem na frente do meu carro. Não me atingiu, então estou bem. Dei meia-volta e peguei a outra rua."
+},
 "role":["a person who was out in the storm","a worried friend at home","tell what you were doing and what happened next"]
 },
-"write":["Write about something that happened while you were doing something else.","Escreva sobre algo que aconteceu enquanto você estava fazendo outra coisa.","Last week I was walking through the park when it started to rain. The wind was so strong that it took my hat. I was running after it when a kind man picked it up. We were both wet, and we laughed a lot.","Na semana passada eu estava andando pelo parque quando começou a chover. O vento estava tão forte que levou o meu chapéu. Eu estava correndo atrás dele quando um homem gentil o pegou. Nós dois estávamos molhados, e rimos muito."]
+"write":["Write about something that happened while you were doing something else.","Escreva sobre algo que aconteceu enquanto você estava fazendo outra coisa.","Last week I was walking through the park when it started to rain. The wind was so strong that it took my hat. I was running after it when a kind man picked it up. We were both wet, and we laughed a lot.","Na semana passada eu estava andando pelo parque quando começou a chover. O vento estava tão forte que levou o meu chapéu. Eu estava correndo atrás dele quando um homem gentil o pegou. Nós dois estávamos molhados, e rimos muito."],
+"book":{
+"book":"The Night Baker",
+"chapter":"The night of the storm",
+"voice":"leo",
+"sofar":["Danny is alive. He told Omar what happened on the roof and what Mrs. Carter said to him on the phone.","O Danny está vivo. Ele contou ao Omar o que aconteceu no telhado e o que a sra. Carter disse a ele ao telefone."],
+"text":[
+["I waited four days, because I was afraid. On Thursday, the weather forecast said storm. By eleven at night, it was pouring, and the wind was throwing things around River Street. Theo was asleep upstairs. Mrs. Carter was counting coins.","Esperei quatro dias, porque estava com medo. Na quinta, a previsão do tempo avisou que vinha tempestade. Às onze da noite, caía o mundo, e o vento atirava coisas pela River Street. O Theo dormia lá em cima. A sra. Carter contava moedas."],
+["\"Danny Diaz is alive,\" I said. \"He makes bread in Linden. He told me to ask you something. What did you find upstairs?\"","\"O Danny Diaz está vivo\", eu disse. \"Ele faz pão em Linden. Ele me mandou perguntar uma coisa. O que a senhora achou lá em cima?\""],
+["The coins fell out of her hand and rolled across the floor. The lights went out. We sat in the dark, and maybe the dark helped her.","As moedas caíram da mão dela e rolaram pelo chão. A luz acabou. Ficamos sentados no escuro, e talvez o escuro a tenha ajudado."],
+["\"A box,\" she said. \"Under an old flour bag. I found it in July, a month after the flood. All the money was in it. By then, everybody knew my story: the police, the bank, the street. I told it first, Omar. I told it before there was anything to tell.\"","\"Uma caixa\", ela disse. \"Debaixo de um saco de farinha velho. Achei em julho, um mês depois da enchente. O dinheiro estava todo lá. Àquela altura, todo mundo já sabia a minha história: a polícia, o banco, a rua. Fui eu que contei primeiro, Omar. Contei antes de ter o que contar.\""],
+["\"And he called me,\" she said. \"Did he tell you that? He called before I found it.\" She didn't say what she told him. She didn't have to.","\"E ele me ligou\", ela disse. \"Ele te contou isso? Ligou antes de eu achar a caixa.\" Ela não repetiu o que disse a ele. Nem precisava."],
+["\"And you didn't tell them that you were wrong?\"","\"E a senhora não contou para eles que estava errada?\""],
+["\"I told myself that he was far away and it didn't matter to him. I didn't spend one dollar. Does that count?\"","\"Eu dizia a mim mesma que ele estava longe e que não fazia diferença para ele. Não gastei um dólar. Isso conta?\""],
+["I wanted to say yes, but I couldn't. Then we felt cold air. The back door was open, and it was hitting the wall. Theo's bed was empty. His slippers were next to it, and the broom was gone.","Eu queria dizer que sim, mas não consegui. Então sentimos um ar gelado. A porta dos fundos estava aberta, batendo na parede. A cama do Theo estava vazia. Os chinelos estavam ao lado, e a vassoura tinha sumido."],
+["I ran out of the bakery, past the bank, across the square and down to the river. The water was brown and high. Theo was there in his pajamas. He was pulling at the old green boat that stands outside the museum, but the chain held it.","Saí correndo da padaria, passei pelo banco, atravessei a praça e desci até o rio. A água estava marrom e alta. O Theo estava lá, de pijama. Puxava o velho barco verde que fica na frente do museu, mas a corrente o segurava."],
+["\"The boy's on the roof!\" he shouted. \"I told him one more trip!\"","\"O menino está no telhado!\", ele gritou. \"Eu disse a ele: mais uma viagem!\""],
+["I couldn't pull him away. He was too strong. So I took out the paper bag, and I called the number. It rang six times.","Não consegui tirá-lo dali. Ele era forte demais. Então peguei o saco de papel e liguei para o número. Tocou seis vezes."],
+["I told Daniel where we were. There was a long quiet. Then I put the phone next to Theo's ear.","Contei ao Daniel onde a gente estava. Houve um longo silêncio. Aí encostei o telefone no ouvido do Theo."],
+["I couldn't hear much through the rain. I heard Theo say, \"Who?\" Later he said, \"Are you wet?\" Then he listened, and his hands came off the boat. He sat down on the ground, in the water, and held the phone with both hands.","Não dava para ouvir muito com a chuva. Ouvi o Theo dizer: \"Quem?\" Depois disse: \"Você está molhado?\" Então ficou escutando, e as mãos dele soltaram o barco. Sentou no chão, dentro da água, e segurou o telefone com as duas mãos."],
+["\"He's off the roof,\" he told me. He said it again to Mrs. Carter, who was coming slowly across the square with his coat. \"Ruth. The boy's off the roof.\"","\"Ele saiu do telhado\", ele me contou. Repetiu para a sra. Carter, que vinha devagar pela praça com o casaco dele. \"Ruth. O menino saiu do telhado.\""],
+["He remembered her name. She stopped in the middle of the rain and couldn't walk any more.","Ele se lembrou do nome dela. Ela parou no meio da chuva e não conseguiu mais andar."]
+],
+"words":[
+["storm","tempestade","very bad weather with strong wind and rain"],
+["coins","moedas","money made of metal"],
+["slippers","chinelos","soft shoes that you wear at home"],
+["chain","corrente","a line of metal rings that holds things"],
+["shouted","gritou","said something very loudly"],
+["ear","ouvido, orelha","you hear with it"]
+],
+"quiz":[
+["When did Mrs. Carter find the box?",["A month after the flood","On the night of the flood","A few days ago"],"Quando a sra. Carter achou a caixa?",3],
+["Why was it so hard for her to tell the truth?",["She was the first who said that he took it","She spent all the money on the bakery","She thought that Theo took the money"],"Por que foi tão difícil para ela contar a verdade?",3],
+["Why did Theo go to the river?",["He thought that he had to save the boy","He wanted to see the new museum","He was looking for his slippers"],"Por que o Theo foi até o rio?",9],
+["How did Omar get Theo away from the boat?",["He let him hear Daniel on the phone","He pulled him very hard by the arm","He broke the chain with the broom"],"Como o Omar tirou o Theo de perto do barco?",12],
+["Why does Mrs. Carter stop in the rain?",["Theo says her name","Theo takes her coat","Daniel calls her phone"],"Por que a sra. Carter para na chuva?",14]
+],
+"next":["Will Daniel come to Millport?","O Daniel vai vir para Millport?"]
+}
 }

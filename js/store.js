@@ -1,6 +1,6 @@
 // Progress lives only in this browser (localStorage).
 const KEY = 'outloud';
-const empty = { age: null, help: true, level: null, steps: {}, words: {}, days: {}, clips: {}, voiceOk: false };
+const empty = { age: null, help: true, sounds: true, level: null, steps: {}, words: {}, days: {}, clips: {}, texts: {}, voiceOk: false };
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { /* no storage: the course still works, progress is not kept */ }
 export const state = { ...empty, ...saved };
@@ -15,7 +15,19 @@ globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue)
 // Is this file really a copy of somebody's progress?
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
 export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every(k => isMap(c[k])) && [...Object.values(c.steps), ...Object.values(c.days)].every(isMap) && Object.values(c.clips).every(Array.isArray)
+  && (c.texts === undefined || (isMap(c.texts) && Object.values(c.texts).every(t => isMap(t) && typeof t.text === 'string' && Array.isArray(t.notes))))   // older copies have no texts
   && Object.values(c.words).every(w => Array.isArray(w) && w.length === 2 && w.every(Number.isFinite)) && [null, 'kid', 'teen', 'adult'].includes(c.age) && (c.level === null || /^[abc][12]$/.test(c.level));
+
+// Takes the progress from a saved copy. Each browser asks again before it sends a voice, so that answer stays out.
+export async function loadCopy(file) {
+  try {
+    const copy = JSON.parse(await file.text());
+    if (!isCopy(copy)) return false;
+    for (const k of Object.keys(state)) if (k in copy && k !== 'voiceOk') state[k] = copy[k];
+    save();
+    return true;
+  } catch { return false; }
+}
 
 export const today = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
 
@@ -39,14 +51,14 @@ export function streak(days, now = today()) {
   return n;
 }
 
-// kind says what was practised today: step, review, video or talk.
-export function finishStep(unit, step, score, kind = 'step') {
+// kinds say what was practised today: step, lesson, review, video or talk.
+export function finishStep(unit, step, score, ...kinds) {
   if (unit) {
     const u = (state.steps[unit] ??= {});
     u[step] = Math.max(u[step] ?? 0, score);
   }
   const d = (state.days[today()] ??= {});
-  d[kind] = (d[kind] ?? 0) + 1;
+  for (const kind of kinds) d[kind] = (d[kind] ?? 0) + 1;
   save();
 }
 

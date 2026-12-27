@@ -1,0 +1,279 @@
+{
+"id":"b2-test",
+"voices":{"fm":"maya"},
+"listening":[
+{
+"kind":"conversation at home",
+"title":"Forty dollars on the stairs",
+"intro":["Nina has bought a second-hand sofa, and Sam is helping her carry it home. Find out what goes wrong.","A Nina comprou um sofá usado, e o Sam está ajudando a levá-lo para casa. Descubra o que dá errado."],
+"people":{"Nina":"nina","Sam":"sam"},
+"lines":[
+["Nina","Okay, lift on three. One, two... Sam, you said on three!",""],
+["Sam","I did lift on three. It just didn't go anywhere. I think your sofa's stuck.",""],
+["Nina","It can't be stuck. I measured the front door twice.",""],
+["Sam","And the stairs?",""],
+["Nina","What about the stairs?",""],
+["Sam","Nina. There's a corner. Sofas don't bend.",""],
+["Nina","Well, the man I bought it from told me it'd been up three floors before. He was very clear about that.",""],
+["Sam","He also sold it to you for forty dollars. Didn't that make you wonder?",""],
+["Nina","I thought I was being lucky! It's real leather. I saw the picture, I loved it, I paid.",""],
+["Sam","On a whim.",""],
+["Nina","On a very good whim. Can you try standing it on one end?",""],
+["Sam","I can try. Hold the bottom. No, the other bottom. Careful with the wall!",""],
+["Nina","Oh no. Was that there already?",""],
+["Sam","That long black line? No. That's brand new. We made that together.",""],
+["Nina","My landlady's going to kill me. She only painted this hallway in the spring.",""],
+["Sam","Look, I hate to bring it up, but my class starts at seven.",""],
+["Nina","You said you had all afternoon!",""],
+["Sam","I did have all afternoon. It's six fifteen. We've been on this step since half past four.",""],
+["Nina","Fine. What if we take the legs off?",""],
+["Sam","We took the legs off an hour ago. You put them in your backpack.",""],
+["Nina","Right. So I did. Then it's the door at the top. We could take that off its hinges.",""],
+["Sam","The door isn't the problem! We can't even reach the door. The sofa's in the way.",""],
+["Nina","So what do you suggest?",""],
+["Sam","Honestly? Call the guy and ask if he'll take it back.",""],
+["Nina","I'd rather not. I'd have to admit I didn't measure.",""],
+["Sam","I'd rather you admitted it than left me under this thing all night.",""],
+["Nina","Okay, okay. I'm texting him. \"Hi, are you sure this sofa went up three floors? We're stuck on the second.\"",""],
+["Sam","Ask him which building. I bet it was one with a huge elevator.",""],
+["Nina","He's typing. Wow, that's fast. \"Totally sure. It lived in apartment three oh two on River Street for five years.\"",""],
+["Sam","River Street. Isn't that...",""],
+["Nina","That's here. That's my apartment. He must have lived there before me.",""],
+["Sam","So it's been inside your place. Then how on earth did he get it in?",""],
+["Nina","Hang on, there's more. \"It never fit on the stairs. It went through the big window. You'll need a rope.\"",""],
+["Sam","You've just paid forty dollars to take his sofa back home for him.",""],
+["Nina","He's still typing. \"Don't buy a rope. I left mine in your hall closet. You're welcome.\"",""],
+["Sam","The blue one? You told me you had no idea what it was for.",""],
+["Nina","I've been drying my towels on it since October.",""],
+["Sam","Well, take the towels down. I can miss the first half of class. I'm not missing this.",""]
+],
+"gist":[
+["What is the main problem?",["The sofa can't get past a turn in the stairs.","The sofa is too wide for Nina's front door.","The sofa was damaged before Nina got it."],"Qual é o problema principal?"],
+["What does Nina find out at the end?",["The sofa used to be in her own apartment.","The seller lives in the same building now.","The sofa belongs to the woman who owns the building."],"O que a Nina descobre no final?"]
+],
+"detail":[
+["What did Nina check before moving the sofa?",["How wide the front door was","How narrow the stairs were","How heavy the sofa was"],"O que a Nina conferiu antes de levar o sofá?",2,6],
+["Why did Nina buy the sofa?",["She liked the photo and felt lucky at that price.","Sam told her that forty dollars was a bargain.","She needed something quickly for a visitor."],"Por que a Nina comprou o sofá?",7,10],
+["What happens when they stand the sofa on one end?",["It leaves a long black mark on the wall.","It slips and lands right on Sam's foot.","The landlady comes out and tells them off."],"O que acontece quando eles colocam o sofá em pé?",11,14],
+["What is Sam worried about?",["Getting to his class on time","Hurting his back on the step","Paying for the paint on the wall"],"Com o que o Sam está preocupado?",15,19],
+["Why doesn't Nina want to contact the seller at first?",["She'd have to say that she hadn't measured.","She has already tried and he didn't answer.","She's sure he would only laugh at her."],"Por que no começo a Nina não quer falar com o vendedor?",22,26],
+["How is the sofa supposed to get into the apartment?",["Through a window, pulled up with a rope","Up the stairs, without the door at the top","In the elevator of the building next door"],"Como o sofá deve entrar no apartamento?",28,34]
+],
+"catch":[
+[1,"didn't go anywhere"],
+[7,"sold it to you"],
+[14,"going to"],
+[24,"I'd have to"],
+[33,"You've just paid"],
+[36,"I've been drying"]
+]
+},
+{
+"kind":"talk to visitors",
+"title":"Close your eyes",
+"intro":["A man who makes the sounds for movies is showing some visitors around his studio. Find out how he does it, and what he has never told anyone.","Um homem que faz os sons de filmes está mostrando o estúdio a alguns visitantes. Descubra como ele faz isso e o que ele nunca contou a ninguém."],
+"people":{"Sound artist":"walter"},
+"lines":[
+["Sound artist","Come in, come in, and watch the cables. Before I say anything else, close your eyes. All of you. Yes, you too, sir.",""],
+["Sound artist","What can you hear? Rain? Heavy rain, on a roof? Okay, open them.",""],
+["Sound artist","It's bacon. Don't look so upset. It's three strips of bacon in a very old pan, and it rains better than real rain does.",""],
+["Sound artist","I've tried real rain. I once stood out in a storm with a microphone, and it sounded like, um, like somebody typing.",""],
+["Sound artist","My job is to add the noises after the movie's been shot. On set they care about one thing, the actors' voices. Pretty much everything else disappears.",""],
+["Sound artist","So I sit here watching the screen, and I walk when the actor walks. I've got, what, thirty pairs of shoes? Most of them don't even fit me.",""],
+["Sound artist","I walk like a queen, I walk like a tired waiter. My wife says the only walk I can't do is a quick one to take out the trash.",""],
+["Sound artist","Now, horses. Two cups. I know, you've heard that one. But listen. On the table, it's just a man with two cups.",""],
+["Sound artist","In this box of sand, though, with a bit of dry grass in it... hear that? Now he's going somewhere. The cups are only half of it.",""],
+["Sound artist","Young lady, you want to try? Go ahead. No, no, slower. A horse has four legs, and yours seems to have seven.",""],
+["Sound artist","Better! See, the hard part isn't finding the thing. It's the timing. If the hoof lands a tiny bit late, people won't know what's wrong, but they'll stop believing you.",""],
+["Sound artist","And that's the funny thing about this work. If I do it well, nobody notices I've been there. My best reviews are no reviews at all.",""],
+["Sound artist","Except once. You've all seen A Window in April, haven't you? Sure you have. Rosa stands at the window, it's pouring, and he's just driven away.",""],
+["Sound artist","She doesn't say a word. And very quietly, under the rain, you hear her sniff. Just once.",""],
+["Sound artist","People have written pages about that sniff. One man called it the most honest moment in the history of movies. My neighbor says she cries every single time.",""],
+["Sound artist","Well. The actress never sniffed. She stood there perfectly dry, probably thinking about lunch.",""],
+["Sound artist","I had a terrible cold that week. I was frying my rain, I leaned over the pan, and, you know... I sniffed. Right into the microphone.",""],
+["Sound artist","I meant to cut it out. I was about to, honestly, but the director walked in, heard it, and got all emotional. \"Who did that?\" he said. \"It's perfect.\"",""],
+["Sound artist","And what was I supposed to say? \"Me, and I need a tissue\"? So I said, \"I worked very hard on it.\"",""],
+["Sound artist","I've kept quiet for twenty years. I'm telling you because you seem like nice people, and because nobody's going to believe you anyway.",""],
+["Sound artist","Right. Who wants to make snow? It's in that bag, and please, please don't open it.",""]
+],
+"gist":[
+["What is the man mainly showing his visitors?",["How sounds are made and added to a movie","How actors learn to speak more clearly","How a director chooses music for a scene"],"O que o homem está mostrando principalmente aos visitantes?"],
+["What is the truth about the famous moment in A Window in April?",["A sound he made by accident was left in.","A sound he planned for weeks was cut out.","The actress was really upset about something."],"Qual é a verdade sobre o momento famoso de A Window in April?"]
+],
+"detail":[
+["Why does he use bacon instead of real rain?",["Real rain didn't sound like rain when he recorded it.","Real storms are too rare for him to wait for one.","His microphone stopped working once it got wet."],"Por que ele usa bacon em vez de chuva de verdade?",2,3],
+["Why does he have to add noises after the movie is shot?",["Filming concentrates on getting what the actors say.","The actors move too quietly while they are acting.","The director only decides later which scenes to keep."],"Por que ele precisa acrescentar ruídos depois da filmagem?",4,6],
+["What makes the two cups sound like a horse that's really going somewhere?",["Hitting them on sand mixed with some dry grass","Hitting them on the table as fast as possible","Using two cups that are made of different things"],"O que faz as duas xícaras soarem como um cavalo andando de verdade?",7,8],
+["According to him, what is the difficult part of the job?",["Making each sound at exactly the right moment","Finding an object that makes the right noise","Getting good reviews from people in the business"],"Segundo ele, qual é a parte difícil do trabalho?",9,11],
+["Why didn't he cut the sniff out?",["The director loved it before he had removed it.","He didn't notice it until the movie was in theaters.","The actress asked him to leave it where it was."],"Por que ele não cortou a fungada?",16,18],
+["Why does he feel safe telling the visitors his secret?",["He doubts anyone would believe them if they told.","He has asked them all to sign a promise first.","The director has already told the story to others."],"Por que ele se sente seguro contando o segredo aos visitantes?",19,19]
+],
+"catch":[
+[4,"movie's been shot"],
+[5,"don't even fit"],
+[7,"you've heard that"],
+[11,"I've been there"],
+[17,"was about to"],
+[18,"was I supposed to"]
+]
+}
+],
+"reading":{
+"kind":"feature article",
+"title":"Seven minutes ahead",
+"voice":"walter",
+"text":[
+["For as long as anyone in Port Ellis can remember, the clock on the old customs house has been seven minutes fast. Nobody knows exactly why. Some say that a man who looked after it set it that way after missing his own wedding. Others blame the salt air. Mrs. Helen Turner, who has sold newspapers underneath it since 1987, has a simpler theory: \"Somebody made a mistake and was too proud to admit it.\"",""],
+["This spring, the mistake became a public question. Paul Evans, a newly elected member of the town council, had moved to Port Ellis only a year before. On his second morning in the job, he looked up, saw that he was late for a meeting, ran all the way up the hill and arrived out of breath, with several minutes to spare. He did not find this funny. \"A public clock makes a promise,\" he told the local paper. \"Ours has been breaking it every day for decades.\"",""],
+["His proposal was modest: repair the clock, which had not been properly examined in years, and set it to the correct time. The repair would cost about nine hundred dollars, and he expected the council to approve it in five minutes. Instead, the debate lasted three months, and at one meeting there were not enough chairs.",""],
+["It turned out that half the town had been relying on those seven minutes. Parents said it was the only reason their children got to school. The owner of the fish shop said he had built his whole day around it. A retired nurse explained that she knew perfectly well the clock was fast, but hurried whenever she saw it anyway. \"My head knows,\" she said. \"My legs don't.\"",""],
+["Mr. Evans's supporters were fewer, but they were just as passionate. Visitors, they pointed out, have no idea about the local custom. Last summer a couple left a restaurant halfway through their meal because they believed they were about to miss the last ferry. They spent the next ten minutes on an empty pier, holding two boxes of cold noodles.",""],
+["In June the council decided to hold a poll. Residents could choose between the right time and the old time. Posters appeared in windows. A baker sold cookies shaped like clocks, with the hands in two different positions, and reported that the fast ones sold twice as well. Mrs. Turner refused to take a side, although she did hang a second clock on her stall, showing the correct time, \"for people who like that sort of thing.\"",""],
+["The result was not close. Out of nearly two thousand votes, more than seventy percent were for keeping the clock fast. Mr. Evans accepted defeat politely. He asked only for one thing: a small brass sign under the clock, saying that it is seven minutes ahead. The council agreed, and the sign was made. It was fixed to the wall at a height where, so far, only a very tall person or a child on someone's shoulders can read it.",""],
+["That would have been the end of the story. However, in August the ferry company announced a new timetable. Passengers, it explained, could no longer agree on what time it was, and many of them wanted to discuss it with the crew. After months of listening to both sides, the company had found its own solution. From the first of September, every boat would go by the old clock and leave seven minutes earlier than before.",""],
+["In other words, people who follow the old clock are now exactly on time, and have no minutes to spare at all. Mr. Evans says he has no comment. Mrs. Turner has taken down her second clock. \"I never thought anyone would actually do something about it,\" she said. \"Not about the wrong thing, anyway.\"",""]
+],
+"gist":[
+["What is the article mainly about?",["A town's argument over a clock that shows the wrong time","A new council member's plan to repair an old building","A ferry company's trouble with passengers who don't pay"],"Sobre o que é principalmente a matéria?"],
+["What is surprising about the end?",["The town keeps its fast clock but loses the extra minutes.","The clock is repaired although most people voted against it.","The council member changes his mind and likes the old time."],"O que surpreende no final?"]
+],
+"detail":[
+["What does Mrs. Turner think caused the problem?",["An error that nobody wanted to own up to","The salt in the air near the water","A man who missed his own wedding"],"O que a sra. Turner acha que causou o problema?",0],
+["Why was Mr. Evans annoyed on his second morning?",["He had rushed although he wasn't really late.","He had missed a meeting because of the clock.","He had been laughed at by the local paper."],"Por que o sr. Evans ficou irritado na segunda manhã?",1],
+["What does the retired nurse mean by \"My legs don't\"?",["She still rushes, although she knows the truth.","She is too tired to walk up the hill now.","She can't remember how fast the clock is."],"O que a enfermeira aposentada quer dizer com My legs don't?",3],
+["Why did the couple end up on an empty pier?",["They thought they had less time than they did.","They had arrived after the last boat had left.","They had read an old timetable at a restaurant."],"Por que o casal acabou num píer vazio?",4],
+["What is the problem with the brass sign?",["Most people can't easily read it.","It shows the wrong number of minutes.","It was never put up on the wall."],"Qual é o problema da placa de latão?",6],
+["Why did the ferry company change its timetable?",["It was tired of arguments caused by the two times.","It wanted to support the result of the poll.","It needed more time for each trip across the water."],"Por que a empresa de balsas mudou o horário?",7],
+["Mrs. Turner says somebody did something about \"the wrong thing\". What was changed?",["The new ferry timetable","The second clock on her stall","The small brass sign"],"A sra. Turner diz que alguém resolveu mexer na coisa errada. O que foi mudado?",8]
+],
+"truth":[
+["Mr. Evans grew up in Port Ellis.","","false","He had moved there only a year before."],
+["The council discussed the proposal for much longer than Mr. Evans had expected.","","true","He expected five minutes; the debate lasted three months."],
+["Mrs. Turner voted to keep the clock fast.","","not said","She refused to take a side in public, and the text says nothing about her vote."],
+["Most of the people who voted wanted the correct time.","","false","More than seventy percent were for keeping the clock fast."],
+["The cookies showing the fast time were more popular than the others.","","true","The baker reported that the fast ones sold twice as well."]
+],
+"guess":[
+["out of breath",1,["breathing hard after hurrying","carrying very heavy bags","in a very bad temper"]],
+["modest",2,["small and simple","very expensive","hard to explain"]],
+["relying on",3,["depending on","complaining about","laughing at"]],
+["pointed out",4,["mentioned as a fact","asked in an angry way","refused to believe"]]
+]
+},
+"writing":{
+"kind":"email (backing out of a promise)",
+"title":["I can't do it after all","No fim das contas, não vou poder"],
+"correct":[
+["Please let me know until Friday who will paint the sets.",["Please let me know by Friday who will paint the sets.","Please let me know before Friday who will paint the sets.","Please let me know by Friday who's going to paint the sets."],"Para um prazo (no máximo até sexta) usamos by. Until é para algo que continua até aquele momento."],
+["Our coach suggested me to write to you.",["Our coach suggested that I write to you.","Our coach suggested that I should write to you.","Our coach suggested I write to you.","Our coach suggested I should write to you.","Our coach suggested writing to you.","Our coach suggested that I wrote to you.","Our coach suggested I wrote to you.","Our coach suggested to me that I write to you.","Our coach suggested to me that I should write to you.","Our coach advised me to write to you.","Our coach told me to write to you.","Our coach recommended that I write to you.","Our coach recommended I write to you."],"Suggest não aceita pessoa seguida de to: suggested that I apply."],
+["You must wondered why I missed the meeting.",["You must have wondered why I missed the meeting.","You must've wondered why I missed the meeting.","You must be wondering why I missed the meeting.","You must have been wondering why I missed the meeting.","You may have wondered why I missed the meeting.","You might have wondered why I missed the meeting.","You've probably wondered why I missed the meeting.","You have probably wondered why I missed the meeting.","You probably wondered why I missed the meeting."],"Para deduzir algo sobre o passado: must have mais o particípio."],
+["I'm looking forward to hear from you.",["I'm looking forward to hearing from you.","I am looking forward to hearing from you.","I look forward to hearing from you."],"Em look forward to, o to é preposição, então o verbo leva -ing."],
+["Could you give me an advice about the form?",["Could you give me some advice about the form?","Could you give me advice about the form?","Could you give me a piece of advice about the form?","Could you give me some advice on the form?","Could you give me advice on the form?","Could you give me a bit of advice about the form?","Could you give me some advice with the form?","Could you give me a piece of advice on the form?","Could you give me any advice about the form?"],"Advice não se conta em inglês: some advice ou a piece of advice."],
+["They gave us a three-weeks deadline.",["They gave us a three-week deadline.","They gave us a deadline of three weeks.","They gave us a three week deadline."],"Quando um número e um substantivo vêm antes de outro substantivo, o primeiro substantivo fica no singular: a three-week deadline."]
+],
+"change":[
+{
+"do":["Report the three sentences with apologize, admit and refuse, in this order.","Conte o que cada pessoa disse, usando apologize, admit e refuse, nesta ordem."],
+"items":[
+["\"I'm sorry I replied so late,\" she said.",["She apologized for replying so late.","She apologized for having replied so late.","She apologised for replying so late.","She apologized for replying late.","She apologized to me for replying so late.","She apologized for her late reply."]],
+["\"I lost your form,\" he said.",["He admitted losing my form.","He admitted having lost my form.","He admitted that he had lost my form.","He admitted he had lost my form.","He admitted that he lost my form.","He admitted he lost my form.","He admitted to losing my form.","He admitted to having lost my form.","He admitted having lost the form.","He admitted losing your form.","He admitted that he lost the form.","He admitted he lost the form.","He admitted losing the form.","He admitted that he had lost the form.","He admitted he had lost the form."]],
+["\"No, I won't sign it,\" the manager said.",["The manager refused to sign it.","The manager refused to sign.","He refused to sign it.","She refused to sign it."]]
+]
+},
+{
+"do":["Join the two sentences with whose, when or which is why.","Junte as duas frases com whose, when ou which is why."],
+"items":[
+["Mr. Baker was my coach. His advice changed my plans.",["Mr. Baker, whose advice changed my plans, was my coach.","Mr. Baker was my coach whose advice changed my plans.","Mr. Baker was my coach, whose advice changed my plans.","My coach was Mr. Baker, whose advice changed my plans."]],
+["I'll never forget the summer. I started at your shop then.",["I'll never forget the summer when I started at your shop.","I will never forget the summer when I started at your shop."]],
+["The show is in May. That's the reason I'm writing now.",["The show is in May, which is why I'm writing now."]]
+]
+}
+],
+"plan":[
+["What did you promise to do, and for whom?","O que você prometeu fazer, e para quem?"],
+["Why can't you do it now? Say it in one or two sentences.","Por que não vai poder agora? Diga em uma ou duas frases."],
+["What have you already done?","O que você já fez?"],
+["Who or what could replace you, and how can you help?","Quem ou o que poderia substituir você, e como você pode ajudar?"]
+],
+"task":["You promised to do something important for a group: a school project, a team, an event or a job. Now you can't. Write an email to the person in charge: say it clearly, explain without making excuses, say what is already done and suggest who or what can replace you.","Você prometeu fazer algo importante para um grupo: um trabalho da escola, um time, um evento ou um emprego. Agora não vai poder. Escreva um e-mail ao responsável: diga isso com clareza, explique sem arrumar desculpas, conte o que já está feito e sugira quem ou o que pode substituir você."],
+"length":[140,190],
+"use":["I was supposed to","I'm afraid","already","instead","sorry"],
+"check":[
+["Can the reader tell in the first two sentences that you can't do it?","Dá para entender nas duas primeiras frases que você não vai poder?"],
+["Is the reason short and honest, without a list of excuses?","O motivo é curto e sincero, sem uma lista de desculpas?"],
+["Did you apologize once, and not in every paragraph?","Você pediu desculpa uma vez, e não em todo parágrafo?"],
+["Is it clear what is finished and what still has to be done?","Está claro o que já está pronto e o que ainda falta?"],
+["Did you offer a real replacement and some help with the change?","Você ofereceu uma substituição de verdade e alguma ajuda na troca?"]
+],
+"sample":"Dear Mrs. Parker,\n\nI'm afraid I can't run the Saturday story hour at the library this year. I know I was supposed to start in three weeks, so I wanted to tell you right away.\n\nMy mother has a new job that includes Saturdays, so I'll be looking after my little brother at home. He's ten months old and likes eating books, so bringing him isn't a good idea. I'm really sorry.\n\nHere is where things are. I've already chosen the books for the first two months, made the sign-up list (fourteen children so far) and written to their parents about the time and the room. None of them knows about the change yet.\n\nMy classmate Rita would be happy to do it instead. She's patient, she's free on Saturdays and, to be honest, her wolf voice is much better than mine. I could meet her this week and give her my folder with all my notes. And I can still make the posters in the evenings.\n\nWould you like to talk to her first?\n\nBest wishes,\nLucas Silva",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Somebody else's cake","O bolo de outra pessoa"],
+"partner":"grace",
+"name":"Baker",
+"place":["You're at a bakery to pick up the cake you ordered for your friend Julia's birthday. The party starts in two hours.","Você está numa confeitaria para buscar o bolo que encomendou para o aniversário da Julia, sua amiga. A festa começa em duas horas."],
+"goal":["Sort out the mistake and leave with something for the party, at a fair price.","Resolva o engano e saia com algo para a festa, por um preço justo."],
+"turns":[
+["Hiya! Picking up? Here we are: one lemon cake, with \"Happy Retirement, Oscar\" on the top.","",["Say this isn't yours, and what you ordered.",""],"Sorry, I don't think that's mine. I ordered a chocolate cake for a birthday.",""],
+["Oh dear. Have you got anything that shows what you asked for, and when?","",["Say what proof you have.",""],"Yes, I've got the receipt on my phone. I ordered it on Monday and paid half.",""],
+["Right, I've found your order in the book. Chocolate, today. I'm afraid someone must have taken yours this morning.","",["React, and ask what she can do before the party.",""],"Oh no, the party's in two hours. Is there any way you could make another one?",""],
+["Let me think. A new one takes four hours, what with baking and cooling. Is two hours really all you've got?","",["Explain why you can't wait, and suggest another solution.",""],"I'm afraid so. People are coming at five. Do you have a ready-made cake you could decorate?",""],
+["Here's what I've got ready: one plain vanilla cake. But you did want chocolate, didn't you?","",["Accept it, but ask for one change to make it better.",""],"Vanilla's fine if you can put chocolate on top and write my friend's name on it.",""],
+["I can do that. Now, what about the writing on top? I don't want a second mistake today.","",["Give the message and make sure she gets it right.",""],"Please write \"Happy Birthday, Julia\". That's J, U, L, I, A. Could you read it back to me?",""],
+["There, written down and checked, letter by letter. Now, vanilla's the same price as chocolate, so there's just the other half to pay.","",["Say politely why you should pay less.",""],"To be honest, I don't think that's fair. It isn't what I asked for, and the mistake wasn't mine.",""],
+["No, you're right. What would you say is fair?","",["Make an offer and say when you'll come back.",""],"How about we call it even with what I've already paid? I can come back at half past four.",""]
+],
+"end":["Oh, go on, that's fair. I'll have it ready, and I'll throw in the candles. Now I'd better ring Oscar.",""]
+},
+{
+"title":["The last interview","A última entrevista"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["It's your speaking interview at the end of the course. Dr. Nair, a friendly examiner, has her notes and a cup of tea.","É a sua entrevista oral no fim do curso. A Dra. Nair, uma examinadora simpática, está com as anotações e uma xícara de chá."],
+"goal":["Talk about your life, plans and opinions, and give reasons and examples.","Fale sobre sua vida, seus planos e opiniões, com motivos e exemplos."],
+"turns":[
+["Come in, sit down. Let's start gently. What does an ordinary weekday look like for you?","",["Describe your day.",""],"I get up at six thirty, I have classes in the morning, and in the afternoon I usually help out at home.",""],
+["And what did you use to do as a child that you don't do anymore?","",["Talk about an old habit.",""],"My cousins and I would play soccer in the street until it got dark. I haven't done that for years.",""],
+["Lovely. Now, what have you found hardest about learning English?","",["Name one difficulty and say what you do about it.",""],"Understanding people when they talk fast. I've been listening to podcasts, and it's slowly getting easier.",""],
+["I'm so sorry, I've just spilled tea all over my notes. Could you tell me that last part again?","",["Repeat your idea in other words.",""],"No problem. What I meant was that fast speech is hard for me, so I practice by listening every day.",""],
+["Thank you, I've got it now. Where do you think you're likely to be in five years?","",["Talk about your plans.",""],"I'm likely to be working in health care, hopefully as a nurse. I might still be living in my hometown.",""],
+["Was there ever a plan you were really sure about, and then changed?","",["Tell her about a change of plan.",""],"Yes, I was going to study law, but I volunteered at a clinic for a summer and changed my mind.",""],
+["Some people say everyone should live abroad for a year. Where do you stand?","",["Give your opinion with a reason, and one point against it.",""],"I'd say it's a great experience because you grow up fast, but not everyone can afford it.",""],
+["Last one, and it's a big one. What would you change about the way schools teach, if you could?","",["Suggest one change and explain what would happen.",""],"I'd give students more projects with real problems. They'd probably remember much more and feel less bored.",""]
+],
+"end":["That's a thoughtful answer to finish on. Well done. Now I'd better go and dry these notes.",""]
+}
+],
+"fluency":{
+"questions":[
+["Have you ever had to apologize for something you didn't do?","","Yes, for a broken window. My brother denied it, so I got the blame.",""],
+["Is there a decision you made on a whim and don't regret?","","Joining a dance class. I only went because a friend needed company.",""],
+["What's bound to happen at your home this weekend?","","Somebody's bound to complain about the dishes, and it probably won't be me.",""],
+["What's something at home that got broken recently?","","The fan got knocked off the table. It still works, but it sounds like a truck.",""],
+["What's the kindest thing you were told as a child?","","My aunt told me I asked good questions. I've been asking them ever since.",""],
+["Would you rather people told you the truth about a bad haircut, or not?","","I do want the truth, but I'd rather they waited a few days.",""],
+["What would you like to cut down on?","","Screen time at night. I keep saying one more video and then it's midnight.",""],
+["Is there a place where you never know how to behave?","","Very fancy restaurants. I just watch what everybody else does with the forks.",""]
+],
+"talk":{
+"topic":["A time somebody trusted me with something important","Uma vez em que me confiaram algo importante"],
+"points":[
+["What you were trusted with, and by whom","O que confiaram a você, e quem foi"],
+["Why it mattered","Por que era importante"],
+["What almost went wrong","O que quase deu errado"],
+["How it ended and what you think now","Como terminou e o que você pensa hoje"]
+],
+"useful":[
+["I was supposed to...","Eu tinha que..."],
+["The last thing they said was...","A última coisa que me disseram foi..."],
+["I was about to give up when...","Eu estava quase desistindo quando..."],
+["It must have been...","Deve ter sido..."],
+["Looking back, ...","Olhando para trás, ..."]
+],
+"model":"When I was fifteen, my neighbor asked me to look after her plants for a month. It doesn't sound like much, but there were about forty of them, and one was a lemon tree that her late husband had planted. She gave me a key and two pages of instructions. I had it all in black and white, so what could go wrong? After two weeks the lemon tree started dropping leaves, and I panicked. I'd been watering it every single day, as if it were lettuce. Then I read the second page properly. Once a week, it said. I stopped, moved it into the sun and waited. I was too embarrassed to tell anyone. By the time she came back, there were new leaves. I admitted everything, and she just laughed, because she'd done the same thing herself. Looking back, I should've just read both pages.",
+"modelPt":""
+}
+}
+}

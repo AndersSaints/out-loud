@@ -1,561 +1,768 @@
 {
-  "id": "c2-10",
-  "can": [
-    [
-      "explain a word that has no translation",
-      "explicar uma palavra que não tem tradução"
-    ],
-    [
-      "interpret between two people without losing the feeling",
-      "interpretar entre duas pessoas sem perder o sentimento"
-    ],
-    [
-      "say Brazilian names so foreigners understand them",
-      "dizer nomes brasileiros de um jeito que estrangeiros entendam"
-    ]
-  ],
-  "words": [
-    [
-      "untranslatable",
-      "intraduzível",
-      "Some jokes are untranslatable because they depend on sound.",
-      "impossible to put into another language"
-    ],
-    [
-      "translate as",
-      "traduzir como",
-      "I'd translate \"cafuné\" as running fingers through hair.",
-      "give as the meaning in another language"
-    ],
-    [
-      "lost in translation",
-      "perdido na tradução",
-      "The poem's rhythm got lost in translation.",
-      "missing after changing languages"
-    ],
-    [
-      "convey",
-      "transmitir",
-      "It's hard to convey warmth in a short email.",
-      "communicate a feeling or idea"
-    ],
-    [
-      "equivalent",
-      "equivalente",
-      "English has no exact equivalent of \"bom apetite\".",
-      "something that means the same"
-    ],
-    [
-      "literal",
-      "literal",
-      "The literal meaning is \"little way\", but that misses a lot.",
-      "word for word"
-    ],
-    [
-      "interpret",
-      "interpretar (entre línguas)",
-      "My daughter had to interpret for us at the bank.",
-      "translate spoken words for people"
-    ],
-    [
-      "bilingual",
-      "bilíngue",
-      "Their children are bilingual and argue in two languages.",
-      "speaking two languages well"
-    ],
-    [
-      "false friend",
-      "falso cognato",
-      "\"Parents\" is a false friend: it isn't \"parentes\".",
-      "a word that looks similar but means something else"
-    ],
-    [
-      "loosely",
-      "sem rigor, mais ou menos",
-      "Loosely translated, it means \"don't worry\".",
-      "not exactly"
-    ],
-    [
-      "capture",
-      "captar, traduzir bem",
-      "No photo can capture the smell of that market.",
-      "show or express something fully"
-    ],
-    [
-      "the gist",
-      "a ideia geral",
-      "I don't speak Italian, but I got the gist.",
-      "the general meaning"
-    ],
-    [
-      "paraphrase",
-      "dizer com outras palavras",
-      "Let me paraphrase: he wants us to leave.",
-      "say the same thing in other words"
-    ],
-    [
-      "gloss over",
-      "passar por cima",
-      "The guide tends to gloss over the sad parts.",
-      "mention quickly to avoid detail"
-    ],
-    [
-      "in the same vein",
-      "na mesma linha",
-      "In the same vein, she told another story about goats.",
-      "in a similar way or style"
-    ],
-    [
-      "carry weight",
-      "ter peso",
-      "At home, my grandmother's opinion carries weight.",
-      "be important or influential"
-    ],
-    [
-      "rooted in",
-      "com raízes em",
-      "The custom is rooted in farm life.",
-      "coming originally from"
-    ],
-    [
-      "second-guess",
-      "duvidar (da própria escolha)",
-      "Don't second-guess yourself. Your first answer was right.",
-      "doubt a decision after making it"
-    ],
-    [
-      "switch back and forth",
-      "alternar",
-      "We switch back and forth between Spanish and English.",
-      "change repeatedly from one to another"
-    ],
-    [
-      "slip into",
-      "escorregar para, passar sem perceber",
-      "When he's tired, he'll slip into German.",
-      "start doing something without noticing"
-    ]
-  ],
-  "chunks": [
-    [
-      "It's the kind of thing you...",
-      "É o tipo de coisa que você..."
-    ],
-    [
-      "The closest thing would be...",
-      "O mais próximo seria..."
-    ],
-    [
-      "There's no word for it.",
-      "Não existe uma palavra para isso."
-    ],
-    [
-      "It's something like... but warmer.",
-      "É tipo... só que mais afetuoso."
-    ],
-    [
-      "Roughly speaking.",
-      "Em linhas gerais."
-    ],
-    [
-      "How do I say this in English?",
-      "Como se diz isso em inglês?"
-    ],
-    [
-      "You had to grow up with it.",
-      "Só quem cresceu com isso entende."
-    ],
-    [
-      "That's not quite what she said.",
-      "Não foi bem isso que ela disse."
-    ]
-  ],
-  "scene": {
-    "place": "The café, morning. Clara landed last night. Arthur, home from the hospital, sits across from her with a blanket. She is drinking from the cup with her name on it.",
-    "placePt": "O café, de manhã. A Clara chegou ontem à noite. O Arthur, já em casa, está sentado na frente dela com um cobertor. Ela está bebendo na xícara que tem o nome dela.",
-    "lines": [
-      [
-        "Clara",
-        "Nina, tell him... my English is asleep. Está dormindo.",
-        ""
-      ],
-      [
-        "Nina",
-        "You're doing fine. Slip into Portuguese whenever you like. I'll interpret.",
-        ""
-      ],
-      [
-        "Clara",
-        "Arthur, you are very magro. Skinny. Que saudade dessa cara feia.",
-        ""
-      ],
-      [
-        "Arthur",
-        "I caught \"skinny.\" I got the gist. What was the rest?",
-        ""
-      ],
-      [
-        "Nina",
-        "She feels saudade for your ugly face.",
-        ""
-      ],
-      [
-        "Arthur",
-        "Saudade. Is that good or bad?",
-        ""
-      ],
-      [
-        "Nina",
-        "It's untranslatable, but it's the kind of missing where you're half glad it hurts, because it was worth it.",
-        ""
-      ],
-      [
-        "Arthur",
-        "Ah. I had that. Didn't know it came with a name.",
-        ""
-      ],
-      [
-        "Clara",
-        "Tell him I did not come to marry. I came for coffee. Depois a gente dá um jeitinho.",
-        ""
-      ],
-      [
-        "Nina",
-        "She's only here for coffee. After that, we give a little way. That's the literal version, anyway.",
-        ""
-      ],
-      [
-        "Arthur",
-        "A way to what?",
-        ""
-      ],
-      [
-        "Nina",
-        "There's no equivalent. A way around whatever says you can't. I don't think I captured it.",
-        ""
-      ],
-      [
-        "Clara",
-        "Come here, seu teimoso. You need cafuné.",
-        ""
-      ],
-      [
-        "Arthur",
-        "I'm not sure I'm well enough for that.",
-        ""
-      ],
-      [
-        "Nina",
-        "Don't look so worried, Arthur. It's when you run your fingers slowly through someone's hair.",
-        ""
-      ],
-      [
-        "Arthur",
-        "My dear woman, I've had no hair for twenty years.",
-        ""
-      ],
-      [
-        "Clara",
-        "Então... the closest thing.",
-        ""
-      ],
-      [
-        "Arthur",
-        "...Nina, don't translate anything for a minute.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What does Nina say saudade is?",
-        [
-          "A missing that hurts but was worth it",
-          "A wish never to see someone again",
-          "A polite word for hello"
-        ],
-        ""
-      ],
-      [
-        "What's the problem with the cafuné?",
-        [
-          "Arthur has no hair.",
-          "Clara doesn't know the word.",
-          "The doctor has forbidden it."
-        ],
-        ""
-      ],
-      [
-        "Why does Arthur ask Nina to stop translating?",
-        [
-          "He understands what's happening without words.",
-          "She is translating badly.",
-          "He wants to sleep."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "It's the kind of…, The closest thing would be…",
-    "en": "When there is no single word, describe: It's the kind of hug you give at airports. Offer the nearest match and its limit: The closest thing would be homesickness, but it's wider. Then give an example.",
-    "pt": "Quando não há uma palavra, explique. It's the kind of... that... é \"é o tipo de... que...\". It's what you... when... descreve a situação. The closest thing would be... oferece o vizinho mais próximo, e aí você diz o que falta: but it's warmer. Repare que depois de what você põe sujeito e verbo, sem that. Um exemplo real vale mais que a definição.",
-    "table": [
-      [
-        "It's the kind of hug you give at airports.",
-        "É o tipo de abraço que se dá no aeroporto."
-      ],
-      [
-        "The closest thing would be homesickness.",
-        "O mais próximo seria saudade de casa."
-      ],
-      [
-        "It's what you say when someone sneezes.",
-        "É o que se diz quando alguém espirra."
-      ],
-      [
-        "It's like pampering, only quieter.",
-        "É como um mimo, só que mais silencioso."
-      ],
-      [
-        "It's a way of getting around a rule.",
-        "É um jeito de contornar uma regra."
-      ],
-      [
-        "There isn't really an equivalent.",
-        "Não existe bem um equivalente."
-      ]
-    ],
-    "traps": [
-      [
-        "It's when you have saudades.",
-        "It's what you feel when you miss someone and you're glad you had them.",
-        "Saudades não explica nada para quem não fala português. Descreva a situação em vez de repetir a palavra."
-      ],
-      [
-        "The more close word is \"homesick\".",
-        "The closest word is \"homesick\".",
-        "Close é curto, então o superlativo é the closest, sem more."
-      ],
-      [
-        "My English is bad, excuse any thing.",
-        "Bear with me, my English is a bit rusty.",
-        "\"Desculpa qualquer coisa\" não existe em inglês. Peça paciência de forma positiva: bear with me."
-      ]
-    ],
-    "drills": [
-      [
-        "It's the kind of food ___ makes you feel at home.",
-        [
-          "that",
-          "what",
-          "who"
-        ]
-      ],
-      [
-        "It's ___ you say when someone is about to eat.",
-        [
-          "what",
-          "that",
-          "which"
-        ]
-      ],
-      [
-        "There's no exact word for 'aconchego', but 'cozy' comes ___ to it.",
-        [
-          "closest",
-          "more close",
-          "most close"
-        ]
-      ],
-      [
-        "It's like missing someone, only ___.",
-        [
-          "sweeter",
-          "more sweet as",
-          "sweetest"
-        ]
-      ],
-      [
-        "Taking the back stairs is one way of ___ around the guard.",
-        [
-          "getting",
-          "get",
-          "got"
-        ]
-      ],
-      [
-        "Spanish has 'sobremesa', and English has no real ___ for it.",
-        [
-          "equivalent",
-          "equally",
-          "equalize"
-        ]
-      ],
-      [
-        "I'd translate it ___ \"a little way.\"",
-        [
-          "as",
-          "like of",
-          "for be"
-        ]
-      ],
-      [
-        "It's when somebody ___ your hair until you fall asleep.",
-        [
-          "strokes",
-          "stroke",
-          "stroking"
-        ]
-      ],
-      [
-        "It's hard to explain unless you ___ up with it.",
-        [
-          "grew",
-          "grow to",
-          "growing"
-        ]
-      ],
-      [
-        "___ speaking, 'oxe' means 'what on earth?'",
-        [
-          "Loosely",
-          "Loose",
-          "Looser"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Brazilian names for foreign ears",
-    "en": "Say your name and city a little slower, with one clear stress, and stop there. If it helps, give an English hint or spell it: Recife, ri-SEE-fee. Don't change your name; make it easy to catch.",
-    "pt": "Quem não conhece português se perde no nosso nasal e nas vogais reduzidas. Diga seu nome devagar, com a sílaba forte bem marcada, e faça uma pausa antes dele: My name's... Thiago. Para sons difíceis, como ão ou lh, dê uma dica ou soletre. Recife pode sair como \"ri-SI-fi\". Você não precisa inglesar o nome, só deixar fácil de pegar.",
-    "pairs": [
-      [
-        "I'm from Recife.",
-        "I'm from the reef."
-      ],
-      [
-        "My name's João.",
-        "My name's Joanne."
-      ],
-      [
-        "It's Caio.",
-        "It's Kyle."
-      ],
-      [
-        "Call me Rui.",
-        "Call me Huey."
-      ],
-      [
-        "This is Bia.",
-        "This is Bea."
-      ],
-      [
-        "I'm Luana.",
-        "I'm Luanda."
-      ]
-    ],
-    "say": [
-      "It's Nina.",
-      "I'm from Recife, in the northeast of Brazil.",
-      "My name's Thiago. It's like Tee-AH-go.",
-      "João: it starts like the s in \"pleasure\", and ends through your nose.",
-      "I live in Florianópolis, which is a long word, so most people just call it Floripa."
-    ]
-  },
-  "story": {
-    "title": "The word on the ward",
-    "text": [
-      [
-        "Our story of the week is from Andrea, 39, a nurse from Cebu, in the Philippines, who works on a children's ward in Glasgow. At home she's bilingual. At work she sticks to English and tries not to slip into anything else.",
-        ""
-      ],
-      [
-        "One night she was holding a baby with very round cheeks, and out it came: \"Gigil!\" A boy of eight in the next bed had been watching. He wanted to know what it meant. Andrea said it was nothing. He said that people don't say nothing through their teeth.",
-        ""
-      ],
-      [
-        "She tried. She told him it was untranslatable, and he said that was what grown-ups say when they can't be bothered. So she sat down on the end of the bed. It isn't love, though love is in it. It's what happens when something is so sweet that you want to squeeze it, and your jaw goes tight, and you don't squeeze, obviously, because you're a professional. The closest thing in English might be \"cute aggression,\" which sounds like something you'd report. She paraphrased it a third time. The boy got the gist halfway through and stopped listening.",
-        ""
-      ],
-      [
-        "By Friday it was all over the ward. A girl had gigil for a therapy dog. A father used it about his own twins. Then the senior doctor, a tall, dry Scotsman who had never been heard to use an adjective, was shown a knitted octopus and admitted to \"a touch of the giggle.\"",
-        ""
-      ],
-      [
-        "Andrea has given up correcting him. She says a word that travels always loses something in translation. This one lost a vowel and gained a consultant. Last week he wrote \"giggle, moderate\" on a patient's chart, then looked at it for a long moment, initialed it, and left it there.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Andrea's word about?",
-        [
-          "The urge to squeeze something sweet",
-          "Fear of hurting a baby",
-          "Missing your home country"
-        ],
-        ""
-      ],
-      [
-        "Why did the boy insist on knowing it?",
-        [
-          "The way she said it showed it meant something.",
-          "He had heard it at home.",
-          "The doctor asked him to."
-        ],
-        ""
-      ],
-      [
-        "What happened by Friday?",
-        [
-          "Others on the ward were using it.",
-          "Andrea was told not to use it.",
-          "The boy had forgotten it."
-        ],
-        ""
-      ],
-      [
-        "What's funny about the senior doctor?",
-        [
-          "A very serious man used the word, slightly wrong.",
-          "He explained the word to Andrea.",
-          "He refused to look at the octopus."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "An exchange student asks you about a Brazilian word with no English equivalent. Explain it.",
-      "pt": "Um intercambista pergunta sobre uma palavra brasileira sem equivalente em inglês. Explique.",
-      "ask": [
-        "What does \"saudade\" actually mean?",
-        "When would you use it?",
-        "Is there anything like it in English?"
-      ],
-      "model": "It's one of those words people call untranslatable, but I can give you the gist. It's something we feel more than explain, so bear with me. It's the kind of ache you get from an old photo: it stings, and you still keep looking at it. There's no direct equivalent. You'd use it about your grandma's cooking, your old school, or a friend who moved. The closest thing would be nostalgia, but that's mostly about the past, and it doesn't quite convey it, because you can feel saudade for someone who's coming back on Friday. It's rooted in Portuguese songs and poems, so it carries weight. We also say it all the time about cheese bread, which may not help."
-    },
-    "adult": {
-      "task": "A foreign coworker hears people talk about a \"jeitinho\" and asks what it is. Explain it fairly.",
-      "pt": "Um colega estrangeiro ouve falar em \"jeitinho\" e pergunta o que é. Explique com equilíbrio.",
-      "ask": [
-        "What's this jeitinho everyone mentions?",
-        "Is it a good thing or a bad thing?",
-        "Can you give me an example from real life?"
-      ],
-      "model": "Literally it's \"a little way,\" which gets lost in translation. It's a way of solving something when the official road is closed. The closest thing might be a workaround, but that sounds like software, and jeitinho is about people: you smile, you explain, somebody bends a bit. I don't want to gloss over the other side. When it means jumping the line or ignoring a rule that protects others, it isn't charming at all. A good one is this: the pharmacy's closing, the man stays two extra minutes for a mother with a sick child. In the same vein, my aunt once got a wedding cake in one afternoon. Don't ask how. Just don't translate it as \"cheating\" and stop there."
-    },
-    "role": [
-      "a Brazilian who is asked to explain a word",
-      "a curious foreigner who keeps asking for an equivalent",
-      "explain the word with a description, an example and its limits"
-    ]
-  },
-  "write": [
-    "Explain one Brazilian word or habit to a foreign friend.",
-    "Explique uma palavra ou um costume brasileiro para um amigo estrangeiro.",
-    "Dear Tom, you asked why my mother kept saying \"imagina\" when you thanked her. The literal meaning is \"imagine,\" which is a kind of false friend here. She wasn't asking you to picture anything. The closest thing would be \"don't mention it,\" but it conveys a bit more: the idea that helping you was so obvious that thanking her is slightly absurd. It's what you say after driving someone to the airport at four in the morning. You can switch back and forth between this and \"de nada,\" but \"de nada\" is flatter. Loosely, it's generosity pretending that nothing happened. I'd practice it before your next visit, because she intends to feed you again."
-  ]
+"id":"c2-10",
+"voices":{"s1":"nina","wa":"leo","fm":"leo"},
+"can":[
+["explain a word that has no translation","explicar uma palavra que não tem tradução"],
+["interpret between two people without losing the feeling","interpretar entre duas pessoas sem perder o sentimento"],
+["say Brazilian names so foreigners understand them","dizer nomes brasileiros de um jeito que estrangeiros entendam"]
+],
+"first":20,
+"words":[
+["untranslatable","intraduzível","Some jokes are untranslatable because they depend on sound.","impossible to put into another language","Algumas piadas são intraduzíveis porque dependem do som."],
+["translate as","traduzir como","I'd translate \"cafuné\" as running fingers through hair.","give as the meaning in another language","Eu traduziria \"cafuné\" como passar os dedos pelo cabelo."],
+["lost in translation","perdido na tradução","The poem's rhythm got lost in translation.","missing after changing languages","O ritmo do poema se perdeu na tradução."],
+["convey","transmitir","It's hard to convey warmth in a short email.","communicate a feeling or idea","É difícil transmitir carinho num e-mail curto."],
+["equivalent","equivalente","English has no exact equivalent of \"bom apetite\".","something that means the same","O inglês não tem um equivalente exato de \"bom apetite\"."],
+["literal","literal","The literal meaning is \"little way\", but that misses a lot.","following the most basic sense of the words","O significado literal é \"caminhozinho\", mas isso deixa muita coisa de fora."],
+["interpret","interpretar (entre línguas)","My daughter had to interpret for us at the bank.","translate spoken words for people","Minha filha teve que servir de intérprete para a gente no banco."],
+["bilingual","bilíngue","Their children are bilingual and argue in two languages.","speaking two languages well","Os filhos deles são bilíngues e brigam em duas línguas."],
+["false friend","falso cognato","\"Parents\" is a false friend: it isn't \"parentes\".","a word that looks similar but means something else","\"Parents\" é um falso cognato: não quer dizer \"parentes\"."],
+["loosely","sem rigor, mais ou menos","Loosely translated, it means \"don't worry\".","without trying to be exact","Traduzindo sem rigor, quer dizer \"não se preocupe\"."],
+["capture","captar, traduzir bem","No photo can capture the smell of that market.","show or express something fully","Nenhuma foto consegue captar o cheiro daquele mercado."],
+["the gist","a ideia geral","I don't speak Italian, but I got the gist.","the general meaning","Eu não falo italiano, mas peguei a ideia geral."],
+["paraphrase","dizer com outras palavras","Let me paraphrase: he wants us to leave.","say the same thing in other words","Deixa eu dizer com outras palavras: ele quer que a gente vá embora."],
+["gloss over","passar por cima","The guide tends to gloss over the sad parts.","mention quickly to avoid detail","O guia costuma passar por cima das partes tristes."],
+["in the same vein","na mesma linha","In the same vein, she told another story about goats.","in a similar way or style","Na mesma linha, ela contou outra história sobre cabras."],
+["carry weight","ter peso","At home, my grandmother's opinion carries weight.","be important or influential","Em casa, a opinião da minha avó tem peso."],
+["rooted in","com raízes em","The custom is rooted in farm life.","coming originally from","O costume tem raízes na vida no campo."],
+["second-guess","duvidar (da própria escolha)","Don't second-guess yourself. Your first answer was right.","doubt a decision after making it","Não fique duvidando da própria escolha. Sua primeira resposta estava certa."],
+["switch back and forth","alternar","We switch back and forth between Spanish and English.","change repeatedly from one to another","A gente fica alternando entre espanhol e inglês."],
+["slip into","passar sem perceber para","When he's tired, he'll slip into German.","start doing something without noticing","Quando está cansado, ele passa para o alemão sem perceber."],
+["warrior","guerreiro","In the legend, a young warrior crosses the river to ask the moon for a name.","a brave fighter from old times","Na lenda, um jovem guerreiro atravessa o rio para pedir um nome à lua."],
+["era","era","My grandfather speaks of the era of public phones as if it were ancient Rome.","a long period in history","Meu avô fala da era dos orelhões como se fosse a Roma antiga."],
+["bait","isca","The fisherman in the story uses his wife's cheese bread as bait.","food used to catch fish or animals","O pescador da história usa o pão de queijo da mulher como isca."],
+["chapel","capela","The bride waited in a tiny white chapel while the groom followed the wrong map.","a small church or prayer room","A noiva esperou numa capela branca bem pequena enquanto o noivo seguia o mapa errado."],
+["ally","aliado","In my fight against verb tables, a good song has been my best ally.","someone who helps you against an enemy","Na minha luta contra as tabelas de verbos, uma boa música tem sido minha melhor aliada."],
+["break the language barrier","quebrar a barreira do idioma","A plate of food can break the language barrier faster than any app.","manage to communicate despite different languages","Um prato de comida consegue quebrar a barreira do idioma mais rápido que qualquer aplicativo."],
+["duke","duque","The Duke of the legend owned seven castles and not one comfortable chair.","a nobleman just below a prince","O duque da lenda tinha sete castelos e nenhuma cadeira confortável."],
+["eternal","eterno","Their love was eternal, or at least it lasted until he sang.","lasting forever","O amor deles era eterno, ou pelo menos durou até ele cantar."],
+["pit","buraco, fosso","The hero doesn't see the pit under the leaves, although everybody in the audience does.","a large hole in the ground","O herói não vê o buraco embaixo das folhas, embora a plateia inteira veja."],
+["altar","altar","Flowers and tiny paper boats covered the altar by the sea.","a table used in religious ceremonies","Flores e barquinhos de papel cobriam o altar à beira do mar."],
+["messenger","mensageiro","The messenger arrived three days late because nobody had told him which mountain.","a person who carries news","O mensageiro chegou com três dias de atraso porque ninguém tinha dito qual era a montanha."],
+["a figure of speech","uma figura de linguagem","Relax, \"I could eat a horse\" is a figure of speech.","words not meant in their exact sense","Calma, \"I could eat a horse\" é uma figura de linguagem."],
+["emperor","imperador","The emperor banned yawning, and then had to banish himself by lunchtime.","the ruler of an empire","O imperador proibiu o bocejo, e na hora do almoço teve que expulsar a si mesmo."],
+["plague","praga, peste","In the old story, a plague of frogs filled every shoe in the village.","a disease or a huge number of pests","Na história antiga, uma praga de sapos encheu todos os sapatos da aldeia."],
+["steer","guiar, dirigir","Grab the wheel and steer toward the lights; I'll translate the signs.","control the direction of a vehicle","Pegue o volante e vá guiando na direção das luzes; eu traduzo as placas."],
+["noble","nobre","It was a noble attempt to say \"saudade\" in English, and it took eight minutes.","showing good and generous qualities","Foi uma nobre tentativa de dizer \"saudade\" em inglês, e levou oito minutos."],
+["mole","toupeira","A mole has dug up the festival field, and the dancers keep disappearing to the ankle.","a small animal that lives underground","Uma toupeira cavou o campo do festival, e os dançarinos vivem afundando até o tornozelo."],
+["roll off the tongue","ser fácil de pronunciar","\"Worcestershire\" doesn't exactly roll off the tongue, does it?","be easy to say","\"Worcestershire\" não é exatamente uma palavra fácil de pronunciar, né?"],
+["throne","trono","The king won't leave his throne, mostly because the cat is waiting to take it.","the special chair of a king or queen","O rei não sai do trono, principalmente porque o gato está esperando para sentar."],
+["righteous","justo, íntegro","He delivered a righteous speech about honesty with stolen grapes in his pocket.","morally right, or sure of being right","Ele fez um discurso cheio de moral sobre honestidade com uvas roubadas no bolso."],
+["strand","deixar ilhado","One wrong bus could strand us in a village where nobody speaks our language.","leave someone with no way to get away","Um ônibus errado pode nos deixar ilhados numa aldeia onde ninguém fala a nossa língua."],
+["heir","herdeiro","The king's only heir would rather open a bakery, thank you.","the person who will receive a title or property","O único herdeiro do rei prefere abrir uma padaria, obrigado."],
+["hose","mangueira","At the street party a man with a garden hose cooled down the dancing ox.","a long soft tube for water","Na festa de rua, um homem com uma mangueira de jardim refrescou o boi dançarino."],
+["word for word","ao pé da letra","Don't translate the joke word for word, or they'll call an ambulance.","one word at a time, exactly as in the original","Não traduza a piada ao pé da letra, senão eles chamam uma ambulância."],
+["highness","alteza","Your Highness, with respect, that is not how you hold a taco.","a title for a prince or princess","Alteza, com todo o respeito, não é assim que se segura um taco."],
+["missile","míssil","The translation app turned \"fireworks\" into \"missile\", and the guests hid under the table.","a flying weapon that explodes","O aplicativo de tradução transformou \"fogos de artifício\" em \"míssil\", e os convidados se esconderam embaixo da mesa."],
+["tuck","enfiar (ajeitar)","Tuck your ticket inside your hatband, the way the old travelers did.","push something into a tight place so it stays there","Enfie o bilhete na fita do chapéu, como faziam os viajantes antigos."],
+["lord","lorde, senhor","The lord of the castle offers you soup, and in the legend you must not refuse.","a man of high rank","O lorde do castelo oferece uma sopa, e na lenda você não pode recusar."],
+["keeper","guardião","She's the keeper of the village stories and tells them only after dinner.","a person who looks after something","Ela é a guardiã das histórias da aldeia e só as conta depois do jantar."],
+["pick up a language","aprender um idioma de ouvido","Children seem to pick up a language between two ice creams.","learn it without formal lessons","As crianças parecem aprender um idioma de ouvido entre um sorvete e outro."],
+["goddess","deusa","The fishermen leave white flowers for the goddess of the sea.","a female god","Os pescadores deixam flores brancas para a deusa do mar."],
+["doom","ruína, destino terrível","The old woman warned that whoever skipped the last dance would meet his doom.","a terrible fate","A velha avisou que quem pulasse a última dança teria um destino terrível."],
+["fort","forte (fortaleza)","From the top of the old fort you can watch both harbors and one hot dog stand.","a strong military building","Do alto do velho forte dá para ver os dois portos e um carrinho de cachorro-quente."],
+["tow","rebocar","Can somebody tow this float before the dragon misses the parade?","pull a vehicle with another one","Alguém pode rebocar este carro alegórico antes que o dragão perca o desfile?"],
+["widow","viúva","The widow in the ballad still sets two cups on the table every evening.","a woman whose husband has died","A viúva da balada ainda põe duas xícaras na mesa toda noite."],
+["something of the kind","algo do tipo","It's a sort of festival bread, or cake, or something of the kind.","a thing like that","É uma espécie de pão de festa, ou bolo, ou algo do tipo."],
+["divine","divino","One spoonful of that coconut candy and you'll call it divine in any language.","wonderful, or coming from a god","Uma colherada dessa cocada e você vai chamar de divina em qualquer língua."],
+["footsteps","passos","Follow the drums, not my footsteps; I'm completely lost.","the sound or marks of someone walking","Siga os tambores, não os meus passos; estou completamente perdido."],
+["devastate","arrasar, devastar","It would devastate Grandma to hear that her legend also exists in Japan.","make someone very upset, or destroy","Ia arrasar a vovó saber que a lenda dela também existe no Japão."],
+["logic","lógica","Don't look for logic in a story where the river falls in love.","a sensible way of reasoning","Não procure lógica numa história em que o rio se apaixona."],
+["in a manner of speaking","por assim dizer","I'm fluent, in a manner of speaking: I talk a lot.","in a certain way, not exactly","Eu sou fluente, por assim dizer: falo muito."],
+["lose the thread","perder o fio da meada","Interrupt the storyteller once more and he'll lose the thread completely.","forget where a story or argument was going","Interrompa o contador de histórias mais uma vez e ele vai perder o fio da meada de vez."],
+["quest","busca (missão)","My quest for decent cheese bread abroad has now lasted five countries.","a long search for something","Minha busca por um pão de queijo decente no exterior já dura cinco países."],
+["portal","portal","In the story, the hollow tree is a portal to a city under the river.","a magical or large doorway","Na história, a árvore oca é um portal para uma cidade embaixo do rio."],
+["avatar","avatar","My cousin's game avatar speaks better English than he does.","a picture or figure that represents you online","O avatar do meu primo no jogo fala inglês melhor do que ele."],
+["hack","invadir (um sistema)","Did someone hack the museum's audio guide? It's telling knock-knock jokes.","secretly get into a computer system","Alguém conseguiu invadir o sistema do audioguia do museu? Ele está contando piadas de toc-toc."],
+["ultimate","supremo, máximo","The ultimate test of your English is arguing with a taxi driver at dawn.","the greatest or final possible","O teste supremo do seu inglês é discutir com um taxista ao amanhecer."],
+["ring true","soar verdadeiro","The part about the talking fish is fine, but the free lunch doesn't ring true.","seem believable","A parte do peixe que fala, tudo bem, mas o almoço de graça não soa verdadeiro."]
+],
+"chunks":[
+["It's the kind of thing you...","É o tipo de coisa que você..."],
+["The closest thing would be...","O mais próximo seria..."],
+["There's no word for it.","Não existe uma palavra para isso."],
+["It's something like... but warmer.","É tipo... só que mais afetuoso."],
+["Roughly speaking.","Em linhas gerais."],
+["How do I say this in English?","Como se diz isso em inglês?"],
+["You had to grow up with it.","Só quem cresceu com isso entende."],
+["That's not quite what she said.","Não foi bem isso que ela disse."]
+],
+"scene":{
+"place":"The café, morning. Clara landed last night. Arthur, home from the hospital, sits across from her with a blanket. She is drinking from the cup with her name on it.",
+"placePt":"O café, de manhã. A Clara chegou ontem à noite. O Arthur, já em casa, está sentado na frente dela com um cobertor. Ela está bebendo na xícara que tem o nome dela.",
+"lines":[
+["Clara","Nina, tell him... my English is asleep. Está dormindo.",""],
+["Nina","You're doing fine. Slip into Portuguese whenever you like. I'll interpret.",""],
+["Clara","Arthur, you are very magro. Skinny. Que saudade dessa cara feia.",""],
+["Arthur","I caught \"skinny.\" I got the gist. What was the rest?",""],
+["Nina","She feels saudade for your ugly face.",""],
+["Arthur","Saudade. Is that good or bad?",""],
+["Nina","It's untranslatable, but it's the kind of missing where you're half glad it hurts, because it was worth it.",""],
+["Arthur","Ah. I had that. Didn't know it came with a name.",""],
+["Clara","Tell him I did not come to marry. I came for coffee. Depois a gente dá um jeitinho.",""],
+["Nina","She's only here for coffee. After that, we give a little way. That's the literal version, anyway.",""],
+["Arthur","A way to what?",""],
+["Nina","There's no equivalent. A way around whatever says you can't. I don't think I captured it.",""],
+["Clara","Come here, seu teimoso. You need cafuné.",""],
+["Arthur","I'm not sure I'm well enough for that.",""],
+["Nina","Don't look so worried, Arthur. It's when you run your fingers slowly through someone's hair.",""],
+["Arthur","My dear woman, I've had no hair for twenty years.",""],
+["Clara","Então... the closest thing.",""],
+["Arthur","...Nina, don't translate anything for a minute.",""]
+],
+"quiz":[
+["What does Nina say saudade is?",["A missing that hurts but was worth it","A wish never to see someone again","A polite word for hello"],""],
+["What's the problem with the cafuné?",["Arthur has no hair.","Clara doesn't know the word.","The doctor has forbidden it."],""],
+["Why does Arthur ask Nina to stop translating?",["He understands what's happening without words.","She is translating badly.","He wants to sleep."],""]
+]
+},
+"pattern":{
+"name":"It's the kind of…, The closest thing would be…",
+"en":"When there is no single word, describe: It's the kind of hug you give at airports. Offer the nearest match and its limit: The closest thing would be homesickness, but it's wider. Then give an example.",
+"pt":"Quando não há uma palavra, explique. It's the kind of... that... é \"é o tipo de... que...\". It's what you... when... descreve a situação. The closest thing would be... oferece o vizinho mais próximo, e aí você diz o que falta: but it's warmer. Repare que depois de what você põe sujeito e verbo, sem that. Um exemplo real vale mais que a definição.",
+"table":[
+["It's the kind of hug you give at airports.","É o tipo de abraço que se dá no aeroporto."],
+["The closest thing would be homesickness.","O mais próximo seria saudade de casa."],
+["It's what you say when someone sneezes.","É o que se diz quando alguém espirra."],
+["It's like pampering, only quieter.","É como um mimo, só que mais silencioso."],
+["It's a way of getting around a rule.","É um jeito de contornar uma regra."],
+["There isn't really an equivalent.","Não existe bem um equivalente."]
+],
+"traps":[
+["It's when you have saudades.","It's what you feel when you miss someone and you're glad you had them.","Saudades não explica nada para quem não fala português. Descreva a situação em vez de repetir a palavra."],
+["The more close word is \"homesick\".","The closest word is \"homesick\".","Close é curto, então o superlativo é the closest, sem more."],
+["My English is bad, excuse any thing.","Bear with me, my English is a bit rusty.","\"Desculpa qualquer coisa\" não existe em inglês. Peça paciência de forma positiva: bear with me."]
+],
+"drills":[
+["It's the kind of food ___ makes you feel at home.",["that","what","who"]],
+["It's ___ you say when someone is about to eat.",["what","that","which"]],
+["There's no exact word for 'aconchego', but 'cozy' comes ___ to it.",["closest","more close","most close"]],
+["It's like missing someone, only ___.",["sweeter","more sweet as","sweetest"]],
+["Taking the back stairs is one way of ___ around the guard.",["getting","get","got"]],
+["Spanish has 'sobremesa', and English has no real ___ for it.",["equivalent","equally","equalize"]],
+["I'd translate it ___ \"a little way.\"",["as","like of","for be"]],
+["It's when somebody ___ your hair until you fall asleep.",["strokes","stroke","stroking"]],
+["It's hard to explain unless you ___ up with it.",["grew","grow to","growing"]],
+["___ speaking, 'oxe' means 'what on earth?'",["Loosely","Loose","Looser"]]
+]
+},
+"grammar":[
+{
+"name":"No worries, I'm after a cuppa",
+"en":"English changes from place to place. In Australia No worries means that's fine, and I'm after a cuppa means I'd like a cup of tea. In Irish English I'm after eating means I've just eaten. In India you may hear do the needful. Understand these forms first, and borrow them with care.",
+"pt":"Não existe um único inglês certo: há vários, cada um com suas regras. Entender é obrigação, imitar é opcional, e imitar mal soa como deboche. Cuidado com as ciladas: I'm after a cuppa (Austrália, Reino Unido) é estou querendo um chá, mas I'm after having a cuppa (Irlanda) é acabei de tomar um. No Caribe você pode ouvir me soon come, que é já volto, sem muita pressa. Na dúvida, pergunte com jeito: Sorry, does that mean...?",
+"table":[
+["No worries, mate.","Sem problema, cara."],
+["I'm after a new hose.","Estou atrás de uma mangueira nova."],
+["I'm after locking myself out.","Acabei de me trancar do lado de fora."],
+["Fancy a cuppa?","Quer um chazinho?"],
+["Kindly do the needful.","Por gentileza, tome as providências."],
+["We'll have a yarn this arvo.","A gente bate um papo hoje à tarde."],
+["That was grand, thanks.","Estava ótimo, obrigada."]
+],
+"traps":[
+["Sorry, you said you're after eating, so are you hungry?","Sorry, you said you're after eating, so have you just eaten?","No inglês irlandês, I'm after eating é acabei de comer, não quero comer."],
+["When the Australian said, 'How you going?', I said, 'By bus.'","When the Australian said, 'How you going?', I said, 'Fine, thanks.'","How you going? na Austrália é como vai, não de que jeito você vai."],
+["My Irish friend said the party was grand, so it must have been huge.","My Irish friend said the party was grand, so it must have been fine.","Grand na Irlanda costuma ser só bom, tudo certo, e não grandioso."]
+],
+"drills":[
+["Australian friend: Thanks for waiting. You: No ___!",["worries","worried","worry about"]],
+["Dublin friend: I'm after ___ the last bus, so could you come and get me?",["missing","miss","missed"]],
+["I'm ___ a plumber. Do you know a good one?",["after","behind of","following to"]],
+["A British neighbor offers tea: Do you fancy a ___?",["cuppa","cup of","cupper of"]],
+["The Aussie surfer said she'd see us this ___, around three.",["arvo","avo","arro"]],
+["In an Irish pub, 'What's the ___?' means 'What's new?', not a math question.",["craic","crack of it","crick"]],
+["A Caribbean shopkeeper says 'Me soon ___', and you can expect to wait a while.",["come","comes to","coming to"]],
+["An Indian colleague writes: Please revert ___ the earliest. He wants a reply.",["at","on","in"]],
+["In Australia, if someone invites you for a barbie, bring something to ___.",["grill","iron","plant"]],
+["A: G'day! How you going? B: ___",["Good, thanks. You?","By train, mostly.","To the station."]],
+["When a Londoner says 'You all right?' in passing, the usual answer is '___'",["Yeah, you?","Why, do I look ill?","Which part of me?"]],
+["My Irish landlady said the room was ___, so I knew it was perfectly acceptable.",["grand","grandly","a grand of"]]
+],
+"change":[
+{
+"do":["Say it in neutral, international English. Begin with: I've just...","Passe para um inglês neutro. Comece com: I've just..."],
+"items":[
+["I'm after eating.",["I've just eaten.","I've just finished eating."]],
+["I'm after seeing him.",["I've just seen him."]],
+["I'm after breaking a glass.",["I've just broken a glass."]]
+]
+},
+{
+"do":["Say it in neutral English. Use: looking for.","Passe para um inglês neutro. Use looking for."],
+"items":[
+["I'm after a second-hand surfboard.",["I'm looking for a second-hand surfboard."]],
+["Are you after anything special?",["Are you looking for anything special?"]],
+["We're after a cheap hostel.",["We're looking for a cheap hostel."]]
+]
+}
+],
+"oral":{
+"do":["Check politely: Sorry, what do you mean by...?","Pergunte com jeito: Sorry, what do you mean by...?"],
+"items":[
+["I'll see you this arvo.","Sorry, what do you mean by arvo?","Desculpe, o que quer dizer arvo?"],
+["Bring your cozzie.","Sorry, what do you mean by cozzie?","Desculpe, o que quer dizer cozzie?"],
+["Grab a stubby holder.","Sorry, what do you mean by stubby holder?","Desculpe, o que quer dizer stubby holder?"],
+["We had great craic.","Sorry, what do you mean by craic?","Desculpe, o que quer dizer craic?"],
+["Kindly do the needful.","Sorry, what do you mean by the needful?","Desculpe, o que quer dizer the needful?"],
+["He's a bit of a drongo.","Sorry, what do you mean by drongo?","Desculpe, o que quer dizer drongo?"],
+["I'm knackered.","Sorry, what do you mean by knackered?","Desculpe, o que quer dizer knackered?"],
+["Put it in the boot.","Sorry, what do you mean by the boot?","Desculpe, o que quer dizer the boot?"]
+]
+}
+},
+{
+"name":"A certain Mr. Lee; the Paris of films",
+"en":"People's names usually take no article. Add a and the meaning changes: a certain Ana is someone you don't know, a Picasso is a painting by him. The with a plural means the family: the Silvas. The with a name and extra words picks one version: the Brazil my grandmother knew.",
+"pt":"Aqui o português atrapalha: a gente diz a Maria, o Pedro, o Brasil, e em inglês é Maria, Pedro, Brazil, sem nada. O artigo aparece quando você quer dizer outra coisa. A certain Mr. Lee é um tal de Sr. Lee. The Silvas é a família Silva, com s no sobrenome. The Recife of my childhood é o Recife da minha infância, uma versão da cidade. O the também aparece quando um título vem antes do nome, como em the poet Cora Coralina.",
+"table":[
+["Maria called.","A Maria ligou."],
+["A certain Mr. Lee called.","Um tal de Sr. Lee ligou."],
+["The Silvas are coming to the festival.","Os Silva vêm para o festival."],
+["This isn't the Brazil my grandmother knew.","Este não é o Brasil que a minha avó conheceu."],
+["He thinks he's a Shakespeare.","Ele se acha um Shakespeare."],
+["Are you the Kate Murray from the radio?","Você é a Kate Murray do rádio, aquela mesma?"],
+["The emperor Pedro the Second loved languages.","O imperador Dom Pedro Segundo adorava línguas."]
+],
+"traps":[
+["The Brazil has many festivals.","Brazil has many festivals.","Nome de país no singular quase nunca leva the: Brazil, Japan, Portugal."],
+["The Clara told me that legend.","Clara told me that legend.","Nome de pessoa vai sem artigo, ao contrário da fala brasileira."],
+["We had dinner with Quinns.","We had dinner with the Quinns.","A família toda é the mais o sobrenome no plural."]
+],
+"drills":[
+["There's ___ Mrs. Parker at the door. She says she knew your grandfather.",["a","an","some of"]],
+["___ Novaks have invited the whole hostel to dinner.",["The","A","An"]],
+["The museum has just bought ___ Picasso.",["a","some of","any of"]],
+["___ Lisbon of the old fado singers has almost disappeared.",["The","A certain of","An"]],
+["___ told us about the goddess of the sea.",["Grandma Rosa","The Grandma Rosa","A Grandma Rosa"]],
+["My cousin lives in ___, near the old fort.",["Salvador","the Salvador","a Salvador"]],
+["You're not ___ George Ellis who tried to order soup in Latin, are you?",["the","some","any"]],
+["He may be a good translator, but he's no ___.",["Homer","the Homer","Homer's"]],
+["We crossed ___ Amazon by boat, listening to legends.",["the","a","some"]],
+["She collects old stories about ___.",["King Arthur","the King Arthur","a King Arthur"]],
+["She's studying in ___ Netherlands, of all places.",["the","a","one"]],
+["The festival was opened by ___ Arthur Hale I had never seen: in costume, and singing.",["an","the one of","any of"]]
+],
+"change":[
+{
+"do":["You don't know this person. Say it with: a certain.","Você não conhece a pessoa. Use a certain."],
+"items":[
+["Mr. Stone wants to see you.",["A certain Mr. Stone wants to see you."]],
+["Mrs. Diaz left a message.",["A certain Mrs. Diaz left a message."]],
+["Dr. Young sent this map.",["A certain Dr. Young sent this map."]]
+]
+},
+{
+"do":["Talk about the whole family. Use: the... s.","Fale da família toda. Use the e o sobrenome no plural."],
+"items":[
+["The Garcia family is very musical.",["The Garcias are very musical.","The Garcias are a very musical family."]],
+["The Turner family has moved abroad.",["The Turners have moved abroad."]],
+["We visited the Baker family.",["We visited the Bakers."]]
+]
+}
+],
+"oral":{
+"do":["Say it isn't the same. After 'has changed': It's not the... I remember. After 'when I was a child': It's not the... of my childhood.","Diga que mudou. Depois de 'has changed': It's not the... I remember. Depois de 'when I was a child': It's not the... of my childhood."],
+"items":[
+["Recife has changed.","It's not the Recife I remember.","Não é o Recife de que eu me lembro."],
+["London has changed.","It's not the London I remember.","Não é a Londres de que eu me lembro."],
+["Curitiba is different from when I was a child.","It's not the Curitiba of my childhood.","Não é a Curitiba da minha infância."],
+["India is different from when I was a child.","It's not the India of my childhood.","Não é a Índia da minha infância."],
+["Harbor Street has changed.","It's not the Harbor Street I remember.","Não é a Harbor Street de que eu me lembro."],
+["Salvador is different from when I was a child.","It's not the Salvador of my childhood.","Não é a Salvador da minha infância."],
+["Boston has changed.","It's not the Boston I remember.","Não é a Boston de que eu me lembro."],
+["Australia is different from when I was a child.","It's not the Australia of my childhood.","Não é a Austrália da minha infância."]
+]
+}
+}
+],
+"sound":{
+"name":"Brazilian names for foreign ears",
+"en":"Say your name and city a little slower, with one clear stress, and stop there. If it helps, give an English hint or spell it: Recife, ri-SEE-fee. Don't change your name; make it easy to catch.",
+"pt":"Quem não conhece português se perde no nosso nasal e nas vogais reduzidas. Diga seu nome devagar, com a sílaba forte bem marcada, e faça uma pausa antes dele: My name's... Thiago. Para sons difíceis, como ão ou lh, dê uma dica ou soletre. Recife pode sair como \"ri-SI-fi\". Você não precisa inglesar o nome, só deixar fácil de pegar.",
+"pairs":[
+["I'm from Recife.","I'm from the reef."],
+["My name's João.","My name's Joanne."],
+["It's Caio.","It's Kyle."],
+["Call me Rui.","Call me Huey."],
+["This is Bia.","This is Bea."],
+["I'm Luana.","I'm Luanda."]
+],
+"say":["It's Nina.","I'm from Recife, in the northeast of Brazil.","My name's Thiago. It's like Tee-AH-go.","João: it starts like the s in \"pleasure\", and ends through your nose.","I live in Florianópolis, which is a long word, so most people just call it Floripa."]
+},
+"story":{
+"title":"The word on the ward",
+"text":[
+["Our story of the week is from Andrea, 39, a nurse from Cebu, in the Philippines, who works on a children's ward in Glasgow. At home she's bilingual. At work she sticks to English and tries not to slip into anything else.",""],
+["One night she was holding a baby with very round cheeks, and out it came: \"Gigil!\" A boy of eight in the next bed had been watching. He wanted to know what it meant. Andrea said it was nothing. He said that people don't say nothing through their teeth.",""],
+["She tried. She told him it was untranslatable, and he said that was what grown-ups say when they can't be bothered. So she sat down on the end of the bed. It isn't love, though love is in it. It's what happens when something is so sweet that you want to squeeze it, and your jaw goes tight, and you don't squeeze, obviously, because you're a professional. The closest thing in English might be \"cute aggression,\" which sounds like something you'd report. She paraphrased it a third time. The boy got the gist halfway through and stopped listening.",""],
+["By Friday it was all over the ward. A girl had gigil for a therapy dog. A father used it about his own twins. Then the senior doctor, a tall, dry Scotsman who had never been heard to use an adjective, was shown a knitted octopus and admitted to \"a touch of the giggle.\"",""],
+["Andrea has given up correcting him. She says a word that travels always loses something in translation. This one lost a vowel and gained a consultant. Last week he wrote \"giggle, moderate\" on a patient's chart, then looked at it for a long moment, initialed it, and left it there.",""]
+],
+"quiz":[
+["What is Andrea's word about?",["The urge to squeeze something sweet","Fear of hurting a baby","Missing your home country"],""],
+["Why did the boy insist on knowing it?",["The way she said it showed it meant something.","He had heard it at home.","The doctor asked him to."],""],
+["What happened by Friday?",["Others on the ward were using it.","Andrea was told not to use it.","The boy had forgotten it."],""],
+["What's funny about the senior doctor?",["A very serious man used the word, slightly wrong.","He explained the word to Andrea.","He refused to look at the octopus."],""]
+]
+},
+"listening":[
+{
+"kind":"announcement",
+"title":"Our guest of honor",
+"intro":["At a world folk festival, the announcer and a young volunteer are translating the program live from handwritten notes. Find out who they keep calling to the stage, and who actually turns up.","Num festival mundial de folclore, a apresentadora e um voluntário traduzem a programação ao vivo a partir de anotações feitas à mão. Descubra quem eles vivem chamando ao palco e quem de fato aparece."],
+"people":{"Announcer":"kate","Volunteer":"sam"},
+"before":[
+["guest of honor","convidado de honra"],
+["procession","cortejo, desfile"],
+["word for word","palavra por palavra"],
+["retired","aposentado"],
+["altar","altar"]
+],
+"lines":[
+["Announcer","G'day, everyone, and welcome to the World Folk Festival. Our translator's plane is somewhere over an ocean, so you've got me, and you've got Sam.",""],
+["Volunteer","Hi. I did two years of Spanish.",""],
+["Announcer","And none of today's program is in Spanish. Right. We've got the notes, they're handwritten, we'll have a red hot go. Sam, what's first?",""],
+["Volunteer","Eleven o'clock. Procession of the, um, the noble heirs. From the old fort to the chapel.",""],
+["Announcer","Is that heirs or hairs?",""],
+["Volunteer","I really hope it's heirs.",""],
+["Announcer","Noble heirs it is. They'll be carrying a model altar, so give them room. Next.",""],
+["Volunteer","Should I mention that the chapel is a tent?",""],
+["Announcer","You should not. It's got a cross on it and a lovely flap.",""],
+["Volunteer","Eleven thirty, the warrior dance. The note says the warriors are tired. No. The warriors are tied?",""],
+["Announcer","Tied to what?",""],
+["Volunteer","To each other. With ribbons. It's a figure of speech, I think, in a manner of speaking.",""],
+["Announcer","It's either a figure of speech or it's ribbons, mate. Ladies and gentlemen, some warriors, possibly attached. And our guest of honor?",""],
+["Volunteer","Sorry, I lost the thread. There's a tractor going past and the driver's waving at me.",""],
+["Announcer","Wave back, mate, and keep going.",""],
+["Volunteer","Got it here. Underlined twice. At noon, on the main stage, we welcome Brigadeiro.",""],
+["Announcer","Lovely. Mister Brigadeiro?",""],
+["Volunteer","Must be. It's got a capital letter.",""],
+["Announcer","It's noon on the dot, folks. Please put your hands together for our very special guest, all the way from Brazil, Mister Brigadeiro!",""],
+["Volunteer","Nothing.",""],
+["Announcer","He's probably backstage doing his hair. Or his heirs.",""],
+["Volunteer","Should we tell a joke?",""],
+["Announcer","In how many languages, Sam? Don't answer that.",""],
+["Announcer","While we wait, a reminder that the food tents are open, and the Brazilian tent has a queue right round the chapel. Sam, what are they all after?",""],
+["Volunteer","Little chocolate balls. They're amazing. I've had five.",""],
+["Announcer","Brilliant. Second call for our guest of honor. Mister Brigadeiro, your public is waiting. Mister Brigadeiro to the main stage.",""],
+["Volunteer","There's a woman at the front laughing really hard.",""],
+["Announcer","Some people are easily pleased. Sam, read me that note again, word for word.",""],
+["Volunteer","Noon, main stage. We welcome with brigadeiro our guest of honor, Senhora Silva, dance teacher, eighty years old.",""],
+["Announcer","With.",""],
+["Volunteer","It was squashed in the margin.",""],
+["Announcer","Sam. What exactly is a brigadeiro?",""],
+["Volunteer","The woman at the front is holding one up. Oh, no. I've had five of the guest of honor.",""],
+["Announcer","All right, keep your voice steady and we might get away with it. No, scrap that. We'd better tell them.",""],
+["Announcer","Ladies and gentlemen, Brigadeiro is, of course, a sweet. It will not be coming to the stage. It can't walk.",""],
+["Volunteer","Kate. A man's coming up.",""],
+["Announcer","What man?",""],
+["Volunteer","Tall, very upright, maybe seventy. He's in a blazer. He's saluting.",""],
+["Announcer","Did we order a salute? Is there anything in the notes about saluting?",""],
+["Volunteer","There's a coffee stain where the saluting would be.",""],
+["Announcer","Sir, can I help you?",""],
+["Volunteer","He says he's sorry he's late, he was in the line for food. He says he's a brigadier. Retired. From the Brazilian air force.",""],
+["Announcer","You're kidding me.",""],
+["Volunteer","He says that's what Brigadeiro means, too. He thought it was very kind of us, because he only came with his daughter.",""],
+["Announcer","Well, we can't send him back down now, can we? Has Senhora Silva turned up?",""],
+["Volunteer","She's right behind him with a tray. She's the one who made them.",""],
+["Announcer","Oh, that's perfect. Tell her we're terribly sorry we called for her cooking instead of her.",""],
+["Volunteer","I don't have the words for that.",""],
+["Announcer","Then tell her in a manner of speaking.",""],
+["Volunteer","She says it happens. She says at her own wedding the priest got her name wrong three times, and she married him anyway. The groom, not the priest.",""],
+["Announcer","Ladies and gentlemen, our guests of honor, in the plural. Senhora Silva, who taught half of her town to dance, and the Brigadier, who was passing.",""],
+["Volunteer","She wants him to dance with her.",""],
+["Announcer","Does he want to?",""],
+["Volunteer","He says he's flown through thunderstorms and he'd rather do that again. She's not taking no for an answer.",""],
+["Announcer","Music, please, before he deserts.",""]
+],
+"gist":[
+["What is the main mistake?",["They take the name of a sweet for a person's name.","They announce the dance teacher an hour too early.","They mix up the names of two guests of honor."],"Qual é o principal erro?"],
+["How does the mistake turn out?",["A man who shares the title comes up to the stage.","The dance teacher is offended and refuses to appear.","The audience complains and the announcer gives up."],"Como o erro acaba?"]
+],
+"detail":[
+["Why are Kate and Sam translating?",["The translator hasn't arrived yet.","The program was printed in Spanish.","They were hired for their languages."],"Por que Kate e Sam estão traduzindo?",0,6],
+["What is uncertain about the warrior dance?",["Whether the warriors are really tied together","Whether the warriors are too tired to dance","Whether the dance comes before the procession"],"O que não está claro sobre a dança dos guerreiros?",7,14],
+["What had Sam missed in the note?",["A small word showing the sweet is a welcome gift","A line saying that the guest would be an hour late","A second name written underneath the first one"],"O que Sam tinha deixado passar na anotação?",25,32],
+["Why does the man come up to the stage?",["The word they called is also his old rank.","His daughter asked him to stand in for her.","He wanted to complain about the food line."],"Por que o homem sobe ao palco?",40,43],
+["Who is Senhora Silva?",["The guest of honor, who also made the sweets","The daughter of the officer from the air force","The woman who wrote the notes for the program"],"Quem é a Senhora Silva?",44,49],
+["What does the Brigadier think about dancing?",["He would much prefer to face a storm.","He learned to do it in the air force.","He refuses because he is still hungry."],"O que o Brigadeiro (o militar) acha de dançar?",50,53]
+],
+"catch":[
+[2,"we'll have a"],
+[20,"doing his hair"],
+[33,"might get away"],
+[44,"can't send him"],
+[46,"called for her"],
+[53,"rather do that"]
+],
+"fast":[
+[44,"can't send him back","ként-sén-dim-bék","O h de him cai e o d de send gruda nele: sén-dim."],
+[33,"get away with it","gué-da-uéi-ui-dit","Os dois t ficam entre vogais e viram um d rápido."],
+[18,"put your hands together","pu-tchior-héndz-tu-gué-der","O t de put com o y de your vira tch."]
+],
+"talk":[
+["Have you ever misunderstood a word and only found out much later?","","For years I believed a sign that said no vacancies meant that the hotel had no holidays. I thought it was a strange thing to advertise, as if the staff were proud of never resting. Nobody corrected me because it never came up. I only found out when somebody asked me to translate it, and I did so with enormous confidence, in front of the whole family.",""],
+["Which dish or sweet from your region would be hard to explain to a foreigner?","","I'd pick pamonha. You can say it's sweet or salty corn cooked in its own husk, which is accurate and completely useless. It leaves out the smell, the arguing about which kind is better, and the fact that a whole family can spend a day making it. So I'd translate the ingredients, and then I'd insist that they come and help grate the corn.",""]
+]
+},
+{
+"kind":"news",
+"title":"Welcome, or else",
+"intro":["A radio news report about a small town whose new welcome sign frightened some visitors. Find out what the sign was meant to say, and what happened next.","Uma reportagem de rádio sobre uma cidadezinha cuja nova placa de boas-vindas assustou alguns visitantes. Descubra o que a placa queria dizer e o que aconteceu depois."],
+"people":{"News reader":"george","Reporter":"priya"},
+"before":[
+["literal","literal, ao pé da letra"],
+["threat","ameaça"],
+["mayor","prefeito"],
+["idiom","expressão idiomática"],
+["see to","cuidar de"]
+],
+"lines":[
+["News reader","And finally tonight, a town that wanted to be friendly. Millbrook has spent the year trying to attract tourists, and this spring it put up a new sign.",""],
+["News reader","Our reporter's standing underneath it. What does it say?",""],
+["Reporter","In large blue letters, George, it says, Welcome to Millbrook. Sit tight, we'll see to you.",""],
+["News reader","Charming. My grandmother used to say that. It meant there was soup coming.",""],
+["Reporter","That's exactly what the mayor had in mind. It was her grandmother's phrase too.",""],
+["Reporter","She wanted something that didn't sound like a brochure. No discover, no experience, no hidden gem.",""],
+["News reader","A noble aim.",""],
+["News reader","So where's the difficulty?",""],
+["Reporter","The difficulty is that plenty of visitors don't read it in English. They point their phones at it, and an app translates it on the screen.",""],
+["News reader","And what have their phones been telling them?",""],
+["Reporter","I tried a popular one in Portuguese, with a visitor from Brazil. It said, roughly, sit still and hold on, we are going to deal with you.",""],
+["News reader","Good heavens.",""],
+["Reporter","She said it's what a person says in a film, just before the music changes.",""],
+["Reporter","German visitors, I'm told, got a version with a distinct flavor of the dentist.",""],
+["News reader","So it's simply translated word for word.",""],
+["Reporter","More or less. Sit tight means wait comfortably, and see to somebody means look after them. Translate one piece at a time, and it's what you'd shout at burglars.",""],
+["Reporter","An idiom doesn't survive that. The literal meaning is all the machine can be sure of, and here the literal meaning is a threat.",""],
+["News reader","Has it actually put anyone off?",""],
+["Reporter","A bus driver told me his passengers refused to get out. Thirty of them. They'd come for the waterfall and they photographed it through the windows.",""],
+["Reporter","They ate their sandwiches in their seats and left by four.",""],
+["News reader","Oh, dear. And the mayor? Has she taken it down?",""],
+["Reporter","She's with me. Mayor, will the sign be replaced?",""],
+["Reporter","She says, and I'm quoting, over my grandmother's dead body, and her grandmother has been dead since 1996, so there's no moving her.",""],
+["News reader","Is that wise? Surely it's her own tourists she's frightening.",""],
+["Reporter","That was my question. But something odd happened. One of those thirty passengers put the translation online. It was shared, I'm told, about two hundred thousand times.",""],
+["News reader","Ah.",""],
+["Reporter","People are now driving three hours to be dealt with. The café has a queue. The souvenir shop is selling shirts that say, I sat very still.",""],
+["News reader","So the mistake's done more than the campaign ever did.",""],
+["Reporter","The campaign cost forty thousand dollars. The sign cost ninety.",""],
+["News reader","I don't suppose anyone suspected foul play? A hacker, say?",""],
+["Reporter","For about a morning. The mayor was convinced the next town along had done it. They'd had a dispute about a parking lot.",""],
+["News reader","Is everyone delighted?",""],
+["Reporter","Not quite. A woman who teaches languages at the high school says the town's laughing at the wrong thing.",""],
+["News reader","Meaning what?",""],
+["Reporter","Her view is that it's funny once. But some newcomers at the food plant read it the same way for weeks. One man thought he was in trouble.",""],
+["News reader","That's rather less amusing.",""],
+["Reporter","It is. So her students have painted a second board, underneath, in eight languages. They asked people who speak each one what they'd say to a guest at the door.",""],
+["News reader","Not a translation, then.",""],
+["Reporter","No. The Portuguese one says, roughly, come in, don't mind the mess. The mayor's approved it, although she'd like it noted that there is no mess.",""],
+["News reader","Give us another.",""],
+["Reporter","The Japanese one asks visitors to please relax. The one from a family from Kenya says, you're welcome, sit, have you eaten?",""],
+["News reader","That one I might borrow for the end of the program.",""],
+["News reader","And the man from the food plant?",""],
+["Reporter","He was asked to check the Spanish. He's also taken to saying sit tight to customers at the weekend market, where he sells tamales.",""],
+["News reader","Does he see to them?",""],
+["Reporter","Very thoroughly. I've had two. Back to you, George.",""],
+["News reader","Thank you. And to our listeners, do stay where you are. We'll be dealing with the weather in a moment.",""]
+],
+"gist":[
+["Why did the sign cause trouble?",["Translating its idioms literally made it sound like a threat.","Its spelling was wrong in several of the foreign languages.","It was placed where drivers could not read it properly."],"Por que a placa causou problema?"],
+["What was the overall effect on the town?",["It drew far more visitors, though not everyone was amused.","It drove tourists away until the mayor took the sign down.","It cost the town a great deal of money to repair the damage."],"Qual foi o efeito geral na cidade?"]
+],
+"detail":[
+["What did the mayor mean by the sign?",["That visitors would be looked after","That visitors had to stay in their cars","That visitors should order some soup"],"O que a prefeita quis dizer com a placa?",2,8],
+["How did the app's Portuguese sound?",["Like a warning from a villain in a film","Like a polite note from a waiter in a café","Like a child's attempt at an old saying"],"Como soou o português do aplicativo?",9,15],
+["What did the bus passengers do?",["Stayed on board and took pictures from there","Walked to the waterfall without the driver","Asked the driver to paint over the sign"],"O que os passageiros do ônibus fizeram?",17,19],
+["Why are people driving to Millbrook now?",["The translation spread widely online.","The town spent more on its campaign.","The waterfall appeared in a popular film."],"Por que as pessoas estão indo de carro a Millbrook agora?",24,28],
+["What is the teacher's concern?",["Newcomers had been truly worried by the sign.","Her students were being paid too little for it.","The mayor had refused to approve a second board."],"Qual é a preocupação da professora?",32,35],
+["How was the second board written?",["By asking speakers what they'd say to a guest","By running the English through a better app","By copying the signs of a neighboring town"],"Como a segunda placa foi escrita?",36,42]
+],
+"catch":[
+[4,"had in mind"],
+[15,"one piece at a"],
+[17,"put anyone off"],
+[20,"Has she taken"],
+[27,"mistake's done"],
+[38,"don't mind the"]
+],
+"fast":[
+[17,"put anyone off","pu-té-ni-uân-óf","O t de put se liga a anyone. Um americano o faria soar como um r rápido; o George, que é britânico, diz t."],
+[15,"one piece at a time","uân-pi-sé-da-taim","At a vira da: o t fica rápido e o a é bem fraco."],
+[8,"point their phones at it","póint-dher-founz-a-dit","At it soa a-dit, sem força."]
+],
+"talk":[
+["Do you trust translation apps? When do they let you down?","","I trust them with menus and train times, which are mostly lists of things. They let me down as soon as somebody is being friendly, ironic or polite, because none of that lives in the individual words. The other problem is that the result usually sounds confident. If the app hesitated or admitted it wasn't sure, I'd probably be much more careful.",""],
+["What would you put on a welcome sign for your own town?","","I'd avoid anything clever, having heard what can happen. Perhaps simply, come in, there's coffee, because that's what people actually say where I live, even when there isn't any yet. I'd like visitors to feel expected without feeling managed. And I'd show it to a few foreigners first, so that nobody ends up hiding in a bus because of my grammar.",""]
+]
+}
+],
+"reading":{
+"kind":"travel essay",
+"title":"Two parties and a missing word",
+"voice":"nina",
+"text":[
+["My notebook from São Luís, on the north coast of Brazil, begins with a confident sentence: 'Tonight, the ox festival.' I'd done my homework. Boi means ox. Arraial, my pocket dictionary assured me, means a village fair. I had two words, a good pair of sandals and the calm of somebody who has understood everything in advance.",""],
+["Dona Graça, who rented me a room, inspected the sentence over my shoulder and asked which boi. There were, it emerged, hundreds. Neighborhoods have them. Each has its own singers, drummers and dancers, and its own style, which people here call a sotaque, the ordinary word for an accent. So one ox has the accent of little wooden blocks clacked over flat drums warmed at a fire, and another of deep, booming barrel drums, and you can hear which is coming before you see it.",""],
+["The arraial turned out to be a square roofed with paper flags, ringed with stalls selling corn cake, shrimp and rice with sour greens. 'Fairground' is what I'd have called it, and a fairground is a place you pay to enter and are processed through. This was more like a living room that three thousand people happened to share.",""],
+["Grandmothers had brought their own chairs. A policeman was being made to dance by a girl of five. A child slept under a table with the perfect trust of one who is related, in some way, to everybody.",""],
+["Then the ox came in. It is not an ox. It's a light frame covered in black velvet, stitched all over with sequins and beads into saints of embroidery, stars, a fishing boat, somebody's name. Under it dances a man nobody can see, who tucks in his chin, spins, charges, bows and sulks. Around him whirl headdresses of long feathers, taller than a doorway, and hats trailing ribbons to the ground.",""],
+["The story, as Dona Graça told it between mouthfuls, goes like this. Catirina, who is expecting a baby, has a craving for the tongue of her boss's favorite ox. Her husband, Francisco, who would do anything for her, obliges. The ox drops, the owner rages, Francisco flees, and healers of every description are summoned. At last the animal gets up, and there is a party that, so far as I could tell, lasts all June.",""],
+["'So he's a thief,' I said. She looked at me with real pity. He was a man whose wife wanted something. The owner was rich and had other animals. The ox was a marvel and had to be brought back, not because of the law but because a world without it was unthinkable. Each year it is born, dances and dies again, and people who were carried to see it as babies now carry theirs.",""],
+["Around one in the morning I wrote 'folk pageant about a bull' and crossed it out so hard that I tore the page. A bull is what you fight. An ox pulls a plow. A boi, this boi, is a pet, a debt, a neighborhood, a promise somebody's uncle made when he was ill, and about forty people who've been sewing since February. I kept the Portuguese. I've kept it ever since.",""],
+["Four months later I was in Aomori, in the north of Japan, at a small town's apple harvest fair, and feeling much safer. Here was something English could handle. We have harvests. We have apples. There were trestle tables, a tug of war with a rope as thick as my leg, a mayor with a microphone and a competition for the longest unbroken peel, won by a widow of eighty-six who didn't look up once. I took careful notes. Not one word gave me any trouble, and I remember being faintly disappointed.",""],
+["I wrote to Dona Graça that this was simply a fair. I sent photographs: the flags, the stalls, the old people on folding stools. Her answer arrived at what must have been five in the morning. 'Arraial,' she wrote. I objected. There was no music to speak of, everyone went home at dusk, and they lined up in the most orderly fashion for everything. She held her ground. 'Are there children nobody is watching because everybody is watching? Then it's an arraial. A quiet one. Poor things.'",""],
+["I tried the word on my host, Mr. Sato, who taught English for thirty years and likes a problem. I said that it meant a festival ground. He wrote that down. I said that it was also the festival, and the feeling of being there, and the June it belongs to. He put down his pen. After a while he offered me a Japanese word for the lively noise of a crowd enjoying itself, then shook his head, because that one had no flags in it.",""],
+["Was anything lost, then? Of course. Every time. You can put 'ox' on the page and a reader will see a large, patient animal in a field. You can write three paragraphs about velvet and drums, as I just have, and they still won't know the smell of the drum skins at the fire. A translation hands you the outline. I don't think that's a reason to stop. An outline is what makes people buy a ticket. My readers will never lose what they didn't get, but some of them may go and get it.",""],
+["On my last evening the widow of the apple peel, who had heard about the Brazilian animal through Mr. Sato, asked him to ask me whether it was still alive. I began to explain about the frame and the man inside. She waved all that away. She wanted to know whether it got up. Every year, I said. She nodded, visibly relieved, and went back to her knife. 'Good,' she said, without looking up. 'Then that's all right.'",""]
+],
+"before":[
+["ox","boi"],
+["stall","barraca"],
+["velvet","veludo"],
+["craving","desejo de grávida, vontade forte"],
+["pageant","auto, espetáculo popular"],
+["harvest","colheita"]
+],
+"gist":[
+["What does the writer learn from the two festivals?",["Some words carry a whole world that one English word cannot.","Festivals in different countries are really all the same.","A good dictionary is enough to understand local customs."],"O que a autora aprende com as duas festas?"],
+["What is her final attitude to translation?",["It loses a lot but is still worth attempting.","It is impossible and should not be tried.","It works well when the things compared are fruit."],"Qual é a atitude final dela sobre tradução?"]
+],
+"detail":[
+["What is surprising about the word 'sotaque' here?",["A word for a way of speaking is used for a musical style.","A word for a drum is used for a way of speaking.","It is only understood by people who play instruments."],"O que há de surpreendente na palavra 'sotaque' aqui?",1],
+["Why does the writer reject 'fairground'?",["It suggests strangers buying entry rather than people at home.","It suggests a village rather than a large and busy city.","It suggests a party that goes on for a whole month."],"Por que a autora rejeita 'fairground'?",2],
+["How does Dona Graça see Francisco?",["As a devoted husband more than a criminal","As a clever thief who deserved to escape","As a foolish man who ruined the whole village"],"Como Dona Graça enxerga Francisco?",6],
+["Why did the writer cross out her description so violently?",["It reduced everything she had seen to almost nothing.","She had written down the name of the wrong festival.","Dona Graça had laughed when she read it aloud."],"Por que a autora riscou a descrição com tanta força?",7],
+["What is Dona Graça's test for an arraial?",["A shared sense that the children are everyone's concern","Loud music that goes on long after it gets dark","A crowd that does not bother to stand in line"],"Qual é o critério de Dona Graça para um arraial?",9],
+["Why does Mr. Sato give up his own suggestion?",["It catches the noise but misses something one can see.","He cannot remember how the word is written.","His guest finds it too difficult to pronounce."],"Por que o sr. Sato desiste da própria sugestão?",10],
+["What matters most to the widow?",["That the animal comes back to life","That the man inside it is well paid","That the story is older than her fair"],"O que mais importa para a viúva?",12]
+],
+"truth":[
+["The writer had looked up the two words before the festival.","","true","She had done her homework and checked a pocket dictionary."],
+["Dona Graça has lived in São Luís all her life.","","not said","She rents out a room and knows the festival well, but nothing says how long she has lived there."],
+["The dancer under the ox can be seen clearly by the crowd.","","false","Nobody can see the man under it."],
+["The fair in Japan was over by the time it got dark.","","true","Everyone went home at dusk."],
+["Mr. Sato had never studied English before her visit.","","false","He taught English for thirty years."]
+],
+"guess":[
+["emerged",1,["became clear","became louder","was forgotten"]],
+["obliges",5,["does what is wanted","refuses politely","asks for payment"]],
+["held her ground",9,["did not change her opinion","did not leave her house","bought a piece of land"]],
+["trestle tables",8,["long boards resting on simple supports","small round tables made of stone","desks used by town officials"]]
+],
+"talk":[
+["Which word from your own life would you keep in Portuguese, and what would an English word miss?","","I'd keep 'mutirão.' You could say work party or volunteer drive, and you'd get the outline. What goes missing is that nobody exactly volunteers. Your neighbor needs a roof, so you turn up, and there's food, and somebody's aunt is giving orders, and next month it's your roof. It's an obligation and a good time at once, which English seems to keep in separate boxes.",""],
+["How would you describe a June festival to someone who has never been to one?","","I'd start with the smell of roasted corn and the fact that grown adults paint freckles on their faces without the slightest embarrassment. Then there's the square dance, where somebody shouts that there's a snake, and everyone screams and turns around, knowing perfectly well there isn't. I'd tell them to come hungry and not to wear anything they're precious about.",""]
+]
+},
+"writing":{
+"kind":"article",
+"title":["Retelling a Brazilian legend for foreigners","Recontar uma lenda brasileira para estrangeiros"],
+"situation":["A magazine for language learners around the world asks readers for a story from home. Davi retells the legend of the Curupira.","Uma revista para estudantes de línguas do mundo todo pede aos leitores uma história da sua terra. O Davi reconta a lenda do Curupira."],
+"model":[
+["Open with who told you the story and where.","Comece contando quem lhe passou a história e onde.","My uncle Zé never locked his truck, but he would not walk into the mata after dark without whistling back at whatever whistled first. Mata is our word for forest when it is close, tangled and very much awake."],
+["Describe the figure so that the reader can see it.","Descreva a figura de um jeito que o leitor a enxergue.","The one he was being polite to is the Curupira. Picture a boy no taller than a kitchen table, with hair the color of a struck match and feet that point backward. He is the keeper of the animals. A hunter who takes what his family needs is left in peace. A hunter who shoots for fun, or cuts down more than he can use, will hear a whistle, first in front, then behind, then inside his own ear."],
+["Tell one moment of the legend with its twist.","Conte um momento da lenda, com a reviravolta.","Then the hunter finds footprints and, being a sensible man, follows them toward what he takes to be the way the creature went. With every step he is walking toward the place it came from. By nightfall he couldn't tell you the way home, or, in some versions, his own name."],
+["Close with how old the story is and one last twist.","Termine mostrando como a história é antiga, com um último toque.","The name was already being written down in 1560, so the boy has had plenty of practice. My uncle claimed that he once saw those prints beside the roça, the little patch where he grew beans and manioc. I asked which way they were heading. He thought about it for a long time and said that was exactly the problem."]
+],
+"modelPt":"",
+"phrases":[
+["Where I come from, people say that...","Na minha terra, dizem que..."],
+["... is our word for...","... é a palavra que usamos para..."],
+["Picture a...","Imagine um(a)..."],
+["He is the keeper of...","Ele é o guardião de..."],
+["Legend has it that...","Reza a lenda que..."],
+["In some versions, ...","Em algumas versões, ..."],
+["What he takes to be... is in fact...","O que ele acha que é... na verdade é..."],
+["To this day, ...","Até hoje, ..."]
+],
+"correct":[
+["My uncle used to tell this legend for me.",["My uncle used to tell this legend to me.","My uncle used to tell me this legend."],"Contar para alguém é tell someone something ou tell something to someone."],
+["The hunter gets lost in the middle of forest.",["The hunter gets lost in the middle of the forest.","The hunter gets lost in the middle of a forest.","The hunter gets lost in the middle of that forest.","The hunter gets lost in the middle of this forest."],"Em in the middle of the forest não pode faltar o artigo."],
+["Since centuries, people have told this story.",["For centuries, people have told this story.","For centuries, people have been telling this story.","People have told this story for centuries.","People have been telling this story for centuries."],"Since marca o ponto de partida; para a duração usa-se for."],
+["It is a legend very popular in Brazil.",["It is a very popular legend in Brazil.","It is a legend that is very popular in Brazil.","It is a legend which is very popular in Brazil."],"O adjetivo vem antes do substantivo, ou numa oração com that is."],
+["Who hunts for fun will lose his way.",["Anyone who hunts for fun will lose his way.","Whoever hunts for fun will lose his way.","He who hunts for fun will lose his way.","Those who hunt for fun will lose their way.","Anyone who hunts for fun will lose their way.","Whoever hunts for fun will lose their way.","People who hunt for fun will lose their way.","Anyone hunting for fun will lose their way.","A person who hunts for fun will lose his way.","Someone who hunts for fun will lose his way."],"Quem, no sentido de qualquer um que, é whoever ou anyone who."],
+["The Curupira has the hair of color red.",["The Curupira has red hair.","The Curupira's hair is red.","The Curupira has hair of a red color.","The Curupira has red-colored hair."],"Para cores, basta o adjetivo antes: red hair."]
+],
+"change":[
+{
+"do":["Join the sentences. Put the first fact inside commas with who.","Junte as frases. Coloque o primeiro fato entre vírgulas, com who."],
+"items":[
+["The Curupira has red hair. He protects the forest.",["The Curupira, who has red hair, protects the forest."]],
+["My uncle feared nothing. He always whistled back.",["My uncle, who feared nothing, always whistled back."]],
+["The hunter is a sensible man. He follows the footprints.",["The hunter, who is a sensible man, follows the footprints."]]
+]
+},
+{
+"do":["Make it sound like a legend. Start with: Legend has it that...","Dê um tom de lenda. Comece com: Legend has it that..."],
+"items":[
+["He confuses hunters with his whistle.",["Legend has it that he confuses hunters with his whistle."]],
+["His feet point backward.",["Legend has it that his feet point backward."]],
+["He never grows old.",["Legend has it that he never grows old."]]
+]
+}
+],
+"plan":[
+["Which legend did you hear as a child, and from whom?","Que lenda você ouvia quando criança, e de quem?"],
+["What does the main figure look like, and what does it do?","Como é a figura principal, e o que ela faz?"],
+["Which one scene would you tell in detail?","Que cena você contaria em detalhes?"],
+["Which two words would you keep in Portuguese, and how will you explain them inside the sentence?","Que duas palavras você manteria em português, e como vai explicá-las dentro da frase?"]
+],
+"task":["Retell a Brazilian legend, or a story told in your region, for readers abroad. Keep its flavor and explain two Portuguese words inside your sentences, without a list.","Reconte uma lenda brasileira, ou uma história da sua região, para leitores de outros países. Mantenha o sabor e explique duas palavras em português dentro das frases, sem lista."],
+"length":[220,300],
+"use":["name","Picture","In some versions","never","who"],
+"check":[
+["Would a reader who has never been to Brazil follow every step?","Um leitor que nunca veio ao Brasil entenderia cada passo?"],
+["Are the two words explained smoothly, inside the story?","As duas palavras são explicadas com naturalidade, dentro da história?"],
+["Is there one strong picture of the figure?","Há uma imagem forte da figura principal?"],
+["Does it sound like somebody telling it, not like an encyclopedia?","Soa como alguém contando, e não como uma enciclopédia?"],
+["Does the ending leave a smile or a shiver?","O final deixa um sorriso ou um arrepio?"]
+],
+"sample":"On winter evenings my grandmother would not begin a causo until the fire was right. A causo is a story told as though it happened to somebody you know, and the teller never, ever admits to inventing it.\n\nHers was about the Boitatá. Picture the darkest field you can, no road, no lamp, and then a long ribbon of blue light sliding over the grass without burning a single blade. That is the Boitatá, a serpent made of fire. The name comes from an old Indigenous language, Tupi, and it means something close to \"fire snake\". In some versions its eyes are enormous, because it has spent so long looking into the night.\n\nIt guards the campo, the wide open grassland of the south, against anyone who sets it alight for no good reason. Such a person does not get a warning. He gets two eyes in the dark, coming closer. My grandmother's advice, should you meet it, was to stand perfectly still, close your own eyes and hold your breath. Running was useless, since the light would simply follow the air you stirred.\n\nAs a child, I practiced this in the hallway, just in case. Years later a teacher told me that rotting matter in wet ground can give off gases that may catch fire and glow. I passed this on at the next winter fire, with an air of great learning. My grandmother listened to the end, nodded politely and asked whether the gases had also followed her cousin all the way home.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Dinner at the hostel","Jantar no hostel"],
+"partner":"kate",
+"name":"Kate",
+"place":["You're having dinner at a hostel abroad. An Australian called Kate sits down next to you.","Você está jantando num hostel no exterior. Uma australiana chamada Kate senta ao seu lado."],
+"goal":["Check what her slang means with some grace, then tell her a Brazilian legend.","Confirme o que as gírias dela querem dizer com jeito, depois conte uma lenda brasileira."],
+"swap":["Say you're knackered from hunting your sunnies all arvo. Ask if they've seen them.","Explain: sunnies, arvo, knackered mean sunglasses, afternoon, exhausted. Ask about their day.","Call the pasta dodgy. Suggest chucking it and going halves on pizza.","Confirm: suspicious, throw away, split the cost. Ask how they manage with Australian English.","Say fair dinkum, meaning truly. Warn them they'd sound silly using it.","Say yes, you've only heard guys talk about backpacks. Ask what the story is.","Say you're hooked. Ask what happens, including the best part.","Love it. Ask if people really believe it, or it's just for bedtime.","Say it wins over backpacks. Thank them, and promise a crocodile story tomorrow."],
+"turns":[
+["Budge up, will you? I'm absolutely knackered. Spent the whole arvo looking for my sunnies. You haven't seen 'em, have you?","",["Answer, and check a word you're not sure of.",""],"I don't think so. Sorry, when you say 'sunnies', do you mean your sunglasses?",""],
+["Ha, sorry. Sunnies are sunglasses, arvo's afternoon, knackered's wrecked. Half of what we say gets chopped. What've you been up to?","",["Say what you did today.",""],"Nothing heroic. I walked round the old town until my feet gave up, then pretended I'd meant to sit on that step.",""],
+["Ha! This pasta's a bit dodgy, isn't it? Want to chuck it and go halves on a pizza?","",["Reply, and check one expression.",""],"I'm in. Just so I've got this right, going halves means we each pay for half?",""],
+["Too right. Dodgy's suspect, chuck's throw out, and halves means fifty-fifty. So how's your English coping with us lot?","",["Say what's hard about it.",""],"Pretty well until people get excited. Then it all runs together and I just laugh a second behind everybody else.",""],
+["Fair dinkum. That's like 'honestly', or 'for real'. Don't try saying it yet, you'll sound like a cartoon.","",["Agree, and offer her a story from home.",""],"Don't worry, I'll spare you the performance. In return, would you like a story we tell where I'm from?",""],
+["Yes, please. I've heard nothing but blokes comparing backpacks all week. What've you got?","",["Introduce a Brazilian legend without giving away what happens.",""],"In the Amazon there's a pink river dolphin, and on party nights, so they say, it doesn't stay a dolphin.",""],
+["Hang on, I'm hooked. So what happens? And don't you dare skip the good bit.","",["Tell the heart of the story.",""],"A charming stranger turns up in a white hat, dances with everybody and slips away before dawn. The hat hides his blowhole.",""],
+["That's brilliant. Do people actually believe that, or is it just to get the kids into bed?","",["Say how seriously people take it.",""],"I doubt anybody checks under hats. Still, people bring it up with a straight face, and that's half the fun.",""]
+],
+"end":["Well, that beats backpacks. Cheers for that. Tomorrow it's my turn, and mine's got a crocodile.",""]
+},
+{
+"title":["Interpreter in a hurry","Intérprete às pressas"],
+"partner":"clara",
+"name":"Clara",
+"place":["Clara's on the phone to a school office abroad about her grandson's exchange. She hands you the phone and whispers in English.","Clara está ao telefone com a secretaria de uma escola no exterior sobre o intercâmbio do neto. Ela te passa o telefone e cochicha em inglês."],
+"goal":["Speak for her, soften what's too sharp and keep the meaning.","Fale por ela, suavize o que sair grosseiro demais e mantenha o sentido."],
+"swap":["Ask your friend to talk for you. Your grandson's exchange papers left three weeks ago.","Say the office says something's missing. Call that impossible and them useless.","Notice they left out your insult. Ask why nobody mentioned the doctor's form.","Deny getting any email, and refuse blame for her computer's mistakes.","Discover your address has a wrong letter. Blame them and demand they say sorry.","Say she apologized, but the form is due tomorrow. Ask for another week.","Complain she only offers until Monday. Ask if you should accept.","Accept. Ask your friend to end the call with a small thank you from you.","Say they made you sound very patient. Nobody in Recife must know."],
+"turns":[
+["It's ringing. You talk, I'm too cross in two languages. Tell them my grandson's exchange papers went off three weeks ago.","",["Greet the official and pass on the message.",""],"Good morning. I'm calling for my friend Clara about her grandson's exchange. His papers were sent three weeks ago.",""],
+["I hear the keys, she's looking. She says something's missing. Tell her that's impossible, and they're hopeless over there.","",["Soften it without dropping the point.",""],"We're a bit surprised to hear that, because we believe everything was included. Could there be a mix-up at your end?",""],
+["Did you say hopeless? You didn't. Hm. It's the doctor's form, she says. Find out why nobody told us.","",["Ask her, without sounding accusing.",""],"I see, the doctor's form. Would you happen to know whether anyone was told it was still missing?",""],
+["An email? What email? Tell her we never got any email, and I won't be blamed for her computer.","",["Pass it on more gently.",""],"I'm afraid no email has reached us. Would you mind checking the address you've got for Clara?",""],
+["She's reading it out. Aha! One letter wrong. Tell her it was their mistake, and I expect an apology.","",["Make the point while letting the official save face.",""],"Ah, there we are, one letter's off. These things happen. At least we know it wasn't ignored on either side.",""],
+["Well, she says she's sorry. Very nicely, too. But now the deadline's tomorrow? Impossible. Ask for one more week.","",["Make the request and give a reason.",""],"That's kind of you. Since we only learned about this today, could we possibly have another week for the form?",""],
+["She can give us until Monday. Stingy! What do you think, should we take it?","",["Advise Clara.",""],"I'd take it. She's on our side now, and we don't want to lose her over a few days.",""],
+["All right, all right, you're the diplomat. Finish the call. And thank her from me, but not too much.","",["Confirm what was agreed and say thank you.",""],"Monday it is, then. We'll send the form to you directly. Clara says thank you for sorting this out.",""]
+],
+"end":["Finished? Good. You made me sound like a very patient woman. Don't tell anybody in Recife.",""]
+}
+],
+"fluency":{
+"questions":[
+["Which English word can you never say without tripping?","","'Thoroughly.' By the time I've got to the end of it, I've forgotten what I was being thorough about.",""],
+["Do you sound like a different person in English?","","Slightly more polite and much less funny. My English self hasn't worked out how to interrupt yet.",""],
+["What word do people from your area use that others don't?","","We've got our own name for those little ice pops in plastic bags, and we'll fight about it.",""],
+["Whose accent could you listen to all day?","","An old Irish woman's. She could be reading out a parking ticket and I'd pull up a chair.",""],
+["Have you ever pretended to understand and been caught?","","I laughed warmly at what turned out to be the news that somebody's bicycle had been stolen.",""],
+["Which language would you learn overnight, if you could?","","Sign language. I'd love to chat across a noisy room while everyone else is shouting.",""],
+["Which story did the grown-ups use to scare you with?","","A man with a sack who collected children that wouldn't sleep. It had exactly the opposite effect.",""],
+["Do you talk to yourself in English?","","In the shower, where I win arguments with a fluency I've never managed in front of anybody.",""]
+],
+"talk":{
+"topic":["A story from my region that loses something in English","Uma história da minha região que perde algo em inglês"],
+"points":[
+["Who tells it, and when","Quem conta e quando"],
+["What happens, in short","O que acontece, em resumo"],
+["The word that won't translate","A palavra que não se traduz"],
+["What gets lost","O que se perde"]
+],
+"useful":[
+["The way my family tells it...","Do jeito que a minha família conta..."],
+["There's no real word for it.","Não existe uma palavra para isso."],
+["It's something along the lines of...","É mais ou menos algo como..."],
+["In English it falls a bit flat.","Em inglês fica meio sem graça."],
+["You had to hear her say it.","Só ouvindo ela falar."]
+],
+"model":"I'm Lucas, I'm sixteen, I'm from a little town on the São Francisco river, and my great-uncle tells this one. A fisherman meets a sort of water spirit that turns boats over at midnight, and to get past he has to give it a piece of rapadura, that hard brown sugar. That's the whole plot, really. In English it sounds like a toll booth. What makes it work is that my great-uncle never says he believes it. He says, \"I'm not saying anything. I'm saying my father didn't go out without rapadura.\" And his father couldn't stand sweets! Then there's the word he uses for the river at that hour, when it's so still it seems to be asleep and listening. I can say \"calm,\" but calm is nice, and this isn't nice. It's the kind of quiet where you lower your voice without knowing why. I've tried telling it to friends online. They ask what brand of rapadura. You can't win.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"An exchange student asks you about a Brazilian word with no English equivalent. Explain it.",
+"pt":"Um intercambista pergunta sobre uma palavra brasileira sem equivalente em inglês. Explique.",
+"ask":["What does \"saudade\" actually mean?","When would you use it?","Is there anything like it in English?"],
+"model":"It's one of those words people call untranslatable, but I can give you the gist. It's something we feel more than explain, so bear with me. It's the kind of ache you get from an old photo: it stings, and you still keep looking at it. There's no direct equivalent. You'd use it about your grandma's cooking, your old school, or a friend who moved. The closest thing would be nostalgia, but that's mostly about the past, and it doesn't quite convey it, because you can feel saudade for someone who's coming back on Friday. It's rooted in Portuguese songs and poems, so it carries weight. We also say it all the time about cheese bread, which may not help."
+},
+"adult":{
+"task":"A foreign coworker hears people talk about a \"jeitinho\" and asks what it is. Explain it fairly.",
+"pt":"Um colega estrangeiro ouve falar em \"jeitinho\" e pergunta o que é. Explique com equilíbrio.",
+"ask":["What's this jeitinho everyone mentions?","Is it a good thing or a bad thing?","Can you give me an example from real life?"],
+"model":"Literally it's \"a little way,\" which gets lost in translation. It's a way of solving something when the official road is closed. The closest thing might be a workaround, but that sounds like software, and jeitinho is about people: you smile, you explain, somebody bends a bit. I don't want to gloss over the other side. When it means jumping the line or ignoring a rule that protects others, it isn't charming at all. A good one is this: the pharmacy's closing, the man stays two extra minutes for a mother with a sick child. In the same vein, my aunt once got a wedding cake in one afternoon. Don't ask how. Just don't translate it as \"cheating\" and stop there."
+},
+"role":["a Brazilian who is asked to explain a word","a curious foreigner who keeps asking for an equivalent","explain the word with a description, an example and its limits"]
+},
+"write":["Explain one Brazilian word or habit to a foreign friend.","Explique uma palavra ou um costume brasileiro para um amigo estrangeiro.","Dear Tom, you asked why my mother kept saying \"imagina\" when you thanked her. The literal meaning is \"imagine,\" which is a kind of false friend here. She wasn't asking you to picture anything. The closest thing would be \"don't mention it,\" but it conveys a bit more: the idea that helping you was so obvious that thanking her is slightly absurd. It's what you say after driving someone to the airport at four in the morning. You can switch back and forth between this and \"de nada,\" but \"de nada\" is flatter. Loosely, it's generosity pretending that nothing happened. I'd practice it before your next visit, because she intends to feed you again."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"Kitchen German",
+"voice":"nina",
+"sofar":["A police file shows that the person who informed on Karl Kessler was his own daughter, Anni, then twelve. Rosa, who never went to school, tried to take the blame.","Um arquivo da polícia mostra que quem denunciou Karl Kessler foi a própria filha, Anni, que tinha doze anos. Rosa, que nunca foi à escola, tentou assumir a culpa."],
+"text":[
+["\"Neither,\" I said. \"You tell it. I'll just put it across.\"",""],
+["It took her two days to agree and one to set her conditions. She would say it once. She would say it in German, because she wasn't going to hear herself say it in Portuguese. The cousin could come, since it was his money, and the hen woman, since it was her tin. The young man with the two jackets could not, because he'd have to file it.",""],
+["So on Sunday we sat on her porch. Sergio had brought a chair from our side, and a bag of cheese bread. Cida shelled something. Anni sat facing the water, not us, with the dog on her feet. I took the crate. I explained that I'd be speaking as her, and that \"I\" would mean Anni until further notice. Sergio nodded and opened the bag.",""],
+["She began badly, stopped, told Cida that she was shelling too loud, and began again. Once she got going she didn't use a single hard word. I had braced for something confused. It came out in order, in short pieces, the way a thing does when it's been said many times to nobody.",""],
+["What follows is what I said. I have left out the places where she stopped, because there were too many of them.",""],
+["\"My father read after supper. He wasn't a great reader. He read about pigs, and the almanac, where he liked the jokes, and he read it aloud in German because the jokes were in German. My mother said, shut the window. He said, who's listening, the river? I was on the floor under the table. Rosa was at the basin.\"",""],
+["\"We had a teacher, Miss Alzira. She had come from the city to make Brazilians of us. She wasn't cruel. She was very pretty and she wore a wristwatch. She said the country had enemies, and sometimes they were in kitchens, speaking. She said a child who helped her country would have a ribbon to wear on Friday.\"",""],
+["\"I went home and lay awake thinking about it. Rosa was behind the stove. I asked her what an enemy looked like. She said she'd never been shown one, and told me to go to sleep. On Friday I stayed behind after the lesson and pulled Miss Alzira's sleeve.\"",""],
+["\"It was green. It hung on her desk. I want you to put this properly. I didn't think about my country for one moment. I thought about the other girls looking at me.\"",""],
+["\"I thought they'd take the almanac.\"",""],
+["Sergio had a piece of cheese bread halfway to his mouth. It stayed there for some time, and then he put it back in the bag.",""],
+["\"They came on Monday night. They lifted the floor. My father stood with one suspender hanging and asked if he might put on his collar, and they laughed. They took him to the truck. My mother ran after it in her stockings. Then she came in and shut the door and stood against it. She said, somebody talked. She said it to the room. Then she said, who?\"",""],
+["\"I had the ribbon inside my nightdress. I could feel the pin. My mouth was open. I was going to tell her, I want you to know that. I've had eighty years to decide whether I was going to tell her and I have decided that I was.\"",""],
+["\"And Rosa was drying the big pot. She didn't even put it down. She said, it was me.\"",""],
+["Anni stopped there for so long that Sergio looked at me, to see whether I'd broken down. I hadn't. I was waiting. It's most of the job.",""],
+["\"My mother believed her before she'd finished the sentence. That's what I can't get past. No why, no when. It was so easy. The maid, who had the paper with her thumb on it. My mother had never liked that paper. Now it made sense to her, everything made sense. And I shut my mouth.\"",""],
+["\"We left on Friday. Rosa stood on the landing holding the deeds out, you've heard that from the hen woman, and my mother said what she said.\"",""],
+["\"My father came home in May. He was thin. He didn't speak German again, or much of anything else. My mother told him who it was, and he looked across the river a long while and said nothing. In June he saw the ribbon in my sewing box. He asked what I'd gotten it for. I said spelling. He said well done, and patted my head. I've never spelled a word since without thinking about it.\"",""],
+["\"In the evenings he sat by the door of the ferry house, where you're sitting, and looked at his mill. He could see her hanging out the laundry. My mother used to call him in. He didn't come. I think he was trying to understand it, a girl he'd taught to tell time. He died trying, the next year, and I watched him do it, and I could've helped him with one sentence.\"",""],
+["Cida's hands had stopped. There was a boat engine somewhere down the river, and we all listened to it until it was gone.",""],
+["\"I couldn't tell my mother. The first week I couldn't, because it was only a week. After a year it was worse, because she'd hated the wrong person for a year, and whose fault was that? It gets heavier. People think a thing like that wears down. It grows. My mother lived until 1990. I made her soup every day, with that in my mouth.\"",""],
+["\"When I heard that Rosa could read, I wrote and asked her why. She sent back three lines. She said, you had a mother. Somebody ought to keep one.\"",""],
+["\"She wrote that two hundred times, in one spelling or another. You had a mother. It was me. Keep your mouth shut, you've done it well enough until now. Once she sent only the plum stones, in an envelope, because I'd asked for jam and insulted her in the same letter.\"",""],
+["\"I told her I'd never forgive her. I meant it and I still mean it. Do you understand me, or is it only the words you understand? I was twelve. I might have been forgiven. A child might. She took it from me before anybody had seen it was mine, and she would never, never give it back. You can't say you're sorry for a thing that belongs to somebody else.\"",""],
+["I heard myself say it in Portuguese, and I heard what I'd done with that sentence in June. I will never forgive what you did. I had taken it for the voice of a woman who'd been robbed. It was, I suppose. I had only been mistaken about what was taken.",""],
+["Anni turned round in her chair, for the first time that afternoon, and said something short. \"Did you get it all?\" I told the others, and then realized that I was still being her and that they were staring at me. \"Sorry. She means me. Yes, I got it all.\"",""],
+["My cousin was in a poor state. His nose was running and he had eaten, after all, every one of the cheese breads. \"But the money,\" he said, thickly. \"Don't get me wrong. So she never cheated anybody? Grandma?\" He seemed to want it very badly. \"She never did a thing wrong?\"",""],
+["For a while nobody answered him. Then Anni asked what he'd said, although she'd understood every word, and I put it into German, to keep up the arrangement. She considered my cousin, his nose, the empty bag. \"She counted the spoons every night,\" she said, \"for people who'd left them. Is that what you're asking?\"",""],
+["\"Never!\" said Cida. \"A saint with a temper.\" She tipped her shells over the rail, brushed her lap and then stayed on the edge of her chair with her empty bowl. She looked at her basket. It was the same look she'd given it in my kitchen, and by now I knew better than to ignore it.",""],
+["\"Dona Cida?\"",""],
+["\"The week before she died,\" said Cida, \"she gave me an envelope. Sealed. She'd never sealed one before. I was to take it across, but not then. Not even when she was buried. I was to hand it over when the water came.\"",""],
+["Anni had become completely still. \"You've had a letter for me,\" she said, in Portuguese, \"for three years?\"",""],
+["\"I do what I'm told.\" Cida put the bowl down and turned to me, anxious, perfectly serious, an honest messenger with one question. \"Only she didn't say how far up,\" she said. \"Would you call this come?\"",""]
+],
+"words":[
+["put it across","transmitir, passar a ideia","communicate an idea or a message to other people"],
+["until further notice","até segunda ordem","until someone says that it has changed"],
+["almanac","almanaque","a yearly book with dates, advice and jokes"],
+["stockings","meias compridas","long thin coverings for the legs and feet"],
+["wears down","se desgasta","becomes weaker or smaller with time"],
+["messenger","mensageiro","a person who carries messages"]
+],
+"quiz":[
+["Why did the twelve-year-old Anni speak to her teacher?",["She wanted the other girls to admire her ribbon","She was angry with her father for reading aloud","She believed that her father was a real enemy"],"Por que a Anni, aos doze anos, falou com a professora?",8],
+["Why did Frieda believe Rosa so quickly?",["It suited her doubts about the maid and the paper","Rosa showed her the ribbon from the teacher","The police had already told her who it was"],"Por que Frieda acreditou tão depressa em Rosa?",15],
+["What did Karl say when he saw the ribbon?",["He praised his daughter for her spelling","He asked her to throw it into the river","He told her that he knew what it was for"],"O que Karl disse quando viu a fita?",17],
+["What exactly can't Anni forgive?",["Rosa kept the guilt, so Anni could never ask pardon","Rosa kept the house after promising to return it","Rosa told the police that a child was to blame"],"O que exatamente a Anni não consegue perdoar?",24],
+["Why hasn't Cida delivered the last envelope?",["She was told to wait until the water arrived","She lost it among the things in her basket","She was afraid that Anni would tear it up"],"Por que a Cida não entregou o último envelope?",32]
+],
+"next":["What could Rosa have wanted to say only when everything was about to disappear?","O que Rosa pode ter querido dizer só quando tudo estivesse para desaparecer?"]
+}
 }

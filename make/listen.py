@@ -57,8 +57,6 @@ class Ear:
             if not w: out.append((t * .02, t * .02, 0.)); continue
             a, b = first[k], last[k + len(w) - 1] + 1; out.append((a * .02, b * .02 + .005, float(miss[t:b].sum()) / len(w))); t = b; k += len(w)
         return out, float(miss[t:].sum())
-    def heard(s, L):
-        k = L.argmax(-1).tolist(); return [s.sign[a] for a, b in zip(k, [None] + k) if a != b and s.sign[a] not in ('<pad>', '<s>', '</s>', '<unk>', '|')]
 
 class Reader:
     """Words: Whisper writes down what it hears"""

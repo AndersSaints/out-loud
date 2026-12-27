@@ -1,29 +1,83 @@
 {
 "id":"c1-10",
-"can":[["talk about handling stress and tight deadlines","falar sobre lidar com estresse e prazos apertados"],["offer help and plans for when things go wrong","oferecer ajuda e planos para quando as coisas derem errado"],["use formal conditionals without if","usar condicionais formais sem if"]],
+"voices":{"wa":"leo","fm":"grace"},
+"can":[
+["talk about handling stress and tight deadlines","falar sobre lidar com estresse e prazos apertados"],
+["offer help and plans for when things go wrong","oferecer ajuda e planos para quando as coisas derem errado"],
+["use formal conditionals without if","usar condicionais formais sem if"]
+],
+"first":22,
 "words":[
-["contingency","imprevisto, plano de contingência","We set aside some money for contingencies.","something that might happen and needs a plan"],
-["last-minute","de última hora","A last-minute change ruined our plans.","done at the latest possible time"],
-["crisis","crise","The manager stayed calm during the crisis.","a time of great difficulty or danger"],
-["keep your cool","manter a calma","If a customer shouts, try to keep your cool.","to stay calm"],
-["hectic","corrido, agitado","December is always hectic at the shop.","very busy, with lots of rushing"],
-["juggle","conciliar, fazer malabarismo","She has to juggle work, classes and two children.","to manage several things at once"],
-["prioritize","priorizar","When everything is urgent, you have to prioritize.","to decide what must be done first"],
-["cut it close","deixar em cima da hora","We got to the station one minute early. We really cut it close.","to leave almost no extra time"],
-["pull it off","conseguir, dar conta","Nobody thought we could do it, but we pulled it off.","to succeed at something difficult"],
-["at the eleventh hour","de última hora, aos 45 do segundo tempo","The deal was saved at the eleventh hour.","at the last possible moment"],
-["think straight","pensar direito","I'm so tired that I can't think straight.","to think clearly"],
-["drop the ball","pisar na bola","I was supposed to book the room, but I dropped the ball.","to fail at your responsibility"],
-["step up","assumir a bronca, tomar a frente","When our boss got sick, Ana had to step up.","to take responsibility when needed"],
-["on short notice","em cima da hora, de última hora","Thanks for coming on such short notice.","with very little warning"],
-["worst-case scenario","na pior das hipóteses","Worst-case scenario, we take a taxi home.","the worst thing that could happen"],
-["backup plan","plano B, plano de contingência","It may rain, so we need a backup plan.","what you do if the first plan fails"],
-["pull strings","mexer os pauzinhos","His uncle pulled strings to get him the job.","to use your contacts to get something"],
-["hold the fort","segurar as pontas","My sister held the fort while I was in the hospital.","to look after things while someone is away"],
-["swamped","atolado","I'd love to chat, but I'm swamped with emails.","having far too much to do"],
-["snowed under","soterrado de trabalho, atolado","The office is snowed under with applications.","having more work than you can handle"],
-["sigh of relief","suspiro de alívio","We all gave a sigh of relief when the results arrived.","a deep breath when a worry ends"],
-["resourceful","desembaraçado, que se vira","She's so resourceful that she fixed the tent with a hair clip.","good at finding solutions"]
+["contingency","imprevisto, plano de contingência","We set aside some money for contingencies.","something that might happen and needs a plan","A gente separou um dinheiro para imprevistos."],
+["last-minute","de última hora","A last-minute change ruined our plans.","done at the latest possible time","Uma mudança de última hora estragou nossos planos."],
+["crisis","crise","The manager stayed calm during the crisis.","a time of great difficulty or danger","O gerente manteve a calma durante a crise."],
+["keep your cool","manter a calma","If a customer shouts, try to keep your cool.","to stay calm","Se um cliente gritar, tente manter a calma."],
+["hectic","corrido, agitado","December is always hectic at the shop.","very busy, with lots of rushing","Dezembro é sempre corrido na loja."],
+["juggle","conciliar, fazer malabarismo","She has to juggle work, classes and two children.","to manage several things at once","Ela tem que conciliar trabalho, aulas e dois filhos."],
+["prioritize","priorizar","When everything is urgent, you have to prioritize.","to decide what must be done first","Quando tudo é urgente, você tem que priorizar."],
+["cut it close","deixar em cima da hora","We got to the station one minute early. We really cut it close.","to leave almost no extra time","A gente chegou na estação um minuto antes. Foi mesmo em cima da hora."],
+["pull it off","conseguir, dar conta","Nobody thought we could do it, but we pulled it off.","to succeed at something difficult","Ninguém achava que a gente ia conseguir, mas a gente deu conta."],
+["at the eleventh hour","de última hora, aos 45 do segundo tempo","The deal was saved at the eleventh hour.","at the last possible moment","O acordo foi salvo aos 45 do segundo tempo."],
+["think straight","pensar direito","I'm so tired that I can't think straight.","to think clearly","Tô com tanto cansaço que não consigo pensar direito."],
+["drop the ball","pisar na bola","I was supposed to book the room, but I dropped the ball.","to fail at your responsibility","Era pra eu ter reservado a sala, mas pisei na bola."],
+["step up","assumir a bronca, tomar a frente","When our boss got sick, Ana had to step up.","to take responsibility when needed","Quando nosso chefe ficou doente, a Ana teve que assumir a bronca."],
+["on short notice","em cima da hora, de última hora","Thanks for coming on such short notice.","with very little warning","Obrigada por vir assim tão em cima da hora."],
+["worst-case scenario","na pior das hipóteses","Worst-case scenario, we take a taxi home.","the worst thing that could happen","Na pior das hipóteses, a gente volta de táxi pra casa."],
+["backup plan","plano B, plano de contingência","It may rain, so we need a backup plan.","what you do if the first plan fails","Pode chover, então a gente precisa de um plano B."],
+["pull strings","mexer os pauzinhos","His uncle pulled strings to get him the job.","to use your contacts to get something","O tio dele mexeu os pauzinhos para conseguir o emprego pra ele."],
+["hold the fort","segurar as pontas","My sister held the fort while I was in the hospital.","to look after things while someone is away","Minha irmã segurou as pontas enquanto eu estava no hospital."],
+["swamped","atolado","I'd love to chat, but I'm swamped with emails.","having far too much to do","Eu adoraria bater papo, mas tô atolado de e-mails."],
+["snowed under","soterrado de trabalho, atolado","The office is snowed under with applications.","having more work than you can handle","O escritório está soterrado de candidaturas."],
+["sigh of relief","suspiro de alívio","We all gave a sigh of relief when the results arrived.","a deep breath when a worry ends","Todo mundo deu um suspiro de alívio quando os resultados chegaram."],
+["resourceful","desembaraçado, que se vira","She's so resourceful that she fixed the tent with a hair clip.","good at finding solutions","Ela se vira tão bem que consertou a barraca com uma presilha de cabelo."],
+["go wrong","dar errado","If anything else can go wrong today, please let it wait until after lunch.","fail or cause problems","Se mais alguma coisa puder dar errado hoje, que espere até depois do almoço."],
+["hardware","parte física","The program's fine, it's the hardware: there's soup in the keyboard.","the physical parts of a computer","O programa está bem, o problema é a parte física: tem sopa no teclado."],
+["reschedule","remarcar","The dentist is stuck in an elevator, so can we reschedule?","change to another time","O dentista está preso no elevador, então podemos remarcar?"],
+["accomplish","realizar","What did we accomplish in three hours, apart from ordering pizza?","succeed in doing something","O que conseguimos realizar em três horas, além de pedir pizza?"],
+["grease","graxa","You've got black grease from the bike chain all over your interview shirt.","thick oil used in machines","Tem graxa preta da corrente da bicicleta na sua camisa de entrevista inteira."],
+["meantime","meio-tempo","The bus comes in an hour; in the meantime, let's find an umbrella.","the time between two events","O ônibus vem daqui a uma hora; nesse meio-tempo, vamos achar um guarda-chuva."],
+["the last straw","a gota d'água","The printer ate my ticket, and that was the last straw!","the final problem that makes you lose patience","A impressora comeu a minha passagem, e essa foi a gota d'água!"],
+["laser","laser","The cat is chasing the red dot from the laser all over the meeting table.","a very narrow, strong beam of light","O gato está perseguindo o pontinho vermelho do laser pela mesa de reunião inteira."],
+["asap","o quanto antes","The boss's note says \"Call me asap\", and it's from Thursday.","as soon as possible","O bilhete do chefe diz \"Me ligue o quanto antes\", e é de quinta-feira."],
+["capable","capaz","She's perfectly capable of fixing the router with a hairpin.","able to do something","Ela é perfeitamente capaz de consertar o roteador com um grampo de cabelo."],
+["chalk","giz","The screen is dead, so write the plan on the floor in chalk.","a soft white stick for writing","A tela morreu, então escreva o plano no chão com giz."],
+["panel","painel","Every light on the control panel is blinking, and nobody knows why.","a flat board with switches and lights","Todas as luzes do painel de controle estão piscando, e ninguém sabe por quê."],
+["off the top of my head","assim de cabeça","Off the top of my head, I'd say we have forty chairs and no tables.","without checking or thinking long","Assim de cabeça, eu diria que temos quarenta cadeiras e nenhuma mesa."],
+["circuit","circuito elétrico","If you plug in one more kettle, you'll blow the circuit.","the path that electricity follows","Se você ligar mais uma chaleira, vai queimar o circuito elétrico."],
+["supervisor","supervisor","Could I speak to your supervisor, or is that also you?","the person who is in charge of your work","Posso falar com o seu supervisor, ou também é você?"],
+["rely","contar (confiar)","We can't rely on the elevator, so wear comfortable shoes.","depend on and trust","Não dá para contar com o elevador, então use um sapato confortável."],
+["stitch","ponto de costura","One stitch in the back of your pants and you're ready to present.","a small movement of thread when sewing","Um ponto de costura atrás da sua calça e você está pronto para apresentar."],
+["blast","explosão","The blast from the old coffee machine woke up the whole second floor.","a loud, sudden explosion","A explosão da cafeteira velha acordou o segundo andar inteiro."],
+["work around it","dar um jeito (contornar)","The elevator's broken, so we'll have to work around it.","solve a problem by going another way","O elevador quebrou, então vamos ter que dar um jeito."],
+["meter","medidor","The man who reads the electricity meter can't get past our new puppy.","a device that measures how much you use","O homem que lê o medidor de luz não consegue passar pelo nosso filhote novo."],
+["assistance","ajuda (formal)","The lost tourists thanked us for our assistance and then asked for lunch.","help, formally","Os turistas perdidos agradeceram a nossa ajuda e depois pediram almoço."],
+["interference","interferência","There's so much interference that I can only hear a cooking show.","noise that spoils a signal","Tem tanta interferência que só consigo ouvir um programa de culinária."],
+["baggage","bagagem","My baggage went to Alaska, and I'm standing here in shorts.","suitcases and bags for a trip","Minha bagagem foi para o Alasca, e eu estou aqui de bermuda."],
+["endless","interminável","The line at the counter is endless; people are celebrating birthdays in it.","seeming to have no end","A fila no balcão é interminável; tem gente fazendo aniversário nela."],
+["fall behind schedule","atrasar o cronograma","If we fall behind schedule again, the bride will paint the chairs herself.","be later than planned","Se a gente atrasar o cronograma de novo, a noiva vai pintar as cadeiras ela mesma."],
+["backup","cópia de segurança","Please tell me you made a backup before you spilled the juice.","an extra copy of files","Por favor, me diga que você fez uma cópia de segurança antes de derramar o suco."],
+["resign","pedir demissão","If that phone rings once more, I'm going to resign!","leave your job on purpose","Se esse telefone tocar mais uma vez, eu vou pedir demissão!"],
+["interfere","se intrometer","Don't interfere, the technician and the projector are having a moment.","get involved when you are not wanted","Não se intrometa, o técnico e o projetor estão tendo um momento."],
+["straighten","endireitar","Can someone straighten that sign before the guests read \"Welcome\" sideways?","make something not crooked","Alguém pode endireitar aquela placa antes que os convidados leiam \"Welcome\" de lado?"],
+["involvement","envolvimento","He denies any involvement in the flood, but he's holding a hose.","taking part in something","Ele nega qualquer envolvimento na inundação, mas está segurando uma mangueira."],
+["have it covered","estar com tudo sob controle","Relax, I have it covered: three chargers, two cables and a candle.","have already taken care of something","Relaxe, estou com tudo sob controle: três carregadores, dois cabos e uma vela."],
+["resume","retomar","The video call will resume when the rooster outside is finished.","start again after a stop","A videochamada vai ser retomada quando o galo lá fora terminar."],
+["disorder","desordem","Files, cables and socks: how can you work in such disorder?","a messy, confused state","Arquivos, cabos e meias: como você consegue trabalhar nessa desordem?"],
+["guilt","culpa","The guilt is killing me: it was my coffee that drowned the server.","the bad feeling of having done wrong","A culpa está me matando: foi o meu café que afogou o servidor."],
+["shield","proteger","He held a pizza box over the laptop to shield it from the rain.","protect from harm","Ele segurou uma caixa de pizza em cima do notebook para proteger da chuva."],
+["approximately","aproximadamente","The ferry leaves in approximately five minutes, says the man who is fishing.","about, roughly","A balsa sai em aproximadamente cinco minutos, diz o homem que está pescando."],
+["one thing at a time","uma coisa de cada vez","Stop all the shouting! One thing at a time: who has the keys?","do tasks separately, not all together","Parem de gritar! Uma coisa de cada vez: quem está com as chaves?"],
+["shift","turno","I'm on the night shift, so don't send me memes before noon.","a period of working hours","Estou no turno da noite, então não me mande memes antes do meio-dia."],
+["sabotage","sabotagem","Someone unplugged the fan in this heat. This is sabotage!","damage done on purpose","Alguém desligou o ventilador com este calor. Isso é sabotagem!"],
+["deeply","profundamente","The company is deeply sorry and offers you one free peanut.","very much, strongly","A empresa lamenta profundamente e oferece a você um amendoim grátis."],
+["memo","comunicado interno","According to today's memo, staff may no longer iron shirts in the meeting room.","a short written message at work","Segundo o comunicado interno de hoje, os funcionários não podem mais passar camisa na sala de reunião."],
+["the system is down","o sistema caiu","I'd love to print your boarding pass, but the system is down.","the computers are not working","Eu adoraria imprimir o seu cartão de embarque, mas o sistema caiu."],
+["call it off","cancelar tudo","It's snowing on the beach party, so should we call it off?","cancel a planned event","Está nevando na festa da praia, então vamos cancelar tudo?"],
+["relieve","aliviar","A cup of tea and a comfy chair will relieve some of the pressure.","make pain or worry less","Uma xícara de chá e uma cadeira confortável vão aliviar um pouco a pressão."],
+["patch","remendo","We put a patch on the tent, and now it only leaks on Sam.","a small piece that covers a hole","Colocamos um remendo na barraca, e agora só pinga no Sam."],
+["explosive","explosivo","Careful, the situation in the kitchen is explosive: no one has eaten since noon.","likely to burst suddenly","Cuidado, a situação na cozinha está explosiva: ninguém come desde o meio-dia."],
+["daylight","luz do dia","Let's set up the tents while there's still some daylight.","the light of the day","Vamos montar as barracas enquanto ainda há um pouco de luz do dia."],
+["touch base","dar um alô (alinhar)","Let's touch base at three, after you've stopped panicking.","contact each other briefly","Vamos dar um alô às três, depois que você parar de entrar em pânico."]
 ],
 "chunks":[
 ["Stay calm, we've got this.","Calma, a gente dá conta."],
@@ -61,12 +115,20 @@
 ["Which problem has Grace known about since July?",["The oven","The band","The kettle"],""],
 ["How did Grace get the baker's help?",["She hinted she would stop buying from him.","She paid him for his oven.","She promised to invite the mayor."],""],
 ["What is funny about the ending?",["Grace stays calm until the kettle breaks.","Nina breaks the kettle to get attention.","The mayor cancels the party."],""]
-]},
+]
+},
 "pattern":{
 "name":"Had we known..., Should you need..., Were it not for...",
 "en":"You can drop if and move had, should or were to the front. Had we known means if we had known. Should you need means if you need. Were it not for means if it weren't for. It sounds formal and careful.",
 "pt":"Essas são formas elegantes do \"se\": o if some e o auxiliar vai para o começo. Had + sujeito + particípio fala do que não aconteceu no passado. Should + sujeito + verbo base é um \"caso você precise\". Were it not for quer dizer \"se não fosse\". São comuns em e-mails de trabalho, discursos e avisos; com amigos, o normal é usar if.",
-"table":[["Had we known, we'd have waited.","Se soubéssemos, teríamos esperado."],["Should you need help, call me.","Caso precise de ajuda, me ligue."],["Were it not for you, I'd quit.","Se não fosse você, eu desistiria."],["Had it not rained, we'd have walked.","Se não tivesse chovido, teríamos ido a pé."],["Should anything change, I'll let you know.","Se algo mudar, eu aviso."],["Were I in your place, I'd rest.","Se eu estivesse no seu lugar, descansaria."]],
+"table":[
+["Had we known, we'd have waited.","Se soubéssemos, teríamos esperado."],
+["Should you need help, call me.","Caso precise de ajuda, me ligue."],
+["Were it not for you, I'd quit.","Se não fosse você, eu desistiria."],
+["Had it not rained, we'd have walked.","Se não tivesse chovido, teríamos ido a pé."],
+["Should anything change, I'll let you know.","Se algo mudar, eu aviso."],
+["Were I in your place, I'd rest.","Se eu estivesse no seu lugar, descansaria."]
+],
 "traps":[
 ["If had we booked, we'd have gotten in.","Had we booked, we'd have gotten in.","Quando o had vai para o começo, o if desaparece. Os dois juntos não existem."],
 ["Should you to change your mind, tell me.","Should you change your mind, tell me.","Depois de should o verbo vem direto, sem to."],
@@ -83,12 +145,150 @@
 ["Had she called, I ___.",["would have come","will have came","am coming"]],
 ["Should you ___ any questions, write to us.",["have","to have","having"]],
 ["A: The band canceled. B: Had they told us sooner, we ___ another one.",["could have found","can found","will have find"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"We had a breakdown, then a setback, but the turnout was great",
+"en":"Many nouns are made from phrasal verbs: break down gives breakdown, turn out gives turnout. The noun is one word, sometimes with a hyphen: check-in. It often puts the stress on the first part. Some turn the order around: come out gives outcome, break out gives outbreak.",
+"pt":"O inglês transforma verbo com partícula em substantivo o tempo todo, e isso deixa a fala de trabalho curta e direta. O verbo se escreve separado, I need to back up the files, e o substantivo junto ou com hífen, I need a backup. Breakdown é pane, setback é revés, turnout é o público que apareceu, outcome é o resultado. Cuidado: come out não vira come-out quando é resultado, vira outcome. Na fala, a força vai na primeira parte: BACKup.",
+"table":[
+["The sound system had a breakdown.","O sistema de som deu pane."],
+["It was a setback, not a disaster.","Foi um revés, não um desastre."],
+["The turnout was much better than expected.","O público foi muito maior que o esperado."],
+["Do we have a backup of the lighting plan?","Temos uma cópia do plano de luz?"],
+["The outcome of the meeting is still unknown.","Ainda não se sabe o resultado da reunião."],
+["Check-in closes at six thirty.","O check-in fecha às seis e meia."],
+["Can you back up these files before we leave?","Você pode salvar uma cópia desses arquivos antes de sairmos?"]
+],
+"traps":[
+["The bus had a break down on the highway.","The bus had a breakdown on the highway.","Como substantivo é uma palavra só."],
+["We're still waiting for the come out of the vote.","We're still waiting for the outcome of the vote.","O resultado é outcome, com a partícula na frente."],
+["Please breakdown the costs for me.","Please break down the costs for me.","Como verbo, escreve-se separado."]
+],
+"drills":[
+["The ___ at the school play was so big that people stood in the hall.",["turnout","turn out","turning out"]],
+["Losing the drummer was a real ___, but we can work around it.",["setback","set back","backset"]],
+["Always ___ your work before a storm knocks the power out.",["back up","backs up","backing"]],
+["Nobody can predict the ___ of this meeting.",["outcome","come out","comeout"]],
+["A: Why is Sam so late? B: His van had a ___ near the bridge.",["breakdown","break down","downbreak"]],
+["You can ___ online and skip the line at the desk.",["check in","checking in","checked in"]],
+["The ___ of the storm was that all the flights were canceled.",["upshot","shot up","upshoot"]],
+["We had a huge ___ of work after the system went down.",["backlog","log back","back logging"]],
+["It's time to ___ with the whole team and see where we are.",["touch base","touch basis","touch the base of"]],
+["The elderly ___ been moved to a safer floor.",["have","has","is"]],
+["No sooner had we fixed one fault ___ another appeared.",["than","when","then"]],
+["Should the laser stop working, ___ the supervisor.",["call","calls","calling"]]
+],
+"change":[
+{
+"do":["Use a noun made from the verb. Start with There was a.","Use o substantivo formado do verbo. Comece com There was a."],
+"items":[
+["Something broke down on the highway.",["There was a breakdown on the highway."]],
+["Somebody broke into the office last night.",["There was a break-in at the office last night.","There was a break-in last night at the office.","There was a break-in in the office last night."]],
+["Something held us up on the road.",["There was a holdup on the road.","There was a hold-up on the road."]]
+]
+},
+{
+"do":["Use the verb instead of the noun. Start with Please.","Use o verbo no lugar do substantivo. Comece com Please."],
+"items":[
+["I'd like a backup of the photos.",["Please back up the photos.","Please back the photos up."]],
+["I'd like a breakdown of the prices.",["Please break down the prices.","Please break the prices down."]],
+["I'd like a printout of the schedule.",["Please print out the schedule.","Please print the schedule out.","Please print the schedule."]]
+]
+}
+],
+"oral":{
+"do":["Answer with the noun: Yes, there was a ...","Responda com o substantivo: Yes, there was a ..."],
+"items":[
+["Did the van break down?","Yes, there was a breakdown.","Sim, houve uma pane."],
+["Did that set us back?","Yes, there was a setback.","Sim, houve um revés."],
+["Did they break in?","Yes, there was a break-in.","Sim, houve um arrombamento."],
+["Did something hold you up?","Yes, there was a holdup.","Sim, houve um imprevisto que atrasou tudo."],
+["Did they cut back the budget?","Yes, there was a cutback.","Sim, houve um corte."],
+["Did the workers walk out?","Yes, there was a walkout.","Sim, houve uma paralisação."],
+["Did they follow up later?","Yes, there was a follow-up.","Sim, houve um retorno."],
+["Did the two sides fall out?","Yes, there was a falling-out.","Sim, houve um desentendimento."]
+]
+}
+},
+{
+"name":"You needn't have printed them",
+"en":"Needn't have done means you did it, but it wasn't necessary. Didn't need to do means it wasn't necessary, and it doesn't say if you did it; often you didn't. Americans often say didn't have to for both, so context helps.",
+"pt":"Em português, não precisava serve para os dois casos; em inglês dá para separar. You needn't have printed them é você imprimiu à toa. I didn't need to print them é não houve necessidade, e normalmente a pessoa nem imprimiu. Depois de needn't have vem o particípio; depois de didn't need to, o verbo simples. Needn't have soa um pouco britânico, mas todo mundo entende, e nunca se diz didn't need have.",
+"table":[
+["You needn't have printed them. It's all online.","Você não precisava ter imprimido. Está tudo na internet."],
+["I didn't need to print them, so I didn't.","Não precisei imprimir, então não imprimi."],
+["We needn't have worried about the rain.","A gente se preocupou à toa com a chuva."],
+["She didn't need to reschedule.","Ela não precisou remarcar."],
+["You needn't have stayed so late.","Você não precisava ter ficado até tão tarde."],
+["He didn't have to work the late shift.","Ele não precisou fazer o turno da noite."],
+["You needn't worry. I have it covered.","Não precisa se preocupar. Deixa comigo."]
+],
+"traps":[
+["You didn't need have called the supervisor.","You needn't have called the supervisor.","A forma é needn't have mais particípio, sem did."],
+["We needn't to rush, we have plenty of time.","We needn't rush, we have plenty of time.","Needn't vai direto ao verbo, sem to."],
+["I didn't need to bought a ticket.","I didn't need to buy a ticket.","Depois de didn't need to o verbo fica na forma simples."]
+],
+"drills":[
+["You needn't have ___ soup. I'd already ordered pizza for everyone.",["made","make","to make"]],
+["I didn't need to ___ the meter, because the landlord had already done it.",["check","checked","have checking"]],
+["We ___ have carried all that baggage up. The hotel has an elevator.",["needn't","don't need","needn't to"]],
+["Sam printed two hundred maps, but everybody had one. He ___ have printed them.",["needn't","didn't need","mustn't to"]],
+["The bus was free, so we didn't need ___ any money.",["to take","taking","have take"]],
+["A: I brought my own laptop. B: Oh, you ___ have. We've got plenty.",["needn't","needn't to","don't need"]],
+["You needn't ___ about the backup. It runs every night.",["worry","to worry","worrying"]],
+["They needn't have ___ off the picnic. The sun came out at noon.",["called","call","calling"]],
+["The turnout was tiny, so we needn't have ___ fifty chairs.",["rented","rent","renting"]],
+["By and ___, the repairs went smoothly.",["large","long","wide"]],
+["We needn't have hurried. The ferry was ___ to leave at all.",["unlikely","unlikelihood","unlike"]],
+["Sooner or later, someone will ___ to explain the missing memo.",["have","must","need have"]]
+],
+"change":[
+{
+"do":["They did it for nothing. Say You needn't have.","Fizeram à toa. Diga You needn't have."],
+"items":[
+["You bought flowers, but it wasn't necessary.",["You needn't have bought flowers.","You needn't have bought any flowers.","You needn't have bought the flowers."]],
+["You cooked dinner, but it wasn't necessary.",["You needn't have cooked dinner."]],
+["You waited up, but it wasn't necessary.",["You needn't have waited up."]]
+]
+},
+{
+"do":["It wasn't necessary, so it didn't happen. Say I didn't need to.","Não foi necessário e não aconteceu. Diga I didn't need to."],
+"items":[
+["It wasn't necessary to resign, so I stayed.",["I didn't need to resign, so I stayed."]],
+["It wasn't necessary to call a technician, so I fixed it myself.",["I didn't need to call a technician, so I fixed it myself."]],
+["It wasn't necessary to pay, so I kept my money.",["I didn't need to pay, so I kept my money."]]
+]
+}
+],
+"oral":{
+"do":["Thank them politely: Oh, you needn't have.","Agradeça com delicadeza: Oh, you needn't have ..."],
+"items":[
+["I brought you a coffee.","Oh, you needn't have brought me a coffee.","Ah, não precisava me trazer café."],
+["I washed your car.","Oh, you needn't have washed my car.","Ah, não precisava lavar meu carro."],
+["I baked you a cake.","Oh, you needn't have baked me a cake.","Ah, não precisava fazer um bolo para mim."],
+["I fixed your chair.","Oh, you needn't have fixed my chair.","Ah, não precisava consertar minha cadeira."],
+["I carried your bags.","Oh, you needn't have carried my bags.","Ah, não precisava carregar minhas malas."],
+["I ironed your shirts.","Oh, you needn't have ironed my shirts.","Ah, não precisava passar minhas camisas."],
+["I saved you a seat.","Oh, you needn't have saved me a seat.","Ah, não precisava guardar lugar para mim."],
+["I picked you some flowers.","Oh, you needn't have picked me flowers.","Ah, não precisava colher flores para mim."]
+]
+}
+}
+],
 "sound":{
 "name":"Sounds that disappear",
 "en":"When t or d sits between two other consonants, it often drops. Next day sounds like \"nex day\", old man like \"ol man\" and kept quiet like \"kep quiet\". Don't add a vowel to separate them.",
 "pt":"Quando um t ou um d fica espremido entre consoantes, o falante nativo quase não solta esse som. A língua até vai para o lugar, mas segue direto para o próximo. O hábito brasileiro é fazer o contrário e colocar um \"i\": \"néquisti dêi\". Diga \"néks dêi\" num bloco só, sem pausa e sem vogal nova.",
-"pairs":[["next day","next May"],["old man","old van"],["kept quiet","kept quitting"],["last night","last flight"],["best friend","best trend"],["cold drink","cold ink"]],
+"pairs":[
+["next day","next May"],
+["old man","old van"],
+["kept quiet","kept quitting"],
+["last night","last flight"],
+["best friend","best trend"],
+["cold drink","cold ink"]
+],
 "say":["Next day.","The old man kept quiet.","My best friend left last night.","I must say the first part was perfect.","We just can't ask the old band back next week."]
 },
 "story":{
@@ -104,11 +304,480 @@
 ["How did she react to the problems?",["She stayed practical and found help.","She canceled the order at once.","She cried and waited for the family."],""],
 ["Why was nobody at the farm?",["She had come a week early.","The wedding had been canceled.","She had gone to the wrong farm."],""],
 ["What did she do with the food?",["Invited people who had helped her before","Saved all of it for a week","Sold it to the gardener"],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"meeting",
+"title":"Twenty minutes to curtain",
+"intro":["The school play starts in twenty minutes and the lighting desk has just died. Maya, Sam and Walter hold an emergency meeting backstage. Find out what saves the show.","A peça da escola começa em vinte minutos e a mesa de luz acaba de pifar. A Maya, o Sam e o Walter fazem uma reunião de emergência nos bastidores. Descubra o que salva o espetáculo."],
+"people":{"Maya":"maya","Sam":"sam","Walter":"walter"},
+"before":[
+["lighting desk","mesa de luz"],
+["backup","reserva, equipamento de backup"],
+["fuse","fusível"],
+["treasurer","tesoureiro"],
+["circuit","circuito"]
+],
+"lines":[
+["Maya","Okay, everyone, very quickly. It's ten past seven, the curtain goes up at seven thirty, and we have no lights. Sam?",""],
+["Sam","The desk's dead. Completely. I pushed the master up, there was a little pop, and then a smell.",""],
+["Walter","What kind of smell?",""],
+["Sam","The expensive kind.",""],
+["Walter","Well, somebody must have done something to it.",""],
+["Sam","I turned it on, Walter. That's what it's for.",""],
+["Maya","Did you try turning it off and on again?",""],
+["Sam","It can't do either. That's the problem with being dead.",""],
+["Walter","You had a coffee on it yesterday. I saw you.",""],
+["Sam","Near it. I had a coffee near it.",""],
+["Maya","Stop. We can hold the inquiry tomorrow. Can it be fixed, yes or no?",""],
+["Sam","Not by me, not in twenty minutes. It could be a fuse, it could be the whole circuit board.",""],
+["Maya","Right. So we work around it. Ideas?",""],
+["Walter","The big lights in the ceiling.",""],
+["Sam","The gym lights? It's a haunted house play. It'll look like a haunted basketball practice.",""],
+["Walter","At least they'd see the children.",""],
+["Sam","The set is painted black, Walter. With the gym lights on, you can see the tape.",""],
+["Walter","Flashlights, then. We give one to every parent in the front row.",""],
+["Sam","And hope they all point at the right child?",""],
+["Maya","Call it off?",""],
+["Sam","No way. That kid playing the ghost has been rehearsing since September. He's got one line.",""],
+["Maya","I know. His grandmother's flown in to hear it. She's sitting in row two with a camera.",""],
+["Walter","Then postpone. Do it next Friday, rent another desk.",""],
+["Maya","With what money? You're the treasurer.",""],
+["Walter","With no money. I'm just making suggestions.",""],
+["Sam","You know what would've solved this? A backup desk. I asked for one in November.",""],
+["Walter","You asked for a lot of things in November.",""],
+["Sam","I asked for one thing, and you said we couldn't afford it.",""],
+["Walter","I said we couldn't afford a new one.",""],
+["Sam","I sent you a memo.",""],
+["Walter","You sent me a memo with a drawing of a skull on it.",""],
+["Sam","So you did read it.",""],
+["Maya","Gentlemen. Sixteen minutes. Sit down, both of you. Actually, Walter, you're already sitting. What is that?",""],
+["Walter","What's what?",""],
+["Maya","The thing you're sitting on.",""],
+["Walter","It's a box. It's been backstage for weeks. Good height, very solid.",""],
+["Sam","There's a label on the side. Stand up a second.",""],
+["Walter","My knees have only just got comfortable.",""],
+["Sam","Stand up, Walter. It says, secondhand lighting controller, twelve channels, tested. Addressed to the treasurer.",""],
+["Walter","Ah.",""],
+["Maya","Ah?",""],
+["Walter","Now that you read it out, I may have bought something. A theater downtown was closing. Forty dollars.",""],
+["Sam","You bought a backup desk and you've been using it as a chair?",""],
+["Walter","It came the day my sister was in the hospital. I put it down, I sat on it, and it became that.",""],
+["Maya","I don't care if it became a sofa. Sam, can you plug it in?",""],
+["Sam","Give me the cables. This one here, this one... okay. It's on. It's actually on.",""],
+["Walter","See? Had it covered.",""],
+["Sam","Don't. There's still a problem. Nothing's programmed. I'll have to do the cues by hand, and I can't read my notes in the dark.",""],
+["Maya","Walter holds the flashlight and reads them to you.",""],
+["Walter","I haven't got my glasses.",""],
+["Maya","You've got them on.",""],
+["Walter","Those are the far ones.",""],
+["Sam","Fine, I'll read, you press. Green button when I say ghost. Only when I say ghost. Can you manage that?",""],
+["Walter","I've driven a bus for half my life. I can press a button.",""],
+["Maya","One thing at a time, please. Nine minutes. I'll go and tell the parents we're starting a little late.",""],
+["Sam","Tell them it's part of the atmosphere.",""],
+["Maya","I'll tell them the truth, which is that the treasurer has saved the evening. Try not to look so pleased, Walter.",""],
+["Walter","I'm not pleased. I'm resting my face.",""],
+["Sam","Places, everybody. Has anybody seen the ghost?",""],
+["Walter","Ghost! Green button!",""]
+],
+"gist":[
+["How is the problem finally solved?",["A second desk was there all along, under Walter.","Sam repairs the old desk with a new fuse.","The parents light the stage with flashlights."],"Como o problema é resolvido no fim?"],
+["How do Sam and Walter get on during the crisis?",["They blame each other, then end up working together.","They agree on everything from the very start.","They refuse to speak to each other all evening."],"Como o Sam e o Walter se entendem durante a crise?"]
+],
+"detail":[
+["What happened when Sam used the desk?",["It made a noise, smelled of burning and stopped working.","It switched on all the gym lights at once.","It worked until Walter spilled coffee on it."],"O que aconteceu quando o Sam usou a mesa de luz?",1,5],
+["What's wrong with using the gym lights?",["They'd ruin the spooky atmosphere of the play.","They don't work without the lighting desk.","They'd cost too much to leave on."],"Qual é o problema de usar as luzes do ginásio?",13,18],
+["Why is Sam against calling it off?",["A child has been rehearsing for months.","The parents have already paid for tickets.","He can't come next Friday."],"Por que o Sam é contra cancelar?",19,24],
+["What happened in November?",["Sam asked for a backup and was told it cost too much.","Sam bought a backup and forgot to mention it.","Walter broke the desk and hid it from Sam."],"O que aconteceu em novembro?",25,30],
+["Why didn't Walter remember the box?",["It arrived at a time when he was worried about his sister.","It was delivered to the theater downtown by mistake.","Somebody else had signed for it and left it there."],"Por que o Walter não se lembrava da caixa?",37,44],
+["What's still a problem once the new desk is on?",["The lighting changes have to be done by hand.","There aren't any cables that fit it.","Walter refuses to help with the buttons."],"Que problema continua depois que a mesa nova liga?",46,53]
+],
+"catch":[
+[4,"must have done"],
+[12,"work around it"],
+[25,"would've solved this"],
+[36,"Stand up"],
+[41,"read it out"],
+[46,"Had it covered"]
+],
+"fast":[
+[12,"work around it","uãr-ca-raun-dit","As três palavras se emendam: o k passa para around e o d passa para it."],
+[25,"what would've","uót-uu-dav","Would've é dito como uu-dav, quase nunca como duas palavras separadas."],
+[44,"plug it in","plâ-gui-tin","O g de plug e o t de it pulam para a palavra seguinte."]
+],
+"talk":[
+["Have you ever had to solve a problem just before an event started?","","Yes. We had twenty people coming for my grandfather's birthday, and an hour before they arrived the oven died. I wasn't the cook, so nobody expected any ideas from me. I suggested borrowing the oven next door, and we carried trays up and down the stairs. Dinner was late and rather uneven, to be honest. Afterwards my grandfather said it was the liveliest party he'd ever had.",""],
+["When things go wrong in a group, are you more like Maya, Sam or Walter?","","I'd like to say Maya, because she keeps everyone on the question that matters and leaves the blaming for later. In reality I'm probably closer to Sam. I get defensive if I think someone's saying it's my fault, and then I waste two minutes proving it wasn't. What I do well is notice things nobody else is looking at, like a box with a label on it.",""]
+]
+},
+{
+"kind":"weather report",
+"title":"Storm warning, second update",
+"intro":["A weather forecaster is updating a storm warning for Saturday, and new information keeps arriving while he's on air. Find out what people should do about their plans.","Um meteorologista está atualizando um alerta de tempestade para sábado, e informações novas não param de chegar enquanto ele está no ar. Descubra o que as pessoas devem fazer com os planos."],
+"people":{"Forecaster":"george"},
+"before":[
+["forecast","previsão do tempo"],
+["gust","rajada de vento"],
+["interference","interferência"],
+["call it off","cancelar"],
+["meantime","nesse meio-tempo"]
+],
+"lines":[
+["Forecaster","Good morning. It's Saturday, it's eight o'clock, and before anybody asks, yes, I've seen what's coming.",""],
+["Forecaster","A storm that's been sitting quite happily out at sea has decided to pay us a visit. We're expecting it at about four this afternoon.",""],
+["Forecaster","Heavy rain, thunder, and gusts of approximately fifty miles an hour, strongest along the harbor front.",""],
+["Forecaster","A gust, for those who like definitions, is a sudden burst. It's the gusts that lift roofs off sheds, not the average wind.",""],
+["Forecaster","So if you're planning something outdoors, a market, a match, a wedding, my advice is simple. Get it done before lunch.",""],
+["Forecaster","You have until around two. After that, I'd be indoors with a book.",""],
+["Forecaster","Ferries are running normally for now, although I wouldn't count on the evening crossings.",""],
+["Forecaster","If you're traveling by train, there's nothing to report, which in this county is a story in itself.",""],
+["Forecaster","Ah. Thank you. I've just been handed something. Bear with me.",""],
+["Forecaster","Right. Disregard lunch. The storm has picked up speed, and it's now due at about one o'clock.",""],
+["Forecaster","That means the morning is all you've got. If you haven't started putting up that tent, I wouldn't.",""],
+["Forecaster","Secure anything that can fly. Garden chairs, umbrellas, bins. Trampolines, especially. Every year we lose somebody's trampoline.",""],
+["Forecaster","The last evening ferry is now definitely canceled, and the two o'clock is doubtful. If you need to be across the water tonight, go now.",""],
+["Forecaster","And I mean now. You can listen to the rest of this on the way.",""],
+["Forecaster","Drivers, the coast road tends to flood near the old warehouse. Please don't test it. Your car is not a boat.",""],
+["Forecaster","It doesn't float for long, and the people who have to fetch you aren't paid enough.",""],
+["Forecaster","I'm often asked whether we might be exaggerating. It's a fair question, and I'd rather you were annoyed with me than stuck.",""],
+["Forecaster","Which brings me, I'm afraid, to yesterday. Yesterday I told you it would be dry and still all evening.",""],
+["Forecaster","I was so confident that I invited eleven people to a barbecue.",""],
+["Forecaster","It started raining at six fifteen. I cooked twenty sausages under an umbrella while my guests watched from the kitchen window.",""],
+["Forecaster","My neighbor, who listens to this program, leaned over the fence to ask if I'd heard the forecast.",""],
+["Forecaster","He was wearing a raincoat. He'd had it ready. I haven't quite forgiven him.",""],
+["Forecaster","So, please, take what I say seriously, but don't take it as a promise.",""],
+["Forecaster","Another piece of paper. You're enjoying this, aren't you? Let me see.",""],
+["Forecaster","Well. This changes things. The storm has turned south. It looks as though the center will miss us altogether.",""],
+["Forecaster","We'll still get rain, mostly light, and a gusty hour or so around three. Nothing like what I described five minutes ago.",""],
+["Forecaster","So should you call it off? Probably not. A wedding can go ahead, preferably with a roof somewhere nearby.",""],
+["Forecaster","A football match, certainly. A kite festival, I'd reschedule. Trampolines, tie them down anyway, to be on the safe side.",""],
+["Forecaster","The ferries. I said go now, and some of you may be in your cars. The two o'clock will sail. The evening one may even be back on.",""],
+["Forecaster","If you've already canceled lunch with your in-laws on my advice, that's between you and your conscience.",""],
+["Forecaster","The next update is at ten. In the meantime, keep your radio on, and if you get interference, that's the thunder, or possibly my producer.",""],
+["Forecaster","Lastly, a message for my neighbor. I've checked three sources this morning, Nick, and your washing is still out.",""]
+],
+"gist":[
+["What happens to the forecast during the report?",["It gets worse, and then much better.","It gets worse each time he's interrupted.","It stays the same, but the timing changes."],"O que acontece com a previsão durante o boletim?"],
+["How does the forecaster treat his listeners?",["He's honest about the doubt and jokes about his own mistakes.","He's certain about everything and won't admit errors.","He sounds frightened and tells everyone to stay home."],"Como o meteorologista trata os ouvintes?"]
+],
+"detail":[
+["What's his first advice for outdoor events?",["Finish them before lunch.","Move them to the harbor front.","Put them off until Sunday."],"Qual é o primeiro conselho dele para eventos ao ar livre?",1,6],
+["What changes after the first piece of paper?",["The storm is going to arrive earlier.","The storm is going to be weaker.","The storm is going to pass at night."],"O que muda depois do primeiro papel?",8,13],
+["What does he say about the coast road?",["People shouldn't try driving through water there.","It's been closed by the police since morning.","It's the safest way to reach the ferry."],"O que ele diz sobre a estrada do litoral?",14,16],
+["Why does he mention his barbecue?",["To admit that his forecasts can be wrong","To prove that he was right yesterday","To invite listeners to the next one"],"Por que ele fala do churrasco?",17,21],
+["According to the final update, which event should be moved?",["A kite festival","A football match","A wedding"],"Segundo a última atualização, que evento deve ser remarcado?",24,27],
+["What is his message to Nick?",["His washing is still hanging outside.","His trampoline has blown over the fence.","His radio isn't working properly."],"Qual é o recado para o Nick?",31,31]
+],
+"catch":[
+[4,"Get it done"],
+[10,"you've got"],
+[17,"would be dry"],
+[24,"as though"],
+[26,"call it off"],
+[30,"In the meantime"]
+],
+"fast":[
+[4,"Get it done","gué-tit-dân","O t de get liga em it, e done vem colado: as três palavras saem num bloco só."],
+[14,"Your car is not a boat","iór-cá-riz-nó-ta-bôut","O r de car, que um britânico não pronuncia no fim da palavra, aparece para ligar em is. E o t de not emenda no a."],
+[26,"call it off","có-li-tóf","O l passa para it e o t passa para off."]
+],
+"talk":[
+["Do you check the weather before making plans? How much do you trust it?","","I check it obsessively before anything outdoors, and then I ignore it if it says something I don't like. For tomorrow I trust it quite a lot. For next weekend, not at all, because it changes three times. Where I live, a summer shower can appear out of nowhere in the middle of a sunny afternoon, so I've learned to carry an umbrella regardless of what the app claims.",""],
+["Have the weather or transport ever ruined your plans? What did you do?","","Last winter my bus stopped halfway to a concert because the road was flooded. We sat there for nearly two hours. At first everyone was furious and calling people, and then somebody at the back started handing out crackers. I missed the whole show, which I'd been looking forward to for months. Oddly, what I remember best now is the conversation with the woman next to me.",""]
+]
+}
+],
+"reading":{
+"kind":"travel notices",
+"title":"Storm changes: Saturday",
+"voice":"leo",
+"text":[
+["BAY TRANSIT. REVISED SERVICE FOR SATURDAY, AFTER LAST NIGHT'S STORM.",""],
+["This notice replaces all printed timetables, including the handsome new one that was mailed to island residents on Thursday. Please do not rely on it. Times may change again during the day.",""],
+["1. FERRY: PINE ISLAND TO HARBOR TERMINAL. The crossing takes about 35 minutes.",""],
+["The South Pier is closed. Part of it is now on the beach. All boats leave from the North Dock, a 15-minute walk from the village store.",""],
+["Departures from North Dock: 7:30, 8:15, 11:00. The 6:45 sailing is canceled.",""],
+["Tickets bought for the ferry will be accepted today on all buses and trains.",""],
+["2. BUS 5: HARBOR TERMINAL TO NORTHFIELD.",""],
+["Because of a fallen crane, Route 5 will NOT stop at the Harbor Terminal today. Board at Market Square, a 10-minute walk up Anchor Street.",""],
+["Departures from Market Square: 7:25, 8:10, 8:55. Expected journey to Northfield College: 70 minutes, instead of the usual 45, owing to a detour around the flooded underpass.",""],
+["Passengers from the 7:30 ferry should allow for slow going on Anchor Street, where shopkeepers are still sweeping. The bus company adds that drivers cannot wait for people they can see running, much as they would like to, as the new route leaves them no time at all.",""],
+["3. TRAIN: CENTRAL STATION TO NORTHFIELD.",""],
+["Central Station is a 10-minute walk from the Harbor Terminal. Follow the signs along Water Street. The shortcut through the fish market is blocked by what used to be its roof.",""],
+["Departures from Central: 7:45, 8:30, 9:15. Journey time: 40 minutes. The 9:15 train will not stop at Northfield.",""],
+["4. FROM NORTHFIELD STATION.",""],
+["To Northfield College: free shuttle every 20 minutes, at 9:00, 9:20, 9:40 and so on. The ride takes 10 minutes. On foot it is 25 minutes, uphill, and today there is a certain amount of mud.",""],
+["5. NOTICES.",""],
+["EXAM CANDIDATES. Northfield College informs us that today's language exam will begin at 10:00 as planned. Doors close at 9:45. The college says that it sympathizes deeply with anyone affected by the weather and that the doors will close at 9:45.",""],
+["Candidates who cannot possibly arrive in time may apply to sit the exam in June. Applications need a letter from a transportation company. Our office can provide one, starting Monday.",""],
+["ISLAND TAXI. The island's only taxi is under a tree. The driver is fine and would like to thank the eleven people who have called to ask whether he is still available.",""],
+["BICYCLES may be taken on the ferry but not on the shuttle. Anyone leaving one at Central Station should lock it to something that is still attached to the ground.",""],
+["DOGS travel free today. So does the goat that boarded last night and has declined to get off. If it is yours, please collect it from the lower deck. It has eaten one of our revised timetables.",""],
+["LUGGAGE. Do not leave bags on the dock. Waves are still coming over it from time to time. Staff will not be able to look after belongings, having their own to dry.",""],
+["SCHOOLS AND CLUBS. Saturday's children's swimming lessons are called off, on the grounds that the pool is currently full of garden furniture. The under-fifteens soccer match will be played on Sunday, if anyone can find the goals.",""],
+["LIBRARY. The library on Market Square is open from 8:00 and has heat, light and somewhere to charge a phone. Please do not bring wet dogs into the reading room. One has already visited.",""],
+["POWER. Electricity is still off in parts of the lower town. Ticket machines at Market Square are not working. Drivers have been asked to be understanding, and most of them have agreed.",""],
+["CARS. The bridge to the mainland remains closed to all traffic while engineers check it. There is no estimate for when it will reopen, and we would ask drivers not to form a line in the hope of being first. A line has already formed.",""],
+["HELP. Volunteers in orange vests are on duty at the Harbor Terminal and Central Station from 7:00. Some of them work for us. The rest just turned up with coffee and a map, and we are extremely grateful.",""],
+["FRIDAY'S PASSENGERS. If you spent last night on a bench at the Harbor Terminal, we are sorry. Show your ticket at the information desk for a full refund and a hot drink, though not necessarily in that order. The desk opens when its key is found.",""],
+["LOST AND FOUND. Found on last night's final crossing: one umbrella, inside out; one left shoe; and a birthday cake, untouched. The crew waited as long as they felt was reasonable. The cake is no longer available.",""],
+["6. NOTE ADDED AT 6:10. An earlier version of this page said that the 7:30 ferry was full. It is not. That was the goat.",""]
+],
+"before":[
+["owing to","devido a"],
+["crane","guindaste"],
+["detour","desvio"],
+["underpass","passagem subterrânea"],
+["shuttle","ônibus circular"],
+["candidate","candidato"]
+],
+"gist":[
+["What is this page for?",["To tell travelers how services have changed","To announce a new timetable for next year","To ask residents to report storm damage"],"Para que serve esta página?"],
+["What should an exam candidate from the island understand?",["Only careful planning will get them there in time.","The college will wait for anyone who is delayed.","It is impossible to reach the college before noon."],"O que um candidato da ilha precisa entender?"]
+],
+"detail":[
+["Why is the mailed timetable called into question?",["It was out of date almost as soon as it arrived.","It was sent to the wrong group of households.","It contained prices that were far too high."],"Por que o horário enviado pelo correio não serve?",1],
+["Why is taking Bus 5 a bad idea for someone on the 7:30 ferry?",["The next bus they can catch gets them there too late.","The bus stop is closed until the middle of the day.","Ferry tickets are not accepted on that route."],"Por que o ônibus 5 é má ideia para quem pega a balsa das 7:30?",8],
+["Which plan gets an island candidate in before the doors close?",["The 7:30 ferry, the 8:30 train and the shuttle","The 8:15 ferry, the 9:15 train and a short walk","The 7:30 ferry, the 8:10 bus from Market Square"],"Qual plano leva o candidato antes de as portas fecharem?",12],
+["What is the tone of the college's message, as reported?",["It offers sympathy but no flexibility at all.","It is worried and ready to change the time.","It blames the candidates for not leaving early."],"Qual é o tom do recado da faculdade?",16],
+["What is the trouble with asking for a June exam?",["The required letter is not available on the day itself.","The college charges a high fee for changing dates.","Only people who live on the mainland may apply."],"Qual é o problema de pedir a prova de junho?",17],
+["What can we tell about the taxi driver?",["Callers care more about a ride than about him.","He is taking passengers on foot to the dock.","He was badly hurt when the tree came down."],"O que se percebe sobre o taxista?",18],
+["What does \"it\" refer to in \"It is not. That was the goat.\"?",["The idea that the boat had no room left","The claim that the goat had left the boat","The new time of the first ferry departure"],"A que se refere \"it\" em \"It is not. That was the goat.\"?",29]
+],
+"truth":[
+["A ferry ticket can be used to travel by train today.","","true","Ferry tickets are accepted on all buses and trains."],
+["The storm damaged the college building.","","not said","Nothing is said about the state of the college."],
+["The 9:15 train is the last chance to reach Northfield by rail.","","false","That train will not stop at Northfield."],
+["The soccer match has been moved to the following day.","","true","It will be played on Sunday."],
+["All the volunteers are employees of Bay Transit.","","false","Some work for the company; the rest just turned up."]
+],
+"guess":[
+["declined",20,["refused","forgotten","managed"]],
+["called off",22,["canceled","made shorter","moved indoors"]],
+["on the grounds that",22,["for the reason that","in the place where","at the time when"]],
+["vests",26,["clothes worn over a shirt","small boats for rescue","flags on tall poles"]]
+],
+"talk":[
+["How would you plan the journey if you were the candidate?","","I'd take no chances. I'd leave the house early enough to walk to the North Dock for the seven thirty, and I'd run from the terminal to Central for the eight thirty train. That gets me to Northfield at ten past nine, so I can take the twenty past nine shuttle and still have time to clean the mud off my shoes. And I'd phone the college from the boat, just in case.",""],
+["Have you ever had to get somewhere when everything was going wrong?","","Once there was a bus strike on the day of a job interview. I didn't find out until I'd been standing at the stop for twenty minutes. I ended up sharing a taxi with two strangers who were just as desperate as I was. I arrived five minutes late, explained what had happened and discovered that the interviewer was stuck in traffic herself. She turned up half an hour after me.",""]
+]
+},
+"writing":{
+"kind":"minutes",
+"title":["Minutes of an emergency meeting","Ata de uma reunião de emergência"],
+"situation":["The theater has flooded two days before a dance school's show. Oscar takes the minutes of the team's emergency meeting.","O teatro alagou dois dias antes do espetáculo de uma escola de dança. O Oscar faz a ata da reunião de emergência da equipe."],
+"model":[
+["Record the date, the place and who was there.","Registre a data, o local e quem estava.","Emergency meeting, Thursday, December 10, 6:30, Studio B. Present: Olivia, who is chairing, Carlos, Ms. Lee and Oscar, who is taking these minutes. Absent: Kim, who is at the dentist."],
+["State the problem in a few facts.","Apresente o problema em poucos fatos.","Problem. A burst pipe has flooded the Municipal Theater, and Saturday's show cannot take place there. Around two hundred and eighty tickets have been sold. The costumes were rescued and are dry, with the exception of the twelve penguin suits."],
+["Record the decisions, including what was rejected.","Registre as decisões, inclusive o que foi recusado.","Decisions. It was agreed not to call off the show. It will move to the gym at Park School, which holds two hundred, so there will be two performances, at three and at six. Carlos's proposal to dance in the parking lot was rejected after a look at the weather report."],
+["List who does what, and by when.","Liste quem faz o quê, e até quando.","Actions. Olivia will confirm the gym in writing by noon on Friday. Carlos will borrow speakers and test them by five. Ms. Lee will contact every family tonight and offer a choice of time or a refund. Oscar will dry the penguins, using any method that does not involve an oven."],
+["Note what is still open and close.","Anote o que ficou em aberto e encerre.","Still open. Nobody yet knows who will pay for the extra cleaning, and the gym floor may not be suitable for tap shoes. Olivia will check with the school's caretaker. Next meeting: Friday at seven, at the gym. The meeting closed at 7:15, when Kim called to ask what she had missed."]
+],
+"modelPt":"",
+"phrases":[
+["Present:... Absent:...","Presentes: ... Ausentes: ..."],
+["It was agreed to...","Ficou decidido..."],
+["...'s proposal to... was rejected.","A proposta de... de... foi recusada."],
+["... will... by...","... vai... até..."],
+["With the exception of...","Com exceção de..."],
+["Still open:...","Em aberto: ..."],
+["It is not clear whether...","Não está claro se..."],
+["The meeting closed at...","A reunião foi encerrada às..."]
+],
+"correct":[
+["The show will be in the gym in Saturday.",["The show will be in the gym on Saturday.","The show will be at the gym on Saturday."],"Dias da semana vão com on."],
+["Olivia is the responsible for the tickets.",["Olivia is responsible for the tickets.","Olivia is the person responsible for the tickets.","Olivia is the one responsible for the tickets.","Olivia is in charge of the tickets."],"Responsible é adjetivo: não se diz the responsible."],
+["The pipe caused a serious set back.",["The pipe caused a serious setback."],"O substantivo é uma palavra só, setback. O verbo set back é separado."],
+["It was decided cancel the rehearsal.",["It was decided to cancel the rehearsal."],"Decide pede to antes do verbo."],
+["Carlos will lend the speakers from a friend.",["Carlos will borrow the speakers from a friend."],"Pegar emprestado é borrow from. Lend é emprestar para alguém."],
+["The meeting lasted one hour and half.",["The meeting lasted an hour and a half.","The meeting lasted one hour and a half.","The meeting lasted one and a half hours."],"Uma hora e meia é an hour and a half: não esqueça o a antes de half."]
+],
+"change":[
+{
+"do":["Write it in the style of minutes: It was agreed to...","Escreva no estilo de ata: It was agreed to..."],
+"items":[
+["We agreed to move the show.",["It was agreed to move the show.","It was agreed that the show would be moved.","It was agreed that the show should be moved."]],
+["We agreed to sell the tickets online.",["It was agreed to sell the tickets online.","It was agreed that the tickets would be sold online.","It was agreed that the tickets should be sold online."]],
+["We agreed to refund the families.",["It was agreed to refund the families.","It was agreed that the families would be refunded.","It was agreed that the families should be refunded."]]
+]
+},
+{
+"do":["It was done for nothing. Say it with needn't have.","Foi feito à toa. Diga com needn't have."],
+"items":[
+["I printed the programs, but it wasn't necessary.",["I needn't have printed the programs."]],
+["We rented chairs, but it wasn't necessary.",["We needn't have rented chairs.","We needn't have rented the chairs.","We needn't have rented any chairs."]],
+["Carlos bought new batteries, but it wasn't necessary.",["Carlos needn't have bought new batteries.","Carlos needn't have bought any new batteries."]]
+]
+}
+],
+"plan":[
+["What has gone wrong, and what is at stake?","O que deu errado, e o que está em jogo?"],
+["What did the group decide, and what did it reject?","O que o grupo decidiu, e o que recusou?"],
+["Who does what, and by when?","Quem faz o quê, e até quando?"],
+["What still has no answer?","O que ainda está sem resposta?"]
+],
+"task":["Your team, club or group had an emergency meeting. Write the minutes: the problem, the decisions, who does what by when and what is still open.","Sua equipe, seu clube ou seu grupo fez uma reunião de emergência. Escreva a ata: o problema, as decisões, quem faz o quê e até quando, e o que ficou em aberto."],
+"length":[180,250],
+"use":["It was agreed","will","by","Still open","not clear whether"],
+"check":[
+["Could an absent member act on these minutes tomorrow?","Quem faltou conseguiria agir amanhã só com essa ata?"],
+["Does every action have a name and a time?","Toda tarefa tem um nome e um prazo?"],
+["Did you record decisions, not the whole argument?","Você registrou as decisões, e não a discussão inteira?"],
+["Are the headings clear and in a logical order?","As seções estão claras e numa ordem lógica?"],
+["Is it neutral, even about the silly ideas?","Está neutro, mesmo sobre as ideias malucas?"]
+],
+"sample":"Minutes of the emergency meeting of the food drive team, Friday, 5:00, library.\n\nPresent: Anna, chair, Frank, Zoe and Mr. Turner, minutes.\nAbsent: Emma.\n\nProblem. Our borrowed van had a breakdown this morning and will not be repaired before Monday. Food is waiting at six supermarkets, and it has to reach the community kitchen by noon on Saturday, because some of it will not keep.\n\nDecisions. It was agreed that the collection would go ahead. Instead of one van, we will use several family cars and, for the nearest store, two shopping carts. Frank's proposal to borrow a scooter from the pizza place was dropped when somebody mentioned the size of the rice bags.\n\nActions. Anna will call all six managers today and give them the new times.\nZoe will find at least four drivers and send out a map by 8:00 tonight.\nFrank will check that the kitchen can receive deliveries from 9:00.\nMr. Turner will bring boxes and a first aid kit.\n\nStill open. We have no driver for the largest supermarket, and it is not clear whether the team's insurance covers private cars. Mr. Turner will find out before anyone drives.\n\nThe meeting was closed at 5:25.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The last crossing is off","A última travessia foi cancelada"],
+"partner":"kate",
+"name":"Clerk",
+"place":["At a ferry desk on a trip, you learn the last boat is canceled. You need to be in the city center by nine tomorrow, and there's a long line behind you.","No balcão da balsa, em viagem, você descobre que o último barco foi cancelado. Você precisa estar no centro amanhã até as nove, e há uma fila enorme atrás."],
+"goal":["Explain what's at stake, find another way and stay calm.","Explique o que está em jogo, ache outro caminho e mantenha a calma."],
+"swap":["Announce the evening boat is canceled because of rough sea. Ask how you can help.","Offer them the boat at noon tomorrow, and ask if you should book.","Complain that your computer is slow, and ask what their final destination is.","Mention a train from the next town, a longer route. Ask if they have a car.","Say a station shuttle leaves in twenty minutes, almost full. Ask about luggage.","Report that tonight's train is canceled too, so only the early one runs.","Say yes, arriving 8:30 if nothing goes wrong, but with little spare time.","Recommend a hostel across the street, and praise them for staying so calm.","Thank them, tell them to run for the green shuttle, and call the next person."],
+"turns":[
+["Sorry, folks, the evening boat's off. Big swell. Next, please. Yes, what can I do for you?","",["Say you needed to be on that boat, and why.",""],"I really needed that boat. I've got something important on the other side first thing tomorrow.",""],
+["I hear you, I do. I can put you on tomorrow's midday boat. Shall I book it?","",["Say why that's too late and ask for another way.",""],"I'm afraid that's too late for me. Is there any other way to get across tonight or early tomorrow?",""],
+["Other way, other way. The system's being painfully slow. Where do you actually need to end up?","",["Say you need to be in the city center by nine.",""],"I need to be in the city center, just across the bay, by nine o'clock at the latest.",""],
+["Right. There's a train the long way round, but it leaves from the next town. Got any wheels?","",["Say you don't have a car and ask how to get there.",""],"No, I don't. I've been getting around by bus. Is there anything that could take me to the station?",""],
+["Well, there's a shuttle to the station in twenty minutes, but it's nearly full. How much stuff have you got?","",["Describe your baggage and ask for a seat.",""],"Just one backpack, which I can hold on my lap. Could you possibly save me a seat?",""],
+["Right. Hang on, the screen says the evening train's canceled too. Only the early one's running.","",["Stay calm and check if the early train gets you there in time.",""],"Okay, one thing at a time. If I catch the early train, will I still make it by nine?",""],
+["Just about, if there's no setback. You'd get in at half past eight. Cutting it fine, though.","",["Accept and ask about tonight.",""],"That'll work. Is there somewhere cheap near the station where I could spend the night?",""],
+["There's a hostel over the road. I'll write it down. You're the first calm person I've had all evening.","",["Thank the clerk and say something kind.",""],"Thank you for sorting it out. You've got a long line and no boat, so I hope your night gets better.",""]
+],
+"end":["Cheers, that's kind. Shuttle's the green one. Run if you have to. Next, please!",""]
+},
+{
+"title":["The delivery went elsewhere","A entrega foi parar em outro lugar"],
+"partner":"sam",
+"name":"Sam",
+"place":["You're leading a video meeting at your part-time job. Sam's delivery for tonight's event went to the wrong town.","Você está conduzindo uma reunião por vídeo no seu trabalho de meio período. A entrega do Sam para o evento de hoje foi parar na cidade errada."],
+"goal":["Get the facts, give out the tasks and decide who tells the boss what.","Levante os fatos, divida as tarefas e decida quem conta o quê ao chefe."],
+"swap":["From a parking lot, check they hear you, and warn that you have bad news.","Panic: tonight's chairs and lights went to another town, about two hours away.","Say the warehouse closes at four. If you go, nobody can prepare the room.","Ask who can, since everyone is busy and the sound technician says she quit.","Ask what happens if traffic stops you returning before seven.","Ask if you should cancel the event, although guests already know about it.","Ask if the boss must know, since he will want someone to blame.","Thank them, and ask if they need anything else before you drive off.","Agree, say the engine is on, and hope every traffic light is green."],
+"turns":[
+["Can you hear me? I'm in a parking lot. Please tell me we're starting, because I've got bad news.","",["Open the meeting and ask him what happened.",""],"Loud and clear. Let's get started. Take me through it, Sam. What's gone wrong?",""],
+["The chairs and lights for tonight got sent to the wrong town. Off the top of my head, it's a two-hour drive. I'm panicking.","",["Calm him down and check the facts.",""],"Okay, take a breath. It's not the end of the world. Do we know exactly where they are right now?",""],
+["They're sitting in a warehouse that shuts at four. I can get there, but then nobody's here to set up.","",["Tell Sam to go and get them, and say the setup will be covered.",""],"You needn't stay here. Drive over and pick them up, and I'll find someone to cover the setup.",""],
+["Fine. But who? Everyone's busy, and the sound person has resigned. Well, she says she has.","",["Say who'll do what, including you.",""],"I'll take care of the setup myself and ask two of the volunteers to come in early. We'll work around it.",""],
+["And if I hit traffic and don't make it back by seven? What's the backup?","",["Give a backup plan.",""],"We'd borrow chairs from the school next door and use the ordinary lights. It won't be pretty, but it'll do.",""],
+["Do we call the whole thing off if it comes to that? The guests have already been told.","",["Say what your decision is.",""],"No, we don't. A late start beats no event at all. If need be, we'll push it back half an hour.",""],
+["Right. Now the boss. Do we have to tell him? He's going to ask whose fault it was.","",["Say who tells the boss, and what.",""],"I'll tell him. Just the facts and the plan. We can find out about the breakdown in communication tomorrow.",""],
+["Honestly, I owe you one. Anything you want me to do before I drive off?","",["Close the meeting with one clear request.",""],"Text me when you've loaded up, and touch base again once you're on the road back. Drive safely.",""]
+],
+"end":["Will do. Engine's running. And it's green lights all the way, or so I'm telling myself.",""]
+}
+],
+"fluency":{
+"questions":[
+["When the internet goes down, how long do you last?","","About ten minutes. Then I start restarting things that have nothing to do with it, just to feel useful.",""],
+["Do you back up your photos, honestly?","","I keep meaning to. There's a reminder on my phone that I've been putting off since last winter.",""],
+["Are you calm or a total mess when a deadline's tomorrow?","","Surprisingly calm. It's the week before that I can't handle, when there's still time to do it well.",""],
+["Which gadget at home always lets you down?","","The printer. It works perfectly until the one morning when something absolutely has to be printed.",""],
+["Who do you call first when something breaks?","","My sister. She can't fix anything either, but she's very good at telling me it isn't my fault.",""],
+["What's the last straw for you on a bad day?","","Dropping something for the third time. I can survive a canceled bus, but not a spoon that won't stay in my hand.",""],
+["Do you make lists, or keep it all in your head?","","Lists, and then I lose them. So I make a new one that begins with finding the old one.",""],
+["How do you calm down when things pile up?","","One thing at a time. I wash a single cup, and somehow that convinces me I'm capable of the rest.",""]
+],
+"talk":{
+"topic":["A day I had to solve a problem with no time","Um dia em que precisei resolver um problema sem tempo nenhum"],
+"points":[
+["What you were getting ready for","Para o que você estava se preparando"],
+["What went wrong and when","O que deu errado e quando"],
+["What you did about it","O que você fez"],
+["How it turned out","Como terminou"]
+],
+"useful":[
+["We had less than... to...","A gente tinha menos de... para..."],
+["Off the top of my head,...","De cabeça, assim na hora,..."],
+["I needn't have worried about...","Não precisava ter me preocupado com..."],
+["The only way around it was to...","O único jeito de contornar era..."],
+["In the end, the setback...","No fim, o contratempo..."]
+],
+"model":"Last May, a month after my thirtieth birthday, I was my sister's bridesmaid. We had twenty minutes before the ceremony when the zipper on her dress broke. Completely. There was a moment of total silence, and then the bride lay down on the floor. My mother suggested calling it off. I had no needle, no thread and no plan. What I did have was a toolbox in my car, because I'd been fixing a chair. So I fastened my sister into her wedding dress with fourteen tiny pieces of wire, the kind you use for hanging pictures. She walked down the aisle like a queen. She couldn't sit down all afternoon, though. The turnout was huge, the photos are lovely, and nobody noticed a thing until she tried to take it off that night. She had to borrow my pliers. She still hasn't given them back.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Your team's event is tomorrow and two things have gone wrong. Take charge.","pt":"O evento do seu grupo é amanhã e duas coisas deram errado. Assuma o comando.","ask":["The speakers don't work and it's tomorrow. What now?","I've got an exam too. How are we going to manage?","What if something else goes wrong on the day?"],"model":"Okay, keep your cool. We're cutting it close, but we can still pull it off. First we prioritize. No music is annoying, no posters is fine, no permission is a real crisis, so let's check that first. My neighbor has a speaker, and I reckon she'll lend it to us even on short notice. About your exam, don't worry. I'm not too swamped this afternoon, so I can hold the fort until six, and you step up tomorrow morning. We can't juggle everything ourselves, so let's ask two more people. As for the day itself, should the speaker fail, we'll do the quiz without music. That's our backup plan. Had we started earlier, this would be easier, but we didn't."},
-"adult":{"task":"A client brings a deadline forward to Friday. Tell your team how you'll handle it.","pt":"Um cliente antecipa o prazo para sexta. Diga à sua equipe como vocês vão lidar.","ask":["The client wants it on Friday. Can we do it?","I'm already snowed under. What can I drop?","And what do we tell them if we can't finish?"],"model":"I think we can, but it'll be tight. Let's not panic over a last-minute change. Before anyone works late, I want to prioritize. The client really needs the summary and the numbers, and the design can wait until next week. So you can drop the weekly report, and I'll ask the manager to move your training. I know you're swamped, and I don't want anyone juggling four things and unable to think straight. I'll hold the fort on the phone so you get quiet mornings. As for the worst-case scenario, we tell them on Wednesday, not Friday, and we offer the first half on time. Should they refuse, I'll take it to our director. Had we asked about the date in March, we wouldn't be here, and that's my fault."},
+"teen":{
+"task":"Your team's event is tomorrow and two things have gone wrong. Take charge.",
+"pt":"O evento do seu grupo é amanhã e duas coisas deram errado. Assuma o comando.",
+"ask":["The speakers don't work and it's tomorrow. What now?","I've got an exam too. How are we going to manage?","What if something else goes wrong on the day?"],
+"model":"Okay, keep your cool. We're cutting it close, but we can still pull it off. First we prioritize. No music is annoying, no posters is fine, no permission is a real crisis, so let's check that first. My neighbor has a speaker, and I reckon she'll lend it to us even on short notice. About your exam, don't worry. I'm not too swamped this afternoon, so I can hold the fort until six, and you step up tomorrow morning. We can't juggle everything ourselves, so let's ask two more people. As for the day itself, should the speaker fail, we'll do the quiz without music. That's our backup plan. Had we started earlier, this would be easier, but we didn't."
+},
+"adult":{
+"task":"A client brings a deadline forward to Friday. Tell your team how you'll handle it.",
+"pt":"Um cliente antecipa o prazo para sexta. Diga à sua equipe como vocês vão lidar.",
+"ask":["The client wants it on Friday. Can we do it?","I'm already snowed under. What can I drop?","And what do we tell them if we can't finish?"],
+"model":"I think we can, but it'll be tight. Let's not panic over a last-minute change. Before anyone works late, I want to prioritize. The client really needs the summary and the numbers, and the design can wait until next week. So you can drop the weekly report, and I'll ask the manager to move your training. I know you're swamped, and I don't want anyone juggling four things and unable to think straight. I'll hold the fort on the phone so you get quiet mornings. As for the worst-case scenario, we tell them on Wednesday, not Friday, and we offer the first half on time. Should they refuse, I'll take it to our director. Had we asked about the date in March, we wouldn't be here, and that's my fault."
+},
 "role":["the person in charge of a plan that is falling apart","a teammate who is starting to panic","calm them down and agree on a backup plan"]
 },
-"write":["Write an email to your team before a busy day.","Escreva um e-mail para sua equipe antes de um dia cheio.","Hi all, tomorrow is going to be hectic, so here's the plan. Doors open at nine. Please prioritize the front desk and the coffee; everything else can wait. Rafa will hold the fort until I arrive. Should the delivery be late, use the boxes in the back room, which are our contingency supply. Were it not for your extra hours this week, we'd never have gotten this far. I know some of you are swamped, and I'm grateful you said yes on such short notice. Had I ordered the cups earlier, I'd have slept last night. Lunch is on me, and I fully expect a big sigh of relief at six. Thank you, Bia"]
+"write":["Write an email to your team before a busy day.","Escreva um e-mail para sua equipe antes de um dia cheio.","Hi all, tomorrow is going to be hectic, so here's the plan. Doors open at nine. Please prioritize the front desk and the coffee; everything else can wait. Rafa will hold the fort until I arrive. Should the delivery be late, use the boxes in the back room, which are our contingency supply. Were it not for your extra hours this week, we'd never have gotten this far. I know some of you are swamped, and I'm grateful you said yes on such short notice. Had I ordered the cups earlier, I'd have slept last night. Lunch is on me, and I fully expect a big sigh of relief at six. Thank you, Bia"],
+"book":{
+"book":"The Understudy",
+"chapter":"Green gutters",
+"voice":"grace",
+"sofar":["Ruth apologized to Margo, who gave her an address. At his sister's house Conrad opened the door with a pad in his hand: \"You're early.\"","A Ruth pediu desculpas à Margo, que lhe deu um endereço. Na casa da irmã, o Conrad abriu a porta com um bloquinho na mão: \"Você chegou cedo.\""],
+"text":[
+["Joan Vail cooked in a school for twenty-seven years, and she still makes soup for a hundred and fifty. She gave me a bowl without asking who I was. \"He's not to talk,\" she said, \"and he's not to whisper, and if he makes you laugh you're to leave the room.\" Then she took her shopping bag and went out.",""],
+["She's a short, wide woman with his nose, and she runs her kitchen exactly as she likes. There were labels on the jars. There was a list on the wall headed CONRAD, with times for medicine and steam, and at the bottom, in red, NO VISITORS WHO ARE ACTORS. She looked from the list to me. I suppose she decided that I didn't count.",""],
+["I'd imagined this many times. In most versions he was lying down, very pale, and asked for my forgiveness, and I gave it after a short struggle. In none of them did he have a soup stain on his cardigan.",""],
+["We sat at the kitchen table. I have never in my life been comfortable in a silence with a famous person, and I found that I was sitting up very straight. He wrote. He turned the pad round. HOW IS MARGO?",""],
+["\"She moves around now,\" I said.",""],
+["The pencil stopped. He read my face for some time, and then he wrote, SHE KNOWS I KNOW, and I said that all of us knew everything now, and told him about the bus. I told it without any voices. When I got to Margo and the gas station he put down the pencil and covered his eyes with his hand, and left it there, and I ate soup.",""],
+["For once I couldn't tell whether it was meant for me to see.",""],
+["\"The police thought you might have drowned,\" I said.",""],
+["THE SCARF WAS A BIT MUCH, he wrote. Then, underneath, after a moment, I LIKED IT AT THE TIME.",""],
+["He'd walked from the harbor steps to the main road and taken a bus, he wrote, in a woolen hat of Gus's. Not one person had looked at him twice. He underlined this. I think he'd found it a great relief for about a day. After that he'd started buying all the newspapers.",""],
+["He showed them to me. They were in a pile under the table, with the pictures of himself neatly on top.",""],
+["Some of them had my name in them. He'd drawn a neat box round it each time, in pencil. I counted five boxes, and tried not to look as though I were counting.",""],
+["I asked about the dentist. DOT'S IDEA, he wrote. She had held up the phone in the wings at Cutter's Ferry, so that he could hear. And that night in the motel? CHECKING ON DOT, he wrote, and then, seeing my expression, COULDN'T SLEEP. WANTED TO HEAR HOW IT WENT.",""],
+["\"Why didn't you just tell us?\" I asked.",""],
+["He thought about that longer than about anything else. ACTORS, he wrote. Then he crossed it out. YOU'D HAVE BEEN KIND.",""],
+["I put the notebook on the table between us. He looked at the paper clip. He took the notebook, held it close to his nose and examined the fold, and then he pushed it back.",""],
+["YOU HAVEN'T READ IT, he wrote.",""],
+["\"You said not until I'd played him all the way through,\" I told him. \"Well, I've played him in five towns.\"",""],
+["He shook his head and wrote, YOU'VE PLAYED ME.",""],
+["I knew that. I'd had it from Mrs. Ogden of the Hadley Courier, and it was no pleasure to get it again from the original. \"You might have mentioned it,\" I said. \"It's your pause. It's your brim. What was I supposed to do, invent a new captain on four minutes' notice, in a coat down to my ankles? Given that nobody had ever let me try anything whatsoever?\"",""],
+["His eyebrows went up. It was the Detective Sunday eyebrow, the one he does for strangers. I don't think he meant to. He pulled it down again, and wrote for quite a long time, and when he turned the pad round it said, NOBODY STOPPED YOU.",""],
+["\"Nobody asked me,\" I said.",""],
+["He tapped the same three words with his pencil.",""],
+["I thought about Marlow Bay. I'd asked Dot, hadn't I? I had stood in the hall and argued about money. It had taken me three years and a page of instructions, and even then the word I'd used was not \"me.\"",""],
+["The strange thing was that I wanted to shout at him and found that I was whispering. You do, with a person who can't answer out loud. We sat there hissing and scribbling like two children at the back of a class. I asked why he'd left it to me and not to Dot, or to Margo, who knew him best. He wrote one word. PAGE.",""],
+["He gave me soup. He pointed at things he wanted passed. At one point he wrote EAT THE BREAD, and I ate it.",""],
+["On the refrigerator, under a magnet in the shape of a lemon, was an appointment card like the one in his coat. Thursday was three days off. He saw me looking. IF IT GOES WRONG, he wrote, and then sat with the pencil above the paper. The clock went on. A neighbor started a lawn mower. He never finished it. In the end he tore off the sheet, folded it very small and put it in his pocket.",""],
+["I could have found something to say. A person who'd studied him for three years could certainly have found it. I washed the two bowls.",""],
+["When I turned around he was holding up the pad. THE PAUSE ISN'T MINE EITHER. I waited. He wrote on. I GOT IT FROM AN OLD MAN CALLED HARRY BELL IN 1987. HE HAD BAD TEETH. HE WAS COUNTING UNTIL THEY STOPPED HURTING.",""],
+["\"Eleven seconds?\"",""],
+["DEPENDED ON THE TOOTH, he wrote.",""],
+["He began to shake without any noise, and I left the room, as instructed.",""],
+["Standing on the other side of the door, I counted up the people who'd been touching imaginary brims: Benny at breakfast, the critic, probably, in front of her mirror, and a man with buttons on his blazer. All that, for a bad tooth.",""],
+["I was in the hall, looking at a photograph of a small boy in a sailor's cap, when my phone rang. \"Where are you?\" said Dot. \"No. Don't tell me. I've got news and it's lovely.\" The Regent in the city had had a cancellation. A real theater, nine hundred seats, one night, Saturday the first of November. Her voice was trembling. She'd been trying to get us into the Regent for thirteen years.",""],
+["For a moment I simply stood in Joan's hall being happy. Nine hundred seats. My father could get there on one train. I'd picked the row for him before she'd finished speaking.",""],
+["\"They want you. They want the Understudy,\" said Dot. I could hear her capital letter. \"There's just one tiny thing. Benny's asked for a free ticket for a friend.\"",""],
+["\"So?\" I said.",""],
+["\"The friend writes for the Evening Star,\" said Dot, not lovely at all. \"And Benny says he's got a story for him.\"",""],
+["I went back into the kitchen and told Conrad. He didn't look alarmed. He licked the point of his pencil, wrote five words and slid them across the table to me with two fingers, the way you'd slide somebody a key.",""],
+["YOU KNOW WHAT TO DO.",""]
+],
+"words":[
+["woolen","de lã","made of wool"],
+["relief","alívio","the good feeling when something bad stops"],
+["notice","aviso, antecedência","warning before something happens"],
+["scribbling","rabiscando","writing quickly and carelessly"],
+["trembling","tremendo","shaking a little"],
+["alarmed","alarmado","suddenly worried about danger"]
+],
+"quiz":[
+["How did Conrad leave Marlow Bay without being noticed?",["He took a bus wearing one of Gus's hats","He went away on a fishing boat at night","His sister came to fetch him in her car"],"Como o Conrad saiu de Marlow Bay sem ser notado?",9],
+["Why, according to Conrad, didn't he tell the others?",["They would have been kind to him","They would have told the newspapers","They would have laughed at him"],"Segundo o Conrad, por que ele não contou aos outros?",14],
+["What does Conrad mean by \"You've played me\"?",["Ruth has only been copying his performance","Ruth has tricked him with his own notes","Ruth has been telling people that she is him"],"O que o Conrad quer dizer com \"You've played me\"?",18],
+["Where does the famous pause really come from?",["An old actor who had a toothache","A stage direction written in the play","A mistake Conrad made on television"],"De onde vem de verdade a famosa pausa?",28],
+["Why is Dot worried?",["Benny may tell a newspaper the truth","The Regent may cancel the only night","Conrad may want to play on that night"],"Por que a Dot está preocupada?",37]
+],
+"next":["What will Ruth do about Benny? Is there a way without a trick?","O que a Ruth vai fazer com o Benny? Existe um jeito sem truque?"]
+}
 }

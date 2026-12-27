@@ -1,29 +1,85 @@
 {
 "id":"c1-01",
-"can":[["stress one idea so it really stands out","dar destaque forte a uma ideia"],["open a talk or a show in a way that hooks people","abrir uma fala ou um programa prendendo a atenção"],["build an argument that gets bigger with each point","montar um argumento que cresce a cada ponto"]],
+"voices":{"wa":"walter","fm":"nina"},
+"can":[
+["stress one idea so it really stands out","dar destaque forte a uma ideia"],
+["open a talk or a show in a way that hooks people","abrir uma fala ou um programa prendendo a atenção"],
+["build an argument that gets bigger with each point","montar um argumento que cresce a cada ponto"]
+],
+"first":22,
 "words":[
-["captivate","cativar, encantar","Her voice can captivate a whole room.","to attract and keep all of someone's attention"],
-["compelling","envolvente, convincente","It's such a compelling story that I couldn't switch it off.","so interesting or convincing that you pay attention"],
-["remarkable","notável, extraordinário","It's remarkable that the old clock still works.","unusual in a way that people notice"],
-["profound","profundo","Moving abroad had a profound effect on me.","very deep or very strong"],
-["unprecedented","sem precedentes","The snow was unprecedented. It had never happened before.","never seen or done before"],
-["emphasize","enfatizar, ressaltar, destacar","I want to emphasize one point: save your work.","to show that something is especially important"],
-["highlight","destacar","The report will highlight our three biggest problems.","to make something easy to notice"],
-["engage","envolver, interagir","Good teachers engage students with questions.","to get people interested and taking part"],
-["deliver a speech","fazer um discurso","My boss has to deliver a speech to 300 people.","to give a formal talk to an audience"],
-["hold someone's attention","prender a atenção de alguém","A slow video can't hold my attention for long.","to keep someone interested"],
-["drive a point home","deixar um ponto bem claro","She showed us the bill to drive the point home.","to make sure people really understand an idea"],
-["rarely","raramente","My grandfather rarely complains, so listen when he does.","not often"],
-["hardly ever","quase nunca, raramente","We hardly ever eat out. It's too expensive.","almost never"],
-["on top of that","além disso, ainda por cima","The bus was late, and on top of that it rained.","in addition, often about another problem"],
-["what's more","além disso, e tem mais","The room is cheap, and what's more, it's close to work.","used to add an even stronger point"],
-["let alone","muito menos","I can't boil an egg, let alone cook dinner.","and the second thing is even less likely"],
-["to say the least","para dizer o mínimo","The exam was hard, to say the least.","it was probably even more than that"],
-["speak volumes","dizer muito, falar por si","Nobody complained, but all those empty chairs speak volumes.","to show a lot without words"],
-["strike a chord","tocar, mexer com alguém","Her post about homesickness seemed to strike a chord.","to make people feel something personal"],
-["resonate","ecoar, fazer sentido para alguém","Those lyrics really resonate with young people.","to feel true and important to someone"],
-["keynote","palestra principal","A famous chef will give the keynote at the conference.","the main talk at an event"],
-["gripping","eletrizante, envolvente","The final was so gripping that nobody left their seat.","so exciting that you can't stop watching"]
+["captivate","cativar, encantar","Her voice can captivate a whole room.","to attract and keep all of someone's attention","A voz dela consegue cativar uma sala inteira."],
+["compelling","envolvente, convincente","It's such a compelling story that I couldn't switch it off.","so interesting or convincing that you pay attention","É uma história tão envolvente que eu não consegui desligar."],
+["remarkable","notável, extraordinário","It's remarkable that the old clock still works.","unusual in a way that people notice","É extraordinário o relógio velho ainda funcionar."],
+["profound","profundo","Moving abroad had a profound effect on me.","very deep or very strong","Me mudar pro exterior teve um efeito profundo em mim."],
+["unprecedented","sem precedentes","The snow was unprecedented. It had never happened before.","never seen or done before","A nevasca foi sem precedentes. Nunca tinha acontecido nada parecido."],
+["emphasize","enfatizar, ressaltar, destacar","I want to emphasize one point: save your work.","to show that something is especially important","Quero enfatizar um ponto: salvem o trabalho de vocês."],
+["highlight","destacar","The report will highlight our three biggest problems.","to make something easy to notice","O relatório vai destacar os nossos três maiores problemas."],
+["engage","envolver, interagir","Good teachers engage students with questions.","to get people interested and taking part","Bons professores envolvem os alunos com perguntas."],
+["deliver a speech","fazer um discurso","My boss has to deliver a speech to 300 people.","to give a formal talk to an audience","Meu chefe tem que fazer um discurso para 300 pessoas."],
+["hold someone's attention","prender a atenção de alguém","A slow video can't hold my attention for long.","to keep someone interested","Um vídeo lento não consegue prender minha atenção por muito tempo."],
+["drive a point home","deixar um ponto bem claro","She showed us the bill to drive the point home.","to make sure people really understand an idea","Ela mostrou a conta pra gente pra deixar bem claro o que ela queria dizer."],
+["rarely","raramente","My grandfather rarely complains, so listen when he does.","not often","Meu avô raramente reclama, então escute quando ele reclamar."],
+["hardly ever","quase nunca, raramente","We hardly ever eat out. It's too expensive.","almost never","A gente quase nunca come fora. É caro demais."],
+["on top of that","além disso, ainda por cima","The bus was late, and on top of that it rained.","in addition, often about another problem","O ônibus atrasou e, ainda por cima, choveu."],
+["what's more","além disso, e tem mais","The room is cheap, and what's more, it's close to work.","used to add an even stronger point","O quarto é barato e, além disso, fica perto do trabalho."],
+["let alone","muito menos","I can't boil an egg, let alone cook dinner.","and the second thing is even less likely","Eu não sei nem cozinhar um ovo, muito menos fazer um jantar."],
+["to say the least","para dizer o mínimo","The exam was hard, to say the least.","it was probably even more than that","A prova foi difícil, para dizer o mínimo."],
+["speak volumes","dizer muito, falar por si","Nobody complained, but all those empty chairs speak volumes.","to show a lot without words","Ninguém reclamou, mas todas aquelas cadeiras vazias dizem muito."],
+["strike a chord","tocar, mexer com alguém","Her post about homesickness seemed to strike a chord.","to make people feel something personal","O post dela sobre saudade de casa pareceu mexer com as pessoas."],
+["resonate","ecoar, fazer sentido para alguém","Those lyrics really resonate with young people.","to feel true and important to someone","Essas letras realmente fazem muito sentido para os jovens."],
+["keynote","palestra principal","A famous chef will give the keynote at the conference.","the main talk at an event","Um chef famoso vai fazer a palestra principal da conferência."],
+["gripping","eletrizante, envolvente","The final was so gripping that nobody left their seat.","so exciting that you can't stop watching","A final foi tão eletrizante que ninguém saiu do lugar."],
+["go live","entrar ao vivo","Take off those bunny slippers, we go live in ten seconds!","start broadcasting right now","Tira essas pantufas de coelho, a gente entra ao vivo em dez segundos!"],
+["caller","ouvinte que liga","Our next caller says there's a goat on the number twelve bus.","a person who phones a show","O próximo ouvinte que liga diz que tem um bode no ônibus da linha doze."],
+["banner","faixa","The banner says \"Welcome Home, Julia\", but Julia spells it with a G.","a long sign made of cloth","A faixa diz \"Welcome Home, Julia\", mas a Julia escreve o nome com G."],
+["enthusiasm","entusiasmo","I love your enthusiasm, but please stop shouting into the microphone.","strong interest and excitement","Adoro o seu entusiasmo, mas, por favor, pare de gritar no microfone."],
+["bow","reverência","Take a bow, everyone! And pick up the hat you dropped, Victor.","bending forward to thank an audience","Façam uma reverência, pessoal! E pegue o chapéu que você derrubou, Victor."],
+["booth","estande","Come by our booth at the science fair, we've got free stickers.","a small stand at a fair","Passe no nosso estande na feira de ciências, a gente tem adesivos de graça."],
+["on air","no ar","Careful what you say, that red light means we're on air.","being broadcast","Cuidado com o que você fala, essa luz vermelha quer dizer que a gente está no ar."],
+["autograph","autógrafo","Can I have your autograph? My grandma thinks you're the weather man.","a famous person's signature","Pode me dar um autógrafo? Minha avó acha que você é o homem da previsão do tempo."],
+["scoop","furo de reportagem","Our school paper got the scoop: the principal plays drums in a rock band!","news that you report first","O jornal da escola conseguiu o furo: o diretor toca bateria numa banda de rock!"],
+["stunning","deslumbrante","You look stunning in that dress. Now take the price tag off.","extremely beautiful","Você está deslumbrante nesse vestido. Agora tira a etiqueta de preço."],
+["ribbon","fita","The mayor is ready to cut the ribbon, but nobody can find the scissors.","a long narrow strip of cloth","O prefeito está pronto para cortar a fita, mas ninguém acha a tesoura."],
+["have stage fright","ter medo de palco","Dogs don't have stage fright, so why is yours hiding behind the curtain?","be nervous in front of an audience","Cachorros não têm medo de palco, então por que o seu está escondido atrás da cortina?"],
+["wizard","mago","My aunt's a wizard with microphones: two taps and the noise is gone.","a person who is amazingly good at something","Minha tia é uma maga com microfones: duas batidinhas e o barulho some."],
+["exclusive","exclusivo","It's an exclusive interview, so don't tell the other station we're here.","given to only one reporter or channel","É uma entrevista exclusiva, então não conte para a outra emissora que a gente está aqui."],
+["buzz","burburinho","There's a real buzz about the concert, even the baker is humming the songs.","excited talk about something","Está um burburinho em torno do show, até o padeiro está cantarolando as músicas."],
+["amateur","amador","For an amateur photographer, you've got a very expensive camera.","doing it for fun, not for money","Para um fotógrafo amador, você tem uma câmera bem cara."],
+["a standing ovation","uma ovação de pé","Grandpa got a standing ovation just for finding the unmute button.","people stand up and clap","O vovô recebeu uma ovação de pé só por achar o botão de ligar o microfone."],
+["solo","solo","Who gave the triangle player a ten-minute solo?","a part played by one person alone","Quem deu um solo de dez minutos para o tocador de triângulo?"],
+["marketing","marketing","She works in marketing, so even her birthday invitation has a slogan.","the business of promoting and selling things","Ela trabalha com marketing, então até o convite de aniversário dela tem slogan."],
+["presence","presença","The singer has such stage presence that nobody noticed the lights went out.","a quality that makes people watch you","A cantora tem tanta presença de palco que ninguém percebeu que as luzes apagaram."],
+["encounter","encontro inesperado","My first encounter with a celebrity ended with coffee all over his shoes.","a meeting you did not plan","Meu primeiro encontro inesperado com uma celebridade terminou com café nos sapatos dele."],
+["pro","profissional","Look at her handle those hecklers like a pro!","an expert who does it as a job","Olha como ela lida com quem interrompe, como uma profissional!"],
+["make a name for yourself","fazer seu nome","If you want to make a name for yourself, stop signing your songs \"Anonymous\".","become known and respected","Se você quer fazer seu nome, pare de assinar suas músicas como \"Anônimo\"."],
+["scroll","rolar a tela","Don't just scroll past it, watch my video to the end!","move text or posts up and down a screen","Não fique só rolando a tela, assista ao meu vídeo até o fim!"],
+["outstanding","excepcional","Your speech was outstanding. The judges want a copy of it.","much better than usual","Seu discurso foi excepcional. Os jurados querem uma cópia."],
+["thrill","emoção forte","For Walter, there's no thrill like hearing his own name on the radio.","a sudden feeling of great excitement","Para o Walter, não há emoção maior do que ouvir o próprio nome no rádio."],
+["glory","glória","We trained all year for one day of glory and a plastic cup.","great fame and honor","Treinamos o ano inteiro por um dia de glória e um copo de plástico."],
+["streak","mecha","You have a streak of green paint in your hair, and we're on in five!","a long thin line of color","Você está com uma mecha de tinta verde no cabelo, e a gente entra em cinco minutos!"],
+["in the spotlight","sob os holofotes","My little brother loves being in the spotlight, especially at other people's parties.","getting everybody's attention","Meu irmãozinho adora ficar sob os holofotes, principalmente nas festas dos outros."],
+["choir","coral","Our choir has nineteen sopranos and one very brave man.","a group of people who sing together","Nosso coral tem dezenove sopranos e um homem muito corajoso."],
+["tremendous","enorme","The firefighters made a tremendous effort to rescue one very relaxed cat.","very great","Os bombeiros fizeram um esforço enorme para resgatar um gato muito tranquilo."],
+["inspiration","inspiração","Where do you get your inspiration? Mostly from overdue bills.","something that gives you creative ideas","De onde vem a sua inspiração? Principalmente das contas atrasadas."],
+["set the tone","dar o tom","A good joke at the start can set the tone for the whole evening.","decide the mood of what follows","Uma boa piada no começo pode dar o tom da noite inteira."],
+["worldwide","no mundo todo","The video of the sneezing panda has been shared worldwide.","everywhere on the planet","O vídeo do panda espirrando foi compartilhado no mundo todo."],
+["flash","flash","No flash, please, the owl hates it.","a sudden bright light on a camera","Sem flash, por favor, a coruja detesta."],
+["encouraging","animador","Sam gave me an encouraging nod, so I kept singing, unfortunately for everyone.","giving you hope and confidence","O Sam me fez um aceno animador com a cabeça, então continuei cantando, para azar de todos."],
+["the highlight of the evening","o ponto alto da noite","The highlight of the evening was the mayor falling asleep during his own award.","the best or most memorable part","O ponto alto da noite foi o prefeito dormir durante o próprio prêmio."],
+["beep","bipe","After the beep, leave your name and your best excuse.","a short high electronic sound","Depois do bipe, deixe seu nome e sua melhor desculpa."],
+["positively","sem exagero","The crowd was positively roaring when the old bus driver started to rap.","really, without exaggerating","A plateia estava, sem exagero, rugindo quando o velho motorista de ônibus começou a fazer rap."],
+["unite","unir","Nothing can unite this neighborhood like a complaint about parking.","bring people together","Nada consegue unir este bairro como uma reclamação sobre estacionamento."],
+["splendid","esplêndido","What a splendid hat! Could the people behind you see anything at all?","very fine and impressive","Que chapéu esplêndido! As pessoas atrás de você conseguiram ver alguma coisa?"],
+["memorial","memorial","We laid flowers at the memorial for the sailors lost in the storm.","a monument to remember the dead","Deixamos flores no memorial dos marinheiros perdidos na tempestade."],
+["break the ice","quebrar o gelo","To break the ice, I asked everyone about their worst haircut.","help strangers relax and start talking","Para quebrar o gelo, perguntei a todos sobre o pior corte de cabelo da vida."],
+["indeed","de fato","\"Is that your pig on the stage?\" \"It is indeed, and he's very sorry.\"","a formal way to say yes, that is true","\"Aquele porco no palco é seu?\" \"De fato é, e ele sente muito.\""],
+["ambassador","embaixador","The team made a penguin its official ambassador for the winter festival.","a person or figure that represents a group","O time fez de um pinguim o seu embaixador oficial no festival de inverno."],
+["cooperation","cooperação","Thank you for your cooperation. Now please give the announcer his chair back.","working together and helping","Obrigada pela cooperação. Agora, por favor, devolvam a cadeira do locutor."],
+["glow","brilho suave","In the glow of two hundred phones, she forgot every word of the song.","a soft, steady light","No brilho suave de duzentos celulares, ela esqueceu a letra inteira da música."],
+["discovery","descoberta","Scientists announced a discovery today: my keys were in the fridge all along.","something found for the first time","Os cientistas anunciaram hoje uma descoberta: minhas chaves estavam na geladeira o tempo todo."],
+["appreciation","agradecimento","As a small token of our appreciation, here's a mug with your face on it.","being grateful for what somebody did","Como uma pequena prova do nosso agradecimento, aqui está uma caneca com a sua cara."],
+["a full house","casa cheia","We've got a full house tonight, so two people are sitting on the piano.","every seat is taken","Temos casa cheia hoje, então tem duas pessoas sentadas no piano."]
 ],
 "chunks":[
 ["Never have I seen such a mess.","Nunca vi uma bagunça dessas."],
@@ -61,12 +117,20 @@
 ["What is wrong with Nina's first opening line?",["It's too dull to keep people listening.","It's too long for a one-hour show.","It gives away the end of the story."],""],
 ["Which opening does Nina end up with?",["The simple way she told it to Grace","Leo's line about never hearing such a tape","A sentence full of big adjectives"],""],
 ["What does Nina suspect at the end?",["That people may have heard everything","That the script has been lost","That Leo wants to present the show"],""]
-]},
+]
+},
 "pattern":{
 "name":"Never have I..., Not only did he...",
 "en":"Put a negative or limiting word first and the sentence flips: the helping verb (or be) comes before the subject, like in a question. Never have I seen it. Not only did he call, but he also came. When the word is part of the subject, nothing flips: Not only Leo but also Nina came. It sounds dramatic, so use it once, when it counts.",
 "pt":"Quando a frase começa com never, rarely, not only, little ou hardly ever, o verbo auxiliar pula para antes do sujeito, como numa pergunta: Never have I seen it. Com o verbo to be, é ele que vai para antes do sujeito (Not only was he late); com os outros verbos sem auxiliar, entra do, does ou did (Not only did he call). Se a expressão faz parte do sujeito, nada muda de lugar: Not only Leo but also Nina came. Em português dá para dizer \"Nunca vi\" sem mudar nada, por isso a gente esquece a inversão. É um recurso de destaque, comum em discursos, rádio e textos; numa conversa normal, use pouco.",
-"table":[["Never have I heard anything like it.","Nunca ouvi nada parecido."],["Not only did he call, but he also came.","Ele não só ligou como também veio."],["Rarely does she complain.","Raramente ela reclama."],["Little did we know what was in the box.","Mal sabíamos o que havia na caixa."],["Only then did I understand.","Só então eu entendi."],["Not once has he been late.","Ele não se atrasou uma única vez."]],
+"table":[
+["Never have I heard anything like it.","Nunca ouvi nada parecido."],
+["Not only did he call, but he also came.","Ele não só ligou como também veio."],
+["Rarely does she complain.","Raramente ela reclama."],
+["Little did we know what was in the box.","Mal sabíamos o que havia na caixa."],
+["Only then did I understand.","Só então eu entendi."],
+["Not once has he been late.","Ele não se atrasou uma única vez."]
+],
 "traps":[
 ["Never I have seen this.","Never have I seen this.","Depois de never no começo da frase, o auxiliar vem antes do sujeito."],
 ["Not only he sings, but he also dances.","Not only does he sing, but he also dances.","No presente simples falta o auxiliar: entra does, e o verbo perde o s."],
@@ -83,12 +147,150 @@
 ["I can barely walk, ___ run a marathon.",["let alone","what's more","on top of that"]],
 ["Not once ___ complained.",["has she","she has","is she"]],
 ["Not only ___ Portuguese, but she also teaches it.",["does she speak","she speaks","does she speaks"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The recently announced plan to close the school library",
+"en":"News and announcements pack a lot of information around one noun. Words that describe it go in front: recently announced plan. What the plan, decision or attempt is about usually goes after it with to: the plan to close the library. A noun used to describe another noun usually stays singular: a ticket price rise.",
+"pt":"Jornal, rádio e comunicado adoram concentrar tudo em volta de um substantivo só, porque assim a frase fica curta e com cara de notícia. Em português a informação vem quase toda depois: o plano de fechar a biblioteca, anunciado recentemente. Em inglês o que descreve vem antes, na ordem advérbio, particípio, substantivo: the recently announced plan. Depois de plan, decision, attempt e offer, o nosso de fazer vira to mais o verbo: the decision to leave. E substantivo que descreve outro normalmente fica no singular: ticket prices vira a ticket price rise.",
+"table":[
+["The recently announced plan to close the library has upset parents.","O plano de fechar a biblioteca, anunciado recentemente, revoltou os pais."],
+["The long-awaited opening of the new pool is on Saturday.","A tão esperada abertura da piscina nova é no sábado."],
+["A last-minute attempt to save the concert failed.","Uma tentativa de última hora de salvar o show fracassou."],
+["The city's surprise decision to cancel the parade made the evening news.","A decisão inesperada da cidade de cancelar o desfile saiu no jornal da noite."],
+["A hotly debated ticket price rise starts in May.","Um aumento muito discutido no preço dos ingressos começa em maio."],
+["The mayor's much-criticized speech to young voters is now online.","O discurso muito criticado do prefeito aos jovens eleitores já está na internet."],
+["A locally produced documentary about night workers won a prize.","Um documentário produzido na região sobre trabalhadores da noite ganhou um prêmio."]
+],
+"traps":[
+["The announced recently plan has upset parents.","The recently announced plan has upset parents.","O advérbio vem antes do particípio: recently announced."],
+["The plan of close the library surprised everyone.","The plan to close the library surprised everyone.","O plano de fechar é the plan to close. Of não vem antes do verbo na forma simples."],
+["Fans are angry about the tickets price rise.","Fans are angry about the ticket price rise.","Substantivo que descreve outro fica no singular, mesmo que a ideia seja plural."]
+],
+"drills":[
+["The recently ___ plan to sell the old theater has angry neighbors talking.",["announced","announcing","announce"]],
+["The school's decision ___ the spring concert surprised the choir.",["to cancel","of cancel","for cancel"]],
+["Have you heard about the ___ rise? A seat now costs twice as much.",["ticket price","tickets price","price of ticket"]],
+["Maya is reading a ___ report about the harbor on air.",["newly published","new published","publishing newly"]],
+["A: What's the big news? B: A failed attempt ___ the world's longest sandwich.",["to make","of make","for making to"]],
+["The ___ festival finally opens tonight, after three years of waiting.",["long-awaited","long-awaiting","longly awaited"]],
+["George gave a talk on the ___ safety rules for small planes.",["recently changed","recent changed","changed recent"]],
+["Parents have welcomed the principal's offer ___ the library open on weekends.",["to keep","of keep","keeping to"]],
+["The hotly ___ parking proposal goes to a vote on Monday.",["debated","debating","debate"]],
+["A: Why is Grace smiling? B: Because of the ___ review of her café in today's paper.",["glowing","glowed","glow of"]],
+["The recently opened booth by the gate ___ sold out of banners already.",["has","have","are"]],
+["The council's plan to move the bus stops ___ been dropped.",["has","have","is"]]
+],
+"change":[
+{
+"do":["Pack the information before and after the noun. Start with The recently.","Concentre a informação em volta do substantivo. Comece com The recently."],
+"items":[
+["The bridge that was opened recently is already closed.",["The recently opened bridge is already closed."]],
+["The plan that was announced recently to sell the zoo is very unpopular.",["The recently announced plan to sell the zoo is very unpopular."]],
+["The statue that was restored recently has a new nose.",["The recently restored statue has a new nose."]]
+]
+},
+{
+"do":["Turn the verb into a noun group with to. Start with The mayor's decision, offer or promise.","Transforme o verbo num grupo com to. Comece com The mayor's decision, offer ou promise."],
+"items":[
+["The mayor decided to resign, and that shocked the city.",["The mayor's decision to resign shocked the city."]],
+["The mayor offered to sing, and that alarmed the choir.",["The mayor's offer to sing alarmed the choir."]],
+["The mayor promised to fix the fountain, and that made everybody laugh.",["The mayor's promise to fix the fountain made everybody laugh."]]
+]
+}
+],
+"oral":{
+"do":["Shorten it into a news noun group: The recently plus the past form.","Encurte para um grupo de notícia: The recently mais o particípio."],
+"items":[
+["They repaired the clock recently.","The recently repaired clock.","O relógio consertado recentemente."],
+["They painted the mural recently.","The recently painted mural.","O mural pintado recentemente."],
+["They discovered a tunnel recently.","The recently discovered tunnel.","O túnel descoberto recentemente."],
+["They elected a mayor recently.","The recently elected mayor.","O prefeito recém-eleito."],
+["They published a report recently.","The recently published report.","O relatório publicado recentemente."],
+["They announced a strike recently.","The recently announced strike.","A greve anunciada recentemente."],
+["They planted some trees recently.","The recently planted trees.","As árvores plantadas recentemente."],
+["They hired a coach recently.","The recently hired coach.","O técnico recém-contratado."]
+]
+}
+},
+{
+"name":"Two schools applied. The former won; the latter protested.",
+"en":"The former is the first of two things you have just mentioned, and the latter is the second. Such means like this or like that: such a delay, such results. This plus a noun such as idea or problem sums up a whole sentence. Hence means for that reason and sounds formal.",
+"pt":"Essas palavras amarram um texto para você não repetir the first one e the second one o tempo todo. The former é o primeiro de dois já citados e the latter é o segundo, como o nosso aquele e este, e aparecem mais em notícia, relatório e discurso. Such quer dizer desse tipo: com uma coisa só, dessas que dá para contar, leva a (such a problem), com plural não (such problems). This idea ou this problem resume a frase inteira anterior. Hence significa daí, por isso, e costuma vir antes de um substantivo: hence the delay.",
+"table":[
+["Two schools applied. The former won; the latter protested.","Duas escolas se inscreveram. A primeira ganhou; a segunda protestou."],
+["Such results are rare.","Resultados assim são raros."],
+["I've never heard such a tremendous roar.","Nunca ouvi um rugido tão estrondoso."],
+["Some fans want a bigger stage. This idea has one problem: money.","Alguns fãs querem um palco maior. Essa ideia tem um problema: dinheiro."],
+["The singer lost her voice, hence the silence.","A cantora perdeu a voz, daí o silêncio."],
+["We invited a choir and a magician, and only the latter showed up.","Convidamos um coral e um mágico, e só este último apareceu."],
+["In such cases, the show is moved indoors.","Em casos assim, o show passa para dentro."]
+],
+"traps":[
+["Such a results are very unusual.","Such results are very unusual.","Com plural não existe a: such results."],
+["It was a such strange interview.","It was such a strange interview.","A ordem é such a mais adjetivo e substantivo."],
+["The train was late, hence of the empty seats.","The train was late, hence the empty seats.","Hence já quer dizer daí. Vem direto antes do substantivo, sem of."]
+],
+"drills":[
+["I didn't expect ___ a crowd for a talk about snails.",["such","so","such as"]],
+["Maya invited a chef and a pilot. The former brought cake, and ___ brought stories from the sky.",["the latter","the later","the lately"]],
+["The singer can do the matinee or the late show. She's never free in the afternoon, so she picked the ___.",["latter","former","first"]],
+["___ mistakes can happen on live radio, so don't lose sleep over it.",["Such","Such a","So"]],
+["The microphones failed, ___ the shouting.",["hence","because","so that"]],
+["A: The mayor wants to ban balloons. B: Where did he get ___ idea?",["such an","such","so an"]],
+["Leo speaks Spanish and French: the former fluently, the ___ only in restaurants.",["latter","late","last of"]],
+["Ticket sales fell and two sponsors left. ___ problems forced us to move the fair.",["These","This","Such a"]],
+["In ___ a case, the host simply carries on talking.",["such","so","this such"]],
+["The recently ___ results have surprised both teams.",["announced","announcing","announce"]],
+["We had a banner and a brass band. The ___ was stunning; the latter was out of tune.",["former","formerly","first of"]],
+["Never have I seen ___ enthusiasm for a ribbon cutting.",["such","such an","so"]]
+],
+"change":[
+{
+"do":["Rewrite the sentence with Such.","Reescreva a frase usando Such."],
+"items":[
+["Delays like these are common.",["Such delays are common."]],
+["A chance like this is rare.",["Such a chance is rare."]],
+["Questions like these need a careful answer.",["Such questions need a careful answer."]]
+]
+},
+{
+"do":["Use the former and the latter so that you don't repeat the words.","Use the former e the latter para não repetir as palavras."],
+"items":[
+["Ana and Bia applied. Ana got in, and Bia didn't.",["Ana and Bia applied. The former got in, and the latter didn't.","Ana and Bia applied. The former got in, but the latter didn't.","Ana and Bia applied. The former got in; the latter didn't."]],
+["We saw a play and a film. The play was stunning, and the film was dull.",["We saw a play and a film. The former was stunning, and the latter was dull.","We saw a play and a film. The former was stunning, but the latter was dull.","We saw a play and a film. The former was stunning; the latter was dull."]],
+["I called the bank and the school. The bank hung up, and the school sang to me.",["I called the bank and the school. The former hung up, and the latter sang to me.","I called the bank and the school. The former hung up, but the latter sang to me.","I called the bank and the school. The former hung up; the latter sang to me."]]
+]
+}
+],
+"oral":{
+"do":["React with I've never seen such.","Reaja com I've never seen such."],
+"items":[
+["Look at that crowd!","I've never seen such a crowd.","Nunca vi uma multidão assim."],
+["Look at those banners!","I've never seen such banners.","Nunca vi faixas assim."],
+["Look at that stage!","I've never seen such a stage.","Nunca vi um palco assim."],
+["Look at that line!","I've never seen such a line.","Nunca vi uma fila assim."],
+["Look at those costumes!","I've never seen such costumes.","Nunca vi fantasias assim."],
+["Look at that cake!","I've never seen such a cake.","Nunca vi um bolo assim."],
+["Look at those lights!","I've never seen such lights.","Nunca vi luzes assim."],
+["Look at that hat!","I've never seen such a hat.","Nunca vi um chapéu assim."]
+]
+}
+}
+],
 "sound":{
 "name":"Make one word win",
 "en":"To stress an idea, make one word longer, louder and higher, and keep the others small. You can also add do, does or did: I did call him.",
 "pt":"Em português a gente costuma dar ênfase com palavras extras, tipo \"eu liguei, sim\". Em inglês a voz faz esse trabalho: escolha uma palavra, estique a vogal dela, suba o tom e passe rápido pelas outras. Também dá para colocar do, does ou did antes do verbo e jogar a força nele: I DID call him. Não dê o mesmo peso a todas as sílabas, senão nada se destaca.",
-"pairs":[["I called him.","I did call him."],["She likes it.","She does like it."],["We tried.","We did try."],["I know.","I do know."],["It works.","It does work."],["You look tired.","You do look tired."]],
+"pairs":[
+["I called him.","I did call him."],
+["She likes it.","She does like it."],
+["We tried.","We did try."],
+["I know.","I do know."],
+["It works.","It does work."],
+["You look tired.","You do look tired."]
+],
 "say":["I do care.","She did warn you.","It does make a difference.","Never have I felt so nervous.","Not only did he apologize, he actually meant it."]
 },
 "story":{
@@ -104,11 +306,444 @@
 ["What did his wife think of the first speech?",["It didn't sound like him.","It was far too short.","It needed another quotation."],""],
 ["What made him change the speech?",["He couldn't see what he had written.","The students asked him to talk about buses.","He left the pages in the bathroom."],""],
 ["Why was the head of the college crying?",["He had once waited for her when she was late.","He had forgotten who she was.","His long words had confused her."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"sports commentary",
+"title":"The last lap",
+"intro":["Two commentators are calling the final of a school robot race, live from a gym. Find out who wins, and what happens to the favorite.","Dois comentaristas narram ao vivo, de um ginásio, a final de uma corrida de robôs entre escolas. Descubra quem ganha e o que acontece com o favorito."],
+"people":{"Commentator":"leo","Co-commentator":"kate"},
+"before":[
+["lap","volta (na pista)"],
+["unbeaten","invicto"],
+["vacuum cleaner","aspirador de pó"],
+["finish line","linha de chegada"],
+["code","código, programação"]
+],
+"lines":[
+["Commentator","And we're live! If you've just joined us, this is the final of the city schools robot race, and what a full house we've got. I can barely hear myself think.",""],
+["Co-commentator","Packed, mate. There are kids sitting on the floor. There's a grandpa standing on a chair, which I really wouldn't recommend.",""],
+["Commentator","Three robots, three laps, and we're about to start the last one. Out in front, as expected, it's Comet, from Westfield High.",""],
+["Co-commentator","Unbeaten all season. Twelve races, twelve wins. I mean, that's not a winning streak anymore, that's just rude.",""],
+["Commentator","It's a stunning machine. Silver body, blue lights, and it gives this little beep every time it takes a corner.",""],
+["Co-commentator","In second place, a long way back, we've got The Professor, who's, um, who's currently facing the wrong way.",""],
+["Commentator","And third?",""],
+["Co-commentator","Third is Biscuit. Bless her. Built by the youngest team here, three eleven-year-olds and most of an old vacuum cleaner.",""],
+["Commentator","She's not what you'd call quick. What has she got on top, is that a salad bowl?",""],
+["Co-commentator","That's her helmet, apparently. And mate, I've seen furniture move faster. But she hasn't stopped once. Not once! She just keeps coming.",""],
+["Commentator","Back to the front, where Comet is flying. Half a lap to go, the crowd's on its feet, listen to that buzz! Twelve wins, and here comes number thirteen.",""],
+["Co-commentator","This is it. This is the moment Westfield make a name for themselves, they've got the cameras out. Five meters. Four. Three.",""],
+["Commentator","Two. One meter to go and, hang on.",""],
+["Co-commentator","It's stopped.",""],
+["Commentator","It has stopped. Comet has stopped dead, one meter from the line. Is it the battery?",""],
+["Co-commentator","No, the lights are still on. Look, it's moving. It's, wait, it's turning around.",""],
+["Commentator","Very slowly. Very politely. It's facing the audience now, and, um, is it bowing?",""],
+["Co-commentator","That's a bow! That is definitely a bow. What on earth is it doing?",""],
+["Commentator","I'm being passed a note from the Westfield team. Hold on. Right. Apparently they added something to the code last night.",""],
+["Co-commentator","Go on.",""],
+["Commentator","Whenever Comet hears loud applause, it's supposed to stop and thank the audience. They thought that would be after the race.",""],
+["Co-commentator","Oh, you're kidding me. So every time people cheer...",""],
+["Commentator","It turns around and takes another bow. Yes. And then it waits until the applause stops.",""],
+["Co-commentator","And they're cheering! They're cheering because they want it to finish! Stop it, people, you're killing it with love!",""],
+["Commentator","Ladies and gentlemen in the gym, if you can hear us, please, for Westfield's sake, do not clap.",""],
+["Co-commentator","Nobody can hear us, we're on one tiny speaker next to the toilets. I've checked. It's mostly for the raffle.",""],
+["Commentator","The Westfield captain's doing it herself. She's standing up, finger on her lips. And it's working. The gym's going quiet.",""],
+["Co-commentator","You could hear a pin drop. Comet's turning back toward the line. Come on, little one. Nice and easy.",""],
+["Commentator","But look who's coming up on the inside.",""],
+["Co-commentator","No way. No way! It's Biscuit!",""],
+["Commentator","Shh! Not so loud!",""],
+["Co-commentator","Sorry. It's Biscuit. She's drawing level. She's got one wheel wobbling and half a sticker hanging off, and she's going past.",""],
+["Commentator","Biscuit crosses the line! Biscuit wins the final, in total silence.",""],
+["Co-commentator","And now they can clap. Oh, listen to that. And Comet's loving it. Look, it's bowing to the winner.",""],
+["Commentator","What a gracious loser. I've met professional athletes who could learn something there. I've met a few who could learn from the winner too.",""],
+["Co-commentator","I've got one of the Biscuit team here. How did she keep going through all that?",""],
+["Commentator","What did she say?",""],
+["Co-commentator","She says Biscuit can't hear a thing. They couldn't afford a microphone.",""]
+],
+"gist":[
+["What happens to the favorite?",["It stops just before the end to greet the crowd.","It runs out of battery just before the end.","It goes off in the wrong direction and gets lost."],"O que acontece com o favorito?"],
+["How do the commentators feel about Biscuit?",["Fond of her, although they don't expect much.","Sure from the start that she is going to win.","Annoyed that she is allowed to take part."],"O que os comentaristas sentem pela Biscuit?"]
+],
+"detail":[
+["What is Comet's record before this race?",["It has won all twelve of its races.","It has won most of its twelve races.","It has never reached a final before."],"Qual é o histórico do Comet antes desta corrida?",2,4],
+["What do we learn about Biscuit's team?",["They're the youngest and used an old appliance.","They're the oldest and built a very fast robot.","They're from Westfield and copied the favorite."],"O que ficamos sabendo sobre a equipe da Biscuit?",5,9],
+["What do they first suspect when Comet stops?",["That its battery has died.","That a wheel has come off.","That someone has touched it."],"Do que eles desconfiam primeiro quando o Comet para?",11,17],
+["Why does Comet turn around?",["Its code makes it thank people who clap.","Its code makes it follow the loudest noise.","Its team wants it to show off before winning."],"Por que o Comet dá meia-volta?",18,23],
+["Who manages to make the gym quiet?",["The captain of the Westfield team.","The commentator, through the speaker.","One of the children who built Biscuit."],"Quem consegue fazer o ginásio ficar em silêncio?",24,27],
+["Why didn't the noise affect Biscuit?",["She has no way of hearing it.","She was too far from the crowd.","Her team had switched off her code."],"Por que o barulho não afetou a Biscuit?",32,37]
+],
+"catch":[
+[1,"kids sitting on"],
+[9,"hasn't stopped once"],
+[14,"Is it the"],
+[21,"you're kidding me"],
+[26,"finger on her"],
+[34,"could learn something"]
+],
+"fast":[
+[1,"sitting on","si-ri-ngon","O t entre vogais vira um r rápido, e o final de sitting gruda em on."],
+[3,"that's just","dhéts-djâst","As duas palavras saem coladas, e o a de that's abre bem a boca."],
+[21,"kidding me","ki-ding-mi","O dd soa como um r bem leve e me vem sem pausa."]
+],
+"talk":[
+["Have you ever watched something where the favorite lost at the last moment? What happened?","","Yes, a volleyball final at my school. Our rivals were unbeaten, and they were two points from the title. Their captain started celebrating with the crowd, and the whole team lost focus. We won the next five points. Never have I heard a gym go so quiet. I felt a bit sorry for her, but only a bit.",""],
+["If you had to commentate live on something from your daily life, what would you choose?","","I'd choose my father parking the car in front of our building. It's a tremendous show. The space is small, the neighbors come out to watch, and everybody has an opinion. He goes forward, he goes back, my mother gives instructions, he ignores them. When he finally gets in, we all clap, and he acts as if it was easy.",""]
+]
+},
+{
+"kind":"radio interview",
+"title":"The choir that works nights",
+"intro":["A radio host talks to the director of a choir just before its first concert. Find out who sings in the choir, and what the director has never said in public.","Uma apresentadora de rádio conversa com a regente de um coral pouco antes do primeiro concerto. Descubra quem canta no coral e o que a regente nunca tinha contado em público."],
+"people":{"Maya":"maya","Director":"priya"},
+"before":[
+["night shift","turno da noite"],
+["choir","coral"],
+["rehearse","ensaiar"],
+["in tune","afinado"],
+["wooden spoon","colher de pau"]
+],
+"lines":[
+["Maya","It's eight fifteen, this is Harbor Radio, and if you've been up all night, this one's for you. Anna Young, good morning.",""],
+["Director","Good morning. Or good night, depending on who you ask.",""],
+["Maya","You run a choir made up entirely of people who work nights. Who have you got?",""],
+["Director","Oh, all sorts. Two bakers, a security guard, five nurses, a man who drives the street cleaning truck, and a lady who announces delays at the train station.",""],
+["Maya","So at least one of you has a good speaking voice. That's a start, isn't it?",""],
+["Director","You'd think so. In fact she's terribly shy. Put her behind a microphone and she's fine, but look at her and she whispers.",""],
+["Maya","And when on earth do you rehearse?",""],
+["Director","Wednesdays and Saturdays, at seven thirty in the morning, in the back room of a laundromat.",""],
+["Maya","A laundromat!",""],
+["Director","It's warm, it's cheap, and the machines hum. They hum in B flat, apparently. One of the nurses checked.",""],
+["Maya","Now, your first concert is on Saturday. How are the nerves?",""],
+["Director","Mine or theirs? Theirs are bad. One of the bakers has such stage fright that he asked if he could sing from the parking lot.",""],
+["Maya","And what did you say to that?",""],
+["Director","I said yes, but he'd have to be tremendously loud.",""],
+["Maya","And are they good? Be honest, nobody's listening. Well, about forty thousand people, most of them stuck in traffic.",""],
+["Director","They're encouraging. No, that's a teacher word. They're better than they think and not as good as my mother thinks.",""],
+["Maya","Okay. So, for people who'd love to hear it, why don't you give us a little taste? Sing us the opening line.",""],
+["Director","Ah. No.",""],
+["Maya","Oh, come on. Just one line.",""],
+["Director","Maya, I can't sing.",""],
+["Maya","You're being modest.",""],
+["Director","I'm really not. I cannot sing a note. When I was nine, my music teacher gave me the triangle, and two weeks later she took it back.",""],
+["Maya","Wait, wait. You direct a choir, and you can't sing?",""],
+["Director","Not only can't I sing, I've never wanted to. I work nights as an orderly at the hospital. I'm good at getting heavy things to the right place.",""],
+["Maya","Then how on earth does this work?",""],
+["Director","That's the thing. It works because of it. A director who sings well shows them how it should sound, and they copy her.",""],
+["Maya","And you can't show them.",""],
+["Director","So I have to ask. Was that right? Who was late? And they have to listen to each other, because there's nobody else worth listening to.",""],
+["Maya","Huh. I hadn't thought of that. But surely somebody has to keep them in tune?",""],
+["Director","They keep each other in tune. I'm the only one there who isn't busy singing, so I actually hear them. That's my whole talent.",""],
+["Maya","Do they know?",""],
+["Director","They've known since the first morning. I tried to sing Happy Birthday to the guard. Halfway through, he asked me, very gently, to stop.",""],
+["Maya","And they stayed. All of them?",""],
+["Director","All of them. I think that's why. If she can stand in front of people and be that bad, what's there to be afraid of?",""],
+["Maya","So what do you actually do on Saturday? Just stand there?",""],
+["Director","I wave a wooden spoon. I did buy a real stick, very expensive, and left it on the number twelve bus.",""],
+["Maya","Anna, where can people find you?",""],
+["Director","The old fire station, Saturday at nine in the morning. After their shift, before their bed. Please don't clap too loudly, some of them may be asleep.",""],
+["Maya","And one note to take us to the news?",""],
+["Director","Absolutely not. I've got a choir to protect.",""]
+],
+"gist":[
+["What surprising fact comes out halfway through?",["The director of the choir can't sing.","The choir has never rehearsed together.","The concert has been called off."],"Que fato surpreendente aparece no meio da conversa?"],
+["How does the director feel about her own weakness?",["At ease, because it helps the group.","Ashamed, because the group has noticed.","Worried, because the concert is so close."],"Como a regente se sente em relação à própria limitação?"]
+],
+"detail":[
+["What do the members of the choir have in common?",["They all work during the night.","They all work at the same hospital.","They have all sung in public before."],"O que os integrantes do coral têm em comum?",2,5],
+["Where does the choir practice?",["In a back room at a laundromat.","In a room at the train station.","In the old fire station downtown."],"Onde o coral ensaia?",6,9],
+["What did one of the bakers want to do?",["Sing from outside the building.","Miss the concert and sleep.","Sing behind a microphone."],"O que um dos padeiros queria fazer?",10,13],
+["What does the director say happened when she was nine?",["Her teacher took an instrument away from her.","Her teacher told her to sing more quietly.","Her mother stopped her music lessons."],"O que a regente conta que aconteceu quando tinha nove anos?",19,23],
+["Why does it help that she can't sing?",["The singers can't copy her, so they listen to each other.","The singers feel sorry for her, so they practice more.","The singers choose the music, so they enjoy it more."],"Por que ajuda o fato de ela não saber cantar?",25,30],
+["How did the singers find out?",["She tried to sing for one of them.","She told them at the first concert.","Her old teacher told one of them."],"Como os cantores descobriram?",31,35]
+],
+"catch":[
+[2,"Who have you"],
+[6,"when on earth"],
+[13,"he'd have to"],
+[21,"took it back"],
+[25,"how it should"],
+[31,"They've known since"]
+],
+"fast":[
+[2,"have you got","hâv-iâ-gót","You fica fraco, quase um iâ, colado em have."],
+[21,"took it back","tu-kit-béc","O k de took gruda em it, e o t de it fica preso, sem soltar o ar, antes do b."],
+[28,"thought of that","thó-râv-dhét","O t de thought entre vogais vira um r rápido, e of é quase só um âv."]
+],
+"talk":[
+["Have you ever been good at something because of a weakness?","","I think so. I have a terrible memory for names, so when I started working at a shop, I wrote everything down: what people bought, what they complained about, their dog's name. Not only did I stop forgetting, but customers thought I really cared. In the end I did care. My colleague, who remembers everything, never needed a notebook, and people ask for me.",""],
+["Would you join a choir like this one? What would make you nervous?","","I'd join, but I'd stand at the back. I don't mind singing with other people, because nobody can tell which voice is mine. What scares me is the solo. If somebody pointed at me in a full house, my voice would simply disappear. With a director who can't sing either, though, I might try. At least I couldn't be the worst person in the room.",""]
+]
+}
+],
+"reading":{
+"kind":"feature article",
+"title":"Late only once",
+"voice":"maya",
+"text":[
+["The girl who made the river go quiet. Julia Nunes is fourteen, comes from Belém and, until last August, was best known at school for never putting her hand up. Since then, a two-minute talk of hers has been watched more than thirty million times. It is about a wooden boat.",""],
+["The boat belongs to her grandmother, Dona Socorro, who has spent forty-one years carrying schoolchildren, sacks of flour and the occasional furious chicken between the city and the islands across the water. When Julia's school announced a speaking evening, with the theme \"Someone who holds a place together,\" every teacher assumed she would find a reason to stay home. So did Julia.",""],
+["Dona Socorro is a small woman in a faded cap who does not care for conversation before eight. She knows which child has not had breakfast, which passenger owes her for Tuesday and which floating log is actually a log. People on the islands set their clocks by the cough of her engine. It had never occurred to anyone, least of all to her, that there was a speech in this.",""],
+["\"I get stage fright ordering juice,\" she told us. She put her name down anyway, mainly because the list was pinned up in an empty hallway and nobody was looking. She then spent three weeks regretting it and writing what she calls a very serious speech.",""],
+["The very serious speech began like this: \"Good evening. Today I would like to discuss the importance of river transportation in the Amazon region.\" It was correct, it was polite, and it had taken her four drafts. On the night before the event she rehearsed it in the kitchen for an audience of one, her eight-year-old brother, Pedro. He was asleep before the word \"region.\"",""],
+["Such honesty is hard to argue with. Julia says she cried a little, ate some cold rice and asked him, once he could be woken, what he would want to hear about. Pedro thought about it. \"Tell them about the time Grandma was late,\" he said, and went to bed properly.",""],
+["There has only been one such time. In four decades, the family insists, Dona Socorro's boat has left every morning at six fifteen, through floods, engine trouble and a soccer final. Julia crossed out her whole first page and wrote a single line in its place: \"My grandmother has been late exactly once, and it was my mother's fault.\"",""],
+["The next evening it was a full house, which in this case means two hundred plastic chairs and a banner held up with blue ribbon. The speaker before Julia had brought slides, music and tremendous enthusiasm. Julia brought one sheet of paper, which was shaking so much that the microphone picked it up.",""],
+["Then she read her first line, and something happened that you can clearly hear on the recording. People stopped moving. Somebody laughed, kindly. Julia looked up, surprised, and did not look down again. The morning her grandmother was late, she explained, was the morning her mother decided to be born, halfway across the river, with a bag of flour for a pillow.",""],
+["\"She delivered my mom, tied up the boat, apologized to the passengers for the delay and asked who still wanted to get off at the second dock,\" Julia said. The standing ovation lasted nearly as long as the talk.",""],
+["A teacher had filmed it on her phone, and the school posted it that night, hoping a few parents might share it. Within a week it had subtitles in eleven languages, most of them added by strangers. A marketing company offered Julia money to begin her next talk by naming a soft drink. Her mother answered on her behalf, in two letters: \"No.\"",""],
+["Offers kept arriving. A radio host flew in from another state, hoping for an exclusive, and was politely sent to wait at the dock with everyone else. A company that makes outboard engines sent a banner. Dona Socorro is using it to keep the rain off the flour. Julia's teachers, for their part, have stopped asking her to speak up in class. They have noticed that she does, when she has something to say.",""],
+["Not everything about the attention has been a thrill. Julia has been stopped for an autograph at the dentist's, and she is still unable to decide what her signature should look like. She has turned down three television appearances. What she enjoys, she says, is the mail from other quiet people, many of whom ask how to get over being afraid. Her answer is that she hasn't. \"I just found a first sentence I wanted to say more than I wanted to run.\"",""],
+["As for Dona Socorro, she has watched the video once and found it accurate, apart from the flour, which she says was rice. Visitors now turn up at the dock asking to ride with her, and she takes them at the usual fare. Her record, however, has not survived. Last month a film crew asked her to go around the bend a second time, so that they could get the light on the water. The count now stands at two, and she would like it known whose fault this one was.",""]
+],
+"before":[
+["rehearse","ensaiar"],
+["draft","rascunho"],
+["on her behalf","em nome dela"],
+["dock","atracadouro"],
+["subtitles","legendas"],
+["fare","preço da passagem"]
+],
+"gist":[
+["What made the difference to Julia's talk?",["She began with one particular family story.","She learned to stop feeling nervous.","She added pictures and music to it."],"O que fez diferença na fala da Julia?"],
+["How has Julia taken her sudden fame?",["With mixed feelings and some firm limits","With pure excitement and many plans","With regret that she ever signed up"],"Como a Julia lidou com a fama repentina?"]
+],
+"detail":[
+["Why did Julia add her name to the list?",["No one could see her doing it.","A teacher talked her into it.","Her brother dared her to try."],"Por que a Julia colocou o nome na lista?",3],
+["What did Pedro's reaction tell his sister?",["Her opening was dull.","Her voice was too quiet.","Her speech was too short."],"O que a reação do Pedro mostrou à irmã?",4],
+["Which was true of the new first line?",["It made listeners want to know what happened.","It explained why river boats matter to a city.","It put the blame for a flood on her family."],"O que é verdade sobre a nova primeira frase?",6],
+["Why could the microphone pick up the sheet of paper?",["Julia's hands were trembling.","The hall had no audience noise at all.","She was turning pages too quickly."],"Por que o microfone captou a folha de papel?",7],
+["Where was Julia's mother born?",["On the boat, during a crossing","At the second dock on the islands","In the city, just before six fifteen"],"Onde a mãe da Julia nasceu?",8],
+["What did the company want Julia to do?",["Advertise a product inside a talk","Appear in a program about boats","Sell copies of her first speech"],"O que a empresa queria que a Julia fizesse?",10],
+["What does \"this one\" refer to in the last sentence?",["The second time the boat was late","The second video of the grandmother","The second story about the flour"],"A que se refere \"this one\" na última frase?",13]
+],
+"truth":[
+["Julia's teachers expected her to take part.","","false","They assumed she would find a reason to stay home."],
+["Julia made her biggest change the evening before the event.","","true","She rehearsed for Pedro the night before, then crossed out her first page."],
+["The speaker before Julia was annoyed by her success.","","not said","We only hear that this speaker brought slides, music and enthusiasm."],
+["Grandmother and granddaughter agree on every detail of the story.","","false","Dona Socorro says the flour was actually rice."],
+["Dona Socorro charges visitors more than local people.","","false","She takes them at the usual fare."]
+],
+"guess":[
+["pinned up",3,["fixed to a wall for people to see","read aloud to the whole school","hidden away so nobody finds it"]],
+["drafts",4,["versions written before the final one","weeks spent studying a subject","people who check a text for mistakes"]],
+["delivered",9,["helped a baby to be born","carried a package to a house","gave a speech to a crowd"]],
+["turn up",13,["arrive","complain","increase the price"]]
+],
+"talk":[
+["Which first sentence would you choose for a talk about someone in your family?","","I'd open with, \"My uncle has repaired the same radio nine times.\" It sounds like a small thing, but it says everything about him. He can't bear to throw anything away, and he believes that whatever is broken is just waiting for him. I think people would want to know whether the radio works now. It doesn't, by the way, and he's already planning attempt number ten.",""],
+["Do you agree that a good beginning can overcome stage fright?","","Only partly. A strong first line helps because you know exactly what's coming out of your mouth at the worst moment, and if people react well, you relax. But I once gave a presentation where the opening went beautifully and then my mind went blank a minute later. So I'd say a good beginning gets you through the door. After that you need to care about what you're saying.",""]
+]
+},
+"writing":{
+"kind":"article",
+"title":["A news article about a local event","Uma notícia sobre um evento do bairro"],
+"situation":["A volunteer writes for the neighborhood website about the first open-air film night on Palm Street.","Um voluntário escreve para o site do bairro sobre a primeira noite de cinema ao ar livre da Palm Street."],
+"model":[
+["Write a headline and a first sentence that makes people read on.","Escreva um título e uma primeira frase que façam a pessoa continuar lendo.","Bread truck saves the movie. A gust of wind, a torn bedsheet and a parked delivery truck turned Saturday's first open-air film night on Palm Street into something nobody had planned."],
+["Give the background: who came, who organized it and why.","Dê o contexto: quem foi, quem organizou e por quê.","More than two hundred residents had brought chairs, blankets and enough popcorn to block the sidewalk. The long-awaited event, organized by a group of parents, was meant to raise money for the neighborhood's only playground, whose swings have been broken since March."],
+["Tell what went wrong.","Conte o que deu errado.","Twelve minutes into the film, the homemade screen, three bedsheets sewn together, ripped from top to bottom and sailed into a mango tree. The audience groaned, and some families started folding their chairs."],
+["Show how it was solved and quote somebody.","Mostre como se resolveu e cite alguém.","That was when Mr. Novak, who delivers rolls to the local stores, offered the long white side of his truck. \"I only came to sell rolls,\" he said. \"Now people are asking for my autograph.\" Within ten minutes the film was back on, with the door handle sitting right on the hero's nose."],
+["End with the result and what comes next.","Termine com o resultado e o que vem depois.","The organizers collected enough to repair all four swings. The next screening is set for January, and the truck has already been invited."]
+],
+"modelPt":"",
+"phrases":[
+["More than... people turned out for...","Mais de... pessoas compareceram a..."],
+["The long-awaited event, organized by..., was meant to...","O tão esperado evento, organizado por..., tinha como objetivo..."],
+["Everything went smoothly until...","Tudo correu bem até que..."],
+["That was when...","Foi aí que..."],
+["\"...,\" said..., who...","\"...\", disse..., que..."],
+["According to the organizers,...","Segundo os organizadores,..."],
+["The highlight of the evening was...","O ponto alto da noite foi..."],
+["The next one is set for...","A próxima edição está marcada para..."]
+],
+"correct":[
+["The festival happened in the last Saturday.",["The festival happened last Saturday.","The festival happened on Saturday.","The festival happened on the last Saturday.","The festival happened Saturday."],"Com last não se usa in the: last Saturday."],
+["More than two hundred of people came.",["More than two hundred people came."],"Com um número exato, hundred não pede of."],
+["The event was organized for a group of parents, who did all the work themselves.",["The event was organized by a group of parents, who did all the work themselves."],"Quem faz a ação na voz passiva vem com by, não com for."],
+["According to Mrs. Alves, she said it was a success.",["According to Mrs. Alves, it was a success.","Mrs. Alves said it was a success.","Mrs. Alves said that it was a success."],"Use according to ou said, nunca os dois juntos."],
+["The organizers want to make the festival again next year.",["The organizers want to hold the festival again next year.","The organizers want to organize the festival again next year.","The organizers want to have the festival again next year.","The organizers want to run the festival again next year.","The organizers want to do the festival again next year.","The organizers want to put on the festival again next year."],"Um evento não se \"faz\" com make: use hold, organize, have ou run."],
+["The audience clapped, and everybody were thrilled.",["The audience clapped, and everybody was thrilled.","The audience clapped, and everyone was thrilled."],"Everybody pede o verbo no singular."]
+],
+"change":[
+{
+"do":["Pack the information in front of the noun.","Coloque a informação antes do substantivo."],
+"items":[
+["the decision that was recently made to cancel the parade",["the recently made decision to cancel the parade","the recent decision to cancel the parade","the recently taken decision to cancel the parade"]],
+["a campaign that was recently launched to save the cinema",["a recently launched campaign to save the cinema"]],
+["a festival that people have been awaiting for a long time",["a long-awaited festival","a long-expected festival","a long-anticipated festival"]]
+]
+},
+{
+"do":["Use the former and the latter in the second sentence.","Use the former e the latter na segunda frase."],
+"items":[
+["We had food and music. The food ran out, but the music went on.",["We had food and music. The former ran out, but the latter went on."]],
+["There was a parade and a show. The parade was canceled, but the show wasn't.",["There was a parade and a show. The former was canceled, but the latter wasn't."]],
+["We invited the mayor and a clown. The mayor was late, and the clown was early.",["We invited the mayor and a clown. The former was late, and the latter was early.","We invited the mayor and a clown. The former was late, but the latter was early."]]
+]
+}
+],
+"plan":[
+["What event did you see, and what was the most surprising moment?","Que evento você viu, e qual foi o momento mais surpreendente?"],
+["Who organized it, who came and why did it matter?","Quem organizou, quem foi e por que era importante?"],
+["Who could you quote, and what did that person say?","Quem você poderia citar, e o que essa pessoa disse?"],
+["What happens next?","O que acontece agora?"]
+],
+"task":["Write a news article for a school or neighborhood website about a local festival or event you saw. Open with a strong first sentence and include one quote.","Escreva uma notícia para o site de uma escola ou de um bairro sobre uma festa ou um evento local que você viu. Comece com uma primeira frase forte e inclua uma citação."],
+"length":[180,250],
+"use":["event","said","however","by","again"],
+"check":[
+["Would the first sentence make a busy person keep reading?","A primeira frase faria uma pessoa sem tempo continuar lendo?"],
+["Are the who, what, where and when in the first two paragraphs?","Quem, o quê, onde e quando aparecem nos dois primeiros parágrafos?"],
+["Is there one quote that sounds like a real person?","Tem uma citação que parece fala de gente de verdade?"],
+["Did you report facts and leave your own praise out?","Você relatou fatos e deixou os seus elogios de fora?"],
+["Does the headline promise only what the article tells?","O título promete só o que a notícia conta?"]
+],
+"sample":"Grandfather with a screwdriver steals the show.\n\nA radio that had been silent since 1998 filled the gym of Lincoln School with soccer commentary on Saturday, and the crowd around it cheered as if a goal had just been scored.\n\nThe event, the school's first Repair Morning, invited families to bring anything broken and learn to fix it instead of throwing it away. Organizers expected thirty visitors. By ten o'clock there was a line out the door, full of toasters, lamps and one very sad rocking horse. The recently formed student club ran the sewing table and the bicycle table. The former was quiet; the latter was chaos.\n\nThe real star, however, was Oscar Baker, the grandfather of a seventh grader, who opened the old radio with the patience of a surgeon. \"Young people think broken means finished,\" he said, without looking up. \"Usually it's just a wire.\"\n\nNot everything could be saved. The rocking horse will need a new leg, and a coffee maker was declared dead at 11:40. Still, the club counted fifty-two successful repairs and has already booked the gym again for May.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Ninety seconds at the booth","Noventa segundos no estande"],
+"partner":"maya",
+"name":"Maya",
+"place":["You're at your booth at a science fair. A radio reporter in a hurry stops in front of it.","Você está no seu estande numa feira de ciências. Uma repórter de rádio com pressa para na frente dele."],
+"goal":["Make your project sound worth a story, in simple words.","Faça o seu projeto parecer digno de uma matéria, com palavras simples."],
+"swap":["Say you are Maya from Harbor Radio, live in ninety seconds. Ask about their project.","Ask why a person stuck in a traffic jam should care. Request the human side.","Ask how it works, and joke that you always failed science.","Stop to answer your producer: one more minute. Then ask where you were.","Apologize for being direct, and ask if something like this already exists.","Ask what problems they had, because your audience enjoys hearing about failures.","Ask if they built it alone, or if somebody deserves thanks.","Say you are live in ten seconds. Demand one sentence to begin your story.","Say you love it and will use it. Tell them to stay and not say um."],
+"turns":[
+["Hi, Maya Brooks, Harbor Radio. I go on air in ninety seconds. What have you got here?","",["Say what your project is in one short sentence.",""],"Hi! It's a cheap sensor that tells you when a street drain is about to flood.",""],
+["Okay. But why should somebody stuck in traffic care about that? Give me the human side.","",["Say whose life it changes, and how.",""],"Well, not only does it warn the city, it also gives people time to move their cars and their furniture.",""],
+["Better. Now, how does it actually work? Pretend I failed every science class I ever took.","",["Explain the hard part in very simple words.",""],"Think of a tiny ear inside the drain. It listens to how close the water is and sends a message.",""],
+["Hang on, my producer's in my ear. Yes, one more minute, got it. Sorry, where were we?","",["Take back the floor and remind her of your best point.",""],"No problem. The main thing is this: people get a warning before the water reaches the door.",""],
+["Right. Forgive me for being blunt, but hasn't somebody already made one of these?","",["Say what makes yours different.",""],"There are expensive ones, but never have I seen one that a neighborhood could build for twenty dollars.",""],
+["And what went wrong along the way? Listeners love it when something goes wrong.","",["Tell her about one problem you had.",""],"The first one was a disaster. A snail climbed onto it, and it sent us forty flood warnings in one night.",""],
+["Okay, noted. And who did the work? Was it all you, or do you have people to thank?","",["Say who helped, or that you did it alone.",""],"It was a team effort. Two friends did the wiring, and our teacher encouraged us every time we wanted to quit.",""],
+["We go live in ten seconds. Give me one line I can open the story with. Go.","",["Give her a short, catchy opening line.",""],"What if your street could call you before it floods?",""]
+],
+"end":["Oh, that's lovely. I'm stealing it. Stay right here, and whatever you do, don't say um!",""]
+},
+{
+"title":["The host with no voice","O apresentador sem voz"],
+"partner":"sam",
+"name":"Sam",
+"place":["It's the night before a charity run. Sam, who is supposed to host it, calls you.","É véspera de uma corrida beneficente. O Sam, que vai apresentar o evento, liga para você."],
+"goal":["Get Sam on that stage, or take half the job, and agree how to open.","Convença o Sam a subir no palco, ou assuma metade do trabalho, e combinem como abrir."],
+"swap":["Greet your friend, apologize for your rough voice, and say you may not host tomorrow.","Say you yelled in the rain all day, but you are also very scared.","Say you keep imagining three hundred people watching you, expecting jokes.","Ask the other person to host everything, because they would do it better.","Ask what your part would be if you share. Beg not to do the opening.","Say that sounds survivable, but you have no idea how to start the event.","Ask what happens if the microphone breaks, nobody laughs or you lose your voice.","Ask for some last words to help you sleep tonight.","Thank them, agree to meet at seven, and ask for three coffees."],
+"turns":[
+["Hey, it's me. Sorry about the frog voice. I don't think I can host tomorrow.","",["React and ask what happened.",""],"Oh, Sam, you sound awful! What happened? Is it just your voice?",""],
+["The voice is half of it. I shouted all day in the rain. The other half is, well, I'm terrified.","",["Be supportive and say that nerves are normal.",""],"That's completely understandable. Everybody gets stage fright. It just means you care about it.",""],
+["Three hundred people. I keep picturing them. All staring. Waiting for me to be funny.","",["Persuade him that he doesn't have to be brilliant.",""],"Nobody's expecting a comedy show. They're there to run. All you need to do is welcome them and set the tone.",""],
+["Couldn't you just do the whole thing? You'd be better at it than me, honestly.","",["Offer to do part of the job.",""],"I'll do half. Not only will it save your voice, it'll also be more fun with two of us.",""],
+["Hmm. If we split it, which bits are mine? Please don't say the beginning.","",["Say which part each of you does.",""],"I'll open and announce the start. You just hand out the medals and thank people at the end.",""],
+["Okay, that doesn't sound like it'll kill me. But how do we open? I've got nothing.","",["Suggest how to break the ice.",""],"Let's ask who's only here because a friend made them come. Half the hands will go up.",""],
+["And what if the microphone dies, or nobody laughs, or my voice just disappears up there?","",["Give him a simple backup plan.",""],"Should anything go wrong, you point at me and I take over. No drama, and nobody will even notice.",""],
+["All right. One last thing. Tell me something that'll help me sleep tonight.","",["Encourage him before you hang up.",""],"You've already survived the worst part, which is picturing it. Drink something hot and go to bed. You'll be great.",""]
+],
+"end":["Thanks. I mean it. See you at seven, and bring two coffees. No, bring three.",""]
+}
+],
+"fluency":{
+"questions":[
+["How do you feel when everyone in a room suddenly looks at you?","","My face goes hot and I forget what my hands are for. After a minute or so I'm usually all right.",""],
+["What kind of headline makes you stop scrolling?","","Anything with an animal somewhere it shouldn't be. A goat on a bus? I'm reading that before any election news.",""],
+["Who's the best speaker you've ever heard in person?","","My uncle at weddings. He never uses notes, he pauses in all the right places, and then he sits down early.",""],
+["Where do you get your news, and do you trust it?","","Mostly from my phone, I'm afraid. If something sounds too outrageous, I check whether anyone else is reporting it.",""],
+["If you went live online for ten minutes, what would you talk about?","","Probably how to rescue a burnt pot. It isn't glamorous, but I've had an awful lot of practice.",""],
+["What do you do with your hands when you're giving a presentation?","","I hold a pen and click it without noticing, until somebody in the front row gives me a look.",""],
+["Would you rather interview somebody famous or be interviewed?","","Interview, any day. Asking the questions is much safer than having to come up with something clever on the spot.",""],
+["When did you last clap until your hands hurt?","","At a school concert. My little cousin played the same three notes on a flute, and we all gave her a standing ovation.",""]
+],
+"talk":{
+"topic":["A live moment I will not forget","Um momento ao vivo que não vou esquecer"],
+"points":[
+["Where you were and what you expected","Onde você estava e o que esperava"],
+["What suddenly went differently","O que de repente saiu diferente"],
+["How the people around you reacted","Como as pessoas em volta reagiram"],
+["Why it has stayed with you","Por que isso ficou na sua memória"]
+],
+"useful":[
+["I'd only gone along because...","Eu só tinha ido porque..."],
+["Not only did..., but...","Não só..., como também..."],
+["You could have heard a pin drop.","Dava para ouvir um alfinete cair."],
+["The whole place...","O lugar inteiro..."],
+["What stayed with me was...","O que ficou comigo foi..."]
+],
+"model":"I'm Diana, I'm nineteen, and I live in Porto Alegre. Last year I went to see a singer I didn't even like. My friend had a spare ticket, and I had nothing better to do. It was a full house, and I was the only person who didn't know the words. Halfway through the third song, his voice just went. Not a little. Completely. He stood there in the spotlight, pointing at his throat, and for a moment nobody knew where to look. Then an old woman near me started singing. She was terribly out of tune. Never have I heard anything so brave. Within seconds thousands of people had joined in, and they carried him through the whole concert. He just conducted and cried. I mumbled along, getting every second line wrong. Since then I've bought all his records. I still think his voice is just all right. It's his audience I'm a fan of.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Your school is choosing a student speaker. Open a one-minute talk about a moment that changed you.","pt":"Sua escola está escolhendo um aluno para discursar. Abra uma fala de um minuto sobre um momento que mudou você.","ask":["So, what's your opening line?","Why should the other students care about this?","How are you going to drive your point home at the end?"],"model":"Never have I been as scared as the day I joined a swimming class. I was twelve, and I couldn't float, let alone swim a whole length. I rarely got to the end without stopping, and on top of that, the others laughed. I want to emphasize one thing: nobody forced me to go back. Not only did I return, but I also turned up every single week. Why should you care? Because you probably have your own pool. It might be math, or speaking in public. So here's my point. Being bad at something on Monday says very little about you. Going back on Tuesday speaks volumes."},
-"adult":{"task":"At a work event you have one minute to present a project you are proud of. Open in a compelling way.","pt":"Num evento do trabalho você tem um minuto para apresentar um projeto de que se orgulha. Abra de um jeito envolvente.","ask":["How would you open your presentation?","What's the most remarkable result you got?","If people remember only one thing, what should it be?"],"model":"Rarely does a small change surprise me, but this one did. Last year our clinic was losing hours every week to missed appointments. Patients forgot, the phone rang all day, and on top of that, the staff were exhausted. We didn't have money for new software, let alone a new employee. So we tried one friendly text message the day before. The result was remarkable, to say the least. Not only did missed appointments drop by almost half, but patients also started answering us. What's more, it cost almost nothing. If you remember one thing, let it be this: before you buy a solution, try talking to people. It really struck a chord with our team."},
+"teen":{
+"task":"Your school is choosing a student speaker. Open a one-minute talk about a moment that changed you.",
+"pt":"Sua escola está escolhendo um aluno para discursar. Abra uma fala de um minuto sobre um momento que mudou você.",
+"ask":["So, what's your opening line?","Why should the other students care about this?","How are you going to drive your point home at the end?"],
+"model":"Never have I been as scared as the day I joined a swimming class. I was twelve, and I couldn't float, let alone swim a whole length. I rarely got to the end without stopping, and on top of that, the others laughed. I want to emphasize one thing: nobody forced me to go back. Not only did I return, but I also turned up every single week. Why should you care? Because you probably have your own pool. It might be math, or speaking in public. So here's my point. Being bad at something on Monday says very little about you. Going back on Tuesday speaks volumes."
+},
+"adult":{
+"task":"At a work event you have one minute to present a project you are proud of. Open in a compelling way.",
+"pt":"Num evento do trabalho você tem um minuto para apresentar um projeto de que se orgulha. Abra de um jeito envolvente.",
+"ask":["How would you open your presentation?","What's the most remarkable result you got?","If people remember only one thing, what should it be?"],
+"model":"Rarely does a small change surprise me, but this one did. Last year our clinic was losing hours every week to missed appointments. Patients forgot, the phone rang all day, and on top of that, the staff were exhausted. We didn't have money for new software, let alone a new employee. So we tried one friendly text message the day before. The result was remarkable, to say the least. Not only did missed appointments drop by almost half, but patients also started answering us. What's more, it cost almost nothing. If you remember one thing, let it be this: before you buy a solution, try talking to people. It really struck a chord with our team."
+},
 "role":["a speaker who is about to open a talk","an honest friend who gets bored easily","find an opening strong enough to hold the friend's attention"]
 },
-"write":["Write the opening of a podcast episode about something surprising that happened to you.","Escreva a abertura de um episódio de podcast sobre algo surpreendente que aconteceu com você.","Never have I trusted a stranger as quickly as I did last July. My car had died on an empty road, my phone had no signal, and on top of that, it was getting dark. I can't even find the battery, let alone repair an engine. Then an old truck stopped. The driver rarely spoke. He looked under the hood, sighed and tied something with a shoelace. Not only did the car start, but it ran for another month. For a car that old, that is remarkable. But this episode isn't really about the car. It's about the shoelace, which he took from his own shoe, and what he said when I tried to pay him."]
+"write":["Write the opening of a podcast episode about something surprising that happened to you.","Escreva a abertura de um episódio de podcast sobre algo surpreendente que aconteceu com você.","Never have I trusted a stranger as quickly as I did last July. My car had died on an empty road, my phone had no signal, and on top of that, it was getting dark. I can't even find the battery, let alone repair an engine. Then an old truck stopped. The driver rarely spoke. He looked under the hood, sighed and tied something with a shoelace. Not only did the car start, but it ran for another month. For a car that old, that is remarkable. But this episode isn't really about the car. It's about the shoelace, which he took from his own shoe, and what he said when I tried to pay him."],
+"book":{
+"book":"The Understudy",
+"chapter":"Five ten",
+"voice":"grace",
+"sofar":["Ruth has spent three years with a small touring theater company, ready to play any part and never playing one.","A Ruth passou três anos numa pequena companhia de teatro itinerante, pronta para fazer qualquer papel e sem nunca fazer nenhum."],
+"text":[
+["At five ten Conrad Vail put on his gray scarf and said he was going for a walk. I wrote it down. I write everything down: who's arrived, who's eaten, who's lost a button. It's part of my job, and my job is mainly to be there in case.",""],
+["\"Half an hour,\" said Conrad. He barely had any voice that evening, but he always saved it before a show, so I thought nothing of it. He opened his little tin of menthol lozenges, took one, clicked the lid shut and went out through the kitchen of the Marlow Bay Town Hall, because the front door stuck.",""],
+["I should explain what \"in case\" means. In case someone is sick, in case someone misses the bus, in case someone falls off the stage. I'm the understudy. I've learned every part in The Last Crossing: the captain, the widow, the stowaway and the woman who sells the tickets. In three years I've played none of them, which is considered very good news.",""],
+["The play is about a ferry captain who has to decide, one foggy night, whether to take his boat across. A widow needs to be on the other side by morning. A boy is hiding under a heap of sacks. It lasts an hour and fifty minutes, and nothing gets wet.",""],
+["\"It's the healthiest company I've ever run,\" Dot Baptiste likes to say, and then she looks at me as though I'd had something to do with it.",""],
+["Dot is our manager. She's fifty-five, she carries a calculator shaped like a frog, and she says \"lovely\" when things are nowhere near lovely. That evening she was saying it into her phone. \"Lovely. No, two hundred and thirty seats. No, we've sold ninety-four. Lovely.\"",""],
+["She'd taken me on as a prompter and someone to help with the paperwork. The understudy part was mentioned in the last minute of the interview, on her way to the door, in the manner of someone adding that there's also a small cupboard.",""],
+["The dressing room was the town council's meeting room. It smelled of floor polish, wet coats and Margo's boiled eggs. Margo Lane plays the widow. She's sixty-eight, she's been on the stage for forty years, and she travels with her own pillow. Apparently no other pillow in the country understands her neck.",""],
+["\"Ruth, darling,\" she said, without looking up from the mirror, \"have you got my black gloves?\"",""],
+["\"In your coat,\" I said.",""],
+["\"Which pocket?\"",""],
+["\"The one with the egg.\"",""],
+["Benny Cole was lying on the council table in his stowaway costume, filming himself. Benny is twenty-three and plays a boy of sixteen who hides on a ferry. \"Day eleven on the road,\" he told his phone, in a deep, tired voice. \"Nobody warns you about the loneliness.\" Then he sat up. \"Ruth, is there any more of that cheese sandwich?\"",""],
+["I gave him half. I'd bought it for myself at a gas station at noon, but it's hard to refuse a person who's been so lonely. The other half went to Conrad, who took one look at it and pushed it back across the table without a word. Now that I think of it, he'd pushed back quite a lot of food lately.",""],
+["At six o'clock Pilar, who looks after the costumes and also sells imaginary tickets in act one, hung the captain's coat on the door. It's a heavy navy coat with brass buttons, and one of them was loose. \"Stand still,\" she said to the coat, through a mouthful of pins.",""],
+["At six fifteen Gus came in to say the lights were ready, apart from the blue one, which was thinking about it. Gus drives our bus, an old green one with a pot of basil on the dashboard. He also does the lights. He says both jobs are mostly about knowing when to stop.",""],
+["At six twenty my father sent me a message. He sends the same one before every first night in a new town. Any lines this time? I wrote back, All of them, which is true, and which he takes as a joke.",""],
+["At six thirty I noticed that the coat was still on the door.",""],
+["At six forty-five I walked down to the harbor steps, where the ferry used to leave from. It was nearly dark. There was a smell of seaweed and frying fish, and a few old men were fishing, or pretending to. I asked if they'd seen a tall man in a long gray scarf.",""],
+["\"Detective Sunday?\" said one of them.",""],
+["That's the thing about Conrad. Twenty years ago he was on television every week as Detective Sunday, a policeman who solved crimes on his day off. People who can't remember their own phone number remember that. It's why town halls book us. The posters say CONRAD VAIL in letters as tall as my hand, and underneath, much smaller, the name of the play.",""],
+["He's not grand about it. He signs napkins, he lets strangers tell him the plot of episodes he's forgotten, and he does the eyebrow when asked. Afterwards he's very quiet for about an hour, and we all know better than to speak to him. Or at least they know. I'm generally the one who has to.",""],
+["\"He went by around half past five,\" said the man. \"Nodded. Didn't say anything. He looked like he had somewhere to be.\"",""],
+["I ran back. Dot had stopped saying lovely. Margo had one eye made up and one not. \"He's sixty-one,\" said Dot. \"He's lost. He's sitting in a café.\" She didn't sound especially worried, though, and at the time I put that down to shock.",""],
+["\"How come you didn't stop him?\" Benny asked me. \"You stop everyone. You stopped me going out for fries.\" I didn't have an answer. Conrad's walk was like the weather. You didn't object to it; you just wrote it down.",""],
+["It was five to seven. I went to get my prompt bag, because whatever happens, someone will forget a line, and there on top of the script was a black notebook with a rubber band around it. I knew it at once. Conrad had had it with him all summer, on the bus, at breakfast, in the wings, writing in small square letters while the rest of us talked.",""],
+["We'd assumed he was writing his life story. Benny had even asked whether he'd be in it.",""],
+["He never hid it, exactly. But if you sat down beside him he closed it, not fast, the way you close a door on a draft, and asked you something about yourself. People liked that. They'd answer for half an hour. It occurs to me that he can't have said more than a dozen words to any of us in the last week.",""],
+["I slid off the rubber band. On the first page it said: For Ruth. Use it. Don't read yours until you've played him all the way through.",""],
+["\"Him\" was underlined. The captain.",""],
+["I turned the pages. There was one for each of us, with a name at the top. Dot. Margo. Benny. Pilar. Gus. The last one had my name, and it was folded down the middle and held shut with a paper clip.",""],
+["I stood there with my thumb on the clip. I'm not a curious person. I've sat next to open letters on trains and looked conscientiously out of the window. But three years is a long time to stand in the dark at the side of a stage, wondering whether anyone has noticed that you're standing there.",""],
+["\"Ruth!\" Dot was shouting from the hall. \"People are coming in. I'm going to have to send them home.\"",""],
+["I looked at the coat on the door. Then I looked at the page that said Dot. The first line read: She will want to cancel. Here is how you stop her.",""]
+],
+"words":[
+["in case","caso, para o caso de","because something might happen"],
+["wings","coxias","the sides of a stage, where the public can't see"],
+["lozenges","pastilhas","small sweets that you suck for a sore throat"],
+["stowaway","clandestino","a person who hides on a ship to travel without paying"],
+["barely","mal, quase não","almost not"],
+["prompt","ponto (de teatro)","connected with helping actors who forget their words"]
+],
+"quiz":[
+["What is Ruth's job in the company?",["To be ready to replace any of the actors","To sell the tickets at the front door","To drive the bus and look after the lights"],"Qual é a função da Ruth na companhia?",2],
+["Why do town halls book the company?",["People remember Conrad from television","The play is famous all over the country","Tickets cost less than for other shows"],"Por que as prefeituras contratam a companhia?",20],
+["What did the man at the harbor notice about Conrad?",["He seemed to be going somewhere","He was asking for the ferry times","He looked as if he was lost"],"O que o homem no porto notou no Conrad?",22],
+["What had the company thought Conrad was writing?",["The story of his own life","A new play for the spring","Letters to his old fans"],"O que a companhia achava que o Conrad estava escrevendo?",26],
+["What is different about Ruth's page?",["It is held shut with a clip","It has been torn out","It is written in red ink"],"O que há de diferente na página da Ruth?",30]
+],
+"next":["Would you read what a colleague had written about your friends? Should Ruth?","Você leria o que um colega escreveu sobre os seus amigos? A Ruth deveria?"]
+}
 }

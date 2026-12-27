@@ -6,7 +6,7 @@ import { isKid } from './course.js';
 import { state, save } from './store.js';
 
 const MIC = {
-  NotAllowedError: ['The microphone is blocked. Allow it next to the page address, then try again. You can also just say it aloud and go on.', 'O microfone está bloqueado. Libere ao lado do endereço da página e tente de novo. Você também pode só falar em voz alta e continuar.'],
+  NotAllowedError: ['The microphone is blocked. Tap the icon next to the page address to allow it, then try again. You can also just say it aloud and go on.', 'O microfone está bloqueado. Toque no ícone ao lado do endereço da página para liberar e tente de novo. Você também pode só falar em voz alta e continuar.'],
   NotFoundError: ['No microphone found. Say it aloud and go on.', 'Nenhum microfone encontrado. Fale em voz alta e continue.'],
 };
 const NO_CHECK = {
@@ -16,6 +16,7 @@ const NO_CHECK = {
   other: ['The check did not work now. Try again, or record and compare. If it keeps failing, try Chrome.', 'A conferência não funcionou agora. Tente de novo, ou grave e compare. Se continuar, tente no Chrome.'],
 };
 
+const round = (name, en, pt) => html`<span class="dot">${icon(name)}</span>${both(en, pt)}`;
 const bars = ({ bars: b }, className) => html`<svg class="${className}" viewBox="0 0 ${b.length * 4} 32" preserveAspectRatio="none" aria-hidden="true">${b.map((v, i) => html`<rect x="${i * 4}" y="${16 - Math.max(v, 0.05) * 16}" width="2.6" height="${Math.max(v, 0.05) * 32}" rx="1.300"/>`)}</svg>`;
 
 function rhythm(mine, model) {
@@ -30,8 +31,8 @@ function rhythm(mine, model) {
 export function voice({ text, src, seconds = 20, done = () => {} }) {
   const box = node(html`<div class="voice">
     <div class="voice-buttons">
-      <button type="button" class="btn rec">${icon('mic')}${both('Record', 'Gravar')}</button>
-      ${canCheck && text && !isKid() && html`<button type="button" class="btn plain check">${both('Check my words', 'Conferir a fala')}</button>`}
+      <button type="button" class="rec">${round('mic', 'Record', 'Gravar')}</button>
+      ${canCheck && text && !isKid() && html`<button type="button" class="chip check">${both('Check my words', 'Conferir a fala')}</button>`}
     </div>
     <div class="voice-out" aria-live="polite"></div>
   </div>`);
@@ -45,7 +46,7 @@ export function voice({ text, src, seconds = 20, done = () => {} }) {
     const sound = await end();
     end = null;
     rec.classList.remove('live');
-    rec.innerHTML = html`${icon('mic')}${both('Record again', 'Gravar de novo')}`;
+    rec.innerHTML = round('mic', 'Record again', 'Gravar de novo');
     if (mine) URL.revokeObjectURL(mine);
     mine = URL.createObjectURL(sound);
     const buttons = html`<div class="hear">${src && html`<button type="button" class="chip" data-play="${src}">${icon('sound')}${both('Speaker', 'Modelo')}</button>`}<button type="button" class="chip" data-play="${mine}">${icon('sound')}${both('You', 'Você')}</button>${src && html`<button type="button" class="chip both-voices">${icon('repeat')}${both('Both', 'Os dois')}</button>`}</div>`;
@@ -68,7 +69,7 @@ export function voice({ text, src, seconds = 20, done = () => {} }) {
       end = got;
       out.innerHTML = '';
       rec.classList.add('live');
-      rec.innerHTML = html`${icon('stop')}${both('Stop', 'Parar')}`;
+      rec.innerHTML = round('stop', 'Stop', 'Parar');
       setTimeout(() => end === got && finish(), seconds * 1000);
     } catch (e) {
       if (!box.isConnected) return; // the student went on before answering the browser's question
@@ -83,7 +84,7 @@ export function voice({ text, src, seconds = 20, done = () => {} }) {
     if (end) await finish();
     if (!box.isConnected) return; // never listen on the next page
     if (!state.voiceOk) {
-      out.innerHTML = html`<p>${both('Your browser will send what you say to the company that makes it (Google, Microsoft or Apple), which turns it into text.', 'O navegador vai enviar o que você disser para a empresa que o faz (Google, Microsoft ou Apple), que transforma a fala em texto.')}</p><p><button type="button" class="chip agree">${both('OK, check my words', 'Certo, pode conferir')}</button></p>`;
+      out.innerHTML = html`<p>${both('Your browser will send what you say to the company that makes the browser (Google, Microsoft or Apple), which turns it into text.', 'O navegador vai enviar o que você disser para a empresa responsável por ele (Google, Microsoft ou Apple), que transforma a fala em texto.')}</p><p><button type="button" class="chip agree">${both('OK, check my words', 'Certo, pode conferir')}</button></p>`;
       out.querySelector('.agree').onclick = () => { state.voiceOk = true; save(); check(); };
       return;
     }

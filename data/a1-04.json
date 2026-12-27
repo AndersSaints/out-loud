@@ -1,6 +1,12 @@
 {
 "id":"a1-04",
-"can":[["order food and drinks","pedir comida e bebida"],["ask how much something is","perguntar quanto custa"],["say what you want and don't want","dizer o que você quer e o que não quer"]],
+"voices":{"wa":"kate","fm":"sam"},
+"can":[
+["order food and drinks","pedir comida e bebida"],
+["ask how much something is","perguntar quanto custa"],
+["say what you want and don't want","dizer o que você quer e o que não quer"]
+],
+"first":27,
 "words":[
 ["coffee","café (bebida)","A hot coffee for me, please.","Um café quente para mim, por favor."],
 ["tea","chá","She is from England. She drinks tea.","Ela é da Inglaterra. Ela toma chá."],
@@ -13,7 +19,7 @@
 ["breakfast","café da manhã","Breakfast is eggs and bread.","O café da manhã é ovo e pão."],
 ["food","comida","The food here is really great.","A comida daqui é ótima."],
 ["cup","xícara, copo","Can I have a cup of tea?","Pode me ver uma xícara de chá?"],
-["sugar","açúcar","No sugar in my coffee, thanks.","Sem açúcar no meu café, obrigado."],
+["sugar","açúcar","No sugar in my coffee, thanks.","Sem açúcar no meu café, obrigada."],
 ["eat","comer","I'm hungry. Let's eat!","Estou com fome. Vamos comer!"],
 ["drink","beber; bebida","It's hot. Drink some water.","Está calor. Beba um pouco de água."],
 ["want","querer","I want a big pizza.","Eu quero uma pizza grande."],
@@ -28,7 +34,44 @@
 ["money","dinheiro","My money is in my bag.","Meu dinheiro está na minha bolsa."],
 ["pay","pagar","I have money. I can pay.","Eu tenho dinheiro. Posso pagar."],
 ["dollar","dólar","A coffee here is three dollars.","Um café aqui custa três dólares."],
-["much","muito (quantidade)","How much is this cup?","Quanto custa esta xícara?"]
+["much","muito (quantidade)","How much is this cup?","Quanto custa esta xícara?"],
+["apple","maçã","It's a red apple, not a tomato!","É uma maçã vermelha, não um tomate!"],
+["banana","banana","A yellow banana for you!","Uma banana amarela para você!"],
+["orange","laranja","Is it an apple? No, it's an orange!","É uma maçã? Não, é uma laranja!"],
+["tomato","tomate","No ketchup? Here, have a tomato.","Não tem ketchup? Toma, fica com um tomate."],
+["potato","batata","French fries? Yes, that's a potato too.","Batata frita? Sim, isso também é batata."],
+["carrot","cenoura","The rabbit wants your carrot.","O coelho quer a sua cenoura."],
+["sandwich","sanduíche","Bread, cheese, bread: my sandwich is here!","Pão, queijo, pão: meu sanduíche está aqui!"],
+["soup","sopa","A cup of hot soup? Yes, please!","Uma xícara de sopa quente? Sim, por favor!"],
+["salad","salada","Only a salad? Aren't you hungry?","Só uma salada? Você não está com fome?"],
+["salt","sal","This soup needs some salt.","Esta sopa precisa de um pouco de sal."],
+["pizza","pizza","Ten people and one pizza? No way!","Dez pessoas e uma pizza só? Sem chance!"],
+["pasta","macarrão","Spaghetti is my favorite pasta.","Espaguete é o meu tipo de macarrão favorito."],
+["juice","suco","Is this juice from an apple?","Este suco é de maçã?"],
+["soda","refrigerante","Not water, not juice. A cold soda, please!","Água não, suco não. Um refrigerante gelado, por favor!"],
+["thirsty","com sede","It's so hot! I'm really thirsty.","Que calor! Estou com muita sede."],
+["butter","manteiga","Butter on my hot potato, please.","Manteiga na minha batata quente, por favor."],
+["honey","mel","Some honey in your tea? It's from my bees.","Um mel no seu chá? É das minhas abelhas."],
+["burger","burger, hambúrguer no pão","One chicken burger for me, please!","Um burger de frango para mim, por favor!"],
+["chocolate","chocolate","Hot chocolate for me, please!","Um chocolate quente para mim, por favor!"],
+["cookie","biscoito (cookie)","Only one cookie in the box? Oh, no!","Só um biscoito na caixa? Ah, não!"],
+["cream","creme, chantili","Milk or cream in your coffee?","Leite ou creme no seu café?"],
+["pancake","panqueca","Honey on my pancake, please!","Mel na minha panqueca, por favor!"],
+["yummy","gostoso (hum!)","Mmm, yummy! Can I have two?","Hum, que gostoso! Posso comer dois?"],
+["bowl","tigela","No cup? Drink your coffee in a bowl!","Não tem xícara? Tome o café em uma tigela!"],
+["hamburger","hambúrguer","No bread? That's not a hamburger!","Sem pão? Isso não é um hambúrguer!"],
+["steak","bife","This isn't a hamburger. It's a steak!","Isto não é um hambúrguer. É um bife!"],
+["sauce","molho","Some tomato sauce for your pasta?","Um molho de tomate para o seu macarrão?"],
+["bean","grão de feijão","There is one bean in my soup!","Tem um grão de feijão na minha sopa!"],
+["dish","prato (comida pronta)","Feijoada is a famous dish from Brazil.","A feijoada é um prato famoso do Brasil."],
+["delicious","delicioso","This food is delicious. Thank you!","Esta comida está deliciosa. Obrigada!"],
+["meal","refeição","Breakfast is my favorite meal.","O café da manhã é a minha refeição favorita."],
+["cafe","cafeteria","Meet me at the cafe on Harbor Street.","Me encontre na cafeteria da Harbor Street."],
+["healthy","saudável","Cake for breakfast isn't very healthy, Grandpa!","Bolo no café da manhã não é muito saudável, vovô!"],
+["gram","grama (peso)","A gram of salt? That's very little.","Um grama de sal? Isso é muito pouco."],
+["here you are","aqui está","Your coffee. Here you are!","Seu café. Aqui está!"],
+["for here or to go","para comer aqui ou levar","Two coffees. For here or to go?","Dois cafés. Para tomar aqui ou levar?"],
+["orange juice","suco de laranja","One orange juice with no sugar, please.","Um suco de laranja sem açúcar, por favor."]
 ],
 "chunks":[
 ["Can I have a coffee, please?","Pode me ver um café, por favor?"],
@@ -37,7 +80,7 @@
 ["Anything to drink?","Alguma coisa para beber?"],
 ["For here or to go?","Para comer aqui ou para viagem?"],
 ["Here you are.","Aqui está."],
-["That's all, thanks.","Só isso, obrigado."],
+["That's all, thanks.","Só isso, obrigado(a)."],
 ["It's on me.","É por minha conta."]
 ],
 "scene":{
@@ -64,12 +107,20 @@
 ["What does Nina want to drink?",["Coffee with milk","Tea","Water"],"O que a Nina quer beber?"],
 ["How much is the breakfast?",["Twelve dollars","Two dollars","Four dollars"],"Quanto custa o café da manhã?"],
 ["Who can pay?",["Leo","Davi","Clara"],"Quem pode pagar?"]
-]},
+]
+},
 "pattern":{
 "name":"Can I have…?, I'd like…, How much is it?",
 "en":"To order, say Can I have... or I'd like... They are polite. To ask the price, say How much is it? for one thing and How much are they? for two or more.",
 "pt":"No balcão, \"I want\" soa seco, como um \"eu quero\" sem por favor. Prefira Can I have...? (pode me ver...?) ou I'd like... (eu queria...). I'd é I would, mas quase ninguém fala separado. Para o preço: How much is it? para uma coisa, How much are they? para mais de uma.",
-"table":[["Can I have a hot chocolate, please?","Pode me ver um chocolate quente, por favor?"],["I'd like some bread.","Eu queria um pouco de pão."],["I'd like a coffee with milk.","Eu queria um café com leite."],["How much is the coffee?","Quanto custa o café?"],["How much are the eggs?","Quanto custam os ovos?"],["Can I pay here?","Posso pagar aqui?"]],
+"table":[
+["Can I have a hot chocolate, please?","Pode me ver um chocolate quente, por favor?"],
+["I'd like some bread.","Eu queria um pouco de pão."],
+["I'd like a coffee with milk.","Eu queria um café com leite."],
+["How much is the coffee?","Quanto custa o café?"],
+["How much are the eggs?","Quanto custam os ovos?"],
+["Can I pay here?","Posso pagar aqui?"]
+],
 "traps":[
 ["I like a coffee, please.","I'd like a coffee, please.","I like quer dizer \"eu gosto\". Para pedir, é I'd like, com o d, mesmo que ele quase não se ouça."],
 ["How much costs the milk?","How much is the milk?","Não traduza \"quanto custa?\" palavra por palavra. Em inglês a pergunta usa o verbo be: is."],
@@ -86,12 +137,150 @@
 ["This breakfast is ___ you.",["for","of","or"]],
 ["I'd like ___ milk, please.",["some","an","these"]],
 ["The milk? ___ three dollars.",["It's","I'm","They"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Some bread, please. Is there any sauce?",
+"en":"Use some in yes sentences and when you offer or ask for something: some bread. Use any in most questions and with not: Do you have any sauce? We don't have any.",
+"pt":"Some e any querem dizer um pouco de ou alguns. Em português a gente nem fala nada: Quero pão. Em inglês a palavra costuma aparecer: I want some bread. Some vai nas frases afirmativas, nos pedidos e nas ofertas. Any vai nas perguntas comuns e depois de not. Não use a antes de coisas que não se contam, como bread ou milk.",
+"table":[
+["Some bread, please.","Um pouco de pão, por favor."],
+["I want some orange juice.","Quero um pouco de suco de laranja."],
+["Can I have some water, please?","Pode me dar um pouco de água, por favor?"],
+["Some coffee for you?","Um café para você?"],
+["Is there any sauce?","Tem molho?"],
+["Do you have any salt?","Você tem sal?"],
+["We don't have any eggs for breakfast.","Não temos ovos para o café da manhã."]
+],
+"traps":[
+["I don't have no money.","I don't have any money.","Em inglês basta uma negação. Depois de don't, use any."],
+["I want a bread.","I want some bread.","Pão não se conta de um em um. Em vez de a, use some."],
+["We don't have some bananas.","We don't have any bananas.","Depois de not, some vira any."]
+],
+"drills":[
+["I'm very hungry. I want ___ pasta with cheese.",["some","two","many"]],
+["The soup isn't good. You don't have ___ salt in it.",["any","some","a"]],
+["A: Do you have ___ apples? B: No, sorry.",["any","a","an"]],
+["Look, I have ___ delicious cheese for you.",["some","many","two"]],
+["I can't pay for the pizza. I don't have ___ money.",["any","no","some"]],
+["My friend and I want ___ carrots in the salad.",["some","any","a"]],
+["Can I have ___ orange with my breakfast, please?",["an","a","two"]],
+["Sorry, we don't have ___ hot chocolate.",["any","some","no"]],
+["A: We don't have any milk. B: It's okay, I have ___ cream.",["some","any","an"]],
+["A: ___ is in the big bowl? B: It's honey.",["What","Whose","Who"]],
+["My sandwich is ___ the kitchen.",["in","on","of"]],
+["This soda isn't my soda. Is it ___?",["yours","your","you"]]
+],
+"change":[
+{
+"do":["Say no: use any.","Passe para a negativa usando any."],
+"items":[
+["I have some sugar.",["I don't have any sugar.","I do not have any sugar."]],
+["We have some tomatoes.",["We don't have any tomatoes.","We do not have any tomatoes."]],
+["They have some chocolate.",["They don't have any chocolate.","They do not have any chocolate."]]
+]
+},
+{
+"do":["Ask with Do you have any.","Pergunte com Do you have any."],
+"items":[
+["I have some juice.",["Do you have any juice?"]],
+["We have some potatoes.",["Do you have any potatoes?"]],
+["I have some bread.",["Do you have any bread?"]]
+]
+}
+],
+"oral":{
+"do":["The cafe doesn't have it. Say: Sorry, we don't have any, and the thing.","O café não tem. Diga: Sorry, we don't have any, e o nome da coisa."],
+"items":[
+["Can I have some milk, please?","Sorry, we don't have any milk.","Desculpe, não temos leite."],
+["Can I have some bread, please?","Sorry, we don't have any bread.","Desculpe, não temos pão."],
+["Can I have some eggs, please?","Sorry, we don't have any eggs.","Desculpe, não temos ovos."],
+["Can I have some cheese, please?","Sorry, we don't have any cheese.","Desculpe, não temos queijo."],
+["Can I have some butter, please?","Sorry, we don't have any butter.","Desculpe, não temos manteiga."],
+["Can I have some honey, please?","Sorry, we don't have any honey.","Desculpe, não temos mel."],
+["Can I have some bananas, please?","Sorry, we don't have any bananas.","Desculpe, não temos bananas."],
+["Can I have some water, please?","Sorry, we don't have any water.","Desculpe, não temos água."]
+]
+}
+},
+{
+"name":"How many cookies? How much juice?",
+"en":"Use how many for things you can count: how many eggs. Use how much for things you do not count: how much milk. How much is it? asks for the price.",
+"pt":"Em português, quanto muda só no final: quanto, quanta, quantos, quantas. Em inglês são duas expressões. How many vai com o que se conta um por um, e a palavra fica no plural: how many apples. How much vai com o que não se conta, como líquidos, sal ou dinheiro: how much water. E How much is it? é o jeito de perguntar o preço.",
+"table":[
+["How many cookies do you want?","Quantos biscoitos você quer?"],
+["How many eggs do you eat for breakfast?","Quantos ovos você come no café da manhã?"],
+["How much juice do you want?","Quanto suco você quer?"],
+["How much sugar is in this soda?","Quanto açúcar tem neste refrigerante?"],
+["How much money do we have?","Quanto dinheiro a gente tem?"],
+["How much is the burger?","Quanto custa o hambúrguer?"],
+["How much are the pancakes?","Quanto custam as panquecas?"]
+],
+"traps":[
+["How much bananas do you have?","How many bananas do you have?","Banana se conta, então é how many."],
+["How many salt is in the soup?","How much salt is in the soup?","Sal não se conta um por um: how much."],
+["How many apple do you want?","How many apples do you want?","Depois de how many a palavra vai para o plural."]
+],
+"drills":[
+["How ___ eggs can I eat?",["many","much","more"]],
+["How ___ water do you drink with your meal?",["much","many","some"]],
+["A: How ___ is the salad? B: Five dollars.",["much","many","old"]],
+["How many ___ do you want in the salad?",["tomatoes","tomato","a tomato"]],
+["How much ___ do you have for the food?",["money","dollars","a dollar"]],
+["How ___ sandwiches can I have?",["many","much","some"]],
+["How much ___ the two pizzas?",["are","is","am"]],
+["A: ___ coffee do you drink? B: One cup.",["How much","How many","How old"]],
+["___ many friends do you have in the class?",["How","What","Who"]],
+["Do you have ___ carrots? I want one.",["any","much","a"]],
+["Two ___ and a soda, please.",["burgers","burger","a burger"]],
+["Don't eat that! It's ___ steak.",["his","him","he"]]
+],
+"change":[
+{
+"do":["Ask how many or how much.","Pergunte com how many ou how much."],
+"items":[
+["I want six eggs.",["How many eggs do you want?"]],
+["I want some milk.",["How much milk do you want?"]],
+["I want two potatoes.",["How many potatoes do you want?"]]
+]
+},
+{
+"do":["Ask the price with How much.","Pergunte o preço com How much."],
+"items":[
+["The soup is four dollars.",["How much is the soup?"]],
+["The oranges are two dollars.",["How much are the oranges?"]],
+["The pizza is nine dollars.",["How much is the pizza?"]]
+]
+}
+],
+"oral":{
+"do":["Ask with How much is or How much are.","Pergunte o preço com How much is ou How much are."],
+"items":[
+["I want the tea.","How much is the tea?","Quanto custa o chá?"],
+["I want the steak.","How much is the steak?","Quanto custa o bife?"],
+["I want the cookies.","How much are the cookies?","Quanto custam os biscoitos?"],
+["I want this meal.","How much is this meal?","Quanto custa esta refeição?"],
+["I want the bananas.","How much are the bananas?","Quanto custam as bananas?"],
+["I want that dish.","How much is that dish?","Quanto custa aquele prato?"],
+["I want the apples.","How much are the apples?","Quanto custam as maçãs?"],
+["I want a hot chocolate.","How much is a hot chocolate?","Quanto custa um chocolate quente?"]
+]
+}
+}
+],
 "sound":{
 "name":"Sit and seat",
 "en":"For ee in seat, smile and keep the sound long. For i in sit, relax your mouth and keep it short, a little like a Portuguese ê.",
 "pt":"Português só tem um \"i\", inglês tem dois. O de seat é o nosso i, mas mais comprido e com sorriso. O de sit é curto e relaxado, a boca fica mole, quase um \"ê\" rapidinho. Se você misturar os dois, chip vira cheap e a batata vira coisa barata.",
-"pairs":[["sit","seat"],["it","eat"],["live","leave"],["fill","feel"],["ship","sheep"],["chip","cheap"]],
+"pairs":[
+["sit","seat"],
+["it","eat"],
+["live","leave"],
+["fill","feel"],
+["ship","sheep"],
+["chip","cheap"]
+],
 "say":["It is.","Eat it.","Please sit in this seat.","Is the chicken cheap?","I live here, and we eat fish and chips."]
 },
 "story":{
@@ -106,11 +295,378 @@
 ["What is the problem today?",["No eggs","No tea","No bread"],"Qual é o problema hoje?"],
 ["Where is this egg from?",["The girl's house","Japan","Mr. Ito's bag"],"De onde vem esse ovo?"],
 ["How much is the egg for Mr. Ito?",["Zero dollars","Two dollars","Ten dollars"],"Quanto custa o ovo para o senhor Ito?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"ordering",
+"title":"A burger with no tomato",
+"intro":["Sam is very hungry. He stops at a food truck for dinner. Find out what he orders and what he gets.","O Sam está com muita fome. Ele para em um food truck para jantar. Descubra o que ele pede e o que ele recebe."],
+"people":{"Cook":"kate","Sam":"sam"},
+"before":[
+["burger","hambúrguer"],
+["ready","pronto"],
+["tomato","tomate"],
+["sauce","molho"],
+["thirsty","com sede"]
+],
+"lines":[
+["Cook","Hi there! What can I get you?","Oi! O que você vai querer?"],
+["Sam","Can I have a burger with cheese, please?","Pode me ver um hambúrguer com queijo, por favor?"],
+["Sam","But no tomato. No tomato!","Mas sem tomate. Sem tomate!"],
+["Cook","No tomato. Some sauce?","Sem tomate. Vai um molho?"],
+["Sam","Yes, please. And an orange juice. I'm thirsty.","Sim, por favor. E um suco de laranja. Estou com sede."],
+["Cook","Okay. For here or to go?","Certo. Para comer aqui ou para levar?"],
+["Sam","For here. How much is it?","Para comer aqui. Quanto é?"],
+["Cook","Nine dollars. Thank you! And your name?","Nove dólares. Obrigada! E o seu nome?"],
+["Sam","Sam.","Sam."],
+["Cook","Sam! Here you are. Your food is ready!","Sam! Aqui está. Sua comida está pronta!"],
+["Sam","Great! Oh. Excuse me. What's this?","Ótimo! Ah. Com licença. O que é isto?"],
+["Cook","Your burger.","O seu hambúrguer."],
+["Sam","There's bread. There's cheese. There's a big tomato.","Tem pão. Tem queijo. Tem um tomatão."],
+["Sam","Is there any burger in my burger?","Tem algum hambúrguer no meu hambúrguer?"],
+["Cook","No burger? Oh! No tomato, no burger.","Sem hambúrguer? Ah! Sem tomate, sem hambúrguer."],
+["Cook","Sorry, Sam. It's my first day.","Desculpa, Sam. É o meu primeiro dia."],
+["Sam","It's okay. It's a very healthy burger.","Tudo bem. É um hambúrguer muito saudável."],
+["Cook","Here. Have a cookie, too. It's on me.","Toma. Leve um cookie também. É por minha conta."],
+["Sam","A cookie! Is there any tomato in it?","Um cookie! Tem tomate nele?"]
+],
+"gist":[
+["What is wrong with Sam's food?",["There's no burger in it.","It's very cold.","There's no cheese in it."],"O que há de errado com a comida do Sam?"],
+["Is Sam angry about the mistake?",["No, he makes a joke about it.","Yes, and he goes home.","Yes, he wants his money."],"O Sam fica bravo com o erro?"]
+],
+"detail":[
+["What doesn't Sam want?",["Tomato","Cheese","Sauce"],"O que o Sam não quer?",1,3],
+["What is his drink?",["Orange juice","A soda","A cup of coffee"],"Qual é a bebida dele?",4,4],
+["Is the food for here or to go?",["For here","To go","For a friend"],"A comida é para comer aqui ou levar?",5,6],
+["How much is it?",["Nine dollars","Five dollars","Ten dollars"],"Quanto é?",6,7],
+["What is not in the burger?",["The burger","The tomato","The cheese"],"O que não veio no hambúrguer?",9,13],
+["What does the cook give Sam at the end?",["A cookie","A new burger","A tomato"],"O que a cozinheira dá ao Sam no final?",14,18]
+],
+"catch":[
+[0,"can I get"],
+[1,"Can I have a"],
+[4,"an orange"],
+[5,"or to go"],
+[9,"Here you are"],
+[13,"Is there any"]
+],
+"fast":[
+[1,"Can I have a","ke-nai-ré-va","Can é fraco, liga em I, e o a gruda em have."],
+[4,"an orange","a-nó-ranj","O n de an passa para orange."],
+[5,"or to go","or-tâ-gou","To fica bem fraco: quase só o t."]
+],
+"talk":[
+["What's your favorite sandwich or burger? What's in it?","Qual é o seu sanduíche ou hambúrguer preferido? O que vai nele?","My favorite is a chicken sandwich with cheese and tomato. It's delicious!","Meu preferido é sanduíche de frango com queijo e tomate. É uma delícia!"],
+["You're thirsty. What do you want to drink?","Você está com sede. O que quer beber?","I want a big cold orange juice, with no sugar, please.","Quero um suco de laranja grande e gelado, sem açúcar, por favor."]
+]
+},
+{
+"kind":"TV recipe",
+"title":"Walter's banana pancakes",
+"intro":["Walter is the cook on a TV show today. He is making pancakes. Find out what happens to his bananas.","Hoje o Walter é o cozinheiro de um programa de TV. Ele está fazendo panquecas. Descubra o que acontece com as bananas dele."],
+"people":{"Cook":"walter"},
+"before":[
+["pancake","panqueca"],
+["bowl","tigela"],
+["make","fazer"],
+["pan","frigideira"],
+["honey","mel"]
+],
+"lines":[
+["Cook","Hello, hello! Are you hungry? I am.","Olá, olá! Estão com fome? Eu estou."],
+["Cook","Today it's my banana pancakes.","Hoje é dia das minhas panquecas de banana."],
+["Cook","It's easy. Two bananas, two eggs. No sugar!","É fácil. Duas bananas, dois ovos. Nada de açúcar!"],
+["Cook","And milk? Yes, a little milk.","E leite? Vai, um pouquinho de leite."],
+["Cook","First, a big bowl. And the bananas.","Primeiro, uma tigela grande. E as bananas."],
+["Cook","One banana. Two bananas. Mm, yummy.","Uma banana. Duas bananas. Hum, que delícia."],
+["Cook","And the eggs. One, two. Good.","E os ovos. Um, dois. Muito bem."],
+["Cook","Look in the bowl. One banana?","Olhem na tigela. Uma banana só?"],
+["Cook","Oh. Sorry. That was me.","Ah. Desculpem. Fui eu."],
+["Cook","No problem. I have some bananas here.","Sem problema. Tenho umas bananas aqui."],
+["Cook","Mm. No, no, Walter. Don't eat it!","Hum. Não, não, Walter. Não come!"],
+["Cook","And some butter in the pan. Very hot.","E um pouco de manteiga na frigideira. Bem quente."],
+["Cook","How many pancakes? Two or three.","Quantas panquecas? Duas ou três."],
+["Cook","And how much honey? A lot of honey.","E quanto mel? Bastante mel."],
+["Cook","But where are my bananas? Any bananas?","Mas cadê as minhas bananas? Tem alguma banana?"],
+["Cook","No. There aren't any bananas.","Não. Não tem banana nenhuma."],
+["Cook","Okay! We can make egg pancakes!","Muito bem! Podemos fazer panquecas de ovo!"],
+["Cook","They're delicious. And I'm not very hungry now.","São uma delícia. E agora nem estou com muita fome."]
+],
+"gist":[
+["What is Walter doing?",["Showing how to make a dish","Ordering food at a cafe","Buying bananas and eggs"],"O que o Walter está fazendo?"],
+["What is the problem with the bananas?",["Walter eats them.","They're very old.","The store has no bananas."],"Qual é o problema com as bananas?"]
+],
+"detail":[
+["What is not in the pancakes?",["Sugar","Eggs","Milk"],"O que não vai nas panquecas?",1,3],
+["What is the first thing?",["A big bowl","A hot pan","Some butter"],"Qual é a primeira coisa?",4,6],
+["Why is there one banana in the bowl?",["Walter eats one.","One is very old.","The other is in the pan."],"Por que só tem uma banana na tigela?",7,10],
+["What goes in the pan?",["Butter","Honey","Sugar"],"O que vai na frigideira?",10,12],
+["How much honey does he want?",["A lot","A little","No honey"],"Quanto mel ele quer?",13,13],
+["What are the pancakes at the end?",["Egg pancakes","Banana pancakes","Apple pancakes"],"No fim, são panquecas de quê?",14,17]
+],
+"catch":[
+[2,"It's easy"],
+[5,"Two bananas"],
+[9,"I have some"],
+[11,"in the pan"],
+[13,"how much"],
+[15,"There aren't any"]
+],
+"fast":[
+[2,"It's easy","it-si-zi","O s de it's liga em easy."],
+[11,"in the pan","in-dâ-pen","The é fraco e gruda em in."],
+[13,"And how much","an-rrau-match","O d de and quase não se ouve antes de how."]
+],
+"talk":[
+["Can you cook? What can you make?","Você sabe cozinhar? O que sabe fazer?","Yes, I can cook a bit. I make rice, eggs and a very good soup.","Sim, sei um pouco. Faço arroz, ovos e uma sopa muito boa."],
+["What do you have for breakfast?","O que você come no café da manhã?","I have coffee with milk, some bread with butter and a banana.","Tomo café com leite, pão com manteiga e uma banana."]
+]
+}
+],
+"reading":{
+"kind":"menu",
+"title":"Little Bahia: lunch today",
+"voice":"grace",
+"text":[
+["LITTLE BAHIA. Brazilian food, one minute from the station. Open from twelve to three. Are you hungry? Come in with your friends! A table for one or for ten? No problem.","LITTLE BAHIA. Comida brasileira a um minuto da estação. Aberto do meio-dia às três. Está com fome? Entre com seus amigos! Mesa para um ou para dez? Sem problema."],
+["MEALS. Rice, beans and steak, with salad: $12.","PRATOS. Arroz, feijão e bife, com salada: 12 dólares."],
+["Chicken with potatoes and carrot sauce: $11.","Frango com batatas e molho de cenoura: 11 dólares."],
+["Big bowl of soup with bread and butter: $7.","Tigela grande de sopa com pão e manteiga: 7 dólares."],
+["SMALL DISHES. Cheese bread, five for $4. Ham and cheese sandwich: $6.","PETISCOS. Pão de queijo, cinco por 4 dólares. Sanduíche de presunto e queijo: 6 dólares."],
+["DRINKS. Orange juice or apple juice: $3. Banana with milk and honey: $4. Soda: $2. Water is free.","BEBIDAS. Suco de laranja ou de maçã: 3 dólares. Banana com leite e mel: 4 dólares. Refrigerante: 2 dólares. A água é de graça."],
+["SWEET THINGS. Pancake with chocolate and cream: $5. Coffee and two cookies: $3.","DOCES. Panqueca com chocolate e creme: 5 dólares. Café com dois biscoitos: 3 dólares."],
+["SORRY! No chocolate cake today. Our chef is very sorry. Her little boy is not. It's his party today, and he is very, very happy with a big, big cake.","DESCULPE! Hoje não tem bolo de chocolate. Nossa chef sente muito. O filhinho dela, não. Hoje é a festa dele, e ele está muito, muito feliz com um bolo bem grande."]
+],
+"before":[
+["sweet","doce"],
+["station","estação"],
+["rice","arroz"],
+["ham","presunto"],
+["free","de graça"],
+["cake","bolo"]
+],
+"gist":[
+["What is Little Bahia?",["A place to eat Brazilian dishes","A store with food from many countries","A school for new Brazilian chefs"],"O que é o Little Bahia?"],
+["What can't you have today?",["Chocolate cake","Cheese bread","Orange juice"],"O que não dá para pedir hoje?"]
+],
+"detail":[
+["You have only $8. What meal can you have?",["The soup","The steak","The chicken"],"Você só tem 8 dólares. Que prato pode pedir?",3],
+["Sam wants a sandwich with no meat. Can he have one from this menu?",["No, the sandwich there has ham.","Yes, there are two good ones.","Yes, but he has to pay $12."],"O Sam quer um sanduíche sem carne. Ele consegue um neste cardápio?",4],
+["How much are ten cheese breads?",["$8","$4","$10"],"Quanto custam dez pães de queijo?",4],
+["You are thirsty and you have no money. What can you drink?",["Water","Soda","Apple juice"],"Você está com sede e sem dinheiro. O que pode beber?",5],
+["Which drink has fruit and milk?",["The banana drink","The orange juice","The soda"],"Qual bebida tem fruta e leite?",5],
+["What is with the coffee for $3?",["Two cookies","A pancake","Some cream"],"O que vem com o café de 3 dólares?",6],
+["Why is the boy happy?",["The cake is for his party.","The chef is his teacher.","Little Bahia is closed."],"Por que o menino está feliz?",7]
+],
+"truth":[
+["Little Bahia is near the station.","O Little Bahia fica perto da estação.","true","Fica a um minuto: one minute from the station."],
+["The chicken is $12.","O frango custa 12 dólares.","false","O frango custa 11; o bife é que custa 12."],
+["The chef is from Salvador.","A chef é de Salvador.","not said","O cardápio não diz de onde ela é."],
+["The pancake has chocolate.","A panqueca leva chocolate.","true","Está em sweet things: pancake with chocolate and cream."],
+["The chef is a man.","A pessoa que cozinha é um homem.","false","O texto diz: her little boy. A chef é uma mulher."]
+],
+"guess":[
+["beans",1,["feijão","peixe","frutas"]],
+["bowl",3,["tigela","copo","prato raso"]],
+["honey",5,["mel","sal","gelo"]],
+["happy",7,["feliz","com raiva","cansado"]]
+],
+"talk":[
+["What do you want from this menu?","O que você quer deste cardápio?","I want the soup with bread and an orange juice, please.","Quero a sopa com pão e um suco de laranja, por favor."],
+["What is a good Brazilian lunch for you?","Qual é um bom almoço brasileiro para você?","Rice, beans, chicken and a big salad. And some juice!","Arroz, feijão, frango e uma salada grande. E um suco!"]
+]
+},
+"writing":{
+"kind":"message",
+"title":["A grocery message","Uma mensagem com a lista de compras"],
+"situation":["Larissa is at home and her father is at the supermarket. She writes to the family chat: what they have, what they don't have, and how much to buy.","A Larissa está em casa e o pai está no supermercado. Ela escreve no grupo da família: o que há, o que falta e quanto comprar."],
+"model":[
+["Say hello and why you write.","Cumprimente e diga por que está escrevendo.","Hi, Dad! Here's the list."],
+["Say what there is.","Diga o que há.","We have some pasta and a lot of tomatoes."],
+["Say what there isn't.","Diga o que falta.","But there isn't any milk, and there aren't any eggs."],
+["Say how much to buy.","Diga quanto comprar.","Please buy two bottles of milk, six eggs and some bananas."],
+["Add the most important thing.","Acrescente o mais importante.","And coffee! It's for me. No coffee, no Larissa!"]
+],
+"modelPt":"Oi, pai! Aí vai a lista. Temos um pouco de macarrão e muitos tomates. Mas não tem leite nem ovos. Por favor, compre duas garrafas de leite, seis ovos e umas bananas. E café! É para mim. Sem café, sem Larissa!",
+"phrases":[
+["We have some...","Temos um pouco de..."],
+["There isn't any...","Não tem..."],
+["There aren't any...","Não tem nenhum..."],
+["Please buy...","Por favor, compre..."],
+["a bottle of...","uma garrafa de..."],
+["two cans of...","duas latas de..."],
+["How much is it?","Quanto é?"],
+["Thank you, you're great!","Obrigado(a), você é demais!"]
+],
+"correct":[
+["We don't have no butter.",["We don't have any butter.","We do not have any butter.","We have no butter.","We don't have butter.","We do not have butter."],"Em inglês só se usa uma negação: don't... any ou have no."],
+["Please buy a bread.",["Please buy some bread.","Please buy bread.","Please buy a loaf of bread."],"Bread não se conta: não leva a."],
+["How much bananas do you want?",["How many bananas do you want?"],"Banana se conta: how many."],
+["There isn't any eggs.",["There aren't any eggs.","There are not any eggs.","There are no eggs.","There isn't any egg."],"Eggs é plural: there aren't."],
+["We have some rices.",["We have some rice.","We have rice."],"Rice não tem plural."],
+["There isn't some juice.",["There isn't any juice.","There is no juice.","There's no juice."],"Depois de isn't, use any."]
+],
+"change":[
+{
+"do":["Make it a \"no\" sentence.","Passe para a negativa."],
+"items":[
+["We have some cheese.",["We don't have any cheese.","We have no cheese.","We don't have cheese."]],
+["There is some sugar.",["There isn't any sugar.","There is no sugar."]],
+["There are some apples.",["There aren't any apples.","There are no apples."]]
+]
+},
+{
+"do":["Ask a question with How much or How many.","Faça uma pergunta com How much ou How many."],
+"items":[
+["You need six tomatoes.",["How many tomatoes do you need?","How many tomatoes do I need?"]],
+["They want some juice.",["How much juice do they want?"]],
+["We have two eggs.",["How many eggs do we have?","How many eggs do you have?"]]
+]
+}
+],
+"plan":[
+["What food is in your kitchen now?","Que comida há na sua cozinha agora?"],
+["What is not there?","O que está faltando?"],
+["How much or how many do you want?","Quanto ou quantos você quer?"],
+["Who reads the message?","Quem vai ler a mensagem?"]
+],
+"task":["Friends are coming for breakfast, and your roommate is at the store. Write a message: what you have, what you don't have, and what to buy.","Uns amigos vêm tomar café da manhã, e o seu colega de apartamento está na loja. Escreva uma mensagem: o que há, o que falta e o que comprar."],
+"length":[25,50],
+"use":["we have some","there isn't any","please buy","and","thank you"],
+"check":[
+["Is there some in your yes sentences?","Você usou some nas frases afirmativas?"],
+["Is there any after isn't, aren't and don't?","Depois de isn't, aren't e don't veio any?"],
+["Is there a number for things you can count?","Há um número para o que se pode contar?"],
+["Do bread, milk and rice have no s and no a?","Bread, milk e rice estão sem s e sem a?"],
+["Does the reader know what to buy?","Quem lê sabe o que comprar?"]
+],
+"sample":"Hi, Nick!\n\nWe have some coffee and a lot of bread, but there isn't any butter. There aren't any eggs.\n\nPlease buy six eggs, some cheese and orange juice. Don't eat the cheese in the car!\n\nThank you!",
+"samplePt":"Oi, Nick!\n\nTemos café e muito pão, mas não tem manteiga. Não tem ovos.\n\nPor favor, compre seis ovos, um pouco de queijo e suco de laranja. Não coma o queijo no carro!\n\nValeu!"
+},
+"conversations":[
+{
+"title":["Pizza on a busy night","Pizza numa noite corrida"],
+"partner":"sam",
+"name":"Pizza worker",
+"place":["You are on the phone with a pizza place. It is very busy tonight.","Você está ligando para uma pizzaria. Hoje o movimento está grande."],
+"goal":["Order two pizzas and two drinks, and ask the price.","Peça duas pizzas e duas bebidas e pergunte o preço."],
+"turns":[
+["Pizza House, hello! Yes? Yes?","Pizza House, alô! Sim? Pois não?",["Say hello and ask for two pizzas.","Diga alô e peça duas pizzas."],"Hello! Can I have two pizzas, please?","Alô! Pode me ver duas pizzas, por favor?"],
+["Two pizzas. Okay, which ones?","Duas pizzas. Certo, quais?",["Say what two pizzas you want.","Diga quais são as duas pizzas."],"One cheese pizza and one chicken pizza.","Uma de queijo e uma de frango."],
+["Good. And to drink?","Ótimo. E para beber?",["Order two drinks.","Peça duas bebidas."],"Two sodas, please.","Dois refrigerantes, por favor."],
+["Sorry, my radio is on. Two what?","Desculpe, meu rádio está ligado. Duas o quê?",["Say the drinks again.","Repita as bebidas."],"Two sodas, please. Two!","Dois refrigerantes, por favor. Dois!"],
+["Okay! Some hot sauce for one dollar?","Certo! Um molho picante por um dólar?",["Say no, thank you.","Diga que não, obrigado."],"No, thank you. No sauce for me.","Não, obrigado(a). Sem molho para mim."],
+["Okay, no sauce. Good!","Certo, sem molho. Beleza!",["Say okay and ask how much it is.","Diga que ok e pergunte quanto é."],"Okay. How much is it?","Ok. Quanto é?"],
+["It's nine dollars. Where do you live?","São nove dólares. Onde você mora?",["Say where you live: a number and a street.","Diga onde você mora: número e rua."],"Ten Park Street.","É na Park Street, número dez."],
+["Sorry? What street? What number?","Como? Que rua? Que número?",["Say it again, very slowly.","Repita bem devagar."],"Ten. Park. Street.","Park. Street. Dez."]
+],
+"end":["Got it! Thank you, and good night!","Anotado! Obrigado e boa noite!"]
+},
+{
+"title":["What's in the soup?","O que vai na sopa?"],
+"partner":"priya",
+"name":"Priya",
+"place":["You are in a lunch line in another country. The food is new for you.","Você está na fila do almoço em outro país. A comida é novidade para você."],
+"goal":["Find out what is in the food and order your lunch.","Descubra o que vai na comida e peça o seu almoço."],
+"turns":[
+["Hi! We have soup, pasta and chicken.","Oi! Temos sopa, massa e frango.",["Say hello and ask what is in the soup.","Diga oi e pergunte o que vai na sopa."],"Hi! What's in the soup?","Oi! O que vai na sopa?"],
+["Beans, carrots, tomatoes and some salt.","Feijão, cenoura, tomate e um pouco de sal.",["Ask what is in the pasta.","Pergunte o que vai na massa."],"And what's in the pasta?","E o que vai na massa?"],
+["A cream sauce with cheese and a little honey.","Um molho cremoso com queijo e um pouco de mel.",["Ask if there is any chicken in the soup.","Pergunte se tem frango na sopa."],"Is there any chicken in the soup?","Tem frango na sopa?"],
+["No, there isn't. What would you like?","Não, não tem. O que vai querer?",["Say what food you want.","Diga que comida você quer."],"I'd like the soup, please.","Eu quero a sopa, por favor."],
+["Okay, the soup. And a drink?","Certo, a sopa. E uma bebida?",["Ask for some orange juice.","Peça um suco de laranja."],"Can I have some orange juice, please?","Pode me ver um suco de laranja, por favor?"],
+["Sorry, no orange juice. Apple juice?","Desculpe, não tem de laranja. Suco de maçã?",["Say yes, or ask for water.","Aceite ou peça água."],"No, thank you. Some water, please.","Não, obrigado. Uma água, por favor."],
+["Okay! For here or to go?","Certo! É para comer aqui ou para levar?",["Say if it is for here or to go.","Diga se é para comer aqui ou para levar."],"For here, please.","Para comer aqui, por favor."],
+["Here you are. It's a very healthy meal!","Aqui está. É uma refeição bem saudável!",["Thank her and say something nice about the food.","Agradeça e diga algo legal sobre a comida."],"Thank you! It looks delicious.","Obrigado! Parece delicioso."]
+],
+"end":["You're welcome. Have a nice day!","De nada. Tenha um bom dia!"]
+}
+],
+"fluency":{
+"questions":[
+["What do you have for breakfast?","O que você come no café da manhã?","Coffee and some bread with butter.","Café e um pão com manteiga."],
+["What's a good drink on a hot day?","O que é bom de beber num dia quente?","Cold orange juice. It's delicious!","Suco de laranja gelado. É uma delícia!"],
+["Are you hungry?","Você está com fome?","Yes! I want a big sandwich.","Estou! Quero um sanduichão."],
+["Is there any chocolate in your house?","Tem chocolate na sua casa?","Yes! It's my chocolate.","Tem! O chocolate é meu."],
+["Are you a good chef?","Você cozinha bem?","Not really. But my eggs are yummy.","Nem tanto. Mas o meu ovo é gostoso."],
+["Pizza or burger?","Pizza ou hambúrguer?","Pizza! With cheese, please.","Pizza! Com queijo, por favor."],
+["How much sugar is in your coffee?","Quanto açúcar vai no seu café?","No sugar, and a little milk.","Açúcar nenhum, e um pouco de leite."],
+["What food is yummy but not healthy?","Que comida é gostosa, mas nada saudável?","Chocolate cookies! I love them.","Biscoito de chocolate! Eu amo."]
+],
+"talk":{
+"topic":["My perfect meal","Minha refeição perfeita"],
+"points":[
+["The food","A comida"],
+["The drink","A bebida"],
+["Where it is","Onde é"],
+["Who is at the table","Quem está à mesa"]
+],
+"useful":[
+["My perfect meal is...","Minha refeição perfeita é..."],
+["Not in a restaurant.","Não num restaurante."],
+["With some...","Com um pouco de..."],
+["It's delicious.","É uma delícia."],
+["There's one problem.","Tem um problema."]
+],
+"model":"I'm Marco, and my perfect meal isn't in a restaurant. It's in my little kitchen, with my two best friends. We have a big bowl of beans, some bread, a tomato salad and an egg. To drink, cold orange juice. It's simple, and it's delicious. But there's one problem: three hungry people, and only one egg. But it's my kitchen and my table. So it's my egg!",
+"modelPt":"Eu sou o Marco, e minha refeição perfeita não é num restaurante. É na minha cozinha pequena, com os meus dois melhores amigos. Tem uma tigelona de feijão, pão, salada de tomate e um ovo. Para beber, suco de laranja gelado. É simples e é uma delícia. Mas tem um problema: três pessoas com fome e um ovo só. Mas a cozinha é minha, a mesa é minha. Então o ovo é meu!"
+}
+},
 "speak":{
-"teen":{"task":"Order a snack and a drink at the school snack bar.","pt":"Peça um lanche e uma bebida na cantina da escola.","ask":["Hi! What can I get you?","Anything to drink with that?","For here or to go?"],"model":"Hi! Can I have some cheese bread, please? And I'd like some cold water. For here, please. How much is it? Here you are. Thanks!","askPt":["Oi! O que você vai querer?","Alguma coisa para beber?","Para comer aqui ou para levar?"],"modelPt":"Oi! Pode me dar um pão de queijo, por favor? E eu queria uma água gelada. Para comer aqui, por favor. Quanto é? Aqui está. Obrigada!"},
-"adult":{"task":"Order breakfast at a café near your hotel.","pt":"Peça o café da manhã num café perto do seu hotel.","ask":["Good morning! What would you like?","Coffee or tea?","Sugar and milk with that?"],"model":"Good morning! I'd like some eggs and bread, please. Coffee, please, with milk. No sugar, thanks. That's all. Can I pay with my phone?","askPt":["Bom dia! O que você gostaria?","Café ou chá?","Com açúcar e leite?"],"modelPt":"Bom dia! Eu queria ovos e pão, por favor. Café, por favor, com leite. Sem açúcar, obrigado. Só isso. Posso pagar com o celular?"},
+"teen":{
+"task":"Order a snack and a drink at the school snack bar.",
+"pt":"Peça um lanche e uma bebida na cantina da escola.",
+"ask":["Hi! What can I get you?","Anything to drink with that?","For here or to go?"],
+"model":"Hi! Can I have some cheese bread, please? And I'd like some cold water. For here, please. How much is it? Here you are. Thanks!",
+"askPt":["Oi! O que você vai querer?","Alguma coisa para beber?","Para comer aqui ou para levar?"],
+"modelPt":"Oi! Pode me dar um pão de queijo, por favor? E eu queria uma água gelada. Para comer aqui, por favor. Quanto é? Aqui está. Obrigada!"
+},
+"adult":{
+"task":"Order breakfast at a café near your hotel.",
+"pt":"Peça o café da manhã num café perto do seu hotel.",
+"ask":["Good morning! What would you like?","Coffee or tea?","Sugar and milk with that?"],
+"model":"Good morning! I'd like some eggs and bread, please. Coffee, please, with milk. No sugar, thanks. That's all. Can I pay with my phone?",
+"askPt":["Bom dia! O que você gostaria?","Café ou chá?","Com açúcar e leite?"],
+"modelPt":"Bom dia! Eu queria ovos e pão, por favor. Café, por favor, com leite. Sem açúcar, obrigado. Só isso. Posso pagar com o celular?"
+},
 "role":["a hungry customer","the person behind the counter","order breakfast, ask the price and pay"]
 },
-"write":["Write your order for a café.","Escreva seu pedido para um café.","Good morning! Can I have some chicken and a cup of tea, please? No sugar, no milk. And I'd like some bread for my dog. How much is it?","Bom dia! Pode me dar um pouco de frango e uma xícara de chá, por favor? Sem açúcar, sem leite. E eu queria um pouco de pão para o meu cachorro. Quanto é?"]
+"write":["Write your order for a café.","Escreva seu pedido para um café.","Good morning! Can I have some chicken and a cup of tea, please? No sugar, no milk. And I'd like some bread for my dog. How much is it?","Bom dia! Pode me dar um pouco de frango e uma xícara de chá, por favor? Sem açúcar, sem leite. E eu queria um pouco de pão para o meu cachorro. Quanto é?"],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"A fish and an orange",
+"voice":"nina",
+"sofar":["Three people want one umbrella: Victor, an old woman called Rosa, and a girl.","Três pessoas querem o mesmo guarda-chuva: o Victor, uma senhora chamada Rosa e uma menina."],
+"text":[
+["Rosa goes home with the pot. \"I want my umbrella!\" The girl doesn't go home. She sits in my chair and looks at the oranges.","A Rosa vai para casa com a panela. \"Quero o meu guarda-chuva!\" A menina não vai para casa. Ela se senta na minha cadeira e fica olhando as laranjas."],
+["\"Are you hungry?\"","\"Você está com fome?\""],
+["\"A bit. Very. Yes.\"","\"Um pouco. Muita. Estou.\""],
+["We go to Nick's little cafe, next to the office. Hmm, hot bread and hot cheese. So good!","Vamos até a lanchonete do Nick, ao lado do escritório. Hum, pão quente e queijo quente. Que delícia!"],
+["\"Can I have a chicken sandwich and an orange juice, please? And cookies? How many cookies can I have?\"","\"Pode me dar um sanduíche de frango e um suco de laranja, por favor? E cookies? Quantos cookies eu posso pegar?\""],
+["\"How much money do you have?\" I ask.","\"Quanto dinheiro você tem?\" eu pergunto."],
+["\"I don't have any money.\" And she looks at me.","\"Não tenho dinheiro.\" E ela olha para mim."],
+["The food is six dollars. It's my money, and this is my third day. The girl's name is Sofia, and she eats for two people.","A comida custa seis dólares. O dinheiro é meu, e este é o meu terceiro dia. O nome da menina é Sofia, e ela come por duas pessoas."],
+["We're back in the office. \"Okay, Sofia. What's your proof?\"","Voltamos ao escritório. \"Certo, Sofia. Qual é a sua prova?\""],
+["\"Open the umbrella. Look in it. You see a fish, a purple fish.\"","\"Abra o guarda-chuva. Olhe dentro. Você vê um peixe, um peixe roxo.\""],
+["I have the umbrella in my hands. \"Not in my office!\" It's Mrs. Stone.","Estou com o guarda-chuva nas mãos. \"No meu escritório, não!\" É a sra. Stone."],
+["\"It's my grandpa's umbrella! My grandpa is Paul Garcia.\"","\"É o guarda-chuva do meu avô! O meu avô é Paul Garcia.\""],
+["One orange falls. It goes under the table and out the door. Mrs. Stone doesn't look at it.","Uma laranja cai. Ela passa por baixo da mesa e sai pela porta. A sra. Stone nem olha para ela."]
+],
+"words":[
+["umbrella","guarda-chuva","a thing that you hold over your head in the rain"],
+["office","escritório, setor","a room where people work"],
+["purple fish","peixe roxo","a fish in a color between red and blue"],
+["third","terceiro","number three in order"],
+["grandpa's","do avô","of the father of your mother or father"],
+["cookies","biscoitos, cookies","small sweet things to eat"]
+],
+"quiz":[
+["Who pays for the food?",["Ella","Sofia","Nick"],"Quem paga a comida?",7],
+["What does Sofia not have?",["Money","A grandpa","A name"],"O que a Sofia não tem?",6],
+["What is in the umbrella, in Sofia's story?",["A purple fish","A yellow bird","A small photo"],"O que há dentro do guarda-chuva, segundo a Sofia?",9],
+["Why does Ella not open it?",["Mrs. Stone stops her","The umbrella is broken","Sofia takes it away"],"Por que a Ella não abre?",10],
+["When does the orange fall?",["After the grandpa's name","After the chicken sandwich","After Rosa goes home"],"Quando a laranja cai?",11]
+],
+"next":["Why is the name Paul Garcia so strange for Mrs. Stone?","Por que o nome Paul Garcia mexe tanto com a sra. Stone?"]
+}
 }

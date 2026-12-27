@@ -1,579 +1,766 @@
 {
-  "id": "c2-01",
-  "can": [
-    [
-      "sense the mood before you speak",
-      "sentir o clima antes de falar"
-    ],
-    [
-      "suggest and predict with fine shades of certainty",
-      "sugerir e prever com graus sutis de certeza"
-    ],
-    [
-      "handle a delicate person with tact",
-      "lidar com uma pessoa difícil com tato"
-    ]
-  ],
-  "words": [
-    [
-      "read the room",
-      "sentir o clima",
-      "He told a joke at a sad moment. He can't read the room.",
-      "notice how people feel before you act"
-    ],
-    [
-      "tread carefully",
-      "ir com cuidado, pisar em ovos",
-      "She's just lost the contract, so tread carefully.",
-      "act or speak with great care"
-    ],
-    [
-      "walk on eggshells",
-      "pisar em ovos",
-      "When Dad is stressed, we all walk on eggshells.",
-      "be very careful not to upset someone"
-    ],
-    [
-      "discreet",
-      "discreto",
-      "Be discreet. Nobody else knows she's leaving.",
-      "careful not to attract attention or share secrets"
-    ],
-    [
-      "tone-deaf",
-      "sem noção do momento",
-      "Sending a party invite during the layoffs was tone-deaf.",
-      "showing no sense of how others feel"
-    ],
-    [
-      "pick up on",
-      "perceber, captar",
-      "Kids pick up on tension even when adults whisper.",
-      "notice something that isn't said"
-    ],
-    [
-      "unspoken rule",
-      "regra não dita",
-      "It's an unspoken rule that nobody takes Ana's chair.",
-      "a rule everyone follows but nobody says"
-    ],
-    [
-      "the elephant in the room",
-      "o assunto que todo mundo evita",
-      "Money was the elephant in the room all through dinner.",
-      "an obvious problem nobody mentions"
-    ],
-    [
-      "gauge",
-      "avaliar, medir",
-      "I asked one small question to gauge her reaction.",
-      "judge or measure how someone feels"
-    ],
-    [
-      "undercurrent",
-      "clima por baixo dos panos",
-      "Everyone was polite, but there was an undercurrent of anger.",
-      "a hidden feeling under the surface"
-    ],
-    [
-      "defuse",
-      "desarmar (um conflito)",
-      "A quick apology can defuse an argument.",
-      "make a tense situation calmer"
-    ],
-    [
-      "smooth things over",
-      "colocar panos quentes",
-      "They had a fight, so I brought cake to smooth things over.",
-      "make people less angry after a problem"
-    ],
-    [
-      "put your foot in your mouth",
-      "dar um fora",
-      "I put my foot in my mouth and asked about her ex.",
-      "say something embarrassing by mistake"
-    ],
-    [
-      "overstep",
-      "passar dos limites",
-      "If you give her diet advice, you'll overstep. You're her neighbor, not her doctor.",
-      "do more than you have the right to do"
-    ],
-    [
-      "astute",
-      "sagaz, esperto, perspicaz",
-      "That was an astute question. It showed the real problem.",
-      "quick to understand people and situations"
-    ],
-    [
-      "perceptive",
-      "perspicaz",
-      "My perceptive aunt knew I was sad before I did.",
-      "good at noticing things others miss"
-    ],
-    [
-      "err on the side of caution",
-      "pecar pelo excesso de cuidado",
-      "Err on the side of caution and call her Mrs. Lima.",
-      "choose the safer option if unsure"
-    ],
-    [
-      "hold your tongue",
-      "segurar a língua",
-      "I wanted to complain, but I managed to hold my tongue.",
-      "stop yourself from saying something"
-    ],
-    [
-      "not mince words",
-      "não medir palavras",
-      "My coach doesn't mince words. If it's bad, she says so.",
-      "say things very directly"
-    ],
-    [
-      "play it by ear",
-      "ver na hora, improvisar",
-      "We don't have a plan, so let's play it by ear.",
-      "decide what to do as things happen"
-    ]
-  ],
-  "chunks": [
-    [
-      "You may well be right.",
-      "Pode muito bem ser que você tenha razão."
-    ],
-    [
-      "No harm in asking.",
-      "Não custa perguntar."
-    ],
-    [
-      "I'd have thought so.",
-      "Eu diria que sim."
-    ],
-    [
-      "I'd give it a day.",
-      "Eu esperaria um dia."
-    ],
-    [
-      "Let's play it by ear.",
-      "Vamos ver na hora."
-    ],
-    [
-      "I don't want to overstep, but...",
-      "Não quero me meter, mas..."
-    ],
-    [
-      "Did you pick up on that?",
-      "Você percebeu isso?"
-    ],
-    [
-      "Me and my big mouth.",
-      "Eu e minha boca grande."
-    ]
-  ],
-  "scene": {
-    "place": "The Blue Door Café, after closing. Clara wants to visit, and Arthur's sister June is coming for lunch tomorrow.",
-    "placePt": "O Blue Door Café, depois de fechar. A Clara quer visitar, e a June, irmã do Arthur, vem almoçar amanhã.",
-    "lines": [
-      [
-        "Grace",
-        "Right. June arrives at noon, and she thinks Clara's visit is a ghastly idea.",
-        ""
-      ],
-      [
-        "Nina",
-        "Did she actually say ghastly?",
-        ""
-      ],
-      [
-        "Grace",
-        "She said \"How lovely\" four times. I'd have thought that was clear.",
-        ""
-      ],
-      [
-        "Nina",
-        "Oh. So we tread carefully.",
-        ""
-      ],
-      [
-        "Grace",
-        "We walk on eggshells. Nobody says Clara, nobody says airport, nobody says 1987.",
-        ""
-      ],
-      [
-        "Nina",
-        "Grace, she's going to pick up on that. It'll be the elephant in the room.",
-        ""
-      ],
-      [
-        "Grace",
-        "It may well be. It's a large room.",
-        ""
-      ],
-      [
-        "Nina",
-        "We might as well put it on the menu. Soup of the day, and by the way, she's coming.",
-        ""
-      ],
-      [
-        "Grace",
-        "And that's why you're not doing the talking.",
-        ""
-      ],
-      [
-        "Nina",
-        "Me? I'm very discreet.",
-        ""
-      ],
-      [
-        "Grace",
-        "You told the postman about the visit.",
-        ""
-      ],
-      [
-        "Nina",
-        "He asked how I was!",
-        ""
-      ],
-      [
-        "Grace",
-        "Look, June doesn't mince words. She'll say something sharp, and you'll hold your tongue.",
-        ""
-      ],
-      [
-        "Nina",
-        "What if she's just scared? He waited all those years. Maybe she watched him do it.",
-        ""
-      ],
-      [
-        "Grace",
-        "...That's annoyingly perceptive.",
-        ""
-      ],
-      [
-        "Nina",
-        "So we don't defuse her. We ask her what he was like back then.",
-        ""
-      ],
-      [
-        "Grace",
-        "And if she cries?",
-        ""
-      ],
-      [
-        "Nina",
-        "Then we play it by ear. And you bring cake.",
-        ""
-      ],
-      [
-        "Grace",
-        "I'd have thought cake was tone-deaf.",
-        ""
-      ],
-      [
-        "Nina",
-        "Grace, it's her lemon cake. I asked Arthur. We may well survive.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What does Grace understand from June's \"How lovely\"?",
-        [
-          "June hates the idea.",
-          "June is delighted.",
-          "June didn't hear the news."
-        ],
-        ""
-      ],
-      [
-        "Why won't Grace let Nina do the talking?",
-        [
-          "Nina isn't very good at keeping quiet about it.",
-          "Nina's English isn't good enough.",
-          "June has asked to speak only to Grace."
-        ],
-        ""
-      ],
-      [
-        "What is Nina's idea for handling June?",
-        [
-          "Ask her about Arthur in those years",
-          "Avoid the subject completely",
-          "Print the news on the menu"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "may well, might as well, would have thought",
-    "en": "May well means something is quite likely. Might as well means there is no good reason not to do it. I'd have thought gives an opinion or a surprise politely.",
-    "pt": "May well quer dizer que algo é bem provável: She may well be right é \"pode muito bem ser que ela esteja certa\". Might as well é o nosso \"já que é assim, melhor fazer\": não há motivo para não fazer. I'd have thought serve para dar uma opinião ou mostrar surpresa com educação, como \"eu imaginava que\". Depois de may well e might as well vem o verbo sem to.",
-    "table": [
-      [
-        "It may well rain.",
-        "É bem capaz de chover."
-      ],
-      [
-        "We might as well start.",
-        "Já que estamos aqui, vamos começar."
-      ],
-      [
-        "I'd have thought she knew.",
-        "Eu imaginava que ela soubesse."
-      ],
-      [
-        "I wouldn't have thought it possible.",
-        "Eu não imaginava que fosse possível."
-      ],
-      [
-        "He may well have forgotten.",
-        "É bem possível que ele tenha esquecido."
-      ],
-      [
-        "You may as well tell me.",
-        "Pode me contar de uma vez."
-      ]
-    ],
-    "traps": [
-      [
-        "It can well be true.",
-        "It may well be true.",
-        "\"Pode bem ser\" não vira can well. Para dizer que é provável, use may well, might well ou could well."
-      ],
-      [
-        "They might as well to take a taxi.",
-        "They might as well take a taxi.",
-        "Depois de might as well o verbo vem sozinho, sem to."
-      ],
-      [
-        "I would thought it cost more.",
-        "I'd have thought it cost more.",
-        "Would não aceita o passado logo depois: é would have thought, com have mais o particípio. Na fala o have quase some, mas ele está lá."
-      ]
-    ],
-    "drills": [
-      [
-        "The last bus has gone, so we might as well ___.",
-        [
-          "walk",
-          "to walk",
-          "walking"
-        ]
-      ],
-      [
-        "Don't sell the tickets yet. The show may well ___ canceled.",
-        [
-          "be",
-          "being",
-          "been"
-        ]
-      ],
-      [
-        "I'd have ___ a doctor would know that.",
-        [
-          "thought",
-          "think",
-          "thinking"
-        ]
-      ],
-      [
-        "A: Will June be upset? B: She may ___ be.",
-        [
-          "well",
-          "good",
-          "much"
-        ]
-      ],
-      [
-        "It's already midnight. We might ___ well finish the job.",
-        [
-          "as",
-          "so",
-          "too"
-        ]
-      ],
-      [
-        "A: Is he coming? B: I wouldn't have ___ so.",
-        [
-          "thought",
-          "think",
-          "thinks"
-        ]
-      ],
-      [
-        "She isn't answering. She may well have ___ asleep.",
-        [
-          "fallen",
-          "fall",
-          "fell"
-        ]
-      ],
-      [
-        "I would ___ thought the café opened at eight.",
-        [
-          "have",
-          "has",
-          "having"
-        ]
-      ],
-      [
-        "You're here anyway. You may as well ___ down.",
-        [
-          "sit",
-          "sat",
-          "sitting"
-        ]
-      ],
-      [
-        "They ___ well win. They've trained all year.",
-        [
-          "may",
-          "can",
-          "must to"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Same words, new message",
-    "en": "Your voice decides what a word means. A falling, flat voice can turn good news into a complaint. A voice that jumps up and falls sounds pleased.",
-    "pt": "Em inglês, como em português, o tom muda tudo, mas o inglês costuma mexer mais a altura da voz. \"Interesting.\" dito baixo e reto pode soar como \"não gostei\". Já \"Interesting!\", com a voz subindo na primeira sílaba e depois caindo, mostra interesse de verdade. Não fale tudo no mesmo tom por timidez, porque isso soa como tédio.",
-    "pairs": [
-      [
-        "Fine.",
-        "Fine!"
-      ],
-      [
-        "Great.",
-        "Great!"
-      ],
-      [
-        "Interesting.",
-        "Interesting!"
-      ],
-      [
-        "Really.",
-        "Really?"
-      ],
-      [
-        "How lovely.",
-        "How lovely!"
-      ],
-      [
-        "Thank you.",
-        "Thank you!"
-      ]
-    ],
-    "say": [
-      "How lovely!",
-      "That's interesting! Tell me more.",
-      "Fine. If that's what you want.",
-      "Oh, great. It's raining again.",
-      "Really? I'd have thought you'd be thrilled!"
-    ],
-    "styles": [
-      "mood",
-      "mood"
-    ]
-  },
-  "story": {
-    "title": "Table nine",
-    "text": [
-      [
-        "This week's story comes from Mariam, 34, who plans big dinners in Accra. She says her real job isn't flowers or food. It's chairs. Who sits next to whom can save a wedding or sink it.",
-        ""
-      ],
-      [
-        "Mariam can read the room before there's anyone in it. She picks up on everything: the cousin who owes money, the boss who talks with his mouth full, the two neighbors at war over a mango tree. She's discreet, she keeps notes, and she always errs on the side of caution.",
-        ""
-      ],
-      [
-        "Last August she did a wedding dinner for a family with two sisters, Efua and Adwoa. Everyone in town knew they hadn't spoken in years. It was the unspoken rule: keep them apart, and never ask why. So Mariam put Efua at table one, by the band, and Adwoa at table nine, behind a very large plant.",
-        ""
-      ],
-      [
-        "Ten minutes into the soup, she felt an undercurrent. Adwoa kept looking across the room. Efua had stopped eating. Then both sisters stood up and walked straight toward Mariam, who seriously considered hiding behind the plant herself.",
-        ""
-      ],
-      [
-        "\"Who did this?\" said Efua. Mariam started to smooth things over. She said the tables were small, the plant was temporary, and nobody meant anything by it. Adwoa didn't mince words. \"We made up last Christmas,\" she said. \"We've waited months to sit together in front of these people, and you've put me in a bush.\"",
-        ""
-      ],
-      [
-        "Mariam moved two chairs and an uncle. The sisters laughed so loudly that the groom had to stop his speech. These days Mariam still draws her table plans carefully, but before she does, she makes one phone call and asks, very politely, who's friends now.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What does Mariam say her real job is about?",
-        [
-          "Where people sit",
-          "What people eat",
-          "Which flowers to buy"
-        ],
-        ""
-      ],
-      [
-        "Why did she separate the sisters?",
-        [
-          "She believed they were still not speaking.",
-          "One of them asked her to.",
-          "The tables were too small for both."
-        ],
-        ""
-      ],
-      [
-        "Why were the sisters annoyed?",
-        [
-          "They had made up and wanted to sit together.",
-          "The food arrived late.",
-          "The band was too loud for them."
-        ],
-        ""
-      ],
-      [
-        "What does Mariam do differently now?",
-        [
-          "She checks who is friends before planning.",
-          "She no longer uses plants.",
-          "She lets guests sit anywhere."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Your friend's parents are clearly in a bad mood, and your friends want to ask for a sleepover. Advise the group.",
-      "pt": "Os pais do seu amigo estão claramente de mau humor, e a turma quer pedir para dormir lá. Aconselhe o grupo.",
-      "ask": [
-        "How can you tell they're in a bad mood?",
-        "So should we ask them now or not?",
-        "What if they say something sharp to us?"
-      ],
-      "model": "Okay, read the room, guys. His mom hasn't looked up from her phone and his dad is washing a clean cup. I picked up on an undercurrent the second we walked in. If we ask now, they may well say no to everything until summer. I'd have thought that was obvious! We might as well help with the dishes first. It's not as if we have anywhere to be. Then, once his dad has put that poor cup down, we can ask one small, boring question to gauge how they feel. And Bruno, please hold your tongue about the broken lamp. That story can wait for another day. Let's play it by ear, and if it goes badly, I'll smooth things over with my famous pancakes."
-    },
-    "adult": {
-      "task": "A new coworker wants to ask your stressed boss for a week off today. Give advice.",
-      "pt": "Um colega novo quer pedir uma semana de folga ao seu chefe estressado hoje mesmo. Dê um conselho.",
-      "ask": [
-        "Is today a good day to ask her?",
-        "Is there an unspoken rule about this here?",
-        "What should I say when I go in?"
-      ],
-      "model": "I don't want to overstep, but I'd tread carefully today. She's just had a long call with head office, and we've all been walking on eggshells since. You may well get a no, simply because of the timing. There's also an unspoken rule here: nobody asks for anything before the monthly report is out. I'd have thought Thursday was much safer. When you go in, be direct, because she doesn't mince words herself. Tell her the dates and who'll cover you. If she seems tense, err on the side of caution and send an email instead. And whatever you do, don't mention that the last person who asked on a Monday is still waiting. That's the elephant in the room, and I'd rather not wake it."
-    },
-    "role": [
-      "someone who has to seat or manage a difficult guest",
-      "a worried host who wants to avoid the subject",
-      "agree on how to handle the guest and keep everybody calm"
-    ]
-  },
-  "write": [
-    "Write a message to a friend who is about to meet a difficult relative of their partner.",
-    "Escreva uma mensagem para um amigo que vai conhecer um parente difícil da pessoa com quem namora.",
-    "Big day! I've met her aunt, so here's a little help. She's very perceptive and says exactly what she thinks. She may well ask what you earn before the soup arrives. Smile and ask about her garden. Nobody ever mentions the neighbor's fence, so please don't. That fence has its own lawyer. If you put your foot in your mouth, don't try too hard to smooth things over. Laugh at yourself and pass the bread. I'd have thought you'd be fine. You're good with people, mostly. We might as well meet afterward, so you can tell me everything."
-  ]
+"id":"c2-01",
+"voices":{"wa":"nina","fm":"grace"},
+"can":[
+["sense the mood before you speak","sentir o clima antes de falar"],
+["suggest and predict with fine shades of certainty","sugerir e prever com graus sutis de certeza"],
+["handle a delicate person with tact","lidar com uma pessoa difícil com tato"]
+],
+"first":20,
+"words":[
+["read the room","sentir o clima","He told a joke at a sad moment. He can't read the room.","notice how people feel before you act","Ele contou uma piada num momento triste. Ele não sabe sentir o clima."],
+["tread carefully","ir com cuidado, pisar em ovos","She's just lost the contract, so tread carefully.","act or speak with great care","Ela acabou de perder o contrato, então vá com cuidado."],
+["walk on eggshells","pisar em ovos","When Dad is stressed, we all walk on eggshells.","be very careful not to upset someone","Quando o papai está estressado, a gente pisa em ovos."],
+["discreet","discreto","Be discreet. Nobody else knows she's leaving.","careful not to attract attention or share secrets","Seja discreto. Ninguém mais sabe que ela vai sair."],
+["tone-deaf","sem noção do momento","Sending a party invite during the layoffs was tone-deaf.","showing no sense of how others feel","Mandar convite de festa no meio das demissões foi muito sem noção."],
+["pick up on","perceber, captar","Kids pick up on tension even when adults whisper.","notice something that isn't said","As crianças percebem a tensão mesmo quando os adultos falam baixinho."],
+["unspoken rule","regra não dita","It's an unspoken rule that nobody takes Ana's chair.","a rule everyone follows but nobody says","É uma regra não dita que ninguém senta na cadeira da Ana."],
+["the elephant in the room","o assunto que todo mundo evita","Money was the elephant in the room all through dinner.","an obvious problem nobody mentions","Dinheiro foi o assunto que todo mundo evitou durante o jantar inteiro."],
+["gauge","avaliar, medir","I asked one small question to gauge her reaction.","judge or measure how someone feels","Fiz uma perguntinha para avaliar a reação dela."],
+["undercurrent","clima por baixo dos panos","Everyone was polite, but there was an undercurrent of anger.","a hidden feeling under the surface","Todo mundo foi educado, mas tinha uma raiva por baixo dos panos."],
+["defuse","desarmar (um conflito)","A quick apology can defuse an argument.","make a tense situation calmer","Um pedido de desculpa rápido pode desarmar uma discussão."],
+["smooth things over","colocar panos quentes","They had a fight, so I brought cake to smooth things over.","make people less angry after a problem","Eles brigaram, então eu levei um bolo para colocar panos quentes."],
+["put your foot in your mouth","dar um fora","I put my foot in my mouth and asked about her ex.","say something embarrassing by mistake","Eu dei um fora e perguntei sobre o ex dela."],
+["overstep","passar dos limites","If you give her diet advice, you'll overstep. You're her neighbor, not her doctor.","do more than you have the right to do","Se você der conselho de dieta para ela, vai passar dos limites. Você é vizinho dela, não médico."],
+["astute","sagaz, esperto, perspicaz","That was an astute question. It showed the real problem.","quick to understand people and situations","Essa foi uma pergunta muito sagaz. Ela mostrou qual era o verdadeiro problema."],
+["perceptive","perspicaz","My perceptive aunt knew I was sad before I did.","good at noticing things others miss","Minha tia perspicaz percebeu que eu estava triste antes de mim."],
+["err on the side of caution","pecar pelo excesso de cuidado","Err on the side of caution and call her Mrs. Lima.","choose the safer option if unsure","Peque pelo excesso de cuidado e chame ela de Sra. Lima."],
+["hold your tongue","segurar a língua","I wanted to complain, but I managed to hold my tongue.","stop yourself from saying something","Eu queria reclamar, mas consegui segurar a língua."],
+["not mince words","não medir palavras","My coach doesn't mince words. If it's bad, she says so.","say things very directly","Minha treinadora não mede palavras. Se está ruim, ela fala."],
+["play it by ear","ver na hora, improvisar","We don't have a plan, so let's play it by ear.","decide what to do as things happen","A gente não tem um plano, então vamos ver na hora."],
+["territory","território","The kitchen is Grandma's territory, so put that spatula down slowly.","an area someone sees as their own","A cozinha é território da vovó, então largue essa espátula bem devagar."],
+["sacred","sagrado","In this house, Sunday nap time is sacred. Even the dog whispers.","too important to be disturbed","Nesta casa, a hora da soneca de domingo é sagrada. Até o cachorro fala baixo."],
+["porch","varanda da frente","Leave your muddy boots out on the porch, please, not on Mom's rug.","a covered area at the front door","Deixe suas botas cheias de lama lá fora na varanda, por favor, não no tapete da mamãe."],
+["modest","modesto","Don't be so modest! You cooked for twelve people and nobody got sick.","not wanting to praise yourself","Não seja tão modesto! Você cozinhou para doze pessoas e ninguém passou mal."],
+["errand","tarefa na rua","Mom sent me on one quick errand, and it involves four stores and a cake.","a short trip to get or do something","A mamãe me mandou fazer uma tarefinha na rua, e ela envolve quatro lojas e um bolo."],
+["clear the table","tirar a mesa","If you cooked, sit down; the kids will clear the table.","take the dirty dishes away","Se você cozinhou, fique sentado; as crianças vão tirar a mesa."],
+["reunion","reunião de família","We only see Uncle Oscar at the family reunion, always in the same orange shirt.","a party where relatives meet again","A gente só vê o tio Oscar na reunião de família, sempre com a mesma camisa laranja."],
+["guardian","responsável legal","The form needs the signature of a parent or guardian, so your brother doesn't count.","an adult legally in charge of a child","O formulário precisa da assinatura de um dos pais ou do responsável legal, então a do seu irmão não vale."],
+["temper","gênio, pavio","Careful with Aunt Rosa: she has a sweet smile and a very short temper.","how easily someone gets angry","Cuidado com a tia Rosa: ela tem um sorriso doce e um pavio bem curto."],
+["uptight","tenso, travado","Why is your dad so uptight about which towel the guests use?","nervous and strict about small things","Por que seu pai é tão travado com a toalha que as visitas usam?"],
+["adoption","adoção","The adoption took two years, and we celebrate the day every June with pancakes.","legally making a child part of a family","A adoção levou dois anos, e todo mês de junho a gente comemora o dia com panquecas."],
+["walk in on","entrar e flagrar","Knock first, or you might walk in on Dad dancing with the mop.","enter and surprise someone doing something","Bata antes, ou você pode entrar e flagrar o papai dançando com o esfregão."],
+["ungrateful","ingrato","I don't want to sound ungrateful, but this is the fifth pair of socks.","not thankful for what you get","Não quero parecer ingrato, mas este é o quinto par de meias."],
+["truce","trégua","The two sisters called a truce until dessert, and then somebody mentioned the car.","an agreement to stop fighting for a while","As duas irmãs fizeram uma trégua até a sobremesa, e aí alguém falou do carro."],
+["inappropriate","inapropriado","Is it inappropriate to ask your host for the Wi-Fi password before saying hello?","not suitable for the situation","É inapropriado perguntar ao anfitrião a senha do Wi-Fi antes mesmo de dar oi?"],
+["residence","residência","Welcome to the Baker residence, where the cat decides who sits where.","a formal word for a home","Bem-vindo à residência dos Baker, onde o gato decide quem senta onde."],
+["cue","deixa, sinal","When my host starts yawning, that's my cue to find my jacket.","a signal that it is time to act","Quando meu anfitrião começa a bocejar, é a minha deixa para procurar o casaco."],
+["outstay your welcome","abusar da hospitalidade","Stay for lunch, but don't outstay your welcome and ask for breakfast too.","stay longer than people want you","Fique para o almoço, mas não vá abusar da hospitalidade e pedir o café da manhã também."],
+["rage","fúria","Grandpa flew into a rage because somebody had solved his crossword in pen.","sudden, violent anger","O vovô teve um ataque de fúria porque alguém tinha feito as palavras cruzadas dele de caneta."],
+["intimate","íntimo","It was meant to be an intimate dinner for four, and thirty cousins showed up.","small, private and close","Era para ser um jantar íntimo para quatro, e apareceram trinta primos."],
+["manipulative","manipulador","My little brother isn't sad, he's manipulative: watch the tears stop when he gets ice cream.","good at controlling people unfairly","Meu irmãozinho não está triste, ele é manipulador: veja as lágrimas pararem quando ele ganha sorvete."],
+["doorstep","degrau da porta","Somebody left a basket of lemons on our doorstep, with no note.","the step just outside the front door","Alguém deixou uma cesta de limões no degrau da nossa porta, sem nenhum bilhete."],
+["courtesy","cortesia, educação","At least have the courtesy to text if you're bringing three friends.","polite behavior that shows respect","Tenha pelo menos a cortesia de mandar mensagem se for trazer três amigos."],
+["take sides","tomar partido","I love you both, so I won't take sides about the air conditioner.","support one person against another","Amo vocês dois, então não vou tomar partido sobre o ar-condicionado."],
+["fond","apegado, afeiçoado","I've grown rather fond of your noisy parrot, even though it calls me Kevin.","liking someone or something warmly","Acabei ficando bem apegado ao seu papagaio barulhento, mesmo ele me chamando de Kevin."],
+["arrogant","arrogante","He's so arrogant that he corrected our grandmother's recipe at her own table.","thinking you are better than others","Ele é tão arrogante que corrigiu a receita da nossa avó na mesa dela."],
+["harmony","harmonia","For the sake of family harmony, nobody discusses who broke the blue vase.","peaceful agreement between people","Em nome da harmonia da família, ninguém comenta quem quebrou o vaso azul."],
+["foster","acolher temporariamente","We foster teenagers, so there's always one extra toothbrush and a lot of cereal.","care for a child who is not legally yours","A gente acolhe adolescentes temporariamente, então sempre tem uma escova de dentes a mais e muito cereal."],
+["paranoid","paranoico","Am I being paranoid, or does the whole table stop talking when I come back?","wrongly believing others are against you","Estou sendo paranoico, ou a mesa inteira para de falar quando eu volto?"],
+["ruffle a few feathers","incomodar algumas pessoas","Moving Christmas lunch to a restaurant is going to ruffle a few feathers.","annoy some people","Mudar o almoço de Natal para um restaurante vai incomodar algumas pessoas."],
+["ritual","ritual","Making pancakes in pajamas is our Saturday ritual, and visitors aren't excused.","something always done in the same way","Fazer panquecas de pijama é o nosso ritual de sábado, e as visitas não escapam."],
+["elder","mais velho","My elder sister still thinks she can tell me when to go to bed.","older, used for people in a family","Minha irmã mais velha ainda acha que pode me dizer a hora de ir para a cama."],
+["immature","imaturo","Hiding your cousin's shoes at thirty is immature. It's also very funny.","behaving like someone much younger","Esconder os sapatos do seu primo aos trinta anos é imaturo. Também é muito engraçado."],
+["strain","desgaste","Six weeks with my in-laws put a strain on our marriage and on the sofa.","pressure that damages something","Seis semanas com os meus sogros causaram um desgaste no nosso casamento e no sofá."],
+["conscious","consciente","I'm very conscious that I've eaten most of your cheese. I'll buy more.","aware of something","Estou bem consciente de que comi quase todo o seu queijo. Vou comprar mais."],
+["rub someone the wrong way","irritar sem querer","One joke about your host's cooking can rub someone the wrong way all week.","annoy someone, often without meaning to","Uma piada sobre a comida do anfitrião pode irritar sem querer a pessoa a semana inteira."],
+["inner","interior (de dentro)","My inner voice says go home, but my stomach says there's cake coming.","inside you and private","Minha voz interior diz para ir embora, mas meu estômago diz que vem bolo aí."],
+["mutual","mútuo","The feeling is mutual: your mom can't stand my hat, and I can't stand hers.","felt by both sides","O sentimento é mútuo: sua mãe não suporta meu chapéu, e eu não suporto o dela."],
+["insecure","inseguro","He asks ten times whether we liked his soup. He's just insecure.","not confident about yourself","Ele pergunta dez vezes se a gente gostou da sopa. Ele só é inseguro."],
+["caution","cautela","Approach the guest towels with caution; some of them are only for decoration.","great care to avoid trouble","Chegue perto das toalhas de visita com cautela; algumas são só de enfeite."],
+["contempt","desprezo","She looked at my instant coffee with pure contempt and put the kettle away.","the feeling that something is worthless","Ela olhou para o meu café solúvel com puro desprezo e guardou a chaleira."],
+["keep the peace","evitar briga","To keep the peace, Dad tells both aunts that their pie is the best.","stop people from fighting","Para evitar briga, o papai diz às duas tias que a torta de cada uma é a melhor."],
+["thoughtful","atencioso","How thoughtful of you to bring flowers! Shame about my allergy.","showing care for other people","Que atencioso da sua parte trazer flores! Pena a minha alergia."],
+["contrary","pelo contrário, oposto","You think I hate visitors? Quite the contrary, I've already made up your bed.","the opposite of what was said","Você acha que eu odeio visitas? Muito pelo contrário, já arrumei sua cama."],
+["kindly","com gentileza","Our neighbor kindly offered us her spare mattress, and her cat came with it.","in a friendly, generous way","Nossa vizinha, com gentileza, ofereceu um colchão extra, e o gato dela veio junto."],
+["delusional","iludido, delirante","If you think Grandma will let you pay for dinner, you're delusional.","believing things that are clearly not true","Se você acha que a vovó vai deixar você pagar o jantar, está iludido."],
+["manipulate","manipular","Don't try to manipulate me with that puppy face; you're still doing the dishes.","control someone in a clever, unfair way","Não tente me manipular com essa carinha de cachorrinho; a louça continua sendo sua."],
+["give someone the cold shoulder","dar um gelo","It's childish to give someone the cold shoulder over one missing slice of pie.","treat someone in an unfriendly way","É infantil dar um gelo em alguém por causa de um pedaço de torta que sumiu."],
+["the black sheep of the family","a ovelha negra da família","Being a vegetarian at a barbecue made me the black sheep of the family.","the one the relatives disapprove of","Ser vegetariano num churrasco me transformou na ovelha negra da família."]
+],
+"chunks":[
+["You may well be right.","Pode muito bem ser que você tenha razão."],
+["No harm in asking.","Não custa perguntar."],
+["I'd have thought so.","Eu diria que sim."],
+["I'd give it a day.","Eu esperaria um dia."],
+["Let's play it by ear.","Vamos ver na hora."],
+["I don't want to overstep, but...","Não quero me meter, mas..."],
+["Did you pick up on that?","Você percebeu isso?"],
+["Me and my big mouth.","Eu e minha boca grande."]
+],
+"scene":{
+"place":"The Blue Door Café, after closing. Clara wants to visit, and Arthur's sister June is coming for lunch tomorrow.",
+"placePt":"O Blue Door Café, depois de fechar. A Clara quer visitar, e a June, irmã do Arthur, vem almoçar amanhã.",
+"lines":[
+["Grace","Right. June arrives at noon, and she thinks Clara's visit is a ghastly idea.",""],
+["Nina","Did she actually say ghastly?",""],
+["Grace","She said \"How lovely\" four times. I'd have thought that was clear.",""],
+["Nina","Oh. So we tread carefully.",""],
+["Grace","We walk on eggshells. Nobody says Clara, nobody says airport, nobody says 1987.",""],
+["Nina","Grace, she's going to pick up on that. It'll be the elephant in the room.",""],
+["Grace","It may well be. It's a large room.",""],
+["Nina","We might as well put it on the menu. Soup of the day, and by the way, she's coming.",""],
+["Grace","And that's why you're not doing the talking.",""],
+["Nina","Me? I'm very discreet.",""],
+["Grace","You told the postman about the visit.",""],
+["Nina","He asked how I was!",""],
+["Grace","Look, June doesn't mince words. She'll say something sharp, and you'll hold your tongue.",""],
+["Nina","What if she's just scared? He waited all those years. Maybe she watched him do it.",""],
+["Grace","...That's annoyingly perceptive.",""],
+["Nina","So we don't defuse her. We ask her what he was like back then.",""],
+["Grace","And if she cries?",""],
+["Nina","Then we play it by ear. And you bring cake.",""],
+["Grace","I'd have thought cake was tone-deaf.",""],
+["Nina","Grace, it's her lemon cake. I asked Arthur. We may well survive.",""]
+],
+"quiz":[
+["What does Grace understand from June's \"How lovely\"?",["June hates the idea.","June is delighted.","June didn't hear the news."],""],
+["Why won't Grace let Nina do the talking?",["Nina isn't very good at keeping quiet about it.","Nina's English isn't good enough.","June has asked to speak only to Grace."],""],
+["What is Nina's idea for handling June?",["Ask her about Arthur in those years","Avoid the subject completely","Print the news on the menu"],""]
+]
+},
+"pattern":{
+"name":"may well, might as well, would have thought",
+"en":"May well means something is quite likely. Might as well means there is no good reason not to do it. I'd have thought gives an opinion or a surprise politely.",
+"pt":"May well quer dizer que algo é bem provável: She may well be right é \"pode muito bem ser que ela esteja certa\". Might as well é o nosso \"já que é assim, melhor fazer\": não há motivo para não fazer. I'd have thought serve para dar uma opinião ou mostrar surpresa com educação, como \"eu imaginava que\". Depois de may well e might as well vem o verbo sem to.",
+"table":[
+["It may well rain.","É bem capaz de chover."],
+["We might as well start.","Já que estamos aqui, vamos começar."],
+["I'd have thought she knew.","Eu imaginava que ela soubesse."],
+["I wouldn't have thought it possible.","Eu não imaginava que fosse possível."],
+["He may well have forgotten.","É bem possível que ele tenha esquecido."],
+["You may as well tell me.","Pode me contar de uma vez."]
+],
+"traps":[
+["It can well be true.","It may well be true.","\"Pode bem ser\" não vira can well. Para dizer que é provável, use may well, might well ou could well."],
+["They might as well to take a taxi.","They might as well take a taxi.","Depois de might as well o verbo vem sozinho, sem to."],
+["I would thought it cost more.","I'd have thought it cost more.","Would não aceita o passado logo depois: é would have thought, com have mais o particípio. Na fala o have quase some, mas ele está lá."]
+],
+"drills":[
+["The last bus has gone, so we might as well ___.",["walk","to walk","walking"]],
+["Don't sell the tickets yet. The show may well ___ canceled.",["be","being","been"]],
+["I'd have ___ a doctor would know that.",["thought","think","thinking"]],
+["A: Will June be upset? B: She may ___ be.",["well","good","much"]],
+["It's already midnight. We might ___ well finish the job.",["as","so","too"]],
+["A: Is he coming? B: I wouldn't have ___ so.",["thought","think","thinks"]],
+["She isn't answering. She may well have ___ asleep.",["fallen","fall","fell"]],
+["I would ___ thought the café opened at eight.",["have","has","having"]],
+["You're here anyway. You may as well ___ down.",["sit","sat","sitting"]],
+["They ___ well win. They've trained all year.",["may","can","must to"]]
+]
+},
+"grammar":[
+{
+"name":"With respect, I'm not entirely convinced",
+"en":"In English you can set the exact strength of a disagreement. Up to a point means partly yes. I'm not entirely convinced means probably not. I wouldn't go that far means you're exaggerating, and With respect warns that a firm no is coming.",
+"pt":"Em inglês, um I don't agree seco, no meio de um jantar em família, pode soar como porta batida. O normal é ceder um pouco e depois recuar: Up to a point é até certo ponto, I'm not entirely sure é não sei, não, e I wouldn't go that far é também não é para tanto. Cuidado com With respect: não é um elogio, é o aviso de que você vai discordar de verdade. Com a família de quem hospeda você, o tom suave vale mais que o argumento.",
+"table":[
+["I couldn't agree more.","Concordo plenamente."],
+["Up to a point, yes.","Até certo ponto, sim."],
+["I see what you mean, but he is only sixteen.","Entendo o que você quer dizer, mas ele só tem dezesseis anos."],
+["I'm not entirely sure that's fair.","Não sei se isso é muito justo."],
+["I wouldn't go that far.","Também não é para tanto."],
+["With respect, I'm not entirely convinced.","Com todo o respeito, não estou muito convencido disso."],
+["I'm afraid I have to disagree with you there.","Infelizmente, nesse ponto eu tenho que discordar."]
+],
+"traps":[
+["I'm not entirely agree.","I don't entirely agree.","Agree é verbo, não adjetivo. A negativa é com don't, não com am not."],
+["I wouldn't go so far away.","I wouldn't go that far.","A expressão é fixa: that far. So far away fala de distância de verdade."],
+["Until a point, you're right.","Up to a point, you're right.","Até certo ponto é up to a point. Until serve para tempo."]
+],
+"drills":[
+["A: Your uncle is the most selfish man alive. B: Oh, I wouldn't go that ___.",["far","long","much"]],
+["Up to a ___, I agree: teenagers need rules.",["point","part","limit"]],
+["With ___, Mrs. Novak, it's his home too.",["respect","respects","respectful"]],
+["I'm not entirely ___ that guests should do the dishes.",["convinced","convincing","convince"]],
+["I see what you ___, but she was only trying to help.",["mean","say","meaning"]],
+["A: Kids today have no manners. B: I'm not ___ I'd agree with that.",["sure","certainty","doubt"]],
+["I take your ___, but the porch is hardly inside the house.",["point","reason","tip"]],
+["A: We have to invite all thirty cousins. B: Do we, though? I'm not so ___.",["sure","safe","right"]],
+["I'm ___ I have to disagree there: he did knock before he walked in.",["afraid","fear","fearing"]],
+["You may be right, but I ___ rather not take sides.",["would","do","am"]],
+["I ___ entirely agree that the guest always gets the best chair.",["don't","am not","haven't"]],
+["A: A host should never ask a guest to leave. B: I couldn't agree ___. Some of them need telling!",["less","fewer","few"]]
+],
+"change":[
+{
+"do":["Soften the disagreement. Begin with: I'm not entirely sure...","Suavize a discordância. Comece com: I'm not entirely sure..."],
+"items":[
+["That's wrong.",["I'm not entirely sure that's right.","I'm not entirely sure you're right.","I'm not entirely sure that's true.","I'm not entirely sure I agree.","I'm not entirely sure that that's right.","I'm not entirely sure that's correct.","I'm not entirely sure that is correct."]],
+["He's lying.",["I'm not entirely sure he's telling the truth.","I'm not entirely sure he is telling the truth.","I'm not entirely sure that he's telling the truth.","I'm not entirely sure he's being honest.","I'm not entirely sure that he's being honest."]],
+["That's not fair.",["I'm not entirely sure that's fair.","I'm not entirely sure that that's fair."]]
+]
+},
+{
+"do":["Say it again with: I wouldn't say... that...","Diga de novo com: I wouldn't say... that..."],
+"items":[
+["She isn't very rude.",["I wouldn't say she's that rude.","I wouldn't say she is that rude.","I wouldn't say she is very rude.","I wouldn't say she's very rude.","I wouldn't say that she is that rude.","I wouldn't say that she is very rude.","I wouldn't say that she's that rude.","I wouldn't say that she's very rude.","I wouldn't say she's all that rude.","I wouldn't say she's so rude.","I wouldn't say that she's all that rude."]],
+["The house isn't very small.",["I wouldn't say the house is that small.","I wouldn't say the house is very small.","I wouldn't say that the house is that small.","I wouldn't say that the house is very small.","I wouldn't say the house is all that small.","I wouldn't say the house is so small.","I wouldn't say it's that small."]],
+["They aren't very strict.",["I wouldn't say they're that strict.","I wouldn't say that they're that strict.","I wouldn't say they are that strict.","I wouldn't say they are very strict.","I wouldn't say they're very strict.","I wouldn't say that they are that strict.","I wouldn't say that they are very strict.","I wouldn't say that they're very strict.","I wouldn't say they're all that strict.","I wouldn't say they're so strict.","I wouldn't say that they're all that strict."]]
+]
+}
+],
+"oral":{
+"do":["Disagree gently: I wouldn't say ... that...","Discorde com jeito: I wouldn't say ... that..."],
+"items":[
+["Your cousin Mike is so arrogant.","I wouldn't say he's that arrogant.","Eu não diria que ele é tão arrogante assim."],
+["My sister is so immature.","I wouldn't say she's that immature.","Eu não diria que ela é tão imatura assim."],
+["The new guy is so uptight.","I wouldn't say he's that uptight.","Eu não diria que ele é tão travado assim."],
+["Your parents are so old-fashioned.","I wouldn't say they're that old-fashioned.","Eu não diria que eles são tão antiquados assim."],
+["Dad is so paranoid.","I wouldn't say he's that paranoid.","Eu não diria que ele é tão paranoico assim."],
+["That man is so ungrateful.","I wouldn't say he's that ungrateful.","Eu não diria que ele é tão ingrato assim."],
+["Your aunt Rita is so insecure.","I wouldn't say she's that insecure.","Eu não diria que ela é tão insegura assim."],
+["My cousins are so manipulative.","I wouldn't say they're that manipulative.","Eu não diria que eles são tão manipuladores assim."]
+]
+}
+},
+{
+"name":"I would have liked to have seen her",
+"en":"These forms look back at plans and wishes that didn't happen. I would have liked to see her is a wish you had then. Was going to have finished and was to have been describe a plan that fell through. Must have been going to is your guess about what somebody was planning.",
+"pt":"Aqui você olha do presente para um plano ou desejo do passado que não deu em nada. I would have liked to see her é eu teria gostado de vê-la. Na fala muita gente dobra o have, would have liked to have seen, e o sentido é o mesmo. Was to have been é era para ter sido, um pouco formal, bom para casamentos e visitas que foram cancelados. Depois de to vem sempre have e particípio, nunca had: to have seen, não to had seen.",
+"table":[
+["I would have liked to see her.","Eu teria gostado de vê-la."],
+["I would have liked to have seen her.","Eu teria gostado de ter visto ela."],
+["I'd love to have been there.","Eu queria muito ter estado lá."],
+["Lunch was to have been at noon.","Era para o almoço ter sido ao meio-dia."],
+["He must have been going to knock.","Ele devia estar para bater na porta."],
+["We were going to have left by Sunday.","A gente já era para ter ido embora no domingo."],
+["She seems to have taken it personally.","Parece que ela levou para o lado pessoal."]
+],
+"traps":[
+["I would like to had seen it.","I would like to have seen it.","Depois de to o verbo fica na forma básica: have, nunca had."],
+["I would have liked meet your parents.","I would have liked to meet your parents.","Would have liked pede to antes do verbo seguinte."],
+["The party was to has been a surprise.","The party was to have been a surprise.","Era para ter sido: was to have been. Depois de to, nunca has."]
+],
+"drills":[
+["I'd have liked ___ your grandmother, but she left before we arrived.",["to meet","meeting with","to had met"]],
+["The reunion was to have ___ at Easter, but two aunts weren't speaking.",["been","be","being"]],
+["He's standing on the doorstep with flowers. He must have been going to ___.",["apologize","apologized","apologizing"]],
+["I would love to have ___ his face when she walked in.",["seen","saw","see"]],
+["A: Why are there two cakes? B: Mom must have ___ going to surprise us.",["been","be","being"]],
+["We were going to ___ cleared the table before they got back.",["have","had","has"]],
+["She would have preferred ___ in a hotel, but she didn't dare say so.",["to sleep","sleep","to slept"]],
+["The foster parents seem to have ___ the whole thing very calmly.",["taken","took","taking"]],
+["You ___ have liked to live with my aunt: dinner was at five, sharp.",["wouldn't","hadn't","didn't"]],
+["If the train had been on time, I would have ___ able to say goodbye.",["been","be","being"]],
+["The house was to have ___ to the eldest son, but the will said otherwise.",["gone","went","go"]],
+["I meant ___ you before we turned up, but my phone died.",["to have called","to had called","having calling"]]
+],
+"change":[
+{
+"do":["Look back with regret. Begin with: I would have liked...","Olhe para trás com pena. Comece com: I would have liked..."],
+"items":[
+["I wanted to see the garden, but I didn't.",["I would have liked to see the garden.","I would have liked to have seen the garden."]],
+["I wanted to stay longer, but I couldn't.",["I would have liked to stay longer.","I would have liked to have stayed longer."]],
+["I wanted to know the truth, but nobody told me.",["I would have liked to know the truth.","I would have liked to have known the truth."]]
+]
+},
+{
+"do":["It was planned, but it didn't happen. Use: was to have been.","Estava planejado, mas não aconteceu. Use: was to have been."],
+"items":[
+["They planned a small wedding, but it turned out huge.",["The wedding was to have been a small one.","It was to have been a small wedding.","The wedding was to have been small.","The wedding was to have been a small wedding."]],
+["They planned a short visit, but it lasted a month.",["The visit was to have been a short one.","It was to have been a short visit.","The visit was to have been short.","The visit was to have been a short visit."]],
+["The gift was supposed to be a secret, but everybody found out.",["The gift was to have been a secret.","It was to have been a secret."]]
+]
+}
+],
+"oral":{
+"do":["Say you missed it: I'd have liked to have...","Diga que perdeu e sente por isso: I'd have liked to have..."],
+"items":[
+["You didn't see the old house.","I'd have liked to have seen it.","Eu gostaria de ter visto a casa."],
+["You didn't try your aunt's pie.","I'd have liked to have tried it.","Eu gostaria de ter provado a torta."],
+["You didn't hear Grandpa's story.","I'd have liked to have heard it.","Eu gostaria de ter ouvido a história."],
+["You didn't meet the new baby girl.","I'd have liked to have met her.","Eu gostaria de ter conhecido a bebê."],
+["You didn't visit Mrs. Novak.","I'd have liked to have visited her.","Eu gostaria de ter visitado ela."],
+["You didn't read your mother's letter.","I'd have liked to have read it.","Eu gostaria de ter lido a carta."],
+["You didn't thank Mr. Baker.","I'd have liked to have thanked him.","Eu gostaria de ter agradecido a ele."],
+["You didn't attend the family reunion.","I'd have liked to have attended it.","Eu gostaria de ter ido ao encontro."]
+]
+}
+}
+],
+"sound":{
+"name":"Same words, new message",
+"en":"Your voice decides what a word means. A falling, flat voice can turn good news into a complaint. A voice that jumps up and falls sounds pleased.",
+"pt":"Em inglês, como em português, o tom muda tudo, mas o inglês costuma mexer mais a altura da voz. \"Interesting.\" dito baixo e reto pode soar como \"não gostei\". Já \"Interesting!\", com a voz subindo na primeira sílaba e depois caindo, mostra interesse de verdade. Não fale tudo no mesmo tom por timidez, porque isso soa como tédio.",
+"pairs":[
+["Fine.","Fine!"],
+["Great.","Great!"],
+["Interesting.","Interesting!"],
+["Really.","Really?"],
+["How lovely.","How lovely!"],
+["Thank you.","Thank you!"]
+],
+"say":["How lovely!","That's interesting! Tell me more.","Fine. If that's what you want.","Oh, great. It's raining again.","Really? I'd have thought you'd be thrilled!"],
+"styles":["mood","mood"]
+},
+"story":{
+"title":"Table nine",
+"text":[
+["This week's story comes from Mariam, 34, who plans big dinners in Accra. She says her real job isn't flowers or food. It's chairs. Who sits next to whom can save a wedding or sink it.",""],
+["Mariam can read the room before there's anyone in it. She picks up on everything: the cousin who owes money, the boss who talks with his mouth full, the two neighbors at war over a mango tree. She's discreet, she keeps notes, and she always errs on the side of caution.",""],
+["Last August she did a wedding dinner for a family with two sisters, Efua and Adwoa. Everyone in town knew they hadn't spoken in years. It was the unspoken rule: keep them apart, and never ask why. So Mariam put Efua at table one, by the band, and Adwoa at table nine, behind a very large plant.",""],
+["Ten minutes into the soup, she felt an undercurrent. Adwoa kept looking across the room. Efua had stopped eating. Then both sisters stood up and walked straight toward Mariam, who seriously considered hiding behind the plant herself.",""],
+["\"Who did this?\" said Efua. Mariam started to smooth things over. She said the tables were small, the plant was temporary, and nobody meant anything by it. Adwoa didn't mince words. \"We made up last Christmas,\" she said. \"We've waited months to sit together in front of these people, and you've put me in a bush.\"",""],
+["Mariam moved two chairs and an uncle. The sisters laughed so loudly that the groom had to stop his speech. These days Mariam still draws her table plans carefully, but before she does, she makes one phone call and asks, very politely, who's friends now.",""]
+],
+"quiz":[
+["What does Mariam say her real job is about?",["Where people sit","What people eat","Which flowers to buy"],""],
+["Why did she separate the sisters?",["She believed they were still not speaking.","One of them asked her to.","The tables were too small for both."],""],
+["Why were the sisters annoyed?",["They had made up and wanted to sit together.","The food arrived late.","The band was too loud for them."],""],
+["What does Mariam do differently now?",["She checks who is friends before planning.","She no longer uses plants.","She lets guests sit anywhere."],""]
+]
+},
+"listening":[
+{
+"kind":"video call with family",
+"title":"Two aunts and one room",
+"intro":["Nina, who lives in the US, gets a video call from her mother in Recife about the family reunion. Her mother clearly wants something. Find out what it is, and how the trouble started.","Nina, que mora nos EUA, recebe uma chamada de vídeo da mãe, em Recife, sobre a reunião de família. A mãe claramente quer alguma coisa. Descubra o que é e como a confusão começou."],
+"people":{"Nina":"nina","Mom":"priya"},
+"before":[
+["reunion","reunião de família, reencontro"],
+["cold shoulder","gelo, tratamento frio"],
+["truce","trégua"],
+["take sides","tomar partido"],
+["errand","coisa para resolver na rua"]
+],
+"lines":[
+["Mom","There she is! Are you eating properly? You look like somebody who's been having crackers for dinner, standing up, over the sink.",""],
+["Nina","Hi, Mom. I had a perfectly respectable dinner, sitting down and everything. What's up? It's not Sunday.",""],
+["Mom","Does a mother need a particular day now? I was passing the phone and I happened to think of you.",""],
+["Nina","You were passing the phone. And the phone just happened to call me.",""],
+["Mom","Something like that. How's the weather over there? Cold, I imagine. You must miss the warmth. The beach. The people who raised you.",""],
+["Nina","I'm coming in three weeks, Mom. I'll get plenty of warmth.",""],
+["Mom","Three weeks! Already. And your cousin Julia's coming too, did you know? All the way from Curitiba, on the night flight. Such a thoughtful girl. So easy.",""],
+["Nina","Julia's lovely, yes.",""],
+["Mom","Very flexible. She'd sleep anywhere, that child. A sofa, a hammock, the back of a truck. I've always said so.",""],
+["Nina","She's twenty-nine and she's a dentist. And where's she going to be sleeping, exactly?",""],
+["Mom","Oh, we'll sort something out. It's a big house. Well. Biggish, once everyone's in it. How's work? Is that man still microwaving fish?",""],
+["Nina","He's moved on to eggs. Mom, I've got about ten minutes. Is there something you're building up to?",""],
+["Mom","I wouldn't call it building up. I'm making conversation. For instance, your aunt Rosa's bought a new suitcase.",""],
+["Nina","Good for her.",""],
+["Mom","A small one. A one night suitcase. You could read something into that, if you were that sort of person.",""],
+["Nina","Mom, you've been watching too many detective shows.",""],
+["Mom","I've been watching your aunt, which is much more instructive. Yesterday she bought a timetable.",""],
+["Nina","Is Aunt Rosa only coming for one night? To the reunion? She organizes the reunion.",""],
+["Mom","She used to, yes. Twelve years with that notebook of hers, who's bringing what, who's sleeping where. This year your aunt Laura's doing the list.",""],
+["Nina","Since when? Aunt Rosa would have to be in the hospital before she'd hand over that list.",""],
+["Mom","Don't say hospital, she's perfectly well. She's just, let's say, a little reserved at the moment.",""],
+["Nina","Reserved with who?",""],
+["Mom","With whom. Nobody in particular.",""],
+["Nina","Mom.",""],
+["Mom","With your aunt Laura. All right. They're not speaking. Not one word since October.",""],
+["Nina","October! And you didn't tell me?",""],
+["Mom","I was hoping it'd blow over by itself. I've tried everything. I invited them both to lunch, and they talked to each other through the dog.",""],
+["Nina","You don't have a dog.",""],
+["Mom","I borrowed one. I thought it'd lighten the mood.",""],
+["Nina","And did it?",""],
+["Mom","The dog had a lovely time.",""],
+["Nina","Okay. And what's this got to do with Julia being so wonderfully flexible?",""],
+["Mom","Well, there are four bedrooms, and your grandmother's is sacred, nobody touches it. So one person has to share with Rosa.",""],
+["Nina","With the aunt who's giving everyone the cold shoulder.",""],
+["Mom","Not everyone. She's very fond of Julia. And Julia won't mind, if somebody she trusts explains it nicely.",""],
+["Nina","No. Oh, no. Absolutely not. That's not an errand I'm running.",""],
+["Mom","I would've asked her myself, but she'd think I was taking sides.",""],
+["Nina","Why would she think that? Are you taking sides?",""],
+["Mom","Certainly not.",""],
+["Nina","You're hiding behind a flowerpot, Mom. I can see it on the screen.",""],
+["Mom","I'm watering it. Don't change the subject. All you have to do is catch Julia at the bus station and mention it casually.",""],
+["Nina","So what were they fighting about in the first place?",""],
+["Mom","Oh, it's so silly. Somebody may have mentioned to Laura that Rosa found her rice, um, brave.",""],
+["Nina","Somebody.",""],
+["Mom","A person.",""],
+["Nina","Mom, was the person you?",""],
+["Mom","She did say brave! I would never invent a word like that. I just, possibly, passed it along.",""],
+["Nina","So you don't need a truce. You need to apologize.",""],
+["Mom","Up to a point.",""],
+["Nina","Up to what point?",""],
+["Mom","Up to the point where they find out. Which they haven't. Each one thinks the other started it.",""],
+["Nina","I'll make you a deal. You tell them on the first night, and I'll ask Julia.",""],
+["Mom","On the first night? With knives on the table?",""],
+["Nina","After we've cleared the table.",""],
+["Mom","You've become very hard since you moved away. All right. But you're sitting next to me.",""]
+],
+"gist":[
+["What does Nina's mother really want?",["Nina to persuade her cousin to share a room with an aunt.","Nina to organize the reunion in place of one of her aunts.","Nina to give up her own room so that an aunt can have it."],"O que a mãe da Nina realmente quer?"],
+["How did the quarrel begin?",["Her mother repeated a remark about one aunt's cooking.","One aunt took the guest list away from the other one.","Her mother invited one aunt to lunch and not the other."],"Como a briga começou?"]
+],
+"detail":[
+["How does Mom describe Julia?",["As a girl who can put up with any sleeping arrangement.","As a girl who is very particular about where she sleeps.","As a girl who hardly ever comes to see the family."],"Como a mãe descreve a Julia?",6,10],
+["What does the new suitcase suggest?",["That Aunt Rosa doesn't mean to stay long.","That Aunt Rosa is going on a longer trip.","That Aunt Rosa has to go to the hospital."],"O que a mala nova sugere?",12,19],
+["What happened at the lunch Mom gave?",["The two aunts spoke only by way of an animal.","The two aunts refused to sit down at the table.","The two aunts made up and then fell out again."],"O que aconteceu no almoço que a mãe ofereceu?",24,28],
+["Why can't someone simply have the fourth bedroom?",["It was the grandmother's, and it's left alone.","It has been promised to Julia since October.","It's where the dog has been sleeping."],"Por que ninguém pode simplesmente ficar com o quarto quarto?",31,37],
+["What did Rosa apparently say about Laura's rice?",["That it was brave.","That it was burnt.","That it was bland."],"O que a Rosa teria dito sobre o arroz da irmã?",41,46],
+["What deal do they make?",["Mom will confess, and Nina will talk to Julia.","Mom will talk to Julia, and Nina to the aunts.","Nina will share the room, and Mom will say sorry."],"Que acordo elas fazem?",47,54]
+],
+"catch":[
+[4,"You must miss"],
+[9,"going to be"],
+[19,"would have to"],
+[26,"hoping it'd"],
+[36,"would've asked her"],
+[46,"would never"]
+],
+"fast":[
+[11,"got about ten","gó-râ-baut-tén","O t de got vira um r rápido e se liga a about, e o t de about se junta com o t de ten."],
+[31,"got to do with","gó-ra-du-uif","O t de got vira um r rápido e to fica fraco, quase só um ã."],
+[36,"asked her","és-ter","O h de her não é pronunciado, e o k de asked praticamente some no grupo de consoantes."]
+],
+"talk":[
+["When people in your family want a favor, do they ask directly or work up to it? Give an example.","","My father never asks for anything directly. He starts by saying how handy I am with computers, which is already suspicious. Then he tells me a long story about a neighbor's printer. By the end, I'm apparently going over there on Saturday, and I'm meant to believe it was my own idea. It works every single time, I'm ashamed to say.",""],
+["Would you have accepted Nina's deal? How would you handle the two aunts?","","Not a chance. Asking Julia to share the room means doing my mother's dirty work. I'd tell Mom that I'm happy to stand next to her while she confesses, and that's all. If the aunts are still furious afterwards, I'd put both of them in that room together. Sooner or later one of them has to say good night.",""]
+]
+},
+{
+"kind":"audio guide",
+"title":"How to leave a house",
+"intro":["You're visiting an old family mansion with an audio guide in your ear. He explains the unwritten rules that guests had to follow. Find out what the lady of the house did about one particular visitor.","Você está visitando um antigo casarão de família com um audioguia no ouvido. Ele explica as regras não escritas que os convidados tinham de seguir. Descubra o que a dona da casa fez com um visitante específico."],
+"people":{"Guide":"george"},
+"before":[
+["drawing room","sala de visitas"],
+["calling card","cartão de visita (de antigamente)"],
+["outstay your welcome","ficar mais tempo do que deveria numa visita"],
+["porch","varanda da entrada"],
+["saucer","pires"]
+],
+"lines":[
+["Guide","Stop four. The drawing room. Come in, but do wipe your feet. You needn't, of course. It's a museum. The family would have noticed, that's all.",""],
+["Guide","Before we go any further, I have to ask. Have you just sat down? If it's the green armchair by the fire, please get up.",""],
+["Guide","There is a rope across it now. There was no rope in eighteen eighty-five, and there was no need for one.",""],
+["Guide","That was Mr. Carter's chair. It wasn't written down anywhere. There was no sign. A guest was simply expected to know.",""],
+["Guide","How? By looking. It's the chair with the best light, the footstool and the slight dent. Every house has one. I dare say yours does.",""],
+["Guide","A visitor who sat in it would not be told to move. That would have been rude. Instead, the whole family would remain standing.",""],
+["Guide","Smiling. Offering him things. Until something told the poor man that he'd walked into territory he didn't understand.",""],
+["Guide","Now turn towards the door. You'll see a silver tray on a small table. That's where your calling card went.",""],
+["Guide","You didn't just drop in. You left a card, you went home, and you waited. If a card came back within the week, you were welcome.",""],
+["Guide","If nothing came back, you were not. No quarrel, no explanation. Silence did the whole job, and it was considered the kindly way.",""],
+["Guide","Let us suppose your card was answered. You are now allowed to visit for fifteen minutes. Not sixteen.",""],
+["Guide","You keep your hat in your hand, to show that you aren't moving in. You speak of the weather, the garden and other people's health.",""],
+["Guide","You do not speak of money, or your own health, or anything with an opinion attached to it.",""],
+["Guide","And then you leave. Ah. That was the difficulty. Some people never do.",""],
+["Guide","Look at the portrait over the fireplace. The lady in dark blue is Mrs. Helen Carter, and she kept a diary.",""],
+["Guide","She was, by all accounts, a modest and patient woman. The diary suggests otherwise. It is full of rage, very neatly spelled.",""],
+["Guide","Most of the rage concerns a neighbor, a Mr. Stone, who called on Tuesdays and had no sense of time whatsoever.",""],
+["Guide","She yawned. He admired the carpet. She looked at the clock. He told her it was a handsome clock.",""],
+["Guide","Once, she had the maid bring his coat into the room. He thanked her and put it over his knees, because of the draft.",""],
+["Guide","She couldn't ask him to go. A hostess simply did not. To outstay your welcome was bad, but to mention it was far worse.",""],
+["Guide","So she invented a signal. Please look at the tea table. One cup, you'll notice, is upside down on its saucer.",""],
+["Guide","When Mrs. Carter turned a guest's cup over, the family knew what it meant. So, in time, did the whole street.",""],
+["Guide","It said: you've had your tea, you've had your say, and the porch is that way.",""],
+["Guide","On the second of May, she finally turned over Mr. Stone's cup. I'll read you what she wrote that night.",""],
+["Guide","He regarded it with great interest, turned it back again, and asked whether there might be a drop more.",""],
+["Guide","You may be thinking that he was slow. For years, historians thought so too. Poor, dull Mr. Stone.",""],
+["Guide","Then, in nineteen ninety-six, his own diary turned up in a box at a village sale. It has one line for that day.",""],
+["Guide","H. has turned my cup. I know perfectly well what it means. But it is so warm here, and there is nobody at home.",""],
+["Guide","Mrs. Carter never read that, of course. She would have liked to, I suspect. Or possibly not.",""],
+["Guide","Her last entry about him is dated twelve years later. It says: Tuesday. Mr. S. did not come. The clock is very loud.",""],
+["Guide","Well. When you're ready, please move on to stop five, the dining room. There is no hurry.",""],
+["Guide","No, really. We close at six, and I have no cup to turn over. I shall simply switch off the lights.",""]
+],
+"gist":[
+["What did Mrs. Carter invent?",["A silent way of telling guests that it was time to go.","A silent way of telling guests which chair was taken.","A silent way of telling neighbors they could come in."],"O que a sra. Carter inventou?"],
+["What does Mr. Stone's diary change?",["He understood her perfectly but was lonely.","He never noticed what she was trying to say.","He stayed on purpose because he disliked her."],"O que o diário do sr. Stone muda?"]
+],
+"detail":[
+["How did the family react to a guest in the wrong chair?",["They all stayed on their feet.","They asked him to change seats.","They put a rope across the chair."],"Como a família reagia a um convidado na cadeira errada?",1,6],
+["How did you know you weren't welcome?",["No card was sent back to you.","Your own card was returned to you.","A maid told you nobody was at home."],"Como você sabia que não era bem-vindo?",7,9],
+["Why did a visitor hold on to his hat?",["To show he didn't intend to stay.","To show he had money and manners.","To keep warm because of the draft."],"Por que o visitante ficava com o chapéu na mão?",10,13],
+["What happened when the maid brought the coat?",["Mr. Stone used it to make himself more comfortable.","Mr. Stone took the hint and said goodbye.","Mr. Stone complained that it wasn't his."],"O que aconteceu quando a criada trouxe o casaco?",14,19],
+["What did Mr. Stone do with the upturned cup?",["He turned it the right way up and asked for more.","He left it where it was and went on talking.","He took it home with him to show the neighbors."],"O que o sr. Stone fez com a xícara virada?",20,25],
+["What does Mrs. Carter's last entry about him suggest?",["That she missed him after all.","That she was glad to be rid of him.","That her clock needed repairing."],"O que a última anotação dela sobre ele sugere?",26,30]
+],
+"catch":[
+[0,"would have noticed"],
+[6,"that he'd"],
+[11,"that you aren't"],
+[18,"put it over"],
+[21,"did the whole"],
+[28,"liked to"]
+],
+"fast":[
+[5,"sat in it","sé-ti-nit","O George é britânico: o t de sat continua soando como t, se liga a in, e as três palavras saem grudadas."],
+[11,"hat in your hand","hé-ti-nier-hénd","Hat se liga a in, e your fica fraco, quase ier."],
+[18,"put it over","pu-ti-tou-va","Os dois t se ligam à vogal seguinte. Um americano os faria soar como um r rápido; o George, que é britânico, diz t."]
+],
+"talk":[
+["Is there a chair or a seat in your home that guests shouldn't take? How would they know?","","Although my grandmother denies it, the stool by the kitchen window is hers. There's no sign and no rope. The cushion is flat on one side, and that's your only warning. If a new boyfriend or girlfriend sits there, nobody says a word, but we all look at it. Some of them get the hint. The ones who don't aren't usually invited back.",""],
+["What's a polite way to tell a guest that it's time to go?","","In my house we start talking about tomorrow. Someone says they have to get up early, or asks whether the last bus has gone. It's not very subtle, but it gives the guest a way to leave as though it had been their idea. If that fails, my mother starts wrapping up cake for them to take home.",""]
+]
+}
+],
+"reading":{
+"kind":"opinion column",
+"title":"He is not your visitor",
+"voice":"priya",
+"text":[
+["HOUSE RULES, a weekly column by Susan Novak, on the things families do to one another with the best of intentions.",""],
+["Dear Susan, eight months ago my husband and I became foster parents to Danny, who is fifteen. He is funny, guarded and unbelievably tidy. My father comes to lunch every Sunday, as he has done since my mother died, and every Sunday he calls Danny 'your visitor.' 'Does your visitor want more potatoes?' He says it kindly. That's almost the worst part.",""],
+["I've let it go so far because Dad is seventy-four and lonely, and because I hate a scene at the table. My husband says I'm keeping the peace at a child's expense. My sister says Dad is simply old-fashioned and I mustn't ruffle any feathers. Danny says nothing whatsoever. He clears the table, thanks everyone for lunch and goes upstairs. Am I making too much of one word? Signed, Caught in the Middle.",""],
+["Dear Caught, no. You're making rather too little of it. One word, said once, is a slip. Said thirty Sundays running, at your own table, it's a position. It tells Danny that the oldest person in the house regards him as temporary. A boy who has already been moved from one home to another won't need it explained. He'll have caught the meaning on the first afternoon.",""],
+["You've described a child who is extraordinarily polite. Please don't read that as a sign that all is well. Visitors are polite. They clear plates, they say thank you, they take care not to outstay their welcome. A son slams a door now and then, complains about the potatoes and leaves a wet towel on the floor. When Danny starts to be slightly annoying, open a bag of chips and celebrate.",""],
+["As for your sister, I don't doubt that your father is old-fashioned. So was my own grandmother, who managed to call my husband 'that young man' until he was forty-six and going gray. We laughed about it. But my husband was a grown adult with a home of his own to go to. He could afford to find it charming. Danny can't, because the home in question is the one he's trying to believe in.",""],
+["Now, your father. I wouldn't go so far as to call him cruel. I suspect he's frightened. He lost his wife, his Sundays are the fixed point of his week, and into them walks a tall stranger who sits, I'd bet, somewhere near your mother's old chair. Some elders guard their territory with rage and a bad temper. Others do it with exquisite courtesy, which is much harder to object to.",""],
+["So don't object at lunch. Correcting him in front of Danny would turn the boy into the subject of a quarrel, and he'd probably conclude that he was the cause of it. Go to your father's house on a weekday instead. Leave your sister out of it. Don't open with 'You've been rubbing us all the wrong way.' Open with the truth: that you need him, and that Danny needs him to get one thing right.",""],
+["Then be exact. 'His name is Danny. He isn't visiting. I don't know how long the law will let us have him, but while he's with us, he lives here.' Don't soften the last part into a request. You can be as gentle as you like about your father's feelings and still be completely firm about his vocabulary. If he says you're being uptight, agree cheerfully and repeat the sentence.",""],
+["He'll very likely want to know what he's supposed to call the boy. 'Grandson' may be more than either of them can manage, and forcing it would be a ritual without any meaning behind it. 'Danny' will do beautifully. It has the advantage of being his name.",""],
+["I can hear you objecting that you shouldn't have to coax a grown man into ordinary courtesy. You're right, you shouldn't. It would be far more satisfying to be magnificently angry, and you've probably composed the speech already, somewhere between the roast and the dessert. Keep it. Read it to your husband, who will enjoy it. But your aim isn't to win a Sunday. It's for Danny to have, five years from now, an old man who saves him the crossword.",""],
+["Give your father something to do as well. People who feel pushed aside rarely improve by being told off; they improve by becoming necessary. Can he teach Danny to drive around an empty parking lot, or to repair the porch step, or to lose at checkers without sulking? Ask him for help. Don't announce that it's for their relationship. Nothing kills harmony faster than announcing it.",""],
+["If nothing changes after a few weeks, you'll have to take sides, and you already know which one. Lunch can move to every other week, and you can tell your father why. He may give you the cold shoulder for a while. You may find yourself cast as the black sheep of the family by a sister who has never had to choose. Bear it. Adults recover from being offended far better than children recover from being unwanted.",""],
+["One more thing, and it's the one I'd do tonight. Don't assume Danny's silence means he hasn't noticed, or that he'd like you to say nothing. Catch him while you're both doing something dull, the dishes, say, and tell him: 'I've heard what Grandpa calls you. I don't like it, and I'm dealing with it.' He doesn't have to answer. He only has to know that someone in the room was listening.",""],
+["There was one more line at the bottom of your letter, which you'd nearly crossed out: Danny still keeps his sneakers in a bag beside his bed rather than on the rack by the front door. I'm glad you didn't. It's the most important sentence you wrote. Don't move the sneakers. Fix Sunday, and then wait. The day you trip over them on the doorstep, write and tell me.",""]
+],
+"before":[
+["foster parents","pais acolhedores (de uma criança)"],
+["keep the peace","evitar briga, manter a paz"],
+["ruffle feathers","incomodar, causar mal-estar"],
+["outstay your welcome","ficar além da conta na casa dos outros"],
+["take sides","tomar partido"],
+["give someone the cold shoulder","tratar alguém com frieza"]
+],
+"gist":[
+["What is the columnist's main advice?",["Act firmly, but speak to the father in private.","Wait until the father gets used to the boy.","Challenge the father the next time he says it."],"Qual é o principal conselho da colunista?"],
+["How does Susan Novak see the father?",["As someone more afraid than unkind","As someone deliberately cruel to the boy","As someone too old to understand anything"],"Como Susan Novak enxerga o pai?"]
+],
+"detail":[
+["Why has the writer said nothing to her father so far?",["She pities him and dislikes open conflict.","Her husband asked her to be patient with him.","Danny has begged her not to mention it."],"Por que a autora da carta não disse nada ao pai até agora?",2],
+["Why isn't Danny's good behavior reassuring to the columnist?",["It is how a guest behaves, not a son.","It suggests that he is hiding something he broke.","It shows that he is afraid of her husband."],"Por que o bom comportamento do Danny não tranquiliza a colunista?",4],
+["Why could the columnist's husband laugh off 'that young man'?",["His place in the world did not depend on it.","He knew the grandmother was only joking.","He had heard it only once or twice."],"Por que o marido da colunista podia rir do 'aquele rapaz'?",5],
+["What does she suggest may lie behind the father's word?",["He feels his Sundays are being taken from him.","He thinks foster children should live elsewhere.","He cannot remember the names of young people."],"O que ela sugere que pode estar por trás da palavra usada pelo pai?",6],
+["Why not correct the father during lunch?",["Danny might believe he had caused a fight.","The father would stop coming that same day.","The sister would immediately take his side."],"Por que não corrigir o pai durante o almoço?",7],
+["When the columnist says of 'Danny', 'It has the advantage of being his name', what is her tone?",["Dry: nothing more complicated is required.","Doubtful: the name may not be enough.","Apologetic: she cannot think of a better word."],"Quando a colunista diz sobre 'Danny' que 'tem a vantagem de ser o nome dele', qual é o tom?",9],
+["What is the point of asking the father to teach Danny something?",["To let him feel needed without making a speech of it","To keep Danny busy and away from the lunch table","To test whether the father can be trusted alone"],"Para que pedir ao pai que ensine alguma coisa ao Danny?",11]
+],
+"truth":[
+["The writer's mother is no longer alive.","","true","The letter says the father has come every Sunday since her mother died."],
+["The columnist believes the sister's explanation excuses the father.","","false","She accepts that he may be old-fashioned but says Danny cannot afford to find it charming."],
+["Danny lived in more than two other homes before this one.","","not said","We only read that he has been moved from one home to another; no number is given."],
+["The writer almost left out the detail about the sneakers.","","true","It is a line she nearly crossed out."],
+["The columnist wants the Sunday lunches to stop for good.","","false","If nothing changes, they can move to every other week."]
+],
+"guess":[
+["guarded",1,["careful not to show what he feels","protected by a police officer","worried about other people's safety"]],
+["a slip",3,["a small mistake made by accident","a deliberate insult to someone","a short and private conversation"]],
+["sulking",11,["being silently annoyed about something","cheating so that nobody can notice","laughing loudly at your own mistakes"]],
+["cast as",12,["given the role of","thrown out of","chosen instead of"]]
+],
+"talk":[
+["Is it ever right to stay silent to keep the peace at a family table?","","Up to a point, yes. If my uncle says something silly about soccer, I let it go, because nobody gets hurt. It's different when the words are aimed at someone who can't answer back, like a child or a new girlfriend. Then keeping quiet isn't neutral. I wouldn't necessarily start a fight, though. I'd probably talk to him afterwards, on his own.",""],
+["What makes you feel like a visitor in someone's house, and what makes you feel at home?","","Funnily enough, being treated too well makes me feel like a visitor. If they bring out the best plates and won't let me touch anything, I sit there as stiff as a board. I relax the moment somebody asks me to do something ordinary, like chop an onion or answer the door. It's as if they've decided I'm not an event anymore.",""]
+]
+},
+"writing":{
+"kind":"formal email",
+"title":["Asking a host family to bend a rule","Pedir a uma família anfitriã para flexibilizar uma regra"],
+"situation":["Julia is spending a year with the Turner family. No calls are allowed after ten, and that is the only time she can talk to her mother. She writes to Mrs. Turner.","A Julia está passando um ano com a família Turner. Não se pode fazer ligações depois das dez, e esse é o único horário em que ela consegue falar com a mãe. Ela escreve para a sra. Turner."],
+"model":[
+["Open warmly, with something only this family did.","Comece com carinho, citando algo que só essa família fez.","Dear Mrs. Turner, I've been putting off this email for a week, mostly because I didn't want it to sound like a complaint. It isn't one. I've never felt less like a paying guest: you remember that I can't stand olives, and Mr. Turner now says \"bom dia\" with real conviction, usually at night."],
+["Name the rule, show you understand it, then explain the problem.","Cite a regra, mostre que entende o motivo e só então explique o problema.","What I'd like to ask about is the rule that phones go quiet after ten. I can see why you have it, and I'd want it too if my bedroom were next to mine. The trouble is the clock. My mother is a nurse who works nights, and the one moment when we're both awake and free is around eleven on Sunday, your time."],
+["Suggest a solution with clear limits and a plan B.","Proponha uma solução com limites claros e um plano B.","Would you consider letting me take that one call out on the porch? I'd close the door behind me, wear my earbuds, keep it to half an hour and use what your husband calls my library voice. If sound carries more than I think, I could sit in the laundry room instead, which I doubt anyone has ever described as glamorous."],
+["Make it easy to refuse and propose a moment to talk.","Deixe a porta aberta para um não e proponha um momento para conversar.","Please don't feel you have to say yes. You've had students before, and you may well know something about that porch that I don't. If the answer is no, I'll find another way, and there'll be no long faces at breakfast. Could we talk it over one evening this week, perhaps while I clear the table? With warm thanks, and a promise to oil the porch swing either way, Julia"]
+],
+"modelPt":"",
+"phrases":[
+["I've been meaning to ask you about...","Faz um tempo que quero perguntar sobre..."],
+["I can see why you have that rule.","Entendo o motivo dessa regra."],
+["The only difficulty is that...","A única dificuldade é que..."],
+["Would you consider letting me...?","Vocês considerariam me deixar...?"],
+["I'd make sure that...","Eu cuidaria para que..."],
+["If that doesn't suit you, I could...","Se isso não for bom para vocês, eu poderia..."],
+["Please don't feel you have to say yes.","Não se sintam na obrigação de dizer sim."],
+["Could we talk it over...?","Podemos conversar sobre isso...?"]
+],
+"correct":[
+["I would appreciate if you could think about it.",["I would appreciate it if you could think about it."],"Depois de appreciate vem it antes de if: I would appreciate it if..."],
+["I'm living with you since September.",["I've been living with you since September.","I have lived with you since September."],"Algo que começou no passado e continua pede present perfect."],
+["My mother asked me that I ask you first.",["My mother asked me to ask you first.","My mother asked that I ask you first.","My mother told me to ask you first."],"Com ask, o pedido vem com to: asked me to ask."],
+["I don't want to give you any troubles.",["I don't want to give you any trouble.","I don't want to cause you any trouble.","I don't want to give you any problems.","I don't want to cause you any problems."],"Trouble, no sentido de incômodo, não tem plural."],
+["Thank you for receive me in your home.",["Thank you for receiving me in your home.","Thank you for having me in your home.","Thank you for welcoming me into your home.","Thank you for welcoming me in your home.","Thank you for receiving me into your home."],"Depois de for, o verbo leva -ing."],
+["Please let me explain you the problem.",["Please let me explain the problem to you.","Please let me explain the problem.","Please let me explain to you the problem."],"Explain não aceita a pessoa direto: explain something to someone."]
+],
+"change":[
+{
+"do":["Make the request more formal. Start with: I was wondering if...","Deixe o pedido mais formal. Comece com: I was wondering if..."],
+"items":[
+["Can I move to another room?",["I was wondering if I could move to another room.","I was wondering if I might move to another room.","I was wondering if I could possibly move to another room.","I was wondering if it would be possible to move to another room."]],
+["Can we have dinner a little later?",["I was wondering if we could have dinner a little later.","I was wondering if we might have dinner a little later.","I was wondering if we could possibly have dinner a little later.","I was wondering if it would be possible to have dinner a little later."]],
+["Can I invite a friend on Saturday?",["I was wondering if I could invite a friend on Saturday.","I was wondering if I could invite a friend over on Saturday.","I was wondering if I might invite a friend on Saturday.","I was wondering if I might invite a friend over on Saturday.","I was wondering if I could possibly invite a friend on Saturday.","I was wondering if it would be possible to invite a friend on Saturday."]]
+]
+},
+{
+"do":["Say what you regret. Start with: I would have liked to...","Diga o que você lamenta. Comece com: I would have liked to..."],
+"items":[
+["I didn't ask you in person.",["I would have liked to ask you in person.","I would have liked to have asked you in person."]],
+["I didn't thank you properly.",["I would have liked to thank you properly.","I would have liked to have thanked you properly."]],
+["I didn't meet your daughter.",["I would have liked to meet your daughter.","I would have liked to have met your daughter."]]
+]
+}
+],
+"plan":[
+["What has the family done for you that you can thank them for?","O que a família fez por você que merece um agradecimento?"],
+["Why does the rule or habit exist, from their side?","Do ponto de vista deles, por que essa regra ou esse costume existe?"],
+["What exactly are you asking for, how often and for how long?","O que exatamente você está pedindo, com que frequência e por quanto tempo?"],
+["What will you offer in return, and what is your plan B?","O que você oferece em troca, e qual é o seu plano B?"]
+],
+"task":["You're staying with a host family. Dinner is at six sharp, but your new evening class ends at six thirty. Write to your hosts and ask for a change without sounding ungrateful.","Você está hospedado com uma família. O jantar é às seis em ponto, mas a sua nova aula noturna termina às seis e meia. Escreva aos anfitriões pedindo uma mudança sem parecer ingrato."],
+"length":[220,300],
+"use":["I can see why","Would you","If","I could","thank"],
+"check":[
+["Is the thank-you specific, or could it go to any family?","O agradecimento é específico ou serviria para qualquer família?"],
+["Do you explain their side before yours becomes a demand?","Você mostra o lado deles antes que o seu vire exigência?"],
+["Is the request one clear question with a time or a day?","O pedido é uma pergunta clara, com horário ou dia?"],
+["Can they say no without feeling rude?","Eles podem dizer não sem parecer mal-educados?"],
+["Is it polite without sounding like a letter from a bank?","Está educado sem parecer uma carta de banco?"]
+],
+"sample":"Dear Mr. and Mrs. Parker,\n\nI wanted to put this in writing so that you have time to think, rather than springing it on you over the soup. First of all, thank you. I arrived expecting to be a polite stranger for six months, and within a week I'd been handed my own mug and drawn into an argument about how to load the dishwasher.\n\nMy difficulty is a happy one. I've been offered a place in a pottery class on Tuesdays and Thursdays, which finishes at half past six. I can see why dinner is at six: it's the one hour when everybody is home, and I wouldn't want to be the reason it moved.\n\nWould you mind if I ate a little later on those two evenings? You wouldn't have to cook anything separately. If you could leave a plate in the fridge, I could warm it up, eat it while you're still around and wash all the dishes afterwards. I'd also gladly cook for everyone on Sundays, provided that nobody expects more than rice, beans and one brave experiment.\n\nIf this would upset the rhythm of the house, please just tell me. There is a morning class in the spring, and I'd survive the wait. You know your family far better than I do, and I would hate to ruffle any feathers for the sake of a lopsided bowl, although I should warn you that you're likely to receive one for your birthday.\n\nWarm wishes,\nPedro",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The night before the homestay","Na véspera da casa de família"],
+"partner":"george",
+"name":"George",
+"place":["It's the night before your homestay. George, your host, is on a video call, being extremely polite.","É a véspera da sua estadia numa casa de família. George, o anfitrião, está numa chamada de vídeo, educadíssimo."],
+"goal":["Find out the house rules by catching the hints and checking them tactfully.","Descubra as regras da casa pegando as indiretas e confirmando com tato."],
+"swap":["Greet your guest warmly. Say you can't wait, and invite any questions.","Say any time is fine, but supper at seven gets cold while you wait.","Agree. Say the room is your mother's old sewing room, and she's relaxed about it.","Mention the corner clock. Winding it is allowed, but nobody has done it since 2011.","Say they can shower any time, and praise your hot water, which runs out.","Say after eight is best. Earlier, the bathroom is your daughter's, by agreement.","Say shoes don't bother you. Mention your huge decorative basket by the door, full of them.","Refuse any help from a guest. Hint that the dog loves whoever clears the table.","Say bring nothing, but hint that something sweet would be welcome. Wish a good trip."],
+"turns":[
+["Hello, there you are! We're so looking forward to tomorrow. Do ask anything you like, we're terribly easygoing here.","",["Thank him and ask when it'd be best to arrive.",""],"That's really kind of you, thank you. I was wondering when it'd suit you best for me to turn up.",""],
+["Oh, any time at all. Supper's at seven, and we do tend to wait for people, so the food gets rather cold. So does my wife.","",["Check tactfully what he's really telling you about time.",""],"So would it be fair to say that getting there comfortably before seven would be the kind thing to do?",""],
+["One could put it like that. Now, your room's all ready. It's my mother's old sewing room. She's very relaxed about people using it.","",["Pick up on the hint and ask if anything in there is best left alone.",""],"That's generous of her. Is there anything in there she'd rather I didn't touch?",""],
+["Well, since you mention it, the clock in the corner. Nobody's forbidden to wind it. It's just that nobody has since 2011.","",["Promise to leave it alone without making things awkward.",""],"Then far be it from me to break such a fine record. I'll admire it from a respectful distance.",""],
+["How thoughtful. As for the mornings, do feel free to shower whenever you like. Our hot water's a marvelous thing while it lasts.","",["Ask when it'd suit the family for you to shower.",""],"And while it lasts, who usually gets to enjoy it? I'd hate to get in anybody's way.",""],
+["Since you ask, anything after eight is lovely. Before that, my daughter regards the bathroom as her own territory. We've signed a truce.","",["React with a light touch and ask about shoes.",""],"I wouldn't dream of breaking a truce. What about shoes, by the way? On or off indoors?",""],
+["Shoes! We don't mind in the slightest. You'll notice a very large basket by the front door, purely for decoration, full of shoes.","",["Show you've got the message, then offer to help around the house.",""],"Then mine will be helping to decorate it. And please tell me how I can make myself useful while I'm there.",""],
+["Oh, you mustn't lift a finger, you're our guest. Mind you, the dog is awfully fond of whoever clears the table.","",["Read the hint, then ask if there's anything you could bring.",""],"In that case I'd better win him over after supper. Is there anything I could bring you from home?",""]
+],
+"end":["Nothing whatsoever. Though if a little something sweet fell into your suitcase, we'd find the strength to bear it. Safe journey!",""]
+},
+{
+"title":["One room, two parents","Um quarto, dois pais"],
+"partner":"grace",
+"name":"Grace",
+"place":["In the school staff room, Grace is waiting for another parent. Their children have to share a room on the school trip.","Na sala dos professores, Grace espera outro pai. Os filhos dos dois vão dividir um quarto no passeio da escola."],
+"goal":["Calm her down and find a solution before the other parent walks in.","Acalme-a e ache uma solução antes que o outro pai entre."],
+"swap":["Thank your friend for staying. Say you really doubt the school's plan for the rooms.","Say the problem is Mr. Parker, who told you at the gate his child needs calm.","Doubt it, mentioning his eyebrows. Say he's due in five minutes and you've prepared a speech.","Object to staying quiet. Admit your child snores loudly, and complaints would upset you.","Like the idea of telling him first. Ask what if he mentions phones and bedtime.","Accept, but say he mustn't think it's your idea, or he'll reject it.","Praise the plan. Warn that if he calls your child difficult, you may explode.","Announce he's in the corridor with a list. Ask urgently how to start.","Take a breath, greet Mr. Parker sweetly, and say both children are clearly special."],
+"turns":[
+["Thanks for sitting with me. With all due respect to the school, I'm not entirely convinced about this room arrangement. Not convinced at all, actually.","",["Stay neutral and ask what exactly worries her.",""],"I can see it's on your mind. What is it about sharing that bothers you most, if you don't mind my asking?",""],
+["It isn't the children, really. It's Mr. Parker. He told me at the gate that his child 'needs calm'. Calm! As opposed to what?","",["Offer a kinder reading of what he meant.",""],"I might be wrong, but maybe he meant his own kid's a nervous sleeper. I doubt it was aimed at yours.",""],
+["Up to a point, perhaps. But you didn't see his eyebrows. He's due here in five minutes, and I've prepared a few remarks.","",["Gently suggest she hold the remarks back.",""],"I wouldn't go in with a speech. Why not let him talk first? You can always use it later.",""],
+["You'd have me sit on my hands, then. The thing is, my child snores like a bus. If he complains about that, I shall take it personally.","",["Suggest she mention the snoring first, herself, with some humor.",""],"Then beat him to it. Tell him you'll be sending earplugs as a peace offering. He can hardly attack you after that.",""],
+["Confess it myself? Hm. That would rather take the wind out of his sails. And if he starts on about phones and lights out?","",["Propose a fair rule both children could live with.",""],"They could agree that phones go in a drawer at ten, both of them, so it isn't one family's rule.",""],
+["I could live with something of that sort. Only it mustn't look like my idea. He'd oppose it on principle.","",["Offer to put it forward yourself and say how you'd word it.",""],"Leave it to me. I'll say, 'Would it help if the two of them came up with one rule for the room?'",""],
+["That's rather clever. One more thing. If he suggests that mine is the difficult one, I can't answer for what comes out of my mouth.","",["Say what you'll do if things get heated.",""],"If it gets to that, I'll step in and suggest a coffee. Just give me a look and I'll change the subject.",""],
+["All right, all right. Oh, there he is in the corridor, holding a list. An actual list. Quick, what do I open with?","",["Give her one friendly opening sentence.",""],"Smile and say, 'I'm so glad you came. We both want them to have a good time, don't we?'",""]
+],
+"end":["Right. Deep breath. Mr. Parker, how lovely! I gather we've each got a very special child.",""]
+}
+],
+"fluency":{
+"questions":[
+["Are you a good guest, or just a convincing one?","","Convincing, I think. I offer to help very warmly and very late, usually when the last plate's already in somebody's hand.",""],
+["Which relative would you happily be stuck in an elevator with?","","My great-aunt. She knows everything about everybody, and ten hours might just be enough to get to the end of it.",""],
+["How can you tell you've outstayed your welcome?","","When people start yawning theatrically, or when somebody kindly asks whether I'd like anything for the journey.",""],
+["Is there a chair in your family that belongs to somebody?","","Officially no. In practice, sit in the one facing the television and watch my grandfather just stand there, saying nothing.",""],
+["What do you do when two people you like want you to take sides?","","I agree with each of them that it's complicated, and then I suddenly remember something urgent in the kitchen.",""],
+["What would you never dare to do in somebody else's house?","","Open the fridge without asking. I'd sit there dying of thirst rather than be caught with my head in it.",""],
+["Do you prefer people to drop in or to warn you first?","","Warn me, please. Half an hour is enough to hide the laundry and look like somebody who lives this way on purpose.",""],
+["Who keeps the peace when your family gets together?","","My cousin's dog. The moment voices go up, it does something ridiculous and everybody forgets what they were angry about.",""]
+],
+"talk":{
+"topic":["The unwritten rule in my family that every new guest breaks","A regra não escrita da minha família que todo visitante novo quebra"],
+"points":[
+["The rule, and where it comes from","A regra e de onde ela vem"],
+["What happens when somebody breaks it","O que acontece quando alguém a quebra"],
+["One guest you'll never forget","Um visitante que você nunca vai esquecer"],
+["Whether the rule should survive","Se a regra deveria continuar"]
+],
+"useful":[
+["Nobody will ever tell you this, but...","Ninguém nunca vai te dizer isso, mas..."],
+["It goes without saying that...","Nem precisa dizer que..."],
+["You can feel the temperature drop.","Dá para sentir o clima esfriar."],
+["They meant well, of course.","A intenção era boa, claro."],
+["If it were up to me...","Se dependesse de mim..."]
+],
+"model":"In my mother's house, you never take the last piece of anything. Nobody has ever said so. There's simply a lonely square of cake that sits there for two days, going hard, while six grown people pretend not to see it. It isn't as if we don't want it. We think about very little else. My husband, on his first visit, finished the cake. Just like that. He even said it was delicious, which made it worse. My mother smiled, my sister stared at the plate, and my father, who hardly ever speaks, said, \"Well.\" That was it. Well. My husband spent the whole evening wondering what he'd done. Fifteen years later, they still call that Sunday \"the day of the cake.\" The funny part is that he's now the strictest of all. Last week a guest reached for the final cheese roll, and my husband looked at him as though he'd stolen a car.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Your friend's parents are clearly in a bad mood, and your friends want to ask for a sleepover. Advise the group.",
+"pt":"Os pais do seu amigo estão claramente de mau humor, e a turma quer pedir para dormir lá. Aconselhe o grupo.",
+"ask":["How can you tell they're in a bad mood?","So should we ask them now or not?","What if they say something sharp to us?"],
+"model":"Okay, read the room, guys. His mom hasn't looked up from her phone and his dad is washing a clean cup. I picked up on an undercurrent the second we walked in. If we ask now, they may well say no to everything until summer. I'd have thought that was obvious! We might as well help with the dishes first. It's not as if we have anywhere to be. Then, once his dad has put that poor cup down, we can ask one small, boring question to gauge how they feel. And Bruno, please hold your tongue about the broken lamp. That story can wait for another day. Let's play it by ear, and if it goes badly, I'll smooth things over with my famous pancakes."
+},
+"adult":{
+"task":"A new coworker wants to ask your stressed boss for a week off today. Give advice.",
+"pt":"Um colega novo quer pedir uma semana de folga ao seu chefe estressado hoje mesmo. Dê um conselho.",
+"ask":["Is today a good day to ask her?","Is there an unspoken rule about this here?","What should I say when I go in?"],
+"model":"I don't want to overstep, but I'd tread carefully today. She's just had a long call with head office, and we've all been walking on eggshells since. You may well get a no, simply because of the timing. There's also an unspoken rule here: nobody asks for anything before the monthly report is out. I'd have thought Thursday was much safer. When you go in, be direct, because she doesn't mince words herself. Tell her the dates and who'll cover you. If she seems tense, err on the side of caution and send an email instead. And whatever you do, don't mention that the last person who asked on a Monday is still waiting. That's the elephant in the room, and I'd rather not wake it."
+},
+"role":["someone who has to seat or manage a difficult guest","a worried host who wants to avoid the subject","agree on how to handle the guest and keep everybody calm"]
+},
+"write":["Write a message to a friend who is about to meet a difficult relative of their partner.","Escreva uma mensagem para um amigo que vai conhecer um parente difícil da pessoa com quem namora.","Big day! I've met her aunt, so here's a little help. She's very perceptive and says exactly what she thinks. She may well ask what you earn before the soup arrives. Smile and ask about her garden. Nobody ever mentions the neighbor's fence, so please don't. That fence has its own lawyer. If you put your foot in your mouth, don't try too hard to smooth things over. Laugh at yourself and pass the bread. I'd have thought you'd be fine. You're good with people, mostly. We might as well meet afterward, so you can tell me everything."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"Number one one seven",
+"voice":"nina",
+"sofar":["Helena, a translator, has twelve weeks to empty her grandmother's house before a new dam puts the whole valley under water.","Helena, tradutora, tem doze semanas para esvaziar a casa da avó antes que uma nova barragem deixe o vale inteiro debaixo d'água."],
+"text":[
+["The man from the dam company was painting a number on my grandmother's front door. One, one, seven, in orange, over sixty years of blue. He was finishing the last figure when my taxi stopped, so there wasn't much to argue about. I argued anyway. I'd been on a bus all night.",""],
+["\"That's a door,\" I said.",""],
+["\"Totally,\" said the man. He was about twenty-seven, from somewhere warm, and wrapped in two jackets and a scarf. \"It's a lovely door. It's also structure one hundred and seventeen. You must be Ms. Moraes? I'm Rafael. I'm your resettlement officer.\"",""],
+["\"I don't need resettling. I live in Curitiba.\"",""],
+["\"Then I'm your officer for this.\" He waved the brush at the house, the porch, the lemon tree, the chicken fence next door and, more or less, the whole valley. \"The gates close on Monday, August twenty-fifth. That's twelve weeks from today. Contents out, documents signed, and the payment goes to the legal heirs.\"",""],
+["He showed me on his tablet. A blue shape lay across a map like spilled ink. Santa Rita do Corda was somewhere in the middle of it, about thirty meters down. The company had a brochure too, with a photograph of a family smiling on a new dock. None of the family was from here. I could tell by their shoes.",""],
+["When he'd gone I stood on the doorstep with the key and didn't use it for a while. The fog was still lying on the river, so thick that the other bank didn't exist. I could smell wood smoke, wet grass and somebody's coffee. My grandmother had been dead for three winters. I had come once since, for one afternoon, and left before dark with her sewing scissors and a bad conscience.",""],
+["\"If you're going to cry, do it inside,\" said a voice. \"You're upsetting Odete.\"",""],
+["Odete was a hen. The voice belonged to Dona Cida, who had lived next door since before my mother was born and who has never, as far as I know, opened a conversation with hello. She was eighty-four now, small and square, in a man's rubber boots and a cardigan covered in feathers.",""],
+["\"I'm not going to cry. I've got a manual to translate.\"",""],
+["\"A manual of what?\"",""],
+["\"Dishwashers.\"",""],
+["Cida considered this. \"Your grandmother paid for all that school,\" she said, \"so you could tell people how to wash plates.\" She handed me a paper bag of pine nuts over the fence. \"Boil them. There's nothing in that house but mice and lard.\"",""],
+["She didn't go back inside. She rested her elbows on the fence, the way she had for as long as I could remember, and inspected me. \"You've gone gray,\" she said. \"Your mother never did.\" My mother died at sixty-nine with hair the color of a fox, out of a box. I didn't argue. \"Is your girl coming to help?\"",""],
+["\"Livia's a vet. She lives in Salvador. She has cows.\"",""],
+["\"And your husband?\"",""],
+["\"He's somebody else's problem now.\" It's a line I've used before, and it usually gets something. Cida just nodded, as if this were the normal end of a marriage, and went to see about Odete.",""],
+["Cida was almost right about the house. The kitchen smelled exactly as it always had, of old smoke, soap and pork fat, which I found unfair. A house that's about to drown should have the decency to smell of something else. The iron stove stood where it had always stood, big as a small car, with its green enamel door. Nobody but my grandmother had ever been allowed to light it. She called it \"my stove,\" in the voice other women used for \"my son.\"",""],
+["I lit it. I expected to be struck down on the spot, but all that happened was smoke, a great deal of it, until I remembered the little handle on the pipe. Then I sat at the table with my laptop, translating the sentence \"Do not overload the upper basket,\" and found that I couldn't get past it.",""],
+["The front room had a smell of its own, closed and cold. On the shelf by the radio sat the company's letter from last year, still sealed. She had been dead two years when it arrived. It was addressed to her anyway, with every courtesy, and informed her that she was entitled to a period of consultation.",""],
+["I'd given myself a schedule on the bus. Three hours of work in the morning, one room a day in the afternoon, and no looking at photographs. By noon I had looked at all the photographs. There weren't many. My grandfather beside his truck. My mother at seven, furious, in a yellow dress. Me with no front teeth. My grandmother appeared in exactly two, both times turning away, as if somebody had called her from the next room.",""],
+["The bedroom took ten minutes, since she had owned three dresses, a winter coat and a shoe box of receipts. The receipts went back to 1981, the year she became a widow and, apparently, stopped trusting the butcher. Out in the hall, in the drawer of her sewing machine, were buttons, thread, my old report card and the stub of a pencil she had sharpened with a knife. I shut it again. Sewing drawers can wait.",""],
+["The trouble was the table. When I was sixteen I used to sit here doing German. I had a cassette, a red grammar book and tremendous ambitions. I recited verbs while my grandmother picked stones out of the beans. \"Ich bin, du bist,\" I said, for hours, with an accent like a dropped tray.",""],
+["\"What's that noise?\" she asked, the first week.",""],
+["\"German, Grandma.\"",""],
+["\"It sounds painful.\" She flicked a stone into a saucer. \"I speak Portuguese and chicken. That's enough for anybody.\"",""],
+["For three years she sat there and listened to me get it wrong. She never once winced. I remember that now with particular interest.",""],
+["Another thing she used to say, usually when I claimed I'd done something for a perfectly good reason, was \"Only a fool has one reason.\" She said it to priests, to salesmen and to me. I took it for one of those things old people say to fill the air.",""],
+["By nine that night it was bitterly cold, and I'd burned the last of the logs by the door. There was a wood box beside the stove, a long wooden chest with a lid that doubled as a seat. I dug into it for kindling. Under the twigs there were corncobs, under the corncobs a layer of very old newspaper, and under the newspaper something hard and round that rang when my knuckles hit it.",""],
+["It was a lard can, the big kind that country families used for keeping pork in its own fat through the winter. The lid was stuck. I worked it off with a spoon, expecting a smell. What came up instead was camphor and dry paper.",""],
+["Envelopes. Dozens of them, standing on their edges, tied in bundles with strips of flowered cloth that I recognized as my grandmother's old apron. None of them had a stamp. None had an address. Some had a brown ring on the corner, as though they'd traveled next to something wet.",""],
+["I should have put the lid back. Other people's letters are other people's letters, and I've turned down work on that principle once, or at least I've charged extra for it. But the woman they belonged to couldn't object, and I was cold, and the dishwasher could wait.",""],
+["My first thought, I'm ashamed to say, was money. My cousin Sergio had always maintained that she kept money somewhere. My second thought was that my grandmother, who read the electricity bill with her finger under each word, had no business owning this much correspondence.",""],
+["I pulled out the first envelope of the first bundle. The sheet inside had gone the color of weak tea. The handwriting was round and careful, a schoolgirl's, and the date at the top was March 1949.",""],
+["\"Liebe Schwester,\" it began.",""],
+["Dear sister. I read it again, in case the cold had affected my German. My grandmother was an orphan. It was one of the three facts about her childhood that she was prepared to release, along with the measles and a goat. She had no sister, no brother and no cousins. \"I came out of a cabbage,\" she told us.",""],
+["The letter was short. \"Cida's mother tells me that you've learned to read,\" it said. \"I don't believe it, so this is a test. If you can read this, put your lamp in the window. I can see it from here. I have been looking at it for six years.\"",""],
+["I sat very still with the paper in my hand. Then I did something childish. I picked up the lamp from the table, carried it to the window that faces the river and set it on the sill. The fog had lifted. It was completely black out there, no village, no sky, no water.",""],
+["And on the other side, high up, where as far as I knew there was nothing but pine trees, a small yellow light went out, came on, went out, and came on again.",""]
+],
+"words":[
+["resettlement officer","agente de reassentamento","a person whose job is to help people move out of an area that will be destroyed or flooded"],
+["kindling","gravetos","small dry pieces of wood used to start a fire"],
+["lard","banha","white fat from pigs, used in cooking"],
+["winced","fez uma careta","made a quick face of pain or discomfort"],
+["heirs","herdeiros","the people who receive the money or property of someone who has died"],
+["sill","peitoril","the flat shelf at the bottom of a window"]
+],
+"quiz":[
+["Why is Rafael painting a number on the door?",["The house is on a list of buildings to be flooded","The family asked him to repair the old paint","The house has just been sold to his company"],"Por que o Rafael está pintando um número na porta?",2],
+["What does Cida think of Helena's work?",["It's a poor result for such an expensive education","It's a clever way to make money from home","It's too difficult to do in a cold house"],"O que a Cida acha do trabalho da Helena?",12],
+["What does Helena now find interesting about her German lessons at the table?",["Her grandmother showed no reaction to any of her mistakes","Her grandmother corrected her accent while picking beans","Her grandmother asked her to practice in another room"],"O que a Helena agora acha curioso nas aulas de alemão à mesa?",26],
+["Why is the first letter so surprising?",["It's addressed to a sister, and her grandmother had none","It's written by her grandmother to somebody in Germany","It's about money that her cousin has been looking for"],"Por que a primeira carta é tão surpreendente?",35],
+["What happens when Helena puts the lamp in the window?",["A light across the river answers her","The fog comes back and hides the river","Cida shouts at her from next door"],"O que acontece quando a Helena põe a lamparina na janela?",38]
+],
+"next":["Who do you think is on the other side of the river?","Quem você acha que está do outro lado do rio?"]
+}
 }

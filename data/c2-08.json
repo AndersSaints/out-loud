@@ -1,561 +1,810 @@
 {
-  "id": "c2-08",
-  "can": [
-    [
-      "buy time gracefully when a question surprises you",
-      "ganhar tempo com elegância quando uma pergunta te pega de surpresa"
-    ],
-    [
-      "answer honestly without saying more than you want to",
-      "responder com honestidade sem falar mais do que quer"
-    ],
-    [
-      "recover after a slip or a blank",
-      "se recuperar depois de um tropeço ou um branco"
-    ]
-  ],
-  "words": [
-    [
-      "improvise",
-      "improvisar",
-      "The projector died, so she had to improvise.",
-      "make something up as you go"
-    ],
-    [
-      "off the cuff",
-      "de improviso",
-      "His off-the-cuff speech was better than the written one.",
-      "without any preparation"
-    ],
-    [
-      "on the spot",
-      "na hora, sob pressão",
-      "They asked me on the spot and I said yes.",
-      "right then, with no time to think"
-    ],
-    [
-      "buy time",
-      "ganhar tempo",
-      "He sipped his water to buy time.",
-      "delay so that you can think"
-    ],
-    [
-      "draw a blank",
-      "dar um branco",
-      "I saw her face and drew a blank on her name.",
-      "be unable to remember"
-    ],
-    [
-      "slip of the tongue",
-      "troca de palavra sem querer",
-      "Calling my teacher \"Mom\" was a slip of the tongue.",
-      "a small speaking mistake"
-    ],
-    [
-      "let me put it this way",
-      "vamos dizer assim",
-      "Let me put it this way: I won't go back.",
-      "a phrase before a clearer answer"
-    ],
-    [
-      "to be perfectly frank",
-      "sendo bem sincero",
-      "To be perfectly frank, I fell asleep.",
-      "speaking with complete honesty"
-    ],
-    [
-      "sidestep",
-      "driblar, contornar, desviar de",
-      "The mayor managed to sidestep the question.",
-      "avoid dealing with something"
-    ],
-    [
-      "deflect",
-      "desviar",
-      "She used a joke to deflect the criticism.",
-      "turn something away from yourself"
-    ],
-    [
-      "composed",
-      "calmo, controlado",
-      "He looked composed, but his hands were shaking.",
-      "calm and in control"
-    ],
-    [
-      "articulate",
-      "que se expressa bem",
-      "She's very articulate for a ten-year-old.",
-      "able to express ideas clearly"
-    ],
-    [
-      "quick-witted",
-      "de raciocínio rápido",
-      "A quick-witted waiter saved the awkward moment.",
-      "able to think and answer fast"
-    ],
-    [
-      "ramble",
-      "divagar, enrolar",
-      "When I'm nervous, I ramble about my cat.",
-      "talk for too long without a point"
-    ],
-    [
-      "curveball",
-      "pergunta ou surpresa inesperada",
-      "The last interview question was a real curveball.",
-      "something surprising and hard to handle"
-    ],
-    [
-      "roll with the punches",
-      "levar numa boa, se adaptar",
-      "Travel goes wrong. You learn to roll with the punches.",
-      "adapt to problems calmly"
-    ],
-    [
-      "poise",
-      "elegância, segurança",
-      "She answered with great poise.",
-      "calm, graceful confidence"
-    ],
-    [
-      "spontaneous",
-      "espontâneo",
-      "The crowd broke into spontaneous applause.",
-      "natural and not planned"
-    ],
-    [
-      "get back to you on that",
-      "te respondo depois",
-      "I don't have the figure. Let me get back to you on that.",
-      "answer later, after checking"
-    ],
-    [
-      "think on your feet",
-      "pensar rápido",
-      "Teachers have to think on their feet all day.",
-      "decide and answer quickly"
-    ]
-  ],
-  "chunks": [
-    [
-      "Ooh, good one.",
-      "Boa essa, hein."
-    ],
-    [
-      "Here's how I see it.",
-      "Eu vejo assim."
-    ],
-    [
-      "I hadn't thought of it like that.",
-      "Não tinha pensado por esse lado."
-    ],
-    [
-      "Give me a second.",
-      "Só um segundo."
-    ],
-    [
-      "Where do I start?",
-      "Por onde eu começo?"
-    ],
-    [
-      "What I can tell you is this.",
-      "O que eu posso te dizer é o seguinte."
-    ],
-    [
-      "Can I come back to that?",
-      "Posso voltar a isso depois?"
-    ],
-    [
-      "Sorry, what I meant was...",
-      "Desculpa, o que eu quis dizer foi..."
-    ]
-  ],
-  "scene": {
-    "place": "The stairs of the building, an hour after Nina's first TV interview. She's still wearing the powder.",
-    "placePt": "A escada do prédio, uma hora depois da primeira entrevista da Nina na TV. Ela ainda está com o pó de maquiagem.",
-    "lines": [
-      [
-        "Leo",
-        "I saw it. You looked so composed!",
-        ""
-      ],
-      [
-        "Nina",
-        "I couldn't feel my knees. Did you catch the curveball?",
-        ""
-      ],
-      [
-        "Leo",
-        "\"Isn't playing that tape a bit like reading someone's diary on TV?\"",
-        ""
-      ],
-      [
-        "Nina",
-        "Nobody prepared me. We practiced dates! We practiced the coffee!",
-        ""
-      ],
-      [
-        "Leo",
-        "You said, \"That's a good question.\"",
-        ""
-      ],
-      [
-        "Nina",
-        "To buy time. Inside, I was drawing a total blank.",
-        ""
-      ],
-      [
-        "Leo",
-        "Then you looked at the ceiling for about a year.",
-        ""
-      ],
-      [
-        "Nina",
-        "Three seconds.",
-        ""
-      ],
-      [
-        "Leo",
-        "Then, \"Let me put it this way.\" Very fancy.",
-        ""
-      ],
-      [
-        "Nina",
-        "I had no way to put it. I was hoping one would arrive.",
-        ""
-      ],
-      [
-        "Leo",
-        "It did. You said it would be like a diary if we hadn't asked them both first.",
-        ""
-      ],
-      [
-        "Nina",
-        "And that they can still say stop, any time. That part's just true.",
-        ""
-      ],
-      [
-        "Leo",
-        "She looked impressed. Then you called her Grandma.",
-        ""
-      ],
-      [
-        "Nina",
-        "It was a slip of the tongue! She has my grandma's glasses.",
-        ""
-      ],
-      [
-        "Leo",
-        "She rolled with the punches. Kind of. Her eyebrow didn't.",
-        ""
-      ],
-      [
-        "Nina",
-        "Then I rambled about saudade until they played the music.",
-        ""
-      ],
-      [
-        "Leo",
-        "Nina, to be perfectly frank, it was great. Should you have played it, though? Really?",
-        ""
-      ],
-      [
-        "Nina",
-        "...Can I get back to you on that?",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What was the unexpected question?",
-        [
-          "Whether broadcasting the tape invaded their privacy",
-          "Whether the tape was a fake",
-          "Whether Nina would stay in the country"
-        ],
-        ""
-      ],
-      [
-        "What was Nina doing when she said \"That's a good question\"?",
-        [
-          "Gaining a few seconds to think",
-          "Praising the presenter sincerely",
-          "Ending the interview"
-        ],
-        ""
-      ],
-      [
-        "What does Nina's last line suggest?",
-        [
-          "She still finds the question hard.",
-          "She didn't hear Leo.",
-          "She has a clear answer ready."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Buying time",
-    "en": "When a question surprises you, don't go silent and don't say \"é\". Say a short phrase that gives you a few seconds: That's a good question. Let me think. How can I put this? Then answer with one clear point.",
-    "pt": "Quando a pergunta pega de surpresa, a gente enche o silêncio com \"é...\" ou \"então...\". Em inglês, use uma frase pronta: That's a good question, Let me put it this way, How can I put this? Ela dá três segundos preciosos. Depois responda um ponto só e pare. Repare que depois de let me vem o verbo sem to.",
-    "table": [
-      [
-        "That's a good question.",
-        "Essa é uma boa pergunta."
-      ],
-      [
-        "Let me think about that for a second.",
-        "Deixa eu pensar um segundo."
-      ],
-      [
-        "How can I put this?",
-        "Como é que eu vou dizer isso?"
-      ],
-      [
-        "It depends what you mean by private.",
-        "Depende do que você chama de privado."
-      ],
-      [
-        "What I will say is that we asked first.",
-        "O que eu posso dizer é que a gente perguntou antes."
-      ],
-      [
-        "I'd have to think about that.",
-        "Eu teria que pensar sobre isso."
-      ]
-    ],
-    "traps": [
-      [
-        "Let me to think.",
-        "Let me think.",
-        "Depois de let me vem o verbo puro, sem to."
-      ],
-      [
-        "How can I say for you?",
-        "How should I phrase it?",
-        "\"Como vou te dizer\" vira How should I phrase it? ou How can I put this? Say for you seria falar no seu lugar, não falar com você."
-      ],
-      [
-        "I answer you after about the room.",
-        "I'll get back to you about the room.",
-        "\"Depois eu te respondo\" não vira I answer you after: para uma promessa, o presente simples não serve. A expressão natural é get back to you."
-      ]
-    ],
-    "drills": [
-      [
-        "Let me ___ it simply: I'd do it again.",
-        [
-          "put",
-          "to put",
-          "putting"
-        ]
-      ],
-      [
-        "A: Why did you leave? B: To ___ it kindly, it was time.",
-        [
-          "put",
-          "say to",
-          "speak"
-        ]
-      ],
-      [
-        "That depends. By free, do you ___ no cost, or no plans?",
-        [
-          "mean",
-          "meaning",
-          "means"
-        ]
-      ],
-      [
-        "Hmm, you've got me there. I'll need to ___ about it.",
-        [
-          "think",
-          "thinking",
-          "thought"
-        ]
-      ],
-      [
-        "I'm not sure yet. I'll get back to you ___ the price.",
-        [
-          "on",
-          "in",
-          "by"
-        ]
-      ],
-      [
-        "What I ___ say is that nobody was forced.",
-        [
-          "will",
-          "am",
-          "have"
-        ]
-      ],
-      [
-        "You've raised ___ very fair point there.",
-        [
-          "a",
-          "an",
-          "some of"
-        ]
-      ],
-      [
-        "Give me a second ___ my thoughts together.",
-        [
-          "to get",
-          "get",
-          "got"
-        ]
-      ],
-      [
-        "To be perfectly ___, I hadn't considered it.",
-        [
-          "frank",
-          "franked",
-          "frankly"
-        ]
-      ],
-      [
-        "He asked my opinion on the ___, and I drew a blank.",
-        [
-          "spot",
-          "point of",
-          "moment of"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Good fillers",
-    "en": "Use English fillers: well, um, I mean, you know, let's see. Stretch them a little and keep your voice level, so people know you haven't finished. One or two is natural; five in a row sounds lost.",
-    "pt": "O nosso \"é...\", \"ãh...\" e \"tipo\" entregam na hora que a cabeça está em português. Troque por well, um (com a boca fechando no m) e I mean. Estique o som, \"weeell\", sem subir a voz no fim, para mostrar que vem mais. Uma ou duas vezes soa natural. Melhor ainda é uma pausa calma.",
-    "pairs": [
-      [
-        "Well...",
-        "Will..."
-      ],
-      [
-        "Um...",
-        "Arm..."
-      ],
-      [
-        "I mean...",
-        "I'm in..."
-      ],
-      [
-        "So...",
-        "Saw..."
-      ],
-      [
-        "Let's see.",
-        "Let's say."
-      ],
-      [
-        "You know...",
-        "You knew..."
-      ]
-    ],
-    "say": [
-      "Well...",
-      "Um, let me see.",
-      "Well, I mean, it depends.",
-      "Oh, wow. Um, there are, well, two sides to that.",
-      "You know, to be perfectly frank, I hadn't thought about it until, well, about two seconds ago."
-    ]
-  },
-  "story": {
-    "title": "The missing nose",
-    "text": [
-      [
-        "Our story of the week is from Diego, 26, who was in his second week as a museum guide in Oaxaca, in Mexico. He had learned the tour by heart, dates included. He didn't have to think on his feet, because nothing on the tour ever moved.",
-        ""
-      ],
-      [
-        "In the fourth room there's a small stone head with no nose. He was explaining it to a school group when a girl of about seven raised her hand. \"Who broke it?\" she asked. Nobody knows. It wasn't on his card. Diego drew a blank so complete that he forgot which century he was in.",
-        ""
-      ],
-      [
-        "He bought time. \"That's a very good question,\" he said, and the teacher gave him a look that said she used that one too. So he deflected. \"What do you think?\" he asked, mainly to hear a voice that wasn't his own.",
-        ""
-      ],
-      [
-        "The girl walked around the case. She said it didn't break in a fight, because the chin and ears were fine. She said her doll had lost its nose the same way, from lying on its face and being dragged. Twenty-nine children got down to check the angle. Diego, who couldn't improvise a whole theory, improvised lying down with them.",
-        ""
-      ],
-      [
-        "A woman from the research department happened to be passing. She didn't laugh. She took a photograph of the scratches and asked the girl to say it again, slowly. Diego still does the tour, and he now stops in room four and admits that he doesn't know.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "Why was Diego stuck?",
-        [
-          "The answer wasn't in what he had learned.",
-          "He didn't understand the girl's language.",
-          "The stone head was missing that day."
-        ],
-        ""
-      ],
-      [
-        "How did he handle the question?",
-        [
-          "He asked the girl what she thought",
-          "He invented a date",
-          "He moved to the next room"
-        ],
-        ""
-      ],
-      [
-        "What was the girl's idea based on?",
-        [
-          "Her own doll",
-          "A book from school",
-          "A film about kings"
-        ],
-        ""
-      ],
-      [
-        "What has changed in Diego's tour?",
-        [
-          "He openly says when he doesn't know.",
-          "He skips room four.",
-          "He reads everything from a card."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "In class, the teacher suddenly asks your opinion on something you haven't thought about. Answer calmly.",
-      "pt": "Na aula, o professor de repente pede sua opinião sobre algo em que você nunca pensou. Responda com calma.",
-      "ask": [
-        "Should schools give grades at all?",
-        "Can you give me a reason for that?",
-        "What would your parents say about it?"
-      ],
-      "model": "That's a good question. Um, give me a second. Well, let me put it this way: I'd keep grades, but not for everything. To be perfectly frank, I only studied for my history test because of the number, so it works on me. But in art, a number makes me draw what the teacher likes. I mean, the most interesting thing I made last year was spontaneous, and it wouldn't have passed. As for my parents, my mom would say yes to grades before I finished the question. My dad would ramble about his school days for twenty minutes. Can I get back to you on the rest? I'd like to think about tests for younger kids."
-    },
-    "adult": {
-      "task": "In a job interview, they throw you a curveball you didn't prepare for.",
-      "pt": "Numa entrevista de emprego, jogam uma pergunta que você não preparou.",
-      "ask": [
-        "If you were an appliance, which one would you be, and why?",
-        "What's something you've completely failed at?",
-        "Why shouldn't we hire you?"
-      ],
-      "model": "I hadn't thought of myself that way. Let's see. Probably a rice cooker. I'm not exciting, but you can walk away and nothing burns. A failure? Let me think. I once organized a team dinner and booked the right restaurant in the wrong city. To be perfectly frank, I wanted to sidestep that one, but it taught me to read a confirmation twice. As for why you shouldn't hire me, how can I put this? If you want someone who speaks first in every meeting, I'm not your person. I tend to listen, then ask one question, which is usually the useful one. I can think on my feet, but I like it better when I've sat down."
-    },
-    "role": [
-      "a guest who has not prepared",
-      "a presenter who asks surprising questions",
-      "buy time, give one clear point and stay composed"
-    ]
-  },
-  "write": [
-    "Write to a friend about a time you were put on the spot.",
-    "Escreva para um amigo sobre uma vez em que você foi pego de surpresa.",
-    "You won't believe what happened at my cousin's wedding. The best man lost his voice, and someone pointed at me because I'm \"articulate.\" I'd had one sandwich and no warning. I bought time by tapping the glass, which was plastic and made no sound. Then I drew a blank on the groom's name. I've known him for six years. I looked at my cousin and said, \"Where do I start with this man?\" and she mouthed it: Felipe. After that I improvised. I told them how Felipe once drove two hours to return her umbrella. It was spontaneous and a bit long, and his mother cried. To be perfectly frank, I think that was a different Felipe. Please never tell them."
-  ]
+"id":"c2-08",
+"voices":{"wa":"priya","fm":"george"},
+"can":[
+["buy time gracefully when a question surprises you","ganhar tempo com elegância quando uma pergunta te pega de surpresa"],
+["answer honestly without saying more than you want to","responder com honestidade sem falar mais do que quer"],
+["recover after a slip or a blank","se recuperar depois de um tropeço ou um branco"]
+],
+"first":20,
+"words":[
+["improvise","improvisar","The projector died, so she had to improvise.","make something up as you go","O projetor pifou, então ela teve que improvisar."],
+["off the cuff","de improviso","His off-the-cuff speech was better than the written one.","without any preparation","O discurso dele de improviso foi melhor que o escrito."],
+["on the spot","na hora, sob pressão","They asked me on the spot and I said yes.","right then, with no time to think","Me perguntaram ali, na hora, e eu disse sim."],
+["buy time","ganhar tempo","He sipped his water to buy time.","delay so that you can think","Ele tomou um gole de água para ganhar tempo."],
+["draw a blank","dar um branco","I saw her face and drew a blank on her name.","fail to remember one particular thing","Vi o rosto dela e me deu um branco no nome."],
+["slip of the tongue","ato falho, deslize ao falar","Calling my teacher \"Mom\" was a slip of the tongue.","a small speaking mistake","Chamar minha professora de \"mãe\" foi um ato falho."],
+["let me put it this way","vamos dizer assim","Let me put it this way: I won't go back.","a phrase before a clearer answer","Vamos dizer assim: eu não volto mais."],
+["to be perfectly frank","sendo bem sincero","To be perfectly frank, I fell asleep.","speaking with complete honesty","Para falar com toda a sinceridade, eu dormi."],
+["sidestep","driblar, contornar, desviar de","The mayor managed to sidestep the question.","avoid dealing with something","O prefeito conseguiu driblar a pergunta."],
+["deflect","desviar","She used a joke to deflect the criticism.","turn something away from yourself","Ela usou uma piada para desviar a crítica."],
+["composed","calmo, controlado","He looked composed, but his hands were shaking.","calm and in control","Ele parecia calmo, mas as mãos dele estavam tremendo."],
+["articulate","que se expressa bem","She's very articulate for a ten-year-old.","able to express ideas clearly","Ela se expressa muito bem para uma criança de dez anos."],
+["quick-witted","de raciocínio rápido","A quick-witted waiter saved the awkward moment.","able to think and answer fast","Um garçom de raciocínio rápido salvou o momento constrangedor."],
+["ramble","divagar, enrolar","When I'm nervous, I ramble about my cat.","talk for too long without a point","Quando bate o nervosismo, começo a divagar sobre o meu gato."],
+["curveball","pergunta ou surpresa inesperada","The last interview question was a real curveball.","something surprising and hard to handle","A última pergunta da entrevista me pegou totalmente de surpresa."],
+["roll with the punches","levar numa boa, se adaptar","Travel goes wrong. You learn to roll with the punches.","adapt to problems calmly","Viagem sempre dá problema. A gente aprende a levar numa boa."],
+["poise","elegância, segurança","She answered with great poise.","calm, graceful confidence","Ela respondeu com muita elegância e segurança."],
+["spontaneous","espontâneo","The crowd broke into spontaneous applause.","natural and not planned","O público começou um aplauso espontâneo."],
+["get back to you on that","te respondo depois","I don't have the figure. Let me get back to you on that.","answer later, after checking","Não tenho esse número. Posso te responder sobre isso depois?"],
+["think on your feet","pensar rápido","Teachers have to think on their feet all day.","decide and answer quickly","Professores precisam pensar rápido o dia todo."],
+["wrestling","luta livre","Welcome to the school wrestling final, where the only loser so far is the sound system.","a sport of holding and throwing an opponent","Bem-vindos à final de luta livre da escola, onde o único derrotado até agora é o sistema de som."],
+["remark","comentário, observação","One remark about the coach's hat, and it was all over the internet.","something that you say","Um comentário sobre o chapéu do técnico, e foi parar na internet inteira."],
+["presume","presumir","From the mud on your uniform, I presume the match didn't go well.","believe something is true without proof","Pela lama no seu uniforme, eu presumo que o jogo não foi bem."],
+["notify","notificar, avisar","Please notify the producer that our star guest has fallen asleep.","officially tell someone","Por favor, notifique o produtor de que o nosso convidado principal pegou no sono."],
+["shove","empurrar com força","You can't shove the cameraman just because he's standing in your light.","push roughly","Você não pode dar um empurrão no cinegrafista só porque ele está tapando a sua luz."],
+["go blank","dar branco","If I go blank on camera, hold up a card with my own name.","suddenly have no thoughts at all","Se me der branco na frente da câmera, levante um cartaz com o meu próprio nome."],
+["academy","academia (escola)","She got into the broadcasting academy by talking about a spoon for ten minutes.","a school for a special skill","Ela entrou na academia de rádio e TV falando por dez minutos sobre uma colher."],
+["babble","tagarelar sem sentido","When the screen froze, I began to babble about my aunt's cactus.","talk fast without making sense","Quando a tela travou, comecei a tagarelar sobre o cacto da minha tia."],
+["urge","vontade súbita","I felt a sudden urge to wave at my mom during the weather.","a strong wish to do something","Senti uma vontade súbita de acenar para a minha mãe no meio da previsão do tempo."],
+["sector","setor","Fans in the north sector have been singing the wrong anthem for five minutes.","one part of a place or of the economy","A torcida do setor norte está cantando o hino errado há cinco minutos."],
+["timer","cronômetro, timer","The timer says ten seconds, and you haven't even reached your first point.","a device that counts down time","O timer mostra dez segundos, e você nem chegou ao primeiro ponto."],
+["the ball is in your court","a bola está com você","I've said sorry twice on air, so now the ball is in your court.","it is your turn to act","Já pedi desculpa duas vezes ao vivo, então agora a bola está com você."],
+["squad","equipe, elenco (esportivo)","Half the squad has a cold, so the mascot may have to play.","a team, or the players to choose from","Metade do elenco está resfriada, então talvez o mascote tenha que jogar."],
+["underestimate","subestimar","Never underestimate a grandmother with a whistle and a folding chair.","think someone is weaker than they are","Nunca subestime uma avó com um apito e uma cadeira dobrável."],
+["assign","designar","Who did they assign to interview the winner of the pie contest?","give someone a particular job","Quem eles designaram para entrevistar o vencedor do concurso de tortas?"],
+["mock","zombar","Go ahead and mock my tie; thirty thousand viewers have already done it.","laugh at someone unkindly","Pode zombar da minha gravata; trinta mil telespectadores já fizeram isso."],
+["patrol","patrulhar","Two volunteers patrol the field at halftime to stop toddlers joining the game.","go around an area to keep it safe","Dois voluntários vão patrulhar o campo no intervalo para as crianças pequenas não entrarem no jogo."],
+["lose your nerve","perder a coragem","Don't lose your nerve now; the microphone is friendly, I promise.","suddenly become too afraid","Não perca a coragem agora; o microfone é bonzinho, prometo."],
+["ace","craque","Our goalkeeper is an ace at penalties and a disaster at interviews.","a person who is very good at something","Nosso goleiro é craque em pênaltis e um desastre em entrevistas."],
+["intimidate","intimidar","The new anchor tries to intimidate guests by sharpening pencils very slowly.","make someone feel afraid","O novo âncora tenta intimidar os convidados apontando lápis bem devagar."],
+["appoint","nomear","The club will appoint a new captain as soon as somebody agrees.","officially choose someone for a position","O clube vai nomear um novo capitão assim que alguém aceitar."],
+["dial","discar","In a panic, I tried to dial the studio on a banana.","call a number on a phone","No desespero, tentei discar o número do estúdio numa banana."],
+["restrain","conter","It took three parents to restrain the coach after that decision.","hold someone back","Foram necessários três pais para conter o técnico depois daquela decisão."],
+["keep a cool head","manter a cabeça fria","The lights went out, so keep a cool head and describe the darkness.","stay calm under pressure","A luz acabou, então mantenha a cabeça fria e descreva a escuridão."],
+["rig","fraudar","Did someone rig the raffle? The judge's dog has won twice.","dishonestly arrange a result","Alguém fraudou o sorteio? O cachorro do juiz ganhou duas vezes."],
+["grip","pegada (aperto)","She held the trophy with such a tight grip that the handle came off.","the way you hold something firmly","Ela segurou o troféu com tanta força que a alça saiu."],
+["briefing","reunião de instruções","At the morning briefing, we learned that the guest hates questions.","a short meeting to give information","Na reunião de instruções da manhã, descobrimos que o convidado detesta perguntas."],
+["radar","radar","A storm has appeared on the radar, right above our outdoor studio.","a system that finds planes or rain","Uma tempestade apareceu no radar, bem em cima do nosso estúdio ao ar livre."],
+["stunt","acrobacia (façanha)","The reporter attempted a skateboard stunt and finished the report from the ground.","a dangerous or showy action","O repórter tentou uma acrobacia de skate e terminou a reportagem do chão."],
+["out of your depth","perdido, sem preparo","If they ask about tax law, admit you're out of your depth.","in a situation too hard for you","Se perguntarem sobre direito tributário, admita que não tem preparo para isso."],
+["transition","transição","We need a smoother transition than \"Anyway, a bridge fell down.\"","a change from one thing to another","A gente precisa de uma transição mais suave do que \"Enfim, uma ponte caiu\"."],
+["capacity","capacidade","The gym is at full capacity, and people are peeking through the windows.","the largest number a place can hold","O ginásio está na capacidade máxima, e tem gente espiando pelas janelas."],
+["rehearsal","ensaio","It went perfectly in rehearsal, when there was no baby in the front row.","a practice before the real performance","Deu tudo certo no ensaio, quando não tinha um bebê na primeira fila."],
+["detector","detector","The smoke detector went off in the middle of the cooking segment.","a device that notices something","O detector de fumaça disparou no meio do quadro de culinária."],
+["dodge","desviar, esquivar-se","Watch how our mascot manages to dodge every water balloon.","avoid something by moving quickly","Veja como o nosso mascote consegue desviar de todos os balões d'água."],
+["stall for time","ganhar tempo","The band is stuck in traffic, so stall for time with a riddle.","delay until you are ready","A banda está presa no trânsito, então ganhe tempo com uma charada."],
+["mode","modo","My phone was in airplane mode during my one big live call.","a particular way a machine works","Meu celular estava em modo avião bem na minha grande ligação ao vivo."],
+["preliminary","preliminar","These are only preliminary results, so please stop dancing on the desk.","coming before the main or final one","Estes são só resultados preliminares, então, por favor, pare de dançar em cima da mesa."],
+["scenario","cenário (hipótese)","Worst-case scenario, you sneeze on air and become famous.","a description of what might happen","No pior cenário, você espirra ao vivo e fica famoso."],
+["surveillance","vigilância","The surveillance camera shows our mascot eating the referee's sandwich.","careful watching, often with cameras","A câmera de vigilância mostra o nosso mascote comendo o sanduíche do juiz."],
+["frustrate","frustrar","Nothing seems to frustrate him more than a penalty against his own team.","make someone annoyed and helpless","Nada parece frustrar mais esse homem do que um pênalti contra o próprio time."],
+["have the upper hand","estar em vantagem","The blue team seems to have the upper hand, and both the shoes.","have more control than the other side","O time azul parece estar em vantagem, e com os dois tênis."],
+["perimeter","perímetro","Security has walked the whole perimeter and found one very lost duck.","the outer edge of an area","A segurança percorreu o perímetro inteiro e achou um pato muito perdido."],
+["passage","trecho (de texto)","Read the passage once, then look up and tell it to the camera.","a short part of a text","Leia o trecho uma vez, depois levante os olhos e conte para a câmera."],
+["proposition","proposta","Here's a proposition: you do the sports, and I'll do the crying.","an offer or suggested plan","Tenho uma proposta: você faz o esporte, e eu faço o choro."],
+["conduct","conduzir","Have you ever had to conduct an interview while holding a wet dog?","organize and carry out an activity","Você já teve que conduzir uma entrevista segurando um cachorro molhado?"],
+["chancellor","reitor","The chancellor of the university arrived to give the prize and dropped it.","the head of a university or government","O reitor da universidade chegou para entregar o prêmio e deixou cair."],
+["jump in at the deep end","encarar de cara o mais difícil","No training? Then you'll just have to jump in at the deep end.","start with the hardest thing unprepared","Sem treinamento? Então você vai ter que encarar de cara o mais difícil."],
+["go off without a hitch","correr sem nenhum problema","The one time I wanted drama, the whole show managed to go off without a hitch.","happen with no problems at all","Na única vez em que eu queria drama, o programa inteiro deu um jeito de correr sem nenhum problema."]
+],
+"chunks":[
+["Ooh, good one.","Boa essa, hein."],
+["Here's how I see it.","Eu vejo assim."],
+["I hadn't thought of it like that.","Não tinha pensado por esse lado."],
+["Give me a second.","Só um segundo."],
+["Where do I start?","Por onde eu começo?"],
+["What I can tell you is this.","O que eu posso te dizer é o seguinte."],
+["Can I come back to that?","Posso voltar a isso depois?"],
+["Sorry, what I meant was...","Desculpa, o que eu quis dizer foi..."]
+],
+"scene":{
+"place":"The stairs of the building, an hour after Nina's first TV interview. She's still wearing the powder.",
+"placePt":"A escada do prédio, uma hora depois da primeira entrevista da Nina na TV. Ela ainda está com o pó de maquiagem.",
+"lines":[
+["Leo","I saw it. You looked so composed!",""],
+["Nina","I couldn't feel my knees. Did you catch the curveball?",""],
+["Leo","\"Isn't playing that tape a bit like reading someone's diary on TV?\"",""],
+["Nina","Nobody prepared me. We practiced dates! We practiced the coffee!",""],
+["Leo","You said, \"That's a good question.\"",""],
+["Nina","To buy time. Inside, I was drawing a total blank.",""],
+["Leo","Then you looked at the ceiling for about a year.",""],
+["Nina","Three seconds.",""],
+["Leo","Then, \"Let me put it this way.\" Very fancy.",""],
+["Nina","I had no way to put it. I was hoping one would arrive.",""],
+["Leo","It did. You said it would be like a diary if we hadn't asked them both first.",""],
+["Nina","And that they can still say stop, any time. That part's just true.",""],
+["Leo","She looked impressed. Then you called her Grandma.",""],
+["Nina","It was a slip of the tongue! She has my grandma's glasses.",""],
+["Leo","She rolled with the punches. Kind of. Her eyebrow didn't.",""],
+["Nina","Then I rambled about saudade until they played the music.",""],
+["Leo","Nina, to be perfectly frank, it was great. Should you have played it, though? Really?",""],
+["Nina","...Can I get back to you on that?",""]
+],
+"quiz":[
+["What was the unexpected question?",["Whether broadcasting the tape invaded their privacy","Whether the tape was a fake","Whether Nina would stay in the country"],""],
+["What was Nina doing when she said \"That's a good question\"?",["Gaining a few seconds to think","Praising the presenter sincerely","Ending the interview"],""],
+["What does Nina's last line suggest?",["She still finds the question hard.","She didn't hear Leo.","She has a clear answer ready."],""]
+]
+},
+"pattern":{
+"name":"Buying time",
+"en":"When a question surprises you, don't go silent and don't say \"é\". Say a short phrase that gives you a few seconds: That's a good question. Let me think. How can I put this? Then answer with one clear point.",
+"pt":"Quando a pergunta pega de surpresa, a gente enche o silêncio com \"é...\" ou \"então...\". Em inglês, use uma frase pronta: That's a good question, Let me put it this way, How can I put this? Ela dá três segundos preciosos. Depois responda um ponto só e pare. Repare que depois de let me vem o verbo sem to.",
+"table":[
+["That's a good question.","Essa é uma boa pergunta."],
+["Let me think about that for a second.","Deixa eu pensar um segundo."],
+["How can I put this?","Como é que eu vou dizer isso?"],
+["It depends what you mean by private.","Depende do que você chama de privado."],
+["What I will say is that we asked first.","O que eu posso dizer é que a gente perguntou antes."],
+["I'd have to think about that.","Eu teria que pensar sobre isso."]
+],
+"traps":[
+["Let me to think.","Let me think.","Depois de let me vem o verbo puro, sem to."],
+["How can I say for you?","How should I phrase it?","\"Como vou te dizer\" vira How should I phrase it? ou How can I put this? Say for you seria falar no seu lugar, não falar com você."],
+["I answer you after about the room.","I'll get back to you about the room.","\"Depois eu te respondo\" não vira I answer you after: para uma promessa, o presente simples não serve. A expressão natural é get back to you."]
+],
+"drills":[
+["Let me ___ it simply: I'd do it again.",["put","to put","putting"]],
+["A: Why did you leave? B: To ___ it kindly, it was time.",["put","say to","speak"]],
+["That depends. By free, do you ___ no cost, or no plans?",["mean","meaning","means"]],
+["Hmm, you've got me there. I'll need to ___ about it.",["think","thinking","thought"]],
+["I'm not sure yet. I'll get back to you ___ the price.",["on","in","by"]],
+["What I ___ say is that nobody was forced.",["will","am","have"]],
+["You've raised ___ very fair point there.",["a","an","some of"]],
+["Give me a second ___ my thoughts together.",["to get","get","got"]],
+["To be perfectly ___, I hadn't considered it.",["frank","franked","frankly"]],
+["He asked my opinion on the ___, and I drew a blank.",["spot","point of","moment of"]]
+]
+},
+"grammar":[
+{
+"name":"In which case, I'll wing it",
+"en":"Which can point back to a whole idea and carry you into the next one. In which case means if that happens. At which point means right then, and by which time means before that moment arrived. For people and things in a group, use none of whom, or none of which, never a second subject.",
+"pt":"Essas emendas salvam quem está falando ao vivo, porque permitem continuar a frase sem recomeçar. In which case é e, nesse caso. At which point é e aí, nesse momento. By which time é e a essa altura já. Em português falamos nenhum dos quais só em texto sério, mas none of whom soa normal. Não troque which por what, e não repita o pronome: none of whom knew, sem they nem them depois.",
+"table":[
+["The guest may not show up, in which case I'll wing it.","Talvez o convidado não apareça, e nesse caso eu improviso."],
+["The lights went out, at which point the mascot screamed.","A luz acabou, e aí o mascote gritou."],
+["We reached the gym at eight, by which time the final was over.","Chegamos ao ginásio às oito, e a essa altura a final já tinha acabado."],
+["They had ten judges, none of whom could work the timer.","Tinham dez juízes, nenhum dos quais sabia usar o cronômetro."],
+["She asked three questions, all of which I dodged.","Ela fez três perguntas, e eu escapei de todas."],
+["He gave two speeches, neither of which made sense.","Ele fez dois discursos, nenhum dos dois com sentido."],
+["It might rain, in which event we move indoors.","Pode chover, e nesse caso vamos para dentro."]
+],
+"traps":[
+["The mic may fail, in what case I'll shout.","The mic may fail, in which case I'll shout.","Nesse caso é in which case. What não retoma a frase anterior."],
+["Ten guests came, none of them who knew me.","Ten guests came, none of whom knew me.","Nenhum dos quais é none of whom. O whom já liga as duas partes, então them sobra."],
+["I got five cues, all of which I missed them.","I got five cues, all of which I missed.","Which já é o objeto. Them sobra."]
+],
+"drills":[
+["The wrestler might not be fit, in which ___ we'll need a new name for the poster.",["case","way","time"]],
+["The director asked me to sell her own shoe, at which ___ I nearly left.",["point","place","case"]],
+["The camera crew arrived at noon, by which ___ everyone had gone home.",["time","point of","case"]],
+["We booked six commentators, none of ___ turned up.",["whom","who","them"]],
+["I prepared two openings, neither of ___ I can remember.",["which","those","what"]],
+["The show starts live, in which ___ there's no second chance.",["case","cause","occasion of"]],
+["The finalists, one of ___ is only twelve, are waiting backstage.",["whom","who","them"]],
+["He kept babbling until the power came back, at ___ point he went completely silent.",["which","what","that's"]],
+["The school sent forty flags, most of ___ were upside down.",["which","them","whose"]],
+["A: What if the screen freezes? B: In ___ case, keep talking.",["that","what","whom"]],
+["She'll be on air from seven, during ___ time please don't call.",["which","what","that of"]],
+["They asked about my weakness, to ___ I had a very long answer.",["which","what","that"]]
+],
+"change":[
+{
+"do":["Join them with 'in which case' or 'at which point'.","Junte com in which case ou at which point, conforme o sentido."],
+"items":[
+["The band may be late. If so, we'll start without them.",["The band may be late, in which case we'll start without them."]],
+["The curtain fell down. Right then the audience cheered.",["The curtain fell down, at which point the audience cheered."]],
+["It may be a trick question. If so, I'll stall.",["It may be a trick question, in which case I'll stall."]]
+]
+},
+{
+"do":["Join them with: none of whom, or all of which.","Junte com: none of whom ou all of which."],
+"items":[
+["I met five producers. None of them remembered me.",["I met five producers, none of whom remembered me."]],
+["He made four promises. He broke all of them.",["He made four promises, all of which he broke."]],
+["We invited the chancellors. None of them replied.",["We invited the chancellors, none of whom replied."]]
+]
+}
+],
+"oral":{
+"do":["Add your part. If it might happen: ..., in which case I'll improvise. If it happened: ..., at which point I improvised.","Complete a frase. Se pode acontecer: ..., in which case I'll improvise. Se já aconteceu: ..., at which point I improvised."],
+"items":[
+["The guest might be late.","The guest might be late, in which case I'll improvise.","O convidado pode atrasar, e nesse caso eu improviso."],
+["The screen froze.","The screen froze, at which point I improvised.","A tela travou, e aí eu improvisei."],
+["The band might not come.","The band might not come, in which case I'll improvise.","A banda pode não vir, e nesse caso eu improviso."],
+["My notes got wet.","My notes got wet, at which point I improvised.","Minhas anotações molharam, e aí eu improvisei."],
+["The lights might go out.","The lights might go out, in which case I'll improvise.","A luz pode acabar, e nesse caso eu improviso."],
+["The music stopped.","The music stopped, at which point I improvised.","A música parou, e aí eu improvisei."],
+["I might forget my lines.","I might forget my lines, in which case I'll improvise.","Posso esquecer as falas, e nesse caso eu improviso."],
+["The mascot fainted.","The mascot fainted, at which point I improvised.","O mascote desmaiou, e aí eu improvisei."]
+]
+}
+},
+{
+"name":"We canceled it because it rained",
+"en":"Writing likes nouns: the cancellation of the event was due to rain. Live speech likes verbs and people: we canceled it because it rained. When you're thinking on your feet, start with who did what. Turn the noun back into a verb and join the ideas with because, when or so.",
+"pt":"Em português formal a gente adora realizar, efetuar e proceder ao. Em inglês falado isso pesa e, ao vivo, faz você se perder no meio da frase. Troque o substantivo pelo verbo: em vez de the arrival of the guests, diga when the guests arrived. Com make é a mesma coisa: quando quiser ser rápido, diga decide em vez de make a decision. Comece por quem fez, depois o que fez, depois por quê.",
+"table":[
+["We canceled it because it rained.","Cancelamos porque choveu."],
+["When the guests arrived, we panicked.","Quando os convidados chegaram, entramos em pânico."],
+["She explained it and everyone calmed down.","Ela explicou e todo mundo se acalmou."],
+["We haven't decided yet.","Ainda não decidimos."],
+["He refused, so we asked someone else.","Ele recusou, então chamamos outra pessoa."],
+["If you hesitate, they notice.","Se você hesita, percebem."],
+["I was nervous because I hadn't rehearsed.","Me deu um nervoso porque eu não tinha ensaiado."]
+],
+"traps":[
+["We realized the cancellation of the match.","We canceled the match.","Realizar um cancelamento é só cancel. Realize em inglês é perceber."],
+["Because of it rained, we stopped.","Because it rained, we stopped.","Antes de uma frase com verbo é because. Because of pede substantivo."],
+["She explained me the rules.","She explained the rules to me.","Explain não leva a pessoa direto depois: explain something to someone."]
+],
+"drills":[
+["We stopped filming ___ the battery died.",["because","because of","due to"]],
+["We couldn't go live ___ the storm.",["because of","because","so that"]],
+["When the judges ___, the whole gym held its breath.",["decided","decision","decisive"]],
+["The presenter ___ to answer, so we cut to the ads.",["refused","refusal","refusing"]],
+["She explained ___ us that the timer was broken.",["to","at","with"]],
+["If the wrestler ___ early, we'll fill the time with interviews.",["arrives","arrival","arriving"]],
+["The crowd was huge, ___ we delayed the start.",["so","because","due"]],
+["I hadn't ___, and it showed.",["rehearsed","rehearsal","made rehearsal of"]],
+["A: Why the long face? B: They ___ me to the night shift.",["moved","movement","made movement of"]],
+["He ___ me a lot when he stands that close.",["intimidates","is intimidation to","makes intimidate"]],
+["Once we ___ the mistake, we apologized on air.",["noticed","notice of","noticing of"]],
+["They want to ___ whether the match can go ahead.",["discuss","discuss about","discussion"]]
+],
+"change":[
+{
+"do":["Say it live, with a verb. Begin with: We...","Diga ao vivo, com verbo. Comece com: We..."],
+"items":[
+["Our decision was to wait.",["We decided to wait."]],
+["Our arrival was late.",["We arrived late.","We were late."]],
+["Our preparation was poor.",["We prepared poorly.","We were poorly prepared.","We didn't prepare well.","We prepared badly.","We were badly prepared."]]
+]
+},
+{
+"do":["Use 'because' and a full sentence.","Use because e uma frase completa."],
+"items":[
+["The match stopped because of an injury to Ben.",["The match stopped because Ben was injured.","The match stopped because Ben got injured.","The match stopped because Ben got hurt.","The match stopped because Ben was hurt.","The match stopped because Ben had been injured."]],
+["We left because of the closing of the gym.",["We left because the gym closed.","We left because the gym was closing.","We left because the gym was closed."]],
+["She laughed because of his fall.",["She laughed because he fell.","She laughed because he fell down.","She laughed because he fell over.","She laughed because he had fallen."]]
+]
+}
+],
+"oral":{
+"do":["Say it simply. Start with: They...","Diga de forma simples, começando com They."],
+"items":[
+["There was a cancellation of the show.","They canceled the show.","Cancelaram o programa."],
+["There was a delay of the final.","They delayed the final.","Atrasaram a final."],
+["There was a replacement of the host.","They replaced the host.","Trocaram o apresentador."],
+["There was a repetition of the interview.","They repeated the interview.","Repetiram a entrevista."],
+["There was an inspection of the stage.","They inspected the stage.","Inspecionaram o palco."],
+["There was an appointment of a new director.","They appointed a new director.","Nomearam um novo diretor."],
+["There was an evacuation of the gym.","They evacuated the gym.","Evacuaram o ginásio."],
+["There was an announcement of the winner.","They announced the winner.","Anunciaram o vencedor."]
+]
+}
+}
+],
+"sound":{
+"name":"Good fillers",
+"en":"Use English fillers: well, um, I mean, you know, let's see. Stretch them a little and keep your voice level, so people know you haven't finished. One or two is natural; five in a row sounds lost.",
+"pt":"O nosso \"é...\", \"ãh...\" e \"tipo\" entregam na hora que a cabeça está em português. Troque por well, um (com a boca fechando no m) e I mean. Estique o som, \"weeell\", sem subir a voz no fim, para mostrar que vem mais. Uma ou duas vezes soa natural. Melhor ainda é uma pausa calma.",
+"pairs":[
+["Well...","Will..."],
+["Um...","Arm..."],
+["I mean...","I'm in..."],
+["So...","Saw..."],
+["Let's see.","Let's say."],
+["You know...","You knew..."]
+],
+"say":["Well...","Um, let me see.","Well, I mean, it depends.","Oh, wow. Um, there are, well, two sides to that.","You know, to be perfectly frank, I hadn't thought about it until, well, about two seconds ago."]
+},
+"story":{
+"title":"The missing nose",
+"text":[
+["Our story of the week is from Diego, 26, who was in his second week as a museum guide in Oaxaca, in Mexico. He had learned the tour by heart, dates included. He didn't have to think on his feet, because nothing on the tour ever moved.",""],
+["In the fourth room there's a small stone head with no nose. He was explaining it to a school group when a girl of about seven raised her hand. \"Who broke it?\" she asked. Nobody knows. It wasn't on his card. Diego drew a blank so complete that he forgot which century he was in.",""],
+["He bought time. \"That's a very good question,\" he said, and the teacher gave him a look that said she used that one too. So he deflected. \"What do you think?\" he asked, mainly to hear a voice that wasn't his own.",""],
+["The girl walked around the case. She said it didn't break in a fight, because the chin and ears were fine. She said her doll had lost its nose the same way, from lying on its face and being dragged. Twenty-nine children got down to check the angle. Diego, who couldn't improvise a whole theory, improvised lying down with them.",""],
+["A woman from the research department happened to be passing. She didn't laugh. She took a photograph of the scratches and asked the girl to say it again, slowly. Diego still does the tour, and he now stops in room four and admits that he doesn't know.",""]
+],
+"quiz":[
+["Why was Diego stuck?",["The answer wasn't in what he had learned.","He didn't understand the girl's language.","The stone head was missing that day."],""],
+["How did he handle the question?",["He asked the girl what she thought","He invented a date","He moved to the next room"],""],
+["What was the girl's idea based on?",["Her own doll","A book from school","A film about kings"],""],
+["What has changed in Diego's tour?",["He openly says when he doesn't know.","He skips room four.","He reads everything from a card."],""]
+]
+},
+"listening":[
+{
+"kind":"sports commentary",
+"title":"Live, in the dark",
+"intro":["The lights have failed at a school wrestling final, but the school's web radio is running on batteries. Find out how the two commentators fill the time, and what goes wrong.","As luzes apagaram numa final escolar de luta, mas a rádio web da escola continua funcionando com bateria. Descubra como os dois comentaristas preenchem o tempo e o que dá errado."],
+"people":{"Commentator":"sam","Expert":"kate"},
+"before":[
+["wrestling","luta (o esporte)"],
+["mascot","mascote"],
+["heron","garça"],
+["referee","árbitro"],
+["hold","golpe de imobilização"]
+],
+"lines":[
+["Commentator","And that's the lights. The lights have gone. The scoreboard's gone. Folks, if you can hear us, we're apparently the only thing in this building still working.",""],
+["Expert","Battery pack, mate. I told you it was worth carrying.",""],
+["Commentator","You did, and I mocked you, and I take it all back. So, for anyone just joining: it's one match all in the final, and we can't see a thing.",""],
+["Expert","The referee's stopped it. Both wrestlers are still on the mat, I think. Someone's waving a phone about.",""],
+["Expert","Well, it isn't as if anyone's going anywhere. The doors are on the same circuit.",""],
+["Commentator","So we have a sealed gym, several hundred people and, I'm told, a bake sale.",""],
+["Expert","Had a bake sale. I heard a stampede.",""],
+["Commentator","How long do these things usually take to fix?",""],
+["Expert","Ten minutes? An hour? The producer's just written on my hand, with her finger, keep talking.",""],
+["Commentator","Keep talking. Right. Kate, tell us about the atmosphere.",""],
+["Expert","Dark.",""],
+["Commentator","Thank you. In-depth analysis there from our expert.",""],
+["Expert","All right. It's tense. Jack Evans had the momentum, and he's the Harbor High ace. This is the last thing he needs.",""],
+["Expert","You lose your grip on the whole occasion. Then somebody gets you in a hold before you've woken up.",""],
+["Commentator","Whereas the girl from Westfield, Rosa Diaz?",""],
+["Expert","She'll love it. People underestimate her because she's quiet. Nothing intimidates that kid. She's probably having a nap.",""],
+["Commentator","A nap. During a final.",""],
+["Expert","Some people have a cool head. Some people have a nutritious lunch and a nap.",""],
+["Commentator","So that's them. Which brings us, I'm afraid, to the heron.",""],
+["Expert","Oh, here we go.",""],
+["Commentator","Harold the Heron, proud mascot of Harbor High. Six foot three of gray felt. Kate, your professional opinion of Harold.",""],
+["Expert","I think Harold's had a long season.",""],
+["Commentator","He's been doing the same dance since September, at which point it was already not a good dance.",""],
+["Expert","It's mainly knees.",""],
+["Commentator","It's entirely knees. I'm told the costume hasn't been washed since the chancellor of something or other opened the gym.",""],
+["Expert","Who told you that?",""],
+["Commentator","Nobody. I'm stalling, Kate. I'm presuming. I'm completely out of my depth.",""],
+["Commentator","What are the rules on a delay like this, anyway? Is there a clock?",""],
+["Expert","They restart from the same position, same time left. You'd know that.",""],
+["Commentator","I would, and I do. That was for the listeners.",""],
+["Expert","You're doing fine. Do your history bit.",""],
+["Commentator","Wrestling is one of the oldest sports on earth. People did it in ancient, um, places. In ancient clothes. Possibly ancient shorts. Did they have shorts?",""],
+["Expert","Let's not guess.",""],
+["Commentator","The Romans were big on it. The Egyptians drew pictures of it on walls. I saw one once, or a photo of one, or somebody described it to me.",""],
+["Commentator","Okay, we've had a signal from the desk. We're taking a little music break, everyone, back in two minutes.",""],
+["Commentator","Phew. Is that the music? Great. Kate, can I tell you something? Between you and me?",""],
+["Expert","Mm?",""],
+["Commentator","I don't understand wrestling. Not one rule. You know the Baltimore lock? I've been talking about it all season. I made it up.",""],
+["Expert","Sam.",""],
+["Commentator","There's no such thing! It just sounded like something a person would do to another person.",""],
+["Expert","Sam. Can you hear any music?",""],
+["Commentator","Now you mention it, no.",""],
+["Expert","No. Because the music's on the computer, and the computer's plugged into the wall.",""],
+["Commentator","So the microphone.",""],
+["Expert","Is on. It's been on the entire time. Say hello.",""],
+["Commentator","Hello. Hello, everybody. What a remarkable, what a very honest evening of broadcasting.",""],
+["Expert","My phone's lighting up.",""],
+["Commentator","Don't read it. Kate, please. I'm begging you.",""],
+["Expert","Number one. Mrs. Evans, Jack's mother. She says, my son has been practicing the Baltimore lock in our living room since October.",""],
+["Commentator","Oh, no. With whom?",""],
+["Expert","His father. Number two. That's from the Westfield coach. She'd like to know how to defend against it, because her girl's been worried all week.",""],
+["Commentator","She's been worried? The one who's having a nap?",""],
+["Expert","Apparently not napping. And number three says, open brackets, Harold, close brackets.",""],
+["Commentator","The bird has a phone?",""],
+["Expert","The bird says, I can hear you, I am sitting right behind you, and my knees are fine.",""],
+["Commentator","There's a very large gray shape, listeners. It has a beak. It's breathing.",""],
+["Expert","And here come the lights. Perfect timing. Sam, the referee's calling them back. Big moment. Talk us through it.",""],
+["Commentator","I think, Kate, the ball is very much in your court.",""],
+["Expert","Coward.",""],
+["Commentator","Guilty. Harold, buddy, could you put the wing down?",""]
+],
+"gist":[
+["What do the two of them manage to talk about during the delay?",["The wrestlers, the mascot and some shaky history","The referee, last year's final and the ticket prices","Their own school days, the new gym and the weather"],"Sobre o que os dois conseguem falar durante a interrupção?"],
+["What is the big blunder?",["He confesses something while believing he's off air.","He announces the winner before the match is over.","He insults one of the wrestlers to her own coach."],"Qual é a grande mancada?"]
+],
+"detail":[
+["Why are they still on air?",["Their equipment has its own battery.","The studio is in another building.","Only the scoreboard has stopped working."],"Por que eles continuam no ar?",0,7],
+["What does Kate think the delay will do to Rosa Diaz?",["Nothing bad, because very little disturbs her","Harm her, because she had the momentum","Make her sleepy and slow when it restarts"],"O que Kate acha que o atraso vai causar à Rosa?",12,17],
+["What do they say about the mascot?",["His dancing hasn't improved all season.","He has stopped dancing since September.","His costume was washed for the final."],"O que eles dizem sobre o mascote?",20,24],
+["What does Sam admit?",["He invented a hold that he keeps mentioning.","He has never watched a whole match.","He copied his history facts from Kate."],"O que o Sam admite?",35,42],
+["Why didn't the music come on?",["The computer playing it has no power.","The producer forgot to start the song.","Kate had switched the computer off."],"Por que a música não tocou?",40,45],
+["What does Harold's message tell them?",["The person in the costume is just behind them.","The person in the costume is about to quit.","The person in the costume has hurt a knee."],"O que a mensagem do Harold revela?",52,59]
+],
+"catch":[
+[2,"take it all"],
+[12,"last thing he"],
+[22,"at which point"],
+[37,"made it up"],
+[41,"you mention it"],
+[44,"It's been on"]
+],
+"fast":[
+[2,"take it all back","tei-ki-tól-bék","Take, it e all se emendam: o k passa para it e o t passa para all."],
+[37,"made it up","mei-di-dâp","O t de it, entre vogais, soa como um d rápido, o nosso r de caro."],
+[13,"lose your grip","lu-jiur-grip","O s de lose, som de z, junta com your e fica quase jiur."]
+],
+"talk":[
+["What would you do if you had to keep talking for ten minutes with nothing to say?","","I'd ask questions, even if nobody could answer them. A question buys you time and makes it sound as if you're building up to something. Then I'd describe what I could see or hear, in far too much detail. What I wouldn't do is invent facts, because I'm a terrible liar and somebody in the room always turns out to be an expert.",""],
+["Have you ever said something without realizing other people could hear it?","","Once, on a video call for school, I thought my microphone was off and complained that the meeting could have been an email. There was a long silence, and then the teacher agreed with me, which was somehow worse. I spent the rest of the call smiling with enormous enthusiasm. Ever since, I check that little icon twice before I open my mouth.",""]
+]
+},
+{
+"kind":"job interview",
+"title":"Sell me this stapler",
+"intro":["Nina wants a place at a broadcasting academy. The director, Ms. Hughes, puts an ordinary stapler on the table and tells her to sell it. Find out who ends up paying.","Nina quer uma vaga numa academia de rádio. A diretora, Ms. Hughes, coloca um grampeador comum na mesa e manda Nina vendê-lo. Descubra quem acaba pagando."],
+"people":{"Nina":"nina","Ms. Hughes":"grace"},
+"before":[
+["academy","academia (escola especializada)"],
+["stapler","grampeador"],
+["staple","grampo"],
+["witness","testemunha"],
+["proposition","proposta"]
+],
+"lines":[
+["Ms. Hughes","So. You've told me why you want to present, you've told me about your gran, and you've been extremely polite. Now sell me this.",""],
+["Nina","I hope polite isn't a bad thing.",""],
+["Ms. Hughes","On the radio it's a very small thing. Listeners can't see you nodding.",""],
+["Nina","I'll try to nod more loudly.",""],
+["Ms. Hughes","Hm. We have a rehearsal studio, two mentors and one vacancy. I appoint whoever can cope when the script's gone. So.",""],
+["Nina","Sorry, the stapler?",""],
+["Ms. Hughes","The stapler. You're live in three, two, one.",""],
+["Nina","Okay. Wow. Um. That's such an interesting object to choose.",""],
+["Ms. Hughes","It isn't. Carry on.",""],
+["Nina","Before we get to the stapler, I think we should ask ourselves what we really mean by holding things together.",""],
+["Ms. Hughes","We shouldn't. I've had six candidates this morning who wanted to ask themselves things.",""],
+["Nina","Right. No philosophy.",""],
+["Nina","Picture this. It's Monday morning. Your papers are everywhere. The window's open.",""],
+["Ms. Hughes","I don't have a window. Next.",""],
+["Nina","Okay, you don't have a window. But you have papers.",""],
+["Ms. Hughes","You're dodging. It's charming for about ten seconds.",""],
+["Nina","Fair enough. May I touch it? I won't sell anything I haven't held.",""],
+["Ms. Hughes","Be my guest.",""],
+["Nina","It's heavy. It's scratched. Somebody's written H on the bottom in nail polish. And, hang on, there are no staples in it.",""],
+["Ms. Hughes","No. There aren't, are there? Your move.",""],
+["Nina","You took them out.",""],
+["Ms. Hughes","I always take them out. I want to see who notices and who tells me it goes through fifty pages.",""],
+["Nina","Has anyone told you that today?",""],
+["Ms. Hughes","Three. One of them said a hundred pages and tried to show me.",""],
+["Nina","Well, then this is the only stapler in the country that has never hurt anyone.",""],
+["Ms. Hughes","Better. But I'm not buying. I've got a drawer full of things that don't work.",""],
+["Nina","Then we don't sell it yet. Good evening, and tonight we have a special report. An office tool stands accused of doing nothing at all.",""],
+["Ms. Hughes","I beg your pardon?",""],
+["Nina","We have one witness. Ms. Hughes, you've known the accused for some time?",""],
+["Ms. Hughes","This isn't quite the exercise, Ms. Duarte.",""],
+["Ms. Hughes","I'm the one asking the questions.",""],
+["Nina","Usually, I'm sure. Tonight you're the witness.",""],
+["Nina","You said I was live. In which case, I've got a guest, and the guest hasn't answered.",""],
+["Nina","How long have you owned this object?",""],
+["Ms. Hughes","Oh, very well. Twenty-three years.",""],
+["Nina","Twenty-three years! And when did you last fill it?",""],
+["Ms. Hughes","I couldn't tell you.",""],
+["Nina","You've just told our listeners you take the staples out. So once it had some.",""],
+["Ms. Hughes","Once, yes.",""],
+["Nina","So it's been sitting empty in your office for years, being no use to anyone, and you still carry it into interviews.",""],
+["Ms. Hughes","It lives in my bag, if you must know.",""],
+["Nina","In your bag. Every day?",""],
+["Ms. Hughes","Most days. It's a perfectly good paperweight.",""],
+["Nina","It's a heavy paperweight to take on the bus.",""],
+["Nina","Who's H?",""],
+["Ms. Hughes","That isn't relevant.",""],
+["Nina","It's in pink. I don't think it's you.",""],
+["Ms. Hughes","It's Helen Baker. She ran the newsroom where I started. I was twenty and went blank on my first bulletin.",""],
+["Ms. Hughes","Afterwards she handed me that and said, hit something.",""],
+["Nina","Did you?",""],
+["Ms. Hughes","About forty times. It's the best advice I ever had for nerves. You can't cry and staple at the same time.",""],
+["Ms. Hughes","When she retired, she wouldn't take it back. I don't know why I'm telling you this.",""],
+["Nina","Because I asked, and then I shut up.",""],
+["Ms. Hughes","Yes. You did. Hm.",""],
+["Nina","Is she still around?",""],
+["Ms. Hughes","She's ninety. She listens to our students and sends me notes. Rude ones, mostly. Accurate.",""],
+["Nina","What would she say about me?",""],
+["Ms. Hughes","She'd say you started badly, talked rubbish for a full minute and then began to pay attention.",""],
+["Ms. Hughes","All right. Time's nearly up. You were supposed to sell me the thing. I'm still waiting for a price.",""],
+["Nina","It's not for sale.",""],
+["Ms. Hughes","Everything's for sale in this room. That was the task.",""],
+["Nina","Then here's my proposition. It was on your side of the table when we started. It's been on mine for five minutes.",""],
+["Ms. Hughes","So?",""],
+["Nina","So if you'd like it back, what's it worth to you?",""],
+["Ms. Hughes","You've got some nerve.",""],
+["Nina","I've got your stapler.",""],
+["Ms. Hughes","The academy starts on the third of March. Be there at eight.",""],
+["Nina","Is that a yes?",""],
+["Ms. Hughes","It's the price. Now give it here.",""]
+],
+"gist":[
+["How does Nina finally handle the task?",["She turns it into an interview with the director.","She describes the stapler's qualities in detail.","She admits that she can't sell what doesn't work."],"Como Nina acaba lidando com a tarefa?"],
+["What happens to the director during the exercise?",["She ends up telling a personal story.","She loses patience and ends the meeting.","She forgets that it was only a rehearsal."],"O que acontece com a diretora durante o exercício?"]
+],
+"detail":[
+["What is the director's objection to Nina's first answers?",["They avoid talking about the object.","They are far too informal for radio.","They criticize the choice of object."],"Qual é a queixa da diretora sobre as primeiras respostas?",8,15],
+["Why is the stapler empty?",["The director wants to see who checks it.","Six candidates have used up all the staples.","It broke many years ago and can't be filled."],"Por que o grampeador está vazio?",17,24],
+["Why does Nina start a special report?",["The director says she still won't buy it.","The director asks her to read the news.","The director mentions a problem in the news."],"Por que Nina começa uma reportagem especial?",24,31],
+["Who was Helen Baker?",["The woman in charge where the director began","A girl who trained at the academy with Nina","The director's grandmother, who worked in radio"],"Quem foi Helen Baker?",40,47],
+["Why had Helen given her the stapler?",["To give her nerves something to do","To help her organize her news scripts","To reward her for a very good bulletin"],"Por que Helen deu o grampeador a ela?",47,54],
+["What is Nina's proposition at the end?",["The director must pay to get the stapler back.","The director can keep it if she says yes first.","Nina will return it after her first week there."],"Qual é a proposta da Nina no fim?",60,67]
+],
+"catch":[
+[10,"We shouldn't"],
+[21,"take them out"],
+[29,"isn't quite"],
+[35,"did you last"],
+[60,"That was the"],
+[64,"got some nerve"]
+],
+"fast":[
+[21,"take them out","tei-kem-aut","Them perde o th quando é fraco: take 'em out."],
+[35,"did you last","di-dju-lást","O d de did junta com you e vira dju."],
+[64,"You've got some nerve","iuv-gót-sâm-nâv","You've é curtíssimo e some é fraco; a força fica em got e nerve."]
+],
+"talk":[
+["Would you have done what Nina did? Why or why not?","","I doubt I'd have had the nerve. I'd probably have invented some wonderful features and hoped she didn't check. What Nina did was risky, because an interviewer might think you can't follow instructions. Still, she noticed something real and built on it, and then she let the other person talk. For someone who wants to work in radio, that's the whole job.",""],
+["How do you react when you're asked something you didn't prepare for?","","My first instinct is to fill the silence, which is usually a mistake. If I manage to stop, I say that's a good question, let me think, and nobody has ever minded waiting a few seconds. Then I try to answer one thing properly instead of five things badly. Under real pressure, though, I still tend to babble and regret it on the way home.",""]
+]
+}
+],
+"reading":{
+"kind":"magazine interview",
+"title":"Eight planes and a calm voice",
+"voice":"priya",
+"text":[
+["For our series on people who cannot afford to go blank, we spent an afternoon with Laura Stone, who has been an air traffic controller for nineteen years. She now also trains new ones. She talks quickly, stops dead in the middle of a sentence whenever a plane passes the window, and then picks it up at exactly the same word.",""],
+["Let's start with the obvious. How do you keep a cool head with that many lives in the air?",""],
+["If I thought about it as lives, I'd be useless. I think about shapes and timing. This one's descending, that one's slow, those two are going to want the same bit of sky in four minutes. The lives are the reason for the job, but they can't be the content of it. You put them in a drawer at the start of the shift and you take them out on the drive home.",""],
+["What does a new trainee get wrong?",""],
+["They talk too much. They're out of their depth, so they explain. A kid gives a perfectly good instruction and then carries on, with the reasons and a little apology. Meanwhile three other aircraft are waiting to get a word in. The other mistake is silence. Somebody asks a question, they haven't got the answer, and they say nothing at all. You can't do that. You say 'Stand by.' It means: I've heard you, I haven't forgotten you, don't do anything exciting.",""],
+["So controllers are allowed to stall for time?",""],
+["Allowed? We're trained to. It's the most beautiful phrase in the language, and nobody outside the job appreciates it. The skill is stalling while sounding as if you've got the upper hand. 'Stand by' buys you eight seconds, and eight seconds is a fortune if you don't spend them panicking. I've saved marriages in less. Well, I've sorted out two planes over the harbor in less, which is easier.",""],
+["Have you ever been really frightened at work?",""],
+["People always imagine the big scenario, engines on fire, a voice screaming. That's very rare, and when it comes, there's a book. We rehearse it in the simulator until we're sick of it. What we can't rehearse so well is the dull Tuesday when a coffee machine breaks, somebody's radio starts whistling and a small plane wanders into the wrong sector because the pilot's looking at his phone.",""],
+["What happens in a moment like that?",""],
+["Your world gets narrow. There's the screen, your own voice and the next thing. Only the next thing. My first instructor used to stand behind me during mock emergencies and ask what I wanted for dinner. I hated him. He was checking whether I still had any spare capacity, because if I couldn't say 'fish,' I was already drowning, and he'd step in.",""],
+["And the voice? Pilots say you all sound bored.",""],
+["Thank you. That's the finest compliment there is. The voice goes first, you see. Let it climb and the pilot hears it, and then you've got two frightened people instead of one. So you conduct yourself as though you were reading out a grocery list. Low, level, a bit slow. I've done it with my heart going like a drum. It's theater, and after a while the theater calms the actor down.",""],
+["Can we go back to my earlier question? Has there been a moment when you thought you might not manage?",""],
+["Look at that, the four fifteen's early. He'll be pleased with himself. You see how he's lined up? Lovely. What was I saying? Capacity. The thing nobody tells you is that the quiet times are the dangerous ones. When it's busy, you've got a grip. It's when there are two planes and nothing to do that you assume something, and the word I'd strike from every briefing in the world is 'presume.'",""],
+["Hasn't technology taken some of the weight off?",""],
+["Some of it. The radar's far better than what I learned on, and there's a tone now that warns you when two aircraft are getting cozy. There's a timer for this and a detector for that. The trouble is that you start to lean on them. A trainee last month sat watching a perfectly obvious problem develop because nothing had beeped yet. I asked him what he was waiting for. He said, 'Permission from the machine.' At least he was honest.",""],
+["Does any of this follow you home?",""],
+["My family would say I'm unbearable. I brief them. We can't just go to the beach; there's a departure time and an alternate beach. My son once tried to dodge a question about his homework, and apparently I told him to say again, slowly. On the other hand, when the kitchen caught fire a little, I was marvelous. Burnt the toast, lost the curtain, never raised my voice. My husband found that more alarming than the flames.",""],
+["One last thing. What would you say to someone who has a job interview, or an exam, and is afraid of drying up?",""],
+["Have your own 'stand by' ready. A sentence you could say in your sleep, like 'Let me think about that properly.' Then actually think; don't just decorate the silence. And lower your voice by an inch.",""],
+["The interview was over and the recorder was in my bag when Ms. Stone, still watching the window, mentioned that there had been one afternoon, in her third year. 'I said stand by,' she told me, 'and then I said it again, and then a woman named Rita took the headset off me without a word and finished my planes.' Was everyone all right? 'Everyone landed.' And what did she do? 'Came in the next morning. Sat down. That's the whole story, really, and it took me a year.'",""]
+],
+"before":[
+["air traffic controller","controlador(a) de tráfego aéreo"],
+["trainee","estagiário, aprendiz"],
+["stand by","aguarde"],
+["simulator","simulador"],
+["briefing","reunião de instruções"],
+["headset","fone com microfone"]
+],
+"gist":[
+["What is the interview mainly about?",["How a controller manages pressure, and what she avoids saying","How air traffic control has been changed by new machines","Why trainees so often give up before the end of the course"],"Sobre o que é principalmente a entrevista?"],
+["How does Laura Stone treat the question about fear?",["She slides away from it twice and answers it late.","She answers it at once and in great detail.","She refuses to discuss it at any point."],"Como Laura Stone trata a pergunta sobre o medo?"]
+],
+"detail":[
+["Why does she put the passengers' lives 'in a drawer'?",["Thinking about them would stop her doing the work.","She does not believe that her decisions affect them.","Her instructors forbid any talk about accidents."],"Por que ela guarda as vidas dos passageiros 'numa gaveta'?",2],
+["What does 'Stand by' communicate, according to her?",["You have been noted, so wait without acting.","Your request has been refused for the moment.","You should speak to another controller instead."],"O que 'Stand by' comunica, segundo ela?",4],
+["Why did the instructor ask about dinner?",["To find out whether she had attention to spare","To help her relax when an exercise was over","To annoy her into leaving the simulator"],"Por que o instrutor perguntava sobre o jantar?",10],
+["Why is she pleased to hear that controllers sound bored?",["It shows that fear is not reaching the pilots.","It proves that the job has become much easier.","It means that pilots do not listen too closely."],"Por que ela fica contente ao saber que os controladores soam entediados?",12],
+["What is she doing when she mentions the early plane?",["Leading the talk away from a question","Warning the interviewer about a danger","Giving an example of a trainee's mistake"],"O que ela está fazendo quando menciona o avião adiantado?",14],
+["Why did her husband find her alarming during the fire?",["Her calm was stranger to him than the emergency.","She shouted orders at him as if he were a pilot.","She went on making toast while the curtain burned."],"Por que o marido a achou assustadora durante o incêndio?",18],
+["What did Rita's action show?",["Laura was no longer able to do the job that day.","Laura had given a pilot a dangerous instruction.","Rita wanted to take Laura's position for good."],"O que a atitude de Rita mostrou?",21]
+],
+"truth":[
+["Laura's job includes teaching people who are new to it.","","true","She now also trains new controllers."],
+["She thinks the busiest hours are when mistakes are most likely.","","false","She says the quiet times are the dangerous ones."],
+["Rita was Laura's supervisor at the time.","","not said","We only read that a woman named Rita took over."],
+["Somebody was hurt on the afternoon she describes.","","false","Everyone landed."],
+["Laura's son once avoided a question about school work.","","true","He tried to dodge a question about his homework."]
+],
+"guess":[
+["get a word in",4,["manage to say something","learn a new word","write a short note"]],
+["rehearse",8,["practice before it is needed","report to a manager","remember from long ago"]],
+["level",12,["not going up or down","loud enough to fill a room","full of warm feeling"]],
+["unbearable",18,["very hard to put up with","impossible to find","too gentle to be noticed"]]
+],
+"talk":[
+["Why do you think she tells the story only after the recorder is off?","","My hunch is that it isn't a story she can control, and control is her whole trade. With the recorder on, she's conducting the interview, steering it towards planes and dinners. Once it's in the bag, nothing she says feels official. It may also be that she needed the whole afternoon to decide whether the writer could be trusted with it.",""],
+["What is your own 'stand by' when you're put on the spot?","","Mine's 'That's a good one,' which buys me about two seconds and fools nobody. After hearing her, I'd rather say, 'Give me a moment,' and really stop talking. What usually happens is that I fill the gap while I'm still thinking, and then I have to defend whatever fell out of my mouth. In which case silence would've been far cheaper.",""]
+]
+},
+"writing":{
+"kind":"minutes of a meeting",
+"title":["Clear minutes from a messy meeting","Uma ata clara de uma reunião confusa"],
+"situation":["A school science fair has to be called off four days before it opens. Linda writes the minutes, so that everybody knows what was decided and who does what.","Uma feira de ciências da escola precisa ser cancelada quatro dias antes da abertura. A Linda escreve a ata para todo mundo saber o que foi decidido e quem faz o quê."],
+"model":[
+["Head the minutes: what, when and who.","Abra a ata: o quê, quando e quem.","Emergency meeting on the Spring Science Fair, Monday, April 6th, from 4:15 to 5:05. Present: Ms. Young, who chaired, Mr. Novak, Julia, Omar and Linda, who took the minutes."],
+["Report what happened in two or three plain sentences.","Relate o que aconteceu em duas ou três frases simples.","First, the problem. Rain came through the gym roof on Sunday night, and the building inspector has closed the gym until the roof is repaired. The fair, planned for Friday with forty-two projects and about two hundred visitors, cannot be held there."],
+["Give the options, the decision and any disagreement.","Apresente as opções, a decisão e quem discordou.","Second, the options. Holding the fair outdoors was rejected because half the projects need electricity. The cafeteria holds only half of them at once. It was therefore agreed to cancel Friday and hold two smaller fairs in the cafeteria, on the afternoons of May 5th and 6th. Omar disagreed, on the grounds that the seniors will be taking exams, and asked for this to be recorded. He also asked who had left the roof like that. No answer was agreed."],
+["List who does what, by when, and the next meeting.","Liste quem faz o quê, até quando, e a próxima reunião.","Third, who does what. Julia will tell all entrants by noon tomorrow and offer the seniors the first afternoon. Mr. Novak will move the plant experiments to room two oh four today, before anything else dies. Linda will phone the three judges and cancel the pizza by Wednesday. Ms. Young will write to families this evening. Omar will find out whether the volcano can safely wait a month. Next meeting: Thursday at 4:15, in the library."]
+],
+"modelPt":"",
+"phrases":[
+["Present: ..., who chaired.","Presentes: ..., que presidiu."],
+["It was agreed to...","Ficou acordado que..."],
+["... was rejected because...","... foi descartado porque..."],
+["... disagreed, on the grounds that...","... discordou, alegando que..."],
+["... asked for this to be recorded.","... pediu que isso constasse em ata."],
+["... will ... by Wednesday.","... vai ... até quarta."],
+["No decision was reached on...","Não se chegou a uma decisão sobre..."],
+["Next meeting: ...","Próxima reunião: ..."]
+],
+"correct":[
+["The meeting was realized on Monday.",["The meeting was held on Monday.","The meeting took place on Monday.","The meeting happened on Monday.","The meeting was on Monday."],"Realize é perceber. Uma reunião is held ou takes place."],
+["We made a discussion about the options.",["We had a discussion about the options.","We discussed the options."],"A discussão se faz com have, ou só com o verbo discuss."],
+["Julia is responsible to inform the students.",["Julia is responsible for informing the students."],"Responsible pede for e o verbo com -ing."],
+["Omar said that he was not agree.",["Omar said that he did not agree.","Omar said that he disagreed.","Omar said that he was not in agreement.","Omar said he did not agree.","Omar said he disagreed.","Omar said he was not in agreement."],"Agree é verbo: did not agree, sem was."],
+["The next meeting will be in Thursday.",["The next meeting will be on Thursday."],"Dias da semana pedem on."],
+["The fair was postponed for May.",["The fair was postponed until May.","The fair was postponed to May.","The fair was postponed till May."],"Adiar para uma data é postpone until ou to."]
+],
+"change":[
+{
+"do":["Make it lighter. Turn the noun into a verb.","Deixe a frase leve. Transforme o substantivo em verbo."],
+"items":[
+["We made a decision to cancel.",["We decided to cancel."]],
+["We had a discussion about the options.",["We discussed the options."]],
+["The inspector carried out an examination of the roof.",["The inspector examined the roof."]]
+]
+},
+{
+"do":["Write it as a record. Start with: It was agreed that...","Escreva como registro em ata. Comece com: It was agreed that..."],
+"items":[
+["We agreed that families should be told today.",["It was agreed that families should be told today."]],
+["We agreed that the pizza must be canceled.",["It was agreed that the pizza must be canceled."]],
+["We agreed that the seniors would go first.",["It was agreed that the seniors would go first."]]
+]
+}
+],
+"plan":[
+["What was canceled, when, and how many people does it affect?","O que foi cancelado, quando, e quantas pessoas são afetadas?"],
+["Why, in two sentences and without blame?","Por quê, em duas frases e sem culpar ninguém?"],
+["What was suggested, and what was finally decided?","O que foi sugerido, e o que se decidiu no fim?"],
+["Who has to do what, and by which day?","Quem precisa fazer o quê, e até que dia?"]
+],
+"task":["An event you helped to organize, such as a concert, a tournament or a party, has to be canceled at the last minute. The meeting was chaos. Write clear, light minutes with who does what.","Um evento que você ajudou a organizar, como um show, um torneio ou uma festa, precisa ser cancelado de última hora. A reunião foi um caos. Escreva uma ata clara e enxuta, com quem faz o quê."],
+"length":[220,300],
+"use":["Present:","agreed","because","will","Next meeting"],
+"check":[
+["Could an absent person act on these minutes today?","Quem faltou conseguiria agir hoje com base na ata?"],
+["Is every task given a name and a day?","Toda tarefa tem um nome e um dia?"],
+["Did you cut the arguments and keep the decisions?","Você cortou as brigas e ficou com as decisões?"],
+["Are there verbs instead of \"the realization of\" and the like?","Há verbos no lugar de \"the realization of\" e coisas assim?"],
+["Is any disagreement reported fairly and briefly?","As discordâncias aparecem de forma justa e curta?"]
+],
+"sample":"Emergency meeting about the Saturday street concert, Wednesday, June 10th, 7:00 to 7:45. Present: Rita, who chaired, Pedro, Kim, Mr. Lee and Lucas, who took the minutes.\n\nFirst, the problem. The city has not issued our permit. The form was sent in April, apparently to an office that moved in March. Without it we cannot close the street, and the police have confirmed that there are no exceptions, not even for an excellent drummer.\n\nSecond, what we looked at. Playing on the sidewalk was rejected because the drums alone would fill it. The school yard is free but locked on weekends. Mr. Lee offered his garage, which holds one car or, optimistically, a trio. It was agreed to cancel Saturday, to apply again tomorrow in person and to aim for July 11th. Pedro wanted to play anyway and see what happened. The others preferred not to find out.\n\nThird, who does what. Kim will post the news on the neighborhood page tonight and take down the posters by Friday. Lucas will tell the five bands, beginning with the one driving in from out of town. Rita will deliver the new form and will not leave without a stamp. Pedro will ask the bakery whether two hundred rolls can be reduced, frozen or forgiven. Mr. Lee will return the rented chairs and request our deposit back.\n\nNo decision was reached on who should have checked the address, and it was agreed not to try.\n\nNext meeting: Monday, June 22nd, at seven, in Mr. Lee's garage.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["You're on in ten seconds","No ar em dez segundos"],
+"partner":"maya",
+"name":"Maya",
+"as":"Julia",
+"place":["Maya's doing a live radio show on stage at a school fair. Her guest hasn't arrived, and she hands you a microphone.","Maya apresenta um programa de rádio ao vivo numa feira da escola. O convidado não chegou, e ela te passa o microfone."],
+"goal":["Improvise, stall gracefully and survive the surprise questions.","Improvise, ganhe tempo com elegância e sobreviva às perguntas surpresa."],
+"swap":["Say traffic has stopped your guest, so you choose them instead. Ask who they are.","Say the topic is courage. Ask what it means to them.","Ask for an example, true or at least believable.","Say a man wearing a dinosaur hat asks them to choose cats or dogs.","Say you must wait three more minutes. Ask them to sell this microphone.","Ask what they'd change about the fair next year, because the principal is listening.","Say your guest is finally coming with a buzzing box. Ask them to finish.","Say the show is over. Ask how it honestly felt.","Say it hardly showed, well, a little. Then warn them bees are coming."],
+"turns":[
+["We're on air and my guest is stuck in traffic. Congratulations, you're my guest. Tell these lovely people who you are!","",["Introduce yourself and stall a little.",""],"Hello, everybody. I'm Julia, and about half a minute ago I was quietly looking for the lemonade stand.",""],
+["Lovely. Today's theme is courage, which is handy, since you're showing some. What does that word mean to you?","",["Buy a moment, then give one clear idea.",""],"That's a big one. Let me put it this way: it's doing the thing while your knees are voting against it.",""],
+["Nice. Give us an example. A real one, or one you can make sound real.","",["Tell a short example.",""],"My neighbor is terrified of dogs, and she still walked one home because it was lost. She talked to it nonstop.",""],
+["A question from the crowd. A gentleman in a dinosaur hat wants to know: cats or dogs, and why does it matter?","",["Answer playfully and link it back to courage.",""],"Cats, sir. It takes real courage to love somebody who looks at you as though you're behind on the rent.",""],
+["Smooth! Uh-oh, I'm being told my guest needs three more minutes. Sell us something. This microphone, for instance.","",["Improvise a sales pitch.",""],"Are you tired of being ignored? This little beauty turns any mumble into an announcement. Cable sold separately.",""],
+["I'd buy two. Surprise question: if you could change one thing about this fair next year, what would it be? The principal's listening.","",["Make a tactful, useful suggestion.",""],"It's been great. If I had to pick, I'd add some shade and a few benches, so people could stay even longer.",""],
+["The principal's writing that down, which might be good. Here's my guest, running, with a box that's buzzing. Wrap it up for me.","",["Round off what you've been saying.",""],"So be brave, be kind to dinosaurs and buy the microphone. I'll hand you over to someone who knows what they're doing.",""],
+["Beautiful. We're off the air. Honestly now, how did that feel up there?","",["Say how it felt and what you'd do differently.",""],"Like jumping in at the deep end. Next time I'd breathe before answering, instead of somewhere in the middle.",""]
+],
+"end":["You'd never have known. Well, you'd have known a little. Now duck, those are bees.",""]
+},
+{
+"title":["Forty seconds at the gate","Quarenta segundos no portão"],
+"partner":"george",
+"name":"Reporter",
+"place":["At an airport gate, a hurried reporter with a camera wants your opinion on flight delays. Boarding is about to start.","No portão de embarque, um repórter apressado quer a sua opinião sobre atrasos de voo. O embarque já vai começar."],
+"goal":["Buy time, answer in three clean points and get to your plane.","Ganhe tempo, responda em três pontos claros e chegue ao avião."],
+"swap":["Say you're from the evening news. Ask their view on the terrible flight delays.","Say you have forty seconds. Ask if airlines are to blame, yes or no.","Welcome three points. Ask for the first, briefly.","Ask them for the second point now.","Ask for the final point before your editor yells.","Suggest that travelers today just want too much. Ask for a reply.","Ask for something angrier, because anger is popular on the evening news.","Say your battery is dying and their flight is boarding. Ask for final words.","Praise them. Say you can't wish for an on-time flight, since news needs proof."],
+"turns":[
+["Excuse me, evening news. Flight delays, the worst in years. You look like someone with an opinion. Care to share it?","",["Agree to talk, but buy a little time.",""],"Sure, but let me think for a second, because I'd rather not say something I'll regret at dinner.",""],
+["Of course. We've got about forty seconds. Is this the airlines' fault, yes or no?","",["Refuse the yes or no and promise three points.",""],"I don't think it's a yes or no sort of thing, but I can give you three quick points.",""],
+["Three! Marvelous. First one, please, and do keep it short.","",["Give your first point.",""],"First, nobody minds bad weather half as much as not being told what's going on.",""],
+["And the second?","",["Give your second point.",""],"Second, schedules seem to be packed so tightly that one late plane knocks over all the rest.",""],
+["Lovely. Third and last, before my editor starts shouting.","",["Give your third point.",""],"And third, the staff at the desk get all the anger and have none of the power.",""],
+["Some would say travelers simply expect too much these days. Your reply?","",["Respond without getting irritated.",""],"Some might. I'd say expecting to hear the truth and get a chair isn't exactly asking for the moon.",""],
+["Splendid. Now, could you say something a bit angrier? Angry goes down very well at six o'clock.","",["Decline with good humor.",""],"I'm afraid I'm all out of fury. I can offer you mild disappointment, if that's any use.",""],
+["Fair enough. My battery's flashing and they're calling your row. Any last word?","",["Give a closing line and take your leave.",""],"Just tell people what's happening and they'll forgive a lot. Now, if you'll excuse me, I've got a miracle to board.",""]
+],
+"end":["Perfectly clean. I'd wish you a punctual flight, but one mustn't broadcast things one can't support.",""]
+}
+],
+"fluency":{
+"questions":[
+["How are you when somebody points a camera at you?","","I forget how arms work. I stand there holding them as if they've just been delivered.",""],
+["Which sport could you commentate on for an hour?","","Marble racing. I know nothing about it, which frees me to be extremely dramatic.",""],
+["What throws you off completely when you're concentrating?","","Somebody breathing just behind me. I can work through drilling, but not through a polite person waiting.",""],
+["What do you do when you've forgotten somebody's name?","","I say, 'And how's everything with you?' and pray that somebody else walks up and says it.",""],
+["Are you calmer in a crisis than in everyday life?","","Oddly, yes. A burst pipe and I'm a general. A missing sock and I go to pieces.",""],
+["Which would be worse, singing live or giving a speech?","","Singing. A bad speech is forgotten by dessert, whereas a cracked high note follows you for years.",""],
+["How do you stall when you don't know the answer?","","I say it's an interesting question, repeat it slowly and hope it looks like thought.",""],
+["When did you last surprise yourself?","","When a man's shopping bag split and I caught the eggs. I've never caught anything before or since.",""]
+],
+"talk":{
+"topic":["A moment when my mind went empty and what came out","Um momento em que me deu um branco e o que saiu"],
+"points":[
+["Where you were and who was watching","Onde você estava e quem estava olhando"],
+["The moment everything vanished","O momento em que tudo sumiu"],
+["What came out of your mouth","O que saiu da sua boca"],
+["How people reacted","Como as pessoas reagiram"]
+],
+"useful":[
+["I went completely blank.","Me deu um branco total."],
+["All I could think of was...","Só me vinha à cabeça..."],
+["Before I knew it, I was saying...","Quando vi, já estava dizendo..."],
+["I was way out of my depth.","Eu estava totalmente perdido(a)."],
+["Somehow it went down well.","De algum jeito, caiu bem."]
+],
+"model":"I run a small bakery, I'm Marco, I'm forty-seven, and I'd been asked onto local radio to talk about bread. Bread! I could talk about bread in my sleep, and frequently do. The red light came on and the presenter said, \"So, Marco, what's your philosophy?\" And that was it. Gone. I couldn't have told you what flour was. There was this silence, which on the radio sounds like the end of the world, and I heard a voice say, \"Never trust a round loaf.\" It was my voice. I have nothing against round loaves. I sell round loaves. But she asked why, very seriously, and I had to invent a reason, something about the corners being where the flavor lives. I went on for five minutes. Since then, people have been coming in asking for the square one, lowering their voices, as though we share a secret. I haven't got the heart, or frankly the profit margin, to put them right.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"In class, the teacher suddenly asks your opinion on something you haven't thought about. Answer calmly.",
+"pt":"Na aula, o professor de repente pede sua opinião sobre algo em que você nunca pensou. Responda com calma.",
+"ask":["Should schools give grades at all?","Can you give me a reason for that?","What would your parents say about it?"],
+"model":"That's a good question. Um, give me a second. Well, let me put it this way: I'd keep grades, but not for everything. To be perfectly frank, I only studied for my history test because of the number, so it works on me. But in art, a number makes me draw what the teacher likes. I mean, the most interesting thing I made last year was spontaneous, and it wouldn't have passed. As for my parents, my mom would say yes to grades before I finished the question. My dad would ramble about his school days for twenty minutes. Can I get back to you on the rest? I'd like to think about tests for younger kids."
+},
+"adult":{
+"task":"In a job interview, they throw you a curveball you didn't prepare for.",
+"pt":"Numa entrevista de emprego, jogam uma pergunta que você não preparou.",
+"ask":["If you were an appliance, which one would you be, and why?","What's something you've completely failed at?","Why shouldn't we hire you?"],
+"model":"I hadn't thought of myself that way. Let's see. Probably a rice cooker. I'm not exciting, but you can walk away and nothing burns. A failure? Let me think. I once organized a team dinner and booked the right restaurant in the wrong city. To be perfectly frank, I wanted to sidestep that one, but it taught me to read a confirmation twice. As for why you shouldn't hire me, how can I put this? If you want someone who speaks first in every meeting, I'm not your person. I tend to listen, then ask one question, which is usually the useful one. I can think on my feet, but I like it better when I've sat down."
+},
+"role":["a guest who has not prepared","a presenter who asks surprising questions","buy time, give one clear point and stay composed"]
+},
+"write":["Write to a friend about a time you were put on the spot.","Escreva para um amigo sobre uma vez em que você foi pego de surpresa.","You won't believe what happened at my cousin's wedding. The best man lost his voice, and someone pointed at me because I'm \"articulate.\" I'd had one sandwich and no warning. I bought time by tapping the glass, which was plastic and made no sound. Then I drew a blank on the groom's name. I've known him for six years. I looked at my cousin and said, \"Where do I start with this man?\" and she mouthed it: Felipe. After that I improvised. I told them how Felipe once drove two hours to return her umbrella. It was spontaneous and a bit long, and his mother cried. To be perfectly frank, I think that was a different Felipe. Please never tell them."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"Live from Santa Rita",
+"voice":"nina",
+"sofar":["Anni is in the clinic with pneumonia. In her fever she spoke only German and begged \"Rosa\" not to tell their mother about a ribbon. Helena promised.","Anni está internada com pneumonia. Na febre, falou só alemão e implorou a \"Rosa\" que não contasse à mãe sobre uma fita. Helena prometeu."],
+"text":[
+["Anni got through the two nights. On the fourth day she had her Portuguese back, and used it to complain about the rice. She didn't remember anything, or said she didn't. When I mentioned bees she gave me a suspicious look and asked who I'd been talking to.",""],
+["I should have been puzzling over the ribbon. I was, a little. But a child's voice asking not to be told on can be about anything, a broken cup, a stolen spoonful of jam, and I had my grandmother's confession in her own printing. Between a fever and a document, I go with the document. I've been paid to for twenty-eight years.",""],
+["The public meeting was on Tuesday the fifteenth, in the school gym. The company called it a listening session. They'd brought a banner with the blue shape on it, a hundred plastic chairs, a tray of little cheese breads and a man from head office called Dr. Fontes, who was there to listen and spoke for fifty minutes.",""],
+["Everybody came. People who had already moved away came back for it in their good shoes. There were the Becker brothers, who hadn't agreed on anything since their father died, and the woman from the bakery, and the man who buys rope, whose name turns out to be Beto. There was also a crew from the regional channel, which consisted of one tired man with a camera and a young reporter named Paula, who was practicing sad and serious faces in the reflection of a window.",""],
+["Sergio had prepared. He had a clean shirt, a folder and a short list of points about woodworm that he meant to raise, firmly, in connection with the valuation of the dresser. He kept going over them under his breath. He told me to sit up straight, because people from head office notice.",""],
+["I sat between Sergio and Cida. Cida had brought Odete in the egg basket, because Odete was off her food.",""],
+["Questions were invited. A woman asked about the graves in the chapel yard. She was told that a working group had been appointed. A man asked whether the price of fruit trees took account of the fruit. Another working group. Old Mr. Weiss stood up and asked who was going to tell the river, and there was no working group for that, and he sat down again.",""],
+["This went on for an hour. I'm a connoisseur of answers that aren't answers, and these were good ones. Dr. Fontes never once said no. He said that it was a very important point, that he was glad somebody had raised it, and that the company would be coming back to the community, and he said it in such a warm voice that people thanked him and sat down.",""],
+["Then Beto got up, holding his hat. He didn't have a question, he said. He just wanted it understood. Some families in this valley were getting paid for land their great-grandfathers cleared with their own hands. And some were getting paid for land that had come to them by other routes. \"I name no names,\" said Beto, turned all the way around in his chair and looked at us.",""],
+["\"Say it,\" said Sergio, getting up. \"Come on. Say it with a name in it.\"",""],
+["\"I don't need to. Ask at the bakery. One mil-reis!\"",""],
+["There was a noise, part laugh and part something else. Sergio had gone dark red. Dr. Fontes said that the company valued every voice. And the man with the camera, who had been leaning on the wall bars with his eyes half shut, woke up completely and swung it around, and there was Paula in the aisle with her microphone, using the most serious of her faces.",""],
+["\"We're live in thirty seconds,\" she said, crouching beside my chair. \"You're the granddaughter? You're the translator? Great. Just a couple of words. It'll be about the emotion of leaving.\"",""],
+["I agreed to a couple of words about emotion. I had them ready. Memory, roots, a sense of loss, balanced by an understanding of the country's need for energy. I could have said it in three languages.",""],
+["Paula counted down on her fingers. The camera light came on, red and very small. I remember noticing that I had a hen feather on my sleeve, and that Cida was brushing it off without looking, as if I were six, and that the whole gym had turned its chairs, scraping, to face us.",""],
+["\"Helena Moraes,\" said Paula, to the camera, \"your family's house is one of the oldest here. But we've just heard a serious accusation. Is it true that your grandmother informed on a German family in the war, and got their house that way?\"",""],
+["I went blank. I've interpreted for a minister and for a man accused of smuggling parrots, and I've never once gone blank. There's a trick for bad moments. You repeat the question, slowly, as if weighing it. \"Is it true,\" I said, \"that my grandmother, in the war...\" It gets you four seconds. I used all four and there was nothing at the end of them.",""],
+["Two things happen in a head at such a time. One part of mine was saying that nothing is proven, that she was seventeen, that you don't discuss this with a stranger in a gym. The other part was looking at a sheet of grocery paper with blue squares on it, which said: I have said it was me. It was me then and it is me now.",""],
+["And there was something else, and I'm not proud of it. I had been hiding things for six weeks. From my cousin, from the company, from a nurse. I was sick of it. Here was a clean question, and I had the answer, and it would feel so wonderful, just once, to be the person who doesn't dodge.",""],
+["\"Yes,\" I said, into the microphone. \"She did. She said so herself, in writing.\"",""],
+["It did feel wonderful. It felt wonderful for about as long as it takes to turn your head and see your cousin. Paula's mouth was slightly open. She had not, I think, been expecting an answer. \"And how does that make you feel?\" she said.",""],
+["\"Ashamed,\" I said, and the man with the camera gave a little nod, as though this were exactly the length he'd been looking for.",""],
+["Then it was over. Paula thanked me warmly and said it was really powerful. The man switched off his light and asked if anyone was going to finish the cheese breads. Around us a hundred chairs scraped back the other way, and people I'd known since childhood found that they had things to do with their coats.",""],
+["Cida didn't say a word. She settled the cloth over Odete, rose, hooked the basket onto her arm and walked out down the middle of the gym. She didn't look at me on the way. I would have preferred to be hit.",""],
+["In the truck Sergio didn't shout, which was also bad. He drove with great care. \"Do you know what you've done?\" he said, somewhere after the bridge.",""],
+["\"I told the truth.\"",""],
+["\"You told it on channel seven. You used the words 'in writing.'\"",""],
+["Rafael was waiting on our porch, in the dark, hugging his tablet. He'd been told to watch the broadcast for complaints about the cheese bread. \"I'm so sorry,\" he said, before we'd gotten out. \"I have to file it. You said there's a written document. My supervisor saw. They're freezing one one seven until somebody establishes who's got a claim.\"",""],
+["\"For how long?\" said Sergio.",""],
+["\"It could be quick.\" He looked at his shoes. \"The company had a case like that in two thousand and twelve. They're still waiting.\"",""],
+["My cousin went inside without a word and shut the bedroom door. I heard the bed take his weight, and then nothing, not even the radio. I would have preferred, again, almost any other noise.",""],
+["My daughter sent a voice message from Salvador at half past ten. Somebody had forwarded her the clip. \"Mom,\" said Livia, over the complaint of what was clearly a calf, \"you looked so pleased with yourself. What was that?\"",""],
+["The phone rang before I could reply. It was the clinic. Jessica said the old lady had been watching the television in the ward, the one that can't be turned off, and had then demanded a telephone, and was not going to take her medicine until she got one.",""],
+["I stood by the stove with the phone. I had my defense ready. I would say that sooner or later it had to come out, that there had to be somebody in the family with the courage to say it, that a person her age had a right to hear it acknowledged.",""],
+["\"I saw you,\" said Anni. Her voice was mostly breath.",""],
+["\"I know it must be a shock.\"",""],
+["\"You said it very well,\" said Anni. \"No mumbling. In front of everybody.\" There was a long, wet cough, and I waited. When she came back she sounded more tired than I've heard any human being sound. \"Exactly the way she wanted it,\" she said, and hung up.",""]
+],
+"words":[
+["head office","matriz, sede","the main office of a company"],
+["appointed","nomeado","officially chosen to do a job"],
+["crew","equipe de filmagem","a group of people who work together, for example to make television"],
+["smuggling","contrabando","taking things into or out of a country illegally"],
+["dodge","esquivar-se","avoid answering a question"],
+["file it","registrar","put information officially into a record"]
+],
+"quiz":[
+["Why doesn't Helena take the ribbon seriously?",["She trusts a written confession more than words said in a fever","She knows that Anni often invents stories to annoy people","Anni has already explained that it was about a broken cup"],"Por que a Helena não leva a fita a sério?",1],
+["What kind of question does Helena expect from the reporter?",["One about her feelings on leaving the valley","One about the price of the house and the land","One about what Beto has just said in the gym"],"Que tipo de pergunta a Helena espera da repórter?",12],
+["Apart from the note, what makes Helena say yes?",["She is tired of hiding things and wants to feel honest","She wants to punish Sergio for the way he behaves","She has been promised money for an interview"],"Além do bilhete, o que faz a Helena dizer que sim?",18],
+["What is the immediate result of her answer for the family?",["The payment for the house is stopped","The company offers to buy the house early","The police want to see the document"],"Qual é a consequência imediata da resposta dela para a família?",27],
+["What does Anni say about the interview?",["Helena did exactly what Rosa would have wanted","Helena made several serious mistakes of fact","Helena should have waited until Anni was well"],"O que a Anni diz sobre a entrevista?",36]
+],
+"next":["Why would Rosa want her own granddaughter to call her an informer?","Por que a Rosa ia querer que a própria neta a chamasse de delatora?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"a2-04",
-"can":[["order a meal in a restaurant","pedir uma refeição num restaurante"],["say what is the best and the worst","dizer o que é o melhor e o pior"],["complain politely and ask for the bill","reclamar com educação e pedir a conta"]],
+"voices":{"ea":"leo","wa":"nina","fm":"grace"},
+"can":[
+["order a meal in a restaurant","pedir uma refeição num restaurante"],
+["say what is the best and the worst","dizer o que é o melhor e o pior"],
+["complain politely and ask for the bill","reclamar com educação e pedir a conta"]
+],
+"first":27,
 "words":[
 ["restaurant","restaurante","There's a new restaurant near my house.","Tem um restaurante novo perto da minha casa."],
 ["menu","cardápio","Look at the menu. What do you want to eat?","Olhe o cardápio. O que você quer comer?"],
@@ -22,13 +28,57 @@
 ["town","cidade pequena, cidade","This is the only hotel in town.","Este é o único hotel da cidade."],
 ["special","especial; prato do dia","Today's special is chicken with rice.","O prato do dia é frango com arroz."],
 ["perfect","perfeito","The weather is perfect for the park.","O tempo está perfeito para ir ao parque."],
-["terrible","horrível","I slept two hours. I feel terrible.","Dormi duas horas. Estou me sentindo péssimo."],
+["terrible","horrível","I slept two hours. I feel terrible.","Dormi duas horas. Estou me sentindo péssima."],
 ["amazing","incrível","The view from here is amazing!","A vista daqui é incrível!"],
 ["fresh","fresco","I buy fresh bread every morning.","Compro pão fresco toda manhã."],
 ["sweet","doce","This coffee is too sweet. Less sugar, please.","Este café está doce demais. Menos açúcar, por favor."],
 ["ready","pronto","Dinner is ready! Come and sit down.","O jantar está pronto! Venham sentar."],
-["full","cheio, satisfeito","No dessert for me, thanks. I'm full.","Sem sobremesa para mim, obrigado. Estou cheio."],
-["line","fila","There's a long line at the bank.","Tem uma fila grande no banco."]
+["full","cheio, satisfeito","No dessert for me, thanks. I'm full.","Sem sobremesa para mim, obrigada. Estou cheia."],
+["line","fila","There's a long line at the bank.","Tem uma fila grande no banco."],
+["cafeteria","refeitório, cantina","At school we all have lunch in the cafeteria.","Na escola todo mundo almoça no refeitório."],
+["onion","cebola","An onion in the salad? No, thank you!","Cebola na salada? Não, obrigada!"],
+["liquid","líquido","Is it a liquid, like water or juice?","É um líquido, como água ou suco?"],
+["salmon","salmão","The salmon is a big pink fish.","O salmão é um peixe grande e rosado."],
+["lemon","limão-siciliano","Cold water with sugar and lemon, please.","Água gelada com açúcar e limão, por favor."],
+["peanut","amendoim","Is there peanut in this? I can't eat it!","Tem amendoim nisso? Eu não posso comer!"],
+["ham","presunto","A ham and cheese sandwich, please.","Um sanduíche de presunto e queijo, por favor."],
+["grape","uva","Is this purple juice apple or grape?","Este suco roxo é de maçã ou de uva?"],
+["yum","hum, que delícia","Chocolate ice cream for breakfast? Yum!","Sorvete de chocolate no café da manhã? Hum, que delícia!"],
+["garlic","alho","Wow, you put a lot of garlic in the pasta!","Nossa, você pôs muito alho no macarrão!"],
+["cappuccino","cappuccino","A cappuccino with a lot of milk, please.","Um cappuccino com bastante leite, por favor."],
+["barbecue","churrasco","Dad's making a barbecue. Bring your own meat!","Meu pai vai fazer um churrasco. Traga sua carne!"],
+["pub","pub, bar inglês","In London, George has lunch at an old pub.","Em Londres, o George almoça em um pub antigo."],
+["leaf","folha","There's a green leaf in my soup!","Tem uma folha verde na minha sopa!"],
+["ketchup","ketchup","Put ketchup on the fries, not on your shirt!","Ponha ketchup na batata, não na camisa!"],
+["sausage","linguiça, salsicha","Look! The dog has a sausage from the barbecue!","Olha! O cachorro pegou uma linguiça do churrasco!"],
+["muffin","bolinho (muffin)","Do you want a chocolate muffin with your coffee?","Quer um muffin de chocolate com o café?"],
+["Mexican","mexicano","Let's have tacos at the new Mexican place.","Vamos comer tacos no restaurante mexicano novo."],
+["tasty","saboroso, gostoso","This soup is really tasty. More, please!","Essa sopa está muito gostosa. Mais, por favor!"],
+["pie","torta","Grandma's apple pie is still hot.","A torta de maçã da vovó ainda está quente."],
+["Greek","grego","A Greek salad with a lot of olives, please.","Uma salada grega com bastante azeitona, por favor."],
+["African","africano","Nigeria is an African country with amazing food.","A Nigéria é um país africano com uma comida incrível."],
+["Swiss","suíço","I love Swiss cheese, the one with big holes.","Amo queijo suíço, aquele com buracões."],
+["bite","mordida","Can I have just one bite of your sandwich?","Posso dar só uma mordida no seu sanduíche?"],
+["Irish","irlandês","My friend from Dublin makes real Irish soup.","Meu amigo de Dublin faz uma sopa irlandesa de verdade."],
+["Korean","coreano","She learned to cook Korean food in Seoul.","Ela aprendeu a fazer comida coreana em Seul."],
+["turkey","peru","We have a big turkey for Christmas dinner.","A gente tem um peru grande na ceia de Natal."],
+["pot","panela","The beans are in the big pot in the kitchen.","O feijão está na panela grande na cozinha."],
+["fry","fritar","Heat the oil and fry the eggs.","Esquente o óleo e frite os ovos."],
+["treat","pagar (para alguém), convidar","Put your money away. Today I'll treat you!","Guarde o dinheiro. Hoje eu pago para você!"],
+["Asian","asiático","China and Vietnam are Asian countries.","A China e o Vietnã são países asiáticos."],
+["pepper","pimenta","Pass the salt and pepper, please.","Passe o sal e a pimenta, por favor."],
+["recommend","recomendar","What do you recommend? I can't choose!","O que você recomenda? Não consigo escolher!"],
+["bake","assar","I want to bake a cake, but the oven is broken.","Quero assar um bolo, mas o forno está quebrado."],
+["jam","geleia","Bread with butter and apple jam, yes please!","Pão com manteiga e geleia de maçã, quero sim!"],
+["feed","alimentar, dar comida","Don't forget to feed the fish this weekend.","Não esqueça de dar comida para o peixe neste fim de semana."],
+["reservation","reserva","We have a reservation for two at eight.","Temos uma reserva para dois às oito."],
+["heat","esquentar, aquecer","You can heat the soup again in the pot.","Você pode esquentar a sopa de novo na panela."],
+["package","pacote","How much is this package of pasta?","Quanto custa este pacote de macarrão?"],
+["nut","noz, castanha","This chocolate has a whole nut inside.","Este chocolate tem uma noz inteira dentro."],
+["to go","para viagem","Two coffees to go, please. We're late!","Dois cafés para viagem, por favor. Estamos atrasados!"],
+["main course","prato principal","Soup first, and for the main course, fish.","Primeiro a sopa e, de prato principal, peixe."],
+["side dish","acompanhamento","I'll have the steak with rice as a side dish.","Vou querer o bife com arroz de acompanhamento."],
+["make a reservation","fazer uma reserva","The restaurant is always full. Call and make a reservation.","O restaurante vive cheio. Ligue e faça uma reserva."]
 ],
 "chunks":[
 ["A table for two, please.","Mesa para dois, por favor."],
@@ -37,7 +87,7 @@
 ["Can I have the menu?","Pode me trazer o cardápio?"],
 ["This isn't what I ordered.","Não foi isso que eu pedi."],
 ["It tastes amazing.","O gosto é incrível."],
-["I'm so full.","Estou muito cheio."],
+["I'm so full.","Estou muito cheio(a)."],
 ["Can we have the check, please?","Pode trazer a conta, por favor? (Nos EUA se diz check, mas bill também vale.)"]
 ],
 "scene":{
@@ -65,12 +115,20 @@
 ["How long did they wait?",["An hour","A minute","A week"],"Quanto tempo eles esperaram?"],
 ["What is strange about the pizza?",["It has fish and fruit.","It has no cheese.","It is very small."],"O que a pizza tem de estranho?"],
 ["Who likes the pizza?",["Nina","Leo","Nobody"],"Quem gosta da pizza?"]
-]},
+]
+},
 "pattern":{
 "name":"The best, the worst, the most",
 "en":"Use the superlative to say that one is number one in a group. Use the and add -est to most short words: the biggest, the cheapest. Use the most with long words. Good becomes the best and bad becomes the worst.",
 "pt":"Quando um ganha de todos os outros, use the antes. A maioria das palavras curtas ganha -est no final: the biggest, the cheapest. Palavras longas usam the most: the most expensive. Good vira the best e bad vira the worst. Cuidado: depois, para lugares, use in, e não of: the best pizza in town.",
-"table":[["It's the best pizza in town.","É a melhor pizza da cidade."],["This is the longest line.","Esta é a fila mais comprida."],["I'm the hungriest person here.","Sou a pessoa com mais fome daqui."],["It's the most expensive thing on the menu.","É a coisa mais cara do cardápio."],["Monday is the worst day.","Segunda é o pior dia."],["What's your favorite? The sweetest one.","Qual é o seu preferido? O mais doce."]],
+"table":[
+["It's the best pizza in town.","É a melhor pizza da cidade."],
+["This is the longest line.","Esta é a fila mais comprida."],
+["I'm the hungriest person here.","Sou a pessoa com mais fome daqui."],
+["It's the most expensive thing on the menu.","É a coisa mais cara do cardápio."],
+["Monday is the worst day.","Segunda é o pior dia."],
+["What's your favorite? The sweetest one.","Qual é o seu preferido? O mais doce."]
+],
 "traps":[
 ["It's the best pizza of the world.","It's the best pizza in the world.","Em português é \"do mundo\", mas em inglês, com lugares, use in."],
 ["She is the more nice person.","She is the nicest person.","Para dizer \"a mais legal\", palavra curta usa the com -est: the nicest. More é de palavra longa."],
@@ -87,12 +145,150 @@
 ["It's the most ___ city in the world.",["beautiful","beautifullest","beautifuler"]],
 ["What's the ___ thing on the menu?",["cheapest","cheaper than","most cheap"]],
 ["You make ___ rice in the world!",["the best","the most good","the goodest"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Could I have another one?",
+"en":"Another means one more or a different one. The other is the second of two, and the others are all the rest. With food, a bit of means a small amount, and plenty of means a lot, more than enough.",
+"pt":"Em português usamos outro para tudo, mas o inglês separa. Another é mais um ou um diferente, qualquer um, e já traz o an dentro, por isso se escreve junto. The other é aquele outro, quando todo mundo sabe qual é, e the others são os que sobraram. A bit of é um pouquinho de, e plenty of é bastante, de sobra.",
+"table":[
+["Can I have another muffin?","Posso pegar mais um muffin?"],
+["This cup is dirty. Could you bring another one?","Esta xícara está suja. Pode trazer outra?"],
+["One sandwich is mine, and the other is yours.","Um sanduíche é meu, e o outro é seu."],
+["Two friends are here, but where are the others?","Dois amigos estão aqui, mas cadê os outros?"],
+["Add a bit of pepper.","Coloque um pouquinho de pimenta."],
+["Don't worry, we have plenty of pie.","Não se preocupe, temos torta de sobra."],
+["I'd like a bit of everything.","Quero um pouco de tudo."]
+],
+"traps":[
+["Other coffee, please.","Another coffee, please.","Mais um café é another coffee. Other sozinho não vai antes de uma coisa no singular."],
+["I want an another slice of pizza.","I want another slice of pizza.","Another já tem o an. Não repita."],
+["Where are the others plates?","Where are the other plates?","Antes do nome, other não ganha s. Others aparece sozinho."]
+],
+"drills":[
+["That sausage was great. Can I have ___ one?",["another","other","the others"]],
+["I have two sisters. One is a cook, and ___ is a waiter.",["the other","another","other"]],
+["Only Frank likes onions. ___ never eat them.",["The others","The other","Another"]],
+["Don't buy lemons. We have ___ of them, a big basket!",["plenty","a bit","much"]],
+["The soup is good, but it needs ___ of salt.",["a bit","another","a few"]],
+["This fork fell on the floor. May I have ___?",["another one","other one","an other"]],
+["This restaurant is full. Let's find ___ one.",["another","other","the others"]],
+["Where are the ___ glasses? There are only two here.",["other","others","another"]],
+["There are two pots. This one is for rice, and ___ one is for beans.",["the other","another","others"]],
+["A: Is there any jam? B: Yes, ___.",["plenty","another","other"]],
+["Some people like onions. ___ people don't.",["Other","Another","The others"]],
+["This is the best cafeteria ___ the school.",["in","of","than"]]
+],
+"change":[
+{
+"do":["Ask for one more. Use another.","Peça mais um. Use another."],
+"items":[
+["I'd like one more cappuccino, please.",["I'd like another cappuccino, please.","I would like another cappuccino, please."]],
+["Can I have one more napkin?",["Can I have another napkin?"]],
+["We need one more chair.",["We need another chair."]]
+]
+},
+{
+"do":["Change a lot of to plenty of.","Troque a lot of por plenty of."],
+"items":[
+["There's a lot of garlic in this.",["There's plenty of garlic in this.","There is plenty of garlic in this."]],
+["We have a lot of time.",["We have plenty of time."]],
+["Drink a lot of water.",["Drink plenty of water."]]
+]
+}
+],
+"oral":{
+"do":["Ask for one more: Could I have another ...? Say the name of the thing.","Peça mais um: Could I have another ...? Diga o nome da coisa."],
+"items":[
+["This muffin is delicious.","Could I have another muffin?","Pode me dar mais um muffin?"],
+["I finished my juice.","Could I have another juice?","Pode me dar mais um suco?"],
+["That was a great cappuccino.","Could I have another cappuccino?","Pode me dar mais um cappuccino?"],
+["My spoon is dirty.","Could I have another spoon?","Pode me dar outra colher?"],
+["This sausage is so good.","Could I have another sausage?","Pode me dar mais uma linguiça?"],
+["My glass is broken.","Could I have another glass?","Pode me dar outro copo?"],
+["My napkin is on the floor.","Could I have another napkin?","Pode me dar outro guardanapo?"],
+["My plate is wet.","Could I have another plate?","Pode me dar outro prato?"]
+]
+}
+},
+{
+"name":"Do you mind if I sit here?",
+"en":"Could you asks someone to do something. May I and Do you mind if I ask if something is okay. Do you mind means Is it a problem, so No means you can.",
+"pt":"Could you pass the salt? é o pode me passar o sal?, só que mais educado que can. May I é bem formal, bom para restaurante e gente que você não conhece. Cuidado com Do you mind if I: a pergunta é você se incomoda? Para deixar a pessoa fazer, responda No, not at all ou No, go ahead. Se responder só Yes, você está dizendo que se incomoda.",
+"table":[
+["Could you pass the ketchup, please?","Pode me passar o ketchup, por favor?"],
+["May I see the menu?","Posso ver o cardápio?"],
+["Do you mind if I sit here?","Você se incomoda se eu sentar aqui?"],
+["No, not at all.","Não, de jeito nenhum. Pode sentar."],
+["Sorry, this seat is taken.","Desculpe, este lugar está ocupado."],
+["Sure, here you are.","Claro, aqui está."],
+["Could you recommend something?","Você pode recomendar alguma coisa?"]
+],
+"traps":[
+["Could you to bring the bill?","Could you bring the bill?","Depois de could you o verbo vem sem to."],
+["May I to pay with a card?","May I pay with a card?","Depois de may I também não entra to."],
+["A: Do you mind if I open the window? B: Yes, sure.","A: Do you mind if I open the window? B: No, not at all.","Yes quer dizer me incomodo. Para deixar, comece com No."]
+],
+"drills":[
+["___ you bring some water, please?",["Could","May","Do"]],
+["___ I have your name for the reservation?",["May","Am","Be"]],
+["Do you mind ___ I take this chair?",["if","do","for"]],
+["A: Do you mind if I try your salmon? B: ___ Here's a fork.",["Not at all.","Yes, I do.","You're welcome."]],
+["A: Do you mind if I eat the last muffin? B: ___ I want it!",["Yes, I do!","No, not at all.","Of course not."]],
+["Could you ___ a good Korean dish?",["recommend","to recommend","recommending"]],
+["May I ___ your pepper?",["use","to use","using"]],
+["A: Could you heat this up for me? B: ___ Give me the plate.",["Sure, no problem.","No, I couldn't eat.","Yes, you could."]],
+["___ you mind if we pay at the table?",["Do","Are","May"]],
+["A: May I sit here? B: Sorry, my friend ___ back in a minute.",["is coming","come","comed"]],
+["This table is small. Could we have ___ one?",["another","other","the others"]],
+["A: ___ you like some more rice? B: No, thanks. I'm full.",["Would","Do","Are"]]
+],
+"change":[
+{
+"do":["Make it polite with Could you.","Deixe mais educado com Could you."],
+"items":[
+["Give me the menu, please.",["Could you give me the menu, please?","Could you please give me the menu?","Could you give me the menu?"]],
+["Bring us the bill, please.",["Could you bring us the bill, please?","Could you please bring us the bill?","Could you bring us the bill?"]],
+["Put the sauce on the side, please.",["Could you put the sauce on the side, please?","Could you please put the sauce on the side?","Could you put the sauce on the side?"]]
+]
+},
+{
+"do":["Ask with Do you mind if I.","Pergunte com Do you mind if I."],
+"items":[
+["May I close the door?",["Do you mind if I close the door?"]],
+["May I use this knife?",["Do you mind if I use this knife?"]],
+["May I join you?",["Do you mind if I join you?"]]
+]
+}
+],
+"oral":{
+"do":["You want to do it. Ask: Do you mind if I ...?","Você quer fazer. Pergunte: Do you mind if I ...?"],
+"items":[
+["You want to sit here.","Do you mind if I sit here?","Você se incomoda se eu sentar aqui?"],
+["You want to open the window.","Do you mind if I open the window?","Você se incomoda se eu abrir a janela?"],
+["You want to take this chair.","Do you mind if I take this chair?","Você se incomoda se eu pegar esta cadeira?"],
+["You want to eat the last sausage.","Do you mind if I eat the last sausage?","Você se incomoda se eu comer a última linguiça?"],
+["You want to use the salt.","Do you mind if I use the salt?","Você se incomoda se eu usar o sal?"],
+["You want to sit at this table.","Do you mind if I sit at this table?","Você se incomoda se eu sentar nesta mesa?"],
+["You want to taste the sauce.","Do you mind if I taste the sauce?","Você se incomoda se eu provar o molho?"],
+["You want to pay with a card.","Do you mind if I pay with a card?","Você se incomoda se eu pagar com cartão?"]
+]
+}
+}
+],
 "sound":{
 "name":"Cup and cap",
 "en":"Cup has a short, relaxed sound in the middle of the mouth. Cap needs a wide mouth, with the tongue low and in front.",
 "pt":"Em cup, deixe a boca meio aberta e relaxada e solte um som curto, parecido com o \"â\" de \"cama\". Em cap, abra a boca de lado, como num sorriso grande, e fale um som entre o \"a\" e o \"é\", mais comprido. O brasileiro costuma falar cap com o \"é\" de \"pé\" ou com o \"a\" de \"casa\". O som certo fica no meio dos dois.",
-"pairs":[["cup","cap"],["cut","cat"],["fun","fan"],["much","match"],["but","bat"],["luck","lack"]],
+"pairs":[
+["cup","cap"],
+["cut","cat"],
+["fun","fan"],
+["much","match"],
+["but","bat"],
+["luck","lack"]
+],
 "say":["A cup, please.","That was fun.","Don't cut the cat's hair.","How much is that black cap?","My mother's brother had a sandwich and a cup of apple juice for lunch."]
 },
 "story":{
@@ -110,11 +306,413 @@
 ["Who chooses the food?",["Hoa","The customer","The driver"],"Quem escolhe a comida?"],
 ["What did the important man ask for?",["The most expensive food","The hottest soup","Something sweet"],"O que o homem importante pediu?"],
 ["Why did he cry?",["The food tasted like his mother's.","The food was terrible.","The bill was too expensive."],"Por que ele chorou?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"recipe",
+"title":"Grandma's one-pot lentils",
+"intro":["Priya is in her kitchen, and she is talking to you. Listen for the amounts. Find out what never goes in the pot.","A Priya está na cozinha dela, falando com você. Preste atenção nas quantidades. Descubra o que nunca vai na panela."],
+"people":{"Priya":"priya"},
+"before":[
+["lentils","lentilhas"],
+["carrot","cenoura"],
+["recipe","receita"],
+["salt","sal"],
+["neighbor","vizinho, vizinha"]
+],
+"lines":[
+["Priya","Okay, today I'm showing you my grandma's lentils.","Muito bem, hoje vou mostrar as lentilhas da minha avó."],
+["Priya","It's the best recipe in my family, and you only need one pot.","É a melhor receita da minha família, e você só precisa de uma panela."],
+["Priya","First, fry one onion. No, two onions. Grandma always said two.","Primeiro, frite uma cebola. Não, duas. A vovó sempre dizia duas."],
+["Priya","Then the garlic. Just one.","Depois o alho. Um dente só."],
+["Priya","Who am I kidding? Three. It's good for you.","Quem eu quero enganar? Três dentes. Faz bem."],
+["Priya","Now put in a cup of lentils. Well, another cup, too.","Agora coloque uma xícara de lentilhas. Bom, outra xícara também."],
+["Priya","Put in plenty of water. More than that. Good.","Coloque bastante água. Mais que isso. Isso."],
+["Priya","It isn't a soup. Well, it's a little bit of a soup.","Não é sopa. Bom, é um pouquinho sopa."],
+["Priya","A bit of salt, some pepper, and two carrots.","Um pouco de sal, pimenta e duas cenouras."],
+["Priya","Cook it slowly for thirty minutes. Don't open it.","Cozinhe devagar por trinta minutos. Não destampe."],
+["Priya","Well, you can open it one time. I open it all the time.","Bem, pode destampar uma vez. Eu destampo o tempo todo."],
+["Priya","At the end, put some lemon on it. This is very important.","No final, coloque um pouco de limão por cima. Isso é muito importante."],
+["Priya","And the thing that never goes in the pot? Ketchup.","E o que nunca vai na panela? Ketchup."],
+["Priya","My husband put ketchup in it once. Once.","Meu marido colocou ketchup uma vez. Uma vez."],
+["Priya","He ate alone for a week.","Ele comeu sozinho por uma semana."],
+["Priya","Now take a bite. Oh, yes. This tastes like her kitchen.","Agora prove. Ah, sim. Tem o gosto da cozinha dela."],
+["Priya","Last year I asked her, Grandma, who taught you this?","No ano passado perguntei: vó, quem te ensinou isso?"],
+["Priya","And she said, Nobody. I always bought it from the woman next door.","E ela disse: Ninguém. Eu comprava da vizinha."],
+["Priya","Forty years! On Sundays! In our pot!","Quarenta anos! Aos domingos! Na nossa panela!"],
+["Priya","So I went next door, and the neighbor gave me the recipe.","Então fui na casa ao lado, e a vizinha me deu a receita."],
+["Priya","She also said one onion is fine.","Ela também disse que uma cebola já basta."]
+],
+"gist":[
+["How does Priya cook?",["She changes the amounts as she goes.","She counts everything very carefully.","She reads every word from a book."],"Como a Priya cozinha?"],
+["What was the grandmother's secret?",["A neighbor cooked the food.","She always used ketchup.","She never liked lentils."],"Qual era o segredo da avó?"]
+],
+"detail":[
+["How many onions does Priya use?",["Two","One","Three"],"Quantas cebolas a Priya usa?",2,4],
+["What goes in with the salt and pepper?",["Carrots","Potatoes","Tomatoes"],"O que entra junto com o sal e a pimenta?",5,8],
+["How long does it cook?",["Thirty minutes","Twenty minutes","Forty minutes"],"Por quanto tempo cozinha?",9,10],
+["What goes on it at the end?",["Lemon","Ketchup","Garlic"],"O que vai por cima no final?",11,12],
+["What happened to her husband?",["He ate alone for a week.","He cooked for a whole week.","He went to a restaurant."],"O que aconteceu com o marido dela?",12,14],
+["Who gave Priya the recipe?",["The woman next door","Her grandmother","Her husband"],"Quem deu a receita para a Priya?",16,20]
+],
+"catch":[
+[1,"you only need"],
+[5,"a cup of"],
+[8,"A bit of"],
+[10,"all the time"],
+[15,"take a bite"],
+[19,"gave me the"]
+],
+"fast":[
+[5,"a cup of","a-cã-pav","A e of são fracos, e o p liga em of."],
+[8,"A bit of","a-bi-dav","O t vira um som rápido, como o r de caro."],
+[13,"put ketchup in it","put ké-tcha-pi-nit","O p de ketchup liga em in, e o n liga em it."]
+],
+"talk":[
+["What is the best dish in your family?","Qual é o melhor prato da sua família?","My mother's rice and chicken. She uses a lot of garlic, and we eat it on Sundays. I always want another plate.","O arroz com frango da minha mãe. Ela usa muito alho, e comemos aos domingos. Sempre quero outro prato."],
+["What food never goes on your plate?","Que comida nunca vai no seu prato?","Raw onion. I don't mind cooked onion, but I can't eat it raw. I always take it out of my sandwich.","Cebola crua. Cozida eu não ligo, mas crua não como. Sempre tiro do sanduíche."]
+]
+},
+{
+"kind":"ordering",
+"title":"One plain coffee",
+"intro":["Walter is in his car at a drive-through. He is on his way somewhere, and he only wants a coffee. Find out what he gets.","O Walter está no carro, num drive-thru. Ele está a caminho de um lugar e só quer um café. Descubra o que ele leva."],
+"people":{"Voice":"sam","Walter":"walter"},
+"before":[
+["drive-through","drive-thru"],
+["speaker","alto-falante"],
+["muffin","muffin, bolinho"],
+["salad","salada"],
+["plain","simples, puro"]
+],
+"lines":[
+["Voice","Good morning! This is the drive-through. What can I get you?","Bom dia! Aqui é o drive-thru. O que vai ser?"],
+["Walter","Could I have a coffee, please? Just a plain coffee.","Pode me ver um café, por favor? Só um café puro."],
+["Voice","A green coffee?","Um café verde?"],
+["Walter","Plain! No milk, no sugar, nothing.","Puro! Sem leite, sem açúcar, sem nada."],
+["Voice","No problem. Do you want muffins with that?","Sem problema. Quer muffins junto?"],
+["Walter","No muffins. I'm on my way to the doctor.","Nada de muffins. Estou indo ao médico."],
+["Voice","Six muffins. Peanut or lemon?","Seis muffins. De amendoim ou de limão?"],
+["Walter","Listen, young man. Do you mind if I say it again?","Escute, meu jovem. Se importa se eu repetir?"],
+["Voice","Sure. No problem.","Claro. Sem problema."],
+["Walter","One. Coffee.","Um. Café."],
+["Voice","One Greek salad. Do you want the big one?","Uma salada grega. Quer a grande?"],
+["Walter","I don't want the big one. I don't want the other one!","Não quero a grande. Não quero a outra!"],
+["Voice","Both? Okay. Drive to the next window, please.","As duas? Certo. Siga para a próxima janela, por favor."],
+["Walter","No, wait! Oh, this speaker is terrible.","Não, espere! Ah, esse alto-falante é péssimo."],
+["Voice","Here you are, sir. Six muffins and two Greek salads.","Aqui está, senhor. Seis muffins e duas saladas gregas."],
+["Walter","Is all this for me?","Isso tudo é para mim?"],
+["Voice","Yes, sir. It's all yours.","É, sim. É tudo do senhor."],
+["Walter","Six! I live alone!","Seis! Eu moro sozinho!"],
+["Walter","I didn't order any of this.","Eu não pedi nada disso."],
+["Voice","It's on the screen, sir. And there are cars behind you.","Está na tela, senhor. E tem carros atrás do senhor."],
+["Walter","Do you mind if I just take my coffee?","Se importa se eu levar só o meu café?"],
+["Voice","Sorry, sir, the woman behind you is waiting.","Desculpe, senhor, a moça de trás está esperando."],
+["Walter","Fine. How much is it?","Tá bom. Quanto é?"],
+["Voice","Thirty-two dollars.","Trinta e dois dólares."],
+["Walter","Thirty-two dollars! For breakfast!","Trinta e dois dólares! Por um café da manhã!"],
+["Voice","The muffins are the best in town.","Os muffins são os melhores da cidade."],
+["Walter","Well, could I have another bag? This one's breaking.","Bom, pode me dar outra sacola? Esta está rasgando."],
+["Voice","Of course. Have a nice day!","Claro. Tenha um bom dia!"],
+["Walter","Wait a minute. Where's my coffee?","Espera aí. Cadê o meu café?"],
+["Voice","What coffee?","Que café?"]
+],
+"gist":[
+["What is Walter's problem?",["The voice doesn't understand him.","He has no money with him.","The coffee is very cold."],"Qual é o problema do Walter?"],
+["What doesn't Walter get?",["His coffee","His muffins","A bag"],"O que o Walter não leva?"]
+],
+"detail":[
+["What does Walter want?",["A coffee with nothing in it","A coffee with milk","A green tea"],"O que o Walter quer?",1,3],
+["Where is Walter going?",["To the doctor","To work","To a party"],"Aonde o Walter está indo?",4,6],
+["What does the young man hear for \"One. Coffee.\"?",["A Greek salad","A lemon muffin","A big coffee"],"O que o rapaz entende quando o Walter diz \"Um. Café.\"?",9,12],
+["What is in Walter's order?",["Muffins and salads","Muffins and coffee","Salad and sandwiches"],"O que vem no pedido do Walter?",13,19],
+["How much is Walter's order?",["Thirty-two dollars","Twenty-two dollars","Thirteen dollars"],"Quanto custa tudo?",20,25],
+["What does Walter ask for near the end?",["Another bag","His money back","More muffins"],"O que o Walter pede quase no final?",26,29]
+],
+"catch":[
+[1,"Could I have"],
+[5,"on my way"],
+[7,"mind if I"],
+[11,"the other one"],
+[18,"any of this"],
+[26,"have another"]
+],
+"fast":[
+[1,"Could I have a","cu-dai-rré-va","Could I soa cu-dai, e o a gruda em have."],
+[7,"mind if I","main-di-fai","As três palavras se juntam: o d vai para if, e o f para I."],
+[28,"Wait a minute","uei-da-mi-nit","O t entre vogais vira um som rápido, como o r de caro."]
+],
+"talk":[
+["Do you like ordering food? What do you usually get?","Você gosta de pedir comida? O que costuma pedir?","Yes, I do. I usually get a cheese sandwich and orange juice. Sometimes they bring the wrong thing, and I eat it.","Gosto. Costumo pedir um sanduíche de queijo e suco de laranja. Às vezes trazem errado, e eu como."],
+["What do you say when your order is wrong?","O que você diz quando o pedido vem errado?","Excuse me, I don't think this is mine. Could you check it, please? I asked for chicken, not fish. It's okay, I can wait.","Com licença, acho que este não é o meu. Pode conferir, por favor? Pedi frango, não peixe. Tudo bem, eu posso esperar."]
+]
+}
+],
+"reading":{
+"kind":"menu",
+"title":"World Table Cafeteria",
+"voice":"george",
+"text":[
+["WORLD TABLE. The cafeteria of the International Student Center. Today is Wednesday.","WORLD TABLE. O refeitório do Centro de Estudantes Internacionais. Hoje é quarta-feira."],
+["SOUPS","SOPAS"],
+["Greek lemon soup with chicken and rice. $4","Sopa grega de limão com frango e arroz. 4 dólares"],
+["African peanut soup, hot and rich. Contains peanuts. $4","Sopa africana de amendoim, quente e encorpada. Contém amendoim. 4 dólares"],
+["MAIN COURSES","PRATOS PRINCIPAIS"],
+["Korean rice bowl with beef, vegetables and egg. A little hot. $9","Tigela coreana de arroz com carne, legumes e ovo. Um pouco picante. 9 dólares"],
+["Mexican beans with rice, onion and pepper. No meat. $7","Feijão mexicano com arroz, cebola e pimentão. Sem carne. 7 dólares"],
+["Irish sausage and potato pie. $8","Torta irlandesa de linguiça e batata. 8 dólares"],
+["Swiss cheese and ham sandwich, to eat here or to go. $6","Sanduíche de queijo suíço e presunto, para comer aqui ou levar. 6 dólares"],
+["Japanese chicken with noodles and green vegetables. $8","Frango japonês com macarrão e legumes verdes. 8 dólares"],
+["Turkish kebab with bread, salad and a white sauce. $7","Kebab turco com pão, salada e molho branco. 7 dólares"],
+["SIDE DISHES","ACOMPANHAMENTOS"],
+["Green salad with grapes. $3","Salada verde com uvas. 3 dólares"],
+["Garlic bread. Very tasty, not good before a date. $2","Pão de alho. Muito gostoso, nada bom antes de um encontro. 2 dólares"],
+["French fries with ketchup. $2","Batata frita com ketchup. 2 dólares"],
+["DESSERTS","SOBREMESAS"],
+["Apple pie. $3","Torta de maçã. 3 dólares"],
+["Banana muffin with peanut cream. Contains peanuts. $3","Muffin de banana com creme de amendoim. Contém amendoim. 3 dólares"],
+["Fruit and yogurt with a little honey. $2","Frutas com iogurte e um pouco de mel. 2 dólares"],
+["DRINKS","BEBIDAS"],
+["Cappuccino. $3. Orange juice. $2. Water is free.","Cappuccino, 3 dólares. Suco de laranja, 2 dólares. Água é de graça."],
+["TODAY'S SPECIAL: Asian salmon with rice and a free drink. $10. We have only twelve plates, so come early.","PRATO DO DIA: salmão à moda asiática com arroz e uma bebida grátis. 10 dólares. Só temos doze pratos, então chegue cedo."],
+["Do you have an allergy? Please tell us before you order. We use peanut oil in the Korean bowl.","Você tem alergia? Avise antes de pedir. Usamos óleo de amendoim na tigela coreana."],
+["Do you want your food to go? Ask for a green box. It costs fifty cents, and you can use it again.","Quer levar a comida? Peça uma caixa verde. Custa cinquenta centavos, e dá para usar de novo."],
+["Please put your plate and glass on the shelf by the door when you finish. The person who cleans the tables is also a student, and she has a test today.","Quando terminar, deixe o prato e o copo na prateleira perto da porta. Quem limpa as mesas também é estudante, e ela tem prova hoje."],
+["A note from the cook: Thursday is Brazil day. I am going to make feijoada. I am from Sweden, so please be kind.","Um recado do cozinheiro: quinta é o dia do Brasil. Vou fazer feijoada. Sou da Suécia, então peguem leve."]
+],
+"before":[
+["contains","contém"],
+["hot","picante, quente"],
+["beef","carne de boi"],
+["date","encontro"],
+["allergy","alergia"],
+["cook","cozinheiro"]
+],
+"gist":[
+["Who is this menu for?",["People who eat at a student center","People who want food at home","People who study how to cook"],"Para quem é este cardápio?"],
+["What does the cook say at the end?",["Cooking food from Brazil is new to him.","Brazil day is not going to happen.","A Brazilian is going to help him."],"O que o cozinheiro diz no final?"]
+],
+"detail":[
+["Sofia eats no meat. Which main course can she have?",["The beans","The pie","The rice bowl"],"A Sofia não come carne. Que prato principal ela pode pedir?",6],
+["Paul can't eat peanuts. Why is the Korean dish a problem for him?",["It is made with oil from them.","There are some in the egg.","It comes with their cream."],"O Paul não pode comer amendoim. Por que o prato coreano é um problema para ele?",22],
+["Paul wants a soup. Which one is safe for him?",["The one with lemon","The African one","Neither of the two"],"O Paul quer uma sopa. Qual é segura para ele?",2],
+["Jack has $8. What can he get?",["The beans and a glass of water","The salmon and a glass of water","The Korean bowl and a small salad"],"O Jack tem 8 dólares. O que ele consegue pedir?",6],
+["What does the menu say is not good before a date?",["The garlic bread","The Mexican beans","The fish of the day"],"O que o cardápio diz que não é bom antes de um encontro?",13],
+["What do you get with the fish of the day?",["Rice and something to drink","A salad and a dessert","Bread and a cup of soup"],"O que vem com o peixe do dia?",21],
+["Why is it a good idea to come early for the salmon?",["There isn't a lot of it.","It is cheaper in the morning.","The cook goes home at noon."],"Por que é bom chegar cedo para comer o salmão?",21]
+],
+"truth":[
+["You don't pay for water.","A água é de graça.","true","Water is free."],
+["The Greek soup is the most popular one.","A sopa grega é a mais pedida.","not said","O cardápio não diz qual prato as pessoas pedem mais."],
+["You can take the sandwich with you.","Dá para levar o sanduíche.","true","To eat here or to go."],
+["The cook comes from Brazil.","O cozinheiro é do Brasil.","false","Ele é da Suécia: I am from Sweden."],
+["Brazil day is on Wednesday.","O dia do Brasil é na quarta.","false","Hoje é quarta, e o dia do Brasil é quinta."]
+],
+"guess":[
+["rich",3,["encorpada","barata","gelada"]],
+["tasty",13,["gostoso","salgado","pesado"]],
+["early",21,["cedo","sozinho","devagar"]],
+["kind",25,["gentis","rápidos","quietos"]]
+],
+"talk":[
+["What would you order at World Table?","O que você pediria no World Table?","I would order the beans and a green salad, because I don't eat much meat.","Eu pediria o feijão e uma salada verde, porque não como muita carne."],
+["Which dish from your country do you recommend?","Que prato do seu país você recomenda?","I recommend moqueca. It's fish with onion, pepper and coconut milk, and it's very tasty.","Recomendo moqueca. É peixe com cebola, pimentão e leite de coco, e é muito gostosa."]
+]
+},
+"writing":{
+"kind":"instructions",
+"title":["A recipe for a friend","Uma receita para um amigo"],
+"situation":["Rafael's friend Emma, from Ireland, loved the rice at his home. He sends her the recipe.","A Emma, amiga irlandesa do Rafael, adorou o arroz da casa dele. Ele manda a receita."],
+"model":[
+["Start with a friendly line.","Comece com uma frase simpática.","Hi, Emma! Here is the rice you liked. It is easy."],
+["Say what to buy.","Diga o que comprar.","You need one cup of rice, two cups of hot water, half an onion, two cloves of garlic, a little oil and some salt."],
+["Give the first steps.","Dê os primeiros passos.","First, cut the onion and the garlic into tiny pieces. Then fry them in the oil in a pot. After that, add the rice and mix it for a minute."],
+["Say how to finish.","Diga como terminar.","Next, pour in the water and the salt. Put the lid on and turn the heat down. Wait for fifteen minutes. Don't open the pot! My grandma can hear it."]
+],
+"modelPt":"Oi, Emma! Aqui está o arroz de que você gostou. É fácil. Você precisa de uma xícara de arroz, duas xícaras de água quente, meia cebola, dois dentes de alho, um pouco de óleo e sal. Primeiro, pique a cebola e o alho bem miudinho. Depois, refogue no óleo numa panela. Em seguida, junte o arroz e mexa por um minuto. Agora despeje a água e o sal. Tampe e abaixe o fogo. Espere quinze minutos. Não abra a panela! Minha vó escuta.",
+"phrases":[
+["You need...","Você precisa de..."],
+["First, cut... into pieces.","Primeiro, corte... em pedaços."],
+["Then fry / bake / boil...","Depois frite / asse / cozinhe..."],
+["After that, add...","Em seguida, junte..."],
+["Mix it well.","Misture bem."],
+["Turn the heat down.","Abaixe o fogo."],
+["Wait for... minutes.","Espere... minutos."],
+["Enjoy your meal!","Bom apetite!"]
+],
+"correct":[
+["First, cut a onion.",["First, cut an onion.","First, cut the onion.","First, cut one onion."],"Antes de som de vogal, a vira an."],
+["Put a few salt in the water.",["Put a little salt in the water.","Put some salt in the water.","Put a bit of salt in the water.","Put a little bit of salt in the water."],"Salt não se conta: a little, não a few."],
+["Let the rice to cook.",["Let the rice cook."],"Depois de let, o verbo vem sem to."],
+["Wait during ten minutes.",["Wait for ten minutes.","Wait ten minutes."],"Quanto tempo se diz com for. During é durante um evento."],
+["Now you can to eat it.",["Now you can eat it."],"Depois de can não vai to."],
+["If you want, add other egg.",["If you want, add another egg.","If you want, add one more egg.","If you want, add the other egg."],"Mais um é another, numa palavra só."]
+],
+"change":[
+{
+"do":["Make it a polite request with Could you.","Faça um pedido educado com Could you."],
+"items":[
+["Pass the salt.",["Could you pass the salt?","Could you pass the salt, please?","Could you please pass the salt?","Could you pass me the salt?","Could you pass me the salt, please?"]],
+["Cut the bread.",["Could you cut the bread?","Could you cut the bread, please?","Could you please cut the bread?"]],
+["Send me the recipe.",["Could you send me the recipe?","Could you send me the recipe, please?","Could you please send me the recipe?","Could you send the recipe to me?"]]
+]
+},
+{
+"do":["Use another or the other.","Use another ou the other."],
+"items":[
+["I want one more muffin.",["I want another muffin."]],
+["One egg is here. Where is the second egg?",["One egg is here. Where is the other one?","One egg is here. Where is the other egg?","One egg is here. Where is the other?"]],
+["Can I have one more cup of rice?",["Can I have another cup of rice?"]]
+]
+}
+],
+"plan":[
+["Which dish can you make well?","Que prato você faz bem?"],
+["What does your friend need to buy?","O que o seu amigo precisa comprar?"],
+["What are the steps, in order?","Quais são os passos, em ordem?"],
+["Where can your friend make a mistake?","Onde seu amigo pode errar?"]
+],
+"task":["A friend abroad wants to make something from your home: a sandwich, a dessert, eggs or a drink. Write what to buy and the steps.","Um amigo de outro país quer fazer algo da sua casa: um sanduíche, um doce, ovos ou uma bebida. Escreva o que comprar e o passo a passo."],
+"length":[50,80],
+"use":["You need","First","Then","After that","minutes"],
+"check":[
+["Is everything to buy in the list, with how much?","Todos os ingredientes estão lá, com a quantidade?"],
+["Are the steps in the right order?","Os passos estão na ordem certa?"],
+["Does each step start with a verb or a word like then?","Cada passo começa com um verbo ou uma palavra como then?"],
+["Did you say how long to wait?","Você disse quanto tempo esperar?"],
+["Can your friend make it without a phone call to you?","Seu amigo consegue fazer sem te ligar?"]
+],
+"sample":"Hi, Jack!\n\nThis is my hot banana dessert. You need two bananas, a little butter, some sugar and cheese.\n\nFirst, cut the bananas in half. Then fry them in the butter for three minutes. After that, turn them, put the cheese on top and wait for two minutes. Put some sugar on them and eat them right away.\n\nCould you send me a photo?",
+"samplePt":"Oi, Jack!\n\nEsta é a minha sobremesa quente de banana. Você precisa de duas bananas, um pouco de manteiga, açúcar e queijo.\n\nPrimeiro, corte as bananas ao meio. Depois frite na manteiga por três minutos. Em seguida, vire, ponha o queijo por cima e espere dois minutos. Polvilhe açúcar e coma na hora.\n\nPode me mandar uma foto?"
+},
+"conversations":[
+{
+"title":["A table on a busy night","Uma mesa numa noite cheia"],
+"partner":"george",
+"name":"Waiter",
+"as":"Bruno",
+"place":["You are on the phone with a restaurant. It is very busy there.","Você está ao telefone com um restaurante. Lá está uma correria."],
+"goal":["Book a table, change the number of people and ask about food for a friend with an allergy.","Reserve uma mesa, mude o número de pessoas e pergunte sobre comida para uma pessoa com alergia."],
+"turns":[
+["Good evening, Blue Table restaurant. Sorry, it's really busy! Yes?","Boa noite, restaurante Blue Table. Desculpe, está uma correria! Pois não?",["Say you want to book a table. Say the day and the time.","Diga que quer reservar uma mesa. Diga o dia e a hora."],"Hi, I'd like to book a table for Saturday at eight.","Oi, queria reservar uma mesa para sábado às oito."],
+["A table, of course. How many people is it for?","Uma mesa, claro. Para quantas pessoas?",["Say how many people.","Diga para quantas pessoas."],"For four people, please.","Para quatro pessoas, por favor."],
+["Sorry, my pen isn't working! What day and time again?","Desculpe, minha caneta falhou! Que dia e que horas mesmo?",["Repeat the day and the time.","Repita o dia e a hora."],"Saturday, at eight o'clock.","Sábado, às oito horas."],
+["Hmm, we're really full then. Can you come one hour later?","Hum, nesse horário estamos lotados. Dá para vir uma hora depois?",["Answer yes or no. Offer another time if you need to.","Responda sim ou não. Se precisar, sugira outro horário."],"Yes, that's fine. One hour later is okay.","Dá, sim. Uma hora depois está ótimo."],
+["All right, I'm going to find you a table. Anything else?","Certo, vou arrumar uma mesa para vocês. Mais alguma coisa?",["Say the number of people is different now.","Diga que o número de pessoas mudou."],"Yes, sorry. We're five now, not four.","Sim, desculpe. Agora somos cinco, não quatro."],
+["No problem. Does anybody have an allergy?","Sem problema. Alguém tem alergia?",["Say a friend can't eat peanuts, and ask what is safe.","Diga que uma pessoa do grupo não pode comer amendoim e pergunte o que é seguro."],"Yes, one friend can't eat peanuts. What can she eat?","Sim, uma amiga não pode comer amendoim. O que ela pode comer?"],
+["The chicken is safe, and the fish too. Not the pie.","O frango é seguro, o peixe também. A torta, não.",["Ask one more question about the food.","Faça mais uma pergunta sobre a comida."],"Great. Do you have any dishes with no meat?","Ótimo. Vocês têm algum prato sem carne?"],
+["Good question, I can ask the chef. And your name is...?","Boa pergunta, posso ver com o chef. E o seu nome é...?",["Say your name and spell it for him.","Diga o seu nome e soletre."],"It's Bruno. B, R, U, N, O.","É Bruno. B, R, U, N, O."]
+],
+"end":["Lovely. See you then. Don't be late, we're full!","Perfeito. Até lá. Não se atrasem, estamos lotados!"]
+},
+{
+"title":["A barbecue in the yard","Um churrasco no quintal"],
+"partner":"kate",
+"name":"Kate",
+"place":["You are abroad, at a barbecue at your new friend Kate's house.","Você está no exterior, num churrasco na casa da Kate, sua nova amiga."],
+"goal":["Say what you don't eat, ask about the food and offer to bring something.","Diga o que você não come, pergunte sobre a comida e se ofereça para levar algo."],
+"turns":[
+["Hey, you made it! Are you hungry? There's plenty of food.","Oi, você veio! Está com fome? Tem muita comida.",["Say hello and say what you don't eat, politely.","Cumprimente e diga, com educação, o que você não come."],"Hi! Yes, I'm very hungry, but I don't eat pork.","Oi! Estou com muita fome, mas não como carne de porco."],
+["No worries. There are lots of other things on the table.","Sem problema. Tem um monte de outras coisas na mesa.",["Point at a green salad. Ask what is in it.","Aponte para uma salada verde. Pergunte o que tem nela."],"That salad looks good. What's in it?","Essa salada parece boa. O que tem nela?"],
+["Lemon, garlic, peanuts and my secret. Do you want a bite?","Limão, alho, amendoim e o meu segredo. Quer provar?",["Answer and give your reason or your opinion.","Responda e diga o motivo ou a sua opinião."],"Yes, please. Oh, that's really tasty!","Quero, sim. Nossa, que delícia!"],
+["So, is this like a Brazilian barbecue?","E aí, isso é parecido com um churrasco brasileiro?",["Compare the two.","Compare os dois."],"A bit, but we usually have more meat.","Um pouco, mas geralmente a gente tem mais carne."],
+["Really? And what do people eat with the meat there?","Sério? E o que o pessoal come junto com a carne lá?",["Say what people eat with it.","Diga o que se come junto."],"Usually rice, salad and cheese bread.","Geralmente arroz, salada e pão de queijo."],
+["Yum, now I'm hungry again. Can you give me the pepper?","Hum, me deu fome de novo. Me passa a pimenta?",["Give her the pepper and ask for something too.","Entregue a pimenta e peça alguma coisa também."],"Here you are. Can I have the ketchup?","Aqui está. Pode me passar o ketchup?"],
+["There you go. Another sausage? I made about a hundred!","Toma. Mais uma linguiça? Fiz umas cem!",["Answer politely.","Responda com educação."],"No, thank you. I'm really full.","Não, obrigado. Não cabe mais nada."],
+["Okay! We're doing this again next month. Are you coming?","Tá bom! Vamos repetir no mês que vem. Você vem?",["Accept and offer to bring something.","Aceite e se ofereça para levar alguma coisa."],"Of course! I can bring a Brazilian dessert.","Claro! Posso levar uma sobremesa brasileira."]
+],
+"end":["Perfect. Come early, before Leo eats everything!","Perfeito. Chegue cedo, antes que o Leo coma tudo!"]
+}
+],
+"fluency":{
+"questions":[
+["What food can you eat every day?","Que comida você consegue comer todo dia?","Rice and beans. I never get tired of them.","Arroz e feijão. Nunca enjoo."],
+["What do you usually have for breakfast?","O que você costuma comer no café da manhã?","Bread with butter and a big cup of coffee.","Pão com manteiga e uma xícara grande de café."],
+["What can you cook well?","O que você sabe cozinhar bem?","Eggs, and a very good garlic pasta.","Ovo, e um macarrão ao alho muito bom."],
+["Who's the best cook you know?","Quem cozinha melhor entre as pessoas que você conhece?","My dad. His fish is better than the fish in restaurants.","Meu pai. O peixe dele é melhor que o de restaurante."],
+["Do you eat out a lot?","Você come muito fora?","Not much. It's too expensive for me.","Não muito. É caro demais para mim."],
+["What do you like on your pizza?","O que você gosta de colocar na pizza?","Cheese and more cheese, but no grapes!","Queijo e mais queijo, mas nada de uva!"],
+["Do you have room for dessert after a big meal?","Depois de uma refeição grande, ainda cabe sobremesa?","Always! There's a special place for pie.","Sempre! Tem um cantinho especial para torta."],
+["What's a good dessert from Brazil?","Qual é uma boa sobremesa do Brasil?","Brigadeiro! You can't eat only one.","Brigadeiro! Não dá para comer um só."]
+],
+"talk":{
+"topic":["A meal I'm never going to forget","Uma refeição que eu nunca vou esquecer"],
+"points":[
+["When it was and who was there","Quando foi e quem estava lá"],
+["What there was on the table","O que tinha na mesa"],
+["What you did or said","O que você fez ou disse"],
+["Why you remember it","Por que você se lembra"]
+],
+"useful":[
+["It was my first...","Foi a minha primeira..."],
+["The main course was...","O prato principal era..."],
+["I didn't want to say...","Eu não queria dizer..."],
+["It tasted...","O gosto era..."],
+["Since that day,...","Desde aquele dia,..."]
+],
+"model":"The meal I remember best? My first lunch with my husband's mother. He wasn't my husband then. The main course was a big fish, and I don't like fish at all. But I was worried, so I said, \"Yum, I love it!\" She was so happy that she gave me more. I ate two full plates and had about a liter of water. Today his mother still makes fish when we visit, only for me. And I still say it's great.",
+"modelPt":"A refeição de que mais me lembro? Meu primeiro almoço com a mãe do meu marido. Na época ele ainda não era meu marido. O prato principal era um peixe enorme, e eu não gosto nem um pouco de peixe. Mas eu estava preocupada, então disse: \"Hum, adoro!\" Ela ficou tão feliz que me serviu mais. Comi dois pratos cheios e bebi mais ou menos um litro de água. Até hoje a mãe dele faz peixe quando a gente vai lá, só para mim. E eu continuo dizendo que é uma delícia."
+}
+},
 "speak":{
-"teen":{"task":"Order lunch for you and a friend at a restaurant near your school.","pt":"Peça o almoço para você e um amigo num restaurante perto da escola.","ask":["Hi there! Are you ready to order?","And what would you like to drink?","What's your favorite food in the world?"],"model":"Hi! Can we see the menu, please? What's the best thing here? Okay, one chicken with rice and one pizza with vegetables. And two glasses of orange juice, please. The pizza is for my friend. He says it's the best in town. Thank you!","askPt":["Olá! Já querem fazer o pedido?","E o que gostariam de beber?","Qual é a sua comida preferida no mundo todo?"],"modelPt":"Oi! Podemos ver o cardápio, por favor? O que é melhor aqui? Certo, um frango com arroz e uma pizza de legumes. E dois copos de suco de laranja, por favor. A pizza é para o meu amigo. Ele diz que é a melhor da cidade. Obrigada!"},
-"adult":{"task":"Your food is wrong and you are in a hurry. Talk to the waiter.","pt":"Seu prato veio errado e você está com pressa. Fale com o garçom.","ask":["Here's your soup. Is everything okay?","I'm very sorry. What did you order?","Would you like a free dessert?"],"model":"Excuse me, this isn't what I ordered. I asked for the chicken with rice, and this is soup. I waited a long time, so I'm very hungry. Can you bring it quickly? No dessert, thank you. I don't have much time. Can I also have the bill, please?","askPt":["Aqui está a sua sopa. Está tudo certo?","Sinto muito. O que você pediu?","Gostaria de uma sobremesa de graça?"],"modelPt":"Com licença, não foi isto que eu pedi. Pedi o frango com arroz, e isto é sopa. Esperei muito tempo, então estou com muita fome. Pode trazer rápido? Sobremesa não, obrigado. Não tenho muito tempo. Pode trazer a conta também, por favor?"},
+"teen":{
+"task":"Order lunch for you and a friend at a restaurant near your school.",
+"pt":"Peça o almoço para você e um amigo num restaurante perto da escola.",
+"ask":["Hi there! Are you ready to order?","And what would you like to drink?","What's your favorite food in the world?"],
+"model":"Hi! Can we see the menu, please? What's the best thing here? Okay, one chicken with rice and one pizza with vegetables. And two glasses of orange juice, please. The pizza is for my friend. He says it's the best in town. Thank you!",
+"askPt":["Olá! Já querem fazer o pedido?","E o que gostariam de beber?","Qual é a sua comida preferida no mundo todo?"],
+"modelPt":"Oi! Podemos ver o cardápio, por favor? O que é melhor aqui? Certo, um frango com arroz e uma pizza de legumes. E dois copos de suco de laranja, por favor. A pizza é para o meu amigo. Ele diz que é a melhor da cidade. Obrigada!"
+},
+"adult":{
+"task":"Your food is wrong and you are in a hurry. Talk to the waiter.",
+"pt":"Seu prato veio errado e você está com pressa. Fale com o garçom.",
+"ask":["Here's your soup. Is everything okay?","I'm very sorry. What did you order?","Would you like a free dessert?"],
+"model":"Excuse me, this isn't what I ordered. I asked for the chicken with rice, and this is soup. I waited a long time, so I'm very hungry. Can you bring it quickly? No dessert, thank you. I don't have much time. Can I also have the bill, please?",
+"askPt":["Aqui está a sua sopa. Está tudo certo?","Sinto muito. O que você pediu?","Gostaria de uma sobremesa de graça?"],
+"modelPt":"Com licença, não foi isto que eu pedi. Pedi o frango com arroz, e isto é sopa. Esperei muito tempo, então estou com muita fome. Pode trazer rápido? Sobremesa não, obrigado. Não tenho muito tempo. Pode trazer a conta também, por favor?"
+},
 "role":["a hungry customer","a waiter at a busy restaurant","ask about the menu, order, say something is wrong and ask for the bill"]
 },
-"write":["Write about the best restaurant you know.","Escreva sobre o melhor restaurante que você conhece.","The best restaurant in my town is very small. It isn't the most beautiful, but the food is amazing. The fish is always fresh, and the desserts are perfect. There is usually a long line on Sunday, so go early. It's not expensive, and you leave full.","O melhor restaurante da minha cidade é bem pequeno. Não é o mais bonito, mas a comida é incrível. O peixe é sempre fresco, e as sobremesas são perfeitas. Normalmente tem uma fila grande no domingo, então vá cedo. Não é caro, e você sai de barriga cheia."]
+"write":["Write about the best restaurant you know.","Escreva sobre o melhor restaurante que você conhece.","The best restaurant in my town is very small. It isn't the most beautiful, but the food is amazing. The fish is always fresh, and the desserts are perfect. There is usually a long line on Sunday, so go early. It's not expensive, and you leave full.","O melhor restaurante da minha cidade é bem pequeno. Não é o mais bonito, mas a comida é incrível. O peixe é sempre fresco, e as sobremesas são perfeitas. Normalmente tem uma fila grande no domingo, então vá cedo. Não é caro, e você sai de barriga cheia."],
+"book":{
+"book":"The Night Baker",
+"chapter":"Three cuts",
+"voice":"leo",
+"sofar":["A new picture showed Mrs. Diaz, who keeps a lamp on all night. Omar's friend Julia says that she had a son.","Um novo desenho mostrou a sra. Diaz, que deixa um abajur aceso a noite toda. A Julia, amiga do Omar, diz que ela tinha um filho."],
+"text":[
+["By July, I could make bread. It wasn't good bread, but you could eat it. Julia ate all my mistakes. \"This one is a shoe,\" she said. \"Do you mind if I have another shoe?\"","Em julho, eu já sabia fazer pão. Não era um pão bom, mas dava para comer. A Julia comia todos os meus erros. \"Este aqui é um sapato\", ela disse. \"Se importa se eu pegar mais um sapato?\""],
+["Mrs. Carter showed me how to cut a loaf before you put it in the oven. One long cut for the white bread. Two for the brown. \"The bread has to open somewhere,\" she said. \"You choose where.\"","A sra. Carter me ensinou a cortar o pão antes de colocar no forno. Um corte comprido no pão branco. Dois no integral. \"O pão tem que abrir em algum lugar\", ela disse. \"Você escolhe onde.\""],
+["On Friday morning, the picture wasn't a nice one. There was water everywhere, and pouring rain. A boy stood on a roof. He was about seventeen. He was all wet, and he held one hand up. The water was almost at his feet.","Na sexta de manhã, o desenho não era nada bonito. Havia água por todo lado, e chuva torrencial. Um garoto estava em pé num telhado. Devia ter uns dezessete anos. Estava todo molhado e tinha uma mão levantada. A água estava quase nos pés dele."],
+["In the corner, there was a loaf of bread. It had three small cuts, like the foot of a bird.","No canto, havia um pão. Ele tinha três cortes pequenos, como o pé de um passarinho."],
+["I took a photo. Then I did something very bad. The next night, I made those three cuts on a loaf. I wanted to try, that's all. It came out of the oven beautiful and golden, my best loaf ever.","Tirei uma foto. Depois fiz uma coisa muito errada. Na noite seguinte, fiz aqueles três cortes num pão. Eu só queria experimentar. Ele saiu do forno lindo e dourado, o meu melhor pão até hoje."],
+["I left it on the table for Mrs. Carter. I wanted her to say something nice, just one time.","Deixei o pão na mesa para a sra. Carter. Eu queria que ela dissesse alguma coisa boa, só uma vez."],
+["She came down at five and put on her glasses. She looked at the loaf, and then she sat down. She didn't look well.","Ela desceu às cinco e colocou os óculos. Olhou para o pão e depois se sentou. Ela não parecia bem."],
+["\"Who showed you that?\"","\"Quem te ensinou isso?\""],
+["\"Nobody. I saw it in the flour.\"","\"Ninguém. Eu vi na farinha.\""],
+["\"I told you to wash and lock. I didn't tell you to look.\"","\"Eu mandei lavar e trancar. Não mandei olhar.\""],
+["\"There was a boy too,\" I said. \"On a roof. Do you know him?\"","\"Também tinha um garoto\", eu disse. \"Num telhado. A senhora o conhece?\""],
+["For a long time, she didn't say anything. She took the loaf in both hands. I thought that she wanted to see it better. She opened the trash can and put it in.","Por um bom tempo, ela não disse nada. Pegou o pão com as duas mãos. Achei que queria ver melhor. Ela abriu a lata de lixo e o jogou lá dentro."],
+["\"His name was Danny Diaz,\" she said. \"He worked here, at this table. Thirty years ago, the river came up to our door. That night, all our money disappeared, and Danny disappeared too.\"","\"O nome dele era Danny Diaz\", ela disse. \"Ele trabalhava aqui, nesta mesa. Há trinta anos, o rio chegou até a nossa porta. Naquela noite, todo o nosso dinheiro sumiu, e o Danny sumiu também.\""],
+["\"He took it?\"","\"Ele pegou?\""],
+["\"He was a thief,\" she said, very quietly. \"Don't make that cut in my bakery again.\"","\"Ele era um ladrão\", ela disse, bem baixinho. \"Nunca mais faça esse corte na minha padaria.\""],
+["At seven, Mrs. Diaz came in for her roll. Mrs. Carter saw the gray coat at the door, and she went to the back and stayed there until the old woman was gone.","Às sete, a sra. Diaz entrou para comprar o pãozinho. A sra. Carter viu o casaco cinza na porta, foi para os fundos e ficou lá até a velha senhora ir embora."]
+],
+"words":[
+["loaf","um pão inteiro","one whole bread"],
+["cut","corte","a line that you make with a knife"],
+["roof","telhado","the top of a house, outside"],
+["pouring rain","chuva torrencial","very strong rain"],
+["golden","dourado","with a yellow color like gold"],
+["thief","ladrão","a person who takes things that are not theirs"]
+],
+"quiz":[
+["What did the Friday picture show?",["A boy above a lot of water","A boy in front of an oven","A boy at a window with a lamp"],"O que o desenho de sexta mostrava?",2],
+["Why did Omar leave the loaf on the table?",["He wanted to hear something nice","He wanted to give it to Julia","He wanted to hide it from her"],"Por que o Omar deixou o pão na mesa?",5],
+["What did Mrs. Carter do with the loaf?",["She threw it away","She ate a piece","She sold it at seven"],"O que a sra. Carter fez com o pão?",11],
+["What happened when the river came up?",["The money and the boy disappeared","The bakery and the bank closed","The oven and the table broke"],"O que aconteceu quando o rio subiu?",12],
+["Why do you think Mrs. Carter went to the back?",["She didn't want to see Danny's mother","She had to take bread out of the oven","She wanted to call Officer Kim"],"Por que você acha que a sra. Carter foi para os fundos?",15]
+],
+"next":["Do you think Danny was a thief?","Você acha que o Danny era um ladrão?"]
+}
 }

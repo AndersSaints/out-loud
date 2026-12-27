@@ -1,574 +1,795 @@
 {
-  "id": "c2-07",
-  "can": [
-    [
-      "break bad news gently and clearly",
-      "dar uma má notícia com cuidado e clareza"
-    ],
-    [
-      "offer comfort without empty phrases",
-      "consolar sem frases vazias"
-    ],
-    [
-      "slow and soften your voice when it matters",
-      "desacelerar e suavizar a voz quando importa"
-    ]
-  ],
-  "words": [
-    [
-      "pass away",
-      "falecer",
-      "Her grandfather passed away peacefully in his sleep.",
-      "die (a gentle way to say it)"
-    ],
-    [
-      "in poor health",
-      "com a saúde frágil, debilitado",
-      "He's been in poor health since the winter.",
-      "often sick or weak"
-    ],
-    [
-      "take a turn for the worse",
-      "piorar de repente",
-      "Her mother took a turn for the worse on Sunday.",
-      "suddenly become more ill"
-    ],
-    [
-      "frail",
-      "frágil, debilitado",
-      "My aunt is ninety and too frail to climb stairs.",
-      "weak and easily hurt"
-    ],
-    [
-      "pull through",
-      "escapar, se recuperar",
-      "She's tough. I'm sure she'll pull through.",
-      "survive a serious illness"
-    ],
-    [
-      "on the mend",
-      "melhorando",
-      "The fever's gone and she's on the mend.",
-      "getting better"
-    ],
-    [
-      "condolences",
-      "pêsames",
-      "We sent a card with our condolences to the whole family.",
-      "words of sympathy after a death"
-    ],
-    [
-      "candid",
-      "franco, sincero",
-      "The nurse was candid: the next two days mattered.",
-      "honest and direct"
-    ],
-    [
-      "composure",
-      "compostura, calma",
-      "She kept her composure until she reached the car.",
-      "calm control of your feelings"
-    ],
-    [
-      "solace",
-      "consolo",
-      "He found solace in his garden after the loss.",
-      "comfort in a sad time"
-    ],
-    [
-      "at a loss for words",
-      "sem palavras, sem saber o que dizer",
-      "When he told me, I was at a loss for words.",
-      "unable to think what to say"
-    ],
-    [
-      "words fail me",
-      "me faltam palavras, (estou) sem palavras",
-      "You did all this for us? Words fail me.",
-      "I can't express what I feel"
-    ],
-    [
-      "gut-wrenching",
-      "de partir o coração",
-      "It was gut-wrenching to say goodbye at the gate.",
-      "causing very strong pain or sadness"
-    ],
-    [
-      "resilient",
-      "resiliente, forte",
-      "Children are often more resilient than we think.",
-      "able to recover after hard times"
-    ],
-    [
-      "stoic",
-      "estoico, que aguenta calado",
-      "My father stayed stoic and never complained.",
-      "showing no complaint or emotion"
-    ],
-    [
-      "put on a brave face",
-      "se fazer de forte",
-      "He put on a brave face for the children.",
-      "act calm while feeling bad"
-    ],
-    [
-      "under the weather",
-      "meio adoentado",
-      "I'm a bit under the weather, so I'll stay home.",
-      "slightly ill"
-    ],
-    [
-      "ease someone's mind",
-      "tranquilizar alguém",
-      "A quick message would ease your mother's mind.",
-      "make someone worry less"
-    ],
-    [
-      "brace yourself",
-      "se preparar (para o pior)",
-      "Brace yourself. The bill has arrived.",
-      "get ready for something unpleasant"
-    ],
-    [
-      "recover",
-      "se recuperar",
-      "It took him a month to recover from the operation.",
-      "get well again"
-    ]
-  ],
-  "chunks": [
-    [
-      "I'm afraid there's been some news.",
-      "Infelizmente, tenho uma notícia."
-    ],
-    [
-      "Are you somewhere you can sit?",
-      "Você está num lugar onde possa sentar?"
-    ],
-    [
-      "It doesn't look good, I'm afraid.",
-      "Infelizmente, o quadro não é bom."
-    ],
-    [
-      "I'm so sorry to tell you this.",
-      "Sinto muito ter que te contar isso."
-    ],
-    [
-      "He's in good hands.",
-      "Ele está em boas mãos."
-    ],
-    [
-      "Is there anything you'd like to know?",
-      "Tem alguma coisa que você queira saber?"
-    ],
-    [
-      "I'm here. Take all the time you need.",
-      "Estou aqui. Leve o tempo que precisar."
-    ],
-    [
-      "I'll let you know the moment I hear.",
-      "Te aviso assim que eu souber."
-    ]
-  ],
-  "scene": {
-    "place": "The café, early evening. Arthur has been in the hospital since noon. Nina has Clara's number on the screen and hasn't pressed it.",
-    "placePt": "O café, no começo da noite. O Arthur está no hospital desde o meio-dia. A Nina está com o número da Clara na tela e ainda não apertou.",
-    "lines": [
-      [
-        "Nina",
-        "I can't start with \"hospital.\" She'll hear that word and nothing else.",
-        ""
-      ],
-      [
-        "Grace",
-        "Brace yourself for tears, hers and yours. Start with where she is, then a small warning, then the fact.",
-        ""
-      ],
-      [
-        "Nina",
-        "\"I'm afraid Arthur's taken a turn for the worse.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Has he? The nurse was candid. Pneumonia, comfortable, and complaining. That's no turn for the worse.",
-        ""
-      ],
-      [
-        "Nina",
-        "\"He's in a bit of a situation.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "She'll think he's been arrested. You're meant to ease her mind, not invent crimes.",
-        ""
-      ],
-      [
-        "Nina",
-        "\"I'm afraid there's been some news. Arthur's a bit under the weather.\"",
-        ""
-      ],
-      [
-        "Grace",
-        "Under the weather is a cold, love. Say he isn't well, and press the button.",
-        ""
-      ],
-      [
-        "Clara",
-        "Nina? Why are you speaking so slowly?",
-        ""
-      ],
-      [
-        "Nina",
-        "Clara, are you somewhere you can sit down? I'm afraid there's been some news.",
-        ""
-      ],
-      [
-        "Clara",
-        "Is he dead?",
-        ""
-      ],
-      [
-        "Nina",
-        "No! No. He's in the hospital with pneumonia. He isn't doing as well as we'd hoped.",
-        ""
-      ],
-      [
-        "Clara",
-        "Then say that, querida. At my age a slow voice means a funeral.",
-        ""
-      ],
-      [
-        "Nina",
-        "Sorry. He's frail, but the doctors think he'll pull through and recover.",
-        ""
-      ],
-      [
-        "Clara",
-        "Is he complaining?",
-        ""
-      ],
-      [
-        "Nina",
-        "About the soup, the pillow and a nurse named Kevin.",
-        ""
-      ],
-      [
-        "Clara",
-        "Good. A man who complains is staying. If he goes quiet, call me at any hour.",
-        ""
-      ],
-      [
-        "Nina",
-        "Clara, are you putting on a brave face?",
-        ""
-      ],
-      [
-        "Clara",
-        "Of course I am. I'm also changing my flight. Don't tell him. If I'm early, he gets no time to shave.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Grace's advice for the call?",
-        [
-          "Check where she is, warn her, then give the fact",
-          "Begin with the word hospital",
-          "Wait until tomorrow"
-        ],
-        ""
-      ],
-      [
-        "Why is Clara relieved that Arthur is complaining?",
-        [
-          "To her it shows he still has strength.",
-          "She dislikes the nurse too.",
-          "It means he has gone home."
-        ],
-        ""
-      ],
-      [
-        "What does Clara decide to do?",
-        [
-          "Come earlier without telling him",
-          "Wait until he recovers",
-          "Phone Arthur at the hospital"
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Softening bad news",
-    "en": "Give a small warning first: I'm afraid there's been an accident. Then tell the fact clearly. Softer forms help: He isn't doing as well as we'd hoped really means things aren't good. Never be so soft that the listener doesn't understand.",
-    "pt": "Para dar uma má notícia, avise antes e depois diga o fato com clareza. I'm afraid aqui não é \"tenho medo\", é \"infelizmente\". As we'd hoped (we had hoped) compara com a esperança e amacia o golpe. There's been já prepara o ouvido. Mas não enrole tanto a ponto de a pessoa não entender o que aconteceu.",
-    "table": [
-      [
-        "I'm afraid there's been an accident.",
-        "Infelizmente houve um acidente."
-      ],
-      [
-        "He isn't doing as well as we'd hoped.",
-        "Ele não está tão bem quanto esperávamos."
-      ],
-      [
-        "It's not the news we were hoping for.",
-        "Não é a notícia que a gente queria."
-      ],
-      [
-        "I'm afraid it didn't go as planned.",
-        "Infelizmente não saiu como planejado."
-      ],
-      [
-        "There's something I need to tell you.",
-        "Preciso te contar uma coisa."
-      ],
-      [
-        "This may be hard to hear.",
-        "Talvez isto seja difícil de ouvir."
-      ]
-    ],
-    "traps": [
-      [
-        "I'm with afraid there was a problem.",
-        "I'm afraid there's been a problem.",
-        "Afraid é adjetivo, vem direto depois do be. E, para uma notícia que acabou de chegar, there's been é o mais natural."
-      ],
-      [
-        "My feelings for your loss.",
-        "I'm so sorry for your loss.",
-        "\"Meus sentimentos\" não se traduz ao pé da letra. O normal é I'm so sorry for your loss, ou my condolences."
-      ],
-      [
-        "My uncle is in a bad health.",
-        "My uncle is in poor health.",
-        "Health é incontável e não leva a. A combinação natural é in poor health."
-      ]
-    ],
-    "drills": [
-      [
-        "I'm ___ there's been a mistake with your booking.",
-        [
-          "afraid",
-          "fear",
-          "scared of"
-        ]
-      ],
-      [
-        "I'm afraid there ___ been a fire at the school.",
-        [
-          "has",
-          "have",
-          "is"
-        ]
-      ],
-      [
-        "The old dog isn't eating as well as we had ___.",
-        [
-          "hoped",
-          "hope",
-          "hoping"
-        ]
-      ],
-      [
-        "The insurance company's answer wasn't the one we'd hoped ___.",
-        [
-          "for",
-          "of",
-          "to"
-        ]
-      ],
-      [
-        "Thank you ___ calling. I know it wasn't an easy thing to do.",
-        [
-          "for",
-          "with",
-          "to"
-        ]
-      ],
-      [
-        "Before you go in, I need ___ you something.",
-        [
-          "to tell",
-          "telling",
-          "told"
-        ]
-      ],
-      [
-        "It's never easy ___ someone news like this.",
-        [
-          "to tell",
-          "tells",
-          "told"
-        ]
-      ],
-      [
-        "A: How's your dad? B: He's ___ the mend, thanks.",
-        [
-          "on",
-          "in",
-          "at"
-        ]
-      ],
-      [
-        "The treatment hasn't worked as ___ as we'd wished.",
-        [
-          "well",
-          "good",
-          "better"
-        ]
-      ],
-      [
-        "The patient in room six has ___ a turn for the worse overnight.",
-        [
-          "taken",
-          "took",
-          "take"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "A soft voice",
-    "en": "For serious news, speak slower and lower, in short groups. Leave a small space before the hardest words. Let your voice fall at the end of each group. Keep it clear: soft is not the same as mumbled.",
-    "pt": "Numa notícia difícil, baixe um pouco o tom, fale mais devagar e quebre a frase em pedaços curtos. Faça uma pausa pequena antes da parte pesada. Deixe a voz cair no fim, porque terminar subindo soa como dúvida ou pressa. Não sussurre: a pessoa precisa entender de primeira, ainda mais pelo telefone.",
-    "pairs": [
-      [
-        "I'm so sorry.",
-        "I'm so sorry."
-      ],
-      [
-        "I have some bad news.",
-        "I have some bad news."
-      ],
-      [
-        "He's very ill.",
-        "He's very ill."
-      ],
-      [
-        "She's in the hospital.",
-        "She's in the hospital."
-      ],
-      [
-        "Are you sitting down?",
-        "Are you sitting down?"
-      ],
-      [
-        "It happened last night.",
-        "It happened last night."
-      ]
-    ],
-    "say": [
-      "I'm so sorry.",
-      "I'm here. Take your time.",
-      "I wish I had better news for you.",
-      "She's very weak tonight, but she's in good hands.",
-      "Are you somewhere you can sit down? Something's happened, and I'll stay on the line as long as you need me."
-    ],
-    "styles": [
-      "soft",
-      "rushed"
-    ],
-    "labels": [
-      "Gentle",
-      "Rushed"
-    ]
-  },
-  "story": {
-    "title": "Bruno and the winter",
-    "text": [
-      [
-        "This week's story comes from Elif, a vet in Izmir, in Turkey. She has given bad news to owners of dogs, cats, two goats and a very old parrot. She says there's no good way, only clear ones. Sit down. Warn them. Say the word. Then stop talking.",
-        ""
-      ],
-      [
-        "One morning in November, when half the city was under the weather and the waiting room smelled of wet dog, a boy of nine came in with his father, carrying a shoebox. In it was Bruno, a tortoise, who hadn't moved or eaten for six days. The boy had put on a brave face for the bus ride. His father whispered that they'd already had the talk about heaven, just in case.",
-        ""
-      ],
-      [
-        "Elif took the box. Bruno was cold and his eyes were shut. She'd started to choose her words, \"I'm afraid,\" \"he was very old,\" when she thought she saw one back foot twitch. She put him under a lamp and asked everyone to wait. She says it was the longest quarter of an hour of her week.",
-        ""
-      ],
-      [
-        "At last Bruno opened one eye, looked at the father, and shut it again with obvious disgust. He wasn't in poor health at all. He was trying to hibernate, and people kept picking him up. All he needed was a cool, quiet box, a little straw and a family that could leave him alone until spring.",
-        ""
-      ],
-      [
-        "The boy didn't cheer. He was quiet for a while, and then he asked whether they should tell Bruno that he'd had a funeral planned. Elif advised against it. She said he'd had enough news for one winter. In March the father sent her a photo of Bruno eating a strawberry, looking as though nothing had ever happened.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is Elif's method for bad news?",
-        [
-          "Warn, say it clearly, then stop",
-          "Avoid the difficult word",
-          "Tell the children first"
-        ],
-        ""
-      ],
-      [
-        "What did the family fear?",
-        [
-          "That the tortoise had died or was dying",
-          "That the tortoise had bitten the boy",
-          "That the tortoise was lost"
-        ],
-        ""
-      ],
-      [
-        "What was really happening?",
-        [
-          "Bruno was trying to hibernate.",
-          "Bruno had a serious infection.",
-          "Bruno was too old to eat."
-        ],
-        ""
-      ],
-      [
-        "Why does Elif advise against telling Bruno?",
-        [
-          "It's a joke: he's had enough disturbance.",
-          "Tortoises get ill when they're sad.",
-          "The father asked her to keep it secret."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Your friend is away, and their pet has had an accident. You have to phone and tell them gently.",
-      "pt": "Seu amigo está viajando e o bichinho dele sofreu um acidente. Você precisa ligar e contar com cuidado.",
-      "ask": [
-        "Hey! Why are you calling? Is something wrong?",
-        "Is Biscuit going to be okay?",
-        "Was it my fault for leaving?"
-      ],
-      "model": "Hi, are you somewhere you can sit for a minute? I'm afraid there's been an accident with Biscuit. He's alive. He fell from the balcony wall, and my mom took him straight to the vet. I'll be candid: his back leg is broken and he isn't doing as well as we'd hoped this morning. The vet thinks he'll pull through, though. He's young and pretty resilient. No, it wasn't your fault. You left him with food, water and three of us. I know it's gut-wrenching to be far away. I'll send you a photo tonight to ease your mind, and I'll call the moment I hear anything. Do you want to tell your parents, or should I?"
-    },
-    "adult": {
-      "task": "You have to tell a coworker who is traveling that a colleague they're close to is in the hospital.",
-      "pt": "Você precisa contar a um colega que está viajando que um amigo do trabalho está internado.",
-      "ask": [
-        "Hi! You sound serious. What's happened?",
-        "How bad is it? Be honest with me.",
-        "Should I fly back tonight?"
-      ],
-      "model": "Are you free to talk for a few minutes? I'm afraid there's been some news about Paulo. He was taken to the hospital this morning with chest pain. He's awake, and he's in good hands. I'll be candid, because you'd want me to: it was his heart, and the doctors say the next two days matter. He isn't out of danger, but they expect him to recover. His wife is with him. As for flying back, I wouldn't decide tonight. He's frail and they're only letting family in. I know you're putting on a brave face. I'm a bit at a loss for words myself. Let me call you at eight with whatever she tells me."
-    },
-    "role": [
-      "someone with difficult news",
-      "a friend who is far away",
-      "tell the news clearly and kindly, then offer help"
-    ]
-  },
-  "write": [
-    "Write a short message to a friend whose grandmother has passed away.",
-    "Escreva uma mensagem curta para um amigo cuja avó faleceu.",
-    "Dear Sam, I heard this morning that your grandmother has passed away, and I'm so sorry. Words fail me a little, so I'll tell you what I remember. She gave me soup when I was under the weather and then told me my haircut was a mistake. She was right about both. I know you've been holding it all together for your mother. You don't need to do that with me. I won't ask how you are every five minutes. I'll come by on Thursday with food in a dish I don't need back, and I can walk the dog, sit quietly or talk about nothing. Please give your family my condolences. With love, Ana."
-  ]
+"id":"c2-07",
+"voices":{"wa":"grace","fm":"kate"},
+"can":[
+["break bad news gently and clearly","dar uma má notícia com cuidado e clareza"],
+["offer comfort without empty phrases","consolar sem frases vazias"],
+["slow and soften your voice when it matters","desacelerar e suavizar a voz quando importa"]
+],
+"first":20,
+"words":[
+["pass away","falecer","Her grandfather passed away peacefully in his sleep.","die (a gentle way to say it)","O avô dela faleceu em paz, dormindo."],
+["in poor health","com a saúde frágil, debilitado","He's been in poor health since the winter.","often sick or weak","Ele está com a saúde frágil desde o inverno."],
+["take a turn for the worse","piorar de repente","Her mother took a turn for the worse on Sunday.","suddenly become more ill","A mãe dela piorou de repente no domingo."],
+["frail","frágil, debilitado","My aunt is ninety and too frail to climb stairs.","weak and thin, often because of old age","Minha tia tem noventa anos e está frágil demais para subir escada."],
+["pull through","escapar, se recuperar","She's tough. I'm sure she'll pull through.","survive a serious illness","Ela é forte. Tenho certeza de que ela vai escapar dessa."],
+["on the mend","melhorando","The fever's gone and she's on the mend.","getting better","A febre passou e ela está melhorando."],
+["condolences","pêsames","We sent a card with our condolences to the whole family.","words of sympathy after a death","A gente mandou um cartão com os nossos pêsames para a família toda."],
+["candid","franco, sincero","The nurse was candid: the next two days mattered.","honest and direct","A enfermeira foi franca: os próximos dois dias eram decisivos."],
+["composure","compostura, calma","She kept her composure until she reached the car.","calm control of your feelings","Ela manteve a compostura até chegar ao carro."],
+["solace","consolo","He found solace in his garden after the loss.","comfort that you find in something when you are very sad","Ele encontrou consolo no jardim dele depois da perda."],
+["at a loss for words","sem palavras, sem saber o que dizer","When he told me, I was at a loss for words.","unable to think what to say","Quando ele me contou, eu fiquei sem saber o que dizer."],
+["words fail me","me faltam palavras, (estou) sem palavras","You did all this for us? Words fail me.","I can't express what I feel","Vocês fizeram tudo isso por nós? Me faltam palavras."],
+["gut-wrenching","de partir o coração","It was gut-wrenching to say goodbye at the gate.","causing very strong pain or sadness","Foi de partir o coração dizer adeus no portão."],
+["resilient","resiliente, forte","Children are often more resilient than we think.","able to recover after hard times","As crianças muitas vezes são mais resilientes do que a gente pensa."],
+["stoic","estoico, que aguenta calado","My father stayed stoic and never complained.","showing no complaint or emotion","Meu pai continuou estoico e nunca reclamou."],
+["put on a brave face","se fazer de forte","He put on a brave face for the children.","act calm while feeling bad","Ele se fez de forte pelas crianças."],
+["under the weather","meio adoentado","I'm a bit under the weather, so I'll stay home.","slightly ill","Estou meio adoentada, então vou ficar em casa."],
+["ease someone's mind","tranquilizar alguém","A quick message would ease your mother's mind.","make someone worry less","Uma mensagem rápida ia tranquilizar a sua mãe."],
+["brace yourself","se preparar (para o pior)","Brace yourself. The bill has arrived.","get ready for something unpleasant","Se prepare. A conta chegou."],
+["recover","se recuperar","It took him a month to recover from the operation.","get well again","Ele levou um mês para se recuperar da operação."],
+["rib","costela","I cracked a rib, so please stop telling me funny stories.","one of the curved bones around your chest","Trinquei uma costela, então, por favor, pare de me contar histórias engraçadas."],
+["donor","doador","All she knows about her donor is that he liked gardening.","a person who gives blood or an organ","Tudo o que ela sabe sobre o doador é que ele gostava de jardinagem."],
+["prescription","receita médica","The pharmacist can't read your prescription; is that a word or a mountain?","a doctor's written order for medicine","O farmacêutico não consegue ler sua receita médica; isso é uma palavra ou uma montanha?"],
+["numb","dormente","My whole arm is numb; did I really sleep in this plastic chair?","unable to feel anything","Meu braço inteiro está dormente; eu dormi mesmo nesta cadeira de plástico?"],
+["gracious","amável, gentil","Even with a broken hip, Mrs. Novak was gracious and offered the nurses cookies.","kind and polite, especially when it is hard","Mesmo com o quadril quebrado, a sra. Novak foi amável e ofereceu biscoitos às enfermeiras."],
+["touch and go","por um fio","It was touch and go on Monday night, but today he's asking for soup.","very uncertain whether someone will survive","Na segunda à noite foi por um fio, mas hoje ele está pedindo sopa."],
+["skull","crânio","That helmet is there to protect your skull, not to hang on the handlebars.","the bone of the head","Esse capacete é para proteger o seu crânio, não para pendurar no guidão."],
+["ward","ala, enfermaria","You'll find your aunt in ward five, organizing everybody's flowers.","a large hospital room or section","Você vai encontrar sua tia na ala cinco, organizando as flores de todo mundo."],
+["sob","soluçar de chorar","I started to sob when the nurse said the baby was fine.","cry loudly with short breaths","Comecei a soluçar de chorar quando a enfermeira disse que o bebê estava bem."],
+["mercy","piedade, misericórdia","Have mercy, nurse! That's the third needle before breakfast.","kindness shown to someone in your power","Tenha piedade, enfermeira! É a terceira agulha antes do café da manhã."],
+["nun","freira","The nun who runs the night desk knows every patient's favorite song.","a woman living in a religious community","A freira que cuida do balcão da noite sabe a música preferida de cada paciente."],
+["out of the woods","fora de perigo","She's awake and talking, but the doctors won't say she's out of the woods yet.","past the most dangerous point","Ela está acordada e falando, mas os médicos ainda não dizem que está fora de perigo."],
+["spine","coluna vertebral","Sit up straight! Your spine will thank you when you're seventy.","the row of bones down your back","Sente direito! Sua coluna vertebral vai agradecer quando você tiver setenta anos."],
+["concussion","concussão","You hit your head and can't remember lunch; that could be a concussion.","an injury to the brain from a blow","Você bateu a cabeça e não lembra do almoço; isso pode ser uma concussão."],
+["pulse","pulso (batimento)","Hold still while I take your pulse, and stop counting along.","the regular beat felt at your wrist","Fique parado enquanto eu meço o seu pulso, e pare de contar junto."],
+["mourn","lamentar a perda","The whole street came to mourn the old baker, each carrying a loaf of bread.","show sadness because someone has died","A rua inteira veio lamentar a perda do velho padeiro, cada um com um pão."],
+["fatal","fatal","Without the seat belt, that crash could easily have been fatal.","causing death","Sem o cinto de segurança, aquela batida poderia facilmente ter sido fatal."],
+["be in good hands","estar em boas mãos","Go home and sleep; your dad will be in good hands tonight.","be looked after by capable people","Vá para casa dormir; seu pai vai estar em boas mãos esta noite."],
+["shin","canela","I walked into the metal bed frame and now my shin is purple.","the front of the leg below the knee","Bati na armação de metal da cama e agora minha canela está roxa."],
+["tumor","tumor","The scan shows a small tumor, and the good news is that it's harmless.","a lump of cells that should not be there","O exame mostra um tumor pequeno, e a boa notícia é que ele é inofensivo."],
+["fragile","frágil","He's still fragile after the operation, so no jumping on Grandpa.","easily broken or hurt, so needing gentle care","Ele ainda está frágil depois da operação, então nada de pular no vovô."],
+["healing","cicatrização, recuperação","The cut is healing nicely; you may now stop showing it to strangers.","the process of getting healthy again","A cicatrização do corte vai muito bem; agora você já pode parar de mostrar para desconhecidos."],
+["consult","consultar","I'll need to consult a specialist before I promise you anything.","ask an expert for advice","Vou precisar consultar um especialista antes de prometer qualquer coisa."],
+["under observation","em observação","They're keeping him under observation overnight, mainly to stop him climbing ladders.","watched by doctors for changes","Vão deixar ele em observação durante a noite, principalmente para ele não subir em escada."],
+["marrow","medula óssea","One match in thousands: a stranger's marrow is now making new blood in my body.","the soft substance inside bones","Um compatível em milhares: a medula óssea de um desconhecido agora fabrica sangue novo no meu corpo."],
+["coma","coma","He woke from a week in a coma and asked who had won the game.","a long state like very deep sleep","Ele acordou de uma semana em coma e perguntou quem tinha ganhado o jogo."],
+["choke","engasgar","Small bites, please; I don't want anybody to choke on hospital toast.","be unable to breathe because something is stuck","Mordidas pequenas, por favor; não quero ninguém engasgando com torrada de hospital."],
+["vulnerable","vulnerável","Visitors with a cold should stay away, because these patients are very vulnerable.","without enough protection from harm","Visitantes resfriados devem ficar longe, porque estes pacientes são muito vulneráveis."],
+["brutal","brutal, cruel","The news was brutal, and the young doctor delivered it sitting down, very gently.","extremely hard and unpleasant","A notícia era brutal, e o jovem médico a deu sentado, com muito cuidado."],
+["a clean bill of health","um atestado de boa saúde","The doctor gave him a clean bill of health, so he celebrated with three desserts.","a statement that someone is healthy","O médico deu a ele um atestado de boa saúde, então ele comemorou com três sobremesas."],
+["genetic","genético","Is this snoring genetic, or did you learn it from your father?","passed on from parents in your cells","Esse ronco é genético, ou você aprendeu com o seu pai?"],
+["doc","doutor (informal)","So, doc, will I ever play the piano? I couldn't before either.","a friendly word for a doctor","E aí, doutor, um dia eu vou tocar piano? Antes eu também não tocava."],
+["heartbeat","batimento cardíaco","Listen, that fast little heartbeat is your sister, four months before her birthday.","the sound or movement of the heart","Escuta, esse batimento cardíaco rapidinho é a sua irmã, quatro meses antes do aniversário."],
+["sustain","sofrer (um ferimento)","How did you manage to sustain three injuries while watering one plant?","suffer harm or a loss, formally","Como você conseguiu sofrer três ferimentos regando uma planta só?"],
+["visitation","visitação, visitas","Visitation hours end at eight, even for uncles hiding behind the curtain.","official visits, for example to a patient in the hospital","O horário de visitas acaba às oito, até para tios escondidos atrás da cortina."],
+["hold someone's hand","segurar a mão de alguém","You don't need wise words; sometimes you just hold someone's hand.","comfort someone by staying close","Você não precisa de palavras sábias; às vezes é só segurar a mão de alguém."],
+["transplant","transplante","Three years after the transplant, Nick ran his first five kilometers.","moving an organ from one body to another","Três anos depois do transplante, o Nick correu seus primeiros cinco quilômetros."],
+["emotionally","emocionalmente","Physically I'm fine; emotionally, I'm still in that waiting room.","in a way connected with feelings","Fisicamente estou bem; emocionalmente, ainda estou naquela sala de espera."],
+["syndrome","síndrome","It's a rare syndrome, so even the doctor had to look it up.","a set of signs that show an illness","É uma síndrome rara, então até a médica teve que pesquisar."],
+["consolation","consolo","If it's any consolation, the other patient fell off a smaller chair.","a small good fact that makes bad news easier to accept","Se servir de consolo, o outro paciente caiu de uma cadeira menor."],
+["grieve","viver o luto","Nobody can tell you how long to grieve, so ignore the calendar.","feel deep sadness after a death","Ninguém pode dizer quanto tempo você deve viver o luto, então ignore o calendário."],
+["a turn for the better","uma melhora","Around dawn she took a turn for the better and demanded her lipstick.","a clear improvement","Perto do amanhecer ela teve uma melhora e exigiu o batom."],
+["physician","médico (formal)","The form asks for the name of your family physician, not your favorite actor.","a formal word for a doctor","O formulário pede o nome do seu médico de família, não do seu ator preferido."],
+["mentally","mentalmente","After a night shift I'm awake, but mentally I'm somewhere under a blanket.","in the mind","Depois de um plantão estou de olhos abertos, mas mentalmente estou debaixo de um cobertor."],
+["traumatic","traumático","The dentist was fine; paying the bill was the traumatic part.","very shocking and upsetting","O dentista foi tranquilo; pagar a conta foi a parte traumática."],
+["burst","estourar, explodir","If I don't tell someone the results are good, I'll burst!","break open suddenly from pressure","Se eu não contar para alguém que o resultado deu bom, vou explodir!"],
+["retreat","retiro","The nurses are going on a silent retreat, and some of the patients are very jealous.","a quiet time away to rest and think","Os enfermeiros vão fazer um retiro de silêncio, e alguns pacientes estão morrendo de inveja."],
+["be going through a rough patch","estar passando por uma fase difícil","Bring him a casserole; he seems to be going through a rough patch.","be having a difficult time","Leve uma comida pronta para ele; ele parece estar passando por uma fase difícil."],
+["nurse someone back to health","cuidar de alguém até sarar","It takes patience to nurse someone back to health, and more than cold pizza.","look after a sick person until well","É preciso paciência para cuidar de alguém até sarar, e mais do que pizza fria."]
+],
+"chunks":[
+["I'm afraid there's been some news.","Infelizmente, tenho uma notícia."],
+["Are you somewhere you can sit?","Você está num lugar onde possa sentar?"],
+["It doesn't look good, I'm afraid.","Infelizmente, o quadro não é bom."],
+["I'm so sorry to tell you this.","Sinto muito ter que te contar isso."],
+["He's in good hands.","Ele está em boas mãos."],
+["Is there anything you'd like to know?","Tem alguma coisa que você queira saber?"],
+["I'm here. Take all the time you need.","Estou aqui. Leve o tempo que precisar."],
+["I'll let you know the moment I hear.","Te aviso assim que eu souber."]
+],
+"scene":{
+"place":"The café, early evening. Arthur has been in the hospital since noon. Nina has Clara's number on the screen and hasn't pressed it.",
+"placePt":"O café, no começo da noite. O Arthur está no hospital desde o meio-dia. A Nina está com o número da Clara na tela e ainda não apertou.",
+"lines":[
+["Nina","I can't start with \"hospital.\" She'll hear that word and nothing else.",""],
+["Grace","Brace yourself for tears, hers and yours. Start with where she is, then a small warning, then the fact.",""],
+["Nina","\"I'm afraid Arthur's taken a turn for the worse.\"",""],
+["Grace","Has he? The nurse was candid. Pneumonia, comfortable, and complaining. That's no turn for the worse.",""],
+["Nina","\"He's in a bit of a situation.\"",""],
+["Grace","She'll think he's been arrested. You're meant to ease her mind, not invent crimes.",""],
+["Nina","\"I'm afraid there's been some news. Arthur's a bit under the weather.\"",""],
+["Grace","Under the weather is a cold, love. Say he isn't well, and press the button.",""],
+["Clara","Nina? Why are you speaking so slowly?",""],
+["Nina","Clara, are you somewhere you can sit down? I'm afraid there's been some news.",""],
+["Clara","Is he dead?",""],
+["Nina","No! No. He's in the hospital with pneumonia. He isn't doing as well as we'd hoped.",""],
+["Clara","Then say that, querida. At my age a slow voice means a funeral.",""],
+["Nina","Sorry. He's frail, but the doctors think he'll pull through and recover.",""],
+["Clara","Is he complaining?",""],
+["Nina","About the soup, the pillow and a nurse named Kevin.",""],
+["Clara","Good. A man who complains is staying. If he goes quiet, call me at any hour.",""],
+["Nina","Clara, are you putting on a brave face?",""],
+["Clara","Of course I am. I'm also changing my flight. Don't tell him. If I'm early, he gets no time to shave.",""]
+],
+"quiz":[
+["What is Grace's advice for the call?",["Check where she is, warn her, then give the fact","Begin with the word hospital","Wait until tomorrow"],""],
+["Why is Clara relieved that Arthur is complaining?",["To her it shows he still has strength.","She dislikes the nurse too.","It means he has gone home."],""],
+["What does Clara decide to do?",["Come earlier without telling him","Wait until he recovers","Phone Arthur at the hospital"],""]
+]
+},
+"pattern":{
+"name":"Softening bad news",
+"en":"Give a small warning first: I'm afraid there's been an accident. Then tell the fact clearly. Softer forms help: He isn't doing as well as we'd hoped really means things aren't good. Never be so soft that the listener doesn't understand.",
+"pt":"Para dar uma má notícia, avise antes e depois diga o fato com clareza. I'm afraid aqui não é \"tenho medo\", é \"infelizmente\". As we'd hoped (we had hoped) compara com a esperança e amacia o golpe. There's been já prepara o ouvido. Mas não enrole tanto a ponto de a pessoa não entender o que aconteceu.",
+"table":[
+["I'm afraid there's been an accident.","Infelizmente houve um acidente."],
+["He isn't doing as well as we'd hoped.","Ele não está tão bem quanto esperávamos."],
+["It's not the news we were hoping for.","Não é a notícia que a gente queria."],
+["I'm afraid it didn't go as planned.","Infelizmente não saiu como planejado."],
+["There's something I need to tell you.","Preciso te contar uma coisa."],
+["This may be hard to hear.","Talvez isto seja difícil de ouvir."]
+],
+"traps":[
+["I'm with afraid there was a problem.","I'm afraid there's been a problem.","Afraid é adjetivo, vem direto depois do be. E, para uma notícia que acabou de chegar, there's been é o mais natural."],
+["My feelings for your loss.","I'm so sorry for your loss.","\"Meus sentimentos\" não se traduz ao pé da letra. O normal é I'm so sorry for your loss, ou my condolences."],
+["My uncle is in a bad health.","My uncle is in poor health.","Health é incontável e não leva a. A combinação natural é in poor health."]
+],
+"drills":[
+["I'm ___ there's been a mistake with your booking.",["afraid","fear","scared of"]],
+["I'm afraid there ___ been a fire at the school.",["has","have","is"]],
+["The old dog isn't eating as well as we had ___.",["hoped","hope","hoping"]],
+["The insurance company's answer wasn't the one we'd hoped ___.",["for","of","to"]],
+["Thank you ___ calling. I know it wasn't an easy thing to do.",["for","with","to"]],
+["Before you go in, I need ___ you something.",["to tell","telling","told"]],
+["It's never easy ___ someone news like this.",["to tell","tells","told"]],
+["A: How's your dad? B: He's ___ the mend, thanks.",["on","in","at"]],
+["The treatment hasn't worked as ___ as we'd wished.",["well","good","better"]],
+["The patient in room six has ___ a turn for the worse overnight.",["taken","took","take"]]
+]
+},
+"grammar":[
+{
+"name":"I appreciate your coming",
+"en":"An -ing form can have its own person: I appreciate your coming, he's worried about her living alone. In careful English you use my, your, his or her. In everyday speech you'll also hear me, you, him, her. A verb like appreciate or mind takes this pattern, not to plus verb.",
+"pt":"Em português a gente diz agradeço você ter vindo ou me preocupa ela morar sozinha. Em inglês o verbo vira -ing e a pessoa vai antes dele: your coming, her living alone. Your coming é mais cuidado, you coming é o que se ouve na rua e no corredor do hospital. O que não existe é I appreciate you to come. E atenção ao sentido: I don't mind him staying quer dizer que não me importo que ele fique.",
+"table":[
+["I appreciate your coming.","Agradeço você ter vindo."],
+["I don't mind them staying the night.","Não me importo que eles passem a noite."],
+["His being late worried the nurses.","O atraso dele preocupou as enfermeiras."],
+["Do you mind my asking about the scan?","Você se importa se eu perguntar sobre o exame?"],
+["I can't imagine her giving up.","Não consigo imaginar que ela vá desistir."],
+["We're grateful for your having consulted us.","Somos gratos por vocês terem nos consultado."],
+["There's no chance of him leaving the ward today.","Não há chance de ele sair da enfermaria hoje."]
+],
+"traps":[
+["I appreciate you to call.","I appreciate your calling.","Appreciate não aceita pessoa mais to. Use your mais -ing."],
+["Would you mind that I sit with him?","Would you mind my sitting with him?","Depois de mind não vem that. Vem a pessoa mais -ing."],
+["She's worried about he living alone.","She's worried about his living alone.","Depois de preposição não cabe he: his ou him."]
+],
+"drills":[
+["Thank you so much. I really appreciate ___ staying with her last night.",["your","you to","that you"]],
+["Do you mind ___ asking who the donor was?",["my","I","mine"]],
+["The doctor insisted on ___ having a second test.",["his","he","that"]],
+["I can't stand the thought of ___ waiting alone in that corridor.",["her","she","hers"]],
+["___ being so calm helped all of us.",["Their","They","Theirs"]],
+["We're relieved about ___ pulse returning to normal.",["the baby's","baby the","the baby of"]],
+["Would you object to ___ a photo of the ward?",["my taking","I take","me take"]],
+["A: Why was Sam upset? B: Because of ___ not telling him about the fall.",["our","we","us to"]],
+["The nurse won't hear of ___ home tonight.",["our going","we go","us to go"]],
+["I don't remember ___ saying anything about surgery.",["the physician","that the physician","of the physician"]],
+["His mother approves of ___ a transplant if it comes to that.",["his having","he has","him have"]],
+["It's no use ___ crying over an old prescription.",["your","you to","that you"]]
+],
+"change":[
+{
+"do":["Join them with a possessive and -ing.","Junte usando possessivo e -ing."],
+"items":[
+["You helped. I appreciate it.",["I appreciate your helping.","I appreciate your help.","I appreciate your having helped.","I appreciate you helping."]],
+["He snores. I don't mind it.",["I don't mind his snoring.","I don't mind him snoring."]],
+["She left early. We understand it.",["We understand her leaving early.","We understand her having left early."]]
+]
+},
+{
+"do":["Ask politely. Begin with: Do you mind my...","Peça com educação. Comece com: Do you mind my..."],
+"items":[
+["I want to ask a question.",["Do you mind my asking a question?","Do you mind my asking you a question?"]],
+["I want to open the window.",["Do you mind my opening the window?"]],
+["I want to sit here.",["Do you mind my sitting here?"]]
+]
+}
+],
+"oral":{
+"do":["Thank them: I appreciate your...","Agradeça: I appreciate your..."],
+"items":[
+["I came as soon as I heard.","I appreciate your coming.","Agradeço você ter vindo."],
+["I waited with your dad.","I appreciate your waiting with him.","Agradeço você ter esperado com ele."],
+["I called the physician.","I appreciate your calling the physician.","Agradeço você ter ligado para o médico."],
+["I explained it all to Grandma.","I appreciate your explaining it to her.","Agradeço você ter explicado para ela."],
+["I brought her slippers.","I appreciate your bringing them.","Agradeço você ter trazido."],
+["I stayed the whole night.","I appreciate your staying.","Agradeço você ter ficado."],
+["I told you the truth.","I appreciate your telling me the truth.","Agradeço você ter me falado a verdade."],
+["I drove your mother home.","I appreciate your driving her home.","Agradeço você ter levado ela para casa."]
+]
+}
+},
+{
+"name":"It helped, if anything, as it were",
+"en":"Small phrases between commas fine-tune what you say. If anything means the opposite is nearer the truth. If not means maybe even more. As it were and if you will warn that your words are a picture. Suffice it to say means I'll stop there, and so be it means I accept it.",
+"pt":"São temperos de quem fala com cuidado, muito úteis para dar notícia delicada. If anything é se muda alguma coisa, é para o outro lado: He isn't worse. If anything, he's better. Traduzir ao pé da letra, como se alguma coisa, não funciona. If not é ou até: days, if not weeks. As it were é por assim dizer. Suffice it to say é basta dizer que, e so be it é que seja. Vão entre vírgulas, e na fala pedem uma pausa curta.",
+"table":[
+["He isn't worse. If anything, he's a little better.","Ele não piorou. Pelo contrário, está até um pouquinho melhor."],
+["It could take weeks, if not months.","Pode levar semanas, ou até meses."],
+["She's the glue of the ward, as it were.","Ela é a cola da enfermaria, por assim dizer."],
+["It was a retreat, if you will, from all the noise.","Era um refúgio, digamos, de todo o barulho."],
+["Suffice it to say, the night was long.","Basta dizer que a noite foi longa."],
+["If he needs another month here, so be it.","Se ele precisar de mais um mês aqui, que seja."],
+["The news was, if I may say so, badly delivered.","A notícia foi, se me permitem dizer, mal dada."]
+],
+"traps":[
+["If any thing, the swelling has gone down.","If anything, the swelling has gone down.","Aqui anything é uma palavra só."],
+["Suffice to it say, we're relieved.","Suffice it to say, we're relieved.","A ordem é fixa: suffice it to say."],
+["It was a second home, as it was, for the whole family.","It was a second home, as it were, for the whole family.","Por assim dizer é as it were, mesmo com it no singular."]
+],
+"drills":[
+["The new medicine didn't calm her down. If ___, it made her more restless.",["anything","nothing","something else"]],
+["Recovery will take six weeks, if ___ longer.",["not","no","none"]],
+["The head nurse is the pulse of this place, as it ___.",["were","would","is being"]],
+["___ it to say that the surgeon was not amused.",["Suffice","Sufficient","Suffering"]],
+["If he'd rather mourn in private, so ___ it.",["be","is","being"]],
+["He's a second father to me, if you ___.",["will","would be","shall"]],
+["A: Was the food as bad as they say? B: If ___, it was worse.",["anything","ever","not"]],
+["There's little hope, if ___, of saving the old wing of the hospital.",["any","some","none"]],
+["She was rude, not to ___ completely wrong.",["say","tell","speak"]],
+["The visit did him good, in a ___ of speaking, though he slept through it.",["manner","mode","method"]],
+["It's touch and go, so to ___, until the morning.",["speak","say it","talk"]],
+["He rarely, if ___, complains.",["ever","never","always"]]
+],
+"change":[
+{
+"do":["Add the idea of 'or even more' with: if not.","Acrescente a ideia de 'ou até mais' com: if not."],
+"items":[
+["It'll take days. Maybe even weeks.",["It'll take days, if not weeks.","It'll take days, if not even weeks."]],
+["He owes her a lot. Maybe even his life.",["He owes her a lot, if not his life.","He owes her a lot, if not even his life."]],
+["She's as good as the physician. Maybe even better.",["She's as good as the physician, if not better.","She's as good as the physician, if not even better."]]
+]
+},
+{
+"do":["Correct the idea. Begin the second sentence with: If anything,","Corrija a ideia. Comece a segunda frase com: If anything,"],
+"items":[
+["He isn't weaker. He's stronger.",["He isn't weaker. If anything, he's stronger."]],
+["The pain hasn't gone. It's worse.",["The pain hasn't gone. If anything, it's worse."]],
+["She wasn't upset. She was relieved.",["She wasn't upset. If anything, she was relieved."]]
+]
+}
+],
+"oral":{
+"do":["Accept it calmly: If..., so be it.","Aceite com calma: If..., so be it."],
+"items":[
+["He has to stay another night.","If he has to stay another night, so be it.","Se ele tem que ficar mais uma noite, que seja."],
+["We have to wait until morning.","If we have to wait until morning, so be it.","Se a gente tem que esperar até de manhã, que seja."],
+["She has to have the operation.","If she has to have the operation, so be it.","Se ela tem que fazer a operação, que seja."],
+["I have to miss the party.","If you have to miss the party, so be it.","Se você tem que faltar à festa, que seja."],
+["They have to move him.","If they have to move him, so be it.","Se têm que mudar ele, que seja."],
+["We have to pay for a second test.","If we have to pay for a second test, so be it.","Se a gente tem que pagar outro exame, que seja."],
+["He has to use a cane.","If he has to use a cane, so be it.","Se ele tem que usar bengala, que seja."],
+["I have to sleep on a chair.","If you have to sleep on a chair, so be it.","Se você tem que dormir numa cadeira, que seja."]
+]
+}
+}
+],
+"sound":{
+"name":"A soft voice",
+"en":"For serious news, speak slower and lower, in short groups. Leave a small space before the hardest words. Let your voice fall at the end of each group. Keep it clear: soft is not the same as mumbled.",
+"pt":"Numa notícia difícil, baixe um pouco o tom, fale mais devagar e quebre a frase em pedaços curtos. Faça uma pausa pequena antes da parte pesada. Deixe a voz cair no fim, porque terminar subindo soa como dúvida ou pressa. Não sussurre: a pessoa precisa entender de primeira, ainda mais pelo telefone.",
+"pairs":[
+["I'm so sorry.","I'm so sorry."],
+["I have some bad news.","I have some bad news."],
+["He's very ill.","He's very ill."],
+["She's in the hospital.","She's in the hospital."],
+["Are you sitting down?","Are you sitting down?"],
+["It happened last night.","It happened last night."]
+],
+"say":["I'm so sorry.","I'm here. Take your time.","I wish I had better news for you.","She's very weak tonight, but she's in good hands.","Are you somewhere you can sit down? Something's happened, and I'll stay on the line as long as you need me."],
+"styles":["soft","rushed"],
+"labels":["Gentle","Rushed"]
+},
+"story":{
+"title":"Bruno and the winter",
+"text":[
+["This week's story comes from Elif, a vet in Izmir, in Turkey. She has given bad news to owners of dogs, cats, two goats and a very old parrot. She says there's no good way, only clear ones. Sit down. Warn them. Say the word. Then stop talking.",""],
+["One morning in November, when half the city was under the weather and the waiting room smelled of wet dog, a boy of nine came in with his father, carrying a shoebox. In it was Bruno, a tortoise, who hadn't moved or eaten for six days. The boy had put on a brave face for the bus ride. His father whispered that they'd already had the talk about heaven, just in case.",""],
+["Elif took the box. Bruno was cold and his eyes were shut. She'd started to choose her words, \"I'm afraid,\" \"he was very old,\" when she thought she saw one back foot twitch. She put him under a lamp and asked everyone to wait. She says it was the longest quarter of an hour of her week.",""],
+["At last Bruno opened one eye, looked at the father, and shut it again with obvious disgust. He wasn't in poor health at all. He was trying to hibernate, and people kept picking him up. All he needed was a cool, quiet box, a little straw and a family that could leave him alone until spring.",""],
+["The boy didn't cheer. He was quiet for a while, and then he asked whether they should tell Bruno that he'd had a funeral planned. Elif advised against it. She said he'd had enough news for one winter. In March the father sent her a photo of Bruno eating a strawberry, looking as though nothing had ever happened.",""]
+],
+"quiz":[
+["What is Elif's method for bad news?",["Warn, say it clearly, then stop","Avoid the difficult word","Tell the children first"],""],
+["What did the family fear?",["That the tortoise had died or was dying","That the tortoise had bitten the boy","That the tortoise was lost"],""],
+["What was really happening?",["Bruno was trying to hibernate.","Bruno had a serious infection.","Bruno was too old to eat."],""],
+["Why does Elif advise against telling Bruno?",["It's a joke: he's had enough disturbance.","Tortoises get ill when they're sad.","The father asked her to keep it secret."],""]
+]
+},
+"listening":[
+{
+"kind":"at the doctor's",
+"title":"The leg can wait",
+"intro":["Dr. Nair has two results for Mr. Turner: a scan of his shin, and a blood test he'd almost forgotten about. Find out which one really matters, and why he keeps joking.","A Dra. Nair tem dois resultados para o Sr. Turner: um exame de imagem da canela e um exame de sangue que ele quase esqueceu. Descubra qual deles importa de verdade e por que ele não para de fazer piada."],
+"people":{"Dr. Nair":"priya","Mr. Turner":"george"},
+"before":[
+["shin","canela (da perna)"],
+["stress fracture","fratura por estresse"],
+["cholesterol","colesterol"],
+["inherit","herdar"],
+["prescription","receita médica"]
+],
+"lines":[
+["Dr. Nair","Mr. Turner, come in, have a seat. How's the leg?",""],
+["Mr. Turner","Magnificent. I hopped from the bus stop. Small children stopped to admire my technique.",""],
+["Dr. Nair","Did you really hop? I did offer you a taxi.",""],
+["Mr. Turner","And miss the applause? Never. I also fell over a newspaper stand, but we needn't put that in my notes.",""],
+["Dr. Nair","I'm afraid it's going in.",""],
+["Dr. Nair","And I'll put down that it's sore. Right, I've got your scan here.",""],
+["Mr. Turner","Go on. Am I going to lose it? Because I've grown rather attached.",""],
+["Dr. Nair","You'll keep it. It's a stress fracture, a fine crack in the shin bone. About the length of my fingernail.",""],
+["Mr. Turner","A fingernail! I've been limping heroically for a fingernail?",""],
+["Dr. Nair","It's a perfectly respectable fracture. Six weeks without running, possibly eight.",""],
+["Mr. Turner","Eight. There's a half marathon in five.",""],
+["Dr. Nair","Then you'll be an excellent spectator.",""],
+["Mr. Turner","Couldn't you just strap it up and give me something strong? A heroic prescription?",""],
+["Dr. Nair","I could give you something for the pain. I can't give you something that makes bone hurry.",""],
+["Mr. Turner","Pity. Somebody should look into that.",""],
+["Dr. Nair","Meanwhile, the other thing.",""],
+["Mr. Turner","What other thing? Oh, the blood. You wanted a bucket of it.",""],
+["Dr. Nair","Three small tubes. You agreed to a genetic test, because of what you told me about your family.",""],
+["Mr. Turner","I told you all sorts. I was in pain. I'd have confessed to anything.",""],
+["Dr. Nair","You told me your father died suddenly at forty-nine.",""],
+["Mr. Turner","So I did. Heart. But he lived on pork pies, the poor man. It was practically a hobby.",""],
+["Dr. Nair","It may not have been the pies. Mr. Turner, the test shows that you carry a change in one gene. It affects how your body clears cholesterol.",""],
+["Mr. Turner","Well, if that's all. I'll switch to the low fat pies.",""],
+["Dr. Nair","There isn't a low fat pie that'll do it. This doesn't come from what you eat. You were born with it.",""],
+["Mr. Turner","So the running, the porridge, giving up butter?",""],
+["Dr. Nair","All good things. None of them enough.",""],
+["Mr. Turner","Are you telling me my father had this?",""],
+["Dr. Nair","I can't test him. But I think it's very likely, yes.",""],
+["Dr. Nair","I'm going to ask you to stop there for a moment. I appreciate your trying to keep this light. I really do.",""],
+["Mr. Turner","But?",""],
+["Dr. Nair","But this second result matters a great deal more than your leg. The leg will heal by itself. This won't.",""],
+["Mr. Turner","Right.",""],
+["Mr. Turner","Right. How much more?",""],
+["Dr. Nair","Left alone, people with this often have heart trouble decades before you'd expect it. You're forty-eight.",""],
+["Mr. Turner","I can do sums, thank you.",""],
+["Dr. Nair","I know you can. So here's the rest of the sum. It's very treatable. We've got good medicine, it's a tablet a day, and your heart looks sound at present.",""],
+["Mr. Turner","At present. That's a phrase that's doing a lot of work.",""],
+["Dr. Nair","It is. I'll listen to your pulse, we'll get some pictures of the heart, and then we'll know more. No clean bill of health just yet.",""],
+["Dr. Nair","If anything, the broken leg's been a stroke of luck. Without it, you wouldn't have walked in here for years.",""],
+["Mr. Turner","Hopped in.",""],
+["Dr. Nair","Hopped in. There's one more thing. I don't want you to hear it on your way to the door.",""],
+["Dr. Nair","It can be inherited. Each child of yours has a one in two chance of having it.",""],
+["Mr. Turner","No. No, you can leave her out of it.",""],
+["Dr. Nair","I'm afraid I can't, not honestly. How old is she?",""],
+["Mr. Turner","Sophie's seventeen. She's in your waiting room. She thinks we're here about the leg.",""],
+["Dr. Nair","Ah.",""],
+["Mr. Turner","She's been on at me to get checked since her birthday. Dad, you're nearly the age. Dad, please.",""],
+["Dr. Nair","So she already knows there's something to be afraid of.",""],
+["Mr. Turner","I suppose she does. I've been doing the funny voice about it for a year.",""],
+["Mr. Turner","I practiced a whole routine about the broken leg on the way up. Crutches, pirates, the lot. She didn't laugh once.",""],
+["Dr. Nair","Suffice it to say, seventeen-year-olds aren't usually fooled by the funny voice.",""],
+["Dr. Nair","And here's the part that's good news, as it were. A simple test, and if she has it, we protect her decades early.",""],
+["Mr. Turner","As it were.",""],
+["Mr. Turner","Could you say it? All of it, the way you did just now? I'll only turn it into a joke.",""],
+["Dr. Nair","I'll say the medical part. I think the first sentence should be yours.",""],
+["Mr. Turner","What on earth would that be?",""],
+["Dr. Nair","You could try, you were right to nag me.",""],
+["Mr. Turner","Hmm. She'll be unbearable.",""],
+["Dr. Nair","Very likely. Shall I call her in?",""],
+["Mr. Turner","Give me a second. And can I still hop to the door, or is there a chair for heroes?",""],
+["Dr. Nair","There's a chair. Sit in it.",""]
+],
+"gist":[
+["What is Dr. Nair's main difficulty in this appointment?",["Getting him to take the second result seriously","Persuading him to have his leg looked at","Finding out how he managed to hurt his shin"],"Qual é a principal dificuldade da Dra. Nair nesta consulta?"],
+["What do his jokes seem to be doing?",["Keeping a fear at a distance","Showing that he doubts her skill","Hiding how much his leg hurts"],"Para que parecem servir as piadas dele?"]
+],
+"detail":[
+["What does the scan show?",["A very small crack that needs weeks of rest","A clean break that will need an operation","No damage at all, only a strained muscle"],"O que o exame da canela mostra?",7,14],
+["Why was the genetic test done?",["Because of the way his father died","Because the scan looked unusual","Because he wanted to run a marathon"],"Por que o teste genético foi feito?",16,21],
+["What does the doctor say about the result and the leg?",["The leg will mend on its own, the other problem won't.","The leg has to mend before the other problem is treated.","The other problem is probably what broke the leg."],"O que a médica diz sobre o resultado e a perna?",28,33],
+["Why does she call the fracture lucky?",["It brought him to a doctor much sooner.","It will stop him running for good.","It showed that his heart was damaged."],"Por que ela diz que a fratura foi uma sorte?",35,40],
+["Who is Sophie, and what does she believe?",["His daughter, who thinks the visit is about his leg","His wife, who thinks the visit is about his heart","His daughter, who has already had the test"],"Quem é Sophie e no que ela acredita?",42,49],
+["What does the doctor want him to do?",["Start the conversation with his daughter himself","Wait until the girl is older to tell her","Let the doctor explain everything on her own"],"O que a médica quer que ele faça?",53,59]
+],
+"catch":[
+[11,"Then you'll be"],
+[18,"I'd have"],
+[33,"you'd expect it"],
+[38,"wouldn't have"],
+[46,"on at me"],
+[55,"on earth"]
+],
+"fast":[
+[18,"I'd have confessed","ai-da-kon-fést","O have fica reduzido a um a bem fraco, colado em I'd: aida. Não é o verbo ter cheio."],
+[33,"you'd expect it","iu-dik-spék-tit","O d de you'd passa para a palavra seguinte e o t de expect gruda em it."],
+[46,"on at me","o-nat-mi","As três palavrinhas saem como um bloco só. Be on at someone é ficar insistindo com alguém."]
+],
+"talk":[
+["Do you use humor when something worries you? Does it help?","","I do, probably more than I should. Before an exam or a dentist's appointment I turn into a comedian, and it works for about ten minutes. The trouble is that the people around me believe it and assume I'm fine. So it keeps the fear away, but it keeps help away too. Lately I've been trying to say one serious sentence before the joke.",""],
+["Would you want a genetic test that could tell you about your future health?","","It depends on whether anything can be done. If it's something like the problem in this story, where one tablet a day changes everything, I'd take the test tomorrow. If there were no treatment at all, I'm not sure I'd want to carry that knowledge around for decades. Having said that, it isn't only about me. My family might need the answer even if I didn't.",""]
+]
+},
+{
+"kind":"radio call-in",
+"title":"Asking for a friend",
+"intro":["It's Maya's call-in hour on Harbor Radio, with Dr. Nair in the studio. A man asks whether a family should hide an illness from an old relative. Find out why he's really asking.","É a hora em que os ouvintes ligam para o programa da Maya, na Harbor Radio, com a Dra. Nair no estúdio. Um homem pergunta se uma família deve esconder uma doença de um parente idoso. Descubra por que ele está perguntando de verdade."],
+"people":{"Maya":"maya","Dr. Nair":"priya","Caller":"walter"},
+"before":[
+["diagnosis","diagnóstico"],
+["grandchildren","netos"],
+["vulnerable","vulnerável, frágil"],
+["consult","consultar"],
+["in good hands","em boas mãos"]
+],
+"lines":[
+["Maya","It's twenty after ten, you're on Harbor Radio, and Dr. Priya Nair is still with me. Line two, you've been very patient. What's on your mind?",""],
+["Dr. Nair","Happy to stay. I'm enjoying the headphones.",""],
+["Maya","She says that now. We've had a sprained wrist, a man who can't stop sneezing and somebody's parrot.",""],
+["Caller","Morning. I've got a question for the doctor. It's about a family I know.",""],
+["Dr. Nair","Go ahead.",""],
+["Caller","There's an old man. A grandfather. And the tests came back, and it's not good. It's a tumor. The family want to keep it from him.",""],
+["Maya","Keep it from him completely?",""],
+["Caller","Not a word. They've had a meeting about it. The daughter, the son-in-law, the grandchildren who are old enough. All sworn.",""],
+["Caller","There's a wedding in the spring, his granddaughter's. They figure, why spoil it? Let the man dance. That's sensible, isn't it, doc?",""],
+["Dr. Nair","I can see why they'd want to. It comes from love, most of the time. But, gently, I'm not sure I agree.",""],
+["Dr. Nair","May I ask who decided? Did anyone consult his own physician?",""],
+["Caller","The doctor told the daughter first, on the phone. She asked for a week, and the week sort of grew.",""],
+["Caller","He's seventy-seven. He had a fall at Easter, cracked a rib. He's fragile.",""],
+["Dr. Nair","A rib mends. A sore rib doesn't make a man too vulnerable for the truth.",""],
+["Dr. Nair","Is his mind clear?",""],
+["Caller","Sharp as they come. Does the crossword in ink.",""],
+["Dr. Nair","Then he has a right to know what's happening to him, if he wants to. That last part matters. Some people don't want every detail.",""],
+["Caller","So how d'you find out which kind he is? You can't just ask a fellow, say, would you like some terrible news?",""],
+["Dr. Nair","Not in those words, no. But you can ask, when the results come, do you want to hear it all, or shall we tell your daughter? And then you listen.",""],
+["Maya","I've got to say, my grandmother would've told us to mind our own business and hand over the results.",""],
+["Caller","Well, your grandmother sounds like a handful. And suppose it'd break him? Suppose he stops eating, stops getting up in the morning?",""],
+["Dr. Nair","It happens far less often than families expect. What I see more often is an old person who's worked it out and is pretending.",""],
+["Caller","Pretending.",""],
+["Dr. Nair","They notice the whispering. They notice everyone's suddenly very nice. And they play along, to protect the others.",""],
+["Caller","What would he be pretending for? He'd shout the house down. He'd say, how dare you, it's my life.",""],
+["Dr. Nair","Some do. But a lot of people look at the faces round the table and think, they can't bear it yet. I'll wait.",""],
+["Maya","So you end up with a whole house full of actors.",""],
+["Dr. Nair","Exactly. And each of them is lonely.",""],
+["Maya","Caller? Are you still with us?",""],
+["Caller","Yeah. Yeah, I'm here. How long d'you think a man could keep that up? The play-acting.",""],
+["Dr. Nair","I don't know. How long has it been?",""],
+["Dr. Nair","I ask because it sounds as if you know him very well.",""],
+["Caller","Three weeks Wednesday.",""],
+["Maya","Oh.",""],
+["Caller","My daughter left the letter in the bread drawer. The bread drawer! Where did she think I wouldn't look?",""],
+["Dr. Nair","I'm so sorry. That's a hard way to find out.",""],
+["Maya","Sir, can I ask what it said? You don't have to.",""],
+["Caller","It used that word, tumor, and said spring might be a good time to make arrangements. I put it back exactly how I found it. Lined up the corners.",""],
+["Caller","They've been so nice to me, I can hardly stand it. My son-in-law let me win at cards. That man would cheat his own mother.",""],
+["Dr. Nair","And you've let him let you win.",""],
+["Caller","What was I going to do? Look how hard they're working at it.",""],
+["Dr. Nair","It's generous. It's also exhausting, isn't it? Who have you been able to talk to?",""],
+["Caller","You. Just now.",""],
+["Maya","And a fair chunk of the city, hon. No names, though. Nobody knows who you are.",""],
+["Dr. Nair","Here's what I'd suggest. Tell them you know. Then you can all be frightened in the same room, and somebody can go with you to your next appointment.",""],
+["Caller","And if I bawl? In front of the little ones?",""],
+["Dr. Nair","Then they'll learn that people can be sad and still be all right to sit next to. That's not a bad thing to learn at eight.",""],
+["Caller","And the wedding?",""],
+["Dr. Nair","The wedding's in the spring. Ask your own doctor what's realistic, but a diagnosis doesn't cancel a dance.",""],
+["Caller","Sunday, maybe. They all come Sunday.",""],
+["Maya","Sunday sounds good.",""],
+["Caller","Hold on. There's a car in the driveway. That's Laura.",""],
+["Maya","Who's Laura?",""],
+["Caller","My daughter. She's supposed to be at work. She always has you on in the car.",""],
+["Maya","Ah. So she may have just heard all that.",""],
+["Caller","She's not getting out. She's just sitting there with her hand over her mouth.",""],
+["Dr. Nair","Then perhaps it isn't going to be Sunday. Go on out to her.",""],
+["Caller","Yeah. Yeah, I'd better take my coat.",""]
+],
+"gist":[
+["What is the caller's real situation?",["He is the sick man and has secretly found out.","He is hiding his father's illness from the family.","He is a neighbor who overheard some bad news."],"Qual é a verdadeira situação do homem que ligou?"],
+["What is Dr. Nair's position?",["People usually should be able to know, if they wish.","Families are the best judges of what to hide.","Old patients should be told every single detail."],"Qual é a posição da Dra. Nair?"]
+],
+"detail":[
+["Why does the family want to say nothing, according to the caller?",["So that the old man can enjoy a wedding","So that the old man agrees to an operation","So that the wedding doesn't have to move"],"Por que a família quer ficar calada, segundo ele?",5,12],
+["What does the doctor suggest doing before giving details?",["Asking the patient how much he wants to hear","Asking the daughter how much he can bear","Waiting until the patient asks a direct question"],"O que a médica sugere fazer antes de dar detalhes?",12,18],
+["What does the doctor say she often sees?",["Old people who have guessed and act as if they hadn't","Old people who stop eating once they hear the truth","Families who tell the truth much too suddenly"],"O que a médica diz que vê com frequência?",21,27],
+["How did the caller find out?",["He came across a letter in the kitchen.","His son-in-law let it slip during cards.","His doctor telephoned him by mistake."],"Como o homem descobriu?",32,37],
+["What does Dr. Nair advise him to do?",["Tell his family that he already knows","Keep the secret until after the wedding","Change to a doctor who will be realistic"],"O que a Dra. Nair aconselha?",41,48],
+["What happens at the end of the call?",["His daughter arrives, apparently having heard him.","His daughter calls the station to speak to him.","The line drops before he can say goodbye."],"O que acontece no fim da ligação?",50,57]
+],
+"catch":[
+[17,"d'you find out"],
+[19,"would've told us"],
+[20,"suppose it'd"],
+[30,"has it been"],
+[39,"you've let him"],
+[57,"I'd better"]
+],
+"fast":[
+[17,"how d'you find","hau-dju-faind","Do you vira dju quando se fala rápido: hau-dju."],
+[19,"would've told us","uu-dav-tôl-das","Would've soa uu-dav, com o ve bem fraco, e o d de told passa para us."],
+[39,"let him let you","lé-tim-lét-iu","O h de him cai, como é normal nos pronomes fracos, e o t gruda em im."]
+],
+"talk":[
+["Should families ever keep bad news from an elderly relative?","","Only if the person has asked them to. I can understand the temptation, especially before something happy like a wedding, but deciding for someone else treats them like a child. What struck me in this call was how much work the secret created. Everybody was acting, including him. Having said that, I'd never dump every detail on anyone. I'd ask first how much they wanted to hear.",""],
+["When you have something hard to say, who do you talk to first?","","Usually someone slightly outside the situation, like a friend who doesn't know my family. It's easier to hear myself think when the other person has nothing to lose. It's a bit like calling a radio show, although with fewer listeners. The risk is that I feel better after that rehearsal and never actually have the real conversation, which has happened more than once.",""]
+]
+}
+],
+"reading":{
+"kind":"feature article",
+"title":"What do you owe a stranger?",
+"voice":"sam",
+"text":[
+["Nick Turner nearly didn't pick up. The number had called twice that week, and he had it down as somebody selling insurance. He was twenty-four, between shifts at a hardware store, eating a sandwich over the sink. 'I answered so that I could tell them to stop,' he says. 'I had the whole speech ready.' The woman on the line asked whether he remembered rubbing a cotton swab inside his cheek, at a health fair on campus, three years earlier.",""],
+["He barely did. There had been a free T-shirt. But the swab had gone into a national register of volunteer donors, and now, somewhere, there was a patient whose own bone marrow had stopped doing its job, and whose brother and two cousins had all been tested without success. Nick was, genetically speaking, the closest thing to a sibling that she had. The caller explained this carefully and then told him that he was free to say no.",""],
+["'That was the worst part,' he says. 'If they'd told me I had to, I could've grumbled and done it.' He asked for a night to think. He is frightened of needles and had never been a patient on any ward. He looked up the procedure at two in the morning, which he does not recommend. In his case it meant five days of injections, aching bones and then several hours connected to a machine that took what it needed from his blood and returned the rest.",""],
+["The patient, though he wasn't to know it for some time, was Julia Adams, a math teacher of fifty-three. She had been told that without a transplant her chances were poor. In the weeks before it, treatment deliberately destroyed what was left of her own marrow, leaving her with no defenses at all. Had the donor changed his mind then, there would have been nothing to fall back on. Nobody had mentioned this to Nick on the telephone. He was told later, before the point of no return.",""],
+["'I remember the bag arriving,' Julia says. 'It was small. I'd expected something with more ceremony.' For two weeks it was touch and go. She had a fever, she couldn't swallow, and she was under observation around the clock. Then her blood counts began, very slowly, to climb. Her physician, not a man given to large statements, stopped at the door one morning and said that he believed somebody else's cells were now at work.",""],
+["The rules where they live keep donor and patient anonymous for two years. They may exchange unsigned notes through the register, with anything identifying blacked out. Julia's first ran to six pages and was returned as far too informative. Her second was two lines. Nick's reply said that he was glad, that he hoped she was feeling stronger and that he didn't know what else one was supposed to say. She has it still, in the drawer with her prescriptions.",""],
+["When the two years were up, both signed the form. She invited him to lunch, and it was, by both accounts, dreadful. Julia cried before the menus came. Her husband tried to give Nick an envelope. Her mother held his hand and would not return it. 'I'd swabbed my cheek for a T-shirt,' Nick says. 'And here was this family looking at me as if I'd run into a burning building. I wanted to crawl under the table.'",""],
+["He did not take the envelope. He did not, for some months, answer her messages promptly either. There were birthday cards, an offer to help with night classes, an invitation for the holidays, a sweater. Each was gracious, and each left him feeling that another payment had fallen due. People who study transplants have described something like this. A gift that can't be repaid is a surprisingly heavy thing to receive, and it seems that it can be heavy to have given, too.",""],
+["Julia saw it eventually. 'I was treating him as my creditor,' she says. 'I kept paying, so he had to keep accepting. What an awful thing to do to a young man.' So she stopped. For most of a year they exchanged nothing but the occasional photograph, and each assumed that this was how it would end.",""],
+["It didn't, because of something that had nothing to do with blood. Nick's mother died, suddenly, the following winter. He sent no announcement. Julia heard from a friend of a friend, drove three hours and arrived with no present of any kind. She washed his dishes. She made him telephone his uncle. She sat in the kitchen while he didn't talk, and came back the next Saturday, and the one after that.",""],
+["'People think she was paying me back,' Nick says. He is now thirty-one and training as a nurse, and he bristles slightly at the idea. 'She wasn't. You couldn't have billed it. She was just somebody who'd been very ill and wasn't scared of a person in bad shape.' Julia's version is less tidy. She says that of course the marrow was why she got in the car, and that by the second Saturday she had forgotten all about it.",""],
+["So what did he owe her, having once said yes? Very little, he thinks: to turn up for the collection and not to disappear halfway. And what did she owe him? She used to answer 'everything.' Now she says 'a thank-you,' and after a pause adds that the trouble with strangers is that they don't always stay strangers, and that after that the arithmetic is no use to anyone. She should know. She taught arithmetic for twenty-eight years, and several harder things.",""]
+],
+"before":[
+["donor","doador"],
+["bone marrow","medula óssea"],
+["swab","cotonete de coleta"],
+["transplant","transplante"],
+["anonymous","anônimo"],
+["creditor","credor"]
+],
+"gist":[
+["What question runs through the article?",["What a gift of life obliges either side to do","Whether donors should be paid for their trouble","How hospitals choose who receives a transplant"],"Que pergunta atravessa o artigo?"],
+["How does the relationship between Nick and Julia develop?",["From awkwardness and distance to a real friendship","From a warm first meeting to a bitter argument","From daily contact to a complete and final silence"],"Como a relação entre Nick e Julia se desenvolve?"]
+],
+"detail":[
+["Why did Nick answer the third call?",["To put an end to what he took for sales calls","Because he had been waiting to hear from the register","Because the caller had left him a worrying message"],"Por que Nick atendeu a terceira ligação?",0],
+["Why did being free to refuse make things harder for him?",["The decision became entirely his responsibility.","He suspected that the caller was not telling the truth.","He had no way of finding out what was involved."],"Por que a liberdade de recusar tornou tudo mais difícil para ele?",2],
+["Why was the period before the transplant especially dangerous?",["Julia could not have survived a change of mind by the donor.","Julia's relatives were still being tested as possible donors.","Julia had to stop all treatment until the bag arrived."],"Por que o período antes do transplante era especialmente perigoso?",3],
+["Why was Julia's first note sent back?",["It gave away too much about who she was.","It was longer than the register's machines could copy.","It offered the donor a reward in money."],"Por que o primeiro bilhete de Julia foi devolvido?",5],
+["What did Julia's presents make Nick feel?",["That he was being drawn into an endless account","That she thought he was too poor to manage","That her family wished he had never come"],"O que os presentes de Julia faziam Nick sentir?",7],
+["What made Julia's visit after the death different from her earlier gestures?",["She brought nothing and simply made herself useful.","She came because Nick had written to ask her.","She stayed only long enough to hand him a card."],"O que tornou a visita de Julia depois da morte diferente dos gestos anteriores?",9],
+["What does Julia mean by saying 'the arithmetic is no use'?",["Once people are close, counting debts makes no sense.","Teaching math did not prepare her for being ill.","The cost of the treatment can never be calculated."],"O que Julia quer dizer com 'a aritmética não serve'?",11]
+],
+"truth":[
+["Some of Julia's relatives had been tested before Nick was found.","","true","Her brother and two cousins were tested without success."],
+["Nick knew the patient's name before he agreed to donate.","","false","He was not to know it for some time."],
+["Julia went back to teaching after her recovery.","","not said","We read how long she taught, not when she stopped."],
+["Nick kept the money that Julia's husband offered him.","","false","He did not take the envelope."],
+["Nick is now learning to be a nurse.","","true","At thirty-one he is training as a nurse."]
+],
+"guess":[
+["grumbled",2,["complained in a low voice","agreed with real joy","run away in a hurry"]],
+["fall back on",3,["use as a second option","fall asleep on top of","return to after a trip"]],
+["fallen due",7,["become something that had to be paid","been lost somewhere in the mail","stopped being of any value"]],
+["bristles",10,["shows that he is annoyed","laughs until he has to stop","nods in complete agreement"]]
+],
+"talk":[
+["Do you think Nick was wrong to keep Julia at a distance?","","Not wrong, no. If anything, I think he was being honest. He'd agreed to help a patient, not to join a family, and suddenly there were envelopes and sweaters. I'd have found that overwhelming too. Where he could've done better is in saying so. A short, kind message telling her that she didn't owe him anything might have spared them both that silent year.",""],
+["Would you join a register of donors? What would make you hesitate?","","I'd like to say yes straight away, but I'd be lying if I said the needles didn't bother me. What would persuade me is knowing exactly what's involved, ideally in daylight and not at two in the morning. The part about not backing out late matters to me, too. I'd want to be sure before I signed up, because someone might be counting on me.",""]
+]
+},
+"writing":{
+"kind":"proposal",
+"title":["Proposing a volunteer visiting program","Propor um programa de visitas voluntárias"],
+"situation":["Sofia's grandmother spent six weeks in a hospital where the evenings were very long. Now Sofia proposes a visiting program to the manager of the ward.","A avó da Sofia passou seis semanas num hospital onde as noites eram muito longas. Agora a Sofia propõe um programa de visitas à responsável pela ala."],
+"model":[
+["Head the proposal and say what it is for.","Dê um título à proposta e diga para que serve.","To Ms. Miller, manager of Ward Four, Harbor General Hospital: a proposal for Game Table, a weekly volunteer visit for adult patients on long stays."],
+["Show the need with something you have seen.","Mostre a necessidade com algo que você viu.","When my grandmother was on your ward, her medical care was excellent and her evenings were endless. Between supper and lights out, some patients had family around them. Others watched the door. She taught the man opposite to play dominoes, and for an hour neither of them mentioned their pulse."],
+["Describe exactly what would happen.","Descreva exatamente o que aconteceria.","We propose that two trained adult volunteers come on Mondays and Wednesdays from six to seven thirty, with cards, dominoes and large-print puzzles. They would sit with anyone who wished, and simply leave anyone who didn't."],
+["Set out the rules that protect patients.","Apresente as regras que protegem os pacientes.","Each visit would begin at the nurses' desk, where the nurse in charge would say who is not to be disturbed. Volunteers would wash their hands before and after every patient, stay home if they had so much as a sore throat, bring no food, take no photographs and ask nothing about anyone's diagnosis. A patient could end a visit at any moment without giving a reason."],
+["Ask for something small and say how you will judge it.","Peça algo pequeno e diga como vai avaliar o resultado.","All we ask of the hospital is a locked cupboard, one hour of staff training and an eight-week trial. At the end, we would ask patients and nurses whether it helped, and if the answer were no, we would pack up our dominoes without argument. Sofia Diaz"]
+],
+"modelPt":"",
+"phrases":[
+["A proposal for...","Uma proposta de..."],
+["We propose that volunteers...","Propomos que os voluntários..."],
+["Anyone who wished could...","Quem quisesse poderia..."],
+["To protect patients, ...","Para proteger os pacientes, ..."],
+["Under no circumstances would volunteers...","Em hipótese alguma os voluntários..."],
+["All we ask of you is...","Tudo o que pedimos a vocês é..."],
+["We suggest a trial of...","Sugerimos um período de teste de..."],
+["We would judge success by...","Avaliaríamos o resultado por..."]
+],
+"correct":[
+["We suggest the volunteers to come on Mondays.",["We suggest that the volunteers come on Mondays.","We suggest the volunteers come on Mondays.","We suggest that the volunteers should come on Mondays.","We suggest the volunteers should come on Mondays.","We suggest that volunteers come on Mondays.","We suggest volunteers come on Mondays."],"Suggest não aceita alguém to do. Use suggest that alguém faça."],
+["Volunteers should never give advices about treatment.",["Volunteers should never give advice about treatment."],"Advice não tem plural."],
+["Patients may stop the visit in any moment.",["Patients may stop the visit at any moment.","Patients may stop the visit at any time."],"A expressão é at any moment ou at any time."],
+["We will count with ten volunteers.",["We will have ten volunteers.","We will count on ten volunteers.","We will have a team of ten volunteers."],"Contar com, no sentido de ter, é have. Count with não existe nesse sentido."],
+["Every volunteer must washes their hands.",["Every volunteer must wash their hands.","All volunteers must wash their hands."],"Depois de must o verbo fica na forma simples."],
+["The visits will have duration of ninety minutes.",["The visits will last ninety minutes.","The visits will last for ninety minutes.","The visits will have a duration of ninety minutes.","The visits will be ninety minutes long."],"Em inglês é mais natural dizer last; duration pede artigo."]
+],
+"change":[
+{
+"do":["Say it with I appreciate and an -ing form.","Diga com I appreciate e uma forma com -ing."],
+"items":[
+["You are considering our idea.",["I appreciate your considering our idea.","I appreciate you considering our idea."]],
+["Your nurses are giving up their time.",["I appreciate your nurses giving up their time.","I appreciate your nurses' giving up their time."]],
+["He is letting us visit.",["I appreciate his letting us visit.","I appreciate him letting us visit."]]
+]
+},
+{
+"do":["Write it as a formal rule. Start with: No volunteer may...","Escreva como regra formal. Comece com: No volunteer may..."],
+"items":[
+["Volunteers must not bring food.",["No volunteer may bring food."]],
+["Volunteers must not take photographs.",["No volunteer may take photographs."]],
+["Volunteers must not ask about a diagnosis.",["No volunteer may ask about a diagnosis."]]
+]
+}
+],
+"plan":[
+["Who would be visited, and what do they lack?","Quem receberia as visitas, e o que falta a essas pessoas?"],
+["What would happen in one visit, from start to finish?","O que aconteceria numa visita, do começo ao fim?"],
+["What could go wrong, and which rule would prevent it?","O que pode dar errado, e que regra evitaria isso?"],
+["What does it cost the place, and how will you know it works?","O que custa para a instituição, e como saber se funciona?"]
+],
+"task":["Propose a volunteer visiting program for a care home or a school near you. Say why it is needed, how it works and which rules protect the people visited.","Proponha um programa de visitas voluntárias para um lar de idosos ou uma escola perto de você. Diga por que é necessário, como funciona e que regras protegem quem é visitado."],
+"length":[220,300],
+"use":["propose","would","anyone","volunteers","trial"],
+"check":[
+["Could a manager say yes after one reading?","Um gestor conseguiria aprovar depois de uma leitura?"],
+["Is the need shown by one real detail?","A necessidade aparece num detalhe concreto?"],
+["Can the people visited say no easily?","Quem é visitado consegue dizer não com facilidade?"],
+["Are the rules specific about health, photos and privacy?","As regras são específicas sobre saúde, fotos e privacidade?"],
+["Is there a trial period and a way to stop?","Há um período de teste e um jeito de encerrar?"]
+],
+"sample":"To Mr. Garcia, director of the Rose Street Care Home: a proposal for Garden Fridays.\n\nSeveral of your residents had gardens for most of their lives. One of them, my neighbor until last year, now tends a single plant on a windowsill and apologizes to it for the light. The raised beds behind your building, meanwhile, grow nothing but a very confident thistle.\n\nWe propose that six volunteers from our high school, always with one adult, spend Friday afternoons from three to four planting those beds with any resident who would like to join in. The residents would decide what is grown. We would do the digging and be told that we were doing it wrong.\n\nTo protect everyone, volunteers would sign in at the front desk, wear gloves, stay away when ill and never lift or move a resident, which is work for your staff. Nobody would be photographed without written permission, from the person or from whoever is legally entitled to give it. Anyone could come out just to watch, or go in halfway through, with no questions asked. A nurse would have the last word on who may be outdoors on a given day.\n\nWe would need your permission, an outside tap and an hour of training. Seeds and tools are already promised by a local store. We suggest a trial from March to June, after which residents and staff would decide whether we return. If the only result is tomatoes, we will still call that a success.\n\nKaren Martin",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Three minutes with the doctor","Três minutos com a médica"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["In a hospital corridor, Dr. Nair stops between patients to talk about your grandmother.","No corredor do hospital, a Dra. Nair para entre um paciente e outro para falar da sua avó."],
+"goal":["Understand the treatment, check what she means and find out who decides.","Entenda o tratamento, confirme o que ela quer dizer e descubra quem decide."],
+"swap":["Say you only have three minutes. Ask what they know about their grandmother.","Say she's stable but still in some danger, so you're watching her.","Say nothing is worse, but her heartbeat worries you. Mention a possible procedure.","Say the procedure and waiting both have risks. Waiting worries you slightly more.","Agree, say few people sum up so well, and ask their main worry.","Say you'll watch for that. Some relatives want the procedure today, and you'd like to start.","Say she decides, since she understood this morning and asked for glasses and lipstick.","Agree. Tell them to come at four, sit in her view and let her answer.","Promise to answer that properly at four. Leave, saying she's well looked after."],
+"turns":[
+["Hello. I've got about three minutes, I'm sorry. You're here about your grandmother. What have you understood so far?","",["Say briefly what you've heard and what's unclear.",""],"I know she collapsed and that her heart's involved. What I can't work out is how serious it is.",""],
+["Right. I'd call her stable, which isn't the same as out of the woods. We're keeping her under observation.","",["Ask what she means by stable in this case.",""],"When you say stable, do you mean she's getting better, or just that she isn't getting worse?",""],
+["Nothing's got worse since last night. Her heart rhythm still bothers me, though. There's a procedure we could offer.","",["Ask about the risks and the alternatives.",""],"What would it involve for someone her age? And what happens if you don't do it?",""],
+["At her age any procedure carries some risk. Waiting carries risk too. If anything, waiting worries me a touch more.","",["Put it in your own words to check you've got it.",""],"So let me check: neither option is completely safe, but you'd lean towards doing something. Is that fair?",""],
+["That's a fair summary. You'd be surprised how rarely I get one. What's worrying you most?","",["Share one concern.",""],"That she'll be frightened and won't admit it. She'd tell you she's fine with her arm falling off.",""],
+["Understandable, and we can watch for that. Some of your relatives want me to go ahead today, so I'd like to get moving.","",["Ask who actually has the right to decide.",""],"Before you do, can I ask whose decision this is? Is it theirs, or is it still hers?",""],
+["It's hers, as long as she can follow what we're saying, and this morning she could. She asked for her glasses and her lipstick.","",["Ask to be there and how you can help.",""],"That's her all over. Could I be there when you explain it, and is there anything useful I can do?",""],
+["Yes, come at four. Sit where she can see you. And please don't answer for her.","",["Agree, and ask one last question.",""],"I'll bite my tongue. One last thing: is there anything we shouldn't mention in front of her?",""]
+],
+"end":["Good question, and one I'd rather answer properly at four. I have to run. She's in good hands.",""]
+},
+{
+"title":["Don't tell my mom","Não conte pra minha mãe"],
+"partner":"leo",
+"name":"Leo",
+"place":["Leo's helping on a school trip. He video calls you, holding one arm carefully out of sight.","Leo está ajudando num passeio da escola. Ele te liga por vídeo, escondendo um braço com cuidado."],
+"goal":["Get him to tell his family and help him find the words.","Convença-o a contar para a família e ajude-o a achar as palavras."],
+"swap":["Ask if your mom could notice your arm on video. Say there's no reason.","Confess falling from a wall. Your wrist is cracked: six weeks in a cast.","Say she'd drive four hours tonight. After hard months, she doesn't need that.","Suggest long sleeves, since she doesn't check you. Then admit she does.","Admit they're right. Worry she'll hear wrist and imagine something far more serious.","Ask what to do when she grabs her car keys to come.","Accept that. Worry your voice will shake, since you've hidden the pain all day.","Say you'll call now, but ask to hear the opening words again.","Call your mom, say you're fine, and tell her not to get the keys."],
+"turns":[
+["Hey! Quick one. If I video called my mom from this angle, she couldn't tell anything about my arm, right? Asking for no reason.","",["Ask what's happened to his arm.",""],"That's a very specific reason for no reason. What have you done to it, Leo?",""],
+["I fell off a wall. A low wall. Medium. The nurse says my wrist's cracked, and I get a cast for six weeks.","",["Sympathize, and ask why he'd hide it.",""],"Ouch, I'm sorry, that's rotten luck. But why on earth wouldn't you tell her?",""],
+["Because she'll drive four hours tonight, in the dark, to look at it. She's had a rough few months. She doesn't need this.","",["Recognize his motive, but point out a problem.",""],"I get that you're protecting her. The trouble is, you can't hide a cast, and then she's lost your word as well.",""],
+["I'd wear long sleeves. It isn't as if she inspects me. Okay. She does inspect me.","",["Spell out what it'll cost him if she finds out later.",""],"And when she does, she won't be upset about the wrist. She'll be upset that you thought you had to lie.",""],
+["Ugh. You're annoyingly reasonable. Say I tell her. She'll hear the word 'wrist' and jump straight to 'coma'.","",["Suggest how to open the conversation.",""],"Open with the good news before the news. 'I'm fine, I'm talking to you, and nothing's wrong with my head.'",""],
+["And when she says she's getting in the car? Because she will. The keys will be in her hand.","",["Give him a reply that might keep her at home.",""],"Tell her you're being looked after, send a photo and ask her to drive over on Saturday, in daylight.",""],
+["Okay, that I can say. What if my voice goes all funny, though? It really hurts, and I've been pretending all day.","",["Reassure him.",""],"Then it goes funny. She's your mom, not an audience. You're allowed to sound like it hurts.",""],
+["Fine. I'm calling. Before I do, give me that first sentence one more time.","",["Give him the opening sentence again.",""],"'Mom, I'm completely all right, but I want you to hear something from me before anybody else tells you.'",""]
+],
+"end":["Okay. Here goes. Mom? Hi! First of all, I'm totally fine, and second of all, do not get your keys.",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you go to the doctor, or wait for it to go away?","","I wait, I look it up, I convince myself it's something rare, and then I go and it's a pulled muscle.",""],
+["Are you a good patient when you're ill?","","Dreadful. I want to be left completely alone and also checked on every ten minutes with soup.",""],
+["Would you want to know everything, however bad?","","I think so, but not all at once. Give me one fact, let me sit down, then give me the next.",""],
+["Who's the person you'd call from a hospital bed?","","Not my mother, not first. My neighbor, who'd bring a phone charger and ask questions later.",""],
+["What actually cheers you up when you're feeling rough?","","Somebody telling me ordinary gossip as if nothing's the matter. Sympathy just makes me feel worse.",""],
+["Have you ever broken anything?","","A toe, on the leg of a bed. It was agony, and there's no dignified way to tell that story.",""],
+["Could you work in a hospital?","","I'd manage the talking and the fetching. One look at a needle, though, and they'd be picking me up off the floor.",""],
+["What healthy habit have you actually managed to keep?","","Walking after supper. It started as a truce with my knees and now I miss it if it rains.",""]
+],
+"talk":{
+"topic":["The day somebody had to have the last word on a treatment","O dia em que alguém teve que dar a palavra final sobre um tratamento"],
+"points":[
+["Who was ill and what was offered","Quem estava doente e o que ofereceram"],
+["What each person wanted","O que cada um queria"],
+["Who decided, and how","Quem decidiu e como"],
+["Who you think should have the last word","Quem você acha que deveria ter a palavra final"]
+],
+"useful":[
+["It was touch and go.","Ficou por um fio."],
+["Everybody had an opinion.","Todo mundo tinha uma opinião."],
+["It wasn't our call to make.","A decisão não era nossa."],
+["If anything, ...","Pelo contrário, ..."],
+["When it comes down to it...","No fim das contas..."]
+],
+"model":"I'm Laura, I'm twenty-six, and last year my gran needed a new hip. She's eighty-seven. The surgeon said it could go either way, and the family held a sort of summit in her kitchen. My uncle was against it, at her age. My mom was for it, loudly. I'd read four articles and thought I was practically a physician. And Gran sat there shelling beans while we discussed her in the third person. After about an hour she asked, \"Will I be able to get down the back steps?\" Not one of us had thought to ask the surgeon that. We'd asked about survival rates. She didn't care about the rates, she cared about her tomatoes, which are at the bottom of those steps. So she called him herself, got her answer and booked it. She's had the operation, she grumbles, she gardens. I still think families should talk. We should just listen a little before we start.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Your friend is away, and their pet has had an accident. You have to phone and tell them gently.",
+"pt":"Seu amigo está viajando e o bichinho dele sofreu um acidente. Você precisa ligar e contar com cuidado.",
+"ask":["Hey! Why are you calling? Is something wrong?","Is Biscuit going to be okay?","Was it my fault for leaving?"],
+"model":"Hi, are you somewhere you can sit for a minute? I'm afraid there's been an accident with Biscuit. He's alive. He fell from the balcony wall, and my mom took him straight to the vet. I'll be candid: his back leg is broken and he isn't doing as well as we'd hoped this morning. The vet thinks he'll pull through, though. He's young and pretty resilient. No, it wasn't your fault. You left him with food, water and three of us. I know it's gut-wrenching to be far away. I'll send you a photo tonight to ease your mind, and I'll call the moment I hear anything. Do you want to tell your parents, or should I?"
+},
+"adult":{
+"task":"You have to tell a coworker who is traveling that a colleague they're close to is in the hospital.",
+"pt":"Você precisa contar a um colega que está viajando que um amigo do trabalho está internado.",
+"ask":["Hi! You sound serious. What's happened?","How bad is it? Be honest with me.","Should I fly back tonight?"],
+"model":"Are you free to talk for a few minutes? I'm afraid there's been some news about Paulo. He was taken to the hospital this morning with chest pain. He's awake, and he's in good hands. I'll be candid, because you'd want me to: it was his heart, and the doctors say the next two days matter. He isn't out of danger, but they expect him to recover. His wife is with him. As for flying back, I wouldn't decide tonight. He's frail and they're only letting family in. I know you're putting on a brave face. I'm a bit at a loss for words myself. Let me call you at eight with whatever she tells me."
+},
+"role":["someone with difficult news","a friend who is far away","tell the news clearly and kindly, then offer help"]
+},
+"write":["Write a short message to a friend whose grandmother has passed away.","Escreva uma mensagem curta para um amigo cuja avó faleceu.","Dear Sam, I heard this morning that your grandmother has passed away, and I'm so sorry. Words fail me a little, so I'll tell you what I remember. She gave me soup when I was under the weather and then told me my haircut was a mistake. She was right about both. I know you've been holding it all together for your mother. You don't need to do that with me. I won't ask how you are every five minutes. I'll come by on Thursday with food in a dish I don't need back, and I can walk the dog, sit quietly or talk about nothing. Please give your family my condolences. With love, Ana."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"The ribbon",
+"voice":"nina",
+"sofar":["Anni admits nothing and wants no money. All she asks is that Helena burn every letter, including the note in which Rosa says that it was her.","Anni não admite nada e não quer dinheiro. Só pede que Helena queime todas as cartas, inclusive o bilhete em que Rosa diz que foi ela."],
+"text":[
+["I didn't burn anything. I didn't refuse, either. I let the question lie, which is something I advise clients never to do, and for two weeks nothing happened except that the village emptied a little more. The school lost its windows. The Hoffmanns left with their furniture roped to a truck and a canary on somebody's knee. At night there were fewer lights.",""],
+["I got on with my life. The manual went off to the client, who sent it back with a query about whether a plate could be said to be \"nesting.\" Rafael brought forms. Cida and I disputed the ownership of a ladder. Sergio drove to Londrina and back twice, and each time returned with less hair.",""],
+["There was still the light across the river. I'd fallen into the habit of looking for it around nine, while the stove ticked. I never answered it with my own. I want that understood. I merely happened to be standing at the window, with the lamp some distance away, noting that hers was on.",""],
+["On the eighth of July it was on at nine, and it was still on at seven the next morning, small and yellow and silly against the daylight.",""],
+["I mentioned it to Cida over the fence, lightly, as a curiosity. She put down the corn. She shaded her eyes and looked, not at the lamp but above it. \"No smoke,\" she said. It was four degrees out. In a house with a wood stove, in July, at seven in the morning, there's smoke, or there's something very wrong.",""],
+["Rafael had the boat in the water in five minutes, in his pajamas and both jackets. Cida came with us and sat in the middle like a sack of cement. None of us said what we thought. Rafael said, several times, that it was probably totally fine.",""],
+["It was the longest six minutes I've spent on water. The fog was so thick that Rafael steered by his phone, and twice the phone thought we were in a field. Cida held the egg basket on her knees. It was not a Friday. There were no eggs in it. She'd picked it up, I suppose, without looking.",""],
+["Minister met us halfway down the path, which frightened me more than anything, because it meant that he had walked. The door wasn't locked. She was on the floor between the bed and the stove, in the cardigan, with the hat box open beside her and paper everywhere. Her breathing sounded like someone dragging a chair.",""],
+["\"Anni,\" I said. I got down on the floor. \"Dona Anni. It's Helena.\"",""],
+["She opened her eyes, looked straight at me, and asked in German whether the bees had been shut up.",""],
+["The bees had been dead for twenty years. I told her they were shut up.",""],
+["The paper on the floor was in my grandmother's printing, sheet after sheet of it, torn from grocery notebooks, with the blue squares. I knew what they were before I'd let myself look. These were the answers. She had kept every one. I gathered them up without reading them, which was one of the harder things I've done that year, put them back in the hat box, tied the string and set it by the door to take home, out of harm's way.",""],
+["The other thing on the floor was a tin, the little pastille tin from the basket. So Cida had been on Friday. The tin lay open by Anni's hand, and in it was a newspaper cutting with nothing on it but the date the gates would close, ringed twice in red pencil.",""],
+["The clinic in Porto Alto has seven beds, one doctor on weekdays and a television that can't be turned off, because the remote control left with a patient in April. Dr. Amaral was a brisk woman of forty with wet hair. She listened to Anni's chest for a long time. \"Pneumonia,\" she said. \"Both sides. At this age, I don't promise anything. The next two nights will tell us. Are you family?\"",""],
+["I considered the question in all its aspects. \"Neighbor,\" I said.",""],
+["An hour later a nurse called Jessica came to find me in the corridor. \"Your neighbor's saying something, and it sounds important, and none of us can get a word of it. She had Portuguese in the ambulance. It's gone.\"",""],
+["This happens. I've read about it, and I've seen it once, in a court. A person learns a second language and lives in it for eighty years, and then a fever comes and takes the top floor off the house, and there's the first one underneath, perfectly preserved. So the woman who didn't speak that could now speak nothing else, and in the whole of the municipality there was one person who could follow her.",""],
+["There are rules for interpreting by a bedside. You say what the patient says, all of it, in the first person, and you add nothing. You don't tidy up. If she says something foolish, you're foolish to exactly the same degree. I explained this to Jessica, who said that was great, and could I ask where it hurt.",""],
+["\"My side hurts,\" I said, for Anni. \"The dog is to have the rice and not the bones. My side. Who is that woman with wet hair? I'm not paying her.\"",""],
+["It went on like that all day. I swallowed nothing and improved nothing. \"Take that needle out, you goose.\" \"Mother, the bread's catching.\" \"It's too hot in this kitchen.\" Jessica took her pulse and her temperature, wrote things on a chart and called me \"hon.\" Sergio came at five with a thermos of soup and reported that Minister had moved into our house and eaten a slipper.",""],
+["My cousin stood at the end of the bed for some minutes, holding the thermos. He had only seen her as a name on a problem. She was about the size of a ten-year-old under the sheet, and her hands on top of it were enormous, all knuckle, brown to the wrist. \"She's very small,\" he said, in an accusing tone, and left the soup.",""],
+["He stayed longer than he meant to. When she muttered and pulled at the sheet, he tucked it back, clumsily, the way you'd cover a display of cough drops. \"Does she have anybody?\" he asked. I said she had a dog. He thought about that all the way to the door.",""],
+["I sent him home. I had the night shift, a plastic chair and, on the television, a man selling knives. Around midnight her temperature went up again. Jessica put a cold cloth on her forehead and went to see to an old gentleman down the hall who kept getting up to close a gate.",""],
+["Anni began to move her head from side to side. \"They've come in their boots,\" she said. I looked around for the nurse, out of habit, and found that there was nobody to say it to, so I didn't say it. I simply sat there and understood it, which is a very different job.",""],
+["\"They've got the books. They're lifting the floor. Why have they got Papa's suspenders in their hands? Put your suspenders on, Papa, you'll catch cold.\"",""],
+["After that she was quiet for so long that I leaned over to check that the sheet was still rising. When she spoke again her voice had changed. It was lighter and faster, a child's, and it had the flat farm sounds of the note with the blue squares, only quick.",""],
+["\"Rosa,\" she said. \"Put down the pot. You've been drying that pot forever. Why are you looking at me? Don't look at me.\"",""],
+["Her eyes opened. She found my face, or somebody's face with my chin on it, and her hand came across the sheet and closed on my wrist. I've had handshakes from engineers that were nothing compared with it.",""],
+["\"Rosa,\" she said. \"Don't tell.\"",""],
+["\"I'm not Rosa. It's Helena.\"",""],
+["It made no impression whatever. I tried it again in my best German, the kind with all the endings on, and she winced at it and held on tighter. \"Don't tell,\" she said. \"Please. Please, sister. I'll give you anything. You can have my blue comb.\"",""],
+["What was I supposed to do? A translator is a window. She was frightened, her pulse was racing under the clip on her finger, and the machine had started to complain. There was exactly one person she would believe, and that person had been dead for three winters.",""],
+["\"I won't,\" I said. I said it the way it was spelled on the grocery paper, with no endings at all, the way you'd say it across a kitchen. It came out of my mouth as though it had been waiting there since before my lessons. \"Isch saa nix.\" I'll say nothing.",""],
+["Her whole face let go. The machine settled down. \"Promise,\" she said, with her eyes shut.",""],
+["\"I promise.\"",""],
+["Jessica came back, checked the numbers and was pleased with them. She patted my shoulder. \"Whatever you said to her, it did the trick,\" she said. \"She was saying something as I came in. Anything for the chart?\"",""],
+["Interpreters take a kind of oath. You render everything. Jessica was the nurse, and she'd asked.",""],
+["It was nearly the last thing Anni said before she sank into real sleep, and I'd heard every word of it, clearly, and there was no other way to take it. \"Don't tell Mama,\" she had murmured, smiling a little, \"about my ribbon.\"",""],
+["\"No,\" I told the nurse. \"Nothing for the chart.\"",""]
+],
+"words":[
+["shaded her eyes","protegeu os olhos com a mão","held a hand above her eyes to see better in strong light"],
+["brisk","ágil, despachado","quick, practical and not wasting time"],
+["municipality","município","a town or area with its own local government"],
+["chart","prontuário","the paper where nurses and doctors record a patient's information"],
+["knuckle","nó dos dedos","one of the joints where your fingers bend"],
+["render","traduzir, reproduzir","say or write something again in another language"]
+],
+"quiz":[
+["What tells Cida that something is wrong?",["There's no smoke coming from the house on a cold morning","The lamp across the river has not been lit all night","The dog has been barking on the bank since early morning"],"O que mostra à Cida que há algo errado?",4],
+["Why is Helena needed at the clinic?",["The fever has left Anni able to speak only German","The doctor needs a relative to sign the papers","Anni refuses to talk to anyone she doesn't know"],"Por que a Helena é necessária na clínica?",16],
+["What changes in Sergio when he sees Anni?",["She stops being just a problem to him and becomes a person","He becomes afraid that she will ask him for money","He realizes that she looks exactly like their grandmother"],"O que muda no Sergio quando ele vê a Anni?",20],
+["Why does Helena answer in the old kitchen German?",["Anni will only be calmed by a voice she can believe","Helena has forgotten the correct form of the words","The nurse has asked her to speak as simply as she can"],"Por que a Helena responde no alemão antigo de cozinha?",31],
+["What does Helena do when the nurse asks what Anni said?",["She breaks her professional rule and hides what she heard","She translates the sentence faithfully and leaves the room","She explains that the word has two possible meanings"],"O que a Helena faz quando a enfermeira pergunta o que a Anni disse?",38]
+],
+"next":["Who was Anni afraid Rosa would tell, and what would she have told?","Para quem a Anni tinha medo de que a Rosa contasse, e o que ela contaria?"]
+}
 }

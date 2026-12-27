@@ -1,7 +1,7 @@
 """The people of the course. Ming-3.0-tts reads for them, many lines at the same time on the graphics card.
-Nina, Grace and George are voices that come with Ming. Leo, Arthur, Clara and Tico are invented: nobody's real voice (samples in make/voices). Max is Leo's voice turned into a robot."""
+Nina, Grace and George are voices that come with Ming. Leo, Arthur, Clara, Maya, Sam, Walter, Priya, Kate, Rosa, Tico and the two children (Bia and Lucas) are invented: nobody's real voice (samples in make/voices). Max is Leo's voice turned into a robot. Arthur is 78; "arthur-young" is his voice on the tape of 1987."""
 import os, subprocess, sys, tempfile
-import numpy as np, torch
+import torch
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.environ.get('MING', os.path.expanduser('~/Ming-3.0-tts')))
 from loguru import logger; logger.remove()
 from huggingface_hub import snapshot_download
@@ -11,7 +11,16 @@ STEP = .08   # seconds of sound in one step
 SAMPLES = {'leo': 'Yeah, I fixed it this morning. It took me about an hour, but it runs fine now. So, do you want to grab some lunch, or are you still working?',
            'arthur': "Well, sit down, sit down. I don't get many visitors these days. It was a long time ago, but I still remember every word of that letter.",
            'clara': 'Oh, my dear, I waited a long time for that letter. But I had a good life, you know. I would not change a single day of it.',
+           'maya': "Good morning, everybody, and thanks for listening. I have a great story for you today. It's about a baker, a lost dog, and a very long night.",
+           'sam': "Hey, sorry I'm late. The traffic was crazy, and then I went to the wrong house. Twice! Anyway, here's your package. Can you sign right here?",
+           'walter': "I've been driving this bus for thirty-one years. Same street, same stops. You get to know people, you know? Some of them I saw growing up.",
+           'priya': "Please come in and sit down. So, how long have you had this cough? All right. Let me listen to your chest, and then we'll talk about what to do.",
+           'kate': "Oh, hi! Sorry, I was just making some tea. So I started at the cafe on Monday, and honestly, it's great. The people are lovely. How about you?",
+           'rosa': "Well, there you are. I made you a long time ago, from an old radio and two spoons. I looked for you for years, you know. Come here, my friend. Sit down.",
+           'girl': 'I am eight years old. I have a little brother and a big yellow dog. After school I play in the park with my friends. Do you want to come?',
+           'boy': 'I am nine years old. I have a little brother and a big yellow dog. After school I play in the park with my friends. Do you want to come?',
            'tico': 'Hello, hello! I am so happy to see you! Do you want to play with me? Look, a big yellow banana! Yummy, yummy!'}
+SAMPLES['arthur-young'] = SAMPLES['arthur']
 BUILT_IN = {'nina': 'US_Emma', 'grace': 'UK_Charlotte', 'george': 'UK_George'}; SPEED = {'slow': '慢速', 'fast': '快速'}; FEEL = {'happy': '高兴', 'sad': '悲伤', 'calm': '中性', 'surprised': '惊讶'}
 
 class Ming:

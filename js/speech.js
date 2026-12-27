@@ -1,6 +1,7 @@
 // Playing, recording, comparing and checking speech.
 const player = new Audio();
 let finish = null, mic = null, ear = null;
+let held = false; // true while the student has pressed pause
 let stops = 0, asks = 0; // they go up when the student leaves, so whatever is still waiting knows it is too late
 const off = stream => stream?.getTracks().forEach(t => t.stop());
 
@@ -10,6 +11,9 @@ export function stop() {
   finish?.(false);
   finish = null;
 }
+export const stopped = () => stops;
+// Headphones pulled out, a phone call or the pause key: the browser stops the recording and nobody would wait for its end any more.
+player.onpause = () => { if (finish && !held && player.paused && !player.ended) stop(); };
 
 // Turns the microphone off. Leaving a screen in the middle of a recording must not keep it open.
 export function release() {
@@ -24,6 +28,7 @@ export function play(src, rate = 1) {
   stop();
   return new Promise(resolve => {
     finish = resolve;
+    held = false;
     player.onended = () => { finish = null; resolve(true); };
     player.onerror = () => { finish = null; dispatchEvent(new Event('nosound')); resolve(false); };
     player.src = src.startsWith('blob:') ? src : `audio/${src}.mp3`;
@@ -32,13 +37,23 @@ export function play(src, rate = 1) {
   });
 }
 
-export async function playAll(sources, onEach = () => {}, rate = 1) {
+// For the player with pause: the recording waits where it is.
+export const pause = () => { held = true; player.pause(); };
+export const resume = () => { held = false; return player.play().catch(() => stop()); };
+export const speed = rate => { player.playbackRate = rate; };
+// Loads a recording before it is needed, so that people in a conversation answer without a gap.
+export const fetchSound = src => { const a = new Audio(); a.preload = 'auto'; a.src = `audio/${src}.mp3`; };
+
+// Resolves false when something else is played or stopped during the wait.
+const wait = ms => new Promise(resolve => { finish = resolve; setTimeout(() => { if (finish === resolve) { finish = null; resolve(true); } }, ms); });
+
+// gap() is the pause before the next recording in milliseconds.
+export async function playAll(sources, onEach = () => {}, rate = 1, gap = () => 250) {
   for (let i = 0; i < sources.length; i++) {
     onEach(i);
+    if (sources[i + 1] && !sources[i + 1].startsWith('blob:')) fetchSound(sources[i + 1]);
+    if (i && !await wait(gap())) return false;
     if (!await play(sources[i], rate)) return false;
-    const now = stops;
-    await new Promise(r => setTimeout(r, 250));
-    if (now !== stops) return false;
   }
   return true;
 }

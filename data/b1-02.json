@@ -1,6 +1,12 @@
 {
 "id":"b1-02",
-"can":[["say how long you have known someone","dizer há quanto tempo você conhece alguém"],["talk about friends and relationships","falar de amizades e relacionamentos"],["ask follow-up questions about somebody's life","fazer mais perguntas sobre a vida de alguém"]],
+"voices":{"wa":"sam","fm":"walter"},
+"can":[
+["say how long you have known someone","dizer há quanto tempo você conhece alguém"],
+["talk about friends and relationships","falar de amizades e relacionamentos"],
+["ask follow-up questions about somebody's life","fazer mais perguntas sobre a vida de alguém"]
+],
+"first":28,
 "words":[
 ["relationship","relação, relacionamento","I have a good relationship with my parents. We talk a lot.","Tenho uma boa relação com os meus pais. A gente conversa bastante."],
 ["friendship","amizade","Our friendship started on the school bus.","Nossa amizade começou no ônibus da escola."],
@@ -29,7 +35,56 @@
 ["fall in love","se apaixonar","People often fall in love when they aren't looking.","Muita gente se apaixona quando não está procurando."],
 ["each other","um ao outro","The two friends call each other every Sunday.","As duas amigas ligam uma para a outra todo domingo."],
 ["since","desde","I've lived here since April.","Moro aqui desde abril."],
-["anyone","alguém, ninguém, qualquer um","Is anyone sitting here?","Tem alguém sentado aqui?"]
+["anyone","alguém, ninguém, qualquer um","Is anyone sitting here?","Tem alguém sentado aqui?"],
+["nephew","sobrinho","My nephew is five, and he already beats me at cards.","Meu sobrinho tem cinco anos e já ganha de mim nas cartas."],
+["gossip","fofocar, fofoca","Don't tell Aunt Rosa anything. She loves to gossip!","Não conte nada para a tia Rosa. Ela adora fofocar!"],
+["bald","careca","Grandpa is completely bald, but he still carries a comb.","O vovô é totalmente careca, mas ainda anda com um pente."],
+["look up to","admirar","I really look up to my mom: she fixes anything with tape.","Eu admiro muito minha mãe: ela conserta qualquer coisa com fita adesiva."],
+["secretly","em segredo, secretamente","Dad says he hates the dog, but he secretly buys it toys.","Meu pai diz que detesta o cachorro, mas em segredo compra brinquedos para ele."],
+["congratulate","parabenizar","Did you congratulate Laura? She finally passed her driving test!","Você parabenizou a Laura? Ela finalmente passou na prova de direção!"],
+["niece","sobrinha","My niece insists on wearing her princess dress to the dentist.","Minha sobrinha faz questão de usar o vestido de princesa no dentista."],
+["nickname","apelido","His name is Victor, but his nickname is Pancake. Don't ask.","O nome dele é Victor, mas o apelido é Panqueca. Nem pergunte."],
+["take after","puxar a (um parente)","You take after your dad: you both fall asleep during movies.","Você puxou ao seu pai: vocês dois dormem no meio do filme."],
+["encourage","incentivar","My parents encourage me to sing, but only in the shower.","Meus pais me incentivam a cantar, mas só no chuveiro."],
+["blind","cego","Our old cat is almost blind, but she always finds the fish.","Nossa gata velha está quase cega, mas sempre acha o peixe."],
+["decade","década","We haven't seen each other for a decade, and you still owe me lunch!","A gente não se vê há uma década, e você ainda me deve um almoço!"],
+["grandchild","neto ou neta","Their first grandchild was born last night, and they've taken two hundred photos.","O primeiro neto deles nasceu ontem à noite, e eles já tiraram duzentas fotos."],
+["retire","aposentar-se","When I retire, I'm going to sleep until noon every day.","Quando eu me aposentar, vou dormir até meio-dia todo santo dia."],
+["sailor","marinheiro","My uncle was a sailor, so he can tie any knot.","Meu tio era marinheiro, por isso sabe dar qualquer nó."],
+["disagree","discordar","My sisters disagree about everything, even about what color the sky is.","Minhas irmãs discordam de tudo, até da cor do céu."],
+["darling","querido, meu bem","Darling, your keys are in the fridge again.","Querido, suas chaves estão na geladeira de novo."],
+["run in the family","ser de família","Big ears run in the family. Just look at our wedding photos!","Orelha grande é de família. É só olhar nossas fotos de casamento!"],
+["apart","separados, longe um do outro","The twins can't stand being apart, not even for one class.","Os gêmeos não suportam ficar separados, nem por uma aula."],
+["retirement","aposentadoria","Grandma is enjoying her retirement: she hasn't set an alarm since June.","A vovó está curtindo a aposentadoria: não põe o despertador desde junho."],
+["buddy","parceiro, camarada","Hey, buddy, can you help me move this sofa?","Ei, parceiro, me ajuda a tirar este sofá do lugar?"],
+["get on well","dar-se bem","Do you get on well with your roommate, or do you label your yogurt?","Você costuma se dar bem com quem divide o apartamento, ou põe nome no iogurte?"],
+["affect","afetar","Will moving to another city affect our friendship?","Mudar para outra cidade vai afetar a nossa amizade?"],
+["surprising","surpreendente","No teeth, no hair: it's surprising how much the baby looks like Grandpa.","Sem dentes, sem cabelo: é surpreendente como o bebê se parece com o vovô."],
+["kindness","gentileza, bondade","I'll never forget your kindness when I was new in town.","Nunca vou esquecer a sua gentileza quando eu tinha acabado de chegar à cidade."],
+["youth","juventude","In his youth, Grandpa had long hair and played in a band.","Na juventude, o vovô tinha cabelo comprido e tocava numa banda."],
+["split","dividir (a conta)","Let's split the bill. You only had water, but that's friendship!","Vamos dividir a conta. Você só tomou água, mas amizade é isso!"],
+["grow apart","afastar-se aos poucos","We didn't have a fight. We just started to grow apart.","A gente não brigou. Só começou a se afastar aos poucos."],
+["theirs","o deles, a deles","Our dog is quiet. That barking one is theirs.","Nosso cachorro é quieto. Aquele latindo é o deles."],
+["navy","marinha","She joined the navy because she wanted to live on a ship.","Ela entrou para a marinha porque queria morar num navio."],
+["teenage","adolescente","Do you have a teenage son? Then buy more food.","Você tem um filho adolescente? Então compre mais comida."],
+["loss","perda","We were all sorry to hear about the loss of your grandfather.","Todos nós sentimos muito pela perda do seu avô."],
+["make friends","fazer amizades","It's easy to make friends at the dog park: just bring a dog.","É fácil fazer amizades no parque de cachorros: é só levar um cachorro."],
+["gentleman","cavalheiro","A real gentleman held the door for me and my twelve boxes.","Um verdadeiro cavalheiro segurou a porta para mim e minhas doze caixas."],
+["connection","ligação, conexão","There's no connection between my family and theirs, except the noise.","Não há ligação nenhuma entre a minha família e a deles, só o barulho."],
+["equally","igualmente, por igual","Mom loves us equally, but my brother got the bigger room.","A mamãe nos ama por igual, mas meu irmão ficou com o quarto maior."],
+["mean a lot to","significar muito para","Your visits mean a lot to her, even the ones at breakfast time.","Suas visitas significam muito para ela, até as na hora do café."],
+["aged","com idade de","We're looking for children aged six to ten for the school play.","Procuramos crianças com idade de seis a dez anos para a peça da escola."],
+["rid","livre (livrar-se)","I can't get rid of my cousin. He came for a weekend in May.","Não consigo me livrar do meu primo. Ele veio passar um fim de semana em maio."],
+["bother","incomodar","Sorry to bother you, but is your grandson playing drums again?","Desculpe incomodar, mas o seu neto está tocando bateria de novo?"],
+["whoever","quem quer que","Whoever ate my birthday cake has chocolate on their nose.","Quem quer que tenha comido meu bolo de aniversário está com o nariz sujo de chocolate."],
+["entire","inteiro, todo","He told his entire life story while we waited for the elevator.","Ele contou a vida inteira enquanto a gente esperava o elevador."],
+["have a lot in common","ter muito em comum","We have a lot in common: we both hate mornings and love cheese.","A gente tem muito em comum: a gente detesta acordar cedo e adora queijo."],
+["familiar","conhecido, familiar","Your face looks familiar. Were you in my third-grade class?","Seu rosto parece conhecido. Você estudou comigo no terceiro ano?"],
+["bunch","bando, monte","My cousins are a noisy bunch, but I miss them.","Meus primos são um bando de barulhentos, mas sinto falta deles."],
+["go way back","se conhecer de longa data","Oscar and I go way back: we shared crayons.","Oscar e eu nos conhecemos de longa data: a gente dividia giz de cera."],
+["tough","difícil, duro","It was tough to say goodbye when my best friend moved away.","Foi difícil me despedir quando meu melhor amigo se mudou."],
+["fall out with","brigar (e romper) com","How did you manage to fall out with your own grandmother over a game?","Como você conseguiu brigar feio com a própria avó por causa de um jogo?"],
+["wrap","embrulhar","Can you wrap this present? Mine always look like they've been in a fight.","Você pode embrulhar este presente? Os meus sempre parecem que saíram de uma briga."]
 ],
 "chunks":[
 ["How long have you known her?","Há quanto tempo você conhece ela?"],
@@ -67,12 +122,20 @@
 ["How did Grace and Priya meet?",["At school, when they were five","At a wedding in London","At the café, six years ago"],"Como a Grace e a Priya se conheceram?"],
 ["Why did Grace leave London?",["She didn't want to marry her boyfriend, and she didn't like her job.","Priya asked her to leave.","She wanted to get married in the US."],"Por que a Grace saiu de Londres?"],
 ["What is Priya's big news?",["She wants to celebrate her wedding at the café.","She has broken up with her boyfriend.","She is going to work at the café."],"Qual é a grande novidade da Priya?"]
-]},
+]
+},
 "pattern":{
 "name":"for, since and How long have you…?",
 "en":"Use have + past participle for things that started in the past and are still true. Use for with a period of time (for six years) and since with a starting point (since May).",
 "pt":"Em português a gente diz \"moro aqui há dois anos\", com o verbo no presente. Em inglês, se começou no passado e continua, use have ou has + particípio: I've lived here for two years. For é a duração (for two years) e since é o começo (since 2020, since I was a child). Para perguntar \"há quanto tempo\", use How long have you…?",
-"table":[["How long has he worked there?","Há quanto tempo ele trabalha lá?"],["I've known her for ten years.","Conheço ela há dez anos."],["I've known her since 2016.","Conheço ela desde 2016."],["He's had a girlfriend since May.","Ele tem namorada desde maio."],["They've been married for a week.","Eles estão casados há uma semana."],["We haven't argued since Friday.","A gente não discute desde sexta."]],
+"table":[
+["How long has he worked there?","Há quanto tempo ele trabalha lá?"],
+["I've known her for ten years.","Conheço ela há dez anos."],
+["I've known her since 2016.","Conheço ela desde 2016."],
+["He's had a girlfriend since May.","Ele tem namorada desde maio."],
+["They've been married for a week.","Eles estão casados há uma semana."],
+["We haven't argued since Friday.","A gente não discute desde sexta."]
+],
 "traps":[
 ["We know them for five years.","We've known them for five years.","A amizade continua, então em inglês não se usa o presente. Use have + particípio."],
 ["How long do you have your dog?","How long have you had your dog?","How long sobre algo que continua pede have + particípio: have you had."],
@@ -89,12 +152,150 @@
 ["I ___ him since we were children.",["have known","know","am knowing"]],
 ["He's been my neighbor since he ___ here.",["moved","move","moving"]],
 ["A: ___ have they been a couple? B: Since Christmas.",["How long","How much time ago","How old"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"We've been talking for two hours",
+"en":"Use have been or has been plus the -ing verb for an action that started before and is still going on. For gives the length of time: for two hours. Since gives the starting point: since Monday. With verbs like know, like and have (when it means own), use the simple form: I've known her for years.",
+"pt":"Em português usamos o presente: estou esperando desde segunda, moro aqui há dois anos. Em inglês, o presente não serve, porque a ação começou no passado: I've been waiting since Monday. For é a duração, como em há ou faz: for ten minutes. Since é o ponto de partida: since 2020, since lunch. Verbos como know e have (ter) quase nunca vão para o -ing.",
+"table":[
+["We've been talking for two hours.","Estamos conversando há duas horas."],
+["My sister has been living abroad since May.","Minha irmã mora fora desde maio."],
+["I've been waiting for you since six.","Estou te esperando desde as seis."],
+["Grandpa has been learning Italian for a year.","Meu avô está aprendendo italiano faz um ano."],
+["How long have you been playing chess?","Há quanto tempo você joga xadrez?"],
+["They haven't been getting on well lately.","Eles não andam se dando bem ultimamente."],
+["I've known my best buddy for a decade.","Conheço meu melhor amigo há uma década."]
+],
+"traps":[
+["I'm waiting here since Monday.","I've been waiting here since Monday.","O português usa estou, mas o inglês usa have been quando a ação vem desde antes."],
+["He's been working there since three years.","He's been working there for three years.","Three years é duração: for. Since pede um ponto no tempo."],
+["I've been knowing Zoe since school.","I've known Zoe since school.","Know não vai para o -ing. Use a forma simples."]
+],
+"drills":[
+["The twins ___ since breakfast, and it's almost dinner time.",["have been arguing","are arguing","argue"]],
+["My aunt has been collecting old postcards ___ twenty years.",["for","since","during"]],
+["Lucas and his cousin haven't talked ___ last Christmas.",["since","for","from"]],
+["A: How long ___ you been trying to call your mom? B: All morning!",["have","are","do"]],
+["I ___ my niece since she was a baby, so I know when she's lying.",["have known","know","have been knowing"]],
+["Your brother ___ been sitting in the car for an hour. Is he okay?",["has","is","have"]],
+["We've been looking for Grandma's other shoe ___ Tuesday.",["since","from","in"]],
+["A: You look tired. B: I've been ___ after my nephews all day.",["looking","look","looked"]],
+["How long ___ Diana had that nickname?",["has","is","does"]],
+["My parents have been married ___ a very long time.",["for","since","during"]],
+["Frank doesn't know what ___ his daughter for her birthday.",["to buy","buy","buying"]],
+["When I was a child, I ___ to be in bed by nine.",["had","must","should"]]
+],
+"change":[
+{
+"do":["Say it is still happening. Use have been or has been, with for or since.","Diga que ainda está acontecendo. Use have been ou has been, com for ou since."],
+"items":[
+["I started waiting an hour ago.",["I've been waiting for an hour.","I have been waiting for an hour."]],
+["She started studying English in March.",["She's been studying English since March.","She has been studying English since March."]],
+["They started living apart in June.",["They've been living apart since June.","They have been living apart since June."]]
+]
+},
+{
+"do":["Ask the question with How long.","Faça a pergunta com How long."],
+"items":[
+["You are learning to cook.",["How long have you been learning to cook?"]],
+["He is working in the navy.",["How long has he been working in the navy?"]],
+["They are writing to each other.",["How long have they been writing to each other?"]]
+]
+}
+],
+"oral":{
+"do":["Say that it has been going on for two hours.","Diga que isso já dura duas horas."],
+"items":[
+["Is your little sister crying?","Yes, she's been crying for two hours.","Sim, ela está chorando há duas horas."],
+["Are the neighbors singing?","Yes, they've been singing for two hours.","Sim, eles estão cantando há duas horas."],
+["Is Grandpa sleeping?","Yes, he's been sleeping for two hours.","Sim, ele está dormindo há duas horas."],
+["Are you studying?","Yes, I've been studying for two hours.","Sim, estou estudando há duas horas."],
+["Is your mom talking on the phone?","Yes, she's been talking for two hours.","Sim, ela está falando há duas horas."],
+["Are the kids playing outside?","Yes, they've been playing for two hours.","Sim, eles estão brincando há duas horas."],
+["Is it raining?","Yes, it's been raining for two hours.","Sim, está chovendo há duas horas."],
+["Are you two waiting?","Yes, we've been waiting for two hours.","Sim, estamos esperando há duas horas."]
+]
+}
+},
+{
+"name":"We text each other",
+"en":"Each other means one does it to the other: we help each other. Ourselves, yourself and themselves mean the action goes back to the same person: I taught myself. Some words always take the same small word: married to, proud of, afraid of, depend on.",
+"pt":"Nós nos amamos em inglês é We love each other: um ama o outro. We love ourselves é cada um amando a si mesmo, o que é bem diferente. Myself, yourself, himself e os outros servem quando a ação volta para a própria pessoa: I cut myself. E cuidado com as palavrinhas, porque elas não seguem o português: casado com é married to, depender de é depend on, ter medo de é afraid of.",
+"table":[
+["We text each other every night.","A gente troca mensagens toda noite."],
+["They haven't seen each other since April.","Eles não se veem desde abril."],
+["We're proud of ourselves.","Estamos orgulhosos de nós mesmos."],
+["My uncle taught himself to cook.","Meu tio aprendeu a cozinhar sozinho."],
+["Karen is married to a sailor.","A Karen é casada com um marinheiro."],
+["It depends on the weather.","Depende do tempo."],
+["My little nephew is afraid of the dark.","Meu sobrinho pequeno tem medo do escuro."]
+],
+"traps":[
+["My cousin is married with a dentist.","My cousin is married to a dentist.","Casado com é married to."],
+["It depends of my parents.","It depends on my parents.","Depender de é depend on."],
+["Ana and I have known ourselves for years.","Ana and I have known each other for years.","Uma conhece a outra: each other. Ourselves seria cada uma conhecendo a si mesma."]
+],
+"drills":[
+["Tom and Rita are best friends. They tell ___ everything.",["each other","themselves","theirselves"]],
+["I made this scarf all by ___.",["myself","me","my"]],
+["Grandma is very proud ___ her grandchildren.",["of","with","on"]],
+["My uncle has been married ___ Aunt Linda for thirty years.",["to","with","for"]],
+["Don't worry about the kids. They can look after ___.",["themselves","theirselves","them self"]],
+["A: Are you coming on Saturday? B: It depends ___ my mom.",["on","of","from"]],
+["Oscar is afraid ___ his big sister when she's hungry.",["of","with","from"]],
+["My brother and I don't look at all like ___.",["each other","ourselves","us"]],
+["Emma, you should be proud of ___. That was a great speech.",["yourself","you","yours"]],
+["We can't hear ___ in this noisy kitchen. What did you say?",["each other","one other","one and other"]],
+["The girls have been writing to each other ___ they were ten.",["since","for","during"]],
+["He lives alone, so he talks to ___ sometimes.",["himself","hisself","his self"]]
+],
+"change":[
+{
+"do":["Make one sentence with each other.","Junte em uma frase com each other."],
+"items":[
+["Sam helps Leo. Leo helps Sam.",["Sam and Leo help each other.","Leo and Sam help each other."]],
+["I call her. She calls me.",["We call each other.","She and I call each other."]],
+["Maria misses Paul. Paul misses Maria.",["Maria and Paul miss each other.","Paul and Maria miss each other."]]
+]
+},
+{
+"do":["Say it again with myself, himself or themselves. Take out without help.","Diga de novo com myself, himself ou themselves, no lugar de without help."],
+"items":[
+["I fixed the bike without help.",["I fixed the bike myself.","I fixed the bike by myself."]],
+["He painted the room without help.",["He painted the room himself.","He painted the room by himself."]],
+["They organized the party without help.",["They organized the party themselves.","They organized the party by themselves."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Yes, we ... each other.","Responda: Yes, we ... each other."],
+"items":[
+["Do you and your cousin call each other?","Yes, we call each other a lot.","Sim, a gente se liga muito."],
+["Do you and your buddy help each other?","Yes, we help each other a lot.","Sim, a gente se ajuda muito."],
+["Do you and your sister text each other?","Yes, we text each other a lot.","Sim, a gente troca muitas mensagens."],
+["Do you and your aunt visit each other?","Yes, we visit each other a lot.","Sim, a gente se visita muito."],
+["Do you and your brother bother each other?","Yes, we bother each other a lot.","Sim, a gente se enche muito."],
+["Do you and your neighbor see each other?","Yes, we see each other a lot.","Sim, a gente se vê muito."],
+["Do you and your dad disagree with each other?","Yes, we disagree with each other a lot.","Sim, a gente discorda muito um do outro."],
+["Do you and your grandpa understand each other?","Yes, we understand each other very well.","Sim, a gente se entende muito bem."]
+]
+}
+}
+],
 "sound":{
 "name":"Small words get smaller",
 "en":"For, to, of, and, from are weak and fast. The important words are loud and long.",
 "pt":"No português a gente pronuncia quase todas as sílabas com clareza. No inglês, as palavrinhas encolhem: for vira \"fer\", to vira \"tâ\", of vira \"âv\", and vira \"ân\", from vira \"frâm\". Relaxe a boca nelas e coloque a força nas palavras importantes: a CUP of TEA.",
-"pairs":[["A cup of tea.","A cup for tea."],["A letter to Sam.","A letter from Sam."],["Bread and butter.","Bread or butter."],["This is for Ann.","This is from Ann."],["Two or three.","Two to three."],["A box of chocolates.","A box for chocolates."]],
+"pairs":[
+["A cup of tea.","A cup for tea."],
+["A letter to Sam.","A letter from Sam."],
+["Bread and butter.","Bread or butter."],
+["This is for Ann.","This is from Ann."],
+["Two or three.","Two to three."],
+["A box of chocolates.","A box for chocolates."]
+],
 "say":["A slice of bread.","We've been friends for years.","We go to work and back.","It's a letter from a friend of mine.","I've wanted to talk to you and your sister for a long time."]
 },
 "story":{
@@ -113,11 +314,404 @@
 ["What has Nikos done every Sunday since then?",["He has had lunch with Maria.","He has painted the kitchen.","He has taken the dog away."],"O que o Nikos faz todo domingo desde então?"],
 ["How long have they been divorced?",["For thirty years","For twenty years","Since last month"],"Há quanto tempo eles estão divorciados?"],
 ["What happened last month?",["Nikos asked Maria to marry him again.","Maria sold her house.","They stopped having lunch."],"O que aconteceu no mês passado?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"radio call-in",
+"title":"Your oldest friend",
+"intro":["Maya's morning show on Harbor Radio has a question today: who is your oldest friend? A man calls in. Find out: what is unusual about his friendship?","O programa da manhã da Maya na Harbor Radio tem uma pergunta hoje: quem é o seu amigo mais antigo? Um homem liga. Descubra: o que essa amizade tem de diferente?"],
+"people":{"Maya":"maya","Caller":"walter"},
+"before":[
+["chess","xadrez"],
+["sailor","marinheiro"],
+["navy","marinha"],
+["postcard","cartão-postal"],
+["decade","década"]
+],
+"lines":[
+["Maya","It's eight twenty, and today we're talking about old friends. Who's on line two?","São oito e vinte, e hoje o assunto é velhos amigos. Quem está na linha dois?"],
+["Caller","Morning, Maya. It's Walter. I drive the number twelve bus.","Bom dia, Maya. É o Walter. Eu dirijo o ônibus doze."],
+["Maya","Walter! You're not calling from the bus, are you?","Walter! Você não está ligando do ônibus, está?"],
+["Caller","I've parked it. They're all listening back here. Say hello, everybody.","Estacionei. Está todo mundo ouvindo aqui atrás. Digam oi, pessoal."],
+["Maya","Hello, everybody. So, who's your oldest friend?","Oi, pessoal. Então, quem é o seu amigo mais antigo?"],
+["Caller","His name's Frank. He was a sailor. We've been playing chess for forty years.","Ele se chama Frank. Era marinheiro. A gente joga xadrez há quarenta anos."],
+["Maya","Forty years! The same game?","Quarenta anos! A mesma partida?"],
+["Caller","Not the same game. But we play by mail, so some of them feel like it.","Não a mesma. Mas a gente joga por carta, então algumas parecem."],
+["Maya","By mail? Like, paper? One move at a time?","Por carta? Tipo, papel? Um lance de cada vez?"],
+["Caller","One move on a postcard. When he was in the navy, it sometimes took two months.","Um lance num cartão-postal. Quando ele estava na marinha, às vezes levava dois meses."],
+["Caller","His ship moved, the mail got lost. You learn to be patient.","O navio mudava, a carta se perdia. A gente aprende a ter paciência."],
+["Maya","And what do you write, apart from the move?","E o que vocês escrevem, fora o lance?"],
+["Caller","At first, nothing. Then the weather. Then, one winter, I told him my wife was sick.","No começo, nada. Depois o tempo. Aí, num inverno, contei que minha mulher estava doente."],
+["Caller","He sent me three postcards in one week. No chess on any of them.","Ele me mandou três postais numa semana. Nenhum com xadrez."],
+["Maya","Oh. That's a real friend.","Ah. Isso é que é amigo."],
+["Caller","Yeah. He's also a terrible loser. He's been complaining about a game from nineteen ninety-seven.","É. Ele também não sabe perder. Até hoje reclama de uma partida de mil novecentos e noventa e sete."],
+["Maya","From nineteen ninety-seven?","De mil novecentos e noventa e sete?"],
+["Caller","He says I moved my knight twice. Four decades, and that's all he remembers.","Ele diz que mexi o cavalo duas vezes. Quatro décadas, e é só disso que ele se lembra."],
+["Maya","Does he live nearby now? Have you two seen each other lately?","Ele mora perto agora? Vocês dois têm se visto ultimamente?"],
+["Caller","Well, um, that's the thing. We haven't.","Bom, hum, aí é que está. A gente não se viu."],
+["Maya","You mean not even this year?","Quer dizer que nem este ano?"],
+["Caller","Not ever. We've never met. I got his address from a chess magazine.","Nunca. A gente nunca se encontrou. Peguei o endereço dele numa revista de xadrez."],
+["Maya","Walter, come on. Forty years, and you don't know what he looks like?","Walter, fala sério. Quarenta anos, e você não sabe como ele é?"],
+["Caller","He says he's tall. I say I've got lots of hair. Who's going to check?","Ele diz que é alto. Eu digo que tenho muito cabelo. Quem é que vai conferir?"],
+["Maya","Don't you want to meet him?","Você não quer conhecer ele?"],
+["Caller","He's asked me. He moved last year, just two hours up the coast.","Ele já me convidou. Ele se mudou ano passado e agora mora a só duas horas daqui, no litoral."],
+["Caller","I've been carrying that postcard in my pocket since June. I haven't answered.","Estou com esse postal no bolso desde junho. Não respondi."],
+["Maya","Why not? What if you go on Saturday?","Por que não? E se você for no sábado?"],
+["Caller","What if we don't have anything to say? One second. A lady back here is shouting at me.","E se a gente não tiver assunto? Um segundo. Uma senhora aqui atrás está gritando comigo."],
+["Maya","What's she saying?","O que ela está dizendo?"],
+["Caller","She says bring the chessboard. Huh. That's not stupid.","Ela diz para eu levar o tabuleiro. Hum. Até que não é má ideia."]
+],
+"gist":[
+["What is surprising about Walter's oldest friend?",["They have never met each other.","They have never played chess.","They have never liked each other."],"O que surpreende sobre o amigo mais antigo do Walter?"],
+["How does Walter feel about meeting Frank?",["He'd like to, but he's nervous.","He's sure it's going to be great.","He's angry that Frank asked him."],"Como o Walter se sente sobre encontrar o Frank?"]
+],
+"detail":[
+["Where is Walter calling from?",["from his parked bus","from a sailor's house","from the radio studio"],"De onde o Walter está ligando?",1,4],
+["How do the two friends play chess?",["by sending one move on a postcard","by saying each move on the phone","by meeting on a ship every month"],"Como os dois amigos jogam xadrez?",5,9],
+["What did Frank do when Walter's wife was sick?",["He wrote three times in a week.","He came to visit for a week.","He stopped playing for a winter."],"O que o Frank fez quando a mulher do Walter ficou doente?",11,14],
+["How did Walter first find Frank?",["in a chess magazine","in the navy","on the number twelve bus"],"Como o Walter encontrou o Frank?",18,21],
+["What happened last year?",["Frank moved closer.","Frank lost his hair.","Frank left the navy."],"O que aconteceu no ano passado?",24,26],
+["What does the lady on the bus suggest?",["taking the chessboard with him","writing one more postcard first","inviting Frank to ride the bus"],"O que a senhora do ônibus sugere?",27,30]
+],
+"catch":[
+[3,"parked it"],
+[5,"been playing"],
+[13,"sent me"],
+[18,"each other"],
+[26,"in my pocket"],
+[28,"don't have anything"]
+],
+"fast":[
+[2,"are you","ár-ia","No final da pergunta, are you vira quase uma sílaba só, fraca."],
+[3,"parked it","párk-tit","O ed de parked soa como t e gruda em it."],
+[7,"some of them","sâ-mâv-dem","Of é fraco, quase só um v, e as três palavras saem juntas."]
+],
+"talk":[
+["Who is your oldest friend, and how long have you known each other?","Quem é seu amigo mais antigo, e há quanto tempo vocês se conhecem?","My oldest friend is Julia. We've known each other since we were six. We don't go to the same school now, but we've been texting each other almost every day for years.","Minha amiga mais antiga é a Julia. A gente se conhece desde os seis anos. Não estudamos mais na mesma escola, mas trocamos mensagens quase todo dia há anos."],
+["Would you like to have a friend that you only write to? Why?","Você gostaria de ter um amigo com quem só se corresponde? Por quê?","I think so, because it's easier to say some things in writing. But after forty years I'd want to see the person. I can't wait two months for an answer, either.","Acho que sim, porque é mais fácil dizer certas coisas por escrito. Mas depois de quarenta anos eu ia querer ver a pessoa. Também não consigo esperar dois meses por uma resposta."]
+]
+},
+{
+"kind":"story at a table",
+"title":"The ugliest lamp in the world",
+"intro":["Priya and Kate are having tea after dinner. Priya starts telling a story about her sister and a present. Find out: what have the two sisters been doing for years?","Priya e Kate estão tomando chá depois do jantar. A Priya começa a contar uma história sobre a irmã dela e um presente. Descubra: o que as duas irmãs vêm fazendo há anos?"],
+"people":{"Priya":"priya","Kate":"kate"},
+"before":[
+["lamp","abajur"],
+["shade","cúpula (do abajur)"],
+["wrap","embrulhar"],
+["secretly","em segredo"],
+["get rid of","se livrar de"]
+],
+"lines":[
+["Priya","I've got a parcel from my sister in the car, and I'm scared to open it.","Tem um pacote da minha irmã no carro, e estou com medo de abrir."],
+["Kate","Scared? Why? Is it ticking?","Medo? Por quê? Está fazendo tique-taque?"],
+["Priya","No. Worse. It's probably the lamp.","Não. Pior. Provavelmente é o abajur."],
+["Kate","What lamp?","Que abajur?"],
+["Priya","When we were kids, an aunt gave us a lamp. A green ceramic fish.","Quando a gente era criança, uma tia nos deu um abajur. Um peixe verde de cerâmica."],
+["Priya","The fish is standing on its tail, and it's wearing the shade like a hat.","O peixe fica em pé sobre a cauda e usa a cúpula como chapéu."],
+["Kate","Oh, that's horrible.","Ai, que horror."],
+["Priya","And there's a light inside its mouth. It really lights up.","E tem uma luz dentro da boca. Acende de verdade."],
+["Kate","Stop it. Why didn't you just get rid of it?","Para. Por que vocês não se livraram dele?"],
+["Priya","It was a present from our aunt. She used to come and check.","Foi presente da nossa tia. Ela vinha conferir."],
+["Priya","It's horrible. We both hated it. So I wrapped it up and gave it to her.","É um horror. Nós duas detestamos. Então embrulhei e dei de presente para ela."],
+["Kate","You didn't!","Mentira!"],
+["Priya","For her birthday. And six months later, it came back for mine.","No aniversário dela. E seis meses depois ele voltou no meu."],
+["Kate","So how long have you two been doing this?","E há quanto tempo vocês fazem isso?"],
+["Priya","Thirty years. We've never said a word about it. That's the rule.","Trinta anos. Nunca falamos uma palavra sobre isso. Essa é a regra."],
+["Priya","You can't just hand it over, either. It has to be a surprise.","E também não pode simplesmente entregar. Tem que ser surpresa."],
+["Priya","So you do it secretly, when the other one isn't looking.","Então a gente faz em segredo, quando a outra não está olhando."],
+["Priya","She once hid it in my suitcase. I carried it all the way to Canada.","Uma vez ela escondeu o abajur na minha mala. Carreguei até o Canadá."],
+["Kate","Brilliant. What was your best one?","Genial. Qual foi a sua melhor jogada?"],
+["Priya","Her wedding. The waiter brought it in with the cake.","O casamento dela. O garçom trouxe junto com o bolo."],
+["Kate","At her own wedding! Was she angry?","No próprio casamento dela! Ela ficou brava?"],
+["Priya","She looked at it, she looked at me, and she said, how kind.","Ela olhou para ele, olhou para mim e disse: que gentileza."],
+["Priya","And then she took it on her honeymoon. So nobody can say she's not serious.","E depois levou na lua de mel. Ninguém pode dizer que ela não leva a sério."],
+["Kate","Wait a minute. Green fish. Standing on its tail. Has it got big yellow lips?","Espera um minuto. Peixe verde. Em pé na cauda. Ele tem uns lábios amarelos enormes?"],
+["Priya","How do you know that?","Como você sabe disso?"],
+["Kate","Because I've got one! It's been sitting in my bathroom since March.","Porque eu tenho um! Está no meu banheiro desde março."],
+["Priya","You've got the fish?","Você tem o peixe?"],
+["Kate","I bought it at a second-hand shop. Four dollars. I love him.","Comprei num brechó. Quatro dólares. Eu amo ele."],
+["Priya","Kate, listen. Is there a little piece missing on the left side?","Kate, escuta. Tem um pedacinho faltando do lado esquerdo?"],
+["Kate","No, he's perfect. Why?","Não, ele está perfeito. Por quê?"],
+["Priya","Because ours has a piece missing. So there are two of them in the world.","Porque no nosso está faltando um pedaço. Então existem dois no mundo."],
+["Kate","Do you want mine? You could send your sister both.","Quer o meu? Você podia mandar os dois para a sua irmã."],
+["Priya","Oh, Kate. I've been waiting thirty years for this. Get your keys.","Ah, Kate. Faz trinta anos que espero por isso. Pegue suas chaves."]
+],
+"gist":[
+["What have Priya and her sister been doing?",["giving each other the same ugly lamp","buying each other old lamps in shops","hiding a lamp from an angry aunt"],"O que a Priya e a irmã vêm fazendo?"],
+["Why is Priya so happy at the end?",["She can surprise her sister with two fish.","She can keep the new fish for herself.","She can sell both lamps to a shop."],"Por que a Priya fica tão feliz no final?"]
+],
+"detail":[
+["Why doesn't Priya want to open the parcel?",["She thinks the lamp is inside.","She thinks something may explode.","She thinks it's for her sister."],"Por que a Priya não quer abrir o pacote?",0,3],
+["What does the lamp look like?",["a green fish with the shade as a hat","a yellow fish with a green shade","a green lady with a very big hat"],"Como é o abajur?",4,6],
+["What is the rule of the game?",["They never talk about it.","They only use birthdays.","They send it every month."],"Qual é a regra do jogo?",12,15],
+["How did the lamp appear at the wedding?",["A waiter carried it in with the cake.","Priya hid it inside a suitcase.","An aunt wrapped it up as a present."],"Como o abajur apareceu no casamento?",18,21],
+["How did Kate get her fish?",["She bought it in a second-hand shop.","She got it from Priya's sister.","She found it in her new bathroom."],"Como a Kate conseguiu o peixe dela?",23,27],
+["How do they know it's a different lamp?",["Kate's has no missing piece.","Kate's has no yellow lips.","Kate's is a different color."],"Como elas sabem que é outro abajur?",28,30]
+],
+"catch":[
+[0,"got a"],
+[10,"gave it to"],
+[14,"about it"],
+[17,"hid it in"],
+[25,"got one"],
+[32,"waiting thirty years"]
+],
+"fast":[
+[5,"on its","ó-nits","O n de on passa para its: as duas saem como uma palavra."],
+[10,"gave it to her","guei-vit-tu-er","O h de her quase some e gave it fica grudado."],
+[14,"about it","a-bau-rit","O t entre vogais vira um som rápido, como o r de caro."]
+],
+"talk":[
+["What is the strangest or ugliest present you've ever got?","Qual foi o presente mais estranho ou mais feio que você já ganhou?","My uncle gave me a pair of socks with his own face on them. I've never worn them, but I can't get rid of them because he always asks about them.","Meu tio me deu um par de meias com a cara dele. Nunca usei, mas não posso me livrar delas porque ele sempre pergunta."],
+["Is there a joke or a habit that only your family understands?","Tem alguma piada ou costume que só a sua família entende?","Yes. When somebody burns the rice, we all say it's a new recipe. My grandmother started it years ago, and now even my little nephew says it, although he can't cook.","Tem. Quando alguém queima o arroz, todo mundo diz que é uma receita nova. Minha avó começou anos atrás, e agora até meu sobrinho pequeno fala, mesmo sem saber cozinhar."]
+]
+}
+],
+"reading":{
+"kind":"diary",
+"title":"Who is the favorite?",
+"voice":"nina",
+"text":[
+["Monday. Dear diary, Grandpa has been cooking since seven o'clock this morning, and Grandma has been opening windows since five past seven. He retired in March, after thirty-five years at a bank. At first he just sat in his armchair and looked at the wall. Then he found a cooking channel.","Segunda. Querido diário, o vovô está cozinhando desde as sete da manhã, e a vovó está abrindo janelas desde as sete e cinco. Ele se aposentou em março, depois de trinta e cinco anos num banco. No começo ele só ficava sentado na poltrona olhando para a parede. Aí descobriu um canal de culinária."],
+["He has been learning for four months now, and he's very serious about it. He takes notes in a green notebook that nobody is allowed to touch. His fish stew is really good. His bread could break a window.","Faz quatro meses que ele está aprendendo, e leva isso muito a sério. Ele faz anotações num caderno verde em que ninguém pode encostar. A moqueca dele é muito boa. Com o pão dele dá para quebrar uma janela."],
+["Wednesday. Marco came for lunch. Marco is my cousin, he's sixteen, and we've known each other all our lives, which is the problem. Grandpa put a plate in front of him and said, \"Here you are, champion.\" Then he gave me mine and said nothing. Nothing!","Quarta. O Marco veio almoçar. O Marco é meu primo, tem dezesseis anos, e a gente se conhece desde sempre, e esse é o problema. O vovô pôs um prato na frente dele e disse: \"Aqui está, campeão.\" Depois me deu o meu e não disse nada. Nada!"],
+["After lunch I told Marco that it didn't mean anything. He told me that it meant everything. He said, \"Face it, Sofia. I'm the favorite. I look like him, I laugh like him, and I ate two plates.\" So I ate three. I've been lying on the sofa for two hours, and I'm not proud of myself.","Depois do almoço, eu disse ao Marco que aquilo não queria dizer nada. Ele disse que queria dizer tudo. Ele falou: \"Aceita, Sofia. Eu sou o preferido. Eu pareço com ele, dou risada igual a ele, e comi dois pratos.\" Então eu comi três. Estou deitada no sofá há duas horas, e não estou orgulhosa de mim."],
+["Friday. It's war. Marco has been washing the dishes. Marco! That boy has never washed a spoon in his entire life. I've been listening to Grandpa's old bank stories, even the one about the lost key, which I've heard about fifty times. We aren't talking to each other. Grandma says we're both being silly, and that Grandpa has noticed nothing except the clean dishes.","Sexta. É guerra. O Marco anda lavando a louça. O Marco! Aquele menino nunca lavou uma colher na vida inteira. Eu ando ouvindo as velhas histórias de banco do vovô, até a da chave perdida, que já ouvi umas cinquenta vezes. Não estamos nos falando. A vovó diz que nós dois estamos sendo bobos, e que o vovô não reparou em nada além da louça limpa."],
+["Saturday night. Something happened. Grandpa went to the market and left the green notebook on the table. Marco looked at me. I looked at Marco. It was the first time we'd agreed all week. \"We can't,\" I said. \"It's private.\" \"You're right,\" he said, and he opened it. I'm sorry to say that I didn't try very hard to stop him.","Sábado à noite. Aconteceu uma coisa. O vovô foi à feira e deixou o caderno verde em cima da mesa. O Marco olhou para mim. Eu olhei para o Marco. Foi a primeira vez na semana que a gente concordou. \"Não podemos\", eu disse. \"É particular.\" \"Tem razão\", ele falou, e abriu. Sinto dizer que não me esforcei muito para impedir."],
+["There's a page for each of us. Mine says, \"Sofia. Hates onion but is too polite to tell me. Cut it very small.\" I've been hiding onion under my rice since April! Marco's page says, \"Says he loves chili. Then he cries. Use half.\"","Tem uma página para cada um de nós. A minha diz: \"Sofia. Detesta cebola, mas é educada demais para me contar. Cortar bem pequenininha.\" Eu estou escondendo cebola embaixo do arroz desde abril! A página do Marco diz: \"Diz que adora pimenta. Depois chora. Usar metade.\""],
+["Then we found the first page. It has a red heart on it, and it says, \"Teresa. Says everything needs more salt. She has been saying this for forty-six years. She is usually right.\"","Aí achamos a primeira página. Tem um coração vermelho, e diz: \"Teresa. Diz que tudo precisa de mais sal. Ela diz isso há quarenta e seis anos. Geralmente tem razão.\""],
+["Teresa is Grandma. So that's it. Neither of us is the favorite. Marco and I are friends again, and we've decided to fight her together.","Teresa é a vovó. Então é isso. Nenhum de nós dois é o preferido. O Marco e eu somos amigos de novo e decidimos enfrentar a vovó juntos."]
+],
+"before":[
+["retire","aposentar-se"],
+["armchair","poltrona"],
+["notebook","caderno"],
+["fish stew","moqueca, ensopado de peixe"],
+["favorite","preferido"],
+["onion","cebola"]
+],
+"gist":[
+["What is this diary mainly about?",["Two cousins who want to be number one","A grandfather who wants to open a restaurant","A grandmother who is learning how to cook"],"Sobre o que é principalmente este diário?"],
+["What do the cousins find out at the end?",["Grandpa knows them well, but Grandma comes first.","Grandpa likes Marco more than he likes Sofia.","Grandpa doesn't care what his family likes to eat."],"O que os primos descobrem no final?"]
+],
+"detail":[
+["What did Grandpa do in his first weeks without work?",["Very little, sitting in a chair","A lot of cooking for the family","Long walks to the market"],"O que o vovô fazia nas primeiras semanas sem trabalhar?",0],
+["What does Sofia mean when she says his bread could break a window?",["It is extremely hard.","It is extremely good.","It is extremely big."],"O que a Sofia quer dizer quando fala que com o pão dele dá para quebrar uma janela?",1],
+["Why is Sofia hurt on Wednesday?",["Only her cousin gets a kind word.","Her cousin gets a bigger plate of food.","Her grandfather forgets to give her lunch."],"Por que a Sofia fica magoada na quarta?",2],
+["Why does Sofia feel bad on the sofa?",["She ate too much to win an argument.","She said something rude to her cousin.","She had to wash all the dirty dishes."],"Por que a Sofia se sente mal no sofá?",3],
+["What is strange about Marco on Friday?",["He is doing a job he never does.","He is telling stories about a bank.","He is talking to Sofia all the time."],"O que há de estranho no Marco na sexta?",4],
+["How does Grandpa deal with Sofia and onion, without telling her?",["He makes the pieces tiny.","He leaves the onion out.","He puts rice on top of it."],"Como o vovô lida com a Sofia e a cebola, sem contar a ela?",6],
+["In the last paragraph, who does \"her\" mean?",["Teresa","Sofia","the cook on the channel"],"No último parágrafo, a quem se refere \"her\"?",8]
+],
+"truth":[
+["Grandpa worked at the same bank for more than thirty years.","O vovô trabalhou num banco por mais de trinta anos.","true","O texto diz: after thirty-five years at a bank."],
+["Sofia is older than Marco.","A Sofia é mais velha que o Marco.","not said","Sabemos que o Marco tem dezesseis anos, mas não a idade dela."],
+["Sofia enjoys hearing the story about the key.","A Sofia adora ouvir a história da chave.","false","Ela já ouviu umas cinquenta vezes e só escuta para ganhar pontos."],
+["Grandpa believes that Marco really likes spicy food.","O vovô acredita que o Marco gosta mesmo de comida apimentada.","false","Ele anota que o Marco chora e que deve usar só metade."],
+["Grandpa and Teresa have been together for a very long time.","O vovô e a Teresa estão juntos há muito tempo.","true","Ela diz a mesma coisa há quarenta e seis anos."]
+],
+"guess":[
+["serious",1,["not doing it just for fun","feeling very unhappy","not sure what to do"]],
+["entire",4,["whole, complete","young, early","boring, dull"]],
+["polite",6,["careful not to hurt people's feelings","always very hungry at meals","quick to say what is wrong"]],
+["hiding",6,["putting it where nobody can see it","cutting it into very small pieces","eating it before everything else"]]
+],
+"talk":[
+["Who in your family has started doing something new?","Quem na sua família começou a fazer algo novo?","My aunt has been learning to dance since last year. At first she was shy, but now she practices in the kitchen every evening. We're all proud of her, although the dog isn't very happy.","Minha tia está aprendendo a dançar desde o ano passado. No começo ela tinha vergonha, mas agora treina na cozinha toda noite. Todos temos orgulho dela, embora o cachorro não esteja muito contente."],
+["Do you have a cousin or a friend you compete with?","Você tem um primo ou amigo com quem compete?","Yes, my best friend. We've been playing the same video game for two years, and neither of us likes losing. We argue a lot, but we always make friends again before the weekend is over.","Tenho, meu melhor amigo. Jogamos o mesmo videogame há dois anos, e nenhum de nós gosta de perder. Brigamos muito, mas sempre fazemos as pazes antes de o fim de semana acabar."]
+]
+},
+"writing":{
+"kind":"message",
+"title":["A new baby in the family","Um bebê novo na família"],
+"situation":["Daniel hears that his cousin Paula has had a baby. They haven't seen each other for five years, so he sends her a message.","O Daniel fica sabendo que a prima Paula teve um bebê. Faz cinco anos que eles não se veem, então ele manda uma mensagem."],
+"model":[
+["Congratulate first, with feeling.","Comece dando os parabéns, com carinho.","Paula! Aunt Rosa has just told me the news. Congratulations to you and Victor on your baby girl! I'm so happy for you."],
+["Say something about the time that has passed.","Fale do tempo que passou.","I can't believe we haven't seen each other for five years. The last time, you were dancing at Grandpa's party and you lost a shoe."],
+["Ask about the baby and the parents.","Pergunte sobre o bebê e os pais.","How are you all doing? Are you getting any sleep? Who does she take after? I hope she has your smile and not our family nose."],
+["Give some short news about you.","Conte uma novidade curta sobre você.","I've been living in Santos since March, so I'm only an hour away from you."],
+["Suggest meeting, without any pressure.","Proponha um encontro, sem pressionar.","Could I come and meet her one weekend next month? I'll bring lunch and I'll do the dishes. Just tell me when. Love to all three of you, Daniel"]
+],
+"modelPt":"Paula! A tia Rosa acabou de me contar a novidade. Parabéns para você e para o Victor pela menininha! Estou muito feliz por vocês. Nem acredito que faz cinco anos que a gente não se vê. Na última vez, você estava dançando na festa do vô e perdeu um sapato. Como vocês três estão? Estão conseguindo dormir? Ela puxou a quem? Espero que tenha o seu sorriso e não o nariz da nossa família. Estou morando em Santos desde março, então fico a só uma hora de vocês. Posso ir conhecer a neném num fim de semana do mês que vem? Eu levo o almoço e lavo a louça. É só dizer quando. Um beijo para os três, Daniel",
+"phrases":[
+["Congratulations on...!","Parabéns por...!"],
+["I'm so happy for you.","Estou muito feliz por você."],
+["I've just heard the news.","Acabei de saber da novidade."],
+["We haven't seen each other for...","Faz... que a gente não se vê."],
+["How are you all doing?","Como vocês estão?"],
+["Who does she take after?","Ela puxou a quem?"],
+["I've been living in... since...","Estou morando em... desde..."],
+["It would be lovely to see you.","Seria ótimo ver você."]
+],
+"correct":[
+["Congratulations for your baby!",["Congratulations on your baby!","Congratulations on the baby!","Congratulations on your new baby!"],"Depois de congratulations, use on."],
+["We don't see each other for five years.",["We haven't seen each other for five years.","We haven't seen each other in five years."],"Se começou no passado e continua, use have ou has com o verbo: we haven't seen. E um ao outro é each other."],
+["I am living here since March.",["I've been living here since March.","I've lived here since March."],"Com since, use I've been living, e não o presente."],
+["She is married with a doctor.",["She is married to a doctor.","She married a doctor."],"Casado com é married to."],
+["I want to know your daughter.",["I want to meet your daughter.","I'd like to meet your daughter.","I would love to meet your daughter.","I want to get to know your daughter."],"Conhecer alguém pela primeira vez é meet, e não know."],
+["The baby is the face of the father.",["The baby looks like her father.","The baby looks like his father.","The baby looks just like her father.","The baby looks just like his father.","The baby looks like the father.","The baby takes after her father.","The baby takes after his father.","The baby takes after the father.","The baby looks just like the father.","The baby looks like her dad.","The baby looks like his dad.","The baby has her father's face.","The baby has his father's face."],"A cara de alguém não se traduz ao pé da letra: looks like ou takes after."]
+],
+"change":[
+{
+"do":["Make one sentence with have been or has been, the -ing verb, and for or since.","Faça uma frase só com have been ou has been, o verbo com -ing, e for ou since."],
+"items":[
+["I work in a bakery. I started in May.",["I've been working in a bakery since May."]],
+["My parents live in Recife. They moved there ten years ago.",["My parents have been living in Recife for ten years.","My parents have been living there for ten years."]],
+["It's raining. It started on Monday.",["It's been raining since Monday.","It has been raining since Monday."]]
+]
+},
+{
+"do":["Make one sentence with each other.","Faça uma frase só com each other."],
+"items":[
+["I text her and she texts me.",["We text each other.","She and I text each other."]],
+["Tom helps Ana and Ana helps Tom.",["Tom and Ana help each other.","They help each other.","Ana and Tom help each other."]],
+["I miss you and you miss me.",["We miss each other.","You and I miss each other."]]
+]
+}
+],
+"plan":[
+["Who are you writing to, and what is the good news?","Para quem você está escrevendo, e qual é a boa notícia?"],
+["How long has it been since you saw each other? What do you remember from the last time?","Há quanto tempo vocês não se veem? O que você lembra da última vez?"],
+["What do you want to know about this person now?","O que você quer saber sobre essa pessoa agora?"],
+["When and where could you meet?","Quando e onde vocês poderiam se encontrar?"]
+],
+"task":["An old friend from your first school has just gotten married, won a prize or opened a small shop. Write a message: congratulate, give your news and suggest meeting.","Um amigo antigo da sua primeira escola acabou de se casar, ganhar um prêmio ou abrir uma lojinha. Escreva uma mensagem: dê os parabéns, conte novidades e proponha um encontro."],
+"length":[90,130],
+"use":["Congratulations","each other","I've been","since","Let's"],
+"check":[
+["Do you congratulate in the first lines?","Você dá os parabéns logo nas primeiras linhas?"],
+["Is there one memory that only the two of you share?","Tem uma lembrança que é só de vocês dois?"],
+["For things that started before and go on, did you use have been and for or since?","Para o que começou antes e continua, você usou have been com for ou since?"],
+["Do you ask at least two questions about the other person?","Você faz pelo menos duas perguntas sobre a outra pessoa?"],
+["Is your invitation easy to answer, with a time or a place?","O seu convite é fácil de responder, com um momento ou lugar?"]
+],
+"sample":"Hi Bruno! I've just seen your photos.\n\nYou've opened your own bike shop! Congratulations, buddy, I'm really proud of you. You've been talking about it since we were twelve, when you \"fixed\" my bike and the bell fell off.\n\nWe haven't seen each other for ages. How are you? Are your parents helping you in the shop? As for me, I've been studying design for two years, and I spend all day drawing. Do you need a sign for your door?\n\nLet's meet soon. I could drop by on Saturday afternoon, and we can grab a snack and talk about the old days. Does that work for you?\n\nA big hug,\nLuana",
+"samplePt":"Oi, Bruno! Acabei de ver as suas fotos.\n\nVocê abriu a sua própria loja de bicicletas! Parabéns, parceiro, tenho muito orgulho de você. Você fala disso desde que a gente tinha doze anos, quando você \"consertou\" a minha bicicleta e a campainha caiu.\n\nFaz um tempão que a gente não se vê. Como você está? Seus pais estão ajudando na loja? Quanto a mim, faz dois anos que estudo design e passo o dia desenhando. Você precisa de uma placa para a porta?\n\nVamos nos ver logo. Eu posso passar aí no sábado à tarde, e a gente faz um lanche e relembra os velhos tempos. Pode ser?\n\nUm abraço grande,\nLuana"
+},
+"conversations":[
+{
+"title":["Family talk on a train","Papo de família no trem"],
+"partner":"priya",
+"name":"Mrs. Rao",
+"place":["You're on a long train ride. The woman next to you likes to talk.","Você está numa longa viagem de trem. A senhora ao lado gosta de conversar."],
+"goal":["Talk about your family: who's who and who takes after whom.","Fale da sua família: quem é quem e quem puxou a quem."],
+"turns":[
+["Excuse me, is this seat free? We've got five hours ahead of us.","Com licença, este lugar está livre? Temos cinco horas pela frente.",["Say it's free and say where you're going.","Diga que está livre e diga para onde você vai."],"Sure, it's free. I'm going to see my family for the weekend.","Claro, está livre. Vou ver minha família no fim de semana."],
+["How nice. I've just spent a week with my son. Who are you closest to in your family?","Que bom. Acabei de passar uma semana com meu filho. Quem da família é mais próximo de você?",["Name the person and explain who it is.","Diga quem é a pessoa e o parentesco."],"Probably my aunt Rosa. She's my mom's younger sister.","Acho que da minha tia Rosa. Ela é a irmã mais nova da minha mãe."],
+["And do you take after that person, or after somebody else?","E você puxou a essa pessoa ou a outra?",["Say who you take after and how.","Diga a quem você puxou e em quê."],"I take after my dad. We're both quiet, and we've got the same eyes.","Puxei ao meu pai. Nós dois somos quietos e temos os mesmos olhos."],
+["Families are funny. My granddaughter got my nose, poor girl. Do your relatives live nearby?","Família é uma coisa engraçada. Minha neta herdou meu nariz, coitada. Seus parentes moram perto?",["Say who lives near or far, and since when.","Diga quem mora perto ou longe, e desde quando."],"My cousins don't. They've been living in Curitiba for six years.","Meus primos não. Eles moram em Curitiba há seis anos."],
+["I see. And how do you all keep in touch?","Entendi. E como vocês mantêm contato?",["Say how you keep in touch and how often.","Diga como vocês se falam e com que frequência."],"We've got a family group chat, so we text each other almost every day.","Temos um grupo da família, então a gente se escreve quase todo dia."],
+["Our family chat is where my brother and I had a big fight. Does your family argue?","Foi no grupo da nossa família que meu irmão e eu brigamos feio. Sua família discute?",["Answer and give an example.","Responda e dê um exemplo."],"Sometimes. My uncles fall out over soccer, but it never lasts long.","Às vezes. Meus tios brigam por causa de futebol, mas nunca dura muito."],
+["My brother and I haven't spoken since May. What would you do, in my place?","Meu irmão e eu não nos falamos desde maio. O que você faria no meu lugar?",["Give her some friendly advice.","Dê um conselho amigo."],"I think you should call him. Somebody has to start, you know.","Acho que a senhora devia ligar para ele. Alguém tem que começar, né?"],
+["Oh, my phone. I don't believe it, it's him! What if he's still angry?","Ah, meu celular. Não acredito, é ele! E se ele ainda estiver bravo?",["Encourage her to answer.","Incentive a senhora a atender."],"Answer it! If he's calling, he probably misses you.","Atende! Se ele está ligando, deve estar com saudade."]
+],
+"end":["All right, here I go. Thank you for listening to me!","Está bem, lá vou eu. Obrigada por me ouvir!"]
+},
+{
+"title":["Leo and the bent wheel","Leo e a roda torta"],
+"partner":"leo",
+"name":"Leo",
+"place":["You're on a video call with Leo. He looks unhappy.","Você está numa chamada de vídeo com o Leo. Ele está com cara de chateado."],
+"goal":["Find out what happened and help him make peace.","Descubra o que aconteceu e ajude-o a fazer as pazes."],
+"turns":[
+["Hey. Sorry if I look grumpy. It's been a bad week.","Oi. Foi mal se estou com cara feia. A semana foi ruim.",["Ask him what happened.","Pergunte o que aconteceu."],"Oh no, what's been going on?","Poxa, o que está acontecendo?"],
+["It's my buddy Nick. I lent him my best bike, and it came back with a bent wheel.","É o meu amigo Nick. Emprestei minha melhor bicicleta e ela voltou com a roda torta.",["React and ask how long they've known each other.","Reaja e pergunte há quanto tempo eles se conhecem."],"That's really annoying. How long have you two known each other?","Que chato. Há quanto tempo vocês se conhecem?"],
+["Since we were ten. We go way back. He taught me to ride with no hands.","Desde os dez anos. A gente se conhece de longa data. Ele me ensinou a pedalar sem as mãos.",["Ask how long this fight has been going on.","Pergunte há quanto tempo dura essa briga."],"So how long have you been fighting about this?","E há quanto tempo vocês estão brigados por isso?"],
+["Two weeks. He says the wheel was already bent. Can you believe that?","Duas semanas. Ele diz que a roda já estava torta. Dá para acreditar?",["Give your honest opinion.","Dê a sua opinião sincera."],"Well, maybe he's telling the truth. Did you check it before?","Bom, talvez ele esteja falando a verdade. Você olhou antes?"],
+["Hmm. I don't know. He's sent me three messages, but I haven't opened them.","Hum. Sei lá. Ele me mandou três mensagens, mas eu não abri.",["Tell him to read them.","Diga para ele ler."],"Come on, Leo, read them! You've got nothing to lose.","Ah, Leo, lê logo! Você não tem nada a perder."],
+["Okay, I'm reading. He says he's sorry, and he's been saving money for a new wheel.","Tá, estou lendo. Ele pede desculpa e diz que está juntando dinheiro para uma roda nova.",["Say what you think about that.","Diga o que você acha disso."],"See? That shows your friendship means a lot to him.","Viu? Isso mostra que a amizade de vocês é muito importante para ele."],
+["I said some pretty nasty things to him, too. What should I do now?","Eu também falei umas coisas bem pesadas para ele. O que eu faço agora?",["Suggest what he can do.","Sugira o que ele pode fazer."],"Say you're sorry, and invite him to fix the bike together.","Pede desculpa e chama ele para consertar a bicicleta junto com você."],
+["Okay. But what do I say first? I'm really bad at this.","Certo. Mas o que eu falo primeiro? Sou péssimo nisso.",["Give him a first sentence to say.","Dê a ele uma primeira frase."],"Just say, I've been thinking about you, and I miss my friend.","Fala só: andei pensando em você e estou com saudade do meu amigo."]
+],
+"end":["All right, I'm calling him right now. Thanks, I owe you one.","Beleza, vou ligar agora mesmo. Valeu, fico te devendo essa."]
+}
+],
+"fluency":{
+"questions":[
+["Do you have a nickname? Where does it come from?","Você tem apelido? De onde veio?","My family calls me Bean because I was tiny when I was born.","Minha família me chama de Feijão porque eu era um bebê bem miudinho."],
+["How often do you see your relatives?","Com que frequência você vê seus parentes?","My cousins, every weekend. My uncle in Salvador, once a year if we're lucky.","Meus primos, todo fim de semana. Meu tio de Salvador, uma vez por ano, com sorte."],
+["Who do you call when something good happens?","Para quem você liga quando acontece uma coisa boa?","My dad. He gets more excited than I do, which is great.","Para o meu pai. Ele se empolga mais do que eu, e isso é ótimo."],
+["What runs in your family?","O que é de família na sua casa?","Being late. My mother was even late for her own birthday party.","Chegar atrasado. Minha mãe se atrasou até para a própria festa de aniversário."],
+["Is it easier to make friends now, or was it easier when you were little?","Para você é mais fácil fazer amigos agora ou quando era criança?","When I was little. You just showed somebody your toy and that was it.","Quando era criança. Era só mostrar o brinquedo e pronto."],
+["What do people in your house always argue about?","Sobre o que o pessoal da sua casa sempre discute?","Who's going to wash the dishes. It's been going on for years.","Quem vai lavar a louça. Essa história já dura anos."],
+["Have you ever grown apart from a friend?","Você já se afastou de alguma amizade?","Yes, she moved away, and little by little we stopped writing.","Já, ela se mudou e aos poucos a gente parou de se escrever."],
+["What's something you and a friend have in common?","O que você tem em comum com um amigo ou uma amiga?","We both cry at cartoons, but we don't tell anybody else.","A gente chora vendo desenho, mas não conta para ninguém."]
+],
+"talk":{
+"topic":["Somebody in my family I look up to","Alguém da família que eu admiro"],
+"points":[
+["Who the person is","Quem é a pessoa"],
+["What he or she has been doing","O que a pessoa vem fazendo"],
+["One thing that happened","Uma coisa que aconteceu"],
+["What you got from this person","O que você herdou ou aprendeu com ela"]
+],
+"useful":[
+["I really look up to...","Admiro muito..."],
+["She's been... for years.","Ela... há anos."],
+["We didn't always get on well.","Nem sempre nos demos bem."],
+["I take after him in...","Puxei a ele em..."],
+["It means a lot to me when...","Significa muito para mim quando..."]
+],
+"model":"The person I look up to is my big sister, Nadia. My name's Omar, I'm fifty-two, and we grew up in Beirut. Nadia is sixty, and she's been fixing clocks since she was twenty. When we were kids, we didn't get on well at all. She said I touched her things, which was true. Once I broke an old watch that she was repairing. I was so afraid! She didn't shout. She just gave me the tiny pieces and said, \"Now sit down. We've got all night.\" We finished at five in the morning, and it worked. I don't take after her. I'm noisy and I lose things. But when something goes wrong, I still hear her telling me to sit down.",
+"modelPt":"A pessoa que eu admiro é a minha irmã mais velha, Nadia. Meu nome é Omar, tenho cinquenta e dois anos, e nós crescemos em Beirute. A Nadia tem sessenta e conserta relógios desde os vinte. Quando éramos crianças, não nos dávamos nada bem. Ela dizia que eu mexia nas coisas dela, o que era verdade. Uma vez quebrei um relógio antigo que ela estava consertando. Fiquei com tanto medo! Ela não gritou. Só me entregou as pecinhas e disse: \"Agora senta. Temos a noite toda.\" Terminamos às cinco da manhã, e funcionou. Não puxei a ela. Sou barulhento e perco as coisas. Mas quando algo dá errado, ainda ouço ela me mandando sentar."
+}
+},
 "speak":{
-"teen":{"task":"Tell a new classmate about your best friend.","pt":"Fale sobre o seu melhor amigo ou amiga para um colega novo.","ask":["Who's your best friend, and how long have you known each other?","How did your friendship start?","Do you ever argue? What happens then?"],"model":"My best friend is Lucas. We've known each other since we were six, so we go way back. We met on a soccer team, and we were both really bad. We're very similar: we love games and we hate math. We get along really well, but sometimes we argue about silly things. Then one of us apologizes, usually me, and we forget it. He moved last year, but we keep in touch and play online every Saturday."},
-"adult":{"task":"A coworker asks about an important person in your life.","pt":"Um colega de trabalho pergunta sobre uma pessoa importante na sua vida.","ask":["Who's an important person in your life?","How long have you known that person?","How do you keep in touch?"],"model":"That's my friend Renata. I've known her for fifteen years, since my first job. We didn't get along at first, because we were very similar and we both wanted to be the boss. Then she had a difficult divorce and I stayed with her a lot. Since then, our relationship has been very close. She lives in Portugal now. We keep in touch with long voice messages, and I give her a big hug every December."},
+"teen":{
+"task":"Tell a new classmate about your best friend.",
+"pt":"Fale sobre o seu melhor amigo ou amiga para um colega novo.",
+"ask":["Who's your best friend, and how long have you known each other?","How did your friendship start?","Do you ever argue? What happens then?"],
+"model":"My best friend is Lucas. We've known each other since we were six, so we go way back. We met on a soccer team, and we were both really bad. We're very similar: we love games and we hate math. We get along really well, but sometimes we argue about silly things. Then one of us apologizes, usually me, and we forget it. He moved last year, but we keep in touch and play online every Saturday."
+},
+"adult":{
+"task":"A coworker asks about an important person in your life.",
+"pt":"Um colega de trabalho pergunta sobre uma pessoa importante na sua vida.",
+"ask":["Who's an important person in your life?","How long have you known that person?","How do you keep in touch?"],
+"model":"That's my friend Renata. I've known her for fifteen years, since my first job. We didn't get along at first, because we were very similar and we both wanted to be the boss. Then she had a difficult divorce and I stayed with her a lot. Since then, our relationship has been very close. She lives in Portugal now. We keep in touch with long voice messages, and I give her a big hug every December."
+},
 "role":["a person talking about an old friend","a curious classmate or coworker","say who the friend is, how long you have known each other and one thing that happened between you"]
 },
-"write":["Write about a friend or a couple you have known for a long time.","Escreva sobre um amigo ou um casal que você conhece há muito tempo.","My neighbors Carlos and Lúcia have been married for thirty-two years. I've known them since I was a child. They fell in love at a bus stop, and they got married one year later. They're not very similar: she talks a lot and he only listens. They argue about the garden every week, but he always apologizes with a kiss and a piece of cake. I've never seen a happier couple."]
+"write":["Write about a friend or a couple you have known for a long time.","Escreva sobre um amigo ou um casal que você conhece há muito tempo.","My neighbors Carlos and Lúcia have been married for thirty-two years. I've known them since I was a child. They fell in love at a bus stop, and they got married one year later. They're not very similar: she talks a lot and he only listens. They argue about the garden every week, but he always apologizes with a kiss and a piece of cake. I've never seen a happier couple."],
+"book":{
+"book":"Room 9",
+"chapter":"Footprints",
+"voice":"grace",
+"sofar":["Olivia works at the High Pines Hotel. She takes meals to the unseen guest in room nine, and at night she heard him singing Oscar's funny version of an old song.","Olivia trabalha no hotel High Pines. Ela leva as refeições ao hóspede invisível do quarto nove e, à noite, ouviu o homem cantando a versão engraçada que o Oscar faz de uma música antiga."],
+"text":[
+["\"It's a woman,\" said Mrs. Parker on Wednesday morning, without looking up from her knitting. \"It's a man, Susan.\" \"A man would leave the rice.\" Mr. and Mrs. Parker had been coming to the High Pines for nine winters, and I think they'd been having the same kind of argument since the first one.",""],
+["\"I've been watching that door for five days,\" said Mr. Parker. \"You've been sleeping in front of the fire for five days, Frank.\" He turned to me. \"You carry the food, young lady. Haven't you seen anything at all? A hand? A sock?\" I said I hadn't.",""],
+["Oscar came in with the coffee pot. \"It's a ghost,\" he said in a deep voice. \"A very hungry one. He died waiting for his breakfast.\" Mrs. Parker laughed so much that she lost count of her stitches, and Mr. Parker wrote the word \"ghost\" in his little bird notebook, with a question mark.",""],
+["I didn't tell them about the song. I'm not sure why. Maybe I wanted to have one thing of my own in that place.",""],
+["It had snowed all night, and it had stopped a little before six. Oscar started work at half past five, so the kitchen light made a yellow square on the snow outside. When I took out the trash, I saw footprints.",""],
+["They came from the back door, the one next to the back stairs. They didn't go to the road or to the village. They went along the wall and stopped under the kitchen window. There the snow was flat and dirty, as if somebody had been standing there for a long time.",""],
+["I stood in the same place. From there you could see the stove, the table and Oscar's wide back. He was beating eggs and singing. Then I looked down at the prints again. They were much bigger than mine.",""],
+["\"Mrs. Novak,\" I said later, while we were changing sheets, \"how long has the guest in nine been here?\" \"Since October.\" She pulled her end of the sheet so hard that I nearly fell. \"He likes the air.\" \"Does he ever go out to get some?\" I asked. \"Corners, Olivia. Look at your corners.\"",""],
+["I wanted to ask more, but she'd already picked up the dirty sheets and left. She walked like a person who has a lot to do, although the hotel had only five guests and one of them never made a mess.",""],
+["After lunch she let me dust the photos in the dining room. There were weddings, dogs and a lot of people on skis. In the middle there was a postcard of a great white building by a blue sea, in a small silver frame. Under it somebody had written \"Lucas, Australia.\"",""],
+["\"Sydney,\" said Mrs. Novak behind me, and her voice changed. \"My son lives in Australia. He builds bridges. He's been working there for twelve years, and they can't do anything without him.\" \"Wow,\" I said. \"Does he come home much?\" \"He's very busy,\" she said, and cleaned her glasses, which were already clean.",""],
+["That evening my phone rang. Mom. \"Sweetheart! How's the internship? Have they given you a project yet?\" I was sitting on my bed with my apron still on, smelling of fried onions. \"Um, yes,\" I said. \"It's a hotel. I'm drawing a hotel.\"",""],
+["She was so happy that I felt sick. I'd left college in October and I still hadn't told her. Every Sunday since then she'd been telling my aunts about my brilliant career. She said she was proud of me, and I said I had to get back to my drawings.",""],
+["I couldn't sleep again. I lay in the dark, thinking about mothers who tell people things. At half past five I heard the boards on the second floor, then the back stairs, then the back door. I got to my little window just in time.",""],
+["A tall shape in a long coat was crossing the yard. It didn't look up. It walked slowly to the kitchen window, where the light had just come on, and there it stopped, in the falling snow, and watched.",""]
+],
+"words":[
+["knitting","tricô","making clothes from wool with two long needles"],
+["footprints","pegadas","the marks that your feet leave on snow or sand"],
+["stove","fogão","the thing you cook on"],
+["dust","tirar o pó","to take the dirt off furniture and things with a cloth"],
+["sheets","lençóis","the large pieces of cloth that you put on a bed"],
+["proud of","orgulhoso de","very happy about what somebody has done"]
+],
+"quiz":[
+["How long has the guest been at the hotel?",["Since October","For nine winters","For five days"],"Há quanto tempo o hóspede está no hotel?",7],
+["Where do the footprints end?",["Under the kitchen window","On the road to the village","In front of the Parkers' room"],"Onde as pegadas terminam?",5],
+["What does Mrs. Novak say about her son?",["He is building bridges far away","He is coming home for the winter","He is studying at a college"],"O que a sra. Novak diz sobre o filho?",10],
+["What hasn't Olivia told her mother?",["That she has left college","That she can't make a bed","That there is a strange guest"],"O que a Olivia não contou para a mãe?",12],
+["What does the person in the long coat do?",["Stands and looks into the kitchen","Walks down to the village","Waves at Olivia's window"],"O que a pessoa de casaco comprido faz?",14]
+],
+"next":["Why would somebody stand in the snow to watch a cook?","Por que alguém ficaria na neve olhando um cozinheiro?"]
+}
 }

@@ -1,6 +1,12 @@
 {
 "id":"a1-10",
-"can":[["ask for help","pedir ajuda"],["say what you can and can't do","dizer o que você consegue e não consegue fazer"],["give and follow simple instructions","dar e seguir instruções simples"]],
+"voices":{"wa":"kate","fm":"george"},
+"can":[
+["ask for help","pedir ajuda"],
+["say what you can and can't do","dizer o que você consegue e não consegue fazer"],
+["give and follow simple instructions","dar e seguir instruções simples"]
+],
+"first":29,
 "words":[
 ["help","ajudar; ajuda","Can you help me with this bag?","Você pode me ajudar com esta bolsa?"],
 ["give","dar","Give me your hand. I can help.","Me dá a mão. Eu posso ajudar."],
@@ -30,7 +36,46 @@
 ["of course","claro, com certeza","Can you come too? Of course!","Você pode vir também? Claro!"],
 ["wrong","errado","Sorry, you have the wrong number.","Desculpa, você ligou para o número errado."],
 ["mine","meu, minha (sozinho)","That bag is not yours. It's mine.","Essa bolsa não é sua. É minha."],
-["yours","seu, sua (sozinho)","This coffee is mine. Where's yours?","Este café é meu. Cadê o seu?"]
+["yours","seu, sua (sozinho)","This coffee is mine. Where's yours?","Este café é meu. Cadê o seu?"],
+["tooth","dente","Ouch! My tooth! I can't eat.","Ai! Meu dente! Não consigo comer."],
+["neck","pescoço","A giraffe has a very long neck.","A girafa tem um pescoço bem comprido."],
+["knee","joelho","I can't run today. It's my left knee.","Não posso correr hoje. É o meu joelho esquerdo."],
+["finger","dedo (da mão)","Put your finger here, on the screen.","Ponha o dedo aqui, na tela."],
+["brain","cérebro","My brain can't work without coffee.","Meu cérebro não funciona sem café."],
+["ill","doente","She's ill, so she's in bed today.","Ela está doente, por isso está de cama hoje."],
+["Dr.","doutor, doutora (Dr.)","Good morning, Dr. Nair. I have a problem.","Bom dia, Dra. Nair. Estou com um problema."],
+["ouch","ai!","Ouch! You're standing on my shoe!","Ai! Você está pisando no meu sapato!"],
+["screen","tela","My phone is on, but the screen is dark.","Meu celular está ligado, mas a tela está escura."],
+["chip","chip","My new bank card has a little chip.","Meu cartão novo do banco tem um chip pequeno."],
+["scissors","tesoura","Can I use your scissors for this paper?","Posso usar a sua tesoura neste papel?"],
+["knife","faca","Use a big knife for the bread.","Use uma faca grande para o pão."],
+["material","material","What material is this bag? Is it plastic?","De que material é esta bolsa? É plástico?"],
+["instruction","instrução","The first instruction says: open the box.","A primeira instrução diz: abra a caixa."],
+["useful","útil","A phone with a map is very useful.","Um celular com mapa é muito útil."],
+["tie","amarrar","Wait, I need to tie my shoe.","Espera, preciso amarrar o sapato."],
+["simple","simples","It's simple: turn it off and on again.","É simples: desligue e ligue de novo."],
+["able","capaz","She's only one, but she's able to walk.","Ela só tem um ano, mas já é capaz de andar."],
+["easily","facilmente","She can easily eat two big pizzas.","Ela consegue facilmente comer duas pizzas grandes."],
+["carefully","com cuidado","Carry the eggs carefully, please!","Carregue os ovos com cuidado, por favor!"],
+["slowly","devagar","You talk so fast! Please speak slowly.","Você fala tão rápido! Fale devagar, por favor."],
+["fill","encher","Can you fill my cup with water?","Você pode encher meu copo com água?"],
+["pick","escolher","Pick a number from one to ten.","Escolha um número de um a dez."],
+["helpful","prestativo","Thanks for your help. You're so helpful!","Obrigada pela ajuda. Você é tão prestativo!"],
+["ring","anel","She has a gold ring on her finger.","Ela tem um anel de ouro no dedo."],
+["thick","grosso","This book is so thick! It's too long!","Este livro é tão grosso! É longo demais!"],
+["low","baixo (volume, nível)","The music is very low. I can't hear it.","A música está muito baixa. Não estou ouvindo."],
+["higher","mais alto","Hold your hand higher. I can't see it!","Levante mais a mão. Não estou vendo!"],
+["zero","zero","Ten minus ten is zero.","Dez menos dez é zero."],
+["its","dele, dela (de coisa ou animal)","The dog is looking for its ball.","O cachorro está procurando a bola dele."],
+["difference","diferença","What's the difference? They're the same to me!","Qual é a diferença? Para mim são iguais!"],
+["subject","matéria (escolar)","My favorite subject at school is math.","Minha matéria favorita na escola é matemática."],
+["exam","prova","I have a math exam tomorrow. Help!","Tenho uma prova de matemática amanhã. Socorro!"],
+["glad","contente","You're okay! I'm so glad!","Você está bem! Fico tão contente!"],
+["super","super","That idea is super easy to do.","Essa ideia é super fácil de fazer."],
+["no problem","sem problema","Can you help me? No problem!","Pode me ajudar? Sem problema!"],
+["what's the matter","o que foi","You look sad. What's the matter?","Você parece triste. O que foi?"],
+["slow down","vá mais devagar","Slow down! I can't run so fast!","Vá mais devagar! Não consigo correr tão rápido!"],
+["one more time","mais uma vez","I missed that. Say it one more time?","Não peguei. Pode dizer mais uma vez?"]
 ],
 "chunks":[
 ["Can you help me?","Você pode me ajudar?"],
@@ -66,16 +111,26 @@
 ["What is Nina's problem?",["She can't open her door.","She can't find Leo.","She can't cook."],"Qual é o problema da Nina?"],
 ["What does Leo use on the door?",["A fork","A shoe","A phone"],"O que o Leo usa na porta?"],
 ["What is the key for?",["The café","Leo's door","A car"],"De onde é a chave?"]
-]},
+]
+},
 "pattern":{
 "name":"can and can't; help me, tell him, show them",
 "en":"Use can for things you know how to do or are able to do, and to ask for help. The verb after can has no to and no s. When the action goes to a person or thing, use me, you, him, her, it, us or them: help me, tell him.",
 "pt":"Can é \"posso, consigo, sei\". Ele não muda: she can, nunca she cans. Depois dele, o verbo vem sem to. O negativo é can't. Para pedir ajuda: Can you...? Quando a ação do verbo vai para alguém ou alguma coisa, use me, him, her, it, us, them depois dele: help me, tell him, show them.",
-"table":[["I can swim.","Eu sei nadar."],["She can't drive.","Ela não sabe dirigir."],["Can you help us?","Você pode nos ajudar?"],["Tell him the answer.","Diga a resposta para ele."],["Show them the picture.","Mostre a foto para eles."],["Can I use this?","Posso usar isto?"]],
+"table":[
+["I can swim.","Eu sei nadar."],
+["She can't drive.","Ela não sabe dirigir."],
+["Can you help us?","Você pode nos ajudar?"],
+["Tell him the answer.","Diga a resposta para ele."],
+["Show them the picture.","Mostre a foto para eles."],
+["Can I use this?","Posso usar isto?"]
+],
 "traps":[
 ["I can to cook.","I can cook.","Depois de can, o verbo vem direto, sem to."],
 ["He can fixes it.","He can fix it.","Depois de can o verbo nunca ganha s, nem com he ou she."],
-["Say me the time.","Tell me the time.","\"Me diga\" é tell me. Com say, a pessoa vem depois de to: say it to me."]
+["Say me the time.","Tell me the time.","\"Me diga\" é tell me. Com say, a pessoa vem depois de to: say it to me."],
+["Listen me, please.","Listen to me, please.","Listen pede to antes da pessoa ou da coisa: listen to me, listen to music."],
+["Wait me!","Wait for me!","Wait pede for: wait for me, wait for the bus."]
 ],
 "drills":[
 ["I can ___ English.",["speak","to speak","speaking"]],
@@ -88,12 +143,150 @@
 ["A: Is this bag ___? B: Yes, it's mine.",["yours","your","you"]],
 ["That is my key. It's ___.",["mine","my","me"]],
 ["A: Can he cook? B: No, he ___.",["can't","doesn't","isn't"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Which one? The small ones.",
+"en":"Use one and ones so you don't say the noun again. One is for one thing, ones is for two or more: the red one, the red ones. Ask Which one? when you need to choose.",
+"pt":"Em português falamos o pequeno, a azul, e a gente entende. Em inglês a palavra que descreve não pode ficar sozinha: precisa de uma coisa depois. Para não repetir o nome, entra one no singular ou ones no plural: the small one, the small ones. A pergunta Which one? é qual deles. O sentido muda pelo contexto, a forma não tem masculino nem feminino.",
+"table":[
+["Which one do you want?","Qual você quer?"],
+["The pink one, please.","O rosa, por favor."],
+["Which knife? The big one.","Qual faca? A grande."],
+["I want the small ones.","Quero os pequenos."],
+["These scissors are old. Use the new ones.","Essa tesoura é velha. Use a nova."],
+["My screen is the thick one.","A minha tela é a grossa."],
+["Is it this one or that one?","É este aqui ou aquele ali?"]
+],
+"traps":[
+["I want the small.","I want the small one.","Small não pode ficar sozinho. Coloque one."],
+["Which ones is your bag?","Which one is your bag?","Bag é uma só, então one, sem s."],
+["I like the gray one shoes.","I like the gray shoes.","Se o nome já está na frase, não coloque one."]
+],
+"drills":[
+["A: Can I use your pen? B: Sure. The gray ___ or the pink pen?",["one","ones","it"]],
+["A: Which socks are yours? B: The yellow ___.",["ones","one","socks one"]],
+["___ one is your phone? The old one?",["Which","Whose of","Who"]],
+["This box is too small. Give me a big ___.",["one","ones","box one"]],
+["My boots are wet. I need the old ___.",["ones","one","it"]],
+["I don't want that picture. I want this ___.",["one","ones","it"]],
+["A: Are these your keys? B: No, mine are the ___ on the table.",["ones","one","them"]],
+["A: Do you want a new dictionary? B: No, the old one is ___ good.",["very","a lot","much"]],
+["Be careful! That knife is ___ big for a child.",["too","a lot","much"]],
+["A: Is this glove yours? B: No, mine is the gray ___.",["one","ones","it"]],
+["She has two cats: a black one and a white ___.",["one","ones","cats"]],
+["I can't answer now. I ___ my homework.",["am doing","do often","doing"]]
+],
+"change":[
+{
+"do":["Don't repeat the thing. Use one or ones.","Não repita a coisa. Use one ou ones."],
+"items":[
+["I want the small box.",["I want the small one."]],
+["Take the new scissors.",["Take the new ones."]],
+["My phone is the white phone.",["My phone is the white one."]]
+]
+},
+{
+"do":["Ask with Which one or Which ones.","Pergunte com Which one ou Which ones."],
+"items":[
+["I want a book.",["Which one?","Which one do you want?"]],
+["I need two keys.",["Which ones?","Which ones do you need?"]],
+["I like those shoes.",["Which ones?","Which ones do you like?"]]
+]
+}
+],
+"oral":{
+"do":["Answer with one or ones.","Responda com one ou ones."],
+"items":[
+["Which bag is yours? Brown.","The brown one.","A marrom."],
+["Which socks do you want? Pink.","The pink ones.","As rosa."],
+["Which chair is for me? Little.","The little one.","A pequena."],
+["Which shoes are Leo's? Old.","The old ones.","Os velhos."],
+["Which screen do you want? Big.","The big one.","A grande."],
+["Which gloves do you like? Purple.","The purple ones.","As roxas."],
+["Which key is it? New.","The new one.","A nova."],
+["Which boots are new? Yellow.","The yellow ones.","As amarelas."]
+]
+}
+},
+{
+"name":"I'm going home. He goes to school by bus.",
+"en":"Say go home, with no to. Say go to work, go to school and go to bed, with no the. For activities, use go plus -ing: go shopping, go fishing, go swimming.",
+"pt":"Em português vamos para casa, ao trabalho, à escola, fazer compras. Em inglês essas expressões são fixas e vale decorar. Com home não entra nada: go home. Com work, school e bed entra to, sem the: go to work. Com atividades terminadas em -ing, não entra to: go shopping. Para lugares como o banco ou o parque, use to the: go to the bank.",
+"table":[
+["I'm going home.","Estou indo para casa."],
+["He goes to school by bus.","Ele vai para a escola de ônibus."],
+["My mom goes to work by car.","Minha mãe vai de carro para o trabalho."],
+["I go to bed at eleven.","Eu vou dormir às onze."],
+["We go shopping on Saturday.","Fazemos compras no sábado."],
+["Do you want to go swimming?","Você quer ir nadar?"],
+["They're going to the bank.","Eles estão indo ao banco."]
+],
+"traps":[
+["I'm going to home.","I'm going home.","Home não leva to quando é para onde você vai."],
+["I go to the bed at eleven.","I go to bed at eleven.","Ir dormir é go to bed, sem the."],
+["Let's go to shopping.","Let's go shopping.","Fazer compras é go shopping, sem to."]
+],
+"drills":[
+["I'm very tired. I'm going ___.",["home","to home","to the home"]],
+["My little brother goes ___ school by bus.",["to","at","in"]],
+["On Sundays my grandpa goes ___.",["fishing","to fishing","to fish on"]],
+["A: Where's Nina going? B: She's going ___ work.",["to","at","for the"]],
+["I usually go to ___ at ten thirty.",["bed","the beds","a bed"]],
+["We need food. Let's go ___.",["shopping","to shopping","for shop"]],
+["My tooth is bad. I'm going ___ the doctor.",["to","at","in"]],
+["What time do you go ___ home?",["back","to","at"]],
+["He ___ to work by bike.",["goes","go","going"]],
+["A: Which school do you go to? B: The ___ near the park.",["one","ones","it"]],
+["She isn't here. She ___ home right now.",["is going","go","going"]],
+["___ you go to school by bus?",["Do","Are","Is"]]
+],
+"change":[
+{
+"do":["Start with: He.","Comece com: He."],
+"items":[
+["I go home at six.",["He goes home at six."]],
+["I go to work by train.",["He goes to work by train."]],
+["I go shopping on Friday.",["He goes shopping on Friday."]]
+]
+},
+{
+"do":["It's happening now. Use be and going.","É agora. Use be e going."],
+"items":[
+["We go home.",["We're going home."]],
+["She goes to bed.",["She's going to bed."]],
+["They go swimming.",["They're going swimming."]]
+]
+}
+],
+"oral":{
+"do":["Say where you're going: I'm going...","Diga aonde você vai: I'm going..."],
+"items":[
+["It's night and you're very tired.","I'm going to bed.","Vou dormir."],
+["The class ends. Your family is waiting for you.","I'm going home.","Vou para casa."],
+["It's Monday morning and you have a job.","I'm going to work.","Vou para o trabalho."],
+["It's shopping day: you want new shoes.","I'm going shopping.","Vou fazer compras."],
+["You have a towel and you want to swim.","I'm going swimming.","Vou nadar."],
+["You're a student, and school starts in ten minutes.","I'm going to school.","Vou para a escola."],
+["You want to get some money from the bank.","I'm going to the bank.","Vou ao banco."],
+["You have a small box for your friend in Japan.","I'm going to the post office.","Vou ao correio."]
+]
+}
+}
+],
 "sound":{
 "name":"Can and can't",
 "en":"Before a verb, can is short and weak, almost \"kn\", and the verb is strong. Can't is long and strong, with an open vowel.",
 "pt":"O brasileiro costuma tentar ouvir o t de can't, mas ele quase some. A pista está na vogal. Antes de um verbo, can é rapidinho, quase \"kên\" engolido, e a força vai para o verbo. Can't é comprido e forte, com a boca bem aberta. Se você falar can muito forte, podem entender can't.",
-"pairs":[["I can do it.","I can't do it."],["She can cook.","She can't cook."],["We can come.","We can't come."],["You can sit here.","You can't sit here."],["He can drive.","He can't drive."],["They can see us.","They can't see us."]],
+"pairs":[
+["I can do it.","I can't do it."],
+["She can cook.","She can't cook."],
+["We can come.","We can't come."],
+["You can sit here.","You can't sit here."],
+["He can drive.","He can't drive."],
+["They can see us.","They can't see us."]
+],
 "say":["I can.","I can't.","We can wait for you.","We can't see the car.","I can cook eggs, but I can't make bread."]
 },
 "story":{
@@ -108,11 +301,376 @@
 ["Who helps him?",["His granddaughter","Marta","His phone"],"Quem ajuda ele?"],
 ["What does the phone show him?",["The weather","A movie","A picture"],"O que o celular mostra?"],
 ["What is the right word?",["Please","Sorry","Stop"],"Qual é a palavra certa?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"at the doctor's",
+"title":"Please be careful",
+"intro":["Leo is at the doctor's. Dr. Priya wants to know what hurts. Find out how it happened.","O Leo está no médico. A doutora Priya quer saber onde dói. Descubra como isso aconteceu."],
+"people":{"Dr. Priya":"priya","Leo":"leo"},
+"before":[
+["finger","dedo"],
+["knee","joelho"],
+["knife","faca"],
+["carefully","com cuidado"],
+["fell","caí"]
+],
+"lines":[
+["Dr. Priya","Come in, have a seat. What's the matter?","Entre, sente-se. O que houve?"],
+["Leo","It's my finger. Ouch! Don't touch it.","É o meu dedo. Ai! Não encosta."],
+["Dr. Priya","I need to see it. Can you move it?","Preciso olhar. Você consegue mexer?"],
+["Leo","A little. It's hard to play my guitar.","Um pouco. Está difícil tocar violão."],
+["Dr. Priya","How did you do that? With a knife?","Como você fez isso? Com uma faca?"],
+["Leo","No. With a chair.","Não. Com uma cadeira."],
+["Dr. Priya","A chair. Okay. And can you stand up?","Uma cadeira. Certo. E você consegue ficar de pé?"],
+["Leo","Slowly. My knee is bad too.","Devagar. Meu joelho também está ruim."],
+["Dr. Priya","Your knee! Leo, what happened?","Seu joelho! Leo, o que aconteceu?"],
+["Leo","My friend has a little boy, Ben. He's five.","Um amigo meu tem um menino, o Ben. Ele tem cinco."],
+["Leo","Ben likes to stand on chairs. It's not safe.","O Ben gosta de subir nas cadeiras. Não é seguro."],
+["Dr. Priya","No, it isn't. So?","Não é mesmo. E aí?"],
+["Leo","So I showed him. Look, Ben, never do this.","Aí eu mostrei. Olha, Ben, nunca faça isto."],
+["Dr. Priya","And you got on the chair.","E você subiu na cadeira."],
+["Leo","I got on the chair, very carefully.","Subi na cadeira, com muito cuidado."],
+["Leo","And then I fell.","E aí eu caí."],
+["Dr. Priya","Well, it's a very good lesson.","Bom, foi uma ótima lição."],
+["Leo","Not really. Now Ben wants to see it again.","Nem tanto. Agora o Ben quer ver de novo."]
+],
+"gist":[
+["Why is Leo at the doctor's?",["He has a bad finger and knee.","His friend's boy is ill.","He needs a paper for work."],"Por que o Leo está no médico?"],
+["What was Leo doing when he fell?",["Teaching a child to be safe","Playing the guitar on a chair","Cutting bread for breakfast"],"O que o Leo estava fazendo quando caiu?"]
+],
+"detail":[
+["What hurts first?",["His finger","His neck","His tooth"],"O que dói primeiro?",0,2],
+["What is hard for him now?",["Playing the guitar","Using a knife","Sitting on a chair"],"O que está difícil para ele agora?",3,5],
+["What is the second problem?",["His knee","His back","His head"],"Qual é o segundo problema?",6,8],
+["Who is Ben?",["A friend's little boy","Leo's little brother","Dr. Priya's son"],"Quem é o Ben?",9,11],
+["How did Leo get on the chair?",["Very carefully","Very quickly","With Ben"],"Como o Leo subiu na cadeira?",12,15],
+["What does Ben want now?",["To see it again","To see the doctor","To play the guitar"],"O que o Ben quer agora?",16,17]
+],
+"catch":[
+[0,"have a seat"],
+[2,"Can you"],
+[4,"did you do"],
+[10,"stand on"],
+[12,"showed him"],
+[15,"then I"]
+],
+"fast":[
+[0,"have a seat","ha-va-sit","O a fraco gruda em have."],
+[4,"did you","di-dja","O d de did e o y de you viram um som de dj."],
+[13,"got on","ga-don","No inglês americano, o t de got entre vogais fica rápido, como o r de caro."]
+],
+"talk":[
+["What's the matter when you are ill? What do you do?","O que você faz quando fica doente?","I stay in bed, I drink a lot of water and I sleep.","Fico na cama, bebo muita água e durmo."],
+["Can you do something well? What is it?","Você sabe fazer alguma coisa bem? O quê?","Yes, I can cook. I can use a knife quickly and carefully.","Sim, sei cozinhar. Sei usar a faca com rapidez e cuidado."]
+]
+},
+{
+"kind":"help desk",
+"title":"The black screen",
+"intro":["Walter calls a help desk, because he can't see anything on his phone. A man helps him, step by step. Find out what the real problem is.","O Walter liga para o suporte porque não consegue ver nada no celular. Um atendente ajuda, passo a passo. Descubra qual é o problema de verdade."],
+"people":{"Help desk":"george","Walter":"walter"},
+"before":[
+["screen","tela"],
+["button","botão"],
+["black","preto"],
+["glove","luva"],
+["push","apertar"]
+],
+"lines":[
+["Help desk","Good morning, this is Nick. Can I help?","Bom dia, aqui é o Nick. Posso ajudar?"],
+["Walter","It's my phone. The screen is all black.","É o meu celular. A tela está toda preta."],
+["Help desk","No problem. Is the battery okay?","Sem problema. A bateria está boa?"],
+["Walter","I think so. It was full this morning.","Acho que sim. Estava cheia de manhã."],
+["Help desk","Good. Find the small button on the right.","Ótimo. Ache o botão pequeno do lado direito."],
+["Help desk","Push it and wait. One, two, three.","Aperte e espere. Um, dois, três."],
+["Walter","I'm pushing it. It's still black.","Estou apertando. Continua preta."],
+["Help desk","Okay. One more time, with two buttons.","Certo. Mais uma vez, com dois botões."],
+["Walter","Two? Slow down, please. Which ones?","Dois? Mais devagar, por favor. Quais?"],
+["Help desk","That one and the one below it. Together.","Aquele e o de baixo. Juntos."],
+["Walter","That isn't easy. My glove is so thick.","Não é fácil. Minha luva é tão grossa."],
+["Help desk","Your glove? Why?","Sua luva? Por quê?"],
+["Walter","Because my phone is in it.","Porque o meu celular está dentro dela."],
+["Help desk","Your phone is in a glove?","O seu celular está dentro de uma luva?"],
+["Walter","Yes. It's warm in there.","Está. Lá dentro é quentinho."],
+["Help desk","Walter, take the phone out of the glove.","Walter, tire o celular de dentro da luva."],
+["Walter","Oh! There's the screen! There's my grandson!","Ah! Olha a tela! Olha o meu neto!"],
+["Help desk","Great. Any more problems?","Ótimo. Mais algum problema?"],
+["Walter","Yes. Where's my second glove?","Sim. Cadê a minha segunda luva?"]
+],
+"gist":[
+["What is the man at the help desk like with Walter?",["Calm and helpful","Angry and quick","Tired and not interested"],"Como o atendente trata o Walter?"],
+["What is the real cause?",["The phone is in a glove.","The battery is very low.","A button is broken."],"Qual é a causa de verdade?"]
+],
+"detail":[
+["What color is the screen?",["Black","Blue","White"],"De que cor está a tela?",0,1],
+["How was the battery this morning?",["Full","Very low","Broken"],"Como estava a bateria de manhã?",2,3],
+["What is the first thing the man asks him to push?",["A small button on the right","The screen, three times","Two buttons on the left"],"O que o atendente pede para apertar primeiro?",4,6],
+["How many buttons does he need the second time?",["Two","One","Three"],"Quantos botões na segunda vez?",7,9],
+["What is thick?",["The glove","The screen","The button"],"O que é grosso?",10,14],
+["What does Walter see at the end?",["His grandson","His second glove","A black screen"],"O que o Walter vê no final?",15,18]
+],
+"catch":[
+[0,"Can I help"],
+[3,"It was"],
+[5,"Push it"],
+[8,"Which ones"],
+[9,"and the"],
+[15,"out of the"]
+],
+"fast":[
+[5,"Push it","pu-chit","O sh de push (som de ch em chuva) gruda em it, numa palavra só."],
+[8,"Slow down","slou-daun","As duas palavras se ligam, com o d forte."],
+[15,"out of","au-dâv","No inglês americano, o t de out entre vogais fica rápido, e of soa fraco."]
+],
+"talk":[
+["What do you do when your phone has a problem?","O que você faz quando o seu celular dá problema?","I close it and open it again. Then I ask my young cousin.","Desligo e ligo de novo. Depois pergunto para meu primo mais novo."],
+["Is it easy for you to help people with phones?","É fácil para você ajudar as pessoas com celular?","Yes, it is. I always help my grandma, very slowly.","É, sim. Sempre ajudo minha avó, bem devagar."]
+]
+}
+],
+"reading":{
+"kind":"leaflet",
+"title":"Small cuts and burns: what to do",
+"voice":"priya",
+"text":[
+["Ouch! You're cooking, and you cut your finger. What now? First, don't run around the kitchen. Sit down and read this.","Ai! Você está cozinhando e corta o dedo. E agora? Primeiro, não saia correndo pela cozinha. Sente-se e leia isto."],
+["CUTS. Wash your hands. Press the cut with a clean cloth for ten minutes. Don't look again and again! Then wash it with water, and wash around it with soap. Put a bandage on it.","CORTES. Lave as mãos. Aperte o corte com um pano limpo por dez minutos. Não fique olhando toda hora! Depois lave com água, e em volta com sabão. Coloque um curativo."],
+["BURNS. Put the burn under cool water for twenty minutes. Cool, not very cold: no ice. Take off your ring or your watch.","QUEIMADURAS. Deixe a queimadura em água corrente fresca por vinte minutos. Fresca, não gelada: nada de gelo. Tire o anel ou o relógio."],
+["Don't put butter on a burn. Butter is for bread. No toothpaste and no coffee.","Não passe manteiga na queimadura. Manteiga é para o pão. Nada de pasta de dente nem café."],
+["CALL A DOCTOR now for a very long or deep cut, for glass in a cut, for blood that doesn't stop in ten minutes, or for a burn on your face or hands, or bigger than your hand.","CHAME UM MÉDICO já se o corte for muito longo ou fundo, se tiver vidro no corte, se o sangue não parar em dez minutos ou se a queimadura for no rosto ou nas mãos, ou maior que a sua mão."],
+["And the knife? Put it in a drawer. Slowly, please. You want ten fingers tomorrow too.","E a faca? Guarde numa gaveta. Devagar, por favor. Amanhã você também vai querer ter dez dedos."]
+],
+"before":[
+["cut","corte, cortar"],
+["burn","queimadura"],
+["wash","lavar"],
+["bandage","curativo"],
+["blood","sangue"],
+["ice","gelo"]
+],
+"gist":[
+["What does this page help you with?",["Little accidents at home","Cooking a good dinner","Cleaning a dirty kitchen"],"Com o que esta página ajuda?"],
+["What is the reader doing at the start of the text?",["Making food","Going to bed","Driving a car"],"O que o leitor está fazendo no começo do texto?"]
+],
+"detail":[
+["What do you do before you press the cut?",["Make your hands clean","Put a bandage on it","Call a doctor"],"O que você faz antes de apertar o corte?",1],
+["Why does it say \"Don't look again and again\"?",["You need to press and not stop.","The cut is very ugly.","The cloth is very dirty."],"Por que diz para não ficar olhando toda hora?",1],
+["What is good for a burn?",["Water for a long time","Ice from the fridge","A little butter"],"O que é bom para uma queimadura?",2],
+["What do you take off for a burn?",["Your ring or your watch","Your shirt or your jacket","Your shoes or your socks"],"O que você tira quando se queima?",2],
+["\"Butter is for bread.\" What is the idea?",["Don't use it on your skin.","Eat bread after a burn.","Put bread on the burn."],"\"Butter is for bread.\" O que isso quer dizer?",3],
+["Who needs a doctor?",["A person with a burn on the face","A person with a very small cut","A person with a dirty knife"],"Quem precisa de um médico?",4],
+["\"Put it in a drawer.\" What is \"it\"?",["The knife","The bandage","The cloth"],"\"Put it in a drawer.\" O que é \"it\"?",5]
+],
+"truth":[
+["Use soap around a cut.","Use sabão em volta de um corte.","true","Está em CUTS: wash around it with soap."],
+["Ice is very good for a burn.","Gelo é muito bom para queimadura.","false","O texto diz: no ice."],
+["Most accidents happen in the kitchen.","A maioria dos acidentes acontece na cozinha.","not said","O folheto dá um exemplo na cozinha, mas não diz onde há mais acidentes."],
+["Put the burn in water for two minutes.","Deixe a queimadura na água por dois minutos.","false","São vinte minutos: twenty minutes."],
+["For a long, deep cut, you call a doctor.","Para um corte longo e fundo, chame um médico.","true","Está em CALL A DOCTOR."]
+],
+"guess":[
+["soap",1,["sabão","sal","toalha"]],
+["cool",2,["fresca","quente","suja"]],
+["cloth",1,["pano","copo","prato"]],
+["face",4,["rosto","pé","joelho"]]
+],
+"talk":[
+["What do you do for a small cut?","O que você faz quando tem um corte pequeno?","I wash it with water and soap, and then I use a bandage.","Lavo com água e sabão e depois uso um curativo."],
+["Who can help you at home with a problem like this?","Quem pode ajudar você em casa com um problema desses?","My mom can help. She's calm and she knows what to do.","Minha mãe pode ajudar. Ela é calma e sabe o que fazer."]
+]
+},
+"writing":{
+"kind":"email",
+"title":["An email asking for help","Um e-mail pedindo ajuda"],
+"situation":["Karen has a math exam on Friday. She writes to Lucas, a classmate who is good at math.","A Karen tem prova de matemática na sexta. Ela escreve para o Lucas, um colega que é bom em matemática."],
+"model":[
+["Say hello and how you are.","Cumprimente e diga como você está.","Hi, Lucas! How are you?"],
+["Say the problem.","Diga o problema.","We have a math exam on Friday, and I can't understand lesson five."],
+["Ask for help and say when.","Peça ajuda e diga quando.","Can you help me? We can meet on Wednesday at four in the library."],
+["Offer help back.","Ofereça ajuda em troca.","I can help you with your English, and I can bring chocolate."],
+["Finish.","Termine.","Thanks a lot! Karen"]
+],
+"modelPt":"Oi, Lucas! Como vai? Temos prova de matemática na sexta e não consigo entender a lição cinco. Você pode me ajudar? Podemos nos encontrar na quarta às quatro, na biblioteca. Posso ajudar você com o inglês e posso levar chocolate. Muito obrigada! Karen",
+"phrases":[
+["How are you?","Como vai?"],
+["I can't understand...","Não consigo entender..."],
+["Can you help me with...?","Você pode me ajudar com...?"],
+["It's too difficult for me.","É difícil demais para mim."],
+["We can meet on... at...","Podemos nos encontrar na / no... às..."],
+["Are you free on...?","Você está livre na / no...?"],
+["I can help you with...","Posso ajudar você com..."],
+["Thanks a lot!","Muito obrigado(a)!"]
+],
+"correct":[
+["Can you help me in math?",["Can you help me with math?","Can you help me with my math?"],"Ajudar com uma coisa é help with."],
+["I can't to understand this.",["I can't understand this.","I cannot understand this."],"Depois de can não vem to."],
+["Can you explain me the lesson?",["Can you explain the lesson to me?","Can you explain the lesson?"],"Com explain, a pessoa vem depois e leva to: explain the lesson to me."],
+["I have a doubt.",["I have a question."],"Para dúvida de aula, o inglês usa question."],
+["Do you can meet on Monday?",["Can you meet on Monday?"],"A pergunta com can não usa do."],
+["He goes to home at five.",["He goes home at five."],"Go home, sem to."]
+],
+"change":[
+{
+"do":["Make it a polite question with Can you.","Faça um pedido com Can you."],
+"items":[
+["Help me.",["Can you help me?","Can you help me, please?","Can you please help me?"]],
+["Show me your notes.",["Can you show me your notes?","Can you show me your notes, please?","Can you please show me your notes?"]],
+["Speak slowly.",["Can you speak slowly?","Can you speak slowly, please?","Can you please speak slowly?"]]
+]
+},
+{
+"do":["Use one or ones. Don't repeat the noun.","Use one ou ones, sem repetir o substantivo."],
+"items":[
+["I don't have the blue book. I have the red book.",["I don't have the blue one. I have the red one.","I don't have the blue book. I have the red one."]],
+["The first question is easy. The second question is hard.",["The first one is easy. The second one is hard.","The first question is easy. The second one is hard."]],
+["I like the old lessons, not the new lessons.",["I like the old ones, not the new ones.","I like the old lessons, not the new ones."]]
+]
+}
+],
+"plan":[
+["What subject is difficult?","Qual matéria está difícil?"],
+["When is the exam?","Quando é a prova?"],
+["When and where can you meet?","Quando e onde vocês podem se encontrar?"],
+["How can you help back?","Como você pode ajudar em troca?"]
+],
+"task":["You have a problem with your computer or phone before an important class. Write to a classmate and ask for help.","Você está com um problema no computador ou no celular antes de uma aula importante. Escreva a um colega pedindo ajuda."],
+"length":[30,50],
+"use":["I can't","Can you","on","I can","Thanks"],
+"check":[
+["Is the problem clear?","O problema está claro?"],
+["Is there no to after can?","Depois de can não há to?"],
+["Is it help me with?","Você usou help me with?"],
+["Is there a day and a time?","Há um dia e um horário?"],
+["Do you offer something?","Você oferece alguma coisa?"]
+],
+"sample":"Hi, Oscar!\n\nI have a problem. I can't open my file, and the class is on Monday. Can you help me on Sunday? You're good with computers.\n\nI can make you a big sandwich, or two small ones.\n\nThanks!\nJulia",
+"samplePt":"Oi, Oscar!\n\nEstou com um problema. Não consigo abrir meu arquivo, e a aula é na segunda. Você pode me ajudar no domingo? Você é bom com computadores.\n\nPosso fazer um sanduíche grande para você, ou dois pequenos.\n\nObrigada!\nJulia"
+},
+"conversations":[
+{
+"title":["At the pharmacy","Na farmácia"],
+"partner":"priya",
+"name":"Pharmacist",
+"place":["You are on a trip and you don't feel well. You go to a pharmacy.","Você está viajando e não se sente bem. Você entra numa farmácia."],
+"goal":["Say what hurts and ask how to use the medicine.","Diga o que dói e pergunte como tomar o remédio."],
+"turns":[
+["Good morning! What's the matter?","Bom dia! Qual é o problema?",["Say what hurts: a tooth, a knee...","Diga o que dói: um dente, um joelho..."],"Good morning. My tooth hurts.","Bom dia. Estou com dor de dente."],
+["I see. Can you sleep?","Entendi. Você consegue dormir?",["Answer and say something more.","Responda e diga mais alguma coisa."],"No, I can't. It's a big problem.","Não consigo. É um problemão."],
+["Okay. Are you allergic to something?","Certo. Você tem alergia a alguma coisa?",["You don't know the word allergic. Ask.","Você não conhece a palavra allergic. Pergunte."],"Sorry, what's \"allergic\"?","Desculpe, o que é \"allergic\"?"],
+["Allergic: some things are not good for you.","Allergic, alérgico: algumas coisas fazem mal para você.",["That was very fast! Ask her to slow down.","Rápido demais! Peça para ela ir mais devagar."],"Can you speak slowly, please?","Pode falar devagar, por favor?"],
+["Of course. Is... medicine... a problem... for you?","Claro. Remédio... é... um problema... para você?",["Say no, there's no problem.","Diga que não, sem problema."],"No, no problem.","Não, sem problema."],
+["Good. So this box is for you.","Ótimo. Então esta caixa é para você.",["Ask how to use it.","Pergunte como se usa."],"Thank you. How do I use it?","Obrigado(a). Como eu tomo?"],
+["Take one, two times a day, with water.","Tome um, duas vezes por dia, com água.",["Check: say it again as a question.","Confira: repita em forma de pergunta."],"One, two times a day?","Um, duas vezes por dia?"],
+["That's right. And see a doctor, okay?","Isso mesmo. E procure um médico, tá?",["Say okay and thank her.","Diga que tudo bem e agradeça."],"Okay, no problem. Thank you very much!","Tudo bem, pode deixar. Muito obrigado(a)!"]
+],
+"end":["You're welcome. I hope you're okay tomorrow!","De nada. Espero que amanhã esteja melhor!"]
+},
+{
+"title":["The ticket machine","A máquina de bilhetes"],
+"partner":"george",
+"name":"George",
+"place":["You are at a station. You can't use the ticket machine.","Você está numa estação. Você não sabe usar a máquina de bilhetes."],
+"goal":["Ask for help, follow the steps and get your ticket.","Peça ajuda, siga os passos e pegue o seu bilhete."],
+"turns":[
+["Excuse me, are you using this?","Com licença, você está usando isso?",["Say you can't use it. Ask for help.","Diga que não sabe usar. Peça ajuda."],"I can't use it. Can you help me?","Não sei usar. Pode me ajudar?"],
+["Okay, but I'm busy! Where are you going?","Tá, mas estou ocupado! Para onde você vai?",["Say where you're going.","Diga para onde você vai."],"I'm going downtown.","Vou para o centro."],
+["Right. First, look at the screen.","Certo. Primeiro, olhe para a tela.",["Say okay. Ask which button now.","Diga que ok. Pergunte qual botão agora."],"Okay. Which button now?","Ok. Qual botão agora?"],
+["The big one. No, the small one!","O grande. Não, o pequeno!",["Ask if it's this small one.","Pergunte se é este pequeno."],"This one? This small one?","Este? Este pequeno?"],
+["Yes. One ticket or two?","Isso. Um bilhete ou dois?",["Say how many tickets.","Diga quantos bilhetes."],"Just one, please.","Só um, por favor."],
+["Now put your money in.","Agora coloque o dinheiro.",["The machine gives the money back. Say it.","A máquina devolve o dinheiro. Avise."],"It isn't taking my money!","Ela não aceita o meu dinheiro!"],
+["Try again, slowly and carefully.","Tente de novo, devagar e com cuidado.",["It works now! Say so.","Agora deu certo! Diga isso."],"Oh, it's working now!","Ah, agora foi!"],
+["Great. Take your ticket. Oh, my train!","Ótimo. Pegue o bilhete. Ih, meu trem!",["Thank him and tell him to run.","Agradeça e diga para ele correr."],"Thank you so much! Run!","Muito obrigado(a)! Corre!"]
+],
+"end":["No problem! Bye, bye!","De nada! Tchau, tchau!"]
+}
+],
+"fluency":{
+"questions":[
+["What's your favorite school subject?","Qual é a sua matéria favorita?","English! I really love my teacher.","Inglês! Adoro minha professora."],
+["What subject is difficult for you?","Que matéria é difícil para você?","Math! Numbers are very hard.","Matemática! Os números são muito difíceis."],
+["Do you often ask for help?","Você pede ajuda muitas vezes?","No, I try and try first.","Não, primeiro eu tento e tento."],
+["Who helps you with your computer?","Quem ajuda você com o computador?","My little sister. She's eleven!","Minha irmãzinha. Ela tem onze anos!"],
+["Can you fix things?","Você sabe consertar coisas?","A bit. I can fix my bike.","Um pouco. Sei consertar minha bicicleta."],
+["What do you do when you're ill?","O que você faz quando está doente?","I go to bed and watch TV.","Vou para a cama ver TV."],
+["Can you study with music?","Você consegue estudar com música?","Yes, I can, but very low.","Consigo, mas bem baixinho."],
+["Do you sleep before an exam?","Você dorme antes de uma prova?","Not much! My brain doesn't stop.","Pouco! Meu cérebro não para."]
+],
+"talk":{
+"topic":["Something I can do well","Uma coisa que eu sei fazer bem"],
+"points":[
+["What you can do","O que você sabe fazer"],
+["Who you do it for","Para quem você faz"],
+["How to do it, step by step","Como se faz, passo a passo"],
+["The difficult part","A parte difícil"]
+],
+"useful":[
+["I can... very well.","Eu sei... muito bem."],
+["People ask me to...","As pessoas me pedem para..."],
+["First, you...","Primeiro, você..."],
+["Slowly and carefully.","Devagar e com cuidado."],
+["But I can't...","Mas eu não consigo..."]
+],
+"model":"I'm Omar, and I can tie a tie very well. Before an important day, my friends come to my house. First, I put the tie around the neck. Slowly and carefully, one, two, three, and it's ready. It's easy, and I can show you. But there's one problem. I can't do it on my own neck!",
+"modelPt":"Eu sou o Omar e sei dar nó em gravata muito bem. Antes de um dia importante, meus amigos vêm à minha casa. Primeiro, coloco a gravata em volta do pescoço. Devagar e com cuidado, um, dois, três, e pronto. É fácil, e posso mostrar. Mas tem um problema. Não consigo fazer no meu pescoço!"
+}
+},
 "speak":{
-"teen":{"task":"A new student needs help with the school computer.","pt":"Um aluno novo precisa de ajuda com o computador da escola.","ask":["Can you help me, please?","What can you do on this computer?","Can you show me again?"],"model":"Of course! I can help you. Put your name here and your student number there. You can't remember it? Ask the teacher. Try it. It's easy!","askPt":["Você pode me ajudar, por favor?","O que você consegue fazer neste computador?","Pode me mostrar de novo?"],"modelPt":"Claro! Posso ajudar você. Coloque o seu nome aqui e o seu número de aluno ali. Não consegue lembrar? Pergunte ao professor. Tente. É fácil!"},
-"adult":{"task":"A neighbor can't open a door. Offer help.","pt":"Um vizinho não consegue abrir uma porta. Ofereça ajuda.","ask":["Excuse me, can you help me?","Can you fix this door?","Do you have an idea?"],"model":"Sure. What's wrong? Let me try. Give me your key. Oh, I can't open it. Maybe it's the wrong key. Ask your wife.","askPt":["Com licença, pode me ajudar?","Você consegue consertar esta porta?","Você tem alguma ideia?"],"modelPt":"Claro. Qual é o problema? Deixe eu tentar. Me dê a sua chave. Ah, não consigo abrir. Talvez seja a chave errada. Pergunte à sua esposa."},
+"teen":{
+"task":"A new student needs help with the school computer.",
+"pt":"Um aluno novo precisa de ajuda com o computador da escola.",
+"ask":["Can you help me, please?","What can you do on this computer?","Can you show me again?"],
+"model":"Of course! I can help you. Put your name here and your student number there. You can't remember it? Ask the teacher. Try it. It's easy!",
+"askPt":["Você pode me ajudar, por favor?","O que você consegue fazer neste computador?","Pode me mostrar de novo?"],
+"modelPt":"Claro! Posso ajudar você. Coloque o seu nome aqui e o seu número de aluno ali. Não consegue lembrar? Pergunte ao professor. Tente. É fácil!"
+},
+"adult":{
+"task":"A neighbor can't open a door. Offer help.",
+"pt":"Um vizinho não consegue abrir uma porta. Ofereça ajuda.",
+"ask":["Excuse me, can you help me?","Can you fix this door?","Do you have an idea?"],
+"model":"Sure. What's wrong? Let me try. Give me your key. Oh, I can't open it. Maybe it's the wrong key. Ask your wife.",
+"askPt":["Com licença, pode me ajudar?","Você consegue consertar esta porta?","Você tem alguma ideia?"],
+"modelPt":"Claro. Qual é o problema? Deixe eu tentar. Me dê a sua chave. Ah, não consigo abrir. Talvez seja a chave errada. Pergunte à sua esposa."
+},
 "role":["a person with a problem at the door","a neighbor who wants to help","explain the problem, ask for help and try ideas"]
 },
-"write":["Write a note to ask a neighbor for help.","Escreva um bilhete pedindo ajuda a um vizinho.","Hi! I have a problem. I can't fix my bike. Can you help me, please? Come at seven. I can make you a coffee.","Oi! Estou com um problema. Não consigo consertar a minha bicicleta. Você pode me ajudar, por favor? Venha às sete. Posso fazer um café para você."]
+"write":["Write a note to ask a neighbor for help.","Escreva um bilhete pedindo ajuda a um vizinho.","Hi! I have a problem. I can't fix my bike. Can you help me, please? Come at seven. I can make you a coffee.","Oi! Estou com um problema. Não consigo consertar a minha bicicleta. Você pode me ajudar, por favor? Venha às sete. Posso fazer um café para você."],
+"book":{
+"book":"The Yellow Umbrella",
+"chapter":"Lena",
+"voice":"nina",
+"sofar":["Inside the umbrella there's a message: Lena, Saturday, wait for me. And Mrs. Stone's first name starts with H.","Dentro do guarda-chuva há um recado: Lena, sábado, espere por mim. E o primeiro nome da sra. Stone começa com H."],
+"text":[
+["\"Mrs. Stone, can I ask you a question? Are you Lena?\"","\"Sra. Stone, posso fazer uma pergunta? A senhora é a Lena?\""],
+["The orange stops. \"One person can call me Lena. And he doesn't want to.\"","A laranja para. \"Só uma pessoa pode me chamar de Lena. E ele não quer mais.\""],
+["She tells me everything. Thirty years: his window is number three, her office is here. At five, one coffee and two chairs. He talks, and she listens. She gives him an orange. He can't say no, so he eats it.","Ela me conta tudo. Trinta anos: o guichê dele é o três, o escritório dela é aqui. Às cinco, um café e duas cadeiras. Ele fala, e ela escuta. Ela dá uma laranja a ele. Ele não consegue dizer não, então come."],
+["\"We have a plan: the sea. I give him the key to my locker, for his suitcase. Then, that Monday, his umbrella is by my door, with my key. But where is he? He isn't here. It's easy to understand. It's a no.\"","\"Temos um plano: o mar. Dou a ele a chave do meu armário, para a mala dele. Aí, naquela segunda, o guarda-chuva dele está na minha porta, com a minha chave. Mas cadê ele? Ele não está aqui. É fácil de entender. É um não.\""],
+["\"It isn't a no,\" I say. \"Can you come outside with me?\"","\"Não é um não\", eu digo. \"A senhora pode vir comigo lá fora?\""],
+["In the rain, I open the umbrella over her head. She looks up. She reads it slowly, then one more time.","Na chuva, abro o guarda-chuva sobre a cabeça dela. Ela olha para cima. Lê devagar, depois mais uma vez."],
+["\"Wait for me,\" she says. \"I'm not good at that.\"","\"Espere por mim\", ela diz. \"Nisso eu não sou boa.\""],
+["\"He has a bad knee,\" I say. \"He can't walk very well, but he can take a taxi. Sofia can help.\"","\"Ele está com o joelho ruim\", eu digo. \"Não consegue andar direito, mas pode pegar um táxi. A Sofia pode ajudar.\""],
+["Mrs. Stone's eyes are wet. Maybe it's the rain. \"Can you help me too?\"","Os olhos da sra. Stone estão molhados. Talvez seja a chuva. \"Você pode me ajudar também?\""],
+["\"Of course. What can I do?\"","\"Claro. O que eu posso fazer?\""],
+["\"Rosa thinks that the ticket is hers. Somebody has to tell her the truth. I can't.\"","\"A Rosa acha que a passagem é dela. Alguém tem que contar a verdade a ela. Eu não consigo.\""],
+["At the office door, Mrs. Stone says, \"Please tell her.\" Rosa is in my chair, with her pink cap and a very big suitcase.","Na porta do escritório, a sra. Stone diz: \"Conte a ela, por favor.\" A Rosa está na minha cadeira, com o boné rosa e uma mala enorme."],
+["\"Tell me what?\" she asks.","\"Contar o quê?\", ela pergunta."]
+],
+"words":[
+["everything","tudo","all the things"],
+["locker","armário","a small metal box with a key for your bags"],
+["outside","lá fora","not in a house or room"],
+["over her head","sobre a cabeça dela","above her"],
+["suitcase","mala","a big bag for a trip"],
+["truth","verdade","what is really true"]
+],
+"quiz":[
+["Who can call Mrs. Stone Lena?",["Only one person","All her friends","Only her boss"],"Quem pode chamar a sra. Stone de Lena?",1],
+["Why does the man eat the oranges?",["He can't say no to her","He loves all fruit","He is always very hungry"],"Por que ele come as laranjas?",2],
+["What does she think when she sees the umbrella?",["He doesn't want to go","He is at Nick's cafe","He needs a new locker"],"O que ela pensa quando vê o guarda-chuva?",3],
+["Where does Mrs. Stone read the message?",["Outside, in the rain","In the office, at her table","At home, after work"],"Onde a sra. Stone lê o recado?",5],
+["What can't Mrs. Stone do?",["Tell Rosa the truth","Take the bus to the sea","Open her old locker"],"O que a sra. Stone não consegue fazer?",10]
+],
+"next":["How is Rosa going to take the news?","Como a Rosa vai receber a notícia?"]
+}
 }

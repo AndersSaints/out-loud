@@ -1,0 +1,264 @@
+{
+"id":"a2-test",
+"voices":{"fm":"leo"},
+"listening":[
+{
+"kind":"shopping",
+"title":"New glasses for Nina",
+"intro":["Nina is in a store that sells glasses. An assistant is helping her.","A Nina está numa ótica. Um atendente está ajudando."],
+"people":{"Nina":"nina","Assistant":"george"},
+"lines":[
+["Assistant","Good afternoon. Can I help you?","Boa tarde. Posso ajudar?"],
+["Nina","Yes, please. I want new glasses. Mine are old and boring.","Pode, sim. Quero óculos novos. Os meus são velhos e sem graça."],
+["Assistant","No problem. Take them off and try these red ones.","Sem problema. Tire os seus e experimente estes vermelhos."],
+["Nina","Okay. Hmm. Where's the mirror?","Está bem. Hum. Cadê o espelho?"],
+["Assistant","You're looking at it.","Você está olhando para ele."],
+["Nina","Oh! Sorry. I can't see anything without my glasses.","Ah! Desculpe. Não enxergo nada sem os meus óculos."],
+["Assistant","Come closer. There. What do you think?","Chegue mais perto. Pronto. O que achou?"],
+["Nina","They're too big. I look like my grandpa.","São grandes demais. Fico parecendo o meu avô."],
+["Assistant","How about these? A lot of people are buying them now.","E estes? Muita gente está comprando agora."],
+["Nina","They're nice. I like the shape, too. How much are they?","São bonitos. Gosto do formato também. Quanto custam?"],
+["Assistant","Two hundred and forty dollars.","Duzentos e quarenta dólares."],
+["Nina","Wow. Is there anything that isn't so expensive?","Nossa. Tem alguma coisa que não seja tão cara?"],
+["Assistant","These green ones are on sale. Ninety dollars.","Estes verdes estão em promoção. Noventa dólares."],
+["Nina","I like the color, but they hurt my nose.","Gosto da cor, mas machucam o meu nariz."],
+["Assistant","Both of those are out, then. Let me see.","Então esses dois estão fora. Deixe-me ver."],
+["Assistant","Try this last pair. I found them on the table.","Experimente este último par. Achei em cima da mesa."],
+["Nina","Oh, these are different! They're really comfortable.","Ah, estes são diferentes! São muito confortáveis."],
+["Nina","And I can see myself! I can see everything!","E eu consigo me ver! Consigo ver tudo!"],
+["Nina","I love them. They're not too big, and not too serious.","Adorei. Não são grandes demais, nem sérios demais."],
+["Nina","I'll take them. How much are they?","Vou levar. Quanto custam?"],
+["Assistant","Nothing at all.","Não custam nada."],
+["Nina","Nothing? Is this some kind of present?","Nada? É algum tipo de presente?"],
+["Assistant","No. You put them on that table ten minutes ago.","Não. Você os colocou naquela mesa dez minutos atrás."],
+["Nina","Wait. Are these my old, boring glasses?","Espera. Esses são os meus óculos velhos e sem graça?"],
+["Assistant","They look very good on you.","Ficam muito bem em você."]
+],
+"gist":[
+["What happens to Nina in the store?",["She gets a surprise when she wants to pay.","She buys the most expensive pair.","She loses her old glasses there."],"O que acontece com a Nina na loja?"],
+["Why does Nina have trouble looking at the new glasses?",["She can't see well without her own.","The store doesn't have a good light.","The assistant is holding the mirror."],"Por que a Nina tem dificuldade para ver os óculos novos?"]
+],
+"detail":[
+["Why does Nina want new glasses?",["She's tired of the way hers look.","Hers are broken in the middle.","She can't find hers at home."],"Por que a Nina quer óculos novos?",0,2],
+["What is wrong with the red glasses?",["Their size","Their color","Their price"],"Qual é o problema dos óculos vermelhos?",6,7],
+["What does Nina think about the two hundred and forty dollars?",["It's more than she wants to pay.","It's a good price for that pair.","It's less than she paid before."],"O que a Nina acha dos duzentos e quarenta dólares?",8,11],
+["Why doesn't she want the green ones?",["They don't feel good on her face.","She doesn't like that color.","They aren't on sale anymore."],"Por que ela não quer os verdes?",12,14],
+["Where was the last pair?",["On a table","In a box","In the window"],"Onde estava o último par?",15,18],
+["How much does Nina have to pay for the last pair?",["Nothing, because it's already hers.","Nothing, because it's a present.","Ninety dollars, because of the sale."],"Quanto a Nina tem que pagar pelo último par?",19,24]
+],
+"catch":[
+[2,"Take them off"],
+[5,"can't see anything"],
+[11,"that isn't so"],
+[14,"Both of those"],
+[19,"I'll take them"],
+[22,"put them on"]
+]
+},
+{
+"kind":"talk",
+"title":"Walter learns something new",
+"intro":["Walter is giving a short talk at a school event for adult students. He's telling them about his past year.","O Walter está dando uma palestra curta numa noite para alunos adultos. Ele conta como foi o último ano para ele."],
+"people":{"Walter":"walter"},
+"lines":[
+["Walter","Good evening. My name's Walter, and I drive the number twelve bus.","Boa noite. Meu nome é Walter e eu dirijo o ônibus número doze."],
+["Walter","I'm not very good at talking without a wheel in my hands.","Não sou muito bom em falar sem um volante nas mãos."],
+["Walter","A year ago, I couldn't swim. Not even a little.","Um ano atrás, eu não sabia nadar. Nem um pouco."],
+["Walter","I grew up near the sea, so I never told anybody.","Cresci perto do mar, por isso nunca contei para ninguém."],
+["Walter","Then my granddaughter Zoe asked me to go swimming with her.","Aí a minha neta Zoe me pediu para ir nadar com ela."],
+["Walter","She was seven. I said I had a cold.","Ela tinha sete anos. Eu disse que estava resfriado."],
+["Walter","The next week, I said I had a bad back.","Na semana seguinte, eu disse que estava com dor nas costas."],
+["Walter","The week after that, she asked me, \"Are you scared, Grandpa?\"","Na outra semana, ela me perguntou: \"Você está com medo, vovô?\""],
+["Walter","That night I decided to sign up for a class.","Naquela noite decidi me inscrever numa aula."],
+["Walter","There were eight students. Seven of them were six years old.","Havia oito alunos. Sete deles tinham seis anos."],
+["Walter","The other one was me.","O outro era eu."],
+["Walter","The teacher was twenty. She called all of us \"my little fish.\"","A professora tinha vinte anos. Ela chamava todos nós de \"meus peixinhos\"."],
+["Walter","I didn't want to go back, but a boy called Oscar helped me.","Eu não queria voltar, mas um menino chamado Oscar me ajudou."],
+["Walter","He said, \"It's easy. Just don't drink the water.\"","Ele disse: \"É fácil. É só não beber a água.\""],
+["Walter","I went every Monday, after driving all day. I was always tired.","Fui toda segunda, depois de dirigir o dia inteiro. Eu estava sempre cansado."],
+["Walter","It took me five months to get to the other side.","Levei cinco meses para chegar ao outro lado."],
+["Walter","When I got there, Oscar clapped. I almost cried.","Quando cheguei lá, o Oscar bateu palmas. Quase chorei."],
+["Walter","In August, I called Zoe. \"Let's go to the beach,\" I told her.","Em agosto, liguei para a Zoe. \"Vamos à praia\", eu disse."],
+["Walter","And she said, \"Grandpa, I don't like swimming anymore. I like horses.\"","E ela disse: \"Vovô, eu não gosto mais de nadar. Gosto de cavalos.\""],
+["Walter","So now I swim by myself on Sundays. I really enjoy it.","Então agora eu nado sozinho aos domingos. Gosto muito."],
+["Walter","And no, I'm not going to learn to ride a horse.","E não, eu não vou aprender a andar a cavalo."]
+],
+"gist":[
+["What is Walter's talk about?",["How he learned to swim as an older man","How he taught his granddaughter to swim","How he changed his job after many years"],"Sobre o que é a palestra do Walter?"],
+["How does Walter feel about swimming now?",["He likes it, even without Zoe.","He only does it to please Zoe.","He is still too scared to do it."],"Como o Walter se sente em relação à natação hoje?"]
+],
+"detail":[
+["Why did Walter never tell anybody that he couldn't swim?",["People from near the sea usually can.","His granddaughter was too young then.","His job didn't leave him time to talk."],"Por que o Walter nunca contou que não sabia nadar?",1,3],
+["Why did Walter talk about a cold and a bad back?",["He didn't want to go in the water.","He was sick for two or three weeks.","He didn't want to see his granddaughter."],"Por que o Walter falou de resfriado e de dor nas costas?",4,7],
+["What was special about his class?",["The other students were small children.","The teacher was as old as Walter.","He was the only student in the pool."],"O que havia de diferente na turma dele?",8,11],
+["Who made Walter go on with the class?",["A child in his group","His young teacher","His granddaughter"],"Quem fez o Walter continuar as aulas?",12,13],
+["When did Walter go to his class?",["After work, once a week","Before work, every day","On Sundays, with Zoe"],"Quando o Walter ia à aula?",14,16],
+["Why didn't Walter and Zoe go to the beach to swim?",["She was interested in something else.","She was afraid of the sea by then.","He had to drive his bus that month."],"Por que o Walter e a Zoe não foram nadar na praia?",17,20]
+],
+"catch":[
+[1,"not very good at"],
+[5,"had a cold"],
+[8,"decided to sign up"],
+[12,"didn't want to"],
+[15,"It took me"],
+[18,"swimming anymore"]
+]
+}
+],
+"reading":{
+"kind":"article",
+"title":"Who planted flowers at the bus stop?",
+"voice":"maya",
+"text":[
+["For years, the bus stop on Cedar Street was the saddest place in our neighborhood. There was a broken seat, some old paper and a lot of dry ground. People waited there and looked at their phones, because there was nothing else to see.","Durante anos, o ponto de ônibus da Cedar Street foi o lugar mais triste do nosso bairro. Havia um banco quebrado, papéis velhos e muita terra seca. As pessoas esperavam ali olhando o celular, porque não havia mais nada para ver."],
+["Then, one morning in April, there were yellow flowers next to the seat. A week later, there were red ones, too. Somebody was working there at night, or very early, and nobody knew who.","Então, numa manhã de abril, apareceram flores amarelas ao lado do banco. Uma semana depois, havia vermelhas também. Alguém estava trabalhando ali à noite, ou bem cedo, e ninguém sabia quem."],
+["Everybody had an idea. The woman from the bakery said it was the city. The city said it wasn't. Two children were sure it was magic. I decided to find out, so I got up at five and waited across the street with a big cup of coffee.","Todo mundo tinha um palpite. A mulher da padaria disse que era a prefeitura. A prefeitura disse que não. Duas crianças tinham certeza de que era mágica. Resolvi descobrir: levantei às cinco e fiquei esperando do outro lado da rua com um copo grande de café."],
+["At half past five, a small old man walked slowly to the stop. He was carrying two bottles of water and a spoon. His name is Mr. Lee, and he is eighty-one.","Às cinco e meia, um senhor baixinho andou devagar até o ponto. Ele levava duas garrafas de água e uma colher. O nome dele é Sr. Lee, e ele tem oitenta e um anos."],
+["\"I can't sleep after five,\" he told me. \"My wife loved flowers, and I don't have a yard. So I use this one.\" He doesn't want any money or a photo in the newspaper. He only asked for one thing: please don't leave your coffee cups there.","\"Não consigo dormir depois das cinco\", ele me contou. \"Minha esposa adorava flores, e eu não tenho quintal. Então uso este.\" Ele não quer dinheiro nem foto no jornal. Só pediu uma coisa: por favor, não deixem copos de café ali."],
+["Before leaving, I asked about the big green plant behind the seat. It has small red tomatoes on it. Mr. Lee looked at it for a long time. \"That isn't mine,\" he said. \"I've never planted a tomato in my life.\"","Antes de ir embora, perguntei sobre a planta verde e grande atrás do banco. Ela tem tomatinhos vermelhos. O Sr. Lee ficou olhando para ela um bom tempo. \"Essa não é minha\", disse. \"Nunca plantei um tomate na vida.\""],
+["Now we know the answer. Pedro, a ten-year-old boy, takes the bus there every day. His dad always puts tomato in his sandwich. \"I hate tomato,\" Pedro explained, \"so I throw it behind the seat.\" His dad reads this newspaper. Sorry, Pedro.","Agora sabemos a resposta. O Pedro, um menino de dez anos, pega o ônibus ali todo dia. O pai dele sempre põe tomate no sanduíche. \"Eu detesto tomate\", explicou o Pedro, \"então jogo atrás do banco.\" O pai dele lê este jornal. Foi mal, Pedro."]
+],
+"gist":[
+["What is this article mostly about?",["Finding out who made a place prettier","Asking the city to repair a bus stop","Teaching children how to grow food"],"Sobre o que é principalmente este artigo?"],
+["What is the surprise at the end?",["One of the plants grew by accident.","Mr. Lee didn't plant any of the flowers.","A boy takes the old man's tomatoes every day."],"Qual é a surpresa no final?"]
+],
+"detail":[
+["Why did people look at their phones at the stop?",["The place had nothing interesting.","The buses were always very late.","They were reading about the flowers."],"Por que as pessoas olhavam o celular no ponto?",0],
+["What does \"ones\" mean in \"there were red ones, too\"?",["Flowers","Seats","Mornings"],"O que quer dizer \"ones\" em \"there were red ones, too\"?",1],
+["How did the writer find the answer to the first mystery?",["By watching the stop early in the morning","By asking the woman who works at the bakery","By sending a question to the city office"],"Como o autor resolveu o primeiro mistério?",2],
+["Why does Mr. Lee use the bus stop for his flowers?",["He has no garden of his own.","He waits for a bus there every day.","The city asked him to help there."],"Por que o Sr. Lee usa o ponto para as flores dele?",4],
+["What does Mr. Lee ask people to do?",["Take their trash with them","Bring water for the plants","Keep his name a secret"],"O que o Sr. Lee pede às pessoas?",4],
+["How did Mr. Lee probably feel when he looked at the tomato plant?",["He didn't understand why it was there.","He was proud of his biggest plant.","He was sorry because it looked very dry."],"Como o Sr. Lee provavelmente se sentiu ao olhar o pé de tomate?",5],
+["Why does the writer say \"Sorry, Pedro\" at the end?",["His dad is going to learn his secret.","He can't take that bus anymore.","The writer has removed his plant."],"Por que o autor diz \"Sorry, Pedro\" no final?",6]
+],
+"truth":[
+["The first flowers that appeared were red.","As primeiras flores que apareceram eram vermelhas.","false","As primeiras eram amarelas (yellow); as vermelhas vieram uma semana depois."],
+["The city planted the flowers.","A prefeitura plantou as flores.","false","A prefeitura disse que não era ela, e quem planta é o Sr. Lee."],
+["Mr. Lee's wife liked flowers.","A esposa do Sr. Lee gostava de flores.","true","Ele diz: \"My wife loved flowers\"."],
+["Mr. Lee used to work as a gardener.","O Sr. Lee trabalhava como jardineiro.","not said","O texto não diz qual era o trabalho dele."],
+["Pedro doesn't like tomato.","O Pedro não gosta de tomate.","true","Ele diz: \"I hate tomato\"."]
+],
+"guess":[
+["dry",0,["seca","fria","limpa"]],
+["sure",2,["certas","cansadas","tristes"]],
+["carrying",3,["levando","vendendo","procurando"]],
+["throw",6,["jogo","como","guardo"]]
+]
+},
+"writing":{
+"kind":"apology message",
+"title":["Saying sorry to a friend","Pedindo desculpa a um amigo"],
+"correct":[
+["I didn't can sleep last night.",["I couldn't sleep last night.","I could not sleep last night.","Last night I couldn't sleep.","Last night I could not sleep."],"O passado de can é could. Na negativa: couldn't, sem didn't."],
+["Had a lot of people at the party.",["There were a lot of people at the party.","There were lots of people at the party.","There were many people at the party.","A lot of people were at the party.","Many people were at the party."],"\"Tinha\" no sentido de existir é there was ou there were. People é plural."],
+["I already did my homework yet.",["I've already done my homework.","I have already done my homework.","I already did my homework.","I've done my homework already.","I did my homework already.","I already have done my homework."],"Already é para o que já aconteceu. Yet fica para perguntas e negativas."],
+["She said me the truth.",["She told me the truth.","She told the truth to me.","She told the truth."],"Contar algo a alguém é tell: tell me the truth."],
+["I decided learning Spanish.",["I decided to learn Spanish.","I decided on learning Spanish.","I've decided to learn Spanish."],"Depois de decide vem to mais o verbo."],
+["Can you explain me the question?",["Can you explain the question to me?","Could you explain the question to me?","Can you explain the question?","Can you explain this question to me?","Can you explain that question to me?","Can you explain this question?","Could you explain the question?"],"Explain pede to antes da pessoa: explain something to me."]
+],
+"change":[
+{
+"do":["Make it a polite question. Start with Could.","Faça um pedido educado. Comece com Could."],
+"items":[
+["Give me another cup.",["Could you give me another cup, please?","Could you please give me another cup?","Could you give me another cup?","Could I have another cup, please?","Could I have another cup?"]],
+["Send me the address.",["Could you send me the address, please?","Could you please send me the address?","Could you send me the address?","Could you send the address to me, please?","Could you send the address to me?"]],
+["Help me with my bags.",["Could you help me with my bags, please?","Could you please help me with my bags?","Could you help me with my bags?"]]
+]
+},
+{
+"do":["Use it or them in place of the thing.","Use it ou them no lugar da coisa."],
+"items":[
+["Take off your shoes.",["Take them off.","Take them off, please.","Please take them off."]],
+["Please turn down the music.",["Please turn it down.","Turn it down, please.","Turn it down."]],
+["Put on your jacket.",["Put it on.","Put it on, please.","Please put it on."]]
+]
+}
+],
+"plan":[
+["What did you borrow, and who from?","O que você pegou emprestado, e de quem?"],
+["What happened to it, and when?","O que aconteceu com ela, e quando?"],
+["What have you already done about it?","O que você já fez para resolver?"],
+["What can you do now to make it right?","O que você pode fazer agora para consertar a situação?"]
+],
+"task":["You borrowed something from a friend, and something bad happened to it. Write a message: say what happened, say sorry, tell what you have already done and offer a solution.","Você pegou uma coisa emprestada de um amigo, e aconteceu algo ruim com ela. Escreva uma mensagem: conte o que houve, peça desculpa, diga o que já fez e proponha uma solução."],
+"length":[50,80],
+"use":["I'm really sorry","yesterday","already","but","Could I"],
+"check":[
+["Is it clear what happened, and to which thing?","Está claro o que aconteceu, e com qual coisa?"],
+["Did you say sorry near the beginning?","Você pediu desculpa logo no começo?"],
+["Did you use the simple past for what happened?","Você usou o passado simples para contar o que houve?"],
+["Did you offer to fix the problem?","Você se ofereceu para resolver o problema?"],
+["Does it sound like a friend talking, with no long excuses?","Parece uma conversa entre amigos, sem desculpas compridas?"]
+],
+"sample":"Hi, Diana.\n\nI'm really sorry, but I have bad news about your white jacket. I wore it to a barbecue yesterday, and I got ketchup on it.\n\nI've already washed it twice, but you can still see a big red spot. Could I take it to the cleaner's on Monday? If that doesn't work, I'll buy you another one.\n\nMy dog is sorry, too. He jumped on me while I was eating.\n\nMarco",
+"samplePt":"Oi, Diana.\n\nMe desculpa mesmo, mas tenho uma má notícia sobre a sua jaqueta branca. Usei num churrasco ontem e sujei de ketchup.\n\nJá lavei duas vezes, mas ainda dá para ver uma mancha vermelha grande. Posso levar na lavanderia na segunda? Se não der certo, compro outra para você.\n\nMeu cachorro também pede desculpa. Ele pulou em mim enquanto eu comia.\n\nMarco"
+},
+"conversations":[
+{
+"title":["The bike isn't ready","A bicicleta não está pronta"],
+"partner":"leo",
+"name":"Leo",
+"place":["You are at Leo's bike shop. You left your bike there on Monday.","Você está na oficina de bicicletas do Leo. Você deixou a sua lá na segunda."],
+"goal":["Find out what happened to your bike and find a way to get around tomorrow.","Descubra o que houve com a sua bicicleta e dê um jeito de se virar sem ela amanhã."],
+"turns":[
+["Hi there! What can I do for you?","Oi! Em que posso ajudar?",["Say you've come to get your bike, and when you left it.","Diga que veio buscar a bicicleta e quando a deixou."],"Hi! I've come to get my bike. I left it here on Monday.","Oi! Vim buscar a minha bicicleta. Deixei aqui na segunda."],
+["Monday... Right. What does it look like?","Segunda... Certo. Como ela é?",["Describe your bike.","Descreva a sua bicicleta."],"It's black and not very big, and it has a basket.","É preta, não é muito grande e tem um cestinho."],
+["Oh, that one. I'm afraid it isn't ready yet.","Ah, essa. Infelizmente ainda não está pronta.",["Ask what the problem is.","Pergunte qual é o problema."],"Oh, no. What's wrong with it?","Ah, não. Qual é o problema dela?"],
+["The new wheel hasn't arrived. It's going to be here on Friday.","A roda nova não chegou. Vai chegar na sexta.",["Explain why that's bad for you.","Explique por que isso é ruim para você."],"But I need it tomorrow. I have to get to class.","Mas eu preciso dela amanhã. Tenho que ir para a aula."],
+["I see. Well, I could lend you my old bike.","Entendi. Bom, posso emprestar a minha bicicleta velha.",["Ask what it's like.","Pergunte como ela é."],"That's kind of you. What's it like?","Que gentileza. Como ela é?"],
+["It works very well. It's just very, very pink.","Ela funciona muito bem. Só é muito, muito rosa.",["Say if you want it, and why.","Diga se quer a bicicleta e por quê."],"Pink is fine with me. I only need to get there.","Rosa está ótimo. Eu só preciso chegar lá."],
+["Okay. Now, the repair is going to be sixty dollars.","Certo. Agora, o conserto vai ficar em sessenta dólares.",["Ask for a lower price because you have to wait.","Peça um preço menor por ter que esperar."],"Could you give me a discount, because I have to wait?","Você pode me dar um desconto, já que tenho que esperar?"],
+["Fair enough. Ten percent off. What time can you come on Friday?","Justo. Dez por cento de desconto. Quando você pode vir na sexta?",["Say what time you can come.","Diga a que horas você pode vir."],"I can come at five, after my class.","Posso vir às cinco, depois da aula."]
+],
+"end":["Great. See you on Friday. And no, your bike won't be pink.","Ótimo. Até sexta. E não, a sua bicicleta não vai ficar rosa."]
+},
+{
+"title":["A talk with George","Uma conversa com o George"],
+"partner":"george",
+"name":"George Ellis",
+"place":["You're finishing a level of your English course. George, a friendly examiner, asks you some questions.","Você está terminando um nível do curso de inglês. O George, um examinador simpático, faz algumas perguntas."],
+"goal":["Talk about your life, your plans and what you think.","Fale da sua vida, dos seus planos e do que você pensa."],
+"turns":[
+["Hello, I'm George. Where do you live, and who with?","Olá, eu sou o George. Onde você mora, e com quem?",["Say where you live and who with.","Diga onde você mora e com quem."],"I live in Curitiba with my mom and my little brother.","Moro em Curitiba com a minha mãe e o meu irmão mais novo."],
+["Lovely. What do you usually do after you get home?","Que bom. O que você costuma fazer depois que chega em casa?",["Talk about your evening.","Fale sobre a sua noite."],"I have something to eat, and then I do my homework.","Como alguma coisa e depois faço a lição de casa."],
+["And what's something you're really good at?","E o que você faz muito bem?",["Say one thing you do well.","Diga uma coisa que você faz bem."],"I think I cook quite well. My rice is very good.","Acho que cozinho bem. Meu arroz é muito bom."],
+["Tell me about somebody in your family. What are they like?","Fale de alguém da sua família. Como essa pessoa é?",["Describe a person in your family.","Descreva uma pessoa da sua família."],"My grandma is very funny, and she still works every day.","Minha avó é muito engraçada e ainda trabalha todo dia."],
+["Have you ever done something that really scared you?","Você já fez alguma coisa que deu muito medo?",["Say yes or no, and tell what happened or why not.","Diga sim ou não e conte o que houve ou por que não."],"Yes, I have. Last year I sang in front of my school.","Já. No ano passado cantei na frente da escola."],
+["I see. And what are you doing on your next vacation?","Entendi. E o que você vai fazer nas próximas férias?",["Talk about your plans, or say you don't have any yet.","Fale dos seus planos ou diga que ainda não tem."],"I'm visiting my cousins in Salvador. We're going to the beach.","Vou visitar meus primos em Salvador. Vamos à praia."],
+["What do you want to learn to do in the next few years?","O que você quer aprender a fazer nos próximos anos?",["Say what you want to learn, and why.","Diga o que quer aprender e por quê."],"I want to learn to drive, so I can travel by myself.","Quero aprender a dirigir, para poder viajar por conta própria."],
+["Last one. Which is better, a big city or a small town?","A última. O que é melhor, uma cidade grande ou uma pequena?",["Choose one and give a reason.","Escolha uma e dê um motivo."],"A small town for me, because it isn't as noisy as a city.","Para mim, uma cidade pequena, porque não é tão barulhenta quanto uma grande."]
+],
+"end":["Thank you, that was a real pleasure. Now you can relax.","Obrigado, foi um grande prazer. Agora pode relaxar."]
+}
+],
+"fluency":{
+"questions":[
+["What could you do when you were five?","O que você sabia fazer quando tinha cinco anos?","I could ride a small bike, but I couldn't read.","Eu sabia andar numa bicicleta pequena, mas não sabia ler."],
+["Is there anything under your bed right now?","Tem alguma coisa embaixo da sua cama agora?","Probably one sock and something I don't want to see.","Provavelmente uma meia e alguma coisa que não quero ver."],
+["Would you like to start a new language or a new sport?","Você gostaria de começar um idioma novo ou um esporte novo?","A new sport. I sit too much.","Um esporte novo. Passo tempo demais na cadeira."],
+["What are you doing on Saturday night?","O que você vai fazer no sábado à noite?","I'm meeting two friends and we're watching a movie.","Vou encontrar dois amigos e vamos ver um filme."],
+["What do you do when you get a cold?","O que você faz quando pega um resfriado?","I drink something hot and stay in bed.","Tomo alguma coisa quente e fico na cama."],
+["Do you make your own breakfast?","Você faz o seu próprio café da manhã?","Yes, I make it myself. It's usually bread and fruit.","Sim, eu mesmo faço. Geralmente é pão com fruta."],
+["What kind of movies do you think are boring?","Que tipo de filme você acha chato?","Long ones where people only talk about money.","Os longos em que as pessoas só falam de dinheiro."],
+["Do you still play anything you played when you were little?","Você ainda brinca de alguma coisa que brincava quando era criança?","Yes, I do. I still play soccer with my cousins.","Sim. Ainda jogo futebol com meus primos."]
+],
+"talk":{
+"topic":["How I met a good friend","Como conheci um bom amigo ou uma boa amiga"],
+"points":[
+["Where and when you met","Onde e quando vocês se conheceram"],
+["What happened that day","O que aconteceu naquele dia"],
+["What your friend was like","Como essa pessoa era"],
+["What you still do together","O que vocês ainda fazem juntos"]
+],
+"useful":[
+["We met when I was...","A gente se conheceu quando eu tinha..."],
+["At first I thought...","No começo eu achei..."],
+["My friend was really...","Essa pessoa era muito..."],
+["Both of us...","Nós dois..."],
+["We still...","A gente ainda..."]
+],
+"model":"I met my friend Lucas at a bus station when I was twelve. We had the same blue backpack, and I took his by mistake. When I opened it at home, inside there was a big sandwich and a book about sharks. My mom called the number in the book. That evening his dad drove him to our house. At first Lucas was very quiet, and he looked angry. Then he asked, \"Did you eat my sandwich?\" Of course I did. I was really hungry. We still play soccer together and laugh about that sandwich.",
+"modelPt":"Conheci meu amigo Lucas numa rodoviária quando eu tinha doze anos. A gente tinha a mesma mochila azul, e peguei a dele por engano. Quando abri em casa, dentro tinha um sanduíche grande e um livro sobre tubarões. Minha mãe ligou para o número que estava no livro. Naquela noite o pai dele levou o Lucas de carro até a nossa casa. No começo o Lucas estava muito calado e parecia bravo. Aí ele perguntou: \"Você comeu o meu sanduíche?\" Claro que comi. Eu estava com muita fome. A gente ainda joga futebol junto e ri daquele sanduíche."
+}
+}
+}

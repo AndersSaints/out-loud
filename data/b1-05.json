@@ -1,6 +1,12 @@
 {
 "id":"b1-05",
-"can":[["say how sure you are about something","dizer o quanto você tem certeza de uma coisa"],["use clues to guess what happened","usar pistas para adivinhar o que aconteceu"],["report a mystery from your own life","contar um mistério da sua própria vida"]],
+"voices":{"wa":"leo","fm":"leo"},
+"can":[
+["say how sure you are about something","dizer o quanto você tem certeza de uma coisa"],
+["use clues to guess what happened","usar pistas para adivinhar o que aconteceu"],
+["report a mystery from your own life","contar um mistério da sua própria vida"]
+],
+"first":29,
 "words":[
 ["might","pode ser que","Take a jacket. It might get cold later.","Leve uma jaqueta. Pode ser que esfrie mais tarde."],
 ["may","pode ser que; pode","The museum may be closed on Mondays.","Pode ser que o museu feche às segundas."],
@@ -30,7 +36,58 @@
 ["appear","aparecer","Stars appear in the sky at night.","As estrelas aparecem no céu à noite."],
 ["disappear","desaparecer","Why do my socks always disappear?","Por que as minhas meias sempre desaparecem?"],
 ["case","caso","The police closed the case last week.","A polícia encerrou o caso na semana passada."],
-["detective","detetive","The detective looked at the floor and found a clue.","O detetive olhou o chão e achou uma pista."]
+["detective","detetive","The detective looked at the floor and found a clue.","O detetive olhou o chão e achou uma pista."],
+["flu","gripe","Half the class has the flu, so it's very quiet in here.","Metade da turma está com gripe, então está o maior silêncio aqui."],
+["fox","raposa","A fox has been stealing our neighbor's left slippers.","Uma raposa anda roubando os chinelos do pé esquerdo do vizinho."],
+["pill","comprimido","Take one pill after breakfast, not the whole bottle.","Tome um comprimido depois do café, não o vidro inteiro."],
+["survive","sobreviver","How did this plant survive a month without water?","Como esta planta conseguiu sobreviver um mês sem água?"],
+["odd","estranho, esquisito","That's odd: the fridge was full when I left you alone with it.","Que estranho: a geladeira estava cheia quando deixei você sozinho com ela."],
+["pass out","desmaiar","Drink some water, or you'll pass out in this heat.","Beba água, ou você vai desmaiar neste calor."],
+["allergic","alérgico","No peanuts for me, thanks. I'm allergic to them.","Nada de amendoim para mim, obrigada. Tenho alergia."],
+["bee","abelha","Don't move! There's a bee on your ice cream.","Não se mexa! Tem uma abelha no seu sorvete."],
+["whale","baleia","We saw a whale as long as our bus jump right out of the sea.","Vimos uma baleia do tamanho do nosso ônibus saltar para fora do mar."],
+["scream","gritar","Please don't scream. It's only a very small spider.","Por favor, não grite. É só uma aranha bem pequena."],
+["rubber","borracha","The doctor put on rubber gloves, and my little brother tried to inflate one.","O médico pôs luvas de borracha, e meu irmãozinho tentou encher uma."],
+["get over","recuperar-se de, superar","It took me two weeks to get over that nasty cough.","Levei duas semanas para me recuperar daquela tosse horrível."],
+["illness","doença","The doctor says it isn't a serious illness, just a lazy stomach.","O médico diz que não é uma doença grave, só um estômago preguiçoso."],
+["crab","caranguejo","A crab grabbed my toe and walked sideways with my dignity.","Um caranguejo agarrou meu dedão e saiu andando de lado com a minha dignidade."],
+["vitamin","vitamina","Oranges are full of vitamin C, so stop making that face.","Laranja é cheia de vitamina C, então pare de fazer essa cara."],
+["dig","cavar","Our dog loves to dig holes, especially where we've just planted flowers.","Nosso cachorro adora cavar buracos, principalmente onde acabamos de plantar flores."],
+["hardly","quase não, mal","My throat hurts so much that I can hardly talk.","Minha garganta dói tanto que quase não consigo falar."],
+["side effect","efeito colateral","The only side effect of this medicine is that it makes you sleepy.","O único efeito colateral deste remédio é dar sono."],
+["diet","dieta","I'm on a diet, but cake at a party doesn't count, right?","Estou de dieta, mas bolo de festa não conta, né?"],
+["deer","veado","A deer stood in the road, staring into our headlights.","Um veado ficou parado na estrada, olhando para os nossos faróis."],
+["surgery","cirurgia (o tratamento)","The vet says our turtle needs surgery on her shell.","O veterinário diz que nossa tartaruga precisa de uma cirurgia no casco."],
+["slip","escorregar","Watch the wet floor, or you'll slip and drop the tray.","Cuidado com o piso molhado, ou você vai escorregar e derrubar a bandeja."],
+["sudden","repentino","There was a sudden noise in the kitchen, and then a very innocent cat.","Houve um barulho repentino na cozinha, e depois apareceu um gato muito inocente."],
+["run some tests","fazer alguns exames","The doctor wants to run some tests before she gives me any medicine.","A médica quer fazer alguns exames antes de me dar qualquer remédio."],
+["operation","operação (cirúrgica)","Grandpa's knee operation went well, and now he wants to dance.","A operação no joelho do vovô correu bem, e agora ele quer dançar."],
+["shark","tubarão","Was that fin a shark or just Uncle Paul swimming badly?","Aquela barbatana era de um tubarão ou era só o tio Paulo nadando mal?"],
+["suffer","sofrer","My dad doesn't just have a cold. He has to suffer loudly.","Meu pai não fica só resfriado. Ele tem que sofrer fazendo barulho."],
+["dare","ter coragem, ousar","I don't dare tell my dentist how much candy I eat.","Não tenho coragem de contar ao meu dentista quanto doce eu como."],
+["cell","célula","Every tiny cell in your body needs water, so drink some.","Cada pequena célula do seu corpo precisa de água, então beba."],
+["rule out","descartar (uma possibilidade)","First we need to rule out food, and then we'll look at your soap.","Primeiro precisamos descartar a comida, depois vamos ver o seu sabonete."],
+["specialist","especialista","My doctor sent me to a skin specialist in another building.","Minha médica me mandou a um especialista em pele, em outro prédio."],
+["web","teia","A spider has made a huge web between my bike and the wall.","Uma aranha fez uma teia enorme entre a minha bicicleta e a parede."],
+["severe","grave, intenso","If the pain is severe, don't wait: go to the hospital.","Se a dor for intensa, não espere: vá ao hospital."],
+["prove","provar, comprovar","Can you prove that the dog ate your homework?","Você consegue provar que o cachorro comeu sua lição?"],
+["depth","profundidade","The sign shows the depth of the pool: two meters.","A placa mostra a profundidade da piscina: dois metros."],
+["catch a cold","pegar um resfriado","Put your coat on, or you'll catch a cold!","Ponha o casaco, ou você vai pegar um resfriado!"],
+["anxiety","ansiedade","Before exams my anxiety gets so bad that I clean the whole house.","Antes das provas minha ansiedade fica tão forte que eu limpo a casa toda."],
+["investigation","investigação","After a long investigation, Mom found the chocolate in Dad's desk.","Depois de uma longa investigação, a mamãe achou o chocolate na escrivaninha do papai."],
+["curiosity","curiosidade","Out of pure curiosity, the kitten put its whole head in the jar.","Por pura curiosidade, o gatinho enfiou a cabeça inteira no pote."],
+["beyond","além de","The village is just beyond that hill, past the big tree.","O vilarejo fica logo além daquele morro, depois da árvore grande."],
+["concern","preocupação","My main concern is the snake. Where exactly did you see it?","Minha maior preocupação é a cobra. Onde exatamente você a viu?"],
+["break out in a rash","ficar com manchas vermelhas na pele","Every time I touch a peach, I break out in a rash.","Toda vez que toco num pêssego, fico com manchas vermelhas na pele."],
+["depression","depressão","Depression isn't just a bad day, and talking to a doctor can help.","Depressão não é só um dia ruim, e conversar com um médico pode ajudar."],
+["disappearance","desaparecimento","Police are puzzled by the disappearance of the mayor's statue last night.","A polícia está intrigada com o desaparecimento da estátua do prefeito ontem à noite."],
+["jungle","selva","Have you seen your backyard lately? It's a jungle out there!","Você viu seu quintal ultimamente? Aquilo lá está uma selva!"],
+["aware","ciente","Are you aware that there's a frog in your shoe?","Você está ciente de que tem um sapo no seu sapato?"],
+["wild animal","animal selvagem","It's a wild animal, not a pet, so please stop calling it Fluffy.","É um animal selvagem, não de estimação, então pare de chamá-lo de Fofinho."],
+["psychological","psicológico","The pain isn't psychological: your leg is really broken.","A dor não é psicológica: sua perna está quebrada de verdade."],
+["come down with","ficar doente com, pegar","I feel hot and shaky. I think I've come down with something.","Estou com calor e tremedeira. Acho que peguei alguma coisa."],
+["hunt","caçar","Cats hunt at night and then look surprised that you're tired.","Os gatos saem para caçar à noite e depois se espantam que você esteja cansado."],
+["keep an eye on","ficar de olho em","Can you keep an eye on the soup while I answer the door?","Você pode ficar de olho na sopa enquanto eu atendo a porta?"]
 ],
 "chunks":[
 ["It must be a mistake.","Deve ser um engano."],
@@ -66,12 +123,20 @@
 ["Who called the radio station?",["An old lady who remembers Clara","Clara herself","Arthur Hale"],"Quem ligou para a rádio?"],
 ["Why can't the old lady be Clara?",["She is from the harbor city and she is ninety.","She has never been to the café.","She sounds like a young girl."],"Por que a senhora não pode ser a Clara?"],
 ["What does Nina think at the end?",["Maybe Clara never heard the tape.","Clara is certainly in Recife.","Leo is a great detective."],"O que a Nina pensa no final?"]
-]},
+]
+},
 "pattern":{
 "name":"must, might, could, can't",
 "en":"Use must when you're almost sure it's true, and can't when you're almost sure it's not. Use might, may or could when it's only possible.",
 "pt":"É o nosso \"deve ser\", \"pode ser\" e \"não pode ser\". Must é quase certeza: She must be tired. Might, may e could são uma possibilidade. Para dizer que algo é impossível use can't, e não mustn't, que quer dizer \"é proibido\". Depois desses verbos, o outro vem sem to.",
-"table":[["It must be her.","Deve ser ela."],["It can't be her.","Não pode ser ela."],["She might be asleep.","Pode ser que ela esteja dormindo."],["He could be at home.","Ele pode estar em casa."],["You must be hungry.","Você deve estar com fome."],["They may not know.","Pode ser que eles não saibam."]],
+"table":[
+["It must be her.","Deve ser ela."],
+["It can't be her.","Não pode ser ela."],
+["She might be asleep.","Pode ser que ela esteja dormindo."],
+["He could be at home.","Ele pode estar em casa."],
+["You must be hungry.","Você deve estar com fome."],
+["They may not know.","Pode ser que eles não saibam."]
+],
 "traps":[
 ["She must to be at work.","She must be at work.","Depois de must, might, may, could e can't o verbo vem sem to."],
 ["He mustn't be twenty. He has grandchildren!","He can't be twenty. He has grandchildren!","\"Não pode ser\" é can't. Mustn't quer dizer que é proibido."],
@@ -88,12 +153,151 @@
 ["The keys could ___ in the car, but I haven't checked.",["be","to be","is"]],
 ["They have five houses and a boat. They ___ be poor.",["can't","must","don't"]],
 ["The lights are on, so somebody ___ be in there.",["must","can't","isn't"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Do you know where it hurts?",
+"en":"After Do you know, Can you tell me or I wonder, the second question uses normal order: where it hurts, when it started. There's no do, does or did there. For yes or no questions, add if.",
+"pt":"Quando a pergunta vem dentro de outra frase, ela deixa de ter cara de pergunta: primeiro o sujeito (quem ou o quê), depois o verbo. Where does it hurt? vira Do you know where it hurts? O does desaparece e o s vai para o verbo. Se a pergunta era de sim ou não, entra o if, o nosso se: I wonder if it's the flu. É também o jeito mais gentil de perguntar a um médico ou a um desconhecido.",
+"table":[
+["Where does it hurt?","Onde dói?"],
+["Can you tell me where it hurts?","Pode me dizer onde dói?"],
+["When did the headache start?","Quando começou a dor de cabeça?"],
+["Do you know when the headache started?","Você sabe quando começou a dor de cabeça?"],
+["I wonder why the cat is hiding.","Queria saber por que o gato está se escondendo."],
+["Could you tell me if this pill has any side effects?","Poderia me dizer se este comprimido tem efeitos colaterais?"],
+["I don't know if he's allergic to bees.","Não sei se ele é alérgico a abelhas."]
+],
+"traps":[
+["Do you know where is the doctor?","Do you know where the doctor is?","Dentro de outra pergunta, o verbo vai para depois do sujeito."],
+["Can you tell me what does this word mean?","Can you tell me what this word means?","Não use does na segunda parte. O s vai para o verbo."],
+["I wonder do sharks sleep.","I wonder if sharks sleep.","Pergunta de sim ou não dentro da frase começa com if."]
+],
+"drills":[
+["Excuse me, can you tell me where ___?",["the pharmacy is","is the pharmacy","does the pharmacy"]],
+["I wonder why my dog ___ holes in the yard.",["digs","does dig it","do dig"]],
+["A: Do you know ___ the vet is open today? B: Yes, until six.",["if","does","what"]],
+["The doctor wants to know when ___ sick.",["you started to feel","did you start to feel","you did started to feel"]],
+["Could you tell me how long ___ this medicine?",["I have to take","do I have to take","have I to take"]],
+["Nobody knows what ___ to the other sock.",["happened","did it happen","did happen it"]],
+["Do you remember what the man ___?",["looked like","did look like","looks as"]],
+["A: Can you tell me ___ this spider is dangerous? B: No, it's harmless.",["if","what","who"]],
+["I'd like to know how much ___.",["the tests cost","do the tests cost","cost the tests"]],
+["My sister asked the nurse, but the nurse didn't know where ___.",["the results were","were the results","did the results"]],
+["Do you know how ___ a crab? I don't want to get hurt.",["to hold","holding","hold"]],
+["Neither of us knows ___ whales can hear us.",["if","that if","do"]]
+],
+"change":[
+{
+"do":["Start with Do you know.","Comece com Do you know."],
+"items":[
+["Where is the clinic?",["Do you know where the clinic is?"]],
+["What time does the vet close?",["Do you know what time the vet closes?"]],
+["Why did the bees leave?",["Do you know why the bees left?"]]
+]
+},
+{
+"do":["Start with I wonder if.","Comece com I wonder if."],
+"items":[
+["Is it the flu?",["I wonder if it's the flu.","I wonder if it is the flu."]],
+["Do foxes come here at night?",["I wonder if foxes come here at night."]],
+["Did she take her vitamins?",["I wonder if she took her vitamins.","I wonder if she's taken her vitamins.","I wonder if she has taken her vitamins."]]
+]
+}
+],
+"oral":{
+"do":["You have no idea. Answer: I don't know.","Você não faz ideia. Responda: I don't know."],
+"items":[
+["Where is the dog?","I don't know where the dog is.","Não sei onde o cachorro está."],
+["Why is she crying?","I don't know why she's crying.","Não sei por que ela está chorando."],
+["What does the doctor want?","I don't know what the doctor wants.","Não sei o que o médico quer."],
+["When is the operation?","I don't know when the operation is.","Não sei quando é a cirurgia."],
+["How does this work?","I don't know how this works.","Não sei como isso funciona."],
+["Who is that specialist?","I don't know who that specialist is.","Não sei quem é aquele especialista."],
+["Where did the fox go?","I don't know where the fox went.","Não sei para onde a raposa foi."],
+["Why did he pass out?","I don't know why he passed out.","Não sei por que ele desmaiou."]
+]
+}
+},
+{
+"name":"I remember locking it, I forgot to check",
+"en":"Stop doing means you quit an action; stop to do means you pause in order to do another thing. Remember and forget with to are about a task; with -ing, they are about a memory. Try to do is to make an effort; try doing is to test if something helps.",
+"pt":"Aqui o to e o -ing mudam o sentido. I stopped smoking é parei de fumar; I stopped to smoke é parei para fumar. Remember to lock é lembrar de trancar (primeiro você lembra, depois faz); remember locking é lembrar de ter trancado (lembrança). Try to sleep é tentar dormir, e é difícil; try drinking tea é experimentar tomar chá, para ver se ajuda.",
+"table":[
+["I remember locking the door.","Eu me lembro de ter trancado a porta."],
+["Please remember to lock the door.","Por favor, lembre de trancar a porta."],
+["I forgot to feed the rabbit.","Esqueci de dar comida para o coelho."],
+["I'll never forget seeing a whale.","Nunca vou esquecer que vi uma baleia."],
+["She stopped eating chocolate.","Ela parou de comer chocolate."],
+["She stopped to eat some chocolate.","Ela parou para comer um chocolate."],
+["Try to keep your eyes open.","Tente ficar de olhos abertos."],
+["Try putting some ice on it.","Experimente colocar um pouco de gelo."]
+],
+"traps":[
+["Remember taking your pill tonight.","Remember to take your pill tonight.","Para uma tarefa que ainda vai acontecer, é remember to."],
+["I stopped to drink soda, so I feel healthier.","I stopped drinking soda, so I feel healthier.","Parar de fazer é stop doing. Stop to drink é parar para beber."],
+["Don't forget calling the clinic tomorrow.","Don't forget to call the clinic tomorrow.","Não esquecer de fazer algo é forget to."]
+],
+"drills":[
+["My knee hurt, so I stopped ___ for a month. I watched TV instead.",["running","to run","run"]],
+["We were driving when we saw a deer, so we stopped ___ a photo.",["to take","taking","take"]],
+["Don't forget ___ the windows before you leave.",["to close","closing","close"]],
+["I clearly remember ___ her that nut cake last year. She loved it.",["giving","to give","give"]],
+["A: I can't sleep. B: Try ___ some warm milk. It works for me.",["drinking","drink","drank"]],
+["Please remember ___ your allergy form on Monday.",["to bring","bringing","bring"]],
+["I'll never forget ___ my first shark. I was seven and I screamed.",["seeing","to see","see"]],
+["The bone is broken. Try not ___ your arm.",["to move","move","moved"]],
+["She stopped ___ coffee in May and she hasn't had a cup since.",["drinking","to drink","drink"]],
+["Oh no, I forgot ___ the dog! He's looking at his empty bowl.",["to feed","feeding","feed"]],
+["Can you tell me where ___? I need to run some tests.",["the lab is","is the lab","does the lab"]],
+["Before ___ the pills, read the label carefully.",["taking","take","to take"]]
+],
+"change":[
+{
+"do":["Say it in one sentence with stopped and -ing.","Diga em uma frase com stopped e -ing."],
+"items":[
+["I don't bite my nails anymore.",["I stopped biting my nails.","I've stopped biting my nails.","I have stopped biting my nails."]],
+["He doesn't eat meat anymore.",["He stopped eating meat.","He's stopped eating meat.","He has stopped eating meat."]],
+["They don't feed the foxes anymore.",["They stopped feeding the foxes.","They've stopped feeding the foxes.","They have stopped feeding the foxes."]]
+]
+},
+{
+"do":["Give a reminder. Start with Remember to.","Faça um lembrete. Comece com Remember to."],
+"items":[
+["You have to take your vitamins.",["Remember to take your vitamins."]],
+["You have to keep an eye on the baby.",["Remember to keep an eye on the baby."]],
+["You have to call the vet.",["Remember to call the vet."]]
+]
+}
+],
+"oral":{
+"do":["You forgot. Answer: Sorry, I forgot to.","Você esqueceu. Responda: Sorry, I forgot to."],
+"items":[
+["Did you take your pill?","Sorry, I forgot to take it.","Desculpa, esqueci de tomar."],
+["Did you call your mom?","Sorry, I forgot to call her.","Desculpa, esqueci de ligar para ela."],
+["Did you feed the cats?","Sorry, I forgot to feed them.","Desculpa, esqueci de dar comida para eles."],
+["Did you buy the medicine?","Sorry, I forgot to buy it.","Desculpa, esqueci de comprar."],
+["Did you lock the gate?","Sorry, I forgot to lock it.","Desculpa, esqueci de trancar."],
+["Did you ask about the diet?","Sorry, I forgot to ask about it.","Desculpa, esqueci de perguntar sobre isso."],
+["Did you wash your hands?","Sorry, I forgot to wash them.","Desculpa, esqueci de lavar."],
+["Did you bring the form?","Sorry, I forgot to bring it.","Desculpa, esqueci de trazer."]
+]
+}
+}
+],
 "sound":{
 "name":"T and D disappear",
 "en":"A t or d between two consonants often disappears: must be sounds like mus' be, last night like las' night.",
 "pt":"Entre duas consoantes, o t e o d quase somem. Não tente pronunciar os dois sons e muito menos colocar um \"i\" no meio (\"másti bi\"). Diga o s e passe direto para o b: mus-be, las-night. Na fala de todo dia é assim, e é por isso que parece que falta um pedaço.",
-"pairs":[["It must be blue.","It may be blue."],["He must be late.","He may be late."],["It's next door.","It's near the door."],["I can't go.","I can go."],["He left me.","He let me."],["She missed me.","She misses me."]],
+"pairs":[
+["It must be blue.","It may be blue."],
+["He must be late.","He may be late."],
+["It's next door.","It's near the door."],
+["I can't go.","I can go."],
+["He left me.","He let me."],
+["She missed me.","She misses me."]
+],
 "say":["Last night.","It must be cold.","I can't believe it.","The first day must be the hardest.","My best friend must be the last person to know."]
 },
 "story":{
@@ -112,11 +316,395 @@
 ["Why couldn't it be Ravi's son?",["He can't stand bananas.","He was in another country.","He had no key."],"Por que não podia ser o filho do Ravi?"],
 ["What did the voice say?",["Good morning, Ravi!","Where is the banana?","Close the window!"],"O que a voz disse?"],
 ["Who was the thief?",["The neighbor's parrot","The neighbor","Ravi's son"],"Quem era o ladrão?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"at the doctor's",
+"title":"A rash every Friday",
+"intro":["Sam, who delivers packages, has gone to see Dr. Nair about his skin. He thinks he knows what's wrong. Find out: what is really causing the problem?","O Sam, que faz entregas, foi ver a Dra. Nair por causa de um problema de pele. Ele acha que já sabe o que é. Descubra: o que está realmente causando o problema?"],
+"people":{"Dr. Nair":"priya","Sam":"sam"},
+"before":[
+["rash","irritação na pele"],
+["itchy","que coça"],
+["side effect","efeito colateral"],
+["run some tests","fazer exames"],
+["rule out","descartar"]
+],
+"lines":[
+["Dr. Nair","Hello, Sam. Sit down. What seems to be the problem?","Olá, Sam. Sente-se. Qual é o problema?"],
+["Sam","I'm breaking out in a rash on my arms and neck. And I know why. It's my diet.","Estou ficando com uma irritação nos braços e no pescoço. E eu sei por quê. É a minha dieta."],
+["Dr. Nair","Do you? Let's see. Can you tell me when it started?","Sabe mesmo? Vamos ver. Pode me dizer quando começou?"],
+["Sam","About a month ago. I started eating healthy. Lots of nuts, lots of carrots. Terrible idea.","Faz um mês. Comecei a comer saudável. Muita castanha, muita cenoura. Péssima ideia."],
+["Dr. Nair","And is it there all the time, or does it come and go?","E fica o tempo todo ou vai e volta?"],
+["Sam","It comes and goes. It's really itchy at night, then on Sunday it's almost gone.","Vai e volta. Coça muito à noite, e no domingo quase sumiu."],
+["Dr. Nair","On Sunday. So when is it worst?","No domingo. E quando é pior?"],
+["Sam","Um, Friday. Friday night, usually.","Hum, sexta. Geralmente sexta à noite."],
+["Dr. Nair","Do you eat anything different on Fridays?","Você come alguma coisa diferente às sextas?"],
+["Sam","No. Same boring salad. I've stopped eating the nuts, but it still happens.","Não. A mesma salada sem graça. Parei de comer castanha, mas continua acontecendo."],
+["Dr. Nair","Then I wonder if it's really the food. Did you remember to check your soap?","Então me pergunto se é mesmo a comida. Você lembrou de verificar o sabonete?"],
+["Sam","Same soap. Same shirt, too. It's my work uniform.","Mesmo sabonete. Mesma camisa também. É o uniforme."],
+["Dr. Nair","Tell me about your Fridays. What do you do that you don't do on Mondays?","Me conte das suas sextas. O que você faz que não faz às segundas?"],
+["Sam","I do the north side. Offices, a school, a couple of houses. Nothing special.","Faço a zona norte. Escritórios, uma escola, algumas casas. Nada de mais."],
+["Dr. Nair","Any plants? Dust? Animals?","Plantas? Poeira? Animais?"],
+["Sam","There's Mrs. Carter. She orders something every Friday. I think she just likes the company.","Tem a Sra. Carter. Ela pede alguma coisa toda sexta. Acho que só gosta de companhia."],
+["Dr. Nair","And has anything changed at Mrs. Carter's in the last month?","E mudou alguma coisa na casa da Sra. Carter no último mês?"],
+["Sam","No. New curtains, maybe. And she got a cat. Very friendly. He climbs right up me.","Não. Cortinas novas, talvez. E ela arrumou um gato. Muito carinhoso. Ele sobe em mim."],
+["Dr. Nair","He climbs up you.","Ele sobe em você."],
+["Sam","He sits on my shoulder while she looks for a pen. Sometimes I stop to play with him.","Ele fica no meu ombro enquanto ela procura uma caneta. Às vezes eu paro para brincar com ele."],
+["Dr. Nair","Sam. Arms and neck.","Sam. Braços e pescoço."],
+["Sam","Oh, no. Not Captain Whiskers.","Ah, não. O Capitão Bigodes, não."],
+["Dr. Nair","I can't be sure yet. We'll run some tests to rule out other things.","Ainda não posso ter certeza. Vamos fazer uns exames para descartar outras coisas."],
+["Dr. Nair","But try not to touch him this Friday, and wash your arms afterwards.","Mas tente não tocar nele nesta sexta, e lave os braços depois."],
+["Sam","He's going to think I don't like him.","Ele vai achar que não gosto dele."],
+["Dr. Nair","He'll get over it. I'll give you a cream. Use it twice a day.","Ele supera. Vou te dar uma pomada. Use duas vezes por dia."],
+["Sam","Any side effects?","Tem efeito colateral?"],
+["Dr. Nair","None. But you can't blame the carrots anymore.","Nenhum. Mas você não pode mais pôr a culpa nas cenouras."],
+["Sam","Wait, so I can stop the diet? That's the best news I've had all year!","Peraí, então posso parar a dieta? É a melhor notícia que tive o ano inteiro!"]
+],
+"gist":[
+["What is probably causing Sam's rash?",["a customer's cat","a healthy diet","a work uniform"],"O que provavelmente está causando a irritação do Sam?"],
+["How does Sam feel at the very end?",["happy that he can give up the diet","angry that he has to change jobs","scared because he needs surgery"],"Como o Sam se sente bem no final?"]
+],
+"detail":[
+["What does Sam think is the reason at first?",["what he has been eating","what he has been wearing","what he has been washing with"],"O que o Sam acha que é a causa no começo?",1,3],
+["When is the rash at its worst?",["on Friday night","on Sunday night","on Monday morning"],"Quando a irritação está pior?",4,7],
+["Why does the doctor doubt it's the food?",["It happens even without the nuts.","It happens only when he has salad.","It started long before the diet."],"Por que a médica duvida que seja a comida?",8,10],
+["Why does Mrs. Carter order so often, according to Sam?",["She likes having somebody to talk to.","She works in an office on the north side.","She needs things for her new curtains."],"Segundo o Sam, por que a Sra. Carter pede tanto?",13,15],
+["What does the cat do?",["It gets up on Sam's shoulder.","It takes Sam's pen away.","It hides behind the curtains."],"O que o gato faz?",16,21],
+["What does the doctor want Sam to do on Friday?",["not touch the cat","not visit the house","not wear the shirt"],"O que a médica quer que o Sam faça na sexta?",22,25]
+],
+"catch":[
+[1,"out in a"],
+[4,"come and go"],
+[9,"stopped eating"],
+[12,"that you don't"],
+[17,"got a"],
+[25,"get over it"]
+],
+"fast":[
+[1,"out in a","au-ti-na","O t de out passa para in, e a é bem fraco."],
+[4,"come and go","ka-men-gou","And é fraco, quase só um n, entre come e go."],
+[25,"get over it","gué-rou-ve-rit","O t de get, entre vogais, vira um som rápido, como o r de caro."]
+],
+"talk":[
+["Are you allergic to anything, or do you know somebody who is?","Você tem alergia a alguma coisa, ou conhece alguém que tenha?","I'm not, but my sister is allergic to shrimp. She always has to ask what's in the food. Once she broke out in a rash just because somebody used the same pan.","Eu não, mas minha irmã é alérgica a camarão. Ela sempre precisa perguntar o que tem na comida. Uma vez ficou empipocada só porque usaram a mesma panela."],
+["When something is wrong with your health, do you see a doctor or wait?","Quando tem algo errado com a sua saúde, você vai ao médico ou espera?","I usually wait, to be honest, and hope it'll go away on its own. But if it lasts more than a few days, my mother makes me go. Last time it was my ear, and she was right.","Para ser sincera, geralmente espero e torço para passar sozinho. Mas se dura mais de uns dias, minha mãe me obriga a ir. Da última vez foi o ouvido, e ela tinha razão."]
+]
+},
+{
+"kind":"documentary",
+"title":"The night the shoes disappeared",
+"intro":["You'll hear a short, calm nature film about a quiet street where something odd has been happening at night. Find out: who is taking the shoes, and why?","Você vai ouvir um filme de natureza, curto e tranquilo, sobre uma rua sossegada onde algo estranho vem acontecendo à noite. Descubra: quem está levando os sapatos, e por quê?"],
+"people":{"Narrator":"walter"},
+"before":[
+["investigation","investigação"],
+["hunt","caçar"],
+["fox","raposa"],
+["dig","cavar"],
+["shed","galpão de jardim"]
+],
+"lines":[
+["Narrator","This is Maple Street, a quiet street where people go to bed early and hardly ever lock anything.","Esta é a Maple Street, uma rua sossegada onde se dorme cedo e quase nunca se tranca nada."],
+["Narrator","In the spring, something odd began to happen here.","Na primavera, algo estranho começou a acontecer aqui."],
+["Narrator","Mrs. Baker left her garden shoes by the back door. In the morning, there was only one.","A Sra. Baker deixou os sapatos de jardim na porta dos fundos. De manhã, só havia um."],
+["Narrator","A week later, it was a child's rubber boot. Then a slipper. Then a very expensive running shoe.","Uma semana depois, foi uma botinha de borracha. Depois um chinelo. Depois um tênis de corrida caríssimo."],
+["Narrator","Nobody saw anything. Nobody heard a scream, or even a sudden noise.","Ninguém viu nada. Ninguém ouviu um grito, nem mesmo um barulho repentino."],
+["Narrator","The neighbors started their own investigation. One man said it was teenagers. The teenagers said it was him.","Os vizinhos começaram sua própria investigação. Um homem disse que eram os adolescentes. Os adolescentes disseram que era ele."],
+["Narrator","By June, seventeen shoes were gone. Not seventeen pairs. Seventeen single shoes.","Em junho, dezessete sapatos tinham sumido. Não dezessete pares. Dezessete pés avulsos."],
+["Narrator","Who needs one shoe?","Quem precisa de um pé só?"],
+["Narrator","To find out, we put a small camera in Mrs. Baker's garden, and we waited.","Para descobrir, colocamos uma pequena câmera no jardim da Sra. Baker e esperamos."],
+["Narrator","The first night, we filmed a cat. The second night, the same cat. It seemed very pleased.","Na primeira noite, filmamos um gato. Na segunda, o mesmo gato. Ele parecia muito satisfeito."],
+["Narrator","On the fourth night, a little after two o'clock, the grass moved.","Na quarta noite, pouco depois das duas, a grama se mexeu."],
+["Narrator","Look at her. A fox. She's thin, she's careful, and she's very aware of every sound.","Olhem para ela. Uma raposa. Magra, cuidadosa e muito atenta a cada som."],
+["Narrator","Foxes hunt at night. They eat almost anything, but they don't eat shoes.","Raposas caçam à noite. Comem quase de tudo, mas não comem sapatos."],
+["Narrator","She smells a boot. She takes it in her mouth, drops it, and takes it again.","Ela cheira uma bota. Pega com a boca, solta e pega de novo."],
+["Narrator","Then she goes under the fence, where she has dug a small hole, and she's gone.","Depois passa por baixo da cerca, onde cavou um pequeno buraco, e some."],
+["Narrator","It took us three more days to find her home, behind an old shed down the street.","Levamos mais três dias para achar a casa dela, atrás de um velho galpão rua abaixo."],
+["Narrator","And here is the answer to our mystery. Four young foxes, about eight weeks old.","E aqui está a resposta do mistério. Quatro filhotes, com umas oito semanas."],
+["Narrator","They bite the shoes. They pull them. They sleep on them. They're learning to hunt.","Eles mordem os sapatos. Puxam. Dormem em cima. Estão aprendendo a caçar."],
+["Narrator","A rubber boot can't run away, so it's a very good first lesson.","Uma bota de borracha não foge, então é uma ótima primeira aula."],
+["Narrator","The neighbors came to take their shoes back. They stood and watched for a long time.","Os vizinhos vieram buscar os sapatos de volta. Ficaram olhando por um bom tempo."],
+["Narrator","Then they went home without them. Well, almost all of them did.","Depois foram embora sem eles. Bem, quase todos."],
+["Narrator","The owner of the running shoe still wants it back. He's welcome to try.","O dono do tênis de corrida ainda quer o dele. Ele que tente."]
+],
+"gist":[
+["What is the film about?",["finding out who takes shoes at night","teaching people how to hunt animals","showing how neighbors grow a garden"],"Sobre o que é o filme?"],
+["Why does the mother fox take the shoes?",["so that her young can play and learn","so that she has something to eat","so that her home stays warm"],"Por que a mãe raposa leva os sapatos?"]
+],
+"detail":[
+["What was strange about the things that disappeared?",["Only one shoe of each pair was taken.","Only children's shoes were taken.","Only the expensive shoes were taken."],"O que havia de estranho nas coisas que sumiam?",2,7],
+["What did the neighbors think at first?",["Some of them blamed each other.","All of them blamed a cat.","None of them cared about it."],"O que os vizinhos pensaram no começo?",4,6],
+["What did the camera film on the first two nights?",["a cat","a fox","a teenager"],"O que a câmera filmou nas duas primeiras noites?",8,10],
+["How does the fox get out of the garden?",["through a hole under the fence","through the open back gate","over the roof of the shed"],"Como a raposa sai do jardim?",11,14],
+["What do the young foxes do with the shoes?",["They use them to practice hunting.","They use them to eat from.","They use them to block their door."],"O que os filhotes fazem com os sapatos?",15,18],
+["What happens to most of the shoes?",["The owners leave them with the foxes.","The owners take them back home.","The owners throw them in the trash."],"O que acontece com a maioria dos sapatos?",19,21]
+],
+"catch":[
+[3,"it was a"],
+[8,"To find out"],
+[11,"Look at her"],
+[13,"takes it in"],
+[15,"took us"],
+[20,"without them"]
+],
+"fast":[
+[11,"Look at her","lu-ka-rer","O k de look liga com at, e o t vira um som rápido; o h de her quase some."],
+[13,"takes it in","tei-ksi-tin","As três palavras se ligam: o s vai para it e o t vai para in."],
+[19,"came to take","keim-ta-teik","To é fraco, soa como ta."]
+],
+"talk":[
+["Have you ever seen a wild animal near your home?","Você já viu algum animal selvagem perto de casa?","Yes, there are small monkeys near my school. One of them opened my friend's bag and ran up a tree with his lunch. We tried shouting, but it didn't care at all.","Já, tem miquinhos perto da minha escola. Um abriu a mochila do meu amigo e subiu numa árvore com o lanche. A gente tentou gritar, mas ele nem ligou."],
+["Has something of yours disappeared in a strange way?","Alguma coisa sua já sumiu de um jeito estranho?","My keys disappeared for two days last month. I was sure somebody had taken them. In the end I found them in the freezer. I don't remember putting them there.","Minhas chaves sumiram por dois dias no mês passado. Eu tinha certeza de que alguém tinha pegado. No fim achei no freezer. Não lembro de ter colocado lá."]
+]
+}
+],
+"reading":{
+"kind":"FAQ",
+"title":"Is it a cold, the flu or an allergy?",
+"voice":"priya",
+"text":[
+["ELM ROAD CLINIC. Questions that patients ask us every winter. Please read this before you call. Our phone line is very busy, and some of the answers are here.","CLÍNICA ELM ROAD. Perguntas que os pacientes fazem todo inverno. Leia antes de ligar. Nossa linha está muito ocupada, e algumas respostas estão aqui."],
+["How do I know if it's a cold or the flu? A cold comes on slowly. Your nose runs, you sneeze, but you can usually get out of bed. The flu is sudden. You feel fine at lunch, and by dinner you have a high temperature, your whole body hurts and you can hardly stand up.","Como sei se é resfriado ou gripe? O resfriado chega devagar. O nariz escorre, você espirra, mas normalmente consegue sair da cama. A gripe é repentina. Você está bem no almoço e, no jantar, está com febre alta, o corpo todo dói e você mal consegue ficar em pé."],
+["Should I stay at home? With the flu, yes. Stay at home until your temperature has been normal for a whole day without any medicine. Remember to drink a lot of water. Please don't come here just to show us that you're sick. We believe you.","Devo ficar em casa? Com gripe, sim. Fique em casa até a temperatura ficar normal por um dia inteiro sem nenhum remédio. Lembre-se de beber muita água. Por favor, não venha aqui só para mostrar que está doente. A gente acredita."],
+["Can you give me antibiotics? No. Antibiotics don't work against colds or the flu. And never try taking pills that somebody else didn't finish. It doesn't matter how sure your neighbor is.","Vocês podem me dar antibiótico? Não. Antibiótico não funciona contra resfriado nem gripe. E nunca experimente tomar comprimidos que outra pessoa não terminou. Não importa quanta certeza o seu vizinho tenha."],
+["How can I tell if it's an allergy? Ask yourself when it starts and where you are. An allergy doesn't give you a temperature. It often itches, and it comes back in the same places or at the same times of year. Try writing it down for two weeks.","Como saber se é alergia? Repare em quando começa e onde você está. Alergia não dá febre. Muitas vezes coça e volta nos mesmos lugares ou nas mesmas épocas do ano. Tente anotar por duas semanas."],
+["When should I call you? Call us if your temperature stays high for more than three days, or if you start feeling better and then suddenly feel much worse. With the flu, call on the first day if you're over sixty-five, pregnant or have asthma or another long illness.","Quando devo ligar? Ligue se a febre continuar alta por mais de três dias, ou se você começar a melhorar e de repente piorar muito. Com gripe, ligue já no primeiro dia se você tem mais de sessenta e cinco anos, está grávida ou tem asma ou outra doença crônica."],
+["When is it an emergency? If you can't breathe well, or your lips or tongue swell up, don't call the clinic. Call an ambulance immediately, and use your epinephrine pen if you have one. Don't stop to finish your meal or to search the internet.","Quando é uma emergência? Se você não consegue respirar direito, ou se os lábios ou a língua incharem, não ligue para a clínica. Chame uma ambulância imediatamente e use a caneta de adrenalina, se tiver uma. Não pare para terminar a refeição nem para pesquisar na internet."],
+["Can you tell me if my headache is something serious? Not from your description on the phone at midnight. But we can tell you who to call.","Vocês podem me dizer se minha dor de cabeça é algo sério? Não pela sua descrição ao telefone à meia-noite. Mas podemos dizer para quem ligar."],
+["TEST YOURSELF. What should these three people do?","FAÇA O TESTE. O que estas três pessoas devem fazer?"],
+["Nick has had a high temperature since Monday. It's now Friday, and he says he's waiting for it to get bored and leave.","O Nick está com febre alta desde segunda. Já é sexta, e ele diz que está esperando a febre se cansar e ir embora."],
+["Susan sneezes and her eyes itch every Sunday. She has no temperature. On Sundays she visits her grandmother, who has three cats. Susan says it can't be the cats, because she loves them.","A Susan espirra e os olhos coçam todo domingo. Ela não tem febre. Aos domingos ela visita a avó, que tem três gatos. A Susan diz que não podem ser os gatos, porque ela os adora."],
+["Paul has just eaten shrimp for the first time. His lips feel enormous and it's getting difficult to breathe. He wants to know if we have a free appointment on Thursday.","O Paul acabou de comer camarão pela primeira vez. Os lábios dele parecem enormes e está ficando difícil respirar. Ele quer saber se temos um horário livre na quinta."],
+["One last question, which we get more often than you might think. \"I feel great. Can I have a note to say that I was too sick to go to work on Monday?\" You can ask. We'll enjoy the story, and then we'll say no.","Uma última pergunta, que recebemos mais do que você imagina. \"Estou ótimo. Podem me dar um atestado dizendo que eu estava doente demais para trabalhar na segunda?\" Pode pedir. Vamos adorar a história e depois vamos dizer não."]
+],
+"before":[
+["sneeze","espirrar"],
+["temperature","febre, temperatura"],
+["itch","coçar"],
+["breathe","respirar"],
+["lips","lábios"],
+["appointment","consulta"]
+],
+"gist":[
+["Why did the clinic write this page?",["To answer common questions before people call","To sell medicine to patients on the internet","To tell patients that the clinic is closing"],"Por que a clínica escreveu esta página?"],
+["What is the tone of the page?",["Helpful, with a little humor","Angry and very impatient","Sad and extremely formal"],"Qual é o tom da página?"]
+],
+"detail":[
+["What is typical of the flu?",["It arrives very quickly.","It starts with a runny nose.","It goes away in one day."],"O que é típico da gripe?",1],
+["When can somebody with the flu stop staying at home?",["After a full day without fever or pills","As soon as the medicine starts to work","When a doctor at the clinic has seen them"],"Quando quem está com gripe pode parar de ficar em casa?",2],
+["What does the page say about the neighbor's opinion?",["It isn't a reason to take old pills.","It is often as good as a doctor's.","It is useful for colds but not for the flu."],"O que a página diz sobre a opinião do vizinho?",3],
+["What should Nick do?",["Phone the clinic","Wait until Monday","Call an ambulance"],"O que o Nick deve fazer?",9],
+["What is the most likely reason for Susan's problem?",["An allergy to animals at a relative's home","A flu that comes back at the end of every week","A cold that she caught from her grandmother"],"Qual é a causa mais provável do problema da Susan?",10],
+["What should Paul do?",["Get emergency help at once","Book a visit for Thursday","Drink water and go to bed"],"O que o Paul deve fazer?",11],
+["What will happen if somebody healthy asks for a sick note?",["The clinic won't give it.","The clinic will give it for one day.","The clinic will ask the boss first."],"O que vai acontecer se uma pessoa saudável pedir um atestado?",12]
+],
+"truth":[
+["Antibiotics can help you get over the flu faster.","Antibióticos ajudam a sarar da gripe mais rápido.","false","A página diz que antibiótico não funciona contra gripe."],
+["An allergy usually doesn't cause a high temperature.","Alergia normalmente não causa febre.","true","Está escrito: An allergy doesn't give you a temperature."],
+["The clinic is open on Sundays.","A clínica abre aos domingos.","not said","A página não informa os dias nem os horários."],
+["Susan doesn't like her grandmother's cats.","A Susan não gosta dos gatos da avó.","false","Ela diz que adora os gatos."],
+["If you feel better and then much worse, you should phone.","Se você melhorar e depois piorar muito, deve ligar.","true","Está na resposta sobre quando ligar."]
+],
+"guess":[
+["sudden",1,["happening very quickly, without warning","lasting for a very long time","not serious at all"]],
+["hardly",1,["almost not","very well","not always"]],
+["emergency",6,["a serious situation that can't wait","a visit that you plan a week before","a small problem that goes away"]],
+["immediately",6,["right now","very carefully","one more time"]]
+],
+"talk":[
+["When you're sick, do you go to the doctor or just wait?","Quando você fica doente, vai ao médico ou só espera passar?","I usually wait. If it's just a cold, I stay home and sleep a lot. But if I have a high temperature for two or three days, my mom makes me go, even if I don't want to.","Geralmente eu espero. Se é só um resfriado, fico em casa e durmo bastante. Mas se a febre continua alta por dois ou três dias, minha mãe me faz ir, mesmo que eu não queira."],
+["Do you ever look up your symptoms on the internet?","Você costuma pesquisar seus sintomas na internet?","Yes, and it's always a mistake. Last month I had a headache, and after ten minutes of reading I was sure it was something terrible. In the end, I just needed some water and sleep.","Sim, e é sempre um erro. No mês passado eu estava com dor de cabeça e, depois de dez minutos lendo, tinha certeza de que era algo terrível. No fim, eu só precisava de água e sono."]
+]
+},
+"writing":{
+"kind":"form",
+"title":["A health form for a school trip","Uma ficha de saúde para um passeio da escola"],
+"situation":["Lucas's class is going camping for three days. He fills in the health form and adds a note about his allergy for the teachers.","A turma do Lucas vai acampar por três dias. Ele preenche a ficha de saúde e acrescenta um recado sobre a alergia para os professores."],
+"model":[
+["Fill in the basic facts, short and clear.","Preencha os dados básicos, de forma curta e clara.","Name: Lucas Silva. Age: fifteen. In an emergency, call: Laura Silva, my mother."],
+["Answer the questions about allergies and operations.","Responda às perguntas sobre alergias e cirurgias.","Allergic to: bees. Past operations: appendix, in 2022. Medicine: one allergy pill, only if necessary."],
+["Start the note by saying what it explains.","Comece o recado dizendo o que ele explica.","Extra note: I'd like to explain my allergy. If a bee stings me, my arm turns red, swells up and itches a lot."],
+["Say what to do, step by step.","Diga o que fazer, passo a passo.","Please give me a pill from the front pocket of my backpack and keep an eye on me for an hour. If my face swells or I can't breathe well, call an ambulance immediately."],
+["Add one useful last detail.","Acrescente um último detalhe útil.","I always remember to pack the pills, but I sometimes forget to eat breakfast. So if I look sad in the morning, please give me some bread!"]
+],
+"modelPt":"Nome: Lucas Silva. Idade: quinze anos. Em caso de emergência, ligar para: Laura Silva, minha mãe. Alergia a: abelhas. Cirurgias anteriores: apêndice, em 2022. Remédio: um comprimido para alergia, só se precisar. Observação: gostaria de explicar a minha alergia. Se uma abelha me picar, meu braço fica vermelho, incha e coça muito. Por favor, me deem um comprimido do bolso da frente da minha mochila e fiquem de olho em mim por uma hora. Se o meu rosto inchar ou eu não conseguir respirar direito, chamem uma ambulância imediatamente. Eu sempre me lembro de levar os comprimidos, mas às vezes esqueço de tomar café da manhã. Então, se eu estiver com cara triste de manhã, por favor me deem um pão!",
+"phrases":[
+["I'm allergic to...","Tenho alergia a..."],
+["I had an operation on my... in...","Operei o/a... em..."],
+["I take one pill... a day.","Tomo um comprimido... por dia."],
+["I'd like to explain...","Gostaria de explicar..."],
+["If this happens, please...","Se isso acontecer, por favor..."],
+["Please keep an eye on...","Por favor, fiquem de olho em..."],
+["It usually lasts about...","Geralmente dura uns/umas..."],
+["In an emergency, please call...","Em caso de emergência, liguem para..."]
+],
+"correct":[
+["I'm allergic with peanuts.",["I'm allergic to peanuts.","I have a peanut allergy.","I have an allergy to peanuts."],"Alérgico a é allergic to."],
+["I made a surgery last year.",["I had surgery last year.","I had an operation last year.","I had a surgery last year.","I got surgery last year."],"Quem passa por uma cirurgia usa have: I had surgery."],
+["I have anxiety and I'm taking a remedy.",["I have anxiety and I'm taking medicine.","I have anxiety and I'm taking a medicine.","I have anxiety and I'm taking medication.","I have anxiety and I take medicine.","I have anxiety and I take medication.","I have anxiety and I'm taking some medicine.","I have anxiety and I'm taking some medication.","I have anxiety and I'm taking a medication."],"Remédio é medicine ou medication. Remedy é mais um tratamento caseiro."],
+["Always I remember to take my pills.",["I always remember to take my pills."],"Always vem depois do sujeito."],
+["I stopped to eat fish because it makes me sick.",["I stopped eating fish because it makes me sick.","I stopped eating fish because it made me sick.","I've stopped eating fish because it makes me sick."],"Parar de fazer algo é stop com -ing. Stop to eat quer dizer parar para comer."],
+["Can you tell the doctor where is my medicine?",["Can you tell the doctor where my medicine is?"],"Dentro de outra pergunta, o verbo vai depois do sujeito: where my medicine is."]
+],
+"change":[
+{
+"do":["Start with: Can you tell me...","Comece com: Can you tell me..."],
+"items":[
+["Where does it hurt?",["Can you tell me where it hurts?"]],
+["When did the pain start?",["Can you tell me when the pain started?"]],
+["Is she allergic to anything?",["Can you tell me if she's allergic to anything?","Can you tell me whether she's allergic to anything?"]]
+]
+},
+{
+"do":["Make one sentence with forgot to, remember or stopped.","Faça uma frase só com forgot to, remember ou stopped."],
+"items":[
+["I didn't take my pill. I forgot.",["I forgot to take my pill."]],
+["I locked the door. I remember that.",["I remember locking the door.","I remember I locked the door.","I remember that I locked the door."]],
+["I used to drink soda. I don't do it now.",["I stopped drinking soda.","I've stopped drinking soda.","I have stopped drinking soda."]]
+]
+}
+],
+"plan":[
+["Do you have any allergies or health problems? Real or invented.","Você tem alguma alergia ou problema de saúde? Pode ser inventado."],
+["Have you ever had an operation? When?","Você já fez alguma cirurgia? Quando?"],
+["What happens when the problem starts?","O que acontece quando o problema começa?"],
+["What should the organizers do, and who should they call?","O que os organizadores devem fazer, e para quem devem ligar?"]
+],
+"task":["You are going on a hiking weekend. Fill in the health form, with allergies and past operations, and add a short note about one of them. You can invent.","Você vai fazer um fim de semana de caminhada. Preencha a ficha de saúde, com alergias e cirurgias anteriores, e acrescente um recado curto sobre uma delas. Pode inventar."],
+"length":[90,130],
+"use":["Allergic to","operation","explain","If","please"],
+"check":[
+["Are the basic facts short, one after the other?","Os dados básicos estão curtos, um depois do outro?"],
+["Did you write None where there is nothing to say, instead of leaving a space empty?","Você escreveu None onde não há nada a dizer, sem deixar em branco?"],
+["Does the note say what happens and what to do?","O recado diz o que acontece e o que fazer?"],
+["Could somebody follow your steps in a hurry?","Alguém conseguiria seguir os seus passos com pressa?"],
+["After forget, remember and stop, did you choose to or -ing correctly?","Depois de forget, remember e stop, você escolheu certo entre to e -ing?"]
+],
+"sample":"Name: Julia Miller.\nAge: forty-one.\nIn an emergency, call: Ben Miller, my husband.\nAllergic to: shrimp.\nPast operations: left knee, in 2019.\nMedicine: none every day.\nExtra note: I'd like to explain something about my knee. The operation went well, and I can walk for hours, but going down hills is still difficult. If my knee starts to hurt, I need to stop and rest for ten minutes. Please don't wait for me at the top and then start walking again when I arrive! I tried walking with two poles last year, and it helped a lot, so I'm bringing them. My husband says my knee only hurts when we go shopping. Don't believe him.",
+"samplePt":"Nome: Julia Miller.\nIdade: quarenta e um anos.\nEm caso de emergência, ligar para: Ben Miller, meu marido.\nAlergia a: camarão.\nCirurgias anteriores: joelho esquerdo, em 2019.\nRemédio: nenhum de uso diário.\nObservação: gostaria de explicar uma coisa sobre o joelho. A cirurgia correu bem e consigo andar por horas, mas descer morro ainda é difícil. Se o joelho começar a doer, preciso parar e descansar dez minutos. Por favor, não me esperem lá em cima para recomeçar a andar bem na hora em que eu chegar! No ano passado, experimentei caminhar com dois bastões e ajudou muito, então vou levá-los. Meu marido diz que o meu joelho só dói quando a gente vai fazer compras. Não acreditem nele."
+},
+"conversations":[
+{
+"title":["A video appointment","Uma consulta por vídeo"],
+"partner":"priya",
+"name":"Dr. Nair",
+"place":["You're talking to a doctor on a video call from home.","Você está numa consulta por vídeo, em casa."],
+"goal":["Explain your symptom and find out what to do.","Explique o que está sentindo e descubra o que fazer."],
+"turns":[
+["Hello, I'm Dr. Nair. Can you tell me what's been bothering you?","Olá, sou a doutora Nair. Pode me contar o que está incomodando?",["Explain a strange symptom.","Explique um sintoma estranho."],"Well, my eyes have been itching, and sometimes I can hardly open them.","Bom, meus olhos andam coçando e às vezes mal consigo abrir."],
+["I see. And do you remember when it started?","Entendi. E você lembra quando começou?",["Say when it started and how long it lasts.","Diga quando começou e quanto tempo dura."],"It started about two weeks ago, and it lasts all morning.","Começou há umas duas semanas e dura a manhã toda."],
+["Have you tried anything for it so far?","Você já tentou alguma coisa para melhorar?",["Say what you've tried and if it helped.","Diga o que tentou e se ajudou."],"I tried washing my face with cold water, but it didn't help much.","Tentei lavar o rosto com água fria, mas não adiantou muito."],
+["All right. Has anything changed at home lately, like a pet, a plant or new food?","Certo. Mudou alguma coisa em casa ultimamente, como um bicho, uma planta ou comida nova?",["Say what has or hasn't changed.","Diga o que mudou ou não mudou."],"Yes, actually. My sister's brought home a lot of flowers.","Mudou, sim. Minha irmã trouxe um monte de flores para casa."],
+["That's useful to know. It could be a few things, and I don't want to guess.","É bom saber. Pode ser várias coisas, e não quero chutar.",["Ask if you need any tests.","Pergunte se precisa fazer algum exame."],"Are you going to run any tests?","A senhora vai pedir algum exame?"],
+["Yes, a simple one, to rule a few things out. Meanwhile, I'd suggest a pill at night.","Sim, um simples, para descartar algumas coisas. Enquanto isso, sugiro um comprimido à noite.",["Ask about side effects.","Pergunte sobre efeitos colaterais."],"Okay. Does it have any side effects I should know about?","Certo. Tem algum efeito colateral que eu deva saber?"],
+["It can make you sleepy. Is there anything you do in the morning that needs a clear head?","Pode dar sono. Você faz alguma coisa de manhã que exige atenção?",["Answer and say what you do in the mornings.","Responda e diga o que faz de manhã."],"Yes, I ride my bike to work, so I need to be awake.","Sim, vou de bicicleta para o trabalho, então preciso ficar bem alerta."],
+["Then take it early in the evening and see how you feel. Any other questions?","Então tome no começo da noite e veja como se sente. Mais alguma pergunta?",["Ask what to do if it gets worse.","Pergunte o que fazer se piorar."],"What should I do if it gets worse?","O que eu faço se piorar?"]
+],
+"end":["Call me right away. And keep an eye on those symptoms. Take care!","Me ligue na mesma hora. E fique de olho nesses sintomas. Se cuide!"]
+},
+{
+"title":["Something in the water","Alguma coisa na água"],
+"partner":"kate",
+"name":"Kate",
+"place":["You're at a beach on a trip. Something in the sea has stung your friend.","Você está numa praia, viajando. Alguma coisa no mar picou quem está com você."],
+"goal":["Get help from Kate, the surf instructor.","Peça ajuda à Kate, a instrutora de surfe."],
+"turns":[
+["Hey, you're waving like mad. What's happened?","Ei, você está acenando sem parar. O que houve?",["Say something has stung your friend.","Diga que alguma coisa picou a pessoa."],"Something's stung my friend in the water, and it really hurts!","Alguma coisa picou a pessoa que está comigo na água, e está doendo muito!"],
+["Right, stay calm. Did you see what it was?","Certo, calma. Você viu o que era?",["Describe what you saw, or say you didn't see it.","Descreva o que viu ou diga que não viu."],"Not really. I just saw something small and clear floating there.","Não muito bem. Só vi uma coisa pequena e transparente boiando."],
+["Okay. Can you tell me where the sting is and what it looks like?","Certo. Pode me dizer onde foi a picada e como está?",["Say where it is and what it looks like.","Diga onde é e como está."],"It's on the left leg, and there are long red lines on the skin.","É na perna esquerda, e tem umas linhas vermelhas compridas na pele."],
+["And how's your friend feeling apart from that? Dizzy? Any trouble breathing?","E tirando isso, como a pessoa está? Com tontura? Com dificuldade para respirar?",["Answer about your friend's condition.","Responda como a pessoa está."],"No trouble breathing, just a lot of pain, and a bit scared.","Respirando bem, só com muita dor e um pouco de medo."],
+["Sounds like a jellyfish to me. There've been a few this week. Has anybody touched the sting?","Pra mim parece água-viva. Apareceram algumas esta semana. Alguém mexeu na picada?",["Say what you or your friend did to the sting.","Diga o que vocês fizeram na picada."],"I wanted to rub it, but then I remembered not to.","Eu quis esfregar, mas aí lembrei que não se deve."],
+["Okay, no rubbing from now on. Rinse it with sea water. Can you go and get some?","Certo, nada de esfregar daqui para a frente. Enxágue com água do mar. Pode ir buscar?",["Say you'll do it and ask what to use.","Diga que vai e pergunte o que usar."],"Sure, I'll get some. Can I use this empty bottle?","Claro, vou buscar. Posso usar esta garrafa vazia?"],
+["Anything clean will do. Now, is your friend allergic to anything?","Qualquer coisa limpa serve. Agora, a pessoa tem alergia a alguma coisa?",["Answer. Say you'll check if you don't know.","Responda. Se não souber, diga que vai perguntar."],"I don't think so, but let me check.","Acho que não, mas deixa eu perguntar."],
+["Fine. We'll watch that sting for half an hour. What'll you do if it swells up?","Tá. Vamos observar essa picada por meia hora. O que você vai fazer se inchar?",["Say what you'll do.","Diga o que você vai fazer."],"I'll call you straight away, or we'll go to a doctor.","Chamo você na hora, ou a gente vai ao médico."]
+],
+"end":["Spot on. I'll be right here by the boards. Shout if you need me!","Isso mesmo. Vou estar aqui perto das pranchas. Grite se precisar!"]
+}
+],
+"fluency":{
+"questions":[
+["What do you do when you feel a cold coming on?","O que você faz quando sente que vai ficar resfriado?","Honey and lemon, early to bed, and a lot of complaining.","Mel com limão, cama cedo e muita reclamação."],
+["Which food always makes you feel better?","Que comida sempre faz você se sentir melhor?","Soup. It's boring, but my body really seems to like it.","Sopa. É sem graça, mas meu corpo parece gostar muito."],
+["How many hours do you need to sleep to be nice to people?","Quantas horas você precisa dormir para tratar bem os outros?","Eight, please. With six hours I only speak after lunch.","Oito. Com seis eu só falo depois do almoço."],
+["Is there an animal you're afraid of, even a harmless one?","Tem algum bicho de que você tem medo, mesmo inofensivo?","Moths. I know they can't hurt me, but they fly right at my face.","Mariposa. Sei que não faz mal, mas voa direto na minha cara."],
+["If you could study one wild animal up close, which would you choose?","Se pudesse estudar um animal selvagem de perto, qual seria?","Whales. I'd love to know what they're saying to each other.","Baleias. Queria saber o que elas dizem umas às outras."],
+["Do you remember getting a shot when you were little?","Você se lembra de tomar injeção quando criança?","I remember hiding under the chair, and the nurse getting under there too.","Lembro de me esconder embaixo da cadeira e a enfermeira ir atrás."],
+["How do you clear your head after a bad day?","Como você esfria a cabeça depois de um dia ruim?","I go for a walk without my phone. My worries get smaller after a few blocks.","Saio para caminhar sem celular. As preocupações encolhem depois de uns quarteirões."],
+["What healthy habit have you tried and given up?","Que hábito saudável você tentou e parou?","I tried running at six in the morning. It lasted exactly two days.","Tentei correr às seis da manhã. Durou exatamente dois dias."]
+],
+"talk":{
+"topic":["An animal that surprised me","Um animal que me surpreendeu"],
+"points":[
+["Where you were","Onde você estava"],
+["The animal and what it did","O animal e o que ele fez"],
+["How you felt","Como você se sentiu"],
+["What you think about it now","O que você pensa disso hoje"]
+],
+"useful":[
+["I was on my way to...","Eu estava indo para..."],
+["All of a sudden...","De repente..."],
+["I didn't dare...","Não tive coragem de..."],
+["It turned out that...","No fim das contas..."],
+["Since then, I've...","Desde então, eu..."]
+],
+"model":"Until last summer, I thought crabs were stupid. I'm Pedro, and I'm thirteen. In January we were at a beach near Salvador, and I was guarding our things while everybody swam. I had a bag of cheese crackers next to me. All of a sudden, one cracker started walking away. A small crab was pulling it across the sand. I laughed and followed it to its hole. I filmed everything and felt like a real scientist. When I came back, five more crabs were inside the bag. They had a plan! The first one was just the actor. My father still doesn't believe me. He says I ate all the crackers myself, but I've got the video of number one.",
+"modelPt":"Até o verão passado, eu achava que caranguejo era burro. Meu nome é Pedro e tenho treze anos. Em janeiro a gente estava numa praia perto de Salvador, e eu tomava conta das coisas enquanto todo mundo nadava. Tinha um pacote de bolachinha de queijo do meu lado. De repente, uma bolachinha saiu andando. Um caranguejinho estava puxando a bolachinha pela areia. Dei risada e fui atrás até o buraco dele. Filmei tudo e me senti um cientista de verdade. Quando voltei, tinha mais cinco caranguejos dentro do pacote. Eles tinham um plano! O primeiro era só o ator. Meu pai até hoje não acredita. Diz que eu mesmo comi todas as bolachinhas, mas eu tenho o vídeo do número um."
+}
+},
 "speak":{
-"teen":{"task":"Your backpack has disappeared after class. Think with a friend about what happened.","pt":"Sua mochila sumiu depois da aula. Pense com um amigo no que aconteceu.","ask":["Your backpack is missing! Where could it be?","Could somebody else have the same one?","Why do you think so?"],"model":"I have no idea, but it must be in the school. I definitely had it at lunch. It might be in the library, or perhaps I left it in the gym. It can't be on the bus, because I haven't taken the bus yet. Now that you mention it, Pedro has a similar one, so he may have mine. I notice details: mine has a red key ring, and his doesn't. Let's search the gym first."},
-"adult":{"task":"A coworker hasn't come to the morning meeting, and nobody knows why. Guess the reason with your team.","pt":"Um colega não apareceu na reunião da manhã e ninguém sabe por quê. Adivinhe o motivo com a equipe.","ask":["Marcos isn't here. Where do you think he is?","Could he be at home sick?","So what should we do?"],"model":"I'm not certain, but he must be on his way. His car isn't here, and he's definitely not on vacation, because I saw the schedule. He might be stuck in traffic. He can't be sick: he sent me a funny video an hour ago. Perhaps he didn't realize the meeting was so early. That makes sense, because we changed the time. Let's call him before we start."},
+"teen":{
+"task":"Your backpack has disappeared after class. Think with a friend about what happened.",
+"pt":"Sua mochila sumiu depois da aula. Pense com um amigo no que aconteceu.",
+"ask":["Your backpack is missing! Where could it be?","Could somebody else have the same one?","Why do you think so?"],
+"model":"I have no idea, but it must be in the school. I definitely had it at lunch. It might be in the library, or perhaps I left it in the gym. It can't be on the bus, because I haven't taken the bus yet. Now that you mention it, Pedro has a similar one, so he may have mine. I notice details: mine has a red key ring, and his doesn't. Let's search the gym first."
+},
+"adult":{
+"task":"A coworker hasn't come to the morning meeting, and nobody knows why. Guess the reason with your team.",
+"pt":"Um colega não apareceu na reunião da manhã e ninguém sabe por quê. Adivinhe o motivo com a equipe.",
+"ask":["Marcos isn't here. Where do you think he is?","Could he be at home sick?","So what should we do?"],
+"model":"I'm not certain, but he must be on his way. His car isn't here, and he's definitely not on vacation, because I saw the schedule. He might be stuck in traffic. He can't be sick: he sent me a funny video an hour ago. Perhaps he didn't realize the meeting was so early. That makes sense, because we changed the time. Let's call him before we start."
+},
 "role":["a detective who looks for clues","a friend who has lost something","ask about details and say what must, might and can't be true"]
 },
-"write":["Something has disappeared at home. Write about what may have caused it.","Alguma coisa sumiu na sua casa. Escreva sobre o que pode ter causado isso.","There's a mystery in my house: the cookies disappear every night. It can't be my mother, because she's on a diet. It might be my father, but he always falls asleep early. The evidence is clear: there are crumbs on the sofa and a glass of milk in the sink. My brother drinks milk at night and nobody else does. It must be him. I only need proof."]
+"write":["Something has disappeared at home. Write about what may have caused it.","Alguma coisa sumiu na sua casa. Escreva sobre o que pode ter causado isso.","There's a mystery in my house: the cookies disappear every night. It can't be my mother, because she's on a diet. It might be my father, but he always falls asleep early. The evidence is clear: there are crumbs on the sofa and a glass of milk in the sink. My brother drinks milk at night and nobody else does. It must be him. I only need proof."],
+"book":{
+"book":"Room 9",
+"chapter":"Fever",
+"voice":"grace",
+"sofar":["The guest in nine likes crosswords and jazz, and he has known Mrs. Novak for a long time. Now he wants to know if the cook still limps.","O hóspede do nove gosta de palavras cruzadas e de jazz, e conhece a sra. Novak há muito tempo. Agora ele quer saber se o cozinheiro ainda manca."],
+"text":[
+["Still. You only say \"still\" if you knew the leg before. I didn't answer the napkin. On Monday night I waited until the Parkers had gone to bed and Oscar was cleaning the stove, and I asked him what had happened to him.",""],
+["He didn't ask me what I meant. \"Snow machine,\" he said. \"Twelve years ago. It was dark, I was nineteen, and I was driving like an idiot. I hit a tree up by the lift hut. The leg broke in three places.\" He said it quickly, like a phone number.",""],
+["\"Were you alone?\" \"I was driving,\" said Oscar. I wondered if he had heard the question. He rubbed the stove harder, although it was already clean. \"No more skiing. So now I make soup. People are very happy with my soup.\"",""],
+["\"The boy in the photo, with the medal. That's you, isn't it?\" I asked. He looked down at himself. \"Do I look like him?\" \"Not very.\"",""],
+["Then he limped to the dining room, and I followed him. He took the little frame from behind the vase, without even looking for it, and wiped the glass with his apron. \"Six medals,\" he said. \"There was a man who wanted to take me to train in Europe. He was coming to see me in March.\"",""],
+["\"And the other boy?\" Oscar held the picture a moment longer. \"Somebody who isn't here,\" he said, and put it back exactly where it had been, facing the wall. You'd have to know it very well to do that. Then he threw his apron over a chair and went home without saying goodnight.",""],
+["On Tuesday the tray came back full. The eggs were cold, the toast was dry, and there was no boat. I knocked again at lunch. I heard a cough, a long wet one, and then nothing. At seven the soup was still there, with a skin on top.",""],
+["I put it on the kitchen table. Oscar stared at it. \"He didn't eat?\" \"Nothing all day. He's coughing.\" \"Not my business,\" said Oscar. He turned around, took a chicken out of the fridge and began cutting up ginger.",""],
+["\"Ask him if he's hot,\" he said, with his back to me. \"Ask him if his head hurts and when it started. He needs to drink something. He likes honey in it.\" \"How do you know he likes honey?\" I asked. \"Everybody likes honey.\" I don't, but it didn't seem the moment to say so.",""],
+["\"I'll ask Mrs. Novak if we have some medicine,\" I said. \"Maybe he's allergic to something.\" \"He isn't allergic,\" said Oscar. The knife stopped. I looked at him, and he looked at the ginger. \"Nobody is,\" he added. \"It's just a trend.\"",""],
+["The soup took a long time. At nine o'clock he was still in the kitchen, although he usually went home at eight. He said the floor needed washing. He washed one corner of it for twenty minutes, directly under room nine, with his head on one side.",""],
+["I took the soup up. The door was open a little, for the first time since I'd arrived. I could see the end of a bed, a chair covered with newspapers and a pair of very large boots. I remembered to knock. I almost forgot to stop walking.",""],
+["Mrs. Novak was inside. She had her back to me, and she was holding a glass of water and two pills. Her voice didn't sound like the voice that counted sugar. It was soft and frightened and very angry.",""],
+["\"You're burning,\" she said. \"Do you know what your temperature is? Don't turn your face away. You're thirty-one years old, Lucas, and you're going to open your mouth and take these.\"",""],
+["I stood there with the soup. Lucas. I had dusted around that name a dozen times. It was written under the little silver frame with the white building in it: \"Lucas, Australia.\"",""]
+],
+"words":[
+["snow machine","moto de neve","a small vehicle that drives on snow"],
+["cough","tosse","the noise you make when air comes out of your throat suddenly"],
+["ginger","gengibre","a plant root with a hot taste, used in food and tea"],
+["honey","mel","the sweet food that bees make"],
+["boots","botas","strong shoes that also cover your ankles"],
+["frightened","assustado","afraid"]
+],
+"quiz":[
+["What does Oscar say about the accident?",["He was driving and hit a tree","He fell during a ski competition","A car hit him on the village road"],"O que o Oscar diz sobre o acidente?",1],
+["Why can't Oscar ski anymore?",["He broke his leg very badly","He has too much work to do","He doesn't like snow now"],"Por que o Oscar não pode mais esquiar?",2],
+["What shows that Oscar knows the guest?",["He knows what the guest isn't allergic to","He has the key to the door of room nine","He always takes up the trays himself"],"O que mostra que o Oscar conhece o hóspede?",9],
+["How does Mrs. Novak sound in room nine?",["Worried and angry at the same time","Calm and polite, as with a guest","Happy to have some company"],"Como a sra. Novak soa no quarto nove?",12],
+["Who is the guest?",["The son who should be in Australia","An old friend of Mr. Parker","A doctor who is on vacation"],"Quem é o hóspede?",14]
+],
+"next":["Why is Lucas hiding in his own mother's hotel?","Por que o Lucas está escondido no hotel da própria mãe?"]
+}
 }

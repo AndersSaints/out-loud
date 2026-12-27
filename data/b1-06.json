@@ -1,6 +1,12 @@
 {
 "id":"b1-06",
-"can":[["understand and share bad news","entender e contar uma má notícia"],["say what is done without saying who does it","dizer o que é feito sem dizer quem faz"],["talk about your neighborhood and your rights","falar do seu bairro e dos seus direitos"]],
+"voices":{"eb":"nina","wa":"priya","fm":"walter"},
+"can":[
+["understand and share bad news","entender e contar uma má notícia"],
+["say what is done without saying who does it","dizer o que é feito sem dizer quem faz"],
+["talk about your neighborhood and your rights","falar do seu bairro e dos seus direitos"]
+],
+"first":26,
 "words":[
 ["news","notícia, notícias","I have some good news: I passed the test!","Tenho uma boa notícia: passei na prova!"],
 ["owner","dono","The owner of the shop lives upstairs.","O dono da loja mora no andar de cima."],
@@ -27,7 +33,58 @@
 ["situation","situação","We're in a difficult situation: no money and no time.","Estamos numa situação difícil: sem dinheiro e sem tempo."],
 ["court","tribunal, justiça","The neighbors took the company to court.","Os vizinhos levaram a empresa à justiça."],
 ["rule","regra","There's one rule in our office: the last person out turns off the lights.","Tem uma regra no nosso escritório: quem sai por último apaga a luz."],
-["control","controlar; controle","He couldn't control the car on the wet road.","Ele não conseguiu controlar o carro na pista molhada."]
+["control","controlar; controle","He couldn't control the car on the wet road.","Ele não conseguiu controlar o carro na pista molhada."],
+["highway","rodovia","A cow is walking down the highway, and nobody can pass it.","Uma vaca está andando pela rodovia, e ninguém consegue ultrapassar."],
+["homeless","sem-teto","The shelter gives homeless people a hot meal and a bed.","O abrigo dá às pessoas sem-teto uma refeição quente e uma cama."],
+["protest","protesto","Neighbors held a protest with signs that said, \"Save our bakery!\"","Os vizinhos fizeram um protesto com cartazes que diziam: \"Salvem a nossa padaria!\""],
+["liar","mentiroso","You told me you can't swim, and here's your medal. Liar!","Você me disse que não sabe nadar, e aqui está sua medalha. Mentiroso!"],
+["reduce","reduzir","Please reduce your speed. There are ducks crossing.","Favor reduzir a velocidade. Há patos atravessando."],
+["guard","guarda, vigia","The museum guard was asleep next to a sign that said \"Do not touch.\"","O guarda do museu estava dormindo ao lado de uma placa que dizia \"Não toque\"."],
+["avenue","avenida","Our street is small, so the parade goes along the main avenue.","Nossa rua é pequena, então o desfile passa pela avenida principal."],
+["fuel","combustível","The bus didn't move because it had run out of fuel.","O ônibus não saiu do lugar porque tinha ficado sem combustível."],
+["announcement","anúncio, aviso","Quiet, please! There's an important announcement about the lost sandwich.","Silêncio, por favor! Há um aviso importante sobre o sanduíche perdido."],
+["accuse","acusar","Don't accuse me! I was asleep when the cookies disappeared.","Não venha me acusar! Eu estava dormindo quando os biscoitos sumiram."],
+["legal","legal (dentro da lei)","Is it legal to park a horse here?","Estacionar um cavalo aqui é legal ou é contra a lei?"],
+["speed limit","limite de velocidade","The speed limit is thirty, and you're passing a police car at eighty.","O limite de velocidade é trinta, e você está ultrapassando uma viatura a oitenta."],
+["environment","meio ambiente","Plastic bags are bad for the environment, so take this old backpack.","Sacola plástica faz mal ao meio ambiente, então leve esta mochila velha."],
+["robbery","assalto, roubo","There was a robbery at the bank, and the thieves escaped on bicycles.","Houve um assalto ao banco, e os ladrões fugiram de bicicleta."],
+["release","soltar, libertar","The police had to release the parrot, because it refused to talk.","A polícia teve que soltar o papagaio, porque ele se recusou a falar."],
+["duty","dever, obrigação","It's your duty as a citizen to vote, even on a rainy Sunday.","É seu dever de cidadão votar, mesmo num domingo de chuva."],
+["increase","aumentar","The city is going to increase the bus fare again. Great.","A prefeitura vai aumentar a passagem de ônibus de novo. Que ótimo."],
+["on strike","em greve","The garbage collectors are on strike, so our street smells amazing.","Os lixeiros estão em greve, então nossa rua está com um cheiro maravilhoso."],
+["population","população","The population of this village is forty people and two hundred goats.","A população deste vilarejo é de quarenta pessoas e duzentas cabras."],
+["weapon","arma","The man's only weapon was a very long loaf of bread.","A única arma do homem era um pão muito comprido."],
+["statement","declaração, depoimento","The mayor gave a short statement to the press and ran to his car.","O prefeito deu uma breve declaração à imprensa e correu para o carro."],
+["defend","defender","My little sister will defend that stray dog against anyone.","Minha irmãzinha é capaz de defender aquele cachorro de rua contra qualquer um."],
+["prevent","impedir, prevenir","A simple fence would prevent children from running into the street.","Uma simples cerca iria impedir que as crianças corressem para a rua."],
+["break the law","infringir a lei","If you ride without a light at night, you break the law.","Se você anda de bicicleta sem luz à noite, está infringindo a lei."],
+["organization","organização","I volunteer for an organization that finds homes for old dogs.","Faço trabalho voluntário numa organização que arranja lares para cachorros velhos."],
+["defense","defesa","In my defense, the sign was hidden behind a truck.","Em minha defesa, a placa estava escondida atrás de um caminhão."],
+["global","global, mundial","Climate change is a global problem, but you can start with your own lights.","A mudança climática é um problema global, mas dá para começar pelas suas luzes."],
+["pay a fine","pagar uma multa","Pick that up, or you'll have to pay a fine.","Recolha isso, ou vai ter que pagar uma multa."],
+["threaten","ameaçar","Did that goose just threaten me? It looked straight at my sandwich.","Aquele ganso acabou de me ameaçar? Ele olhou direto para o meu sanduíche."],
+["nearby","por perto","Is there a pharmacy nearby, or do we need to take a cab?","Tem alguma farmácia por perto, ou precisamos pegar um táxi?"],
+["policeman","policial","A young policeman stopped the traffic so that a very slow turtle could cross.","Um jovem policial parou o trânsito para uma tartaruga muito lenta atravessar."],
+["threat","ameaça","Rising water is a real threat to the houses near the river.","A água subindo é uma ameaça real para as casas perto do rio."],
+["suspend","suspender","The city may suspend the ferry service if the wind gets any stronger.","A cidade pode suspender o serviço de balsa se o vento ficar mais forte."],
+["western","oeste, ocidental","The sun sets behind the western hills, so you can't get lost.","O sol se põe atrás dos morros do oeste, então não tem como se perder."],
+["get rid of","livrar-se de","How can we get rid of the old sofa on the sidewalk?","Como podemos nos livrar do sofá velho na calçada?"],
+["entrance","entrada","Please don't chain your bike in front of the entrance.","Favor não prender a bicicleta em frente à entrada."],
+["cut down","derrubar (árvore)","They want to cut down the old tree where I learned to climb.","Querem derrubar a velha árvore onde aprendi a subir."],
+["due","devido (due to: por causa de)","The game was canceled due to a swimming pool in the middle of the field.","O jogo foi cancelado devido a uma piscina no meio do campo."],
+["southern","do sul","We had a great week in the southern part of the country.","Passamos uma semana ótima na parte sul do país."],
+["Australia","Austrália","Australia is where you can see kangaroos and hear my aunt complain.","A Austrália é onde dá para ver cangurus e ouvir minha tia reclamar."],
+["settlement","povoado, assentamento","The first settlement here was just five huts by the river.","O primeiro povoado aqui eram só cinco cabanas na beira do rio."],
+["public transport","transporte público","Public transport is slow here, but at least you can read on the way.","O transporte público aqui é lento, mas pelo menos dá para ler no caminho."],
+["commit","cometer","Why would a grandmother commit a crime over a parking space?","Por que uma avó iria cometer um crime por causa de uma vaga?"],
+["European","europeu","My passport isn't European, so I have to wait in the longer line.","Meu passaporte não é europeu, então tenho que esperar na fila maior."],
+["Japan","Japão","In Japan, many schoolchildren clean their own classrooms.","No Japão, muitos alunos limpam a própria sala de aula."],
+["agent","agente","The travel agent sold us a hotel that isn't built yet.","O agente de viagens nos vendeu um hotel que ainda não foi construído."],
+["trade","comércio, trocar","The two towns trade fish for vegetables, and everybody eats better.","As duas cidades trocam peixe por verdura, e todo mundo come melhor."],
+["call the police","chamar a polícia","Someone's climbing through our window! Quick, call the police!","Tem alguém pulando a nossa janela! Rápido, chame a polícia!"],
+["air pollution","poluição do ar","The air pollution is so bad today that you can't see the mountain.","A poluição do ar está tão forte hoje que não dá para ver a montanha."],
+["credit","crédito","She did all the work, and he got all the credit.","Ela fez todo o trabalho, e ele ficou com todo o crédito."],
+["scandal","escândalo","It was a huge scandal: the judge of the cake contest was the baker's mom.","Foi um escândalo: a jurada do concurso de bolos era a mãe do confeiteiro."]
 ],
 "chunks":[
 ["Have you heard the news?","Você ficou sabendo?"],
@@ -64,12 +121,20 @@
 ["What does the letter say?",["The building has been sold.","The rent will be lower.","The café has won a prize."],"O que a carta diz?"],
 ["When does Grace's contract end?",["In June","In a year","Next week"],"Quando termina o contrato da Grace?"],
 ["What will happen to the old door?",["It will be removed.","It will be painted red.","It will be given to Leo."],"O que vai acontecer com a porta antiga?"]
-]},
+]
+},
 "pattern":{
 "name":"The passive: is made, was sold, will be closed",
 "en":"Use be + past participle when what happens is more important than who does it. The tense goes in the verb be: is sold, was sold, will be sold.",
 "pt":"É a nossa voz passiva: o prédio foi vendido. O verbo be mostra o tempo (is, was, will be) e o outro verbo fica no particípio. Para dizer quem fez, use by. Em português a gente também fala \"venderam o prédio\" ou \"vende-se\"; em inglês, em avisos e notícias, a passiva é o caminho mais comum.",
-"table":[["The tickets have been sold.","Os ingressos foram vendidos."],["The road will be closed.","A estrada vai ser fechada."],["The door was painted by hand.","A porta foi pintada à mão."],["Dogs aren't allowed here.","Não é permitido cachorro aqui."],["The bread is made every morning.","O pão é feito toda manhã."],["When was this house built?","Quando esta casa foi construída?"]],
+"table":[
+["The tickets have been sold.","Os ingressos foram vendidos."],
+["The road will be closed.","A estrada vai ser fechada."],
+["The door was painted by hand.","A porta foi pintada à mão."],
+["Dogs aren't allowed here.","Não é permitido cachorro aqui."],
+["The bread is made every morning.","O pão é feito toda manhã."],
+["When was this house built?","Quando esta casa foi construída?"]
+],
 "traps":[
 ["Sells this house.","This house is for sale.","\"Vende-se\" não vira um verbo sozinho. Em inglês a placa diz For sale."],
 ["The house was build in 1920.","The house was built in 1920.","Depois de was vem o particípio: built, e não build."],
@@ -86,12 +151,150 @@
 ["Smoking is not ___ in this area.",["allowed","allow","allowing"]],
 ["These shoes ___ made in Italy.",["are","is","do"]],
 ["The rules ___ changed next year.",["will be","will","are being been"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"The road is being repaired",
+"en":"For an action that is happening to something now, use is or are being plus the past participle: is being repaired. For a finished action with a result now, use has or have been: has been changed. Needs cleaning means somebody should clean it.",
+"pt":"A voz passiva serve quando o que importa é a coisa, e não quem fez: a rua está sendo consertada. Em português a gente costuma dizer estão consertando a rua; em inglês é comum a rua virar o sujeito, e aí entra o being: is being repaired. Has been changed é foi mudado ou já mudaram, com efeito agora. E needs cleaning quer dizer precisa ser limpo: o -ing aqui tem sentido passivo.",
+"table":[
+["The road is being repaired.","A rua está sendo consertada."],
+["The new bridge is being built.","A ponte nova está sendo construída."],
+["The sign has been changed.","A placa foi trocada."],
+["Two streets have been closed.","Duas ruas foram fechadas."],
+["My bike has been stolen.","Roubaram a minha bicicleta."],
+["This sidewalk needs cleaning.","Esta calçada precisa ser limpa."],
+["The old lights need replacing.","As luzes velhas precisam ser trocadas."]
+],
+"traps":[
+["The school is painting this week.","The school is being painted this week.","A escola não pinta nada, ela é pintada: is being painted."],
+["The speed limit has changed by the city.","The speed limit has been changed by the city.","Se alguém fez a ação, precisa do been: has been changed."],
+["My shoes need to clean.","My shoes need cleaning.","Os sapatos não limpam nada. Precisar ser limpo é need cleaning."]
+],
+"drills":[
+["You can't use the front entrance because it ___ painted.",["is being","has being","is been"]],
+["Look! A new bus stop has ___ put up near our house.",["been","being","be"]],
+["The park is dirty and the grass is very high. It needs ___.",["cutting","to cut","cut"]],
+["A: Why are there police cars at the bank? B: It has been ___.",["robbed","robbing","rob"]],
+["Trees ___ being planted along the avenue this month.",["are","have","do"]],
+["All the trash ___ been collected, so the street looks great.",["has","is","was being"]],
+["We can't cross the bridge yet because it's still ___ repaired.",["being","be","is"]],
+["The homeless shelter has been ___ for a year, and many people have slept there.",["open","opened","opening"]],
+["That wall needs ___ before somebody gets hurt.",["fixing","to fix","fix"]],
+["Three new cameras have been ___ in our street since March.",["installed","installing","install"]],
+["Do you know if the protest ___ been called off?",["has","is","was being"]],
+["Neither of the elevators ___ working, and both need repairing.",["is","be","have"]]
+],
+"change":[
+{
+"do":["Start with the thing. Use is being or are being.","Comece pela coisa. Use is being ou are being."],
+"items":[
+["They are cleaning the beach.",["The beach is being cleaned."]],
+["They are building a new school.",["A new school is being built."]],
+["They are cutting down the old trees.",["The old trees are being cut down."]]
+]
+},
+{
+"do":["Start with the thing. Use has been or have been.","Comece pela coisa. Use has been ou have been."],
+"items":[
+["Somebody has broken the window.",["The window has been broken."]],
+["Somebody has moved the bins.",["The bins have been moved."]],
+["The city has reduced the speed limit.",["The speed limit has been reduced by the city.","The speed limit has been reduced."]]
+]
+}
+],
+"oral":{
+"do":["Say it's happening right now: It's being ... now.","Diga que está sendo feito agora: It's being ... now."],
+"items":[
+["Has the street been cleaned?","It's being cleaned now.","Está sendo limpa agora."],
+["Has the light been fixed?","It's being fixed now.","Está sendo consertada agora."],
+["Has the fence been painted?","It's being painted now.","Está sendo pintada agora."],
+["Has the announcement been written?","It's being written now.","Está sendo escrito agora."],
+["Has the house been sold?","It's being sold now.","Está sendo vendida agora."],
+["Has the wall been built?","It's being built now.","Está sendo construído agora."],
+["Has the case been discussed?","It's being discussed now.","Está sendo discutido agora."],
+["Has the car been checked?","It's being checked now.","Está sendo verificado agora."]
+]
+}
+},
+{
+"name":"because of the rain, instead of driving",
+"en":"Because of and thanks to go before a noun: because of the rain. Because goes before a full sentence: because it rained. Instead of goes before a noun or an -ing verb. Thanks to is for good causes.",
+"pt":"Por causa da chuva é because of the rain. Porque choveu é because it rained. A diferença é o que vem depois: só um nome, use because of; uma frase com verbo, use because. Thanks to é graças a, para coisas boas. Em vez de dirigir é instead of driving: em português o verbo fica no infinitivo, mas em inglês leva -ing.",
+"table":[
+["The pool closed because of the storm.","A piscina fechou por causa da tempestade."],
+["The pool closed because it was stormy.","A piscina fechou porque o tempo estava ruim."],
+["We walked instead of driving.","Fomos a pé em vez de ir de carro."],
+["Take the bus instead of your car.","Pegue o ônibus em vez do seu carro."],
+["Thanks to the new cameras, the street is safer.","Graças às câmeras novas, a rua está mais segura."],
+["The air is cleaner because of the trees.","O ar é mais limpo por causa das árvores."],
+["Instead of complaining, she called the city.","Em vez de reclamar, ela ligou para a prefeitura."]
+],
+"traps":[
+["The bus was late because of there was a protest.","The bus was late because there was a protest.","Antes de uma frase com verbo, use só because."],
+["We stayed home because the pollution.","We stayed home because of the pollution.","Antes de um nome sozinho, precisa do of."],
+["He took a bike instead to take a taxi.","He took a bike instead of taking a taxi.","É instead of, e o verbo depois leva -ing."]
+],
+"drills":[
+["The match was stopped ___ the lightning.",["because of","because","instead"]],
+["The highway is closed ___ a truck is lying across it.",["because","because of","thanks of"]],
+["___ our neighbors, the lost cat is home again.",["Thanks to","Thanks for","Thanks of"]],
+["Why don't you recycle that bottle instead of ___ it away?",["throwing","throw","to throw"]],
+["A: Why are you so late? B: ___ the strike. There were no trains.",["Because of","Because","Instead of"]],
+["My dad used to drive everywhere, but now he rides his bike ___ of driving.",["instead","because","thanks"]],
+["Fuel is expensive, so we're sharing a car instead of ___ two.",["using","use","to use"]],
+["The library has been closed since Monday because of ___.",["a broken pipe","a pipe broke","breaking a pipe"]],
+["The guard let us in because ___ our names.",["he recognized","of recognizing","of he recognized"]],
+["The road can't be used ___ it's being repaired.",["because","because of","instead of"]],
+["Neither of us ___ to pay a fine because of one mistake.",["wants","don't want","not want"]],
+["We're trying to reduce trash by ___ our own bags.",["taking","take","to take"]]
+],
+"change":[
+{
+"do":["Say it with because of.","Diga com because of."],
+"items":[
+["We didn't go out because it rained.",["We didn't go out because of the rain.","We did not go out because of the rain.","Because of the rain, we didn't go out.","Because of the rain, we did not go out."]],
+["The school closed because there was a strike.",["The school closed because of the strike.","The school closed because of a strike.","Because of the strike, the school closed.","Because of a strike, the school closed."]],
+["I couldn't sleep because it was so noisy.",["I couldn't sleep because of the noise.","I could not sleep because of the noise.","Because of the noise, I couldn't sleep.","Because of the noise, I could not sleep."]]
+]
+},
+{
+"do":["Make one sentence with instead of.","Junte em uma frase com instead of."],
+"items":[
+["I didn't drive. I walked.",["I walked instead of driving.","Instead of driving, I walked."]],
+["She didn't shout. She wrote a letter.",["She wrote a letter instead of shouting.","Instead of shouting, she wrote a letter."]],
+["We didn't buy a new chair. We fixed the old one.",["We fixed the old chair instead of buying a new one.","We fixed the old one instead of buying a new chair.","Instead of buying a new chair, we fixed the old one.","Instead of buying a new one, we fixed the old chair."]]
+]
+}
+],
+"oral":{
+"do":["Agree: Yes, let's ... instead of ...","Concorde: Yes, let's ... instead of ..."],
+"items":[
+["Why don't we walk? I don't want to drive.","Yes, let's walk instead of driving.","Sim, vamos a pé em vez de ir de carro."],
+["Why don't we call? I don't want to wait.","Yes, let's call instead of waiting.","Sim, vamos ligar em vez de esperar."],
+["Why don't we order? I don't want to cook.","Yes, let's order instead of cooking.","Sim, vamos pedir em vez de cozinhar."],
+["Why don't we help? I don't want to complain.","Yes, let's help instead of complaining.","Sim, vamos ajudar em vez de reclamar."],
+["Why don't we talk? I don't want to shout.","Yes, let's talk instead of shouting.","Sim, vamos conversar em vez de gritar."],
+["Why don't we recycle it? I don't want to burn it.","Yes, let's recycle it instead of burning it.","Sim, vamos reciclar em vez de queimar."],
+["Why don't we take the train? I don't want to fly.","Yes, let's take the train instead of flying.","Sim, vamos de trem em vez de avião."],
+["Why don't we stay? I don't want to leave.","Yes, let's stay instead of leaving.","Sim, vamos ficar em vez de ir embora."]
+]
+}
+}
+],
 "sound":{
 "name":"Stress moves in long words",
 "en":"In word families, the strong syllable can move: PHOtograph, but phoTOGraphy.",
 "pt":"Não leve a força de uma palavra para a outra. PHO-to-graph tem a força no começo; pho-TOG-ra-phy tem no meio, e as vogais vizinhas ficam fracas, quase um \"â\". Fale a sílaba forte mais alta e mais longa e passe rápido pelas outras.",
-"pairs":[["photograph","photography"],["economy","economic"],["politics","political"],["product","production"],["compete","competition"],["person","personality"]],
+"pairs":[
+["photograph","photography"],
+["economy","economic"],
+["politics","political"],
+["product","production"],
+["compete","competition"],
+["person","personality"]
+],
 "say":["A photograph.","She loves photography.","The local economy is bad.","It's a political competition.","The production of this product is important for the economy."]
 },
 "story":{
@@ -110,11 +313,398 @@
 ["What bad news did she get?",["The property had been sold.","The bakery had been damaged by fire.","Her bread was not allowed."],"Que má notícia ela recebeu?"],
 ["What did the community do?",["They wrote letters and protested.","They bought the building.","They did nothing at all."],"O que a comunidade fez?"],
 ["Who was the new owner?",["A man who got free bread as a child","A man from the government","Rosa's son"],"Quem era o novo dono?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"news",
+"title":"Trees on Bridge Avenue",
+"intro":["It's the evening news on the radio. A main avenue is closed, and a reporter is there. Find out: why is it closed, and what changes everything?","É o jornal da noite no rádio. Uma avenida importante está fechada, e uma repórter está lá. Descubra: por que está fechada e o que muda tudo?"],
+"people":{"News reader":"george","Reporter":"nina"},
+"before":[
+["protest","protesto"],
+["cut down","cortar, derrubar"],
+["suspend","suspender"],
+["owl","coruja"],
+["nest","ninho"]
+],
+"lines":[
+["News reader","It's six o'clock. Bridge Avenue has been closed since this morning because of a protest.","São seis horas. A Bridge Avenue está fechada desde hoje cedo por causa de um protesto."],
+["News reader","The city wants to cut down thirty old trees to make the road wider.","A prefeitura quer derrubar trinta árvores antigas para alargar a pista."],
+["News reader","Our reporter, Nina Duarte, is there now. Nina, what can you see?","Nossa repórter, Nina Duarte, está lá agora. Nina, o que você está vendo?"],
+["Reporter","Well, I can see about two hundred people, a lot of signs and one very tired policeman.","Bom, vejo umas duzentas pessoas, muitas placas e um policial muito cansado."],
+["Reporter","Some people are sitting in the road. An older man has tied himself to a tree with his belt.","Tem gente sentada na pista. Um senhor se amarrou a uma árvore com o cinto."],
+["News reader","Is it dangerous down there?","Está perigoso aí?"],
+["Reporter","Not at all. It's very polite. Somebody's just handed me a slice of cake.","Nem um pouco. Está tudo muito educado. Acabaram de me dar um pedaço de bolo."],
+["Reporter","I've got a lady here who lives on the avenue. She says the trees are older than the road.","Estou com uma moradora da avenida. Ela diz que as árvores são mais velhas que a rua."],
+["Reporter","In summer, thanks to them, her apartment stays cool. Without them, she says, it'll be an oven.","No verão, graças a elas, o apartamento fica fresco. Sem elas, diz, vai virar um forno."],
+["News reader","And what's the city saying?","E o que diz a prefeitura?"],
+["Reporter","The city says traffic is terrible, and that's true. Buses are being delayed every day.","A prefeitura diz que o trânsito está péssimo, e é verdade. Os ônibus atrasam todo dia."],
+["Reporter","They've promised to plant new trees, but those will be tiny for twenty years.","Prometeram plantar árvores novas, mas elas vão ser minúsculas por vinte anos."],
+["Reporter","Hang on. Something's happening. A woman in a green jacket is waving a paper.","Peraí. Está acontecendo alguma coisa. Uma mulher de jaqueta verde está sacudindo um papel."],
+["Reporter","She's from a bird organization. Everybody's being asked to be quiet.","Ela é de uma organização de aves. Estão pedindo silêncio para todo mundo."],
+["News reader","Quiet? Why?","Silêncio? Por quê?"],
+["Reporter","Because, she says, there's a family sleeping in the third tree.","Porque, segundo ela, tem uma família dormindo na terceira árvore."],
+["News reader","A family? In a tree?","Uma família? Numa árvore?"],
+["Reporter","Owls. A very rare kind of owl. There's a nest, and there are two babies in it.","Corujas. Um tipo muito raro. Tem um ninho com dois filhotes."],
+["Reporter","And it's against the law to touch it. The man with the belt is crying.","E a lei proíbe mexer nele. O homem do cinto está chorando."],
+["News reader","I've just been handed a statement from the city. The work has been suspended.","Acabei de receber um comunicado da prefeitura. A obra foi suspensa."],
+["News reader","It says they are, quote, very happy to welcome the owls.","Diz que estão, abre aspas, muito felizes em receber as corujas."],
+["Reporter","Yeah, well. The machines are leaving, and people are clapping very, very quietly.","Pois é. As máquinas estão indo embora, e o pessoal está aplaudindo bem, bem baixinho."],
+["News reader","So the avenue's open again?","Então a avenida já está liberada?"],
+["Reporter","No. Nobody wants to start a car. They're afraid of waking the babies.","Não. Ninguém quer ligar o carro. Estão com medo de acordar os filhotes."],
+["News reader","Right. If you're driving home tonight, please take the highway instead. And now, the weather.","Certo. Se você vai voltar de carro hoje, pegue a rodovia. E agora, o tempo."]
+],
+"gist":[
+["What are the people protesting against?",["a plan to cut down old trees","a new and higher bus price","a highway next to their homes"],"Contra o que as pessoas protestam?"],
+["What stops the work?",["a rare bird living in one of the trees","a very big fight with the police","a problem with the city's machines"],"O que interrompe a obra?"]
+],
+"detail":[
+["Why does the city want the trees gone?",["to have a wider road","to build new apartments","to make a bus station"],"Por que a prefeitura quer tirar as árvores?",0,2],
+["What is the atmosphere like at the protest?",["calm and friendly","angry and dangerous","empty and boring"],"Como está o clima no protesto?",3,6],
+["Why does the neighbor want to keep the trees?",["They keep her home cool in summer.","They stop the noise of the traffic.","They give her fruit for her cakes."],"Por que a moradora quer manter as árvores?",7,9],
+["What has the city promised?",["to plant new trees","to stop the buses","to move the neighbors"],"O que a prefeitura prometeu?",10,11],
+["Who is in the third tree?",["a family of owls","a man with a belt","a woman in green"],"Quem está na terceira árvore?",12,18],
+["Why is the avenue still closed at the end?",["People don't want to wake the young owls.","The machines are still blocking the road.","The police haven't read the statement yet."],"Por que a avenida continua fechada no final?",21,24]
+],
+"catch":[
+[0,"has been closed"],
+[3,"a lot of"],
+[8,"it'll be"],
+[10,"are being"],
+[13,"being asked to"],
+[19,"I've just been"]
+],
+"fast":[
+[3,"a lot of","a-ló-rav","O t vira um som rápido, como o r de caro, e of fica fraco."],
+[8,"it'll be","i-t'l-bi","It'll é curtinho: um i e um l quase sem vogal depois do t."],
+[12,"Hang on","ren-gón","As duas palavras saem juntas, com o som nasal de ng antes de on."]
+],
+"talk":[
+["Is there a tree, a square or a building in your city that you would protect?","Tem uma árvore, praça ou prédio na sua cidade que você protegeria?","Yes, the old mango tree in the square near my house. People wait for the bus under it because of the shade. If somebody wanted to cut it down, I'd go and protest.","Sim, a velha mangueira da praça perto de casa. O pessoal espera o ônibus embaixo dela por causa da sombra. Se quisessem cortar, eu ia protestar."],
+["What problem makes traffic terrible where you live?","Que problema deixa o trânsito péssimo onde você mora?","There are too many cars because public transport isn't good enough. The buses are full and late, so people drive instead of waiting, and then the buses get even later.","Tem carro demais porque o transporte público não é bom o bastante. Os ônibus vivem cheios e atrasados, então o pessoal vai de carro em vez de esperar, e os ônibus atrasam ainda mais."]
+]
+},
+{
+"kind":"meeting",
+"title":"Who is speeding on Cedar Street?",
+"intro":["People who live on Cedar Street are meeting to talk about a new speed limit. Two neighbors don't agree. Find out: what do the numbers from the radar show?","Moradores da Cedar Street se reúnem para falar de um novo limite de velocidade. Dois vizinhos não concordam. Descubra: o que mostram os números do radar?"],
+"people":{"Chairwoman":"grace","Walter":"walter","Leo":"leo"},
+"before":[
+["speed limit","limite de velocidade"],
+["miles an hour","milhas por hora"],
+["radar","radar"],
+["fine","multa"],
+["report","relatório"]
+],
+"lines":[
+["Chairwoman","Right, item three. The speed limit on Cedar Street. The idea is twenty miles an hour instead of thirty.","Bem, item três. O limite de velocidade na Cedar Street. A ideia é vinte milhas por hora em vez de trinta."],
+["Walter","About time. People drive past my window like they're escaping from a robbery.","Já estava na hora. Passam pela minha janela como quem foge de um assalto."],
+["Leo","Oh, come on. It's a quiet street. Nobody's ever been hurt.","Ah, para com isso. É uma rua tranquila. Ninguém nunca se machucou."],
+["Walter","Yet. My cat's been threatened twice.","Ainda. Meu gato já foi ameaçado duas vezes."],
+["Walter","He sits in the window now. He won't even go out for his breakfast.","Agora ele fica na janela. Não sai nem para tomar o café da manhã."],
+["Chairwoman","One at a time, please. Leo, why are you against it?","Um de cada vez, por favor. Leo, por que você é contra?"],
+["Leo","Because a sign doesn't do anything. The drivers who break the law now will break the new one.","Porque placa não faz nada. Quem descumpre a lei agora vai descumprir a nova."],
+["Walter","Not if they have to pay a fine. I drive a bus. I know what a fine does.","Não se tiver que pagar multa. Eu dirijo ônibus. Sei o que uma multa faz."],
+["Leo","And who's going to stand there all day? The police have got better things to do.","E quem vai ficar lá o dia inteiro? A polícia tem mais o que fazer."],
+["Walter","Then put up one of those speed cameras. It works day and night.","Então ponham um daqueles radares com câmera. Funciona dia e noite."],
+["Leo","Who's going to pay for that? You?","Quem vai pagar por isso? Você?"],
+["Chairwoman","Well, we don't have to guess. A radar has been counting on our corner for a week.","Bom, não precisamos adivinhar. Um radar ficou uma semana contando na nossa esquina."],
+["Walter","Good. Now we'll see. Read it out.","Ótimo. Agora vamos ver. Leia em voz alta."],
+["Chairwoman","Let me find my glasses. Right. Most cars were doing twenty-four.","Deixa eu achar meus óculos. Pronto. A maioria dos carros estava a vinte e quatro."],
+["Leo","Ha! Twenty-four. You see?","Rá! Vinte e quatro. Viu?"],
+["Walter","That's more than twenty, young man.","É mais que vinte, rapaz."],
+["Leo","Twenty-four is nothing. My grandmother walks faster than that.","Vinte e quatro não é nada. Minha avó anda mais rápido que isso."],
+["Chairwoman","Your grandmother isn't in the report. Somebody else is.","Sua avó não está no relatório. Outra pessoa está."],
+["Chairwoman","The fastest thing in the whole report was doing thirty-nine miles an hour.","A coisa mais rápida do relatório inteiro estava a trinta e nove milhas por hora."],
+["Walter","There you are! Thirty-nine! That's a criminal. What kind of car was it?","Aí está! Trinta e nove! É um criminoso. Que carro era?"],
+["Chairwoman","It says here it wasn't a car. Two wheels. No engine.","Aqui diz que não era um carro. Duas rodas. Sem motor."],
+["Leo","What time was that?","Que horas foi isso?"],
+["Chairwoman","Eight fifty-eight. Monday morning.","Oito e cinquenta e oito. Segunda de manhã."],
+["Walter","Leo. What time does your bike shop open?","Leo. Que horas abre a sua loja de bicicletas?"],
+["Leo","Nine. But it's downhill! And I had a customer waiting.","Nove. Mas é descida! E eu tinha um cliente esperando."],
+["Chairwoman","There's also a photograph. You seem to be eating toast.","Tem também uma foto. Parece que você está comendo uma torrada."],
+["Leo","Okay, okay. Can we get rid of the photograph?","Tá bom, tá bom. Dá para sumir com a foto?"],
+["Chairwoman","It's in the report. So, shall we vote? Who's for twenty?","Está no relatório. Então, vamos votar? Quem é a favor de vinte?"],
+["Walter","Me. And my cat.","Eu. E meu gato."],
+["Leo","Fine. Me too. But can bikes have a different limit on Mondays?","Tudo bem. Eu também. Mas as bicicletas podem ter um limite diferente às segundas?"],
+["Chairwoman","No. Item four.","Não. Item quatro."]
+],
+"gist":[
+["What do Walter and Leo think of the idea at first?",["Walter is for it and Leo is against it.","Leo is for it and Walter is against it.","Both of them are completely against it."],"O que o Walter e o Leo acham da ideia no começo?"],
+["What does the radar show about Leo?",["He was faster than all the cars.","He drives a car to his shop.","He never breaks the speed limit."],"O que o radar mostra sobre o Leo?"]
+],
+"detail":[
+["What new limit is being discussed?",["twenty miles an hour","thirty miles an hour","twenty-four miles an hour"],"Que novo limite está sendo discutido?",0,3],
+["Why is Leo against the new limit at first?",["He thinks a new sign won't change anything.","He thinks the police will stop every bike.","He thinks drivers will pay too much."],"Por que o Leo é contra no começo?",5,8],
+["How do they know how fast people go?",["A radar has counted for a week.","Walter has watched from his window.","The police have stood on the corner."],"Como eles sabem a velocidade das pessoas?",11,15],
+["What went thirty-nine miles an hour?",["something with two wheels and no engine","a bus that was running very late","a police car on its way to a robbery"],"O que passou a trinta e nove milhas por hora?",18,22],
+["Why was Leo in such a hurry?",["A customer was waiting at his shop.","His cat was in danger on the street.","His breakfast was getting cold."],"Por que o Leo estava com tanta pressa?",21,26],
+["How does Leo vote?",["for the new limit","against the new limit","for a limit only on Mondays"],"Como o Leo vota?",27,30]
+],
+"catch":[
+[0,"instead of"],
+[2,"ever been"],
+[7,"have to pay"],
+[8,"have got"],
+[23,"does your"],
+[26,"get rid of"]
+],
+"fast":[
+[0,"instead of","ins-té-dav","O d de instead passa para of, que é fraco."],
+[7,"have to pay","réf-ta-pei","Em have to, o v soa como f, e to fica fraco."],
+[26,"get rid of","guet-ri-dav","O d de rid se liga a of, e as três saem como uma coisa só."]
+],
+"talk":[
+["Should cars go more slowly on your street? Why or why not?","Os carros deveriam andar mais devagar na sua rua? Por quê?","Yes, I think so. There's a school at the end of my street, and some cars go really fast. A speed bump would be better than a sign, because drivers can't ignore it.","Acho que sim. Tem uma escola no fim da minha rua, e alguns carros passam muito rápido. Uma lombada seria melhor que uma placa, porque não dá para ignorar."],
+["Have you ever said something was wrong and then found out you did it too?","Você já reclamou de algo e depois descobriu que também fazia?","Yes. I was complaining that my brother always left the lights on. Then my mother showed me my own room. The light, the fan and the computer were all on.","Já. Eu estava reclamando que meu irmão sempre deixava a luz acesa. Aí minha mãe me mostrou meu quarto. A luz, o ventilador e o computador estavam ligados."]
+]
+}
+],
+"reading":{
+"kind":"report",
+"title":"Six months of new bins",
+"voice":"sam",
+"text":[
+["WESTFIELD SCHOOL RECYCLING PROJECT. A report for students, teachers and parents, written by the Green Team of grade ten.","PROJETO DE RECICLAGEM DA ESCOLA WESTFIELD. Relatório para alunos, professores e pais, escrito pela Equipe Verde do primeiro ano do ensino médio."],
+["Why we started. Last spring we weighed the school's trash for one week. It came to six hundred pounds. About half of it was paper, plastic and food that didn't need to be there. All of it was being taken to the same place outside the city.","Por que começamos. Na primavera passada, pesamos o lixo da escola durante uma semana. Deu seiscentas libras. Cerca de metade era papel, plástico e comida que não precisava estar ali. Tudo estava sendo levado para o mesmo lugar, fora da cidade."],
+["What has been done. Twenty-eight classrooms have been given two bins each, one for paper and one for plastic. A big box for food waste has been built behind the kitchen. It is used to make soil for the school garden. The garden has never looked better, and neither have the school's flies.","O que foi feito. Vinte e oito salas receberam duas lixeiras cada, uma para papel e outra para plástico. Uma caixa grande para restos de comida foi construída atrás da cozinha. Ela é usada para fazer terra para a horta da escola. A horta nunca esteve tão bonita, e as moscas da escola também não."],
+["The numbers. Instead of six hundred pounds, we now throw away three hundred and eighty pounds a week. The city has even reduced what the school pays for trash. With that money, five new benches have been bought for the yard.","Os números. Em vez de seiscentas libras, agora jogamos fora trezentas e oitenta por semana. A prefeitura até reduziu o que a escola paga pelo lixo. Com esse dinheiro, cinco bancos novos foram comprados para o pátio."],
+["What still needs fixing. First, the labels. Because of the rain, the labels on the outside bins can't be read anymore, so people are guessing. A banana has been found among the paper nine times. New metal signs are being made by the art class.","O que ainda precisa melhorar. Primeiro, as etiquetas. Por causa da chuva, já não dá para ler as etiquetas das lixeiras de fora, então as pessoas estão chutando. Uma banana já foi encontrada no meio do papel nove vezes. A turma de artes está fazendo placas novas de metal."],
+["Second, the teachers' room. We are too polite to say much. Let's just say that the coffee cups are not being washed, and they are not being recycled. A small bin has been put next to the coffee machine. So far it has been used for one cup and a birthday card.","Segundo, a sala dos professores. Somos educados demais para falar muito. Digamos apenas que os copos de café não estão sendo lavados, nem reciclados. Uma lixeira pequena foi colocada ao lado da máquina de café. Até agora ela recebeu um copo e um cartão de aniversário."],
+["Third, the big blue bin by the sports court. Its lid is broken, its side needs painting and it is full of mud. The reason is simple. It is being used as a goal. The soccer players say that the real goal was taken away for repairs in September and has not been seen since.","Terceiro, a lixeira azul grande ao lado da quadra. A tampa está quebrada, a lateral precisa de pintura e ela está cheia de lama. O motivo é simples. Ela está sendo usada como gol. Os jogadores dizem que o gol de verdade foi levado para o conserto em setembro e nunca mais foi visto."],
+["We asked them to stop. They asked us where else they were supposed to play. It was a fair question, so we went to look for the goal. It was found behind the gym, under a pile of old chairs, still broken.","Pedimos que parassem. Eles perguntaram onde mais poderiam jogar. Era uma pergunta justa, então fomos procurar o gol. Ele foi encontrado atrás do ginásio, debaixo de uma pilha de cadeiras velhas, ainda quebrado."],
+["What happens next. The goal will be repaired with money from the spring cake sale. Until then, the blue bin has been moved to the other side of the court, far from the players. You can help, too. Empty your bottle before you throw it away, and if you aren't sure which bin is the right one, ask somebody in a green T-shirt.","Próximos passos. O gol será consertado com o dinheiro da venda de bolos da primavera. Até lá, a lixeira azul foi mudada para o outro lado da quadra, longe dos jogadores. Você também pode ajudar. Esvazie a garrafa antes de jogar fora e, se não souber qual é a lixeira certa, pergunte a alguém de camiseta verde."],
+["Late news. The bin was moved on Monday. On Tuesday the basketball team discovered it.","Notícia de última hora. A lixeira foi mudada na segunda. Na terça, o time de basquete a descobriu."]
+],
+"before":[
+["bin","lixeira"],
+["trash","lixo"],
+["weigh","pesar"],
+["soil","terra"],
+["goal","gol"],
+["pile","pilha, monte"]
+],
+"gist":[
+["What is the report about?",["How a school is trying to make less trash","How a school built a new sports court","How a city is closing a dump outside town"],"Sobre o que é o relatório?"],
+["How well has the project gone?",["It has worked, but there are still problems.","It has failed, and it is going to be stopped.","It is perfect, so nothing has to change."],"Como o projeto tem ido?"]
+],
+"detail":[
+["What did the team discover before the project began?",["A lot of the trash could have been saved.","Most of the trash came from the kitchen.","The trash was being left in the yard."],"O que a equipe descobriu antes de o projeto começar?",1],
+["What is the food waste used for?",["Helping plants to grow","Feeding the school's animals","Making meals for the kitchen"],"Para que são usados os restos de comida?",2],
+["How were the new benches paid for?",["With money saved on trash","With money from a cake sale","With money given by parents"],"Como os bancos novos foram pagos?",3],
+["Why do people make mistakes with the outside bins?",["The weather has damaged the signs.","The bins are all the same size.","Nobody has told them about the project."],"Por que as pessoas erram nas lixeiras de fora?",4],
+["What does the team suggest about the teachers?",["They aren't doing their part.","They are doing better than students.","They drink too much coffee."],"O que a equipe dá a entender sobre os professores?",5],
+["Why did the players start using the blue bin?",["They had lost their proper goal.","They wanted to annoy the Green Team.","The bin was lighter than the goal."],"Por que os jogadores começaram a usar a lixeira azul?",6],
+["What does the last line tell us?",["The bin has a new problem.","The bin has been repaired.","The bin has gone missing."],"O que a última linha nos conta?",9]
+],
+"truth":[
+["The school throws away less trash now than last spring.","A escola joga fora menos lixo agora do que na primavera passada.","true","Eram seiscentas libras e agora são trezentas e oitenta."],
+["The art class has already put up the new signs.","A turma de artes já colocou as placas novas.","false","As placas ainda estão sendo feitas."],
+["The principal drinks coffee in the teachers' room every day.","O diretor toma café na sala dos professores todo dia.","not said","O relatório não fala do diretor."],
+["The team found out where the real goal was.","A equipe descobriu onde estava o gol de verdade.","true","Estava atrás do ginásio, debaixo de cadeiras velhas."],
+["The goal had been repaired before the team found it.","O gol já tinha sido consertado quando a equipe o achou.","false","Ele foi encontrado ainda quebrado."]
+],
+"guess":[
+["reduced",3,["made smaller","paid late","checked again"]],
+["labels",4,["words on something that say what it is for","covers that close something from the top","places where something is kept safe"]],
+["fair",7,["reasonable","stupid","difficult"]],
+["cake sale",8,["an event where cakes are sold","a shop that gives cakes away","a lesson about how to bake"]]
+],
+"talk":[
+["Is anything recycled at your school, work or home?","Alguma coisa é reciclada na sua escola, no trabalho ou em casa?","At home we separate paper, glass and plastic from the other trash. A man with a small cart comes to our street to collect it. At my school nothing is recycled yet, which is a pity.","Em casa a gente separa papel, vidro e plástico do resto do lixo. Um senhor com um carrinho passa na nossa rua para recolher. Na minha escola ainda não se recicla nada, o que é uma pena."],
+["What needs fixing in your neighborhood?","O que precisa de conserto no seu bairro?","The sidewalk in front of the school is broken and needs repairing. Old people can't walk there safely, especially when it rains. The city was told about it last year, but nothing has been done.","A calçada em frente à escola está quebrada e precisa de conserto. Os idosos não conseguem passar com segurança, principalmente quando chove. A prefeitura foi avisada no ano passado, mas nada foi feito."]
+]
+},
+"writing":{
+"kind":"complaint",
+"title":["A street light that is still off","Um poste que continua apagado"],
+"situation":["The street light in front of a bus stop has been broken for weeks. Sofia, who lives on that street, writes to the city.","O poste de luz na frente de um ponto de ônibus está queimado há semanas. A Sofia, que mora naquela rua, escreve para a prefeitura."],
+"model":[
+["Say what you are reporting and where.","Diga o que está comunicando e onde.","Dear Sir or Madam, I'm writing to report a broken street light at 58 Lima Avenue, right next to the bus stop."],
+["Say since when, and what has happened.","Diga desde quando e o que aconteceu.","It has been off since May 3rd, so it has now been dark there for three weeks."],
+["Explain why it is a problem.","Explique por que isso é um problema.","Because of this, people can't see the broken sidewalk, and an older neighbor fell there last week. Some passengers now walk to the next stop instead of waiting in the dark."],
+["Say what you have already done.","Diga o que você já fez.","I called your office twice and was told that the light was being checked. So far, only a cat has checked it."],
+["Ask for action and close politely.","Peça uma providência e encerre com educação.","Could you please repair it this week? The lamp needs replacing, and the sidewalk needs fixing too. Sincerely, Sofia Novak"]
+],
+"modelPt":"Prezados senhores, escrevo para comunicar um poste de luz queimado na Avenida Lima, 58, bem ao lado do ponto de ônibus. Ele está apagado desde o dia 3 de maio, ou seja, já faz três semanas que o local está escuro. Por causa disso, não se vê a calçada quebrada, e uma vizinha idosa caiu ali na semana passada. Alguns passageiros agora andam até o ponto seguinte em vez de esperar no escuro. Liguei duas vezes para o atendimento e me disseram que o poste estava sendo verificado. Até agora, só um gato o verificou. Vocês poderiam, por favor, consertá-lo ainda nesta semana? A lâmpada precisa ser trocada, e a calçada também precisa de reparo. Atenciosamente, Sofia Novak",
+"phrases":[
+["Dear Sir or Madam,","Prezados senhores,"],
+["I'm writing to report...","Escrevo para comunicar..."],
+["It has been broken since...","Está quebrado desde..."],
+["Because of this, ...","Por causa disso, ..."],
+["I was told that...","Me disseram que..."],
+["It still hasn't been repaired.","Ainda não foi consertado."],
+["The... needs replacing.","O/A... precisa ser trocado(a)."],
+["Could you please repair... this week?","Vocês poderiam consertar... nesta semana?"]
+],
+"correct":[
+["The light is broken since two weeks.",["The light has been broken for two weeks.","The light hasn't been working for two weeks.","The light has been out for two weeks.","The light has been broken since two weeks ago."],"Com um período de tempo, use for; e o que continua pede has been."],
+["The street is repairing.",["The street is being repaired.","The street is being fixed.","They are repairing the street.","They are fixing the street."],"A rua não conserta nada: ela está sendo consertada, is being repaired."],
+["The bus stop is dark because of the light is broken.",["The bus stop is dark because the light is broken.","The bus stop is dark because of the broken light.","The bus stop is dark because of a broken light."],"Because of vem antes de um substantivo. Antes de uma frase com verbo, só because."],
+["The garbage hasn't collected yet.",["The garbage hasn't been collected yet.","The garbage still hasn't been collected.","The garbage has still not been collected."],"O lixo não recolhe nada, ele é recolhido: hasn't been collected."],
+["We walk on the street instead to use the sidewalk.",["We walk on the street instead of using the sidewalk.","We walk in the street instead of using the sidewalk.","We walk on the street instead of the sidewalk.","We walk in the street instead of the sidewalk.","We walk in the street instead of on the sidewalk.","We walk on the street instead of on the sidewalk."],"É instead of, seguido de -ing ou de um substantivo."],
+["The people is worried about the trash.",["People are worried about the trash.","The people are worried about the trash."],"People é plural: people are."]
+],
+"change":[
+{
+"do":["Make it passive. Don't say who did it.","Passe para a voz passiva. Não diga quem fez."],
+"items":[
+["They are cutting down the trees.",["The trees are being cut down."]],
+["Somebody has broken the bench.",["The bench has been broken."]],
+["Nobody has collected the trash.",["The trash hasn't been collected.","The trash has not been collected."]]
+]
+},
+{
+"do":["Say it with needs and the -ing form.","Diga com needs e o verbo em -ing."],
+"items":[
+["Somebody should repair the roof.",["The roof needs repairing."]],
+["Somebody should paint this wall.",["This wall needs painting."]],
+["Somebody should clean the park.",["The park needs cleaning."]]
+]
+}
+],
+"plan":[
+["What is wrong, and where exactly?","O que está errado, e onde exatamente?"],
+["Since when has it been like this?","Desde quando está assim?"],
+["Who has problems because of it?","Quem tem problemas por causa disso?"],
+["What should be done, and by when?","O que deve ser feito, e até quando?"]
+],
+"task":["There is an illegal pile of trash near your home or school. Write to the city: say where it is, since when, and what should be done.","Há um monte de lixo jogado irregularmente perto da sua casa ou escola. Escreva para a prefeitura: diga onde está, desde quando e o que deve ser feito."],
+"length":[90,130],
+"use":["to report","since","because of","has been","Could you please"],
+"check":[
+["Could a worker find the place with your directions?","Um funcionário acharia o lugar com as suas indicações?"],
+["Do you give a date or a number of weeks?","Você dá uma data ou um número de semanas?"],
+["Is it because of with a noun, and because with a sentence?","É because of com substantivo e because com frase?"],
+["Are you firm and polite, without insults?","O texto está firme e educado, sem ofensas?"],
+["Do you say clearly what you want them to do?","Você diz claramente o que quer que façam?"]
+],
+"sample":"Dear Sir or Madam,\n\nI'm writing to report a pile of trash behind the sports court on Garcia Street. It has been there since the beginning of April, and it's getting bigger every day. There are old mattresses, bags of food and even a toilet.\n\nBecause of the smell, we can't train there, so we have been playing in the parking lot instead of using the court. I've also seen rats near the fence.\n\nCould you please remove the trash as soon as possible? A sign or a camera would help too, because the pile has been cleared before and it came back.\n\nSincerely,\nEmma Diaz",
+"samplePt":"Prezados senhores,\n\nEscrevo para comunicar um monte de lixo atrás da quadra esportiva da rua Garcia. Ele está lá desde o começo de abril e aumenta a cada dia. Há colchões velhos, sacos de comida e até um vaso sanitário.\n\nPor causa do cheiro, não dá para treinar lá, então estamos jogando no estacionamento em vez de usar a quadra. Também vi ratos perto da grade.\n\nVocês poderiam, por favor, retirar o lixo o quanto antes? Uma placa ou uma câmera também ajudaria, porque o monte já foi limpo antes e voltou.\n\nAtenciosamente,\nEmma Diaz"
+},
+"conversations":[
+{
+"title":["The stolen backpack","A mochila roubada"],
+"partner":"george",
+"name":"Officer",
+"place":["You're at a police station in another country. Your backpack has been stolen.","Você está numa delegacia em outro país. Roubaram a sua mochila."],
+"goal":["Report the theft and find out what happens next.","Registre o roubo e descubra o que vai acontecer."],
+"turns":[
+["Good afternoon. How can I help you?","Boa tarde. Como posso ajudar?",["Say your backpack has been stolen.","Diga que roubaram a sua mochila."],"Good afternoon. I'd like to report that my backpack's been stolen.","Boa tarde. Quero registrar que minha mochila foi roubada."],
+["I'm sorry to hear that. Where and when did it happen?","Sinto muito. Onde e quando aconteceu?",["Say where you were and at what time.","Diga onde você estava e a que horas."],"At the bus stop on Station Avenue, about an hour ago.","No ponto de ônibus da Station Avenue, há mais ou menos uma hora."],
+["Right. And what was inside it?","Certo. E o que havia dentro?",["List the important things in it.","Diga as coisas importantes que estavam nela."],"My phone charger, a camera, some money and my sweater.","O carregador do celular, uma câmera, um pouco de dinheiro e o meu suéter."],
+["What about your passport? Was that taken as well?","E o passaporte? Também levaram?",["Say your passport is safe, and where it is.","Diga que o passaporte está a salvo e onde está."],"No, thank goodness. It's been locked in the hotel all day.","Não, ainda bem. Ele passou o dia trancado no hotel."],
+["Good. Did you see anyone near you before it disappeared?","Ótimo. Você viu alguém por perto antes de ela sumir?",["Describe what you saw, or say you saw nobody.","Descreva o que viu ou diga que não viu ninguém."],"There was a man in a gray cap who was standing very close.","Tinha um homem de boné cinza parado bem perto."],
+["Noted. There are cameras all over that area, so the video can be checked.","Anotado. Há câmeras naquela região toda, então dá para ver as imagens.",["Ask how long that will take.","Pergunte quanto tempo isso leva."],"Oh, good. How long will that take?","Ah, que bom. Quanto tempo isso leva?"],
+["A few days, I'm afraid. How much longer are you staying here?","Alguns dias, infelizmente. Quanto tempo mais você vai ficar aqui?",["Say when you're leaving.","Diga quando você vai embora."],"I'm leaving on Friday, so I've only got two more days.","Vou embora na sexta, então só tenho mais dois dias."],
+["Then we'll need a way to reach you, and you'll need a copy of this report.","Então precisamos de um contato seu, e você vai precisar de uma cópia do registro.",["Give a way to reach you and ask what happens next.","Dê um contato e pergunte qual é o próximo passo."],"You can email me. What happens next?","Podem me mandar um e-mail. O que acontece agora?"]
+],
+"end":["Just sign here, and we'll call you if anything turns up. Try to enjoy your trip.","É só assinar aqui, e ligamos se aparecer alguma coisa. Tente aproveitar a viagem."]
+},
+{
+"title":["One minute on the radio","Um minuto no rádio"],
+"partner":"maya",
+"name":"Maya",
+"as":"Diana",
+"place":["Outside your school. A radio reporter stops you, and you're in a hurry.","Na porta da escola. Uma repórter de rádio para você, que está com pressa."],
+"goal":["Give your opinion on closing the street to cars.","Dê a sua opinião sobre fechar a rua para os carros."],
+"turns":[
+["Excuse me! Maya from Harbor Radio. Do you have one minute?","Com licença! Maya, da Harbor Radio. Você tem um minutinho?",["Agree, but say you're in a hurry.","Aceite, mas diga que está com pressa."],"Okay, but only one. My bus is leaving soon.","Tá, mas só um. Meu ônibus já vai sair."],
+["I'll be quick. The city may close this street to cars. What do you think?","Vai ser rápido. A prefeitura talvez feche esta rua para carros. O que você acha?",["Say if you're for or against it.","Diga se é a favor ou contra."],"I think it's a great idea, to be honest.","Sinceramente, acho uma ótima ideia."],
+["Interesting. And why do you say that?","Interessante. E por que você acha isso?",["Give your main reason.","Dê o seu principal motivo."],"Because of the traffic. It's really dangerous when school finishes.","Por causa do trânsito. Fica muito perigoso na saída da escola."],
+["Can you give me an example, something you've seen yourself?","Pode me dar um exemplo, algo que você viu com os próprios olhos?",["Tell her about something you've seen.","Conte algo que você viu."],"Last month a boy was almost hit by a car right over there.","Mês passado um menino quase foi atropelado bem ali."],
+["The bakery owner says she'll lose customers. What do you think about that?","A dona da padaria diz que vai perder clientes. O que você acha disso?",["Say what you think about her worry.","Diga o que acha dessa preocupação."],"People can walk, and they might even stay longer.","As pessoas podem ir a pé, e talvez até fiquem mais tempo."],
+["And what about people who can't walk far, or need their cars?","E quem não consegue andar muito ou precisa do carro?",["Suggest a solution.","Sugira uma solução."],"They could be allowed to drive in, but very slowly.","Essas pessoas poderiam entrar de carro, mas bem devagar."],
+["Last one. What else should be done about the environment around here?","Última. O que mais deveria ser feito pelo meio ambiente por aqui?",["Suggest one more change.","Sugira mais uma mudança."],"More trees should be planted, because it's way too hot here.","Deviam plantar mais árvores, porque aqui é quente demais."],
+["Great stuff. Can we use your first name on the air?","Muito bom. Podemos usar o seu primeiro nome no ar?",["Answer and give your name if you want to.","Responda e, se quiser, diga o seu nome."],"Sure, it's Diana. When will it be on?","Pode, é Diana. Quando vai passar?"]
+],
+"end":["Tomorrow at eight, after the news. Now run, or you'll miss that bus!","Amanhã às oito, depois do noticiário. Agora corre, senão você perde o ônibus!"]
+}
+],
+"fluency":{
+"questions":[
+["What's the best thing about the place where you live?","Qual é a melhor coisa do lugar onde você mora?","There's a square where old people play cards and shout at each other.","Tem uma praça onde os velhinhos jogam baralho e gritam uns com os outros."],
+["What's the most annoying noise on your street?","Qual é o barulho mais irritante da sua rua?","A truck that sells cooking gas and plays the same song all morning.","Um caminhão de gás que toca a mesma música a manhã inteira."],
+["Which law would you make for just one week?","Que lei você criaria por só uma semana?","No videos on the bus without headphones. Just one peaceful week.","Nada de vídeo no ônibus sem fone. Uma semaninha de paz."],
+["How do you usually find out what's going on in town?","Como você costuma saber o que está acontecendo na cidade?","From my grandma. She hears everything before it's on the news.","Pela minha avó. Ela sabe de tudo antes de sair no jornal."],
+["What do you do to cut down on trash?","O que você faz para produzir menos lixo?","I carry my own bottle, although I forget it half of the time.","Levo minha garrafa, embora esqueça na metade das vezes."],
+["Have you ever paid a fine, or seen somebody pay one?","Você já pagou multa ou viu alguém pagar?","My uncle paid one for parking in front of the police station.","Meu tio pagou uma por estacionar na frente da delegacia."],
+["Do you feel safe walking around your neighborhood at night?","Você se sente em segurança andando pelo seu bairro à noite?","Mostly, but I stay on the big avenue where the lights work.","Em geral, mas fico na avenida grande, onde a iluminação funciona."],
+["If a strike stopped all the buses tomorrow, what would you do?","Se uma greve parasse os ônibus amanhã, o que você faria?","I'd stay at home and pretend I was really sorry about it.","Ficaria em casa fingindo que achei uma pena."]
+],
+"talk":{
+"topic":["Something that has changed in my neighborhood","Uma coisa que mudou no meu bairro"],
+"points":[
+["What the place was like before","Como o lugar era antes"],
+["What has been done","O que foi feito"],
+["Who is happy and who isn't","Quem gostou e quem não gostou"],
+["What you think about it","O que você acha"]
+],
+"useful":[
+["There used to be...","Antigamente tinha..."],
+["It's been turned into...","Virou..."],
+["Some people complained because...","Algumas pessoas reclamaram porque..."],
+["Instead of..., now we've got...","Em vez de..., agora temos..."],
+["In my opinion, it's...","Na minha opinião, é..."]
+],
+"model":"My name is Victor, I'm seventy-three, and I've lived on the same street in Valparaiso all my life. At the end of it there used to be an empty lot. People left old sofas and broken televisions there. Last year it was cleaned up, and it's been turned into a garden. I was against it. I said it would be full of trash again in a month, and I said it very loudly at the meeting. Well, now tomatoes are being grown there, and a woman called Sofia asked me to water them on Tuesdays. I also water them on Mondays, Fridays and Sundays. Nobody asked me to. Please don't remind me of that meeting.",
+"modelPt":"Meu nome é Victor, tenho setenta e três anos e moro na mesma rua em Valparaíso a vida toda. No fim dela havia um terreno baldio. O pessoal largava sofá velho e televisão quebrada lá. Ano passado limparam tudo, e virou uma horta. Eu fui contra. Disse que em um mês estaria cheio de lixo de novo, e disse bem alto na reunião. Pois é, agora estão plantando tomate lá, e uma mulher chamada Sofia me pediu para regar às terças. Também rego às segundas, sextas e domingos. Ninguém me pediu. Por favor, não me lembrem daquela reunião."
+}
+},
 "speak":{
-"teen":{"task":"A park or sports court near your school is going to be closed. Tell a friend the news.","pt":"Uma praça ou quadra perto da sua escola vai ser fechada. Conte a notícia para um amigo.","ask":["Have you heard the news about the park?","Why is it being closed?","What can we do to save it?"],"model":"I've got some bad news. The sports court near our school will be closed in March. The property was sold, and the new owner is going to build a parking lot there. They say it was damaged by the rain, but it can be repaired. We're not giving up! Letters can be sent to the local government, and the whole community can help. We have to protect our area."},
-"adult":{"task":"You've received a letter: your rent is going up a lot. Explain the situation to a friend.","pt":"Você recebeu uma carta: seu aluguel vai subir muito. Explique a situação a um amigo.","ask":["You look worried. What's happened?","Is that allowed by your contract?","So what's your plan now?"],"model":"I've had some bad news. My building was sold, and the new owner has sent a letter. The rent will be raised next month, and dogs won't be allowed. I don't think that's legal. My contract was signed in May, and it says the rent can't be changed for a year. I refuse to pay more. I'm going to talk to a lawyer, and if I'm forced to, I'll go to court."},
+"teen":{
+"task":"A park or sports court near your school is going to be closed. Tell a friend the news.",
+"pt":"Uma praça ou quadra perto da sua escola vai ser fechada. Conte a notícia para um amigo.",
+"ask":["Have you heard the news about the park?","Why is it being closed?","What can we do to save it?"],
+"model":"I've got some bad news. The sports court near our school will be closed in March. The property was sold, and the new owner is going to build a parking lot there. They say it was damaged by the rain, but it can be repaired. We're not giving up! Letters can be sent to the local government, and the whole community can help. We have to protect our area."
+},
+"adult":{
+"task":"You've received a letter: your rent is going up a lot. Explain the situation to a friend.",
+"pt":"Você recebeu uma carta: seu aluguel vai subir muito. Explique a situação a um amigo.",
+"ask":["You look worried. What's happened?","Is that allowed by your contract?","So what's your plan now?"],
+"model":"I've had some bad news. My building was sold, and the new owner has sent a letter. The rent will be raised next month, and dogs won't be allowed. I don't think that's legal. My contract was signed in May, and it says the rent can't be changed for a year. I refuse to pay more. I'm going to talk to a lawyer, and if I'm forced to, I'll go to court."
+},
 "role":["a tenant who has just received a letter","a neighbor who gets very angry","explain what the letter says, what will happen and what can be done"]
 },
-"write":["Write a short news item about a change in your neighborhood.","Escreva uma notícia curta sobre uma mudança no seu bairro.","The old cinema on Flower Street has been sold. It was built in 1952, and many people here saw their first film there. The new owner is a supermarket company. The cinema will be closed in August, and the building may be destroyed. A meeting was organized by local people last Sunday. They want the building to be protected, and two thousand names have already been collected."]
+"write":["Write a short news item about a change in your neighborhood.","Escreva uma notícia curta sobre uma mudança no seu bairro.","The old cinema on Flower Street has been sold. It was built in 1952, and many people here saw their first film there. The new owner is a supermarket company. The cinema will be closed in August, and the building may be destroyed. A meeting was organized by local people last Sunday. They want the building to be protected, and two thousand names have already been collected."],
+"book":{
+"book":"Room 9",
+"chapter":"The cookie tin",
+"voice":"grace",
+"sofar":["The guest is Lucas, Mrs. Novak's son, who is supposed to be building bridges in Australia. Olivia has heard it, but his mother doesn't know that yet.","O hóspede é o Lucas, filho da sra. Novak, que deveria estar construindo pontes na Austrália. A Olivia ouviu o nome, mas a mãe dele ainda não sabe disso."],
+"text":[
+["I didn't have to tell her. The floor did it for me: it creaked. She turned around, saw me and the soup, and closed the door behind her very gently. \"Pantry,\" she said.",""],
+["The pantry is a small cold room behind the kitchen, full of jam and toilet paper. Mrs. Novak reached up to the highest shelf and brought down a round blue cookie tin. There were no cookies in it. There were brown envelopes, ten of them, and not one had been opened.",""],
+["\"He arrived on a Sunday night in October,\" she said. \"It was raining. He said, 'I need a room. I'll pay for it. Don't tell anybody, and don't ask me why.' And the next morning there was three hundred dollars on my desk.\"",""],
+["\"And you didn't ask?\" I said. \"I'm his mother. Of course I didn't ask. I've been dying to ask for two months. If I ask, he may leave.\" She put the lid back on. \"So he's a guest. Guests can stay as long as they pay.\"",""],
+["\"What does he do in there all day?\" I asked. \"Sleeps. Reads. Walks up and down.\" She sat on a box of soap. Without her glasses she looked older. \"He used to talk all the time, you know. Now I get please and thank you. You get whole pages.\" It wasn't a nice way to say it, and I don't think she meant it to be.",""],
+["\"And Australia?\" I asked. \"Australia was true for a long time. It's easier to go on saying it.\" I thought about my mother and my aunts, and I suddenly found a jar of jam very interesting.",""],
+["\"One more thing. Oscar must not know.\" \"Why not? Weren't they friends? That's them in the photo.\" \"They were like brothers. Then Oscar got hurt. In the spring my son went off to college, and he didn't even say goodbye to that poor boy. Oscar has never said his name since.\"",""],
+["On Wednesday she sent me down to the village for lemons and cough medicine. Mrs. Lee, who has the shop, talks while she looks for things, so shopping takes a long time. I mentioned that I'd started at the High Pines.",""],
+["\"With Oscar!\" she said. \"That boy was going to be a champion. They say he was showing off, at night, alone. Lucky for him the Novak boy found him.\" She took a yellow newspaper clipping from behind the counter, where it had been pinned for years.",""],
+["\"Young skier badly injured,\" it said. \"He was found by a friend, who walked two miles through deep snow to get help. The friend has been called a hero.\" There was a picture of the lift hut with its green door.",""],
+["\"Of course, the hero didn't stay long,\" said Mrs. Lee, while she counted my change. \"Off he went to the other side of the world. His mother says he's very important there.\" She waited. I put the lemons in my bag one at a time and asked about the weather.",""],
+["A hero. I said the word over and over on the way back up the hill. Heroes don't usually hide in room nine. And why would a hero leave without saying goodbye?",""],
+["I gave Oscar the lemons. He was making bread, and he hit the dough as if it owed him money. \"Did Mrs. Lee show you her piece of paper?\" he asked. \"She shows everybody.\" \"It says your friend saved you.\" \"Newspapers say all kinds of things,\" said Oscar, and he hit the dough again.",""],
+["Then we heard a car. A long black one had stopped outside, and when I got to the hall, there was a man in a beautiful coat and very shiny boots, knocking on the walls with his fist and listening. Mrs. Novak watched him with no color in her face.",""],
+["\"Carter,\" he said, and shook my hand. \"Fantastic. What a fantastic old place.\" He smiled up the stairs. \"I'm thinking of buying it. So I'm going to need to see absolutely everything. Every single room.\"",""]
+],
+"words":[
+["pantry","despensa","a small room where you keep food"],
+["lid","tampa","the top part that closes a box or a pot"],
+["jar","pote","a glass container for jam or honey"],
+["champion","campeão","the best player, the one who wins"],
+["clipping","recorte de jornal","a piece that somebody has cut out of a newspaper"],
+["showing off","se exibindo","doing things so that people think you are great"]
+],
+"quiz":[
+["What is in the cookie tin?",["The money that Lucas has paid","Letters that Lucas sent from abroad","The medals that Oscar once won"],"O que há na lata de biscoitos?",1],
+["Why doesn't Mrs. Novak ask her son anything?",["She is afraid that he will go away","She already knows the whole story","She thinks that he is too sick to talk"],"Por que a sra. Novak não pergunta nada ao filho?",3],
+["What upset Mrs. Novak twelve years ago?",["Lucas left without saying goodbye to his friend","Lucas didn't want to go away to college","Oscar told the newspaper about her son"],"O que chateou a sra. Novak há doze anos?",6],
+["What did the newspaper call Lucas?",["A hero who went for help","A driver who caused it all","A champion of the village"],"De que o jornal chamou o Lucas?",9],
+["Why is Mr. Carter a problem?",["He wants to look inside all the rooms","He wants to sleep in room nine tonight","He is looking for a newspaper reporter"],"Por que o sr. Carter é um problema?",14]
+],
+"next":["What will happen if Mr. Carter opens room nine?","O que vai acontecer se o sr. Carter abrir o quarto nove?"]
+}
 }

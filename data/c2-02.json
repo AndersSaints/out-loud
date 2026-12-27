@@ -1,575 +1,773 @@
 {
-  "id": "c2-02",
-  "can": [
-    [
-      "understand when someone is joking with a straight face",
-      "entender quando alguém brinca de cara séria"
-    ],
-    [
-      "use understatement instead of big adjectives",
-      "usar o understatement no lugar de adjetivos exagerados"
-    ],
-    [
-      "tease and laugh at yourself without hurting anyone",
-      "brincar e rir de si mesmo sem magoar ninguém"
-    ]
-  ],
-  "words": [
-    [
-      "irony",
-      "ironia",
-      "The irony is that the fire station burned down.",
-      "when the result is the opposite of what you'd expect"
-    ],
-    [
-      "understatement",
-      "dizer menos do que é",
-      "Calling that storm \"a bit windy\" is an understatement.",
-      "saying something is smaller than it really is"
-    ],
-    [
-      "tongue-in-cheek",
-      "em tom de brincadeira",
-      "Her tongue-in-cheek guide to office life says: nap often.",
-      "said seriously, but meant as a joke"
-    ],
-    [
-      "self-deprecating",
-      "que ri de si mesmo",
-      "His self-deprecating jokes about his cooking made us relax.",
-      "making fun of yourself"
-    ],
-    [
-      "wit",
-      "presença de espírito",
-      "Her quick wit saved a very dull meeting.",
-      "the skill of being clever and funny"
-    ],
-    [
-      "sarcasm",
-      "sarcasmo",
-      "\"Great, another Monday,\" he said with heavy sarcasm.",
-      "saying the opposite to mock or complain"
-    ],
-    [
-      "not half bad",
-      "nada mal",
-      "This soup is not half bad. Can I have more?",
-      "really quite good"
-    ],
-    [
-      "to put it mildly",
-      "para dizer o mínimo",
-      "The exam was difficult, to put it mildly.",
-      "the truth is much stronger than what I said"
-    ],
-    [
-      "dry",
-      "seco (humor)",
-      "He has such dry humor that people miss the joke.",
-      "funny in a quiet, serious way"
-    ],
-    [
-      "quip",
-      "tirada",
-      "She answered the angry man with a quick quip.",
-      "a short clever remark"
-    ],
-    [
-      "pun",
-      "trocadilho",
-      "The bakery's name, \"Knead to Know\", is a lovely pun.",
-      "a joke playing with double meanings or similar sounds"
-    ],
-    [
-      "parody",
-      "paródia",
-      "The video is a parody of those dramatic perfume ads.",
-      "a funny copy of a serious style"
-    ],
-    [
-      "satire",
-      "sátira",
-      "The show uses satire to criticize how offices work.",
-      "humor that criticizes people in power or society"
-    ],
-    [
-      "poke fun at",
-      "tirar sarro de, zoar",
-      "My cousins poke fun at my accent, and I poke back.",
-      "joke about someone"
-    ],
-    [
-      "take the mickey",
-      "zoar (britânico)",
-      "Don't take the mickey. I've only just learned to skate.",
-      "British: make fun of someone"
-    ],
-    [
-      "lighten up",
-      "relaxar, levar na esportiva",
-      "Lighten up! It was only a joke about your socks.",
-      "become less serious"
-    ],
-    [
-      "fall flat",
-      "não ter graça, não funcionar",
-      "My joke fell flat and I heard a fork drop.",
-      "fail to make people laugh"
-    ],
-    [
-      "go over someone's head",
-      "passar batido, não entender",
-      "Science jokes always go over my head.",
-      "be too difficult or subtle for someone"
-    ],
-    [
-      "the understatement of the year",
-      "o maior eufemismo do ano",
-      "\"He likes coffee\"? That's the understatement of the year.",
-      "a huge understatement"
-    ],
-    [
-      "laugh at yourself",
-      "rir de si mesmo",
-      "If you can laugh at yourself, mistakes hurt less.",
-      "see the funny side of your own faults"
-    ]
-  ],
-  "chunks": [
-    [
-      "Not exactly ideal.",
-      "Não é lá o ideal."
-    ],
-    [
-      "It's not the end of the world.",
-      "Não é o fim do mundo."
-    ],
-    [
-      "Can't say I'm surprised.",
-      "Não posso dizer que estou surpreso."
-    ],
-    [
-      "That's putting it mildly.",
-      "Isso é dizer pouco."
-    ],
-    [
-      "Are you taking the mickey?",
-      "Você tá me zoando?"
-    ],
-    [
-      "That went over my head.",
-      "Essa eu não peguei."
-    ],
-    [
-      "Lighten up, will you?",
-      "Relaxa, vai."
-    ],
-    [
-      "Well, that's a bit awkward.",
-      "Bom, isso é meio constrangedor."
-    ]
-  ],
-  "scene": {
-    "place": "The café kitchen. Water is coming through the ceiling, and Leo wants to learn British humor.",
-    "placePt": "A cozinha do café. Está entrando água pelo teto, e o Leo quer aprender o humor britânico.",
-    "lines": [
-      [
-        "Leo",
-        "Teach me the dry thing. Your wit goes right over my head, and my jokes fall flat.",
-        ""
-      ],
-      [
-        "Grace",
-        "Look up. What would you say about that?",
-        ""
-      ],
-      [
-        "Leo",
-        "Oh no! Disaster! It's pouring through the ceiling! We're all gonna die!",
-        ""
-      ],
-      [
-        "Grace",
-        "Lovely. Now say a lot less.",
-        ""
-      ],
-      [
-        "Leo",
-        "There's... a waterfall?",
-        ""
-      ],
-      [
-        "Grace",
-        "Less. You say, \"That's not ideal.\"",
-        ""
-      ],
-      [
-        "Leo",
-        "That's the understatement of the year! It's in the soup!",
-        ""
-      ],
-      [
-        "Grace",
-        "Exactly. The bigger the mess, the smaller the words.",
-        ""
-      ],
-      [
-        "Leo",
-        "Okay. Small words. Hit me.",
-        ""
-      ],
-      [
-        "Grace",
-        "I heard your new song last night.",
-        ""
-      ],
-      [
-        "Leo",
-        "And?",
-        ""
-      ],
-      [
-        "Grace",
-        "It's not exactly short.",
-        ""
-      ],
-      [
-        "Leo",
-        "Thank you! I worked really hard on the length.",
-        ""
-      ],
-      [
-        "Grace",
-        "Right. There's some irony in that. It was a joke, Leo. Do keep up.",
-        ""
-      ],
-      [
-        "Leo",
-        "Wait. Was that sarcasm? Are you taking the mickey? Did I use that right?",
-        ""
-      ],
-      [
-        "Grace",
-        "You did. It's not half bad.",
-        ""
-      ],
-      [
-        "Leo",
-        "Not half bad. So... half good? Which half is bad?",
-        ""
-      ],
-      [
-        "Grace",
-        "Leo, I could hardly be more proud. Now fetch a bucket.",
-        ""
-      ],
-      [
-        "Leo",
-        "Your coffee is not the worst I've had.",
-        ""
-      ],
-      [
-        "Grace",
-        "Get out of my kitchen.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "What is the rule Grace teaches?",
-        [
-          "The worse the problem, the calmer the words",
-          "Always say exactly what you feel",
-          "Make a pun about every problem"
-        ],
-        ""
-      ],
-      [
-        "What does Grace mean by \"It's not exactly short\"?",
-        [
-          "The song is far too long.",
-          "The song is a good length.",
-          "She didn't hear the whole song."
-        ],
-        ""
-      ],
-      [
-        "How does Grace react to Leo's comment about her coffee?",
-        [
-          "She acts offended.",
-          "She thanks him warmly.",
-          "She doesn't understand him."
-        ],
-        ""
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "Understatement: not exactly, hardly, not the worst",
-    "en": "Say less than you mean. Not exactly cheap means very expensive. I could hardly complain means I had nothing to complain about. Not the worst idea means a good idea.",
-    "pt": "No understatement você diz menos para dizer mais. Em vez de \"é caríssimo\", a pessoa fala It's not exactly cheap. Hardly já tem sentido negativo, então não leva not junto. A gente também faz isso no Brasil com \"não é nada mal\", mas em inglês, principalmente britânico, é muito mais comum. O segredo é dizer com a cara séria.",
-    "table": [
-      [
-        "It's not exactly warm in here.",
-        "Não está nada quente aqui."
-      ],
-      [
-        "That's not the worst idea.",
-        "É uma boa ideia."
-      ],
-      [
-        "I could hardly complain.",
-        "Não tinha do que reclamar."
-      ],
-      [
-        "She wasn't best pleased.",
-        "Ela ficou bem brava."
-      ],
-      [
-        "It was a bit of a shock.",
-        "Foi um choque enorme."
-      ],
-      [
-        "He's not the brightest.",
-        "Ele não é nada esperto."
-      ]
-    ],
-    "traps": [
-      [
-        "I couldn't hardly sleep.",
-        "I could hardly sleep.",
-        "Hardly já significa \"quase não\". Juntar com not repete a negação."
-      ],
-      [
-        "It's not exactly the best, isn't it?",
-        "It's not exactly the best, is it?",
-        "Depois de frase negativa, a pergunta curta é afirmativa: is it. O nosso \"né?\" não vira sempre isn't it."
-      ],
-      [
-        "He worked hardly all night.",
-        "He worked hard all night.",
-        "Hard é \"muito, com esforço\". Hardly é \"quase não\". He hardly worked quer dizer o contrário."
-      ]
-    ],
-    "drills": [
-      [
-        "The hotel had no water and no roof. It was not ___ a success.",
-        [
-          "exactly",
-          "exact",
-          "exacting"
-        ]
-      ],
-      [
-        "We ___ hardly say no after such a lovely dinner.",
-        [
-          "could",
-          "couldn't",
-          "can't"
-        ]
-      ],
-      [
-        "He fell in the pool in his suit. He wasn't best ___.",
-        [
-          "pleased",
-          "pleasing",
-          "pleasure"
-        ]
-      ],
-      [
-        "A: We could just walk. B: That's not the ___ plan you've had all day.",
-        [
-          "worst",
-          "worse",
-          "bad"
-        ]
-      ],
-      [
-        "The movie was long. ___ it mildly.",
-        [
-          "To put",
-          "Putting to",
-          "For put"
-        ]
-      ],
-      [
-        "I was so tired I could ___ stand.",
-        [
-          "hardly",
-          "hard",
-          "not hardly"
-        ]
-      ],
-      [
-        "Twelve dollars for one coffee? That's not exactly ___, is it?",
-        [
-          "cheap",
-          "cheaply",
-          "cheapness"
-        ]
-      ],
-      [
-        "Losing my passport was a ___ of a problem.",
-        [
-          "bit",
-          "few",
-          "little"
-        ]
-      ],
-      [
-        "That pie wasn't half ___. I went back for seconds.",
-        [
-          "bad",
-          "badly",
-          "worst"
-        ]
-      ],
-      [
-        "He's called me twelve times. He's not exactly ___, is he?",
-        [
-          "patient",
-          "patience",
-          "patiently"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Deadpan",
-    "en": "Say something absurd in a calm, flat voice. Keep your pitch low and level, and let it fall at the end. No smile before the line, and no laugh after it.",
-    "pt": "Deadpan é falar a coisa mais absurda com voz de quem lê a previsão do tempo. A gente tende a avisar que é piada, com a voz subindo e um sorriso. Segure isso: mantenha o tom baixo, quase reto, e deixe cair no final. Marque só uma palavra, de leve.",
-    "pairs": [
-      [
-        "Oh, good.",
-        "Oh, God."
-      ],
-      [
-        "It's not ideal.",
-        "It's not a deal."
-      ],
-      [
-        "I'm thrilled.",
-        "I'm chilled."
-      ],
-      [
-        "It's nice.",
-        "It's mice."
-      ],
-      [
-        "Quite dry.",
-        "Quite right."
-      ],
-      [
-        "A bit wet.",
-        "A bit wide."
-      ]
-    ],
-    "say": [
-      "Oh, good. Rain.",
-      "That's not ideal.",
-      "The dog's eaten the invitation. How nice.",
-      "I'm thrilled. This is my excited face.",
-      "The kitchen's on the small side, in that the fridge lives in the hall."
-    ]
-  },
-  "story": {
-    "title": "Not bad at all",
-    "text": [
-      [
-        "Our story of the week is from Pieter, 41, a Dutch engineer who took a job in Bristol, in England. Back home, he says, if something's bad, you say it's bad. He assumed the English did the same, only with more weather.",
-        ""
-      ],
-      [
-        "In his first month he sent his manager a forty-page plan. She called it \"a very brave piece of work.\" Pieter was delighted. He told his wife, he told his mother, and he printed the email. Two weeks later the plan was quietly given to someone else.",
-        ""
-      ],
-      [
-        "After that he started a notebook. \"I might have the odd thought\" meant a full page of complaints. \"With the greatest respect\" meant there wasn't any. \"Not bad at all\" was the big one, the highest honor in the building, and he'd received it once, for fixing the printer.",
-        ""
-      ],
-      [
-        "He studied that notebook every night on the bus. He learned to say \"a slight hiccup\" when the server died. He described a flood in the basement as \"a bit damp.\" His colleagues, who used to speak slowly to him, began inviting him to lunch. One of them said his wit was bone dry. Pieter wrote that down too.",
-        ""
-      ],
-      [
-        "The problem, he says, is that he can't switch it off. Last Sunday his wife, Lotte, spent five hours making his favorite stew. He tasted it, thought it was the best thing he'd eaten all year, and said, \"Not bad.\"",
-        ""
-      ],
-      [
-        "Lotte is Dutch. She took the pot away. Pieter has now explained British humor to her three times, with the notebook, and she says it's not exactly convincing. He thinks she's learning.",
-        ""
-      ]
-    ],
-    "quiz": [
-      [
-        "How did Pieter first understand \"a very brave piece of work\"?",
-        [
-          "As praise",
-          "As a warning",
-          "As a joke about his English"
-        ],
-        ""
-      ],
-      [
-        "In the office, \"Not bad at all\" is…",
-        [
-          "very high praise",
-          "a polite complaint",
-          "something people say about everything"
-        ],
-        ""
-      ],
-      [
-        "What happened after he learned understatement?",
-        [
-          "His colleagues included him more.",
-          "He lost his job.",
-          "His manager stopped reading his plans."
-        ],
-        ""
-      ],
-      [
-        "Why did Lotte take the pot away?",
-        [
-          "She took \"Not bad\" as faint praise.",
-          "Pieter had already eaten too much.",
-          "The stew had burned."
-        ],
-        ""
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Your school trip went badly: rain, a broken bus and a closed museum. Tell a friend about it using understatement.",
-      "pt": "O passeio da escola deu errado: chuva, ônibus quebrado e museu fechado. Conte a um amigo usando understatement.",
-      "ask": [
-        "So how was the trip?",
-        "Did you at least see the museum?",
-        "Would you go again?"
-      ],
-      "model": "Oh, it was not exactly a dream. The bus broke down after ten minutes, which the driver called a slight hiccup. Then it rained, so we were a bit damp, to put it mildly. When we finally arrived, the museum was closed for cleaning. The irony is that our teacher had made us study it for a week. Jo tried to lighten the mood with a pun about mummies, but it fell flat. I can't really complain, though, because I slept most of the way home. Would I go again? It's not the worst idea I've heard, but it's close. Next year I'm told we're visiting a cheese factory, and I can hardly contain myself."
-    },
-    "adult": {
-      "task": "Your apartment renovation is a disaster. A neighbor asks how it's going. Answer with dry humor.",
-      "pt": "A reforma do seu apartamento é um desastre. Um vizinho pergunta como vai. Responda com humor seco.",
-      "ask": [
-        "How's the renovation going?",
-        "Is the kitchen finished yet?",
-        "Are you happy with the builders?"
-      ],
-      "model": "Oh, it's not half bad, if you enjoy dust. We could hardly be more comfortable: the bed is in the hall and the sink is on the balcony. The kitchen isn't exactly finished. It has one wall, which I'm very fond of. As for the builders, they're charming people who come most months. One of them said two weeks, which is the understatement of the year. I try to laugh at myself about it, since I chose them because of their funny advertisement. In it, a man with a ladder winks. We have since seen the wink many times and the ladder once. My wife doesn't find it funny. Yesterday I made a little quip about the hole in the floor, and it fell flat, then fell through."
-    },
-    "role": [
-      "a person whose day has gone completely wrong",
-      "a British friend who asks polite questions",
-      "describe the disaster calmly, without one big adjective"
-    ]
-  },
-  "write": [
-    "Write a short, dry review of a terrible vacation rental.",
-    "Escreva uma avaliação curta, com humor seco, de um imóvel de temporada horrível.",
-    "The apartment was not exactly as described. The \"sea view\" is available to anyone who stands on the toilet and knows where to look. The bed is firm, to put it mildly, and I now have the back of a much older man. The shower offers two temperatures, both cold. I could hardly complain about the location, since the fish market is directly underneath and we never had to wonder what day it was. Our host has a dry wit: when I reported the broken door, he replied, \"Fresh air!\" It's not the worst place I've slept. I once spent a night at a bus station. Three stars, one of them tongue-in-cheek. I'd stay again, in the same way I'd see my dentist again."
-  ]
+"id":"c2-02",
+"voices":{"wa":"maya","fm":"arthur"},
+"can":[
+["understand when someone is joking with a straight face","entender quando alguém brinca de cara séria"],
+["use understatement instead of big adjectives","usar o understatement no lugar de adjetivos exagerados"],
+["tease and laugh at yourself without hurting anyone","brincar e rir de si mesmo sem magoar ninguém"]
+],
+"first":20,
+"words":[
+["irony","ironia","The irony is that the fire station burned down.","when the result is the opposite of what you'd expect","A ironia é que o quartel dos bombeiros pegou fogo."],
+["understatement","dizer menos do que é","Calling that storm \"a bit windy\" is an understatement.","saying something is smaller than it really is","Dizer que aquela tempestade foi \"um ventinho\" é dizer muito menos do que foi."],
+["tongue-in-cheek","em tom de brincadeira","Her tongue-in-cheek guide to office life says: nap often.","said seriously, but meant as a joke","O guia dela sobre a vida no escritório, em tom de brincadeira, diz: tire muitos cochilos."],
+["self-deprecating","que ri de si mesmo","His self-deprecating jokes about his cooking made us relax.","making fun of yourself","As piadas dele, rindo de si mesmo por cozinhar mal, deixaram a gente à vontade."],
+["wit","presença de espírito","Her quick wit saved a very dull meeting.","the skill of being clever and funny","A presença de espírito dela salvou uma reunião muito chata."],
+["sarcasm","sarcasmo","\"Great, another Monday,\" he said with heavy sarcasm.","saying the opposite to mock or complain","\"Que ótimo, mais uma segunda-feira\", ele disse, carregado de sarcasmo."],
+["not half bad","nada mal","This soup is not half bad. Can I have more?","really quite good","Essa sopa não está nada mal. Posso comer mais?"],
+["to put it mildly","para dizer o mínimo","The exam was difficult, to put it mildly.","the truth is much stronger than what I said","A prova foi difícil, para dizer o mínimo."],
+["dry","seco (humor)","He has such dry humor that people miss the joke.","funny in a quiet, serious way","Ele tem um humor tão seco que as pessoas não percebem a piada."],
+["quip","tirada","She answered the angry man with a quick quip.","a short clever remark","Ela respondeu ao homem bravo com uma tirada rápida."],
+["pun","trocadilho","The bakery's name, \"Knead to Know\", is a lovely pun.","a joke playing with double meanings or similar sounds","O nome da padaria, \"Knead to Know\", é um ótimo trocadilho."],
+["parody","paródia","The video is a parody of those dramatic perfume ads.","a funny copy of a serious style","O vídeo é uma paródia daqueles comerciais de perfume dramáticos."],
+["satire","sátira","The show uses satire to criticize how offices work.","humor that criticizes people in power or society","A série usa a sátira para criticar como os escritórios funcionam."],
+["poke fun at","tirar sarro de, zoar","My cousins poke fun at my accent, and I poke back.","joke about someone","Meus primos tiram sarro do meu sotaque, e eu zoo eles de volta."],
+["take the mickey","zoar (britânico)","Don't take the mickey. I've only just learned to skate.","British: make fun of someone","Não me zoa. Eu acabei de aprender a patinar."],
+["lighten up","relaxar, levar na esportiva","Lighten up! It was only a joke about your socks.","become less serious","Relaxa, leva na esportiva! Foi só uma piada sobre as suas meias."],
+["fall flat","não ter graça, não funcionar","My joke fell flat and I heard a fork drop.","fail to make people laugh","Minha piada não teve graça nenhuma, e deu para ouvir um garfo cair."],
+["go over someone's head","passar batido, não entender","Science jokes always go over my head.","be too difficult or subtle for someone","Piadas de ciência sempre passam batido por mim."],
+["the understatement of the year","o maior eufemismo do ano","\"He likes coffee\"? That's the understatement of the year.","a huge understatement","\"Ele gosta de café\"? Esse é o maior eufemismo do ano."],
+["laugh at yourself","rir de si mesmo","If you can laugh at yourself, mistakes hurt less.","see the funny side of your own faults","Se você consegue rir de si mesmo, os erros doem menos."],
+["bounce","quicar","The mattress is so soft that a coin won't even bounce on it.","jump back after hitting something","O colchão é tão mole que uma moeda nem consegue quicar nele."],
+["moose","alce","There's a moose looking through our window, and he seems to want the toast.","a very large animal with flat antlers","Tem um alce olhando pela nossa janela, e parece que ele quer a torrada."],
+["wig","peruca","The wind took the tour guide's wig, and he kept talking as if nothing happened.","false hair worn on the head","O vento levou a peruca do guia, e ele continuou falando como se nada tivesse acontecido."],
+["rating","nota de avaliação","The hotel has a rating of one star, and I suspect the owner gave it.","a score that shows how good something is","A nota de avaliação do hotel é uma estrela, e desconfio que foi o dono que deu."],
+["briefcase","pasta executiva","Who brings a briefcase to the beach? Dad, apparently, with sandwiches in it.","a flat case for work papers","Quem leva uma pasta executiva para a praia? O papai, pelo jeito, com sanduíches dentro."],
+["keep a low profile","ficar na sua","After singing that loudly on the ferry, I'd keep a low profile at dinner.","avoid attracting attention","Depois de cantar tão alto na balsa, eu ficaria na minha no jantar."],
+["paradise","paraíso","The brochure promised paradise; what we got was a parking lot with one palm tree.","a perfect, beautiful place","O folheto prometia o paraíso; o que recebemos foi um estacionamento com uma palmeira."],
+["gag","piada ensaiada","The magician's best gag was pretending he'd lost our car keys. At least, we hope he was pretending.","a joke, often part of a show","A melhor piada ensaiada do mágico foi fingir que tinha perdido a chave do nosso carro. Pelo menos, a gente espera que ele estivesse fingindo."],
+["lodge","pousada de montanha","Our lodge in the mountains has a fireplace, a moose head and no heating.","a small hotel in the countryside","Nossa pousada de montanha tem lareira, uma cabeça de alce e nenhum aquecimento."],
+["screech","dar um guincho","The brakes screech every time the driver sees a hill, which is often.","make a loud, high, unpleasant noise","Os freios dão um guincho toda vez que o motorista vê uma ladeira, o que acontece muito."],
+["clueless","perdido, sem noção","Don't ask the man at the desk; he's clueless and he's holding the map upside down.","knowing nothing about something","Não pergunte ao homem do balcão; ele está totalmente perdido e segurando o mapa de cabeça para baixo."],
+["with flying colors","com louvor","My little sister passed the sleeping-on-the-bus test with flying colors.","very successfully","Minha irmãzinha passou com louvor no teste de dormir no ônibus."],
+["absurd","absurdo","Twenty dollars to rent a towel is absurd. I'll dry off in the sun.","so unreasonable that it is silly","Vinte dólares para alugar uma toalha é um absurdo. Vou me secar no sol."],
+["bunny","coelhinho","Look, a fluffy little bunny! It's eating our map.","a child's word for a rabbit","Olha, um coelhinho fofo! Ele está comendo o nosso mapa."],
+["rash","irritação na pele","I slept one night in that bed and woke up with a rash on both arms.","red spots on the skin","Dormi uma noite naquela cama e acordei com irritação na pele nos dois braços."],
+["ranch","rancho, fazenda","At the ranch you can ride a horse, if the horse feels like it.","a large farm with cattle or horses","No rancho você pode andar a cavalo, se o cavalo estiver a fim."],
+["maintenance","manutenção","The pool is closed for maintenance, which explains the frogs and their little party.","work to keep something in good condition","A piscina está fechada para manutenção, o que explica os sapos e a festinha deles."],
+["rub it in","jogar na cara","Yes, you were right about the umbrella. No need to rub it in.","keep reminding someone of their mistake","Sim, você tinha razão sobre o guarda-chuva. Não precisa jogar na cara."],
+["ironic","irônico","It's ironic that the travel agent has never left her own town.","strange because it is the opposite of expected","É irônico que a agente de viagens nunca tenha saído da própria cidade."],
+["hideous","medonho","Grandma bought me a hideous shirt with flamingos, and now I have to wear it.","extremely ugly","A vovó comprou para mim uma camisa medonha com flamingos, e agora eu tenho que usar."],
+["punk","punk","Since that music festival, my quiet cousin has green hair and calls himself a punk.","a fan of loud, rebellious music","Desde aquele festival de música, meu primo quietinho está de cabelo verde e se diz punk."],
+["trailer","trailer","We rented a trailer so small that only one person can breathe out at a time.","a small home that a car can pull","Alugamos um trailer tão pequeno que só uma pessoa pode soltar o ar de cada vez."],
+["stink","feder","Whose sneakers are those? They stink so badly that the dog left the room.","smell very bad","De quem são esses tênis? Eles fedem tanto que o cachorro saiu do quarto."],
+["have a good laugh","dar boas risadas","Send me that photo, so we can have a good laugh when I'm dry.","enjoy laughing about something","Me mande essa foto, para a gente dar boas risadas quando eu estiver seco."],
+["dreadful","péssimo","The food was dreadful; even the seagulls wouldn't touch it.","very bad or unpleasant","A comida era péssima; nem as gaivotas quiseram encostar nela."],
+["slack","uma folga, um desconto","Cut the driver some slack; he's been lost since before lunch.","less strict treatment","Dê um desconto para o motorista; ele está perdido desde antes do almoço."],
+["whine","choramingar","If you whine about the heat once more, you're carrying the water.","complain in an annoying voice","Se você choramingar por causa do calor mais uma vez, vai carregar a água."],
+["marvelous","maravilhoso","Marvelous! The only dry thing left in the tent is the frog.","wonderful, often said with irony","Maravilhoso! A única coisa seca que sobrou na barraca é o sapo."],
+["desperately","desesperadamente","I desperately need a shower, and the sign says hot water only on Fridays.","very badly","Preciso desesperadamente de um banho, e a placa diz que só tem água quente às sextas."],
+["a blessing in disguise","um mal que vem para o bem","Missing that cruise was a blessing in disguise; it spent three days going in circles.","something bad that turns out to be good","Perder aquele cruzeiro foi um mal que vem para o bem; o navio passou três dias andando em círculos."],
+["humiliating","humilhante","Being rescued from a paddle boat by a seven-year-old was frankly humiliating.","making you feel very ashamed","Ser resgatado de um pedalinho por uma criança de sete anos foi francamente humilhante."],
+["harsh","duro, severo","\"Worst vacation ever\" sounds harsh, considering we only lost two suitcases.","unkind or too severe","\"Piores férias da história\" soa meio duro, considerando que só perdemos duas malas."],
+["vibe","clima, astral","This place has a weird vibe; even the receptionist whispers and looks behind her.","the feeling a place or person gives","Este lugar tem um clima esquisito; até a recepcionista cochicha e olha para trás."],
+["hollow","oco","Knock on the wall: it sounds hollow, and something inside knocks back.","with empty space inside","Bata na parede: o som é oco, e alguma coisa lá dentro bate de volta."],
+["getaway","escapada","Our romantic weekend getaway included a broken car and forty scouts next door.","a short vacation","Nossa escapada romântica de fim de semana incluiu um carro quebrado e quarenta escoteiros ao lado."],
+["could be worse","podia ser pior","One flat tire at noon, in town? Could be worse.","said when something is not so bad","Um pneu furado ao meio-dia, dentro da cidade? Podia ser pior."],
+["tease","zoar, provocar","They'll tease you forever about waving back at a statue.","make fun of someone in a playful way","Eles vão zoar você para sempre por ter acenado de volta para uma estátua."],
+["chaos","caos","One goose got into the breakfast room, and there was total chaos.","complete confusion","Um ganso entrou na sala do café da manhã, e foi um caos total."],
+["geek","nerd, aficionado","I'm a train geek, so an eight-hour delay at the station is fine by me.","a person very keen on one subject","Sou uma nerd de trens, então um atraso de oito horas na estação está ótimo para mim."],
+["delight","alegria, encanto","To the children's delight, the minibus got stuck right next to an ice cream stand.","great pleasure","Para alegria das crianças, a van atolou bem ao lado de uma sorveteria."],
+["no laughing matter","assunto sério","Stop giggling! Losing all our passports is no laughing matter.","something serious, not funny","Pare de dar risadinha! Perder todos os nossos passaportes é assunto sério."],
+["go downhill","desandar","The trip started to go downhill when Dad said he knew a shortcut.","get worse","A viagem começou a desandar quando o papai disse que conhecia um atalho."],
+["pathetic","patético","My attempt to put up the tent was so pathetic that a stranger took over.","so weak that it is sad or silly","Minha tentativa de montar a barraca foi tão patética que um desconhecido assumiu."],
+["hysterical","histérico","She got completely hysterical over a moth no bigger than a button.","out of control with fear or laughter","Ela ficou completamente histérica por causa de uma mariposa do tamanho de um botão."],
+["sloppy","desleixado, relaxado","Whoever painted this room did a sloppy job: the window is blue too.","careless and messy","Quem pintou este quarto fez um serviço desleixado: a janela também ficou azul."],
+["fuzzy","felpudo, peludo","Don't eat that sandwich; it's gone green and fuzzy in your backpack.","covered with soft short hairs","Não coma esse sanduíche; ele ficou verde e peludo na sua mochila."],
+["jolly","alegre, bonachão","Our captain was a jolly man who laughed loudest when the engine died.","happy and cheerful","Nosso capitão era um homem alegre que ria mais alto quando o motor morria."],
+["make a fool of yourself","pagar mico","Go on, dance! You can't make a fool of yourself where nobody knows you.","do something silly in public","Vai, dança! Não dá para pagar mico onde ninguém conhece você."]
+],
+"chunks":[
+["Not exactly ideal.","Não é lá o ideal."],
+["It's not the end of the world.","Não é o fim do mundo."],
+["Can't say I'm surprised.","Não posso dizer que estou surpreso(a)."],
+["That's putting it mildly.","Isso é dizer pouco."],
+["Are you taking the mickey?","Você tá me zoando?"],
+["That went over my head.","Essa eu não peguei."],
+["Lighten up, will you?","Relaxa, vai."],
+["Well, that's a bit awkward.","Bom, isso é meio constrangedor."]
+],
+"scene":{
+"place":"The café kitchen. Water is coming through the ceiling, and Leo wants to learn British humor.",
+"placePt":"A cozinha do café. Está entrando água pelo teto, e o Leo quer aprender o humor britânico.",
+"lines":[
+["Leo","Teach me the dry thing. Your wit goes right over my head, and my jokes fall flat.",""],
+["Grace","Look up. What would you say about that?",""],
+["Leo","Oh no! Disaster! It's pouring through the ceiling! We're all gonna die!",""],
+["Grace","Lovely. Now say a lot less.",""],
+["Leo","There's... a waterfall?",""],
+["Grace","Less. You say, \"That's not ideal.\"",""],
+["Leo","That's the understatement of the year! It's in the soup!",""],
+["Grace","Exactly. The bigger the mess, the smaller the words.",""],
+["Leo","Okay. Small words. Hit me.",""],
+["Grace","I heard your new song last night.",""],
+["Leo","And?",""],
+["Grace","It's not exactly short.",""],
+["Leo","Thank you! I worked really hard on the length.",""],
+["Grace","Right. There's some irony in that. It was a joke, Leo. Do keep up.",""],
+["Leo","Wait. Was that sarcasm? Are you taking the mickey? Did I use that right?",""],
+["Grace","You did. It's not half bad.",""],
+["Leo","Not half bad. So... half good? Which half is bad?",""],
+["Grace","Leo, I could hardly be more proud. Now fetch a bucket.",""],
+["Leo","Your coffee is not the worst I've had.",""],
+["Grace","Get out of my kitchen.",""]
+],
+"quiz":[
+["What is the rule Grace teaches?",["The worse the problem, the calmer the words","Always say exactly what you feel","Make a pun about every problem"],""],
+["What does Grace mean by \"It's not exactly short\"?",["The song is far too long.","The song is a good length.","She didn't hear the whole song."],""],
+["How does Grace react to Leo's comment about her coffee?",["She acts offended.","She thanks him warmly.","She doesn't understand him."],""]
+]
+},
+"pattern":{
+"name":"Understatement: not exactly, hardly, not the worst",
+"en":"Say less than you mean. Not exactly cheap means very expensive. I could hardly complain means I had nothing to complain about. Not the worst idea means a good idea.",
+"pt":"No understatement você diz menos para dizer mais. Em vez de \"é caríssimo\", a pessoa fala It's not exactly cheap. Hardly já tem sentido negativo, então não leva not junto. A gente também faz isso no Brasil com \"não é nada mal\", mas em inglês, principalmente britânico, é muito mais comum. O segredo é dizer com a cara séria.",
+"table":[
+["It's not exactly warm in here.","Não está nada quente aqui."],
+["That's not the worst idea.","É uma boa ideia."],
+["I could hardly complain.","Não tinha do que reclamar."],
+["She wasn't best pleased.","Ela ficou bem brava."],
+["It was a bit of a shock.","Foi um choque enorme."],
+["He's not the brightest.","Ele não é nada esperto."]
+],
+"traps":[
+["I couldn't hardly sleep.","I could hardly sleep.","Hardly já significa \"quase não\". Juntar com not repete a negação."],
+["It's not exactly the best, isn't it?","It's not exactly the best, is it?","Depois de frase negativa, a pergunta curta é afirmativa: is it. O nosso \"né?\" não vira sempre isn't it."],
+["He worked hardly all night.","He worked hard all night.","Hard é \"muito, com esforço\". Hardly é \"quase não\". He hardly worked quer dizer o contrário."]
+],
+"drills":[
+["The hotel had no water and no roof. It was not ___ a success.",["exactly","exact","exacting"]],
+["We ___ hardly say no after such a lovely dinner.",["could","couldn't","can't"]],
+["He fell in the pool in his suit. He wasn't best ___.",["pleased","pleasing","pleasure"]],
+["A: We could just walk. B: That's not the ___ plan you've had all day.",["worst","worse","bad"]],
+["The movie was long. ___ it mildly.",["To put","Putting to","For put"]],
+["I was so tired I could ___ stand.",["hardly","hard","not hardly"]],
+["Twelve dollars for one coffee? That's not exactly ___, is it?",["cheap","cheaply","cheapness"]],
+["Losing my passport was a ___ of a problem.",["bit","few","little"]],
+["That pie wasn't half ___. I went back for seconds.",["bad","badly","worst"]],
+["He's called me twelve times. He's not exactly ___, is he?",["patient","patience","patiently"]]
+]
+},
+"grammar":[
+{
+"name":"It isn't as if I mind",
+"en":"Some negatives say more than they seem to. Not that I care often means I care a little. It isn't as if I mind means I really don't, usually with a but close by. As if I'd know means of course I don't, and You can't not laugh means you have to laugh.",
+"pt":"Essas negativas trabalham pelo tom. Not that é não que: Not that I'm complaining quer dizer que você está, sim, reclamando um pouquinho. It isn't as if é até parece que ou não é como se, e serve para tirar o peso de uma desculpa. As if I'd know é sei lá eu, até parece. You can't not laugh tem duas negativas de propósito: não tem como não rir. O erro clássico é traduzir como se por like that.",
+"table":[
+["Not that I care, but who ate my sandwich?","Não que eu ligue, mas quem comeu meu sanduíche?"],
+["It isn't as if I mind sharing a tent.","Não é como se eu me importasse de dividir a barraca."],
+["It's not as if we had anywhere else to go.","Até parece que a gente tinha outro lugar para ir."],
+["As if I'd know where the key is!","Até parece que eu sei onde está a chave!"],
+["You can't not laugh.","Não tem como não rir."],
+["I wouldn't say no to some hot water.","Uma água quente até que não seria nada mau."],
+["Not that the lodge had any rooms left.","Não que a pousada tivesse algum quarto sobrando."]
+],
+"traps":[
+["It's not like that I mind.","It's not as if I mind.","Não é como se eu me importasse: as if. Like that quer dizer assim, desse jeito."],
+["No that I'm complaining.","Not that I'm complaining.","Não que é not that. No não nega uma frase."],
+["As if I would to know!","As if I would know!","Depois de would vem o verbo sem to."]
+],
+"drills":[
+["___ that I'm counting, but that's the third time you've mentioned the moose.",["Not","No","Nor"]],
+["It isn't as ___ anybody forced us to book a ranch with no roof.",["if","so","like that"]],
+["As if I ___ know how to start a trailer! I can't even start a conversation.",["would","am","did to"]],
+["You can't ___ laugh when a bunny steals your map.",["not","no","none"]],
+["I wouldn't say ___ to a towel, since you're asking.",["no","not","none"]],
+["Not that it ___, but your tent is floating.",["matters","matter","is matter"]],
+["It's not as if we ___ this lodge for its maintenance.",["chose","choose to had","choosing"]],
+["A: Did the hotel apologize? B: Apologize? Not that I ___.",["noticed","notice it of","noticing"]],
+["It isn't as if the soup was hot ___.",["anyway","neither of","nor"]],
+["A: Where's the briefcase? B: ___ if I'd tell you!",["As","So","How"]],
+["I can't say I wasn't warned. The review did ___ the smell.",["mention","mentioned","mentioning"]],
+["Nobody was what you'd call thrilled, not ___ the guide.",["even","ever","neither"]]
+],
+"change":[
+{
+"do":["Say it isn't a complaint. Begin with: Not that I'm...","Diga que não é reclamação. Comece com: Not that I'm..."],
+"items":[
+["I'm not complaining.",["Not that I'm complaining."]],
+["I'm not worried.",["Not that I'm worried."]],
+["I'm not keeping score.",["Not that I'm keeping score."]]
+]
+},
+{
+"do":["Join the two with: It isn't as if...","Junte as duas ideias com: It isn't as if..."],
+"items":[
+["We didn't pay much. So don't cry.",["It isn't as if we paid much.","It isn't as if we paid much, so don't cry.","It isn't as if we've paid much.","It isn't as if we've paid much, so don't cry."]],
+["You didn't lose your best wig. So relax.",["It isn't as if you lost your best wig.","It isn't as if you lost your best wig, so relax.","It isn't as if you've lost your best wig.","It isn't as if you've lost your best wig, so relax."]],
+["They didn't promise us paradise. So calm down.",["It isn't as if they promised us paradise.","It isn't as if they promised us paradise, so calm down.","It isn't as if they had promised us paradise.","It isn't as if they had promised us paradise, so calm down."]]
+]
+}
+],
+"oral":{
+"do":["Somebody asks you the impossible. Answer: As if I'd know...!","Perguntam o impossível. Responda: As if I'd know...!"],
+"items":[
+["Where is the key?","As if I'd know where the key is!","Até parece que eu sei onde está a chave!"],
+["Why is the moose so angry?","As if I'd know why the moose is so angry!","Até parece que eu sei por que o alce está tão bravo!"],
+["When does the bus leave?","As if I'd know when the bus leaves!","Até parece que eu sei a que horas o ônibus sai!"],
+["Who took the last towel?","As if I'd know who took the last towel!","Até parece que eu sei quem pegou a última toalha!"],
+["How does this tent work?","As if I'd know how this tent works!","Até parece que eu sei como essa barraca funciona!"],
+["What is that smell?","As if I'd know what that smell is!","Até parece que eu sei que cheiro é esse!"],
+["Where did we park?","As if I'd know where we parked!","Até parece que eu sei onde a gente estacionou!"],
+["Why did the lights go out?","As if I'd know why the lights went out!","Até parece que eu sei por que as luzes apagaram!"]
+]
+}
+},
+{
+"name":"How on earth did a moose get in?",
+"en":"How on earth and What on earth make a question sound amazed. If that isn't luck! means that really is luck. What a day to lose your shoes! means it's the worst possible day, or with a smile, the best one. The words say one thing and your voice says how you feel.",
+"pt":"On earth depois de how, what, where ou why é o nosso raios ou diabos, sem ser palavrão: How on earth é como é que pode. If that isn't luck! parece negativa, mas quer dizer isso é que é sorte. What a day to... é que belo dia para..., quase sempre com ironia. Atenção à ordem: nas perguntas há inversão (did a moose get in), mas nas exclamações com what e how não há: What a day it is!",
+"table":[
+["How on earth did a moose get in?","Como é que um alce foi parar aqui dentro?"],
+["What on earth are you wearing?","Que raios você está vestindo?"],
+["If that isn't luck!","Isso é que é sorte!"],
+["What a day to forget your umbrella!","Que belo dia para esquecer o guarda-chuva!"],
+["Trust Leo to park in the lake!","Só o Leo para estacionar no lago!"],
+["Some paradise this turned out to be!","Belo paraíso esse, hein!"],
+["Of all the weeks to close the pool!","Tanta semana para fechar a piscina, e logo essa!"]
+],
+"traps":[
+["How in the earth did that happen?","How on earth did that happen?","A expressão é on earth, sem artigo."],
+["What horrible day!","What a horrible day!","Com um substantivo contável no singular, what precisa de a ou an."],
+["What a lovely day is it!","What a lovely day it is!","Na exclamação não há inversão: sujeito antes do verbo."]
+],
+"drills":[
+["How ___ earth did you get mustard on the ceiling?",["on","in","at"]],
+["If that ___ typical! The sun comes out as we're leaving.",["isn't","doesn't","hasn't"]],
+["What ___ time to run out of gas!",["a","an","the one"]],
+["___ Sam to order the only dish they didn't have!",["Trust","Believe","Hope"]],
+["___ help you've been! You held the map upside down.",["Some","Any","So"]],
+["Of ___ the nights to lose the key!",["all","every","whole"]],
+["___ on earth would anyone rent a trailer with no door?",["Why","Which","Whose"]],
+["What a marvelous view ___ a parking lot!",["of","from to","at to"]],
+["How on earth ___ we supposed to sleep with that screech?",["are","do","have"]],
+["___ a briefcase to take camping!",["What","How","So"]],
+["A: The owner charged us for looking at the lake. B: Of all the ___!",["nerve","nerves of","nervous"]],
+["Where on earth ___ you find a hat that hideous?",["did","were","are"]]
+],
+"change":[
+{
+"do":["Make it amazed. Add: on earth.","Mostre espanto. Acrescente: on earth."],
+"items":[
+["Where is my other shoe?",["Where on earth is my other shoe?"]],
+["Why did you pack a gag alarm clock?",["Why on earth did you pack a gag alarm clock?"]],
+["Who booked this lodge?",["Who on earth booked this lodge?"]]
+]
+},
+{
+"do":["Make an exclamation. Begin with: What a...","Faça uma exclamação. Comece com: What a..."],
+"items":[
+["It's a dreadful smell.",["What a dreadful smell!","What a dreadful smell it is!"]],
+["It was a ridiculous vacation.",["What a ridiculous vacation!","What a ridiculous vacation it was!"]],
+["She has a marvelous laugh.",["What a marvelous laugh she has!","What a marvelous laugh!"]]
+]
+}
+],
+"oral":{
+"do":["Ask in amazement: How on earth did... ?","Pergunte com espanto: How on earth did...?"],
+"items":[
+["A goat got onto the bus.","How on earth did a goat get onto the bus?","Como é que uma cabra entrou no ônibus?"],
+["My phone ended up in the soup.","How on earth did your phone end up in the soup?","Como é que seu celular foi parar na sopa?"],
+["Tom locked himself in the trailer.","How on earth did Tom lock himself in the trailer?","Como é que o Tom se trancou no trailer?"],
+["My parents lost the whole tent.","How on earth did they lose the whole tent?","Como é que eles perderam a barraca inteira?"],
+["Kate made friends with the bear.","How on earth did Kate make friends with the bear?","Como é que a Kate fez amizade com o urso?"],
+["I broke the bed by sneezing.","How on earth did you break the bed by sneezing?","Como é que você quebrou a cama espirrando?"],
+["The piano arrived at the campsite.","How on earth did the piano arrive at the campsite?","Como é que o piano chegou ao camping?"],
+["Sam got sunburned at night.","How on earth did Sam get sunburned at night?","Como é que o Sam se queimou de sol à noite?"]
+]
+}
+}
+],
+"sound":{
+"name":"Deadpan",
+"en":"Say something absurd in a calm, flat voice. Keep your pitch low and level, and let it fall at the end. No smile before the line, and no laugh after it.",
+"pt":"Deadpan é falar a coisa mais absurda com voz de quem lê a previsão do tempo. A gente tende a avisar que é piada, com a voz subindo e um sorriso. Segure isso: mantenha o tom baixo, quase reto, e deixe cair no final. Marque só uma palavra, de leve.",
+"pairs":[
+["Oh, good.","Oh, God."],
+["It's not ideal.","It's not a deal."],
+["I'm thrilled.","I'm chilled."],
+["It's nice.","It's mice."],
+["Quite dry.","Quite right."],
+["A bit wet.","A bit wide."]
+],
+"say":["Oh, good. Rain.","That's not ideal.","The dog's eaten the invitation. How nice.","I'm thrilled. This is my excited face.","The kitchen's on the small side, in that the fridge lives in the hall."]
+},
+"story":{
+"title":"Not bad at all",
+"text":[
+["Our story of the week is from Pieter, 41, a Dutch engineer who took a job in Bristol, in England. Back home, he says, if something's bad, you say it's bad. He assumed the English did the same, only with more weather.",""],
+["In his first month he sent his manager a forty-page plan. She called it \"a very brave piece of work.\" Pieter was delighted. He told his wife, he told his mother, and he printed the email. Two weeks later the plan was quietly given to someone else.",""],
+["After that he started a notebook. \"I might have the odd thought\" meant a full page of complaints. \"With the greatest respect\" meant there wasn't any. \"Not bad at all\" was the big one, the highest honor in the building, and he'd received it once, for fixing the printer.",""],
+["He studied that notebook every night on the bus. He learned to say \"a slight hiccup\" when the server died. He described a flood in the basement as \"a bit damp.\" His colleagues, who used to speak slowly to him, began inviting him to lunch. One of them said his wit was bone dry. Pieter wrote that down too.",""],
+["The problem, he says, is that he can't switch it off. Last Sunday his wife, Lotte, spent five hours making his favorite stew. He tasted it, thought it was the best thing he'd eaten all year, and said, \"Not bad.\"",""],
+["Lotte is Dutch. She took the pot away. Pieter has now explained British humor to her three times, with the notebook, and she says it's not exactly convincing. He thinks she's learning.",""]
+],
+"quiz":[
+["How did Pieter first understand \"a very brave piece of work\"?",["As praise","As a warning","As a joke about his English"],""],
+["In the office, \"Not bad at all\" is…",["very high praise","a polite complaint","something people say about everything"],""],
+["What happened after he learned understatement?",["His colleagues included him more.","He lost his job.","His manager stopped reading his plans."],""],
+["Why did Lotte take the pot away?",["She took \"Not bad\" as faint praise.","Pieter had already eaten too much.","The stew had burned."],""]
+]
+},
+"listening":[
+{
+"kind":"customer service",
+"title":"The moose package",
+"intro":["Sam has booked two nights at a lodge that calls itself a nature paradise, and he's on the phone to customer service from his car. Find out how he gets the company to take him seriously.","Sam reservou duas noites num chalé que se anuncia como um paraíso na natureza e está ligando do carro para o atendimento ao cliente. Descubra como ele consegue que a empresa o leve a sério."],
+"people":{"Sam":"sam","Agent":"kate"},
+"before":[
+["moose","alce"],
+["refund","reembolso"],
+["complimentary","de cortesia, grátis"],
+["trailer","trailer, casa sobre rodas"],
+["brochure","folheto"]
+],
+"lines":[
+["Agent","Pine Paradise Getaways, where the wild comes to you. My name's Kim. How may I delight you today?",""],
+["Sam","Hi. I'm at your lodge. Well, I'm near your lodge. I'm in my car, because there's a moose between me and the door.",""],
+["Agent","Oh, how marvelous! You've got Gerald.",""],
+["Sam","I've got who?",""],
+["Agent","Gerald. He's our resident wildlife experience. Some guests sit out on the porch all week waiting for him, and you've had him on your very first morning.",""],
+["Sam","He's licking my side mirror.",""],
+["Agent","That's a very good sign. That means he's bonding with you. He doesn't lick just anyone, you know. Last month he walked straight past a lawyer.",""],
+["Sam","Right. It isn't as if I mind bonding. It's just that I popped out for my charger fifty minutes ago, and I'd really like to get back to the bathroom.",""],
+["Agent","Of course. Think of it as anticipation. Our guests often tell us a bathroom is never so welcome as when they've really had to wait for it.",""],
+["Sam","Do they. Okay, let's say Gerald leaves. He's a busy guy, he's got other cars to see. There's still the small matter of the hot water.",""],
+["Agent","What about it?",""],
+["Sam","There isn't any. I, um, I actually tried it this morning, before he showed up. It came out brown, then cold, then not at all.",""],
+["Agent","So you've had the full Mountain Spring Ritual! Three stages. It's on page two of the brochure.",""],
+["Sam","How on earth is brown a stage?",""],
+["Agent","Minerals. Straight off the mountain. There are places where people pay good money to sit in minerals, sir. We simply run them through the pipes.",""],
+["Sam","I paid good money. That's sort of my point. Two hundred and forty dollars, in advance, for what your website calls rustic luxury.",""],
+["Agent","And what a bargain, when you consider all you're getting. Tell me, have you had a chance to notice the gentle sound from under the floor?",""],
+["Sam","The screeching?",""],
+["Agent","Our evening choir. Entirely complimentary.",""],
+["Sam","And the smell in the bedroom? Don't tell me. That's the orchestra.",""],
+["Agent","That's authenticity. You can't manufacture that.",""],
+["Sam","No, I suppose you'd have to leave a tuna sandwich in a closet for a month, with the door shut, in August.",""],
+["Agent","Is there anything else I can do to make your stay magical?",""],
+["Sam","You know what? No. I'm sorry. I've been looking at this all wrong. You've been so patient, and I've been so negative.",""],
+["Agent","Oh. Well, that's quite all right. It happens to the best of us.",""],
+["Sam","I came here expecting a room with a bed, and you've given me so much more. Gerald's just eaten my windshield wiper. You can't buy that.",""],
+["Agent","I'm so glad. I think.",""],
+["Sam","In fact, I feel terrible. All these experiences, the wildlife, the music, and I've only paid for two nights in a trailer. That's not fair to you.",""],
+["Agent","I wouldn't go that far.",""],
+["Sam","No, I insist. I don't deserve the choir. I certainly don't deserve the minerals. I'd be taking advantage of your good nature.",""],
+["Agent","Sir, honestly, everything's included. There's no extra charge for anything that happens to you.",""],
+["Sam","That's what worries me. Somewhere there's a person who'd really appreciate brown water, and I'm keeping him out.",""],
+["Agent","We're not exactly full.",""],
+["Sam","You will be, once I write my review. Five stars. I'm going to describe Gerald's tongue in enormous detail, so people know what they're getting.",""],
+["Agent","Ah.",""],
+["Sam","I've got some lovely pictures of the sandwich closet, too. Beautiful afternoon light on the mold. I'll tag your company.",""],
+["Agent","There's really no need to tag anybody.",""],
+["Sam","It's no trouble at all. Unless, of course, I never really stayed here. A man who's never stayed can't very well review anything, can he?",""],
+["Agent","You mean if you'd had all your money back.",""],
+["Sam","I'm only thinking aloud. But if you were to insist, I couldn't possibly refuse.",""],
+["Agent","Between you and me, I've never been up there. I work from my kitchen table. All I've ever seen are the pictures in the brochure.",""],
+["Sam","Are there any pictures of Gerald?",""],
+["Agent","Only of Gerald. There isn't a single picture of the inside. All right. I'm putting a full refund back on your card. You'll have it in writing in a minute.",""],
+["Sam","Kim, you're a star. One more thing. How do I get him to move?",""],
+["Agent","Honk twice. Sorry. That one's actually on page three.",""],
+["Sam","Okay. He's sitting down.",""],
+["Agent","Oh, that's marvelous. Hardly anybody gets the sit.",""]
+],
+"gist":[
+["How does Sam finally get his money back?",["He plays along and praises things so much that it sounds like a threat.","He loses his temper and says he'll take the company to court.","He proves that the brochure promised things that don't exist."],"Como o Sam finalmente consegue o dinheiro de volta?"],
+["How does the agent treat his complaints at first?",["As if each problem were a special attraction.","As if each problem were Sam's own fault.","As if she had never heard of the lodge."],"Como a atendente trata as reclamações no começo?"]
+],
+"detail":[
+["Why is Sam still in his car?",["An animal is standing between him and the door.","His side mirror is broken and he's checking it.","The door of the lodge is locked from inside."],"Por que o Sam ainda está no carro?",1,8],
+["What happened when Sam tried the hot water?",["It was dirty, then cold, and then it stopped.","It was fine at first and then turned brown.","It came out boiling and smelled of minerals."],"O que aconteceu quando o Sam tentou a água quente?",9,15],
+["How does the agent explain the screeching?",["As a kind of evening music.","As a sign of an old floor.","As Gerald calling for food."],"Como a atendente explica os guinchos?",16,22],
+["What does Sam say he feels terrible about?",["Getting far more than he has paid for.","Having been so rude to the agent.","Taking a room that someone else booked."],"Do que o Sam diz que se sente muito mal?",23,30],
+["What does Sam suggest about the review?",["He can't write one if he's officially never been a guest.","He'll only give five stars if he gets a better room.","He's already posted it, together with the photos."],"O que o Sam sugere sobre a avaliação?",33,39],
+["What does the agent admit?",["She has never actually visited the place.","She has met Gerald once, on a company trip.","She isn't allowed to return any money."],"O que a atendente admite?",40,46]
+],
+"catch":[
+[7,"It isn't as if"],
+[9,"let's say"],
+[22,"I can do"],
+[28,"wouldn't go that"],
+[39,"couldn't possibly"],
+[38,"if you'd had"]
+],
+"fast":[
+[3,"got who","gót-hú","O t de got é cortado, quase sem ar, antes de who."],
+[21,"you'd have to","iud-héf-tã","Have to sai como héf-tã: o v vira f antes do t."],
+[31,"That's what worries","dhéts-uât-uâ-riz","As palavras se emendam, e o t de what fica preso, sem explodir."]
+],
+"talk":[
+["Have you ever arrived somewhere that was nothing like the pictures? What did you do?","","We once rented a beach house with a sea view. You could see the sea, I'll give them that, provided you stood on the toilet. My mother phoned the owner, who said the view was there for those who made an effort. We couldn't get our money back, so we spent the week taking turns up there and giving each other marks out of ten.",""],
+["Do you think humor helps when you complain, or does it make people take you less seriously?","","It depends on who's listening. With someone who has a script, a joke can knock them off it, and suddenly you're talking to a human being. But if you're too funny, they may think you're having a lovely time and don't need anything. So I'd make them laugh once, and then ask very clearly for what I want.",""]
+]
+},
+{
+"kind":"radio ad",
+"title":"Come and lose yourself",
+"intro":["A very smooth radio ad for a vacation ranch. Every word is positive. Listen to what the voice carefully doesn't say, and find out what staying there would really be like.","Um anúncio de rádio muito suave de um rancho de férias. Todas as palavras são positivas. Preste atenção no que a voz tem o cuidado de não dizer e descubra como seria de verdade ficar lá."],
+"people":{"Ad voice":"maya"},
+"before":[
+["ranch","rancho, fazenda"],
+["cabin","cabana"],
+["mules","mulas"],
+["outhouse","banheiro externo, casinha no quintal"],
+["getaway","escapada, viagem curta"]
+],
+"lines":[
+["Ad voice","Tired? Of course you are. Tired of traffic, tired of emails, tired of that little buzz in your pocket that means somebody, somewhere, wants something?",""],
+["Ad voice","Then treat yourself to a very private getaway at Lone Creek Ranch, where the buzz in your pocket stops for good.",""],
+["Ad voice","Not because we ask you to switch anything off. We'd never do that. You're a grown-up. You can try for a signal as hard as you like.",""],
+["Ad voice","Some of our guests have tried from the roof. One has tried from the very top of a tree. We do admire that kind of spirit.",""],
+["Ad voice","At Lone Creek, we believe that a missed call is simply a call that has learned to wait, very possibly forever.",""],
+["Ad voice","Your journey begins where the road ends. And the road does end. Quite suddenly, in fact, so do watch carefully for the sign, which is fairly small.",""],
+["Ad voice","From there, it's just nine miles of pure, unspoiled, gently uphill scenery between you and your cabin.",""],
+["Ad voice","Our mules, Patience and Hope, will be delighted to carry your bags. Patience is available most days. Hope is more occasional.",""],
+["Ad voice","You'll walk beside them, breathing air that no car has ever touched, along a path that no car ever could.",""],
+["Ad voice","It's an uplifting walk. Most people manage it before dark, and those who don't get to meet our owls.",""],
+["Ad voice","And then, your cabin. Cozy. So cozy that you'll be able to reach the door, the window and the stove without getting up from the bed.",""],
+["Ad voice","Every cabin has running water. We'll point you to it. It's running right past, about fifty yards downhill, and it's wonderfully fresh.",""],
+["Ad voice","Fresh all year round. In January, extremely fresh.",""],
+["Ad voice","Our bathrooms offer something no city hotel can: the traditional wooden outhouse, and a short, bracing walk to it under the stars.",""],
+["Ad voice","Flashlights may be rented at the front desk. The front desk is open on alternate Mondays.",""],
+["Ad voice","Feeling unwell? Our nearest doctor is a delightful man, and he'd love to hear from you, if only you could reach him.",""],
+["Ad voice","Are you a light sleeper? You won't be bored. Our frogs are famously lively.",""],
+["Ad voice","They start around sunset, several hundred of them, right beneath your window, and they've never yet been known to finish early.",""],
+["Ad voice","If you can't sleep, simply lie back and count the stars through the roof. No window needed.",""],
+["Ad voice","Dining at Lone Creek is a truly hands-on experience. We supply the setting, the fresh air and the inspiration. Yours are the hands.",""],
+["Ad voice","Each morning you'll find a basket on your doorstep, containing flour, a match and our very warmest wishes.",""],
+["Ad voice","Children adore it here. There's always so much for them to do: fetching water, fetching wood, fetching more water, asking when you're all going home.",""],
+["Ad voice","Teenagers, in particular, tell us it changed their lives. Several of them have mentioned it to lawyers.",""],
+["Ad voice","But please don't take our word for it. Listen to a real guest. Mr. Paul Martin came to us for a weekend in the spring.",""],
+["Ad voice","Mr. Martin says, and we quote: I have never experienced anything like it.",""],
+["Ad voice","He also says a number of other things, which we haven't room for today.",""],
+["Ad voice","Mr. Martin liked us so much that he stayed an extra eight days. The mules weren't free until then.",""],
+["Ad voice","So why not join him? Well, not join him. He's gone. He was extremely quick about it, once Hope turned up.",""],
+["Ad voice","His wife tells us he's doing much better now, and that he'd rather we didn't write.",""],
+["Ad voice","Lone Creek Ranch. No crowds. No noise, apart from the noise. No distractions whatsoever, such as doctors, stores or neighbors.",""],
+["Ad voice","Book before spring and you'll receive, absolutely free, a second blanket. You'll want it more than you can possibly imagine.",""],
+["Ad voice","Payment is required in full before arrival. We find that people are so much more relaxed about it then.",""],
+["Ad voice","Refunds may, of course, be requested. Simply come to the front desk, in person, on the Monday when it's open.",""],
+["Ad voice","Lone Creek Ranch. Once you're here, you really won't want to think about how to get back.",""]
+],
+"gist":[
+["What is Lone Creek Ranch really like?",["Remote and basic, with hardly anything that works.","Quiet and luxurious, but rather overpriced.","Crowded and noisy, especially in the summer."],"Como é o Lone Creek Ranch de verdade?"],
+["How does the ad deal with the problems?",["It presents each of them as an advantage.","It apologizes and promises improvements.","It leaves them out without any hint."],"Como o anúncio lida com os problemas?"]
+],
+"detail":[
+["Why did a guest go up a tree?",["To try to get a signal.","To get away from a mule.","To watch the stars better."],"Por que um hóspede subiu numa árvore?",0,3],
+["How do guests reach their cabin?",["On foot, for the last nine miles.","On a mule, for the last nine miles.","By car, along a very narrow path."],"Como os hóspedes chegam à cabana?",5,8],
+["Where is the water?",["In a creek some way below the cabin.","In a tank next to the stove inside.","In a bathroom shared with other cabins."],"Onde fica a água?",10,14],
+["What is in the morning basket?",["Things for making your own breakfast.","A hot breakfast and a short note.","Wood for the stove and a blanket."],"O que há na cesta da manhã?",16,22],
+["Why did Mr. Martin stay longer than planned?",["There was no mule to take his bags until then.","He enjoyed it too much to go back home.","He was waiting for the desk to give a refund."],"Por que o sr. Martin ficou mais do que o planejado?",23,27],
+["What is hard about getting a refund?",["You have to ask in person on one of the rare open days.","You have to send a letter before you arrive there.","You have to give back the free second blanket."],"O que há de difícil em conseguir reembolso?",29,33]
+],
+"catch":[
+[2,"as hard as you"],
+[8,"ever could"],
+[10,"you'll be able to"],
+[17,"they've never yet"],
+[25,"we haven't room"],
+[30,"You'll want it"]
+],
+"fast":[
+[2,"as hard as you like","az-hár-da-zhu-láik","As palavras as e as saem fracas, e hard se liga ao as seguinte."],
+[10,"without getting up","ui-dháut-gué-ring-âp","O t duplo de getting soa como um r rápido, e o g final se liga a up."],
+[23,"take our word","têi-kar-uârd","O k de take gruda em our, como se fosse uma palavra só."]
+],
+"talk":[
+["Would you enjoy a place with no signal for a week? What would you miss, and what wouldn't you?","","I'd like to say yes, and I'd probably manage two days with flying colors. On the third, I'd be up that tree with everybody else. I wouldn't miss the messages at all. What I'd miss is being able to look things up, because I can't bear not knowing something. It isn't as if I need to know how long a frog lives, but I would.",""],
+["Think of an ad you've heard or seen. What was it carefully not saying?","","There's one for apartments near my school that says they're only minutes from the center. It never says how many minutes. On a bus at six in the evening, it's about ninety of them. It also mentions a charming local atmosphere, which I happen to know is a fish market. It's not exactly lying, and that's what makes it so clever.",""]
+]
+}
+],
+"reading":{
+"kind":"online reviews",
+"title":"Two nights at Paradise Pines",
+"voice":"maya",
+"text":[
+["PARADISE PINES TRAILER PARK AND GETAWAY. Guest reviews, newest first. Overall rating: three point one out of five.",""],
+["ONE STAR. 'DREADFUL. DO NOT GO.' Posted by Linda M.",""],
+["I have never written a review in my life, but somebody has to stop these people. We booked the Deluxe Lakeside Trailer for our wedding anniversary. DELUXE! The curtains were hideous, the carpet was damp and the whole place had a stink of old fish that I can still smell on my suitcase. Lakeside? You can see the lake if you stand on the toilet. My husband did, to check, and broke the lid.",""],
+["At six in the morning there was a screech like nothing on earth. I thought someone was being murdered. It was a peacock. A PEACOCK, at a trailer park, sitting on our roof and yelling. When I complained at the office, a teenager with green hair told me that 'Victor doesn't really do evenings or mornings, so afternoons are your best bet for quiet.' He was eating cereal. He didn't even put the spoon down.",""],
+["The hot water lasted four minutes. The wifi password is written on a goat. I am not joking. It's on a tag around the goat's neck, and the goat doesn't care to be approached. I came out in a rash, probably from the towels. The advertised 'evening entertainment' was a man in a fuzzy moose costume who was clearly the same man who does maintenance, because he still had the wrench.",""],
+["And another thing. The brochure promises 'a warm welcome from our family to yours.' Our welcome was a note taped to the door that said the key was under the bucket. There were eleven buckets. It was getting dark, I needed the bathroom, and my husband, who has a theory about everything, insisted on starting with the blue ones. It was under the last one. It was not blue.",""],
+["We left a day early. On the way out the car wouldn't start, and the same man, still half a moose, offered to push it. It was the most humiliating moment of my marriage, and I have been married for twenty-six years to a man who broke a toilet. Avoid. AVOID. There is nothing marvelous about it, whatever the sign says.",""],
+["THREE STARS. 'Exactly what I deserved.' Posted by Paul A.",""],
+["I chose Paradise Pines after reading only the first word of its name, so I accept my share of the blame. I had wanted a quiet weekend to finish writing something important. I'm happy to report that I wrote nothing at all, and that this review is the longest thing I've produced since spring.",""],
+["The trailer is not so much lakeside as lake-aware. Its door closes if you lift it, lean on it and think positive thoughts. The bed slopes gently toward the kitchen, which saves time in the morning. Maintenance is provided by a jolly man called Marco, who arrives promptly, looks at the problem with real sympathy and says, 'Yeah, it does that.' I came to find this strangely restful.",""],
+["On the first night it rained, and I learned that the roof has views. Marco brought a bucket. On the second night the bucket had a leak, and Marco brought a smaller bucket to put under the first. I've seen engineering degrees wasted on less. By midnight I was sitting in the dark, holding an umbrella over my own laptop, having what I can only call a marvelous time.",""],
+["I should also mention the other guests. On Friday I'd intended to keep a low profile, being a serious person with serious work. By Saturday evening I was judging a gag contest between two retired dentists and wearing a wig that belongs, I'm told, to nobody. A woman from the next trailer taught me to fry bread. Her son, aged nine, beat me at cards and was gracious about it for almost a whole minute. I haven't the slightest idea what any of them do for a living.",""],
+["A word on wildlife. Victor the peacock is not a problem if you're already awake, and after Victor you will be. The goat carries the wifi password. I spent most of Saturday gaining its trust with a carrot, and discovered that the password is 'password.' The goat watched me type it. I've rarely felt so clueless in front of an animal.",""],
+["My car, too, refused to start on Sunday. Marco pushed, the retired dentists pushed, and the woman with the bread shouted advice. It was chaos, and it took forty minutes, and somebody applauded when the engine caught. If that's a breakdown, I've been to worse parties.",""],
+["Would I return? I'd be lying if I said I hadn't looked at dates. But take it from me: if you're planning anything with the words 'romantic,' 'important' or 'clean' in it, go elsewhere. If your expectations are already lying on the floor, bring them here. They'll be damp, but they'll be in good company.",""],
+["RESPONSE FROM THE OWNER, to Linda M.",""],
+["Dear Linda, thank you for your feedback, and happy anniversary. We've noted your comments about the curtains, which my late mother made, and we'll be keeping them. The toilet lid has been replaced at no charge to your husband. Victor has been spoken to. As for the smell, the lake is a lake. We can't comment on the towels, as two of them left with you.",""],
+["RESPONSE FROM THE OWNER, to Paul A.",""],
+["Dear Paul, thank you for your kind words, some of which we intend to paint on a sign, beginning with 'marvelous time.' We've changed the wifi password. The goat has the new one. Marco says the roof does that. You left a notebook in the trailer with one line written in it: 'Chapter One.' We've put it somewhere dry, so it may take us a while to find such a place. Come in June. It only rains some of June.",""],
+["WAS THIS HELPFUL? Readers found Paul's review helpful three hundred and twelve times. They found Linda's helpful nine times, one of them by the owner, who says he likes to have a good laugh and that things could be worse. Bookings, he adds, have not gone downhill since either review. Victor was not available for comment, it being morning.",""]
+],
+"before":[
+["trailer","trailer, casa móvel"],
+["peacock","pavão"],
+["goat","cabra, bode"],
+["maintenance","manutenção"],
+["leak","vazamento, goteira"],
+["could be worse","podia ser pior"]
+],
+"gist":[
+["What do the two reviewers have in common?",["Both met the same problems but tell them very differently.","Both recommend the park to couples looking for quiet.","Both demanded their money back from the owner."],"O que os dois autores das avaliações têm em comum?"],
+["How does the owner deal with criticism?",["He answers calmly and turns it into dry jokes.","He apologizes for everything and promises changes.","He angrily accuses both guests of lying."],"Como o dono lida com as críticas?"]
+],
+"detail":[
+["What does the joke about standing on the toilet show?",["The trailer's name promised far more than it gave.","Linda's husband enjoys looking at the lake.","The bathroom was built right next to the water."],"O que a piada sobre subir no vaso mostra?",2],
+["How did the teenager respond to Linda's complaint?",["As if the noise were a normal timetable","By promising to get rid of the bird","By blaming the man who does repairs"],"Como o adolescente reagiu à reclamação da Linda?",3],
+["Why does Paul say he must take some of the blame?",["He picked the place without finding out about it.","He damaged the trailer during the first night.","He arrived without having paid for his room."],"Por que Paul diz que parte da culpa é dele?",8],
+["What does Paul mean when he says the roof 'has views'?",["It has holes that you can see through.","Guests can climb up and admire the lake.","People have strong opinions about its color."],"O que Paul quer dizer com o telhado 'ter vista'?",10],
+["What did Paul find out after winning over the goat?",["The secret he had worked for was absurdly simple.","The goat had eaten the paper with the password.","The internet did not work anywhere in the park."],"O que Paul descobriu depois de conquistar a cabra?",12],
+["What can we infer about Linda and the towels?",["The owner is hinting that she took two of them.","The owner admits that they caused her rash.","The owner plans to send her two clean ones."],"O que podemos concluir sobre a Linda e as toalhas?",16],
+["Why might Linda's review have done less to warn people?",["Its fury makes readers doubt her and laugh.","It leaves out the problems with the trailer.","It was posted long after the park had closed."],"Por que a avaliação da Linda talvez tenha alertado menos as pessoas?",19]
+],
+"truth":[
+["Paul got much more writing done than he had planned.","","false","He says he wrote nothing at all except the review."],
+["Linda had written many online reviews before this one.","","false","She says she has never written a review in her life."],
+["The owner's mother made the curtains.","","true","He says his late mother made them and that they will be kept."],
+["Paul has already booked another weekend at the park.","","not said","He has looked at dates, but nothing says whether he booked."],
+["Paul's review was judged useful far more often than Linda's.","","true","Three hundred and twelve against nine."]
+],
+"guess":[
+["damp",2,["a little wet","brightly colored","full of holes"]],
+["slopes",9,["is higher at one end than the other","makes a loud noise when it moves","is too short for an adult to lie on"]],
+["clueless",12,["unable to understand anything","frightened of being attacked","proud of having succeeded"]],
+["expectations",14,["what you hope or think will happen","the bags you take on a trip","the money you have put aside"]]
+],
+"talk":[
+["Which of the two reviews would actually stop you from going, and why?","","Honestly, neither one would completely. Linda's should, because she lists real problems, but she's so furious that I started feeling sorry for the park. Paul's is a much better warning, since he tells you exactly what's broken without losing his temper. The trouble is that he makes it sound like fun. I'd go for one night, with my own towel and very low hopes.",""],
+["When something goes badly wrong on a trip, do you complain or make jokes?","","At the time I complain, I'm afraid. I'm the one muttering that I knew we should've taken the other bus. The jokes come about a week later, when I'm dry and fed, and by then I tell the story as if I'd been terribly relaxed about it. My brother, who was there, likes to rub it in and remind everyone that I nearly cried over a sandwich.",""]
+]
+},
+"writing":{
+"kind":"complaint",
+"title":["A complaint somebody will actually read","Uma reclamação que alguém vai mesmo ler"],
+"situation":["Laura Baker and her sister paid for a surprise coach trip. She wants her money back, and she wants the person at the company to read to the end.","A Laura Baker e a irmã pagaram por uma excursão surpresa de ônibus. Ela quer o dinheiro de volta, e quer que a pessoa na empresa leia até o fim."],
+"model":[
+["State what you bought and give the first ironic twist.","Diga o que você comprou e faça a primeira ironia.","Dear Compass Getaways team, on November 14th my sister and I joined your Mystery Weekend, at a cost of two hundred forty dollars for the two of us. Your brochure promised \"a destination you'll never guess.\" In fairness to you, we never did. Neither, for the first five hours, did the driver."],
+["Report the facts in order, dry and exact.","Relate os fatos em ordem, de forma seca e precisa.","We reached the hotel at one in the morning. It turned out to be a hotel in the sense that there was a sign saying so. The second floor was being repainted, breakfast was a vending machine, and the \"expert-led treasure hunt\" was a single photocopied sheet whose final clue sent us to a fountain that had been removed in the spring."],
+["Drop the joke and say what was really serious.","Deixe a piada de lado e diga o que foi realmente grave.","Some of this was funny. The nights were not. The heating in our room didn't work, the window wouldn't close, and it was close to freezing outside. We slept in our coats. The only member of staff we found was a painter named Frank, who kindly lent us two clean drop cloths. I would like it noted that Frank is the best thing you offer."],
+["Say exactly what you want, by when, and close politely.","Diga exatamente o que você quer e até quando, e encerre com educação.","I am asking for a refund of one hundred eighty dollars, which covers the room and the meals we didn't get, within fourteen days. I enclose photographs, including one of the window. If I haven't heard from you by then, I will take the matter up with my card company, with considerably fewer jokes. I remain curious about where we were. Sincerely, Laura Baker"]
+],
+"modelPt":"",
+"phrases":[
+["Your brochure promised...","O folheto de vocês prometia..."],
+["In fairness to you, ...","Para ser justo com vocês, ..."],
+["It turned out to be...","Acabou sendo..."],
+["Some of this was funny. ... was not.","Parte disso foi engraçada. ... não foi."],
+["I would like it noted that...","Gostaria que ficasse registrado que..."],
+["I am asking for a refund of...","Peço o reembolso de..."],
+["I enclose...","Envio em anexo..."],
+["If I haven't heard from you by..., I will...","Se eu não tiver resposta até..., vou..."]
+],
+"correct":[
+["I am writing to make a complain about my weekend.",["I am writing to make a complaint about my weekend.","I am writing to complain about my weekend.","I am writing to file a complaint about my weekend.","I am writing to lodge a complaint about my weekend."],"Complain é o verbo. O substantivo é complaint."],
+["We arrived in the hotel at one in the morning.",["We arrived at the hotel at one in the morning.","We got to the hotel at one in the morning."],"Para um lugar como um hotel, usa-se arrive at; arrive in é para cidades e países."],
+["Until now I didn't receive any answer.",["Until now I haven't received any answer.","Until now I have received no answer.","Until now I haven't received an answer.","I haven't received any answer until now."],"Algo que ainda vale agora pede present perfect."],
+["Besides of that, the window wouldn't close.",["Besides that, the window wouldn't close.","Besides this, the window wouldn't close.","Besides, the window wouldn't close.","Apart from that, the window wouldn't close."],"Besides não leva of."],
+["I expect that you to refund the money.",["I expect you to refund the money.","I expect that you will refund the money.","I expect you will refund the money."],"Ou expect alguém to do, ou expect that com sujeito e verbo conjugado. Não misture os dois."],
+["We paid for a treasure hunt which it never happened.",["We paid for a treasure hunt which never happened.","We paid for a treasure hunt that never happened.","We paid for a treasure hunt, but it never happened."],"O which já é o sujeito; não repita it."]
+],
+"change":[
+{
+"do":["Say it with irony. Start with: It isn't as if...","Diga com ironia. Comece com: It isn't as if..."],
+"items":[
+["We didn't expect a palace.",["It isn't as if we expected a palace.","It isn't as if we had expected a palace.","It isn't as if we were expecting a palace."]],
+["We didn't ask for a sea view.",["It isn't as if we asked for a sea view.","It isn't as if we had asked for a sea view.","It isn't as if we were asking for a sea view."]],
+["We didn't complain about the rain.",["It isn't as if we complained about the rain.","It isn't as if we had complained about the rain.","It isn't as if we were complaining about the rain."]]
+]
+},
+{
+"do":["Make it formal. Start with: I would be grateful if you could...","Deixe formal. Comece com: I would be grateful if you could..."],
+"items":[
+["Refund the full amount.",["I would be grateful if you could refund the full amount.","I would be grateful if you could please refund the full amount."]],
+["Reply within two weeks.",["I would be grateful if you could reply within two weeks.","I would be grateful if you could please reply within two weeks."]],
+["Explain what happened.",["I would be grateful if you could explain what happened.","I would be grateful if you could please explain what happened."]]
+]
+}
+],
+"plan":[
+["What exactly did they promise, in their own words?","O que exatamente prometeram, com as palavras deles?"],
+["Which three facts went wrong, in order?","Quais três fatos deram errado, em ordem?"],
+["Which one was not funny at all?","Qual deles não teve graça nenhuma?"],
+["How much money do you want back, for what, and by when?","Quanto dinheiro você quer de volta, pelo quê e até quando?"]
+],
+"task":["A travel company sold you a \"dream weekend\" that was dreadful. Write a complaint that is witty enough to be read and serious enough to get some money back.","Uma agência de viagens vendeu a você um \"fim de semana dos sonhos\" que foi um horror. Escreva uma reclamação espirituosa o bastante para ser lida e séria o bastante para recuperar parte do dinheiro."],
+"length":[220,300],
+"use":["promised","turned out","In fairness","refund","If"],
+"check":[
+["Are there one or two good jokes, and no more than that?","Há uma ou duas boas piadas, e não mais do que isso?"],
+["Do you make fun of the situation and never of a worker?","Você brinca com a situação e nunca com um funcionário?"],
+["Can the reader check the facts: dates, times, photos?","Quem lê consegue conferir os fatos: datas, horários, fotos?"],
+["Is there one clear sum and a deadline?","Há um valor claro e um prazo?"],
+["Did you quote their advertising and then answer it?","Você citou a propaganda deles e depois respondeu a ela?"]
+],
+"sample":"Dear Starlight Camps,\n\nLast weekend I stayed in what your website calls a \"luxury tent\" and what I have since come to call the pond. Your photographs promised a real bed, soft lamps and a view across the water. In fairness, the bed was real, and by Saturday night it had an excellent view of the water, chiefly because it was standing in it.\n\nIt turned out that the tent had been put up at the bottom of a slope. When the rain started, the slope did what slopes do. The lamps gave up first. My suitcase followed, taking with it my only dry socks and a library book about weather, which I can no longer return without a conversation.\n\nWhat I cannot laugh about is the help, or the lack of it. The number on the welcome card rang for twenty minutes, three separate times. We spent the night sitting in our car with the engine off, and my father, who is sixty-eight, could barely straighten his back the next morning.\n\nI am asking for a refund of the full price, two hundred ten dollars, plus twelve dollars for the book, by January 31st. I enclose photographs and a picture of the book, which has doubled in thickness and no longer closes. If I hear nothing, I will share all of them in an honest review.\n\nI'd be delighted to come back one day, ideally with a boat.\n\nSincerely,\nOmar Silva",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Midnight on a mountain road","Meia-noite numa estrada de serra"],
+"partner":"kate",
+"name":"Kate",
+"place":["Your minibus has broken down on a mountain road. Kate, another passenger, is sitting right behind you.","A van quebrou numa estrada de serra. Kate, outra passageira, está sentada bem atrás de você."],
+"goal":["Joke your way through it and work out where you're both going to sleep.","Leve tudo na brincadeira e decida com ela onde vocês vão dormir."],
+"swap":["Complain sarcastically: it's midnight, the engine died, the driver left. Ask about their holiday.","Joke that the website promised something memorable. Ask their best moment before this one.","Say yours is worse: you took the wrong bus and watched your backpack leave.","Thank them, you loved that backpack. Say the heater's broken and ask about sleeping.","Say maybe, but a man in row two took the only blanket and sleeps happily.","Say they're either a diplomat or a criminal. Ask if they always stay so calm.","Ask if they heard something large breathing at the window, maybe with horns.","Say it was only the driver, who promises help shortly. Ask how long that is.","Ask them to wake you in spring, and to greet your backpack if they find it."],
+"turns":[
+["Well, this is going beautifully. Midnight, no engine, and the driver's wandered off to find a signal. Enjoying your holiday so far?","",["Answer with plenty of irony.",""],"Oh, it's been flawless. I paid extra for the part where we freeze on a mountain, and it's worth every penny.",""],
+["Money well spent. The website said 'unforgettable', and you can't say they lied. What was your personal highlight before this one?","",["Tell of a small disaster where you're the fool.",""],"Probably lunch, when I complimented the chef at great length and it turned out I was talking to a customer.",""],
+["That's bad. I can beat it, though. This morning I got on the wrong bus and waved goodbye to my own backpack.","",["Sympathize with a perfectly straight face.",""],"I'm so sorry for your loss. I hope it's happy, wherever it's going, and that it remembers to write.",""],
+["Thank you. It was very dear to me. Now, seriously, the heater's dead. How on earth are we meant to sleep?","",["Suggest a plan, only half seriously.",""],"We take turns being awake and miserable. I'll do the first miserable shift, if you lend me that enormous scarf.",""],
+["Could work. Only there's the man in row two, who's grabbed the one blanket and appears to be unconscious with joy.","",["Suggest how to deal with him without starting a war.",""],"We could wake him gently and offer him half a cookie for half the blanket. It's what diplomats do.",""],
+["You're a born diplomat, or a born criminal, I can't tell yet. Are you always this calm when things go downhill?","",["Answer honestly, with some self-mockery.",""],"Hardly. I once nearly cried over a stuck zipper. I've just run out of panic for today.",""],
+["Hang on. Did you hear that? Something just breathed on the window. Something large. With horns, possibly.","",["React dryly and say what you two should do.",""],"Lovely, more company. I say we keep very still and, if necessary, offer it the man in row two.",""],
+["False alarm, it's only the driver, with his jacket hood up. He says help will be here 'shortly'. How long's shortly, do you reckon?","",["Give your gloomy estimate and a reason.",""],"Judging by how long 'five minutes' took him, I'd say we'll be rescued some time around my retirement.",""]
+],
+"end":["Wake me when it's spring, then. And if you ever run into my backpack down there, give it my love.",""]
+},
+{
+"title":["Six to nothing","Seis a zero"],
+"partner":"walter",
+"name":"Walter",
+"place":["Your school team has just lost badly. Walter is driving everybody home on a very quiet bus.","O time da sua escola acabou de perder feio. Walter leva todo mundo para casa num ônibus em silêncio."],
+"goal":["Cheer Walter and the team up, and back off if a joke falls flat.","Anime o Walter e o time, e recue se uma piada não pegar."],
+"swap":["Complain about losing six to nothing. Ask them to fix the mood, or you'll sing.","Say you watched from the parking lot, and the goalkeeper mostly stared at the sky.","Report that the keeper nearly smiled, but the captain still looks angry, arms crossed.","Warn your friend that the joke failed completely, and they should try again carefully.","Say it's working now. Ask for an even worse loss of their own.","Say everybody is laughing, even the captain. Offer to buy ice cream, if it's cheap.","Act offended. Say a kid wonders why to return next week, and they must answer.","Approve. Now ask for an impressive new name for the team, to make them groan.","Call it awful, but they love it. Ban singing until you pass the winners' bus."],
+"turns":[
+["Six to nothing. I've had livelier rides to the dentist. Are you going to do something about this atmosphere, or shall I sing?","",["Volunteer, and praise the team tongue in cheek.",""],"Please don't sing, they've suffered enough. Besides, you've got to admire how consistent we were. Not one lucky goal all afternoon.",""],
+["That's generous. I watched it all from the parking lot. Our keeper seemed to be admiring the sky for most of it.","",["Defend the goalkeeper with a joke that doesn't hurt.",""],"In fairness, it's a lovely sky. And somebody had to keep an eye on it while the rest of us lost.",""],
+["Keeper almost smiled, I saw it in the mirror. The captain hasn't. Arms folded, face like a rainy Monday.","",["Tease the captain gently.",""],"Captain, with a face like that you could stop a ball just by looking at it. Why didn't you try?",""],
+["Ooh. That one went down like a lead balloon. Not a flicker. You might want to think again, pal.","",["Back off gracefully and turn the joke on yourself.",""],"Fair enough, too soon. Sorry, captain. I'm hardly one to talk, I cheered when they scored because I got mixed up.",""],
+["That's better, some of them are listening now. Haven't you got a worse defeat of your own to offer them?","",["Tell a quick, humiliating story about yourself.",""],"I once lost a swimming race to a kid who stopped halfway to wave at his grandma. He still beat me.",""],
+["They're laughing. Even the captain, behind a sleeve. How about we stop for ice cream? My treat, if it's cheap.","",["Accept for the team and tease Walter back.",""],"We accept before you change your mind. And cheap won't be a problem, we've seen where you buy your hats.",""],
+["The nerve! I'll remember that. One kid wants to know if there's any point showing up next week. That one's yours.","",["Answer seriously, without making a speech.",""],"Of course there is. We were bad today, not bad forever. And the bus is pretty empty without you.",""],
+["Not bad. No violins, at least. Now give this team a grand new name, so they've got something to groan at.","",["Invent a mock-heroic name and defend it.",""],"I propose the Generous Lions. We're fierce, obviously, but we always make sure our guests go home happy.",""]
+],
+"end":["Terrible. Truly dreadful. They love it. Now sit down, and no singing until we've passed the other team's bus.",""]
+}
+],
+"fluency":{
+"questions":[
+["Can you tell a joke without ruining the ending?","","Hardly ever. I start laughing halfway through, then I have to go back and explain that the man had a parrot.",""],
+["What's the worst place you've ever had to sleep?","","A bench in a bus station, using my shoes as a pillow. It did wonders for neither my neck nor the shoes.",""],
+["Are you the sort of person things happen to?","","Apparently. Birds pick me out of a crowd. I've stopped taking it personally and started carrying tissues.",""],
+["Do you laugh when somebody trips over?","","I'm afraid so. I ask if they're all right, very sincerely, while my shoulders are shaking.",""],
+["What's something that went wrong and turned out rather well?","","I missed an audition because of a flat tire, and the woman who helped me change it is now my closest friend.",""],
+["When does teasing stop being funny, for you?","","The moment the person laughs a bit too loudly. That's usually the sound of somebody who wants you to stop.",""],
+["Would you rather have rain all week or a heatwave with no fan?","","Rain, without hesitating. You can be heroic about rain, whereas in heat you just lie on the floor complaining.",""],
+["Which of your disasters do your friends still bring up?","","The time I waved enthusiastically at a stranger for a full minute. They rub it in at every opportunity.",""]
+],
+"talk":{
+"topic":["The most ridiculous thing that ever happened to me on a trip","A coisa mais ridícula que já me aconteceu numa viagem"],
+"points":[
+["Where you were going and why","Para onde você ia e por quê"],
+["The moment it started to go wrong","O momento em que começou a dar errado"],
+["The worst, most absurd point","O ponto mais absurdo"],
+["What you can laugh about now","Do que você consegue rir hoje"]
+],
+"useful":[
+["It all started innocently enough.","Tudo começou de um jeito inocente."],
+["As if that weren't enough...","Como se não bastasse..."],
+["Of all the places!","Logo ali!"],
+["From there it went downhill.","Dali em diante foi ladeira abaixo."],
+["I can laugh about it now.","Agora eu consigo rir disso."]
+],
+"model":"So I'm sixty-six, I've been a bookkeeper all my life, and I'm not a person who makes a scene. Three years ago I took a ferry to see the whales. I'd bought a hat for it, a marvelous straw thing with a ribbon. We'd been out two hours without so much as a splash when the captain shouted that there was one on the left. Everybody rushed over. I rushed too, the wind took my hat, and I, who can barely touch my knees, leapt for it. I landed in a crate of life jackets, feet in the air, completely stuck. And that's when the whale came up, apparently right beside us, enormous and gorgeous. I heard all about it. What forty strangers photographed was divided about equally between the whale and my sandals. I still haven't seen a whale. My grandson, on the other hand, has seen those sandals on the internet more than once.",
+"modelPt":""
+}
+},
+"speak":{
+"teen":{
+"task":"Your school trip went badly: rain, a broken bus and a closed museum. Tell a friend about it using understatement.",
+"pt":"O passeio da escola deu errado: chuva, ônibus quebrado e museu fechado. Conte a um amigo usando understatement.",
+"ask":["So how was the trip?","Did you at least see the museum?","Would you go again?"],
+"model":"Oh, it was not exactly a dream. The bus broke down after ten minutes, which the driver called a slight hiccup. Then it rained, so we were a bit damp, to put it mildly. When we finally arrived, the museum was closed for cleaning. The irony is that our teacher had made us study it for a week. Jo tried to lighten the mood with a pun about mummies, but it fell flat. I can't really complain, though, because I slept most of the way home. Would I go again? It's not the worst idea I've heard, but it's close. Next year I'm told we're visiting a cheese factory, and I can hardly contain myself."
+},
+"adult":{
+"task":"Your apartment renovation is a disaster. A neighbor asks how it's going. Answer with dry humor.",
+"pt":"A reforma do seu apartamento é um desastre. Um vizinho pergunta como vai. Responda com humor seco.",
+"ask":["How's the renovation going?","Is the kitchen finished yet?","Are you happy with the builders?"],
+"model":"Oh, it's not half bad, if you enjoy dust. We could hardly be more comfortable: the bed is in the hall and the sink is on the balcony. The kitchen isn't exactly finished. It has one wall, which I'm very fond of. As for the builders, they're charming people who come most months. One of them said two weeks, which is the understatement of the year. I try to laugh at myself about it, since I chose them because of their funny advertisement. In it, a man with a ladder winks. We have since seen the wink many times and the ladder once. My wife doesn't find it funny. Yesterday I made a little quip about the hole in the floor, and it fell flat, then fell through."
+},
+"role":["a person whose day has gone completely wrong","a British friend who asks polite questions","describe the disaster calmly, without one big adjective"]
+},
+"write":["Write a short, dry review of a terrible vacation rental.","Escreva uma avaliação curta, com humor seco, de um imóvel de temporada horrível.","The apartment was not exactly as described. The \"sea view\" is available to anyone who stands on the toilet and knows where to look. The bed is firm, to put it mildly, and I now have the back of a much older man. The shower offers two temperatures, both cold. I could hardly complain about the location, since the fish market is directly underneath and we never had to wonder what day it was. Our host has a dry wit: when I reported the broken door, he replied, \"Fresh air!\" It's not the worst place I've slept. I once spent a night at a bus station. Three stars, one of them tongue-in-cheek. I'd stay again, in the same way I'd see my dentist again."],
+"book":{
+"book":"What the River Keeps",
+"chapter":"Eggs",
+"voice":"nina",
+"sofar":["Clearing her late grandmother's house, Helena found a can full of letters in German addressed to a sister. When she put a lamp in the window, a light across the river answered.","Ao esvaziar a casa da falecida avó, Helena achou uma lata cheia de cartas em alemão endereçadas a uma irmã. Quando pôs uma lamparina na janela, uma luz do outro lado do rio respondeu."],
+"text":[
+["There are two hundred and six letters. I know because I counted them on Tuesday, when I should have been explaining rinse aid to the people of Brazil. I laid the bundles out on the kitchen floor in order of date, from the stove to the back door, and there was still the whole of the nineties left over, which went under the table.",""],
+["I should say what I do for a living, since it explains how I behaved. I make one language into another for money. Contracts, birth certificates, the occasional crime novel, and a great many machines. The rule is that you don't get involved. A translator is a window. Nobody admires a window that has opinions.",""],
+["So I started at the beginning and worked through them like a job. All the letters were in the same hand, which grew up, hurried, spread out and finally began to shake. All were signed with a single A. Most were almost insultingly dull.",""],
+["\"The beans have failed.\" \"Mother has her cough again.\" \"I saw you hang out the washing on a day when any idiot could tell it would rain.\" \"The new priest sings flat.\" \"Your girl has grown. Is it necessary to dress her in that yellow?\"",""],
+["The girl in yellow was my mother. I had to get up and walk around the yard after that one.",""],
+["It wasn't the things themselves. It was that somebody had been watching. For more than seventy years a person with good eyes and a bad temper had sat on the other side of the river and taken notes on my family: our laundry, our roof, my grandfather's truck, which was, apparently, parked like a fool. In 1973 there is one line that says, \"So the girl has had a girl. It screams.\" I believe that's me.",""],
+["I translated those, in a manner of speaking. I mean I put them into Portuguese in my head, as the writer would have said them over a fence, and at once I lost the thread of my own childhood. The yellow dress had always been a family joke. My mother hated it. My grandmother made her wear it every Sunday, on the porch, facing the river. I had thought it was a lack of taste.",""],
+["My phone rang on Wednesday while I was in 1958. It was Sergio.",""],
+["Sergio is my cousin, the son of my grandmother's son, and the only other heir. He owns a pharmacy in Londrina that has been about to turn the corner since roughly 2015. He is not a bad man. He's a man with three bills in his shirt pocket, who pats them while he talks.",""],
+["\"Have you signed?\" he said. \"The company says we both have to sign.\"",""],
+["\"I've been here two days. I'm clearing the house.\"",""],
+["\"Clear it later. Helena, listen, it's a blessing in disguise, this dam. Who was ever going to buy that place? It's a damp house next to a hen.\"",""],
+["\"Several hens.\"",""],
+["\"Have you found anything? Jewelry? She always kept something.\"",""],
+["I looked at the floor. There were letters as far as the eye could see. \"Old paper,\" I said.",""],
+["\"Burn it,\" said my cousin, cheerfully. \"Heats the house. I'm coming next week.\"",""],
+["\"And don't let the hen woman in,\" he added. \"She'll tell you things.\"",""],
+["\"What things?\"",""],
+["\"I don't know. Things. Old people in a place like that, they've got nothing to do except remember each other wrong.\" He covered the phone and sold somebody some cough syrup. When he came back he sounded tired. \"I need this money by September, Lena. I really do.\"",""],
+["Nobody has called me Lena since my mother. I promised to look at the company's form. It was twelve pages long, and on page four the heirs declared that they knew of no other claim on the property. I knew of none. I put it under the pepper mill.",""],
+["It would be nice to report that I hesitated to mislead him. I didn't. Old paper was an accurate translation. It just wasn't a complete one.",""],
+["On Thursday the hens got into the kitchen. I'd left the back door open to let the smoke out, and I came back from the outhouse to find Odete standing on 1964 and a second hen, Nazaré, carrying off the better part of a February. There followed some minutes that I don't wish to describe. I used a broom. Nazaré went over the table. My coffee went over the dishwasher.",""],
+["Cida arrived in the middle of it. She didn't help. She stood in the doorway with her egg basket on her arm and watched the whole thing with deep professional disappointment, and then she said one short word, and both hens walked out in single file.",""],
+["Then she saw the floor.",""],
+["I've watched a lot of people's faces while they looked at documents. There's a particular expression for a paper you've never seen, and a quite different one for a paper you know. Cida didn't bend down. She didn't ask what they were. She looked at the flowered strips of apron, then at the empty lard can, and she moved her basket from one arm to the other.",""],
+["\"She said she burned them,\" said Cida.",""],
+["She said it to the floor, not to me. Then she seemed to hear herself, and became extremely busy with the eggs, counting six of them onto the table and then counting them again. Six came out both times. Cida has been keeping hens for sixty years and has never, to my knowledge, needed a second count.",""],
+["I made coffee. It seemed the only thing to do, and it gave me time to think of a clever approach. When the cups were on the table I didn't use it. \"Who's A?\"",""],
+["\"A what?\"",""],
+["\"Dona Cida. Who lives across the river, up by the pines?\"",""],
+["\"Nobody.\" She stirred in her sugar, which took a while, because there was a lot of it. \"The German.\"",""],
+["\"Which German?\"",""],
+["\"The only one that's left. Anni. In the old ferry house. She's got a fat dog and she doesn't receive visitors. The company sent a young man and she told him she was dead.\"",""],
+["\"And my grandmother knew her?\"",""],
+["\"Your grandmother wouldn't say her name. When they met at the market, one of them went and looked very hard at onions. Never one word. Not in all my life.\"",""],
+["\"Then how did two hundred letters get from that house to this one? There isn't a single stamp.\"",""],
+["Cida drank her coffee to the bottom. She looked into the cup, where the sugar was, and then she looked at her basket, and I looked at it too. It was an old basket, black at the handle. Among the eggs, half hidden by a cloth, sat a small tin box with a tight lid, the kind that once held throat pastilles.",""],
+["\"I only take eggs,\" she said.",""],
+["\"In a tin?\"",""],
+["\"The tin was never my business. I was eight years old when my mother gave it to me. Eggs over, tin in the bottom. Eggs back, or a jar of something, tin in the bottom. I did it on Fridays for seventy years, in a canoe, in floods, once with a broken wrist, and nobody ever asked me one question about it until you.\"",""],
+["\"And you never looked?\"",""],
+["\"I looked. I can't read that.\" She got up and brushed herself down. \"I can hardly read the other.\"",""],
+["At the door she stopped. \"Some of those, she cried over,\" she said. \"Your grandmother. You won't believe it.\"",""],
+["I didn't. I had seen my grandmother close her thumb in the truck door and merely look annoyed with the truck.",""],
+["The other thing I'd seen her do was burn paper. She burned seed catalogs, old calendars, a Christmas card from the mayor. \"What's read is read,\" she said, and in it went. For seventy years, it now appeared, she had made one exception, every Friday or so, and hidden it under the thing she burned everything else with.",""],
+["That evening I abandoned my method. I stopped going year by year and went hunting for water damage, or whatever it is that tears leave behind. It's a ridiculous way to read an archive, and it worked at once. There was one from the winter of 1951 that had been folded and unfolded so often that it had come apart into four squares.",""],
+["I put the squares together on the table, under the lamp. It was the same round hand, pressed so hard that the pen had gone through the paper in two places. There was no news about beans.",""],
+["\"Das verzeih ich dir nie,\" it said. I will never forgive you for that. \"Not when Mother dies, not when I die. You can keep your mouth shut for a hundred years and I will not forgive what you did.\"",""],
+["Underneath, in the same letter, after a space, as calm as you like, she asked whether my grandmother had any plum jam to spare.",""]
+],
+"words":[
+["rinse aid","abrilhantador","a liquid for dishwashers that helps glasses dry without marks"],
+["pharmacy","farmácia","a store that sells medicine"],
+["heir","herdeiro","a person who receives money or property from someone who has died"],
+["single file","fila indiana","one behind another, in a line"],
+["pastilles","pastilhas","small candies that you suck, often for a sore throat"],
+["archive","arquivo","a collection of old papers kept in order"]
+],
+"quiz":[
+["What upsets Helena about the dull letters?",["They show that someone had been watching her family","They are too badly written for her to understand","They say nothing at all about her grandmother"],"O que incomoda a Helena nas cartas sem graça?",5],
+["How does Helena answer Sergio's question about what she has found?",["With something true that hides the important part","With a detailed description of all the letters","With a promise to burn whatever she finds"],"Como a Helena responde quando o Sergio pergunta o que ela achou?",14],
+["What tells Helena that Cida has seen the letters before?",["She shows no curiosity about what they are","She bends down and reads one of the dates","She starts to cry when she sees the can"],"O que mostra à Helena que a Cida já tinha visto as cartas?",24],
+["What was Cida's part in the correspondence?",["She carried the tin across the river under the eggs","She read the German aloud to Helena's grandmother","She wrote the answers that the grandmother dictated"],"Qual era o papel da Cida na correspondência?",39],
+["What is strange about the letter of 1951?",["It goes from a fierce accusation to a request for jam","It is signed with a full name and a real address","It was written by the grandmother but never sent"],"O que há de estranho na carta de 1951?",48]
+],
+"next":["What do you think Helena's grandmother did that could not be forgiven?","O que você acha que a avó da Helena fez que não podia ser perdoado?"]
+}
 }

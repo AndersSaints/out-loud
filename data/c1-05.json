@@ -1,29 +1,85 @@
 {
 "id":"c1-05",
-"can":[["change the subject smoothly","mudar de assunto com naturalidade"],["get back to a story after being interrupted","voltar a uma história depois de ser interrompido"],["join a fast conversation without sounding rude","entrar numa conversa rápida sem parecer grosseiro"]],
+"voices":{"wa":"leo","fm":"walter"},
+"can":[
+["change the subject smoothly","mudar de assunto com naturalidade"],
+["get back to a story after being interrupted","voltar a uma história depois de ser interrompido"],
+["join a fast conversation without sounding rude","entrar numa conversa rápida sem parecer grosseiro"]
+],
+"first":22,
 "words":[
-["speaking of which","falando nisso","I need a vacation. Speaking of which, how was yours?","used to move to a related subject"],
-["that reminds me","isso me lembra","That reminds me, I have to call the bank.","this makes me think of something else"],
-["as I was saying","como eu ia dizendo","So, as I was saying, the hotel had no water.","used to return to what you were telling"],
-["where was I","onde eu estava mesmo","Sorry, the phone rang. Where was I?","asking what you were talking about"],
-["change the subject","mudar de assunto","Every time I ask about money, he tries to change the subject.","to start talking about something else"],
-["before I forget","antes que eu esqueça","Before I forget, your sister called.","used to say something important right now"],
-["long story short","resumindo (a história)","Long story short, we slept at the airport.","only the main result, without details"],
-["in a nutshell","em poucas palavras, resumindo","In a nutshell, the plan is too expensive.","in very few words"],
-["cut in","interromper, se meter","Can I cut in? Your taxi is waiting.","to interrupt someone who is talking"],
-["digress","fugir do assunto","I love old maps, but I digress.","to move away from the main topic"],
-["tangent","desvio de assunto","The teacher went off on a tangent about his cat.","a sudden move to another subject"],
-["small talk","conversa de elevador, papo leve","At parties I'm bad at small talk about the weather.","light talk about unimportant things"],
-["anecdote","caso, historinha","My uncle has a funny anecdote for every occasion.","a short story about something that happened"],
-["banter","zoação leve, provocação divertida","I love the banter between the two radio hosts.","playful teasing talk"],
-["catch someone up","pôr alguém a par","Sit down and catch me up. What did I miss?","to tell someone the recent news"],
-["fill someone in","pôr alguém a par, contar o que houve","I missed the meeting, so Ana filled me in at lunch.","to give someone the details"],
-["bring up","levantar um assunto","Please don't bring up politics at dinner.","to start talking about a topic"],
-["drift off","se desligar, viajar","The speech was so long that I began to drift off.","to stop paying attention or fall asleep"],
-["chime in","entrar na conversa (para concordar ou completar)","Feel free to chime in if you have an idea.","to add your opinion to a conversation"],
-["hog the conversation","monopolizar a conversa","He tends to hog the conversation and nobody else speaks.","to talk so much that others can't"],
-["you had to be there","só estando lá pra entender","It sounds silly now. I guess you had to be there.","it was funny only if you saw it"],
-["lose my train of thought","perder o fio da meada","If you interrupt me, I lose my train of thought.","to forget what you were about to say"]
+["speaking of which","falando nisso","I need a vacation. Speaking of which, how was yours?","used to move to a related subject","Preciso de férias. Falando nisso, como foram as suas?"],
+["that reminds me","isso me lembra","That reminds me, I have to call the bank.","this makes me think of something else","Isso me lembra que eu tenho que ligar pro banco."],
+["as I was saying","como eu ia dizendo","So, as I was saying, the hotel had no water.","used to return to what you were telling","Então, como eu ia dizendo, o hotel estava sem água."],
+["where was I","onde eu estava mesmo","Sorry, the phone rang. Where was I?","asking what you were talking about","Desculpa, o telefone tocou. Onde eu estava mesmo?"],
+["change the subject","mudar de assunto","Every time I ask about money, he tries to change the subject.","to start talking about something else","Toda vez que eu pergunto sobre dinheiro, ele tenta mudar de assunto."],
+["before I forget","antes que eu esqueça","Before I forget, your sister called.","used to say something important right now","Antes que eu esqueça, sua irmã ligou."],
+["long story short","resumindo (a história)","Long story short, we slept at the airport.","only the main result, without details","Resumindo a história, a gente dormiu no aeroporto."],
+["in a nutshell","em poucas palavras, resumindo","In a nutshell, the plan is too expensive.","in very few words","Em poucas palavras, o plano é caro demais."],
+["cut in","interromper, se meter","Can I cut in? Your taxi is waiting.","to interrupt someone who is talking","Posso interromper? Seu táxi está esperando."],
+["digress","fugir do assunto","I love old maps, but I digress.","to move away from the main topic","Eu amo mapas antigos, mas estou fugindo do assunto."],
+["tangent","desvio de assunto","The teacher went off on a tangent about his cat.","a sudden move to another subject","O professor desviou do assunto e começou a falar do gato dele."],
+["small talk","conversa de elevador, papo leve","At parties I'm bad at small talk about the weather.","light talk about unimportant things","Em festas, eu mando muito mal no papo leve sobre o tempo."],
+["anecdote","caso, historinha","My uncle has a funny anecdote for every occasion.","a short story about something that happened","Meu tio tem um caso engraçado para cada ocasião."],
+["banter","zoação leve, provocação divertida","I love the banter between the two radio hosts.","playful teasing talk","Eu amo as brincadeiras entre os dois apresentadores da rádio."],
+["catch someone up","pôr alguém a par","Sit down and catch me up. What did I miss?","to tell someone the recent news","Senta aí e me põe a par. O que eu perdi?"],
+["fill someone in","pôr alguém a par, contar o que houve","I missed the meeting, so Ana filled me in at lunch.","to give someone the details","Eu perdi a reunião, então a Ana me contou o que houve no almoço."],
+["bring up","levantar um assunto","Please don't bring up politics at dinner.","to start talking about a topic","Por favor, não levante o assunto de política no jantar."],
+["drift off","se desligar, viajar","The speech was so long that I began to drift off.","to stop paying attention or fall asleep","O discurso foi tão longo que comecei a me desligar."],
+["chime in","entrar na conversa (para concordar ou completar)","Feel free to chime in if you have an idea.","to add your opinion to a conversation","Fique à vontade para entrar na conversa se tiver uma ideia."],
+["hog the conversation","monopolizar a conversa","He tends to hog the conversation and nobody else speaks.","to talk so much that others can't","Ele tende a monopolizar a conversa e ninguém mais fala."],
+["you had to be there","só estando lá pra entender","It sounds silly now. I guess you had to be there.","it was funny only if you saw it","Agora parece bobo. Acho que só estando lá pra entender."],
+["lose my train of thought","perder o fio da meada","If you interrupt me, I lose my train of thought.","to forget what you were about to say","Se você me interrompe, eu perco o fio da meada."],
+["make yourself comfortable","fique à vontade","Make yourself comfortable, just not on that chair, it's missing a leg.","relax and feel at home","Fique à vontade, só não nessa cadeira, que está sem uma perna."],
+["cellar","porão","Our neighbor keeps his jars of pickles down in the cellar, in the dark.","a room under a house for storing things","O nosso vizinho guarda os vidros de picles lá embaixo no porão, no escuro."],
+["nanny","babá","The twins have a full-time nanny, and she looks like she needs one herself.","a woman paid to raise children in their home","Os gêmeos têm uma babá em tempo integral, e ela parece estar precisando de uma também."],
+["eagle","águia","Look up, an eagle! No, sorry, it's a plastic bag.","a very large bird that hunts","Olha lá em cima, uma águia! Não, desculpa, é um saco plástico."],
+["refill","encher de novo","Can I refill your glass, or are you hiding from my fig juice?","fill a glass or cup again","Posso encher o seu copo de novo, ou você está fugindo do meu suco de figo?"],
+["wagon","carroça","The farmer brought the pumpkins to the harvest party in a wagon.","a cart pulled by animals or a tractor","O fazendeiro trouxe as abóboras para a festa da colheita numa carroça."],
+["on a side note","mudando um pouco de assunto","The rice is great. On a side note, why is there a chicken in the bathroom?","by the way, about something else","O arroz está ótimo. Mudando um pouco de assunto, por que tem uma galinha no banheiro?"],
+["lounge","sala de estar","Everyone's asleep in the lounge, on the sofa and on each other.","a room for sitting and relaxing","Está todo mundo dormindo na sala de estar, no sofá e uns em cima dos outros."],
+["bedtime","hora de dormir","Daddy, it isn't bedtime if the guests are still awake!","the time a child goes to bed","Papai, não é hora de dormir se as visitas ainda estão acordadas!"],
+["shepherd","pastor de ovelhas","The shepherd counted his sheep twice and fell asleep both times.","a person who looks after sheep","O pastor de ovelhas contou as ovelhas duas vezes e dormiu nas duas."],
+["lap","colo","The cat has chosen your lap, so you can't get up until Friday.","the top of your legs when you sit","O gato escolheu o seu colo, então você só pode levantar na sexta."],
+["pine","pinheiro","We put the picnic table under the old pine, and the needles got in the salad.","a tree with needles","Colocamos a mesa do piquenique debaixo do velho pinheiro, e as agulhas caíram na salada."],
+["while we're on the subject","já que estamos falando nisso","While we're on the subject of soup, who burned my best pot?","since we are talking about this","Já que estamos falando em sopa, quem queimou a minha melhor panela?"],
+["terrace","terraço","Let's eat out on the terrace before the mosquitoes find out.","a flat outdoor area for sitting","Vamos comer lá fora no terraço antes que os mosquitos descubram."],
+["cereal","cereal matinal","My roommate eats cereal for dinner and calls it cooking.","breakfast food eaten with milk","Meu colega de quarto janta cereal matinal e chama isso de cozinhar."],
+["cattle","gado","The road was full of cattle, so lunch started at four.","cows and bulls on a farm","A estrada estava cheia de gado, então o almoço começou às quatro."],
+["hairy","peludo","Something hairy just brushed my ankle under the table!","covered with a lot of hair","Uma coisa peluda encostou no meu tornozelo debaixo da mesa!"],
+["mansion","mansão","It's just a small house, but my uncle calls it his mansion.","a very large, grand house","É só uma casinha, mas meu tio a chama de mansão."],
+["that's a good one","essa foi boa","You made the lasagna yourself? That's a good one, I saw the box.","said about a joke or a clear lie","Você mesmo fez a lasanha? Essa foi boa, eu vi a caixa."],
+["condo","apartamento de condomínio","Their condo has a pool, a gym and a strict rule against singing.","an apartment that you own in a building","O apartamento de condomínio deles tem piscina, academia e uma regra rígida contra cantar."],
+["wheat","trigo","Lucas can't eat wheat, so his birthday cake is made of rice.","a plant used to make flour","O Lucas não pode comer trigo, então o bolo de aniversário dele é de arroz."],
+["worm","minhoca","I found a worm in the lettuce, and he seemed happy there.","a long thin animal without legs","Achei uma minhoca na alface, e ela parecia feliz ali."],
+["tribe","clã","When my mother's whole tribe arrives, we borrow chairs from the church.","a large family group, informally","Quando o clã inteiro da minha mãe chega, pegamos cadeiras emprestadas da igreja."],
+["upside","lado bom","The upside of burning dinner is that we get pizza.","the good part of a bad situation","O lado bom de queimar o jantar é que a gente ganha pizza."],
+["the more the merrier","quanto mais gente, melhor","Bring your cousins too, the more the merrier!","more people make it more fun","Traga os seus primos também, quanto mais gente, melhor!"],
+["fireplace","lareira","It's ninety degrees outside, so why on earth is the fireplace lit?","the place for a fire inside a room","Está fazendo um calorão lá fora, então por que raios a lareira está acesa?"],
+["barrel","barril","The kids found a wooden barrel full of rainwater and jumped right in.","a large round wooden container","As crianças acharam um barril de madeira cheio de água da chuva e pularam dentro."],
+["beast","fera","That little beast has eaten the corner off every cushion we own.","an animal, often a wild or naughty one","Aquela pequena fera comeu o canto de todas as almofadas que a gente tem."],
+["lad","rapaz","A tall lad with flour on his nose opened the door.","a boy or young man","Um rapaz alto com farinha no nariz abriu a porta."],
+["elsewhere","em outro lugar","The kitchen is full, so go and gossip elsewhere!","in another place","A cozinha está cheia, então vá fofocar em outro lugar!"],
+["whip something up","preparar rapidinho","You're hungry? Give me ten minutes and I'll whip something up.","cook something quickly","Está com fome? Me dê dez minutos que eu vou preparar rapidinho alguma coisa."],
+["driveway","entrada da garagem","Whose car is blocking the driveway? The piano movers can't get past.","the short private road up to a house","De quem é o carro bloqueando a entrada da garagem? Os carregadores do piano não conseguem passar."],
+["straw","palha","The children slept on straw in the barn and itched all night.","dry stems left after the harvest","As crianças dormiram na palha do celeiro e se coçaram a noite toda."],
+["hawk","gavião","A hawk has been watching our chickens since lunch.","a bird of prey with very good eyes","Um gavião está de olho nas nossas galinhas desde o almoço."],
+["folk","pessoal, povo","The folk in this village will feed you first and ask your name later.","people, especially from one place","O pessoal deste povoado te dá comida primeiro e pergunta o seu nome depois."],
+["rack","escorredor, suporte","The plates are still on the drying rack, so just grab one.","a frame for holding things","Os pratos ainda estão no escorredor, é só pegar um."],
+["call it a night","encerrar a noite","The candles are out and Grandpa's snoring; let's call it a night.","stop and go home or to bed","As velas apagaram e o vovô está roncando; vamos encerrar a noite."],
+["babysitter","quem cuida das crianças","The babysitter texted: \"The kids are fine. The wall is not.\"","someone who looks after children for a few hours","Quem cuida das crianças mandou mensagem: \"As crianças estão bem. A parede, não.\""],
+["fountain","chafariz","A duck has moved into the fountain in the garden and refuses to leave.","a structure that shoots water into the air","Um pato se mudou para o chafariz do jardim e se recusa a sair."],
+["saint","santo","Your mother has to be a saint to cook for twelve of us.","a very good and patient person","Sua mãe só pode ser uma santa para cozinhar para doze de nós."],
+["sailing","vela (esporte)","Uncle Oscar talked about sailing until we all felt seasick.","traveling on water in a boat with sails","O tio Oscar falou de vela até todo mundo ficar enjoado."],
+["rear","dos fundos","The dog always sneaks in through the rear door.","at the back","O cachorro sempre entra escondido pela porta dos fundos."],
+["see someone out","acompanhar até a porta","My mom says it's rude not to see someone out, so stop waving from the sofa!","walk with a guest to the door","Minha mãe diz que é falta de educação não acompanhar a visita até a porta, então pare de acenar do sofá!"],
+["deck","deque","We were having coffee on the wooden deck when it started to sink.","a wooden floor built outside a house","A gente estava tomando café no deque de madeira quando ele começou a afundar."],
+["trail","trilha","Follow the muddy trail of little footprints and you'll find your son.","a line of marks, or a narrow path","Siga a trilha de pegadinhas de lama e você vai achar o seu filho."],
+["roller","rolo","She's painting the dining room with a roller, around the guests.","a tool that turns, used to paint or flatten","Ela está pintando a sala de jantar com um rolo, em volta das visitas."],
+["suite","suíte","The honeymoon suite turned out to have bunk beds.","a set of rooms in a hotel","A suíte de lua de mel acabou tendo beliches."],
+["rental","de aluguel","It's a rental house, so please don't draw on the walls.","paid for and used for a time","É uma casa de aluguel, então, por favor, não desenhe nas paredes."],
+["get a word in","encaixar uma palavra","My aunts talk so much that I can't get a word in.","manage to say something","Minhas tias falam tanto que eu não consigo encaixar uma palavra."],
+["house-sit for","cuidar da casa de","I'm going to house-sit for the Millers, and their parrot knows my secrets already.","live in someone's house while they are away","Vou cuidar da casa dos Miller, e o papagaio deles já sabe os meus segredos."]
 ],
 "chunks":[
 ["Speaking of which, where's the dessert?","Falando nisso, cadê a sobremesa?"],
@@ -61,12 +117,20 @@
 ["What is Leo trying to do all evening?",["Finish his story about the fish","Explain the meaning of life","Get Arthur to buy new shoes"],""],
 ["What did the cat do?",["It took the fish.","It set off the smoke alarm.","It hid one of Arthur's shoes."],""],
 ["What does the last line suggest?",["The cat is now under Leo's chair.","Leo has hidden the fish in his shoe.","Arthur has finally arrived."],""]
-]},
+]
+},
 "pattern":{
 "name":"Speaking of which..., Anyway..., Going back to...",
 "en":"Good talkers use signals to steer. Speaking of which links a new idea to the last one. Anyway closes a side story. Going back to returns to an earlier point. Without them, a change of subject sounds sudden.",
 "pt":"Essas frases são as setas da conversa. Speaking of which é o \"falando nisso\"; se você disser o assunto, use speaking of sem which: speaking of cats. Anyway funciona como \"enfim\". Depois de going back to vem um substantivo ou verbo com -ing. Em inglês, interromper sem avisar soa mais brusco do que no Brasil, então diga sorry to cut in antes.",
-"table":[["Speaking of which, how's your mom?","Falando nisso, como vai sua mãe?"],["That reminds me of my old school.","Isso me lembra a minha antiga escola."],["Anyway, we got home at three.","Enfim, chegamos em casa às três."],["Going back to your question...","Voltando à sua pergunta..."],["By the way, you left your keys.","A propósito, você esqueceu suas chaves."],["Where was I? Oh, yes.","Onde eu estava? Ah, sim."]],
+"table":[
+["Speaking of which, how's your mom?","Falando nisso, como vai sua mãe?"],
+["That reminds me of my old school.","Isso me lembra a minha antiga escola."],
+["Anyway, we got home at three.","Enfim, chegamos em casa às três."],
+["Going back to your question...","Voltando à sua pergunta..."],
+["By the way, you left your keys.","A propósito, você esqueceu suas chaves."],
+["Where was I? Oh, yes.","Onde eu estava? Ah, sim."]
+],
 "traps":[
 ["Changing of subject, did you eat?","Changing the subject, did you eat?","Change the subject leva the e não leva of."],
 ["This remembers me my childhood.","This reminds me of my childhood.","Remember é você lembrar. Remind someone of é uma coisa fazer alguém lembrar."],
@@ -83,12 +147,150 @@
 ["A dog barked, and there went my train of ___.",["thought","think","thinking of"]],
 ["I was on vacation, so could you fill me ___ on the news?",["in","of","at"]],
 ["To cut a long story ___, we walked home.",["short","little","small"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"It was lovely. Cold, mind you.",
+"en":"Spoken English often adds a second thought. Though at the end means but, said casually. Mind you adds something that balances what you just said. After all gives a reason the listener already knows. Then at the end of a question or answer means so or in that case.",
+"pt":"São os remendos de conversa, o jeito de acrescentar um só que. Though no fim da frase faz o papel do nosso 'mas' ou 'só que', mas vem no final: Nice house. Small, though. Mind you é olha que ou se bem que, e traz o outro lado da história. After all não é afinal de finalmente: é afinal de contas, lembrando um motivo que todo mundo conhece, como em Let him eat, he's a guest after all. Para finalmente, diga in the end. E then no fim é o nosso então.",
+"table":[
+["The soup was great. A bit salty, though.","A sopa estava ótima. Meio salgada, porém."],
+["It was a lovely weekend. Cold, mind you.","Foi um fim de semana ótimo. Olha que fez frio."],
+["Let him have the big chair. It's his house, after all.","Deixe ele ficar com a poltrona. Afinal, a casa é dele."],
+["You're not hungry, then?","Então você não está com fome?"],
+["Okay, we'll call it a night, then.","Tá, então vamos encerrar por hoje."],
+["I love their dog. I wouldn't house-sit for it, mind you.","Adoro o cachorro deles. Se bem que cuidar dele eu não cuidaria."],
+["In the end, we ordered pizza.","No fim, pedimos pizza."]
+],
+"traps":[
+["We waited two hours, and after all the food arrived.","We waited two hours, and in the end the food arrived.","Finalmente é in the end. After all quer dizer afinal de contas."],
+["A: I'm full. B: Though you don't want dessert?","A: I'm full. B: You don't want dessert, then?","Então, numa conclusão, é then. Though quer dizer mas."],
+["The apartment was tiny. Mind you that the view was amazing.","The apartment was tiny. Mind you, the view was amazing.","Nesse sentido, mind you fica solto, entre vírgulas, sem that."]
+],
+"drills":[
+["The trip was exhausting. Worth it, ___.",["though","despite","in spite"]],
+["Don't be too hard on the babysitter. She's only sixteen, ___.",["after all","at last","in the end"]],
+["He's a great cook. ___ you, he never washes a pan.",["Mind","Tell","Say"]],
+["A: I can't stay for coffee. B: You're leaving right now, ___?",["then","than","that"]],
+["We argued about the recipe for an hour, and ___ Grandma's way won.",["in the end","after all of","on the end"]],
+["Lovely fireplace. It doesn't work, mind ___.",["you","your","yours"]],
+["You'd better see her out. She's your guest, after ___.",["all","everything","that"]],
+["The cat scratched me twice. Very cute, ___.",["though","despite","in spite"]],
+["A: There's no cake left. B: I'll have some fruit, ___.",["then","than","so that"]],
+["The suite was huge; there was no hot water, ___ you.",["mind","minding","minded"]],
+["Is it worth ___ a mansion with fourteen cats?",["house-sitting","to house-sit","house-sit"]],
+["I wouldn't say no to a refill, ___.",["though","despite","whereas"]]
+],
+"change":[
+{
+"do":["Join the two ideas: keep the first sentence and end the second with though.","Mantenha a primeira frase e termine a segunda com though."],
+"items":[
+["The house is old, but it's warm.",["The house is old. It's warm, though."]],
+["The dog is huge, but he's gentle.",["The dog is huge. He's gentle, though."]],
+["The pie burned, but it tasted good.",["The pie burned. It tasted good, though."]]
+]
+},
+{
+"do":["Rewrite the reason with after all at the end.","Reescreva o motivo com after all no fim."],
+"items":[
+["Remember that it's her birthday.",["It's her birthday, after all."]],
+["Remember that we're family.",["We're family, after all.","We are family, after all."]],
+["Remember that you invited them.",["You invited them, after all."]]
+]
+}
+],
+"oral":{
+"do":["Admit the good side and add a bad one with mind you: Yes. Expensive, mind you.","Concorde e acrescente o porém com mind you."],
+"items":[
+["Nice kitchen, isn't it? Say it's small.","Yes. Small, mind you.","Sim. Pequena, viu."],
+["Great dinner, wasn't it? Say it was late.","Yes. Late, mind you.","Sim. Tarde, viu."],
+["Lovely terrace, isn't it? Say it's noisy.","Yes. Noisy, mind you.","Sim. Barulhento, viu."],
+["Good coffee, isn't it? Say it's strong.","Yes. Strong, mind you.","Sim. Forte, viu."],
+["Sweet dog, isn't he? Say he's smelly.","Yes. Smelly, mind you.","Sim. Fedidinho, viu."],
+["Cozy lounge, isn't it? Say it's dark.","Yes. Dark, mind you.","Sim. Escura, viu."],
+["Fun party, wasn't it? Say it was long.","Yes. Long, mind you.","Sim. Longa, viu."],
+["Nice rental, isn't it? Say it's damp.","Yes. Damp, mind you.","Sim. Úmida, viu."]
+]
+}
+},
+{
+"name":"And she was like, 'That's not my dog!'",
+"en":"In casual speech, be like and go introduce someone's words or reaction: He was like, No way! In reports and formal stories, use said, claimed for something you doubt, and insisted for something said firmly. Claim and insist often take a that clause, but you can also claim to be something or insist on doing it. You tell someone something, and you say something to someone.",
+"pt":"Falando entre amigos, o inglês faz como o nosso 'aí ele: eu nem acredito'. He was like e she goes introduzem a fala ou a cara que a pessoa fez, e não cabem em texto formal. Em relato sério, use said, claimed (alegou, e você duvida) ou insisted (fez questão de dizer). Depois de claimed e insisted costuma vir that e uma frase: she insisted that she had locked the door. Também se diz claim to be (dizer que é) e insist on mais o verbo com -ing. E lembre: tell pede a pessoa direto, he told me; say não, he said to me.",
+"table":[
+["I opened the cellar, and I was like, 'What is that?'","Abri o porão e fiquei: o que é isso?"],
+["So she goes, 'You fed the wrong animal!'","Aí ela vira e diz: você deu comida pro bicho errado!"],
+["He claimed that the cat had eaten the roast.","Ele alegou que o gato tinha comido o assado."],
+["She insisted that she'd locked the terrace door.","Ela jurou que tinha trancado a porta do terraço."],
+["He claims to know the chef.","Ele diz que conhece o chef."],
+["Grandpa told us he'd once tamed an eagle.","O vovô contou que uma vez tinha domado uma águia."],
+["The neighbor said to me that the noise was unbearable.","O vizinho me disse que o barulho era insuportável."]
+],
+"traps":[
+["My host said me that dinner was at eight.","My host told me that dinner was at eight.","Said não leva a pessoa direto. Com a pessoa, use told me."],
+["The nanny insisted to stay for dinner.","The nanny insisted on staying for dinner.","Insist on mais -ing. Insist to não existe."],
+["The report was like that the pipes were broken.","The report said that the pipes were broken.","Be like é fala informal. Em relato formal use said."]
+],
+"drills":[
+["So I handed him the leash, and he ___ like, 'That's a goat.'",["was","did","has"]],
+["Sam ___ me that the dog hadn't eaten all day. The dog was lying.",["told","said","claimed"]],
+["The guest insisted ___ doing the dishes.",["on","to","for"]],
+["He claims ___ a real shepherd, but he's scared of sheep.",["to be","be","being"]],
+["And then my aunt ___, 'Who finished the cereal?'",["goes","says to be","is going like that"]],
+["A: What did Walter say? B: He ___ that there's an eagle on the number twelve route.",["claims","tells","is like to"]],
+["She ___ to us that she'd never liked the fountain.",["said","told","spoke"]],
+["He insisted that the tortoise ___ moved all week.",["hadn't","didn't had","haven't"]],
+["The house is lovely. The plumbing is ancient, ___ you.",["mind","tell","warn"]],
+["Is there any point in ___ him? He never believes a word I say.",["telling","to tell","tell"]],
+["My cousin told ___ a story about a hawk and a sandwich.",["me","to me","for me"]],
+["We were like, 'Should we call someone?' And Kate ___, 'Call who?'",["goes","go","going"]]
+],
+"change":[
+{
+"do":["Report it formally with He claimed that.","Relate de modo formal com He claimed that."],
+"items":[
+["He was like, 'I've fed the cat.'",["He claimed that he had fed the cat.","He claimed that he fed the cat.","He claimed that he'd fed the cat.","He claimed that he has fed the cat.","He claimed that he's fed the cat."]],
+["He was like, 'I don't snore.'",["He claimed that he didn't snore.","He claimed that he doesn't snore."]],
+["He was like, 'I can cook anything.'",["He claimed that he could cook anything.","He claimed that he can cook anything."]]
+]
+},
+{
+"do":["Tell it casually with She was like.","Conte de modo informal com She was like."],
+"items":[
+["She said, 'That's impossible!'",["She was like, 'That's impossible!'"]],
+["She said, 'You're kidding me!'",["She was like, 'You're kidding me!'"]],
+["She said, 'Not again!'",["She was like, 'Not again!'"]]
+]
+}
+],
+"oral":{
+"do":["Retell the reaction: And I was like, ...","Conte a reação: And I was like, ..."],
+"items":[
+["You saw a snake. Your words: Run!","And I was like, run!","Aí eu: corre!"],
+["The bill arrived. Your words: No way!","And I was like, no way!","Aí eu: nem pensar!"],
+["The dog spoke. Your words: Excuse me?","And I was like, excuse me?","Aí eu: oi?"],
+["The lights went out. Your words: Oh, great.","And I was like, oh, great.","Aí eu: ah, que ótimo."],
+["He asked for money. Your words: Seriously?","And I was like, seriously?","Aí eu: sério?"],
+["She brought twelve cakes. Your words: Wow.","And I was like, wow.","Aí eu: uau."],
+["A duck walked in. Your words: Who invited you?","And I was like, who invited you?","Aí eu: quem te convidou?"],
+["The chef fainted. Your words: Is he okay?","And I was like, is he okay?","Aí eu: ele está bem?"]
+]
+}
+}
+],
 "sound":{
 "name":"The words that shrink",
 "en":"Four very common words lose pieces in fast speech. Actually can sound like \"akshly\", basically like \"basicly\", probably like \"probly\" and literally like \"litrally\". The stress stays at the start of each word.",
 "pt":"Brasileiro costuma pronunciar todas as sílabas: \"ak-tu-a-li\". O falante nativo come algumas. Actually vira \"ékshli\", probably vira \"prábli\", basically vira \"bêisikli\" e literally vira \"lí-tra-li\". Force só a primeira sílaba e passe correndo pelo resto. E atenção: actually quer dizer \"na verdade\", não \"atualmente\".",
-"pairs":[["actually","exactly"],["probably","properly"],["basically","basics"],["literally","literary"],["usually","usual"],["totally","total"]],
+"pairs":[
+["actually","exactly"],
+["probably","properly"],
+["basically","basics"],
+["literally","literary"],
+["usually","usual"],
+["totally","total"]
+],
 "say":["Probably not.","Actually, I'm fine.","It's basically finished.","I literally just got here.","I'd probably have to say that it's actually basically the same."]
 },
 "story":{
@@ -104,11 +306,456 @@
 ["What did Callum do to get the whole story?",["Recorded her alone in a quiet room","Asked his uncle to tell it","Took her back to the island"],""],
 ["What did he notice during the recording?",["She still went off the subject many times.","She had completely forgotten the goat.","She didn't want any tea."],""],
 ["Did he finally learn what the goat did?",["No, she fell asleep just before that part.","Yes, the goat ate the minister's hat.","Yes, but she changed it into a pig."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"story at the table",
+"title":"Who is Duchess?",
+"intro":["Three friends are still at the table after dinner. George tries to tell what happened when he looked after a house. Find out which animal he should have fed.","Três amigos continuam à mesa depois do jantar. O George tenta contar o que aconteceu quando ficou cuidando de uma casa. Descubra que animal ele deveria ter alimentado."],
+"people":{"George":"george","Kate":"kate","Priya":"priya"},
+"before":[
+["house-sit","cuidar de uma casa na ausência dos donos"],
+["salmon","salmão"],
+["lettuce","alface"],
+["tortoise","jabuti, tartaruga terrestre"],
+["get a word in","conseguir falar, encaixar uma frase"]
+],
+"lines":[
+["George","So there I was, house-sitting for the Carters. Huge place. Fireplace, terrace, a driveway you could land a small plane on.",""],
+["Kate","You would know.",""],
+["George","I would. And the night before they flew off, Mrs. Carter says, \"Just feed Duchess twice a day. She's no trouble at all.\" And that's it. That's the briefing.",""],
+["Priya","That's never it. There's always a sheet of paper.",""],
+["George","There was no sheet of paper. So the next morning I walk into the lounge, and there on the sofa is this enormous white cat.",""],
+["Kate","Oh, I love a big cat. On a side note, we had a possum in our roof that was bigger than any cat.",""],
+["Priya","How big?",""],
+["Kate","Like a small suitcase with opinions.",""],
+["George","May I? The cat.",""],
+["George","Lovely. So this cat looks at me as if I'm late. And I think, well, hello, Duchess.",""],
+["Priya","It does sound like a cat's name.",""],
+["George","Thank you! It's exactly a cat's name. So I go to the fridge, and there's a beautiful piece of fresh salmon.",""],
+["Priya","Oh, while we're on the subject of fridges. My aunt had a parrot that could open one.",""],
+["George","Did she.",""],
+["Priya","He only took grapes. He'd eat them on top of the door and drop the stems on whoever came in.",""],
+["Kate","Our possum took a whole mango. Carried it up the wall in its mouth, like a suitcase.",""],
+["Priya","Did yours say thank you?",""],
+["Kate","It hissed. Very ungrateful. We named him Kevin anyway.",""],
+["George","It's impossible to get a word in with you two.",""],
+["George","Anyway. As I was saying. Salmon. She eats it, she climbs into my lap, and we're friends.",""],
+["Kate","Aw.",""],
+["George","Two days later the salmon's gone, so I drive to town and buy more. I even warm it up.",""],
+["Priya","You warmed it.",""],
+["George","She didn't seem to like it cold. By Friday she'd put on a fair bit of weight and I was rather proud of myself.",""],
+["Kate","Did I ever tell you I once looked after a goat?",""],
+["George","Is it a long one?",""],
+["Kate","It ate my passport.",""],
+["George","Your actual passport?",""],
+["Kate","Most of the photo. The man at the border was not amused.",""],
+["George","Then yes, it's a long one, and you can have it after mine. Now. Friday night. There's a scratching noise from the terrace.",""],
+["Priya","A burglar.",""],
+["George","That's what I thought. I grab the poker from the fireplace, I creep to the glass door, I switch on the light.",""],
+["Kate","And?",""],
+["George","A rock.",""],
+["Priya","A rock was scratching.",""],
+["Kate","A rock.",""],
+["George","A large, round rock. So I think, fine, good, it was nothing. And then the rock moved.",""],
+["George","It was slowly crossing the terrace, with a head on the front. And on its back, painted in pink nail polish, the word \"Duchess\".",""],
+["Kate","No!",""],
+["Priya","George. You'd starved a tortoise for a week.",""],
+["George","I thought so too. I nearly died. I ran for lettuce, strawberries, everything. She looked at the plate, looked at me, and yawned.",""],
+["Kate","Because?",""],
+["George","Because she'd been eating the vegetable garden all week. Every last tomato. She hadn't noticed anyone was supposed to be feeding her.",""],
+["Priya","The tomatoes? Weren't the Carters fond of their tomatoes?",""],
+["George","Fond? Mr. Carter had given them names.",""],
+["Priya","So then who was on the sofa?",""],
+["George","I found that out on Sunday, when the man next door knocked. Had I seen a white cat? Answers to Norman. On a strict diet.",""],
+["Kate","Oh, that's a good one.",""],
+["Priya","What did you tell him?",""],
+["George","I said I'd keep an eye out. Norman was behind me at the time, licking a plate.",""],
+["Priya","You didn't.",""],
+["George","For about four seconds. Then Norman said hello.",""],
+["Kate","Right. So, this goat.",""]
+],
+"gist":[
+["What was George's mistake?",["He thought Duchess was a cat.","He gave a tortoise the wrong food.","He let a burglar into the house."],"Qual foi o erro do George?"],
+["What keeps happening while George tells the story?",["His friends interrupt with stories of their own.","His friends fall asleep one after the other.","His friends refuse to believe a word of it."],"O que acontece o tempo todo enquanto o George conta a história?"]
+],
+"detail":[
+["What instructions did Mrs. Carter give?",["Only to feed Duchess twice a day.","To follow a list on the fridge door.","To keep Duchess inside the lounge."],"Que instruções a sra. Carter deu?",0,4],
+["Why did George take the cat for Duchess?",["It was indoors, and the name sounded right for a cat.","It was wearing a collar with the name written on it.","Mrs. Carter had shown him a photo of a white cat."],"Por que o George achou que o gato era a Duchess?",4,11],
+["What did Priya's aunt's parrot do?",["It opened the fridge and took grapes.","It carried a mango up the wall.","It chewed up an important document."],"O que o papagaio da tia da Priya fazia?",12,18],
+["What did George notice by Friday?",["The cat had got heavier.","The salmon had gone bad.","The cat preferred cold food."],"O que o George percebeu até sexta-feira?",19,26],
+["Why wasn't Duchess hungry?",["She had been eating what grew in the garden.","The man next door had been feeding her.","Tortoises can go for weeks without food."],"Por que a Duchess não estava com fome?",36,43],
+["What did the neighbor want?",["To know if George had seen his cat.","To complain about the noise at night.","To ask George to look after his cat."],"O que o vizinho queria?",45,52]
+],
+"catch":[
+[0,"there I was"],
+[5,"had a possum"],
+[19,"As I was"],
+[24,"Did I ever"],
+[42,"she'd been eating"],
+[49,"keep an eye"]
+],
+"fast":[
+[19,"As I was saying","â-zai-uóz-sei-in","As gruda em I, e was é fraco e rápido."],
+[29,"you can have it","iâ-kén-hâ-vit","You e can ficam fracos, e o v de have gruda em it."],
+[49,"keep an eye out","ki-pa-nai-aut","As quatro palavras se ligam: o p passa para an e o n para eye."]
+],
+"talk":[
+["Have you ever looked after a house, a pet or a plant for someone? How did it go?","","I looked after my neighbor's two fish for ten days. All I had to do was give them a little food in the morning. On the third day one of them wasn't moving at all and I panicked, watched videos and nearly bought an identical one. It turned out he was just asleep, with his eyes open. I didn't tell my neighbor, because she would never have left me in charge again.",""],
+["What do you do when you're telling a story and people keep interrupting?","","I used to give up, to be honest. I'd wait for a pause, the pause never came, and the story died. Now I've copied my grandmother's technique. She puts her hand flat on the table, says going back to what I was saying, and looks at the person who interrupted until they stop. It works every time, although you need a certain age to get away with it.",""]
+]
+},
+{
+"kind":"instructions",
+"title":"While Linda's away",
+"intro":["Grace recorded this for the person who is going to look after her friend Linda's house. Find out what she nearly forgot to explain.","A Grace gravou isto para quem vai cuidar da casa da amiga dela, a Linda. Descubra o que ela quase se esqueceu de explicar."],
+"people":{"Grace":"grace"},
+"before":[
+["fireplace","lareira"],
+["fountain","fonte, chafariz"],
+["refill","encher de novo"],
+["cellar","porão, adega"],
+["brick","tijolo"]
+],
+"lines":[
+["Grace","Hello, it's Grace. If you're listening to this, you've got the keys, so thank you, and make yourself comfortable.",""],
+["Grace","Linda wrote you a list, and then she took it to the airport with her, so you're getting me instead.",""],
+["Grace","First, the fireplace. You're welcome to use it, it's lovely. But open the flap before you light anything. The handle's on the left, up inside.",""],
+["Grace","If you forget, the whole lounge fills with smoke and the alarm calls Linda. Who is on a beach. Who will then call me.",""],
+["Grace","It happened to me in May. When Linda rang, I pretended to be asleep.",""],
+["Grace","Second, the fountain in the back garden. It's on a switch by the kitchen door. Turn it off at night.",""],
+["Grace","Linda doesn't care about the electricity, but Mr. Stone next door says the sound of water keeps him getting up.",""],
+["Grace","And if it starts making a sort of coughing noise, it's thirsty. Refill it with the green can. Not the red one. The red one is for the car.",""],
+["Grace","Right. Pickle. Pickle is small, brown and a very fine actress.",""],
+["Grace","She eats at eight in the morning and at six. At five past eight she will come to you looking as if she hasn't seen food since last week.",""],
+["Grace","She'll sit by the bowl. She'll sigh. She might lie down on the floor, facing the cupboard. Stay strong.",""],
+["Grace","There's a board on the fridge. When you've fed her, draw a tick, because if there are two of you, she will do the whole performance twice.",""],
+["Grace","I once fell for it three times in one morning. She had to have a little lie down afterwards, and so did I.",""],
+["Grace","Her walk is after breakfast. She'll stop at the corner and refuse to go further. That's only because the butcher's is the other way.",""],
+["Grace","Plants. The big one by the window likes water on Sundays. The little one on the stairs is plastic. Please stop people watering it.",""],
+["Grace","I know it's plastic because I watered it for a month. It never complained.",""],
+["Grace","The spare bedroom's yours. The heater in there ticks a bit. Kick it gently, low down, on the right, and it'll think again.",""],
+["Grace","The television has three remotes. Only the fat one does anything, and it only does it if you point at the ceiling.",""],
+["Grace","Food. Help yourself to anything that isn't labeled. If it says \"Linda\", leave it. If it says \"Linda, do not touch\", that's her talking to herself.",""],
+["Grace","Bins go out on Monday night. Neighbors are nice. I think that's everything.",""],
+["Grace","Oh. No, it isn't. The cellar. I nearly forgot the cellar, and I mustn't.",""],
+["Grace","If there's thunder and you can't find Pickle, she's down there, behind the old wine barrel, being brave.",""],
+["Grace","Go and get her, by all means. But the cellar door swings shut on its own, and the handle on the inside came off in the autumn.",""],
+["Grace","So before you take a single step down, put the brick in the doorway. It's the brick with the flower painted on it. It lives by the umbrella stand.",""],
+["Grace","I found all this out in January. I was down there for two hours and a quarter, with no signal, until the postman heard me singing.",""],
+["Grace","I sang the whole of my school musical. Twice. I didn't know I still had it in me, and the postman wishes I didn't.",""],
+["Grace","Pickle had a marvelous time. She'd had her breakfast, mind you.",""],
+["Grace","So. Flap, fountain, tick on the board, brick in the door. If anything goes wrong, ring me. Unless you're in the cellar, in which case, sing.",""]
+],
+"gist":[
+["How does Grace come across?",["Warm and funny, having learned things the hard way.","Nervous, sure that something is going to get broken.","Irritated, since she never wanted to do the favor."],"Que impressão a Grace passa?"],
+["What should the listener be most careful about?",["Not getting shut in under the house.","Not giving the dog the wrong food.","Not waking the man next door."],"Com o que o ouvinte deve tomar mais cuidado?"]
+],
+"detail":[
+["Why is Grace giving the instructions herself?",["Linda took the list away with her.","The list was too long to be any use.","The list was eaten by the dog."],"Por que é a Grace que está dando as instruções?",0,4],
+["When does the fountain need filling?",["When it sounds as if it were coughing.","Every night before it is turned off.","Every time the neighbor complains about it."],"Quando é preciso encher a fonte?",5,7],
+["What is the board on the fridge for?",["To show that the dog has already eaten.","To show who is going to walk the dog.","To remind people what the dog can't eat."],"Para que serve o quadro na geladeira?",8,13],
+["What does Grace say about the little plant on the stairs?",["It isn't a real one.","It needs water on Sundays.","It belongs to the neighbor."],"O que a Grace diz sobre a plantinha na escada?",14,19],
+["Why is the brick important?",["It stops a door that can't be opened from inside.","It stops the dog getting down into the cellar.","It holds the barrel where the dog likes to hide."],"Por que o tijolo é importante?",20,23],
+["How did Grace get out in January?",["Someone delivering letters heard her.","She called a friend on her phone.","The dog ran to get the neighbor."],"Como a Grace saiu de lá em janeiro?",24,27]
+],
+"catch":[
+[0,"you've got the"],
+[3,"fills with smoke"],
+[9,"as if she"],
+[12,"fell for it"],
+[22,"swings shut on"],
+[27,"in which case"]
+],
+"fast":[
+[10,"sit by the bowl","sit-bai-dhâ-boul","O t de sit quase não solta antes do b, e the é fraco."],
+[12,"fell for it","fel-fe-rit","For fica fraco, fer, e o r gruda em it."],
+[16,"think again","thin-kâ-guén","O k de think passa para again, e o a é fraco."]
+],
+"talk":[
+["What would somebody need to know to look after your home for a week?","","Quite a lot, actually. The front door has to be pulled while you turn the key, or it won't open. The shower gives you about four minutes of hot water, then it has second thoughts. The cat is allowed on the sofa but not on the table, although she disagrees. And if the woman downstairs offers you cake, take it, because refusing is considered very rude.",""],
+["Do you like staying in other people's houses? Why or why not?","","For a couple of days, yes. I like seeing what people read and what they keep in the kitchen. After that I start to miss my own things. I'm always afraid of breaking something or using the wrong towel, and I can never find the light switches at night. What I really hate is a bathroom door that doesn't lock properly, because then I sing the whole time.",""]
+]
+}
+],
+"reading":{
+"kind":"short story",
+"title":"Under the table",
+"voice":"nina",
+"text":[
+["On Sundays in my grandmother's house, in a town in Minas Gerais where the cattle trucks went past all night, the grown-ups ate at the table and I lived under it. I was seven. From down there a family is mostly feet, and I knew every pair.",""],
+["My mother's sandals arrived first and left last, since she was always getting up for something. Aunt Rosa kicked her shoes off before the rice and searched for them with her toes during coffee. Uncle Paulo wore boots and tapped the left one whenever he had a joke waiting. My grandmother, Vó Lurdes, wore blue slippers with the backs trodden flat, and they hardly ever stopped moving between the table and the wood stove.",""],
+["Each pair had a voice attached, and I could follow the whole meal without seeing one face. I knew that a foot drawn under a chair meant somebody had been hurt, and that two feet planted wide meant money was about to be discussed. I was rarely wrong. The adults believed I was playing with a doll.",""],
+["My grandfather, Vô Tonico, wore nothing at all on his feet. For sixty years he had driven other people's cows along other people's roads, and his feet had come to their own decision about shoes. They rested on the cool floor, wide and cracked and perfectly still.",""],
+["That Sunday he had shoes on.",""],
+["They were black, they squeaked, and they had been polished until I could see my own nose in them. I looked at them for a long time. The last time anyone in the family had polished anything that carefully, there had been a funeral.",""],
+["Above me, things went on as usual, or tried to. \"Sit, sit, make yourself comfortable,\" my grandmother was telling the neighbor, who had only come to return a pan. \"There's plenty. The more the merrier. If it runs out, I'll whip something up.\" The neighbor's sneakers hesitated and gave in.",""],
+["Uncle Paulo started on the one about the bull and the mayor. My mother finished it for him. Aunt Rosa said it wasn't a bull, it was an ox, and my mother was like, \"Who cares what it was,\" and for some minutes nobody could get a word in. All that time the black shoes did not move. Once, my grandfather's hand came down below the cloth and touched his shirt pocket, checking something, and went back up.",""],
+["Grandmother had noticed. I knew because the blue slippers stopped beside his chair and stayed there, which they never did with food on the stove. \"Are you ill, old man?\" she said quietly. \"No.\" \"Are you going somewhere?\" \"No.\" \"Then whose shoes are those?\" There was a pause. \"Mine,\" he said. \"Since Friday.\" The slippers turned slowly and walked away. She didn't ask again, which was worse, mind you. From the stove came a great deal of noise with lids.",""],
+["A little later I heard her over the pots, counting on her fingers all the things that might make a man put on shoes. A doctor. A bank. A woman. At the last one Aunt Rosa laughed so much that she had to be hit on the back, and my grandfather ate his beans without raising his eyes.",""],
+["I was the only one who could have explained, and I had promised. Since March he and I had been meeting behind the chicken house after school. I brought my first-grade copybook. He brought a pencil that he held like a small, difficult animal. I taught him that the A has a roof and the O is surprised. He was a slow pupil and an obedient one, although he would not do homework.",""],
+["When the coconut pudding came, one of the black shoes slid backwards, and then the other. His chair scraped. Uncle Paulo's boot stopped in the middle of a tap. Aunt Rosa found both her shoes at once. \"I have something,\" said my grandfather, and paper rustled.",""],
+["I crawled out from under the cloth. He was standing very straight, holding a card at the full length of his arm. His lips moved once without any sound. My mother opened her mouth to help him, saw my face and closed it again.",""],
+["\"Lur-des,\" he read. It took him a while to get to the end of her own name. \"You have wr... written the lists. You have read the letters. For forty-six years.\" He stopped, and I mouthed the next word, and he shook his head at me, because he meant to do it alone. \"Today I read you one.\"",""],
+["It was a short letter. It took him nearly five minutes. I won't put the rest of it here, since he practiced it for her and not for you. When he sat down, no one said a thing, not even my uncle. My grandmother wiped her hands on her apron for much longer than they needed.",""],
+["Then she took the card, looked it over, and said that he had spelled \"beautiful\" wrong. He said that at least this time the mistake was his own. She told him to take off those ridiculous shoes before he hurt himself. He did, gratefully, and under the table she put one blue slipper on top of his bare foot and left it there while the pudding got warm.",""]
+],
+"before":[
+["slippers","chinelos"],
+["squeaked","rangeram"],
+["pocket","bolso"],
+["copybook","caderno de caligrafia"],
+["apron","avental"],
+["bare","descalço, nu"]
+],
+"gist":[
+["What big moment are the polished shoes preparing us for?",["The grandfather shows that he has learned to read.","The grandfather says that he is leaving the house.","The grandfather reports that a relative has died."],"Para que grande momento os sapatos engraxados preparam o leitor?"],
+["How does the child understand what is going on at lunch?",["By watching feet and listening to voices","By reading notes that people leave around","By asking each adult a question in secret"],"Como a criança entende o que acontece no almoço?"]
+],
+"detail":[
+["Why did the black shoes worry the child?",["They reminded her of how people dress for sad occasions.","They belonged to someone who had just arrived.","They made a noise that would give away her hiding place."],"Por que os sapatos pretos preocuparam a criança?",5],
+["What does the neighbor do?",["Stays for lunch after hesitating a little.","Leaves as soon as the pan has been returned.","Goes to the stove to help cook some more."],"O que o vizinho faz?",6],
+["How does the grandmother show that she is upset after he says the shoes are his?",["She is noisy with the pots and asks nothing more.","She sits down and refuses to serve the pudding.","She asks everyone at the table what they know."],"Como a avó mostra que ficou incomodada?",8],
+["What secret had the child been keeping?",["She had been giving her grandfather lessons.","She had hidden a letter in the chicken house.","She had not been doing her school homework."],"Que segredo a criança guardava?",10],
+["Why did the mother close her mouth again?",["The child's look told her to let him manage.","She did not know the word he was trying to read.","The grandmother signaled that she should leave."],"Por que a mãe fechou a boca de novo?",12],
+["What had the grandmother done for him all those years?",["Dealt with everything that had to be read or written","Bought the food and cooked it on the wood stove","Looked after the cows while he was on the road"],"O que a avó tinha feito por ele todos esses anos?",13],
+["What does the slipper on his foot at the end suggest?",["She is deeply touched, though she doesn't say so.","She is still angry about being kept in the dark.","She wants to stop him from standing up again."],"O que sugere o chinelo sobre o pé dele?",15]
+],
+"truth":[
+["The grandfather usually sat at lunch with nothing on his feet.","","true","The narrator says he wore nothing at all on his feet."],
+["The grandfather did extra exercises at night to learn faster.","","false","He would not do homework."],
+["The neighbor had been invited to lunch a week before.","","false","The neighbor had only come to return a pan."],
+["The narrator became a teacher when she grew up.","","not said","The story tells nothing about her adult job."],
+["The grandmother found a spelling mistake in the letter.","","true","She said he had spelled beautiful wrong."]
+],
+"guess":[
+["trodden flat",1,["pressed down by stepping on them","painted a bright new color","too big for the person"]],
+["gave in",6,["finally agreed","lost patience","walked away"]],
+["rustled",11,["made a soft dry sound","fell to the floor","got completely wet"]],
+["mouthed",13,["formed with her lips without sound","shouted across the room","wrote on a piece of paper"]]
+],
+"talk":[
+["Why do you think the grandfather wanted to do it in front of everybody?","","Perhaps because it had been a private shame for a long time, and he wanted to end it in public. But I also think it was a present, and a present like that deserves an occasion. That's why he put on shoes. If he had read it to her alone in the kitchen, it would have been sweet. Standing up at Sunday lunch, he was telling her that what she'd done all those years had not gone unnoticed.",""],
+["What could you understand about your own family just from their feet?","","Quite a lot, actually. My father walks on his heels, so you hear him from the other end of the apartment, especially when he can't find his keys. My sister never wears two socks of the same color and doesn't care who notices. My mother takes her shoes off at the door and sighs, and that's the sign that nobody should ask her anything for ten minutes. After that she's perfectly friendly again.",""]
+]
+},
+"writing":{
+"kind":"diary",
+"title":["A diary after a family dinner","Um diário depois de um jantar em família"],
+"situation":["Back from a June festival dinner at her aunt's farm, a young woman writes in her diary before she falls asleep.","De volta de um jantar de festa junina no sítio da tia, uma moça escreve no diário antes de pegar no sono."],
+"model":[
+["Start in the moment: where you are and how you feel.","Comece no momento: onde você está e como se sente.","June 24th. We just got back from Aunt Rosa's, and I am so full of corn cake that I'm writing this lying down."],
+["Tell how the evening went, with one comic detail.","Conte como foi a noite, com um detalhe engraçado.","Dinner was supposed to start at seven. It started at nine, mind you, because the bonfire refused to light and three grown men took it as a personal insult. By the time we sat down, Grandpa was already on his story about the flood of 1974, in which the water gets higher every year. Tonight it reached the church clock."],
+["Say who said what.","Conte quem disse o quê.","My cousin Pedro talked about his new job without pausing for breath. He was like, \"They practically can't run the place without me,\" and Aunt Rosa kept refilling his plate, presumably to slow him down."],
+["Notice what was not said.","Repare no que não foi dito.","What nobody mentioned was the empty chair. Uncle Victor has spent every June beside that fire, playing the accordion badly, and this is the first year since he moved to Portugal. At one point Grandma started to say his name, stopped, and asked who wanted more peanuts."],
+["Add a second thought.","Acrescente um segundo pensamento.","On the way out I thought she was being silly, avoiding it like that. Now I'm not so sure. It was a happy table, after all, and perhaps she was simply keeping it that way. I'll call him tomorrow and tell him the music was much better without him. He'll know what I mean."]
+],
+"modelPt":"",
+"phrases":[
+["We just got back from..., and...","Acabamos de voltar de..., e..."],
+["It was supposed to... It..., mind you, because...","Era para... Mas veja bem, ... porque..."],
+["By the time we sat down,...","Quando a gente se sentou, ..."],
+["He was like, \"...\"","Ele ficou tipo: \"...\""],
+["What nobody mentioned was...","O que ninguém mencionou foi..."],
+["At one point,...","Em certo momento, ..."],
+["At the time I thought... Now I'm not so sure.","Na hora eu achei... Agora já não tenho certeza."],
+["It was..., after all.","Afinal de contas, era..."]
+],
+"correct":[
+["We were in twelve at the table.",["There were twelve of us at the table.","We were twelve at the table.","There were twelve people at the table."],"Éramos doze é there were twelve of us, sem in."],
+["My grandma said me to sit down.",["My grandma told me to sit down.","My grandma asked me to sit down."],"Com a pessoa logo depois do verbo, use tell."],
+["First we ate, then we danced, and after all we went home.",["First we ate, then we danced, and in the end we went home.","First we ate, then we danced, and finally we went home.","First we ate, then we danced, and eventually we went home.","First we ate, then we danced, and after that we went home.","First we ate, then we danced, and then we went home.","First we ate, then we danced, and afterwards we went home."],"After all é afinal de contas. Para por fim, use in the end ou finally."],
+["It was a so long dinner.",["It was such a long dinner.","It was a very long dinner.","It was a really long dinner.","It was so long a dinner.","It was a long dinner."],"Antes de a mais adjetivo e substantivo, use such: such a long dinner."],
+["My aunt insisted me to eat more.",["My aunt insisted that I eat more.","My aunt insisted that I should eat more.","My aunt insisted on me eating more.","My aunt insisted on my eating more.","My aunt insisted I eat more.","My aunt insisted I should eat more.","My aunt insisted that I ate more.","My aunt insisted I ate more."],"Insist não aceita pessoa mais to: use insisted that ou insisted on."],
+["I stayed up late with my cousins, what was nice.",["I stayed up late with my cousins, which was nice.","I stayed up late with my cousins, and that was nice.","I stayed up late with my cousins, and it was nice.","I stayed up late with my cousins, and this was nice."],"Para comentar a frase anterior inteira, use which, não what."]
+],
+"change":[
+{
+"do":["Say it with two sentences and put though at the end of the second.","Diga em duas frases e coloque though no fim da segunda."],
+"items":[
+["The food was cold, but it was good.",["The food was cold. It was good, though."]],
+["I was exhausted, but I stayed.",["I was exhausted. I stayed, though."]],
+["It rained, but we ate outside.",["It rained. We ate outside, though."]]
+]
+},
+{
+"do":["Report it in a written style with claimed.","Relate num estilo escrito com claimed."],
+"items":[
+["Grandpa was like, \"The water reached the clock.\"",["Grandpa claimed that the water had reached the clock.","Grandpa claimed the water had reached the clock.","Grandpa claimed that the water reached the clock.","Grandpa claimed the water reached the clock."]],
+["Dad was like, \"I can cook it myself.\"",["Dad claimed that he could cook it himself.","Dad claimed he could cook it himself.","Dad claimed that he can cook it himself.","Dad claimed he can cook it himself."]],
+["Pedro was like, \"I have never been so busy.\"",["Pedro claimed that he had never been so busy.","Pedro claimed he had never been so busy.","Pedro claimed that he has never been so busy.","Pedro claimed he has never been so busy."]]
+]
+}
+],
+"plan":[
+["Which long meal do you remember, and who was there?","De que refeição longa você se lembra, e quem estava lá?"],
+["What did people talk about? Who would not stop?","Sobre o que as pessoas falaram? Quem não parava?"],
+["What did nobody say?","O que ninguém disse?"],
+["What did you think then, and what do you think now?","O que você pensou na hora, e o que pensa agora?"]
+],
+"task":["Write a diary entry about a long holiday meal with family or friends: who said what, what was not said and one second thought.","Escreva uma página de diário sobre uma refeição longa de festa com a família ou os amigos: quem disse o quê, o que não foi dito e um segundo pensamento."],
+"length":[180,250],
+"use":["mind you","was like","At first","though","said"],
+"check":[
+["Does it sound like you talking to yourself, not like a report?","Parece você falando consigo, e não um relatório?"],
+["Can the reader see the table and hear at least one voice?","Dá para ver a mesa e ouvir pelo menos uma voz?"],
+["Is there something that was felt but not said?","Tem alguma coisa que se sentiu mas não se disse?"],
+["Did you change your mind about something by the end?","Você mudou de ideia sobre algo até o fim?"],
+["Are your past tenses in order: had done before did?","Os tempos do passado estão certos: had done para o que aconteceu antes de outra coisa no passado?"]
+],
+"sample":"January 1st, almost three in the morning.\n\nThe fireworks are over, the dishes are not, and I can't sleep. We were fourteen around a table made for eight. Dad had cooked lentils, as he does every year, and insisted that each of us eat a spoonful for luck, including the baby, who firmly declined. My sister's new boyfriend agreed with everything anyone said. Mom asked whether the rice was too salty, and he was like, \"Yes, delicious.\"\n\nThe conversation wandered from the price of bus tickets to Aunt Helen's knee to whether dogs understand calendars. I didn't get a word in until dessert, and by then I'd forgotten what I wanted to say. It was a good evening, though.\n\nJust before midnight everybody made a wish for the year. Dad's was short. He said he'd like to work a bit less, laughed and went to look for his glasses. Nobody followed it up. He has been getting home after ten since August, and on Tuesday he fell asleep with his shoes on.\n\nAt first I thought it was just the sort of thing people say at New Year. Then I noticed that Mom hadn't laughed. I think I'll help him with those dishes in the morning and see if he wants to talk. Mind you, he'll probably talk about lentils.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["A third plate","O terceiro prato"],
+"partner":"priya",
+"name":"Host",
+"place":["You're having dinner with a host family abroad. The host keeps filling your plate.","Você está jantando com uma família anfitriã no exterior. A dona da casa não para de encher o seu prato."],
+"goal":["Refuse more food politely and keep the talk going.","Recuse mais comida com educação e mantenha a conversa."],
+"swap":["Say there is lots of food left, and offer your guest more rice.","Say they barely ate and can have more later. Ask about dinners at home.","Offer a little bit of vegetables, and say such a small amount does not count.","Give up on food, and ask if somebody special is waiting in their country.","Point at your husband's boat. He bought it for a world trip, but it never left.","Say he has planned to leave for nine years, and the cat sleeps inside. Ask about pets.","Say your cat rules the house. Insist on a dessert you made just for them.","Ask what dish they will prepare for your family before going home.","Be delighted, and promise them the first plate, a large one, of course."],
+"turns":[
+["There's plenty left, so don't be shy. Shall I give you a little more rice?","",["Say no politely and praise the food.",""],"Oh, no, thank you. It was delicious, but I honestly couldn't manage another bite.",""],
+["You've hardly eaten! Well, you'll have some later. So, what's dinner like at your house?","",["Describe dinner where you live.",""],"It's pretty noisy. We all talk at once, and you have to fight to get a word in.",""],
+["How interesting. Here, just a spoonful of the vegetables. They don't count.","",["Turn it down again, with a light joke.",""],"You're very kind. Vegetables may not count for you. My stomach's counting, though.",""],
+["All right, all right. Tell me, is there someone special waiting for you back home?","",["Don't answer directly and change the subject.",""],"Ha, that's a long story. Speaking of home, yours is lovely. Have you lived here long?",""],
+["All right, I'll stop prying. See that boat outside? My husband bought it to sail around the world. It's still in the driveway.","",["React and ask a follow-up question.",""],"Really? How long has it been sitting there? Does he still talk about the trip?",""],
+["He's been leaving next summer for nine years. Meanwhile the cat sleeps in it. Do you have any animals yourself?","",["Talk about pets, yours or somebody else's.",""],"We've got a dog. Mind you, he thinks he's a person. He's got his own chair.",""],
+["Well, our cat thinks she owns this house. Now, I made a dessert especially for you. You can't say no.","",["Accept a little, or find a kind way out.",""],"If you made it for me, I'll try a tiny piece. Just make it really tiny, please.",""],
+["Fair enough. And while we're on the subject of food, what will you cook for us before you leave?","",["Offer to make something.",""],"I could whip up some cheese bread. It's easy, and the more the merrier, so invite your neighbors.",""]
+],
+"end":["Wonderful! Then I'll save you the first plate. A big one, naturally.",""]
+},
+{
+"title":["Cattle, cousins and eagles","Gado, primos e águias"],
+"partner":"walter",
+"name":"Walter",
+"place":["On a long bus ride through farm country, the man next to you starts talking.","Numa longa viagem de ônibus pelo campo, o homem ao seu lado começa a falar."],
+"goal":["React, find out where to get off, and ask for some quiet, all politely.","Reaja, descubra onde descer e peça um pouco de sossego, sem ser grosso."],
+"swap":["Point at the cows, mention your grandfather had some, and ask about farm experience.","Say your sister had a goose. She is wonderful, but neither of you can cook.","Say you two flip a coin to choose the cook. You lost: cereal. Then see an eagle.","Say you know the lake, and describe a nice man selling worms from a barrel.","Say they get off after town, at a red barn and pine trees. You once slept past it.","Confirm, then start a story about your sister's goose, named Gerald.","Say Gerald chased the mail carrier up a tree. Then return to the worm barrel.","Joke that you understand hints slowly. Offer to wake them up.","Agree, tell them to sleep well, and joke about dreaming of geese."],
+"turns":[
+["Look at all that cattle. My granddad had cows like that. Ever been on a farm?","",["Answer and add a little detail.",""],"Only once or twice. What I remember most is the smell, and a goose that didn't like me.",""],
+["Farms are full of surprises. My sister kept a goose. She's a saint, my sister, though she can't cook. Mind you, neither can I.","",["React to what he said about his sister.",""],"Ha! So who does the cooking when you two get together?",""],
+["When we get together, we toss a coin for who cooks. Last time I lost, and we had cereal. Oh, look, an eagle!","",["React, then ask where you get off for the lake.",""],"Wow, that's huge. By the way, do you happen to know where I get off for the lake?",""],
+["The lake! I know it well. There's a man there with a barrel of worms. Sells them. Lovely fellow.","",["Bring him back to your question.",""],"He sounds great. But going back to my stop, is it before or after the town?",""],
+["You get off after the town. Big red barn, then a row of pine trees, and you're there. I once slept right past it.","",["Check that you've understood.",""],"So I watch out for the red barn, then the pines. Have I got that right?",""],
+["That's it. Now, as I was saying, my sister's goose. She called it Gerald. You'll like this one.","",["Listen a bit or politely hold him off.",""],"I'd love to hear it. Could you give me the short version, though? My head's a bit heavy.",""],
+["Here it is: Gerald chased the mailman up a tree. That's it. Now, where was I? The barrel!","",["Hint that you need some quiet.",""],"That's a good one. You know, I was up very early, so I might just close my eyes for a while.",""],
+["Say no more. I can take a hint. Well, I can take the second one. Want me to wake you?","",["Accept or refuse his offer and thank him.",""],"That'd be really kind, thanks. Just give me a shout when you see the barn.",""]
+],
+"end":["Will do. Sleep tight. And if you dream about geese, don't blame me.",""]
+}
+],
+"fluency":{
+"questions":[
+["Where's the most comfortable spot in your home?","","The end of the sofa by the window. There's usually a fight for it, and the dog tends to win.",""],
+["What can you whip up when someone turns up hungry?","","Garlic pasta. It takes a quarter of an hour, and people think I've made an effort.",""],
+["Who does the most talking at your family table?","","My aunt. She can tell three stories at once, finish none of them and still leave us in stitches.",""],
+["Are you more of a cat person or a dog person?","","Dog, I think. Cats make me feel I'm staying in their house and haven't paid the rent.",""],
+["How do you let guests know it's time to go?","","I start washing up very loudly. If that fails, I yawn and ask how they're getting home.",""],
+["What did you have for breakfast today?","","Leftover rice and an egg, standing up. I'd love to say fruit and yogurt, but that'd be a lie.",""],
+["If you could add one room to your home, what would it be?","","A room with nothing in it but a lock. Mind you, people would start storing boxes there within a week.",""],
+["Which animal would you least like to find in your kitchen?","","A cow. A mouse you can chase out, but try arguing with a cow about whose kitchen it is.",""]
+],
+"talk":{
+"topic":["The most memorable meal I have ever sat through","A refeição mais marcante da minha vida"],
+"points":[
+["Where it was and who was there","Onde foi e quem estava"],
+["What was on the table","O que havia na mesa"],
+["What went unexpectedly","O que saiu do esperado"],
+["What you remember about the talk","O que você lembra da conversa"]
+],
+"useful":[
+["This was a few years ago, when...","Isso foi há alguns anos, quando..."],
+["Halfway through,...","No meio da refeição,..."],
+["Speaking of which,...","Por falar nisso,..."],
+["The next thing I knew,...","Quando dei por mim,..."],
+["We didn't call it a night until...","Só encerramos a noite quando..."]
+],
+"model":"My name's Mike, and I've driven a truck for thirty of my sixty years. One winter the highway closed because of a storm, and I ended up at a tiny roadside place with eleven strangers. Then the lights went out. The owner, a very tall woman called Rita, said the meat would go bad, so we might as well eat the lot. We ate by candlelight, mind you, with our coats on. There was a judge, two nurses, a man delivering coffins and a very quiet boy with a rabbit. At first nobody could get a word out. Then the coffin man said, 'Well, this is cozy,' and we couldn't stop laughing. Someone played the spoons. The judge told us about the worst mistake he'd ever made. We didn't call it a night until four. In the morning the road opened, and everybody just drove off. I never got a single name, except Rita's and the rabbit's.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"You're telling friends about your weekend and they keep interrupting. Get to the end.","pt":"Você está contando seu fim de semana e os amigos não param de interromper. Chegue ao final.","ask":["So what happened on Saturday? Start from the beginning.","Oh, that reminds me, did I show you my new dog? Sorry, go on.","Wait, I drifted off. Who won?"],"model":"Okay, so on Saturday I went to my cousin's game. Before I forget, she says hi. Anyway, it was raining, and the referee didn't show up. Where was I? Right, no referee. Your dog is very cute, by the way, but let me finish. So my uncle said he'd do it. Long story short, he doesn't know the rules. He kept stopping the game to check them on his phone. You had to be there. To catch you up: rain, no referee, my uncle. And as I was saying, in the last minute he blew the whistle because his mom was calling him. So basically, nobody won, and we all went for pizza."},
-"adult":{"task":"At a work dinner the conversation has gone far from the main point. Bring it back politely.","pt":"Num jantar de trabalho a conversa se perdeu do assunto. Traga de volta com educação.","ask":["Have you tried the bread? It reminds me of my vacation.","Sorry, what were we talking about before that?","Can you give me the short version of your idea?"],"model":"It's delicious, and speaking of vacations, I'd love to hear about yours later. Before I forget, though, we still haven't decided about the spring event. As I was saying before the bread arrived, the hall is free in May, but only if we book it this week. Sorry to cut in on the anecdotes. I'm enjoying them, honestly, and I started one of the tangents myself. In a nutshell, my idea is to make the event smaller: one day instead of two, local speakers and a long lunch, so people have time for small talk. And the best part is that it costs half as much. Feel free to chime in. If you agree, I'll fill the others in tomorrow, and then we can go back to your beach."},
+"teen":{
+"task":"You're telling friends about your weekend and they keep interrupting. Get to the end.",
+"pt":"Você está contando seu fim de semana e os amigos não param de interromper. Chegue ao final.",
+"ask":["So what happened on Saturday? Start from the beginning.","Oh, that reminds me, did I show you my new dog? Sorry, go on.","Wait, I drifted off. Who won?"],
+"model":"Okay, so on Saturday I went to my cousin's game. Before I forget, she says hi. Anyway, it was raining, and the referee didn't show up. Where was I? Right, no referee. Your dog is very cute, by the way, but let me finish. So my uncle said he'd do it. Long story short, he doesn't know the rules. He kept stopping the game to check them on his phone. You had to be there. To catch you up: rain, no referee, my uncle. And as I was saying, in the last minute he blew the whistle because his mom was calling him. So basically, nobody won, and we all went for pizza."
+},
+"adult":{
+"task":"At a work dinner the conversation has gone far from the main point. Bring it back politely.",
+"pt":"Num jantar de trabalho a conversa se perdeu do assunto. Traga de volta com educação.",
+"ask":["Have you tried the bread? It reminds me of my vacation.","Sorry, what were we talking about before that?","Can you give me the short version of your idea?"],
+"model":"It's delicious, and speaking of vacations, I'd love to hear about yours later. Before I forget, though, we still haven't decided about the spring event. As I was saying before the bread arrived, the hall is free in May, but only if we book it this week. Sorry to cut in on the anecdotes. I'm enjoying them, honestly, and I started one of the tangents myself. In a nutshell, my idea is to make the event smaller: one day instead of two, local speakers and a long lunch, so people have time for small talk. And the best part is that it costs half as much. Feel free to chime in. If you agree, I'll fill the others in tomorrow, and then we can go back to your beach."
+},
 "role":["someone trying to finish a story","a friend who interrupts all the time","get to the end of the story without getting angry"]
 },
-"write":["Write a chatty message that catches a friend up on your news.","Escreva uma mensagem descontraída contando as novidades a um amigo.","Hi Jo! Let me catch you up, because a lot has happened. I've finally moved. Long story short, the old apartment had mice and the new one has a neighbor who plays the drums. Speaking of which, can I keep your headphones a bit longer? I might need them. Anyway, the job is going well. That reminds me, I met your old boss at the bus stop. We made small talk for ten minutes and she hogged every second of it. Where was I? Oh yes, before I forget, I'm having a few people over on the sixth. Come and fill me in on your trip. I want every anecdote, tangents included."]
+"write":["Write a chatty message that catches a friend up on your news.","Escreva uma mensagem descontraída contando as novidades a um amigo.","Hi Jo! Let me catch you up, because a lot has happened. I've finally moved. Long story short, the old apartment had mice and the new one has a neighbor who plays the drums. Speaking of which, can I keep your headphones a bit longer? I might need them. Anyway, the job is going well. That reminds me, I met your old boss at the bus stop. We made small talk for ten minutes and she hogged every second of it. Where was I? Oh yes, before I forget, I'm having a few people over on the sixth. Come and fill me in on your trip. I want every anecdote, tangents included."],
+"book":{
+"book":"The Understudy",
+"chapter":"The inside pocket",
+"voice":"grace",
+"sofar":["Ruth has been playing the captain to full houses. In the middle of the night she answered Dot's phone and heard the click of Conrad's tin.","A Ruth vem fazendo o capitão com casa cheia. No meio da noite ela atendeu o celular da Dot e ouviu o clique da latinha do Conrad."],
+"text":[
+["Dot behaved perfectly all the next day. That's what worried me. She bought me breakfast, which she had never done before, and it wasn't the cheap one. She asked if I'd slept well. She didn't mention telephones, dentists or the middle of the night, and neither did I, and we passed each other the butter like two diplomats.",""],
+["I'd more or less decided that I had imagined the click. It could have been a ballpoint pen. It could have been an actual dentist, with an instrument, working very late. People do hear what they want to hear, though why I should want to hear him at a quarter past one was not a question I cared to go into.",""],
+["By Saturday we were in Bright Falls, which has no falls. It has a paper mill, a smell of wet cardboard and a cultural center built in the shape of something, though opinion is divided as to what. Every seat had gone by Friday.",""],
+["Benny had been on the local television, sitting on a sofa, being haunted. Margo had stopped putting on her makeup before six, because she said there was no point in being ready early if people simply didn't come back. And I had learned where my hands went. One goes on the rail of the ferry. The other just waits.",""],
+["My father rang at noon. I took the call on the loading ramp, sitting on a trunk, while Gus went back and forth with lamps.",""],
+["\"There's a detective missing,\" said Dad. He follows the news closely and believes about a third of it. \"Is that your bunch?\"",""],
+["\"That's us.\"",""],
+["\"Who's doing his part?\"",""],
+["I hadn't told him. I'd had four days and a perfectly good phone. \"I am,\" I said.",""],
+["For a while there was only the sound of his radio. Then he was like, \"You? You're the captain?\" and then, \"In a beard?\"",""],
+["\"No beard.\"",""],
+["\"Well, what's the point of that?\"",""],
+["\"A captain with no beard,\" he said, and thought about that. My father sold carpets for thirty-two years, and he likes a thing to be what it says it is. \"Ruthie, is this a proper part, or are you filling in?\"",""],
+["\"I'm filling in.\"",""],
+["\"Till he turns up.\"",""],
+["\"Till he turns up,\" I said.",""],
+["\"Well, don't get used to it,\" said Dad. He meant it kindly. He's been protecting me from disappointment since I was about six, very thoroughly, and I've learned to do it for myself, so it saves him the trouble. When I was at school I was offered the lead in a play and suggested a girl with better hair.",""],
+["After he'd hung up I stayed on the trunk. There's a second half to that story that I don't usually tell. The girl with better hair was terrible. I stood in the wings with the script and mouthed every one of her lines, correctly, and I remember being perfectly happy. Nobody could say I'd done it badly. I hadn't done it.",""],
+["\"Any lines this time?\" he wrote before every first night. I'd always thought of it as our joke. Sitting there, with a splinter from the trunk working its way into my leg, I wondered which of us it was a joke for.",""],
+["\"Stand still,\" said Pilar. We were in the dressing room, and she was taking in the captain's coat for what she called the last time. She'd given up pins and tucks and was going to do it properly, which meant opening the lining.",""],
+["\"Won't he mind?\"",""],
+["I hadn't meant to say it. It just came out, the way you'd ask about the owner of anything you were cutting up. Pilar had the scissors open. The coat lay across her knees like a large sleeping animal.",""],
+["Pilar bit off a thread. \"He's not here,\" she said.",""],
+["It was the nearest anyone had come to saying that he might not be coming back. She didn't look up, and she didn't wait for an answer, and I watched in the mirror as she made a long, neat, permanent seam down the left side. Then she stopped. Her fingers had found something stiff. \"There's a pocket in here,\" she said. \"Down in the lining. I never knew that.\"",""],
+["She pulled out what was in it and laid it on the table among the pins: two bus tickets, a button that didn't match and a small white card. \"Yours now,\" said Pilar. \"I only do cloth.\" She took her scissors and went off to see about Benny's pants.",""],
+["The card was the kind they give you at a desk, so that you can't say later that you weren't told. Dr. S. Amari. Voice Clinic. Then a line filled in by hand: Thursday, October twenty-third, nine o'clock. Please do not sing, shout or whisper before your visit.",""],
+["Or whisper. I read that twice.",""],
+["Then all the little things came and stood in a row. The honey. The lozenges, a tin a day since August. The crossword, the food pushed back across the table because it was hard to swallow. The notebook itself, five months of small square letters from a man who used to talk until the motel clerk turned the lights off.",""],
+["There was the Sunday in September when we had a sing-along on the bus, as we usually do after a good house, and he, who knows every old song there is, had looked out of the window the whole way. There was the afternoon he sent Benny to order his sandwich for him. We had all seen these things. I had written some of them down.",""],
+["And the nights. On stage his voice had been fine, or nearly fine. He'd been saving it, spending nothing all day so as to have two hours' worth at half past seven. We'd thought he was getting grand. Margo had said as much, loudly, on the bus. \"His Highness isn't speaking to us,\" she'd said, and he'd smiled and written something down.",""],
+["I put the card in my own pocket and did the show. It's not an easy thing, to play a man while you're wearing his appointment. When I got to the speech about the daughter, my voice went rough in the middle, and I stopped to find it, and four hundred people leaned forward. Afterwards Margo said it was a clever effect and I should keep it.",""],
+["Between the acts I stood in the wings with my hand over the pocket. It occurred to me that I could give the card to someone else to look after, or put it back where it was and sew it in myself. Then I wouldn't have to do anything about it. I'm extremely good at not having to do anything about things. But the bell went for act two.",""],
+["I didn't go straight to the motel. I went to find Dot in the box office, where she was counting. She counts the money twice and then, if it comes out well, a third time for pleasure. The frog was on the desk. I shut the door behind me and leaned on it, which I'd seen done.",""],
+["\"Eighteen hundred and sixty, eighteen hundred and eighty,\" said Dot. \"Make yourself comfortable. Nineteen hundred. If it's about your pay, Ruth, I've been thinking about it, and I'm still thinking.\"",""],
+["\"It isn't about my pay.\"",""],
+["\"Lovely.\"",""],
+["I'd rehearsed several openings. One of them was very long and began with the importance of trust. In the end the thing that came out was short, and I didn't raise my voice to say it. I put the card down on top of the twenty-dollar bills, where she couldn't avoid reading it.",""],
+["\"How long has he been losing it?\" I said.",""],
+["Dot read the card. Her lips moved. She didn't pick it up. She squared the pile of bills underneath it, gently, so that the card stayed on top, and then she took off her glasses and held them in her lap.",""],
+["\"Who told you?\" she said.",""],
+["\"His coat.\"",""]
+],
+"words":[
+["diplomats","diplomatas","people who are paid to be very polite to other countries"],
+["filling in","quebrando um galho, substituindo","doing somebody else's job for a short time"],
+["turns up","aparece","arrives or is found"],
+["seam","costura","the line where two pieces of cloth are sewn together"],
+["lining","forro","the thin cloth inside a coat"],
+["swallow","engolir","to make food go down your throat"]
+],
+"quiz":[
+["What does Ruth's father want to know about the part?",["Whether it is really hers or only for now","Whether she is being paid more for it","Whether the audience has liked her in it"],"O que o pai da Ruth quer saber sobre o papel?",12],
+["Why was Ruth happy when another girl played the lead at school?",["Nobody could say that Ruth had done it badly","The other girl was her very best friend","Ruth had never wanted to learn the lines"],"Por que a Ruth ficou feliz quando outra menina fez o papel principal na escola?",17],
+["How does Pilar find the card?",["While she is opening the lining of the coat","While she is looking for a lost button","While she is washing the captain's pants"],"Como a Pilar encontra o cartão?",19],
+["Why had Conrad been so quiet during the day?",["He was saving his voice for the evening","He thought he was better than the others","He was angry with Margo about the bus"],"Por que o Conrad andava tão calado durante o dia?",29],
+["How does Dot react to the card?",["She does not deny that she knows about it","She says that she has never seen it before","She gets angry and tears it into pieces"],"Como a Dot reage ao cartão?",38]
+],
+"next":["Why would a manager keep a secret like this? Think of at least one reason.","Por que uma empresária guardaria um segredo desses? Pense em pelo menos um motivo."]
+}
 }

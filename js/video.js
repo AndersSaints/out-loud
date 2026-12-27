@@ -13,7 +13,7 @@ const youtube = () => (api ??= new Promise((resolve, reject) => {
 const SAY = {
   listen: ['Listen to the whole piece.', 'Ouça o trecho inteiro.'],
   with: ['It repeats. Speak at the same time as the voice.', 'Ele se repete. Fale ao mesmo tempo que a voz.'],
-  echo: ['Now you! Say it in the silence, then it plays again.', 'Agora você! Fale no silêncio, depois ele toca de novo.'],
+  echo: ['Now you! Say it during the pause, then it plays again.', 'Agora você! Fale na pausa, depois ele toca de novo.'],
   still: ['The video is not playing. Tap it once.', 'O vídeo está parado. Toque nele uma vez.'],
 };
 

@@ -1,29 +1,83 @@
 {
 "id":"c1-04",
-"can":[["turn down an offer politely and firmly","recusar uma proposta com educação e firmeza"],["use polite distance to soften a request or a refusal","usar um tom mais distante para suavizar um pedido ou uma recusa"],["ask for time before you answer","pedir um tempo antes de responder"]],
+"voices":{"wa":"nina","fm":"sam"},
+"can":[
+["turn down an offer politely and firmly","recusar uma proposta com educação e firmeza"],
+["use polite distance to soften a request or a refusal","usar um tom mais distante para suavizar um pedido ou uma recusa"],
+["ask for time before you answer","pedir um tempo antes de responder"]
+],
+"first":22,
 "words":[
-["decline","recusar","She had to decline the job because it was too far away.","to say no politely"],
-["pass on","recusar, deixar passar","I think I'll pass on dessert tonight.","to choose not to have or do something"],
-["take a rain check","deixar para a próxima","I'm exhausted, so I'll have to take a rain check on dinner.","to say no now but yes another time"],
-["boundary","limite","Not answering work calls on Sunday is a healthy boundary.","a limit that protects your time or feelings"],
-["reluctant","relutante","He was reluctant to lend his car again.","not wanting to do something"],
-["obliged","obrigado (a fazer algo)","Don't feel obliged to come if you're tired.","feeling that you must do something"],
-["commitment","compromisso","I can't join the team. I have another commitment on Fridays.","something you have promised to do"],
-["spread yourself too thin","abraçar o mundo","With two jobs and a course, you'll spread yourself too thin.","to try to do too many things"],
-["have a lot on your plate","estar cheio de coisas pra resolver","Ask someone else. She has a lot on her plate.","to be very busy"],
-["sleep on it","pensar até amanhã","It's a big decision, so sleep on it.","to wait until tomorrow to decide"],
-["I'm afraid","infelizmente, lamento","I'm afraid we're fully booked tonight.","a polite way to give bad news"],
-["no hard feelings","sem ressentimentos","You chose the other team? No hard feelings.","I'm not angry with you"],
-["burn bridges","fechar portas","Leave that job politely. Don't burn bridges.","to destroy a relationship you may need later"],
-["tempting","tentador","The salary is tempting, but the hours are terrible.","making you want to say yes"],
-["considerate","atencioso","It was considerate of you to call before coming.","thinking about other people's needs"],
-["assertive","firme, assertivo","You need to be more assertive and ask for your money back.","saying clearly and calmly what you want"],
-["put someone on the spot","deixar alguém numa saia justa","I don't mean to put you on the spot, but are you coming?","to force someone to answer right away"],
-["push back","contestar, não aceitar de cara","If the deadline is impossible, push back.","to say you disagree or won't accept it"],
-["out of the question","fora de cogitação","A dog in a one-room apartment is out of the question.","impossible, not to be discussed"],
-["draw the line","impor um limite","I'll work late, but I draw the line at weekends.","to say what you will not accept"],
-["on second thought","pensando melhor","I'll have tea. On second thought, make it coffee.","after thinking again"],
-["respectfully","respeitosamente","I respectfully disagree with the last point.","in a polite way that shows respect"]
+["decline","recusar","She had to decline the job because it was too far away.","to say no politely","Ela teve que recusar o emprego porque era longe demais."],
+["pass on","recusar, deixar passar","I think I'll pass on dessert tonight.","to choose not to have or do something","Acho que hoje vou deixar a sobremesa passar."],
+["take a rain check","deixar para a próxima","I'm exhausted, so I'll have to take a rain check on dinner.","to say no now but yes another time","Tô morrendo de cansaço, então o jantar vai ter que ficar para a próxima."],
+["boundary","limite","Not answering work calls on Sunday is a healthy boundary.","a limit that protects your time or feelings","Não atender ligações do trabalho no domingo é um limite saudável."],
+["reluctant","relutante","He was reluctant to lend his car again.","not wanting to do something","Ele estava relutante em emprestar o carro de novo."],
+["obliged","obrigado (a fazer algo)","Don't feel obliged to come if you're tired.","feeling that you must do something","Não se sinta obrigado a vir se estiver com cansaço."],
+["commitment","compromisso","I can't join the team. I have another commitment on Fridays.","something you have promised to do","Não posso entrar no time. Tenho outro compromisso às sextas."],
+["spread yourself too thin","abraçar o mundo","With two jobs and a course, you'll spread yourself too thin.","to try to do too many things","Com dois empregos e um curso, você está querendo abraçar o mundo."],
+["have a lot on your plate","estar cheio de coisas pra resolver","Ask someone else. She has a lot on her plate.","to be very busy","Peça pra outra pessoa. Ela está cheia de coisas pra resolver."],
+["sleep on it","pensar até amanhã","It's a big decision, so sleep on it.","to wait until tomorrow to decide","É uma decisão importante, então pense até amanhã."],
+["I'm afraid","infelizmente, lamento","I'm afraid we're fully booked tonight.","a polite way to give bad news","Infelizmente, estamos lotados hoje à noite."],
+["no hard feelings","sem ressentimentos","You chose the other team? No hard feelings.","I'm not angry with you","Você escolheu o outro time? Sem ressentimentos."],
+["burn bridges","fechar portas","Leave that job politely. Don't burn bridges.","to destroy a relationship you may need later","Saia desse emprego com educação. Não feche portas."],
+["tempting","tentador","The salary is tempting, but the hours are terrible.","making you want to say yes","O salário é tentador, mas o horário é péssimo."],
+["considerate","atencioso","It was considerate of you to call before coming.","thinking about other people's needs","Foi atencioso da sua parte ligar antes de vir."],
+["assertive","firme, assertivo","You need to be more assertive and ask for your money back.","saying clearly and calmly what you want","Você precisa ser mais firme e pedir seu dinheiro de volta."],
+["put someone on the spot","deixar alguém numa saia justa","I don't mean to put you on the spot, but are you coming?","to force someone to answer right away","Não quero te deixar numa saia justa, mas você vem?"],
+["push back","contestar, não aceitar de cara","If the deadline is impossible, push back.","to say you disagree or won't accept it","Se o prazo for impossível, conteste."],
+["out of the question","fora de cogitação","A dog in a one-room apartment is out of the question.","impossible, not to be discussed","Um cachorro num apartamento de um quarto está fora de cogitação."],
+["draw the line","impor um limite","I'll work late, but I draw the line at weekends.","to say what you will not accept","Eu trabalho até tarde, mas imponho um limite nos fins de semana."],
+["on second thought","pensando melhor","I'll have tea. On second thought, make it coffee.","after thinking again","Vou querer um chá. Pensando melhor, pode ser um café."],
+["respectfully","respeitosamente","I respectfully disagree with the last point.","in a polite way that shows respect","Eu respeitosamente discordo do último ponto."],
+["no strings attached","sem pegadinhas","A free phone, no strings attached? There's usually a whole ball of string.","with no hidden conditions","Um celular de graça, sem pegadinhas? Geralmente tem um novelo inteiro."],
+["CEO","diretor-presidente","The CEO of the company still makes his own coffee, badly.","the top boss of a company","O diretor-presidente da empresa ainda faz o próprio café, e mal."],
+["warehouse","galpão","Your sneakers are still in a warehouse, sleeping on a shelf.","a big building where goods are stored","Seus tênis ainda estão num galpão, dormindo numa prateleira."],
+["greedy","ganancioso","Don't be greedy, the sign says one free sample per person!","wanting more than you need","Não seja ganancioso, a placa diz uma amostra grátis por pessoa!"],
+["loyalty","fidelidade","My loyalty to this bakery ends the day they stop making cheese bread.","staying faithful to someone or something","Minha fidelidade a esta padaria acaba no dia em que pararem de fazer pão de queijo."],
+["rejection","recusa","I've framed my first rejection letter from a cereal company.","being told no","Emoldurei minha primeira carta de recusa de uma empresa de cereal."],
+["a free trial","um teste grátis","It started as a free trial, and now I own eleven yoga videos.","a period when you try something without paying","Começou como um teste grátis, e agora tenho onze vídeos de ioga."],
+["enterprise","empreendimento","Selling lemonade in the rain was our first and wettest enterprise.","a business or a brave project","Vender limonada na chuva foi nosso primeiro e mais molhado empreendimento."],
+["shipment","carregamento","We ordered two hundred mugs, but the shipment contains two hundred lids.","goods sent together","Pedimos duzentas canecas, mas o carregamento contém duzentas tampas."],
+["propose","propor","I propose that we split the bill and the leftovers.","suggest formally","Proponho que a gente divida a conta e as sobras."],
+["principle","princípio","I never buy anything from a man at my door; it's a matter of principle.","a rule you live by","Nunca compro nada de um homem na minha porta; é uma questão de princípio."],
+["competitive","competitivo","My aunt is so competitive that she haggles harder when others are watching.","always wanting to win","Minha tia é tão competitiva que pechincha ainda mais quando tem gente olhando."],
+["hard sell","venda insistente","I only asked for socks and got the hard sell on a gold membership.","very pushy selling","Só pedi meias e tive que aguentar uma venda insistente de um plano ouro."],
+["corporation","corporação","A huge corporation wants to buy our tiny taco stand. All three wheels!","a very large company","Uma corporação enorme quer comprar nossa barraquinha de tacos. Com as três rodas!"],
+["shipping","frete","The keychain is one dollar, but the shipping is twelve!","the cost or act of sending goods","O chaveiro custa um dólar, mas o frete é doze!"],
+["scheme","esquema","My cousin has a new scheme to get rich: renting out umbrellas in the desert.","a clever, often doubtful plan","Meu primo tem um novo esquema para ficar rico: alugar guarda-chuva no deserto."],
+["humble","humilde","Welcome to my humble shop, where the chairs are also for sale.","modest, not proud","Bem-vindo à minha humilde loja, onde as cadeiras também estão à venda."],
+["accessories","acessórios","The doll costs ten dollars, and her accessories cost my whole salary.","small extra things that go with something","A boneca custa dez dólares, e os acessórios dela custam meu salário inteiro."],
+["what's the catch","qual é a pegadinha","Dinner for two for a dollar? Okay, what's the catch?","what is the hidden problem","Jantar para dois por um dólar? Tá, qual é a pegadinha?"],
+["executive","executivo","An executive in a gray suit was asking the skate shop owner for advice.","a senior manager","Um executivo de terno cinza estava pedindo conselho ao dono da loja de skate."],
+["carriage","carruagem","The furniture store offers delivery by horse and carriage, for a price.","a vehicle pulled by horses","A loja de móveis oferece entrega de carruagem, por um preço."],
+["joint","conjunto","We opened a joint account to save for a canoe.","shared by two or more people","Abrimos uma conta em conjunto para juntar dinheiro para uma canoa."],
+["desire","vontade","I feel no desire whatsoever to join a gym at this hour.","a strong wish","Não sinto a menor vontade de entrar numa academia a esta hora."],
+["formula","fórmula","The shop's secret formula for success is free cake on Fridays.","a method or recipe that works","A fórmula secreta de sucesso da loja é bolo de graça às sextas."],
+["think something through","pensar bem sobre algo","Never say yes on the spot; if you need to think something through, ask for a day.","consider it carefully before acting","Nunca diga sim na hora; se precisar pensar bem sobre algo, peça um dia."],
+["partnership","sociedade","Our partnership is simple: I bake, and Omar eats the mistakes.","a business shared by two or more","Nossa sociedade é simples: eu asso, e o Omar come os erros."],
+["operator","telefonista","The operator put me on hold and I heard the same flute for an hour.","a person who connects phone calls","A telefonista me colocou na espera e eu ouvi a mesma flauta por uma hora."],
+["stock","estoque","Sorry, we're out of stock; a man just bought all the umbrellas.","goods a shop has ready to sell","Desculpe, estamos sem estoque; um homem acabou de comprar todos os guarda-chuvas."],
+["pursuit","busca","In pursuit of a bargain, my dad crossed the city on three buses.","trying to get something","Em busca de uma pechincha, meu pai atravessou a cidade em três ônibus."],
+["sole","único","My sole reason for joining the club was the free backpack.","only","Meu único motivo para entrar no clube foi a mochila de graça."],
+["stand your ground","não arredar o pé","If he says the receipt doesn't count, stand your ground!","refuse to change your position","Se ele disser que o recibo não vale, não arrede o pé!"],
+["trading","comércio","The trading of stickers is strictly forbidden during math class.","buying, selling or exchanging","O comércio de figurinhas é estritamente proibido na aula de matemática."],
+["boutique","butique","The tiny boutique on the corner sells one dress and three very expensive candles.","a small fashionable shop","A pequena butique da esquina vende um vestido e três velas caríssimas."],
+["sum","quantia","They want a large sum of money for a chair you can't sit on.","an amount of money","Querem uma grande quantia de dinheiro por uma cadeira em que não dá para sentar."],
+["possess","possuir","I possess no talent for bargaining; I offered more than the price.","have or own, formally","Não possuo nenhum talento para pechinchar; ofereci mais que o preço."],
+["prime","nobre","The café has a prime location, right between the school and the bus stop.","the best","O café tem uma localização nobre, bem entre a escola e o ponto de ônibus."],
+["cancel at any time","cancelar quando quiser","You can cancel at any time, provided you can find the button.","stop the contract whenever you like","Você pode cancelar quando quiser, desde que consiga achar o botão."],
+["dealer","revendedor","The car dealer swears an old lady only drove it on Sundays.","a person who buys and sells a product","O revendedor de carros jura que uma velhinha só dirigia aos domingos."],
+["ethic","ética (de trabalho)","Say what you like, my little sister's work ethic is amazing: she sells bracelets at dawn.","a set of values about how to behave","Diga o que quiser, a ética de trabalho da minha irmãzinha é incrível: ela vende pulseiras ao amanhecer."],
+["reputation","reputação","That mechanic has a reputation for finding problems that weren't there.","what people think of you","Aquele mecânico tem a reputação de achar problemas que não existiam."],
+["intense","intenso","The bargaining got so intense that both of them needed a chair.","very strong or serious","A pechincha ficou tão intensa que os dois precisaram de uma cadeira."],
+["associate","colega de trabalho","Let me ask my associate, who is also my mother.","a person you work with","Deixa eu perguntar à minha colega de trabalho, que também é minha mãe."],
+["an offer you can't refuse","uma oferta irrecusável","Wash my bike and I'll let you borrow it: an offer you can't refuse.","a deal too good to say no to","Lave minha bicicleta e eu deixo você usá-la: uma oferta irrecusável."],
+["leadership","liderança","Under her leadership, the club went from two members to two and a half.","the act of leading a group","Sob a liderança dela, o clube passou de dois sócios para dois e meio."],
+["recommendation","recomendação","On the waiter's recommendation, I ordered the only dish they couldn't cook.","advice about what is good","Por recomendação do garçom, pedi o único prato que eles não sabiam fazer."],
+["corporate","empresarial","He wrote his mom a very corporate message: \"Kindly confirm lunch.\"","connected with big companies","Ele escreveu para a mãe uma mensagem bem empresarial: \"Favor confirmar o almoço.\""],
+["opt out","optar por não participar","If you don't want the weekly emails about mattresses, you can opt out.","choose not to take part","Se você não quer os e-mails semanais sobre colchões, pode optar por não participar."],
+["turn down flat","recusar na lata","My boss will turn down flat any plan that involves karaoke.","refuse completely and at once","Meu chefe vai recusar na lata qualquer plano que envolva karaokê."]
 ],
 "chunks":[
 ["That's very kind of you, but no.","Muito gentil da sua parte, mas não."],
@@ -61,12 +115,20 @@
 ["What is Grace's problem at first?",["She is so polite that her no sounds like a yes.","She really wants to sell the name.","She is rude to the buyer."],""],
 ["What almost makes Grace change her mind?",["An offer of twice the money","A box of biscuits","Nina's jacket"],""],
 ["What happens at the end?",["The real buyer arrives early.","The buyer withdraws the offer.","Nina decides to buy the café."],""]
-]},
+]
+},
 "pattern":{
 "name":"I was hoping..., I'd have to say..., I'm afraid...",
 "en":"To sound polite, step back from the sentence. Use the past for a wish you have now (I was hoping), use would (I'd have to say no) or warn that bad news is coming (I'm afraid). The meaning stays clear, but it hurts less.",
 "pt":"I was hoping e I was wondering estão no passado, mas falam de agora, como o nosso \"eu queria\" e \"eu queria saber se\". I'd have to say deixa a resposta menos seca. I'm afraid não é medo: é \"infelizmente\". Use com chefes, clientes e pessoas que você não conhece bem. Com amigos íntimos, pode soar formal demais.",
-"table":[["I was hoping we could talk.","Eu queria ver se a gente podia conversar."],["I was wondering if Friday would suit you.","Queria saber se sexta seria bom para você."],["I'd have to say no.","Eu teria que dizer que não."],["I'm afraid it's too late.","Infelizmente é tarde demais."],["That might be difficult.","Talvez isso seja difícil."],["I'd rather not, if you don't mind.","Prefiro não, se você não se importar."]],
+"table":[
+["I was hoping we could talk.","Eu queria ver se a gente podia conversar."],
+["I was wondering if Friday would suit you.","Queria saber se sexta seria bom para você."],
+["I'd have to say no.","Eu teria que dizer que não."],
+["I'm afraid it's too late.","Infelizmente é tarde demais."],
+["That might be difficult.","Talvez isso seja difícil."],
+["I'd rather not, if you don't mind.","Prefiro não, se você não se importar."]
+],
 "traps":[
 ["I have fear that I can't go.","I'm afraid I can't go.","Para dar uma má notícia com educação, a fórmula é I'm afraid + frase."],
 ["I wanted to know if can you cover for me.","I was wondering if you could cover for me.","Depois de if a ordem é de afirmação: you can ou you could, nunca can you."],
@@ -83,12 +145,150 @@
 ["I'd love ___, but I have a commitment.",["to","for","of"]],
 ["That might ___ a bit awkward.",["be","is","to be"]],
 ["I was wondering whether you ___ free on Friday.",["were","being","be"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I don't object to working late; it's the weekends",
+"en":"When a verb comes after these expressions, it ends in -ing: object to, look forward to, can't help, be worth, have trouble, there's no point in. In object to and look forward to, to is a preposition, so -ing follows it. It's worth trying means trying is a good idea.",
+"pt":"Depois de certas expressões o verbo vai com -ing, e o erro nasce porque o português usa o infinitivo. Object to e look forward to têm um to que é preposição (uma palavrinha que liga), como o nosso a em me oponho a: por isso I object to working. Can't help noticing é não posso deixar de notar. Worth vem com it's ou com a própria coisa: it's worth seeing, the show is worth seeing, nunca worth to see. E ter dificuldade para é have trouble mais -ing, sem to.",
+"table":[
+["I don't object to working late.","Não me oponho a trabalhar até tarde."],
+["I can't help noticing the small print.","Não consigo deixar de reparar nas letras miúdas."],
+["The offer is worth considering.","Vale a pena considerar a oferta."],
+["We had trouble canceling the plan.","Tivemos dificuldade para cancelar o plano."],
+["There's no point in arguing with a salesman.","Não adianta discutir com um vendedor."],
+["I look forward to hearing from you.","Aguardo o seu retorno."],
+["She spent an hour trying to opt out.","Ela passou uma hora tentando cancelar a inscrição."]
+],
+"traps":[
+["I object to pay for something I didn't order.","I object to paying for something I didn't order.","Object to pede -ing, porque esse to é preposição."],
+["It's worth to read the contract twice.","It's worth reading the contract twice.","Depois de worth, o verbo vem sempre com -ing."],
+["I had difficulty to understand the scheme.","I had difficulty understanding the scheme.","Have difficulty e have trouble pedem -ing."]
+],
+"drills":[
+["I strongly object to ___ treated like a number.",["being","be","been"]],
+["Is the free trial worth ___, or will they just charge my card?",["taking","to take","take"]],
+["Grace couldn't help ___ that the buyer had her logo wrong.",["noticing","to notice","notice"]],
+["A: Did you cancel? B: Not yet. I'm having trouble ___ the button.",["finding","to find","find"]],
+["There's no point in ___ to be polite if he won't take no for an answer.",["trying","try","to try"]],
+["We look forward to ___ our partnership with your boutique.",["beginning","begin","be begun"]],
+["George is used to ___ no to salesmen at airports.",["saying","say","said"]],
+["A: He spent the whole lunch ___ me to join his scheme. B: And did you?",["pushing","to push","push"]],
+["The warehouse tour was nowhere ___ as boring as I'd feared.",["near","nearby","next"]],
+["It's no use ___ that nobody warned us. It's right there in the contract.",["complaining","to complain","complain"]],
+["How come Walter's daughter objects to him ___ bus videos at dinner?",["watching","watch","watches"]],
+["The last thing I want is to end up ___ for two subscriptions.",["paying","to pay","pay"]]
+],
+"change":[
+{
+"do":["Rewrite with It's worth.","Reescreva com It's worth."],
+"items":[
+["You should read the small print.",["It's worth reading the small print."]],
+["You should ask about the shipping costs.",["It's worth asking about the shipping costs.","It's worth asking about shipping costs."]],
+["You should think it through.",["It's worth thinking it through.","It's worth thinking through."]]
+]
+},
+{
+"do":["Rewrite with I object to.","Reescreva com I object to."],
+"items":[
+["I hate it that people call me at dinner.",["I object to people calling me at dinner.","I object to being called at dinner."]],
+["I refuse to accept that I have to pay twice.",["I object to paying twice.","I object to having to pay twice."]],
+["I'm against selling the café's name.",["I object to selling the café's name."]]
+]
+}
+],
+"oral":{
+"do":["Say you can't stop doing it: I can't help plus -ing.","Diga que não consegue evitar: I can't help mais -ing."],
+"items":[
+["Why do you read the small print?","I can't help reading it.","Não consigo deixar de ler."],
+["Why do you check the price again?","I can't help checking it.","Não consigo deixar de conferir."],
+["Why do you laugh at his slogans?","I can't help laughing at them.","Não consigo deixar de rir deles."],
+["Why do you buy those accessories?","I can't help buying them.","Não consigo deixar de comprar."],
+["Why do you say yes to everyone?","I can't help saying yes.","Não consigo deixar de dizer sim."],
+["Why do you worry about money?","I can't help worrying about it.","Não consigo deixar de me preocupar."],
+["Why do you argue with salesmen?","I can't help arguing with them.","Não consigo deixar de discutir com eles."],
+["Why do you compare the offers?","I can't help comparing them.","Não consigo deixar de comparar."]
+]
+}
+},
+{
+"name":"In terms of price it's fine, but not at the expense of quality",
+"en":"These phrases set the frame of a negotiation. In terms of says which side of the question you mean. With regard to and as for introduce a topic. On behalf of means speaking for someone. At the expense of means damaging one thing to get another. In exchange for says what you get back.",
+"pt":"São as expressões que dão moldura a uma negociação. In terms of é em termos de, e vai direto ao substantivo. Falando em geral, não leva the: in terms of price. With regard to é com relação a, mais formal que about. On behalf of é em nome de: on behalf of the team. At the expense of é à custa de, em prejuízo de. Cuidado com em função de: in function of não serve; diga because of, para motivo, ou depending on, quando varia conforme alguma coisa.",
+"table":[
+["In terms of price, it's a fair offer.","Em termos de preço, é uma oferta justa."],
+["With regard to shipping, we have a question.","Com relação ao envio, temos uma pergunta."],
+["I'm calling on behalf of my grandmother.","Estou ligando em nome da minha avó."],
+["They grew fast at the expense of their reputation.","Cresceram rápido à custa da própria reputação."],
+["You get a discount in exchange for a review.","Você ganha um desconto em troca de uma avaliação."],
+["The price changes depending on the season.","O preço varia em função da temporada."],
+["As for the free hat, you can keep it.","Quanto ao boné de brinde, pode ficar para você."]
+],
+"traps":[
+["In terms of price is very good.","In terms of price it's very good.","In terms of só apresenta o assunto. A frase ainda precisa de sujeito: it."],
+["The cost changes in function of the distance.","The cost changes depending on the distance.","Em função de, aqui, é depending on."],
+["I'm writing in name of the whole class.","I'm writing on behalf of the whole class.","Em nome de é on behalf of."]
+],
+"drills":[
+["The deal is great in terms ___ money, but what about my weekends?",["of","for","in"]],
+["I'd like to thank you on ___ of everyone at the bike shop.",["behalf","half","benefit"]],
+["They cut costs at the ___ of the people in the warehouse.",["expense","expenses","expensive"]],
+["With regard ___ your proposal, I'm afraid the answer is no.",["to","of","at"]],
+["She wears their jacket in exchange ___ free tickets.",["for","by","of"]],
+["The delivery fee varies ___ on where you live.",["depending","depended","depends"]],
+["A: And ___ for the autograph session? B: That's on Sunday.",["as","so","like"]],
+["The shop is doing well in ___ of sales, but the rent is killing us.",["terms","term","way"]],
+["Is it worth ___ a month of free coffee if they keep my data?",["getting","to get","get"]],
+["The executive spoke ___ behalf of the CEO, who was hiding in the car.",["on","at","by"]],
+["The offer was ___ near as generous as it sounded.",["nowhere","anywhere","no"]],
+["We won't expand if it comes at the expense ___ our principles.",["of","to","for"]]
+],
+"change":[
+{
+"do":["Start with In terms of and one noun from the sentence.","Comece com In terms of e um substantivo da frase."],
+"items":[
+["The bike is excellent if you look at quality.",["In terms of quality, the bike is excellent."]],
+["The plan is weak if you look at safety.",["In terms of safety, the plan is weak."]],
+["The job is perfect if you look at location.",["In terms of location, the job is perfect."]]
+]
+},
+{
+"do":["Rewrite with on behalf of.","Reescreva com on behalf of."],
+"items":[
+["I'm signing this form for my father.",["I'm signing this form on behalf of my father.","I'm signing this form on my father's behalf."]],
+["I'm thanking you for the whole team.",["I'm thanking you on behalf of the whole team.","I'm thanking you on the whole team's behalf."]],
+["She accepted the prize for her school.",["She accepted the prize on behalf of her school.","She accepted the prize on her school's behalf."]]
+]
+}
+],
+"oral":{
+"do":["Refuse with Not at the expense of my ...","Recuse com Not at the expense of my ..."],
+"items":[
+["You'd earn more if you slept less.","Not at the expense of my sleep.","Não à custa do meu sono."],
+["You'd earn more if you gave up your studies.","Not at the expense of my studies.","Não à custa dos meus estudos."],
+["You'd grow faster if you forgot your principles.","Not at the expense of my principles.","Não à custa dos meus princípios."],
+["You'd sell more if you risked your reputation.","Not at the expense of my reputation.","Não à custa da minha reputação."],
+["You'd finish sooner if you skipped your weekends.","Not at the expense of my weekends.","Não à custa dos meus fins de semana."],
+["You'd train more if you ignored your health.","Not at the expense of my health.","Não à custa da minha saúde."],
+["You'd get promoted if you dropped your friends.","Not at the expense of my friends.","Não à custa dos meus amigos."],
+["You'd make more money if you sold your freedom.","Not at the expense of my freedom.","Não à custa da minha liberdade."]
+]
+}
+}
+],
 "sound":{
 "name":"I'd love to, but...",
 "en":"A polite refusal has a melody. Stretch love, let your voice fall and rise a little on to, and pause before but. The d in I'd is tiny but important: it turns a habit into a polite answer.",
 "pt":"I'd love to quer dizer \"eu adoraria\" e I love to quer dizer \"eu adoro\". A diferença é um d quase sem som: encoste a língua atrás dos dentes e siga direto para o l, sem soltar \"di\". Para recusar com gentileza, alongue o love, deixe o to subir um pouquinho e faça uma pausa antes do but. Tom seco e reto parece má vontade.",
-"pairs":[["I'd love to.","I love to."],["I'd like that.","I like that."],["We'd hate to.","We hate to."],["I'd order tea.","I order tea."],["They'd eat more.","They eat more."],["I'd want to help.","I want to help."]],
+"pairs":[
+["I'd love to.","I love to."],
+["I'd like that.","I like that."],
+["We'd hate to.","We hate to."],
+["I'd order tea.","I order tea."],
+["They'd eat more.","They eat more."],
+["I'd want to help.","I want to help."]
+],
 "say":["I'd love to.","I'd love to, but I can't.","I'm afraid I'd have to miss it.","That's so kind, but I'd better not.","I'd love to, but I've got a lot on my plate."]
 },
 "story":{
@@ -104,11 +304,475 @@
 ["What happened the first time she refused?",["The other person accepted it easily.","The other person got very angry.","She changed her mind at once."],""],
 ["How did she behave by the third week?",["She was refusing even nice things.","She had gone back to saying yes.","She was organizing a party."],""],
 ["What did her daughter do?",["Used the same kind of refusal on her","Cried about the school play","Asked her to make forty lunches"],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"advertisement",
+"title":"The Sneaker Box",
+"intro":["You are hearing an advertisement for a shoe club, with a second voice reading the conditions. Find out what you actually get.","Você está ouvindo o anúncio de um clube de tênis, com uma segunda voz lendo as condições. Descubra o que você recebe de verdade."],
+"people":{"Advertiser":"maya","Fast voice":"sam"},
+"before":[
+["sneakers","tênis (calçado)"],
+["free trial","período de teste grátis"],
+["shipping","frete"],
+["warehouse","galpão, depósito"],
+["fee","taxa"]
+],
+"lines":[
+["Advertiser","Picture it. It's a gray Monday, there's a knock at the door, and on your step sits a box. A big, black, beautiful box with a silver ribbon. It's for you.",""],
+["Advertiser","Inside, the sneakers you didn't even know you wanted. This is the Sneaker Box. A new surprise, every single month, chosen by people with outstanding taste who have never met you.",""],
+["Advertiser","No stores, no lines, no difficult decisions. We think, so you don't have to.",""],
+["Advertiser","And your first box is absolutely free!",""],
+["Fast voice","Free refers to the box. Contents, shipping, handling and carriage are charged separately. The box is cardboard.",""],
+["Advertiser","Ha! Isn't he a joker? Join today and start your free trial. No strings attached! Nothing to worry about!",""],
+["Fast voice","Free trial lasts from the moment you sign up until the moment you finish signing up. After that, you're a member for twelve months.",""],
+["Advertiser","Twelve months of joy! Twelve months of exclusive designs you won't find in any boutique.",""],
+["Fast voice","Designs aren't found in any boutique because no boutique would take them.",""],
+["Advertiser","Each pair is inspired by the energy of the street.",""],
+["Fast voice","The street was not consulted.",""],
+["Advertiser","Sorry, what?",""],
+["Fast voice","I'm just reading what's on the card. I don't write these things, I only say them very quickly.",""],
+["Advertiser","Could you read it with a bit more enthusiasm?",""],
+["Fast voice","Enthusiasm is available to premium members.",""],
+["Advertiser","Right. Well. Don't like your shoes? No problem! Send them back.",""],
+["Fast voice","Returns must arrive at our warehouse within three days, unworn, in the original box, at the member's own expense. Our warehouse is in another country.",""],
+["Advertiser","Wait, is that true? Which country is it in?",""],
+["Fast voice","It doesn't say. It says \"a lovely one\".",""],
+["Advertiser","Moving on. We're so sure you'll love it that you can cancel at any time.",""],
+["Fast voice","You may cancel at any time. The cancellation will take effect at a different time.",""],
+["Advertiser","Okay, that's clever. That's really quite nasty. Let's talk about something nice. Every new member gets a second pair at half price!",""],
+["Fast voice","Every first pair consists of one shoe. The second shoe is the second pair.",""],
+["Advertiser","Stop. One shoe? You send people one shoe?",""],
+["Fast voice","The left one. The right one follows next month, subject to availability.",""],
+["Advertiser","Honestly, who on earth would sign up for a thing like this?",""],
+["Fast voice","I did.",""],
+["Advertiser","You did not.",""],
+["Fast voice","In March. I've got five left shoes and one boot. Every day I read this card, hoping somebody will finally ask me what the catch is.",""],
+["Advertiser","Listen. Whoever you are. Why on earth didn't you just opt out?",""],
+["Fast voice","To opt out, members must send a handwritten letter, in blue ink, from the post office nearest to our warehouse.",""],
+["Advertiser","In the lovely country.",""],
+["Fast voice","In the lovely country.",""],
+["Advertiser","That's not a way out. That's a quest.",""],
+["Fast voice","Blue ink, though. They're very firm about the blue. I used black in April.",""],
+["Advertiser","Right. I'm not reading the rest of this. \"Act now, this is an offer you can't refuse.\" You can. Listen to me. You can refuse it.",""],
+["Fast voice","Listeners who refuse the offer may be charged a small refusal fee.",""],
+["Advertiser","No, they may not!",""],
+["Fast voice","No, they may not. I added that one, just now, out of habit. I'm sorry, I've been in this job too long.",""],
+["Advertiser","Please tell me you're getting paid for this, at least?",""],
+["Fast voice","In shoes.",""],
+["Advertiser","Don't tell me.",""],
+["Fast voice","Left ones.",""],
+["Advertiser","Okay. That's enough. We're leaving, both of us. Put that card down and get your coat.",""],
+["Fast voice","I can't. The terms say I have to finish. So. The Sneaker Box. Step into something new. One step at a time, obviously.",""]
+],
+"gist":[
+["What is the advertisement really offering?",["A club that is hard to leave and gives very little.","A generous club with a few reasonable conditions.","A shop that sells used shoes from another country."],"O que o anúncio está oferecendo de verdade?"],
+["What is surprising about the second voice?",["He is one of the club's unhappy members.","He is the person who owns the company.","He is secretly working for another shop."],"O que há de surpreendente na segunda voz?"]
+],
+"detail":[
+["What exactly is free in the first box?",["Only the cardboard box itself.","The shoes, but not the delivery.","The delivery, but not the shoes."],"O que exatamente é grátis na primeira caixa?",0,5],
+["How long is the free trial?",["Only as long as it takes to sign up.","For the whole of the first month.","For twelve months, with no charge."],"Quanto dura o período de teste grátis?",6,12],
+["What makes returning shoes so difficult?",["They have to reach another country in three days.","They have to be handed in at a boutique in person.","They have to be worn for three days before that."],"O que torna a devolução tão difícil?",15,21],
+["What does a new member receive first?",["A single shoe.","Two pairs of shoes.","A pair of boots."],"O que um novo membro recebe primeiro?",22,28],
+["How can a member leave the club?",["By writing by hand from a distant post office.","By calling the warehouse during office hours.","By sending all the shoes back in one box."],"Como um membro pode sair do clube?",29,36],
+["What is the man paid with?",["Shoes for one foot only.","Money for every member.","A free year in the club."],"Com o que o homem é pago?",37,44]
+],
+"catch":[
+[4,"handling and carriage"],
+[16,"at our warehouse"],
+[20,"take effect at"],
+[28,"what the catch is"],
+[38,"I added that"],
+[39,"getting paid for"]
+],
+"fast":[
+[7,"won't find in","uoun-fain-din","O t de won't quase não solta antes do f, e o d de find gruda em in."],
+[19,"cancel at any time","kén-se-lé-ré-ni-taim","Cancel gruda em at, o t vira um r rápido e any se liga logo atrás."],
+[39,"paid for this","pei-fer-dhis","O d de paid quase não solta antes do f, e for é fraco, fer."]
+],
+"talk":[
+["Have you ever signed up for something and then found it hard to get out?","","Yes, an app for learning the piano. The first week was free, no strings attached, or so they said. I'd typed in my mother's card with her permission and forgotten all about it. Two months later she noticed the charges. To cancel, you had to find a tiny gray link, answer a questionnaire and say no to three discounts. I'd barely played a single song.",""],
+["What makes you suspicious when you hear an advertisement?","","The word free, especially when it's said twice. I also get suspicious if somebody tells me I have to act now, because a good offer doesn't usually disappear in ten minutes. And there's the fast voice at the end. If the important conditions are read at a speed that no human can follow, I assume they don't want me to follow them. Then I go and look for the catch.",""]
+]
+},
+{
+"kind":"customer service",
+"title":"Just cancel, please",
+"intro":["Walter phones a streaming company to cancel his plan. The agent has other ideas. Find out what she ends up telling him about herself.","O Walter liga para uma empresa de streaming para cancelar o plano. A atendente tem outras intenções. Descubra o que ela acaba contando a ele sobre si mesma."],
+"people":{"Agent":"kate","Walter":"walter"},
+"before":[
+["cancel","cancelar"],
+["downgrade","mudar para um plano mais barato"],
+["offer","oferta"],
+["shift","turno"],
+["turn down","recusar"]
+],
+"lines":[
+["Agent","Thanks for calling Puzzle Plus, you're talking to Kim. How can I make your day?",""],
+["Walter","Good afternoon, Kim. My name's Walter Quinn, and I'd like to cancel my plan, please.",""],
+["Agent","Oh, no! I'm so sorry to hear that. Can I ask why? Is it the bus videos? I see you've watched a lot of bus videos.",""],
+["Walter","I drive one. In the evenings I like to watch other people's and work out where they've gone wrong.",""],
+["Agent","You've been with us three years. You were one of our first. Did you know that?",""],
+["Walter","I didn't. That's nice. I'd still like to cancel.",""],
+["Agent","So you love us. How about one month completely free while you think it through?",""],
+["Walter","That's very kind of you. No, thank you.",""],
+["Agent","Half price for a year, then. I'm not even supposed to offer that until the third no.",""],
+["Walter","Then I'm sorry to have got it out of you early. No, thank you.",""],
+["Agent","You could downgrade. There's a basic plan with ads, two dollars and fifty cents.",""],
+["Walter","I'm sure it's a good one for somebody.",""],
+["Agent","Pause it? Three months, no charge, cancel whenever you like.",""],
+["Walter","I do appreciate it. I'd still like to cancel.",""],
+["Agent","What if I told you your watch history would be lost forever?",""],
+["Walter","Then I'd have to manage without it.",""],
+["Agent","I can send you a tote bag.",""],
+["Walter","Kim, I'm sure it's a splendid bag. No, thank you.",""],
+["Agent","How do you do that?",""],
+["Walter","Do what?",""],
+["Agent","You've turned me down five times and I feel great about it. I feel like you're on my side.",""],
+["Walter","Well, I am. You've got a job to do.",""],
+["Agent","Can I ask you something that's not on my screen? You can say no. Obviously you can say no, you're a genius at it.",""],
+["Walter","Go ahead. I'm on my break till quarter past.",""],
+["Agent","My manager's asked me to lead the night team. Everyone's saying congratulations. The money's better. And I really, really don't want it.",""],
+["Walter","Why not?",""],
+["Agent","I surf in the mornings. It's the only reason I took an afternoon shift. But she's been so good to me, and I keep saying, \"Let me think about it.\"",""],
+["Walter","How long have you been thinking?",""],
+["Agent","Twenty-three days.",""],
+["Walter","Oh, dear. That's not thinking anymore. That's hiding.",""],
+["Walter","And what happens when you do think about it?",""],
+["Agent","I picture her face. She'll be disappointed. She'll say she was counting on me.",""],
+["Walter","Could be. People get over disappointed. It took my daughter about a week.",""],
+["Agent","What did you say no to?",""],
+["Walter","Her spare room. Lovely room. I like my own kettle.",""],
+["Agent","Okay. So what do I say to her?",""],
+["Walter","You thank her, and you mean it. Then you say no, once. And then you stop talking.",""],
+["Agent","I can't just stop talking. Don't I have to explain?",""],
+["Walter","Every reason you give her is something she can fix. Say it's the hours, and she'll change the hours. Do you want her to fix it?",""],
+["Agent","No. Wow. No, I don't.",""],
+["Walter","Well, there you are.",""],
+["Agent","Right. I'm doing it at five. Mr. Quinn, I've canceled your plan. I haven't even tried the last offer, and I'm not going to, because you'd only be nice about it.",""],
+["Walter","What was the last offer?",""],
+["Agent","Do you care?",""],
+["Walter","I don't. I'm curious. It's not the same.",""],
+["Agent","Six months free and early access to the new series. \"Night Buses of the World\". Forty episodes.",""],
+["Walter","...Forty?",""],
+["Agent","Mr. Quinn.",""],
+["Walter","Do they include the mountain roads?",""],
+["Agent","Say it once, Walter. Say it kindly. Then stop talking.",""],
+["Walter","I'm going to need twenty-three days.",""]
+],
+"gist":[
+["How does Walter refuse the offers?",["Politely and without giving reasons.","Impatiently, asking for a manager.","Unsurely, changing his mind often."],"Como o Walter recusa as ofertas?"],
+["What is the agent's own problem?",["She can't bring herself to turn down a promotion.","She can't sell enough plans to keep her job.","She can't get along with the night team."],"Qual é o problema da própria atendente?"]
+],
+"detail":[
+["Why does Walter watch videos about buses?",["He likes spotting other drivers' mistakes.","He is learning the routes of a new job.","He wants to drive in another country."],"Por que o Walter assiste a vídeos sobre ônibus?",0,7],
+["What does the agent reveal about the half price offer?",["She has offered it earlier than the rules allow.","She can only offer it to people who drive.","She will lose money if Walter accepts it."],"O que a atendente revela sobre a oferta de metade do preço?",8,15],
+["How does the agent feel after all those refusals?",["Good, as if Walter were on her side.","Hurt, as if Walter disliked her.","Tired, as if the call would never end."],"Como a atendente se sente depois de tantas recusas?",18,23],
+["Why doesn't she want to lead the night team?",["It would get in the way of her surfing.","It would pay less than her job now.","It would mean working with her manager."],"Por que ela não quer liderar a equipe da noite?",24,29],
+["Why does Walter advise her not to explain?",["Any reason can be fixed by her manager.","Her manager is too busy to listen to her.","Long explanations sound rude to people."],"Por que o Walter a aconselha a não se explicar?",35,40],
+["What tempts Walter at the end?",["A new series about night buses.","A lower price for the old videos.","A free bag with a picture of a bus."],"O que deixa o Walter tentado no final?",43,50]
+],
+"catch":[
+[2,"you've watched"],
+[9,"got it out of"],
+[18,"How do you do"],
+[27,"have you been"],
+[37,"Don't I have to"],
+[42,"What was the"]
+],
+"fast":[
+[9,"got it out of you","gó-ri-raut-âv-iâ","Os dois t entre vogais viram um r rápido, e of you fica bem fraco."],
+[18,"How do you do that","hau-dâ-iâ-du-dhét","O primeiro do e o you são fracos. O segundo do é forte."],
+[36,"stop talking","stóp-tó-king","O p de stop fecha os lábios e já passa para o t, sem vogal no meio."]
+],
+"talk":[
+["Is it hard for you to say no? Give an example.","","It's awfully hard. Last month a neighbor asked me to help her carry a few boxes, which was fine, and then to paint her hall, and then to wait in for her new fridge. I said yes to everything with a smile. By the end of the week I was practically living there. What I should have said was that I could do the boxes, period. Next time I'll say it once and close my mouth.",""],
+["How do you react when somebody keeps insisting after you've said no?","","At first I smile and repeat it, but by the third time I start inventing reasons, and that's a mistake, because they have an answer for each one. If it's a salesperson in the street, I just keep walking and say no, thank you, without stopping. With my friends it's trickier. I usually give in, and then I'm in a terrible mood all evening, which isn't fair to them.",""]
+]
+}
+],
+"reading":{
+"kind":"email",
+"title":"We've been watching you (in a good way)",
+"voice":"sam",
+"head":[
+["From","Ashley, Athlete Family Team, Northpeak"],
+["Subject","Nick, this is your moment"]
+],
+"text":[
+["Hi Nick,",""],
+["First of all, how are you? How's that knee? We saw the bandage in your last video and the whole team winced. We hope you're taking it easy, because the world needs you on that board! But not too easy, haha.",""],
+["I'll get straight to it, because I know you'd rather be skating than reading email. Someone on our team sent around your clip from the Riverside steps, and the whole office stopped working. That landing! The way you just got up and tried it again! We've seen a lot of young skaters, and very few have that kind of presence.",""],
+["At Northpeak we don't simply sell shoes and boards. We're a family, and families grow together. That's why we'd love to invite you to become a Northpeak Ambassador. This isn't something we offer to just anyone. In fact, we only open the program to skaters we truly believe in.",""],
+["I still remember my own first sponsor. I was nineteen and I cried in the car. I'm not saying you'll cry. I'm saying it's okay if you do. This is the moment when somebody finally looks at all those hours in the parking lot and says, \"We see you.\" Well, Nick, we see you. We've seen all sixty-two of your videos, some of them twice.",""],
+["As part of the family, you'll enjoy the freedom to be completely yourself on camera, in head-to-toe Northpeak, three times a week, following the short creative guide we send each Monday. Most guides run to about six pages. You know your style best, so within those pages the choices are entirely yours.",""],
+["You'll also receive our Welcome Box, worth $90, at the special family price of just $54, plus shipping. It includes two shirts, a cap and more stickers than any human needs. New boxes follow every season, automatically, so you never have to worry about remembering to order one.",""],
+["We'll also ask you to bring the Northpeak energy into real life. That means two store appearances a month, on Saturdays, demonstrating tricks, greeting customers and helping them discover our accessories. Think of it as hanging out, with a schedule. Should an appearance clash with a competition or an exam, just let us know six weeks ahead and we'll do our best to consider it.",""],
+["We want you to focus on what you love, without the distraction of other brands knocking at your door. So while you're with us, you simply won't wear, mention or appear beside anyone else's gear. That includes your local shop's shirt. We're sure they'll understand. They've had you long enough!",""],
+["Money? We'll be honest with you, because honesty is one of our principles. Ambassadors aren't paid. What you get is something money can't buy: exposure. Your best clips may appear on our worldwide channels. To make that easy, everything you film during the program becomes ours to use, in any way, anywhere, with no end date. It's one less thing for you to manage.",""],
+["Every year we also gather our ambassadors at Summer Camp on the coast, which is frankly the highlight of the job. Spots go to the most active members of the family. Travel and accommodation are arranged by each skater, which people tell us is a great way to learn independence.",""],
+["Then there's your reputation, which matters to us as much as it does to you. Ambassadors stay positive about Northpeak at all times, online and off. If a shoe falls apart, don't post about it. Tell us privately, like you would with any family member. We'll listen, and we'll send you a new pair at the ambassador discount.",""],
+["The program lasts twelve months and renews by itself, because good things shouldn't stop just when they're getting started. Northpeak may end it at any time. Should you wish to leave, we'd ask for ninety days' written notice before the renewal date, by regular mail, to our head office. Few people ever want to, so we've never needed anything faster.",""],
+["So what's the catch? We get that question a lot, and we love it. There isn't one. There are some expectations, all of them set out in the attached agreement, which is twenty-two pages long and mostly formatting. You don't need to read it tonight. You just need to sign page twenty-two by Friday, since we have only one place left in your area and another skater is very interested.",""],
+["One more thing. I see from your profile that you're fifteen. A parent or guardian will need to sign as well. Some of our ambassadors like to surprise their families by getting everything filled in first, so that Mom or Dad only has to add a name at the bottom. Whatever works for you!",""],
+["I can already hear some people saying you should think it through, talk to a lawyer, sleep on it. Of course! We love careful thinkers. We'd just hate to see you think so carefully that the opportunity rolls on to somebody else. The best skaters we know didn't get there by hesitating at the top of the stairs.",""],
+["I can't wait to welcome you home.",""],
+["Ride on,",""],
+["Ashley",""],
+["P.S. Keep that green board out of your next video, would you? I know it's from your grandfather, but the logo on it belongs to a competitor.",""],
+["P.P.S. Automatic note from our mail system: this message was prepared with template 7, \"Young Talent, Unpaid\". Recipients in this batch: 400. Places available in your area: unlimited.",""]
+],
+"before":[
+["gear","equipamento"],
+["exposure","visibilidade"],
+["renews","se renova"],
+["written notice","aviso por escrito"],
+["guardian","responsável legal"],
+["competitor","concorrente"]
+],
+"gist":[
+["What is the email really asking Nick to do?",["Work for the company for free and accept strict rules","Join a team that will pay him to travel and compete","Try some free products and say what he thinks of them"],"O que o e-mail está realmente pedindo ao Nick?"],
+["How does the writer usually present the obligations?",["As if they were favors or advantages for him","As serious legal duties he should study","As rules that will be discussed later with him"],"Como a pessoa que escreve costuma apresentar as obrigações?"]
+],
+"detail":[
+["How free would Nick be in his videos?",["Only as free as a weekly set of instructions allows","Completely free, as long as he posts three times","Free to choose his clothes but not his tricks"],"Quanta liberdade o Nick teria nos vídeos?",5],
+["What does Nick have to do to get the Welcome Box?",["Pay for it, even though it is called a welcome","Post his first video wearing his own clothes","Ask for it again at the start of every season"],"O que o Nick precisa fazer para receber a caixa?",6],
+["What would happen with his local shop?",["He would have to stop representing it.","He would be asked to bring it new customers.","He could support it outside Northpeak videos."],"O que aconteceria com a loja do bairro?",8],
+["What happens to a clip Nick films during the program if he leaves later?",["The company can still go on using it.","It goes back to him after ninety days.","It can only be used with his permission."],"O que acontece com um vídeo se o Nick sair depois?",9],
+["Why would leaving the program be awkward?",["It requires a letter sent well before a certain date.","It is only possible after the company agrees to it.","It means paying back the price of every box received."],"Por que seria complicado sair do programa?",12],
+["What does the writer hint about Nick's parents?",["He could prepare everything before they look closely.","They must read all the pages before he sees them.","They are not needed because he is old enough."],"O que o texto insinua sobre os pais do Nick?",14],
+["What does the last note reveal?",["The claim that the offer was special and limited is false.","Ashley wrote the message late and forgot to check it.","Nick was chosen from a group of four hundred applicants."],"O que a última nota revela?",20]
+],
+"truth":[
+["Nick would have to post videos at least once a week.","","true","He would appear on camera three times a week."],
+["The company offers Nick a small fee for each clip.","","false","The email says ambassadors aren't paid."],
+["Nick has already broken the green board.","","not said","We only learn that his grandfather gave it to him and that it shows a rival logo."],
+["Summer Camp travel is paid for by Northpeak.","","false","Each skater arranges travel and accommodation."],
+["Northpeak can finish the agreement whenever it likes.","","true","The email says Northpeak may end it at any time."]
+],
+"guess":[
+["head-to-toe",5,["completely dressed in something","standing up straight and still","moving as fast as possible"]],
+["run to",5,["have a length of","be in a hurry for","cost the same as"]],
+["set out",13,["explained in writing","left outside","canceled in advance"]],
+["batch",20,["a group handled at the same time","a list of complaints","a box of free products"]]
+],
+"talk":[
+["What would you say to Nick if he showed you this email?","","I'd tell him it's great that someone noticed his skating, and then I'd ask him to read it again with a pencil. Every time it says family or freedom, he should underline what he actually has to do. After that I'd ask who pays for what, and what happens if he wants to stop. And he should definitely show his parents all twenty-two pages, not just the last one.",""],
+["Is there any situation in which working for exposure is worth it?","","Maybe, if it's short, you can leave whenever you like, and what you make stays yours. A friend of mine played guitar for free at a neighborhood festival, and afterwards two people asked her for lessons. That was a fair exchange. What I wouldn't accept is a contract that takes your time and your work and gives a company the right to keep them forever. Exposure doesn't pay for the bus.",""]
+]
+},
+"writing":{
+"kind":"application",
+"title":["An application for a volunteer program","Uma candidatura a um programa de voluntariado"],
+"situation":["Camila, a nursing student, applies for a place in a program that protects sea turtles in Bahia.","A Camila, estudante de enfermagem, se candidata a uma vaga num programa que protege tartarugas marinhas na Bahia."],
+"model":[
+["Say what you are applying for and how you heard of it.","Diga a que você está se candidatando e como ficou sabendo.","Dear Ms. Parker, I would like to apply for a place in your summer volunteer program for the protection of sea turtles, which I heard about from a former participant."],
+["Present your experience honestly.","Apresente a sua experiência com honestidade.","I am twenty and in my second year of a nursing course. In terms of experience, I cannot claim to know much about turtles. I have, however, spent two years helping at a day care center, so I am used to small, determined creatures that set off in the wrong direction."],
+["Say what you can offer.","Diga o que você pode oferecer.","I speak Portuguese and reasonably good English, and I would be glad to explain the beach rules to foreign visitors. I do not object to getting up before dawn, carrying equipment or cleaning tanks, and I am a patient counter of eggs."],
+["State one limit politely and offer something in return.","Coloque um limite com educação e ofereça algo em troca.","There is one limit I should mention now rather than later. I have an online exam on the afternoon of January 15, so I would be unable to work that day. I would be happy to take two extra shifts in exchange."],
+["Close formally.","Encerre formalmente.","I attach a reference from my supervisor and would welcome the chance to talk by phone or video. Thank you for considering my application. I look forward to hearing from you. Sincerely, Camila Silva"]
+],
+"modelPt":"",
+"phrases":[
+["I would like to apply for a place in...","Gostaria de me candidatar a uma vaga em..."],
+["In terms of experience,...","Em termos de experiência, ..."],
+["I am used to...","Estou acostumado(a) a..."],
+["I would be glad to...","Eu teria o maior prazer em..."],
+["I do not object to...","Não me importo de..."],
+["There is one limit I should mention:...","Há um limite que preciso mencionar: ..."],
+["I would be unable to..., but I would be happy to...","Eu não poderia..., mas teria prazer em..."],
+["I look forward to hearing from you.","Aguardo o seu retorno."]
+],
+"correct":[
+["I am writing for apply for a place.",["I am writing to apply for a place."],"Para dizer a finalidade, use to e o verbo, não for."],
+["I have twenty years old.",["I am twenty years old.","I am twenty."],"Idade em inglês se diz com o verbo be."],
+["I am graduated in biology.",["I have a degree in biology.","I graduated in biology.","I am a biology graduate.","I have graduated in biology.","I am a graduate in biology."],"Não existe I am graduated in. Use I have a degree in ou I graduated in."],
+["I can assist the meetings on Fridays.",["I can attend the meetings on Fridays.","I can go to the meetings on Fridays.","I can attend meetings on Fridays.","I can go to meetings on Fridays.","I can join the meetings on Fridays.","I can join meetings on Fridays.","I can participate in the meetings on Fridays.","I can participate in meetings on Fridays.","I can take part in the meetings on Fridays.","I can take part in meetings on Fridays."],"Assist é ajudar. Assistir a uma reunião é attend."],
+["I don't object to work early.",["I don't object to working early."],"Em object to, o to é preposição: vem -ing depois."],
+["I look forward to hear from you.",["I look forward to hearing from you."],"Look forward to pede o verbo com -ing."]
+],
+"change":[
+{
+"do":["Make it formal enough for an application.","Deixe formal o bastante para uma candidatura."],
+"items":[
+["I want to apply for a place.",["I would like to apply for a place.","I wish to apply for a place."]],
+["Can't wait to hear from you!",["I look forward to hearing from you.","I am looking forward to hearing from you."]],
+["I can't work on Mondays.",["I am unable to work on Mondays.","I would be unable to work on Mondays.","I am not able to work on Mondays.","I am not available to work on Mondays.","I would not be able to work on Mondays.","I am unavailable on Mondays.","I am unavailable to work on Mondays."]]
+]
+},
+{
+"do":["Start with I don't object to.","Comece com I don't object to."],
+"items":[
+["It's no problem for me to get up early.",["I don't object to getting up early."]],
+["It's no problem for me to work outdoors.",["I don't object to working outdoors."]],
+["It's no problem for me to share a room.",["I don't object to sharing a room."]]
+]
+}
+],
+"plan":[
+["Which program do you want to join, and why that one?","De que programa você quer participar, e por que esse?"],
+["What have you done that is useful there, even if it looks unrelated?","O que você já fez que é útil lá, mesmo que pareça não ter nada a ver?"],
+["What can you offer: skills, languages, time?","O que você pode oferecer: habilidades, idiomas, tempo?"],
+["What is your one condition, and how can you make up for it?","Qual é a sua condição, e como você pode compensar?"]
+],
+"task":["Apply for a place in a volunteer or summer program that interests you. Say what you offer, and state one condition or limit politely.","Candidate-se a uma vaga num programa de voluntariado ou de verão que interesse a você. Diga o que você oferece e coloque uma condição ou um limite com educação."],
+"length":[180,250],
+"use":["apply","In terms of","I would","be glad to","look forward to"],
+"check":[
+["Is the program named in the first sentence?","O programa aparece na primeira frase?"],
+["Does each skill come with proof from your life?","Cada habilidade vem com uma prova da sua vida?"],
+["Is your limit clear, polite and short, without a long excuse?","O seu limite está claro, educado e curto, sem uma desculpa enorme?"],
+["Did you avoid contractions and chatty words?","Você evitou contrações e palavras informais?"],
+["Do the greeting and the ending match in formality?","A saudação e a despedida têm o mesmo nível de formalidade?"]
+],
+"sample":"Dear Mr. Evans,\n\nI would like to apply to be a volunteer in your program that helps older residents with their phones and computers. By day I work at a pharmacy counter, where a surprising part of my job already consists of finding lost passwords. I have learned to explain the same thing three times without sighing, and to let people press the buttons themselves, even when doing it for them would be much quicker.\n\nIn terms of availability, I can offer Tuesday and Thursday evenings from January to March. I would also be glad to prepare a one-page guide in large letters on avoiding common scams, which several of my customers have been asking for.\n\nI do have one condition, and I hope it will not cause difficulty. I would prefer to meet people at the library rather than in their homes. This is not a question of trust. It simply allows me to help more than one person at a time, and it protects everyone if something goes wrong with a bank account.\n\nI would be happy to come in for a short interview whenever it suits you. Thank you for your time, and I look forward to your reply.\n\nSincerely,\nMarco Lee",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The man with the travel card","O homem do cartão de viagem"],
+"partner":"george",
+"name":"Salesman",
+"place":["At an airport, a man selling a travel card steps into your way. Your flight leaves soon.","No aeroporto, um vendedor de cartão de viagem entra na sua frente. Seu voo sai daqui a pouco."],
+"goal":["Refuse clearly and politely, three times if you have to.","Recuse com clareza e educação, três vezes se precisar."],
+"swap":["Stop a traveler and ask for thirty seconds, since they seem to love trips.","Say your card means no more lines. Ask if they have flown with your company.","Ask them to imagine four hours in a line. Offer a free first year.","Offer a free hard suitcase with wheels, in three colors, right over there.","Say catch is an ugly word. After a year, it costs only ninety dollars.","Say they can cancel in writing, but only during week one. Ask for a signature.","Confess you need one more person today, and beg for their email address.","Say they are difficult, and ask if anything could make them accept.","Wish them a nice trip. Joke: send people who love lines somewhere else."],
+"turns":[
+["Excuse me! You look like a person who loves to travel. Can I steal thirty seconds?","",["Say you're in a hurry, politely.",""],"I'm afraid I'm in a bit of a rush. My flight's about to board.",""],
+["Then you'll love this. With our card you never wait in line again. Ever flown with us?","",["Answer and show you're not very interested.",""],"I can't say I have. To be honest, I don't mind waiting in line that much.",""],
+["Picture yourself stuck in one for four hours. And the first year is completely free. What do you say?","",["Say no for the first time.",""],"That's kind of you, but no, thank you. I'd rather not sign up for anything today.",""],
+["Not even with a free suitcase? Real wheels, hard shell, three colors. It's standing right there.","",["Ask what the catch is.",""],"It does look nice. But what's the catch? What happens after the first year?",""],
+["Catch is such an ugly word. After twelve months it's a small fee of ninety dollars. Practically nothing.","",["Say what you think about the price.",""],"In terms of price, that's a lot for me. I'd have to say no.",""],
+["But you can cancel at any time! Well, any time in the first week. In writing. Just sign here.","",["Say no again, more firmly.",""],"I'm not signing something I haven't read. It's nothing personal, but the answer's still no.",""],
+["Listen, between us, I need one more name today. Just your email? Where's the harm?","",["Be kind, but don't give in.",""],"I really do sympathize, and I don't object to taking a leaflet, but I'm keeping my email to myself.",""],
+["You're a tough one. Is there nothing at all that would change your mind?","",["Close the conversation and wish him well.",""],"Nothing today, I'm afraid. I really have to run. I hope somebody else gives you that name.",""]
+],
+"end":["Enjoy your flight. And if you see somebody who loves standing in line, send them elsewhere!",""]
+},
+{
+"title":["The project nobody wanted","O projeto que ninguém quis"],
+"partner":"maya",
+"name":"Maya",
+"place":["After a meeting, Maya asks you to stay. She wants you to lead a project.","Depois de uma reunião, a Maya pede para você ficar. Ela quer que você lidere um projeto."],
+"goal":["Ask the right questions, then accept part of it on your terms.","Faça as perguntas certas e aceite uma parte, com as suas condições."],
+"swap":["Stop them and ask them to run this year's neighborhood food drive. Flatter them.","Play it down: calls, volunteers, warehouse, trucks, posters. They would be the boss.","Say about ten hours weekly, and admit that helpers still need to be found.","Admit last year's leader slept badly for a month. Praise how organized they are.","Offer their name in huge letters on a banner for the family to photograph.","Say one part still leaves you a lot of work. Ask for more ideas.","Accept, and ask what else they want before they change their mind.","Agree, then ask for a little extra help if everything goes wrong.","Say they negotiate hard, and you will note it before they add more."],
+"turns":[
+["Before you run off: I want you to lead the neighborhood food drive this year. You're perfect for it.","",["Thank her and ask what it involves.",""],"Thanks, I'm flattered. Could you tell me what leading it actually involves?",""],
+["Oh, not much. A few calls, some volunteers, the warehouse, the trucks, the posters. You'd be in charge.","",["Ask about time or help.",""],"That sounds like a lot. How many hours a week are we talking about, and who'd be helping?",""],
+["Maybe ten hours a week. Help is, um, something we'd be looking for together.","",["Say you've noticed nobody else wants it.",""],"I couldn't help noticing that everyone else found something urgent to do. Is there a reason?",""],
+["You caught that. Last year's leader had trouble sleeping for a month. But you're so much more organized.","",["Say politely that you can't take all of it.",""],"I was hoping to help, but I'm afraid I can't run the whole thing. Not at the expense of everything else.",""],
+["Not even if I put your name on the banner? Big letters. Your family could take pictures.","",["Turn down the banner and offer one part.",""],"I don't need a banner. What I'd be happy doing is organizing the volunteers.",""],
+["Just one piece of it. Hmm. That still leaves a lot on my desk. Any ideas for the rest?","",["Suggest a solution.",""],"With regard to the trucks, why don't we ask around? I could help you find someone, but not drive them.",""],
+["All right. I can live with that. Anything else you want before you change your mind?","",["State your conditions.",""],"Two things. It's no more than four hours a week, and I want one person to share the calls with.",""],
+["Deal. Though if the whole thing falls apart, can I count on you for a tiny bit more?","",["Stand your ground, nicely.",""],"I'd rather not promise that. Let's plan it well, so it doesn't fall apart in the first place.",""]
+],
+"end":["You drive a hard bargain. I'm writing it all down before you think of anything else.",""]
+}
+],
+"fluency":{
+"questions":[
+["What do you say when someone tries to sell you something on the street?","","I smile, say no thank you and keep walking. If I stop for even a second, I'm lost.",""],
+["Have you ever forgotten to cancel a free trial?","","I paid for a yoga app for eight months. I did yoga exactly once, and that was the free day.",""],
+["Is it harder for you to say no to friends or to strangers?","","Friends, definitely. A stranger's disappointment lasts until the corner, but a friend remembers it at your birthday.",""],
+["Which shop could you walk into and happily spend all your money in?","","Any stationery store. I don't need a fifth notebook, but somehow it feels like a new life.",""],
+["Do reviews from other customers change your mind?","","Very much so. One person saying the zipper broke in a week is enough to put me off.",""],
+["Would you work for a company whose principles you didn't share?","","For a short while, if I needed the money, but I don't think I could put up with it for long.",""],
+["What's something you'd never lend to anyone?","","My headphones. People mean well, but they come back with one side dead and no explanation.",""],
+["How long do you think something through before you buy it?","","Cheap things, two seconds. Expensive ones, so long that they're usually gone by the time I decide.",""]
+],
+"talk":{
+"topic":["A time I said no and was glad, or said yes and regretted it","Uma vez em que disse não e fiquei feliz, ou disse sim e me arrependi"],
+"points":[
+["What you were asked or offered","O que pediram ou ofereceram a você"],
+["Why you answered the way you did","Por que você respondeu daquele jeito"],
+["What happened next","O que aconteceu depois"],
+["What you'd do today","O que você faria hoje"]
+],
+"useful":[
+["It sounded harmless enough.","Parecia bem inofensivo."],
+["I couldn't bring myself to say...","Não consegui dizer..."],
+["Before I knew it,...","Quando vi,..."],
+["In terms of time, it...","Em termos de tempo,..."],
+["These days I'd say...","Hoje em dia eu diria..."]
+],
+"model":"Until I was twenty-nine, which was last year, I was unable to say no. I'm Paul, and you can ask anyone in Dublin who knows me. One Friday a colleague asked whether I'd mind watering her plants while she was away. It sounded harmless enough. She had two, she said. Before I knew it, word had gotten around that I was good with plants, which I'm not. By August I was looking after forty-three of them, from five households. I had a timetable. I had a lemon tree in my shower. I couldn't go away for a weekend. It was all at the expense of my holidays and, frankly, my sanity. The worst part was the night a cactus died and I spent an hour at the stores looking for its twin. The owner noticed immediately. So these days, when someone says it's only a couple of plants, I smile very warmly and say, 'I'd love to, but I really can't.' It feels wonderful every time.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"A classmate asks you to do most of a group project again. Say no politely but firmly.","pt":"Um colega pede para você fazer quase todo o trabalho em grupo de novo. Recuse com educação e firmeza.","ask":["Hey, you're so good at this. Can you do my part too?","Come on, it's only this once. Why not?","So you're just going to let me fail?"],"model":"That's nice of you to say, and I don't want to let you down, but I'm afraid I can't. I did most of it last time, and I have a lot on my plate this week. I've got two tests and a commitment at home on Thursday. I was hoping we could split it properly. I'm not going to write your part, that's out of the question, but I'd be happy to sit with you for half an hour on Wednesday and get you started. That way you won't get stuck on the next one. No hard feelings, okay? If Wednesday doesn't work, we can ask the teacher for another day."},
-"adult":{"task":"Your manager asks you to take on an extra project. Decline without burning bridges.","pt":"Sua chefe pede que você assuma um projeto extra. Recuse sem fechar portas.","ask":["We'd love you to lead the new project. What do you say?","I thought you wanted more responsibility. Has something changed?","Is there any way we could still make it work?"],"model":"Thank you, I really appreciate that you thought of me, and it's very tempting. I was hoping to lead something like this one day. At the moment, though, I'm afraid I'd have to say no. I have the annual report and the training of two new people, and I don't want to spread myself too thin and do all of it badly. I haven't changed my mind about responsibility. It's the timing. If you don't mind, I'd like to push back a little on the start date. If it could begin in May, I'd gladly take it on. Could I sleep on it and send you a plan on Friday? Either way, I'd love to help choose the team."},
+"teen":{
+"task":"A classmate asks you to do most of a group project again. Say no politely but firmly.",
+"pt":"Um colega pede para você fazer quase todo o trabalho em grupo de novo. Recuse com educação e firmeza.",
+"ask":["Hey, you're so good at this. Can you do my part too?","Come on, it's only this once. Why not?","So you're just going to let me fail?"],
+"model":"That's nice of you to say, and I don't want to let you down, but I'm afraid I can't. I did most of it last time, and I have a lot on my plate this week. I've got two tests and a commitment at home on Thursday. I was hoping we could split it properly. I'm not going to write your part, that's out of the question, but I'd be happy to sit with you for half an hour on Wednesday and get you started. That way you won't get stuck on the next one. No hard feelings, okay? If Wednesday doesn't work, we can ask the teacher for another day."
+},
+"adult":{
+"task":"Your manager asks you to take on an extra project. Decline without burning bridges.",
+"pt":"Sua chefe pede que você assuma um projeto extra. Recuse sem fechar portas.",
+"ask":["We'd love you to lead the new project. What do you say?","I thought you wanted more responsibility. Has something changed?","Is there any way we could still make it work?"],
+"model":"Thank you, I really appreciate that you thought of me, and it's very tempting. I was hoping to lead something like this one day. At the moment, though, I'm afraid I'd have to say no. I have the annual report and the training of two new people, and I don't want to spread myself too thin and do all of it badly. I haven't changed my mind about responsibility. It's the timing. If you don't mind, I'd like to push back a little on the start date. If it could begin in May, I'd gladly take it on. Could I sleep on it and send you a plan on Friday? Either way, I'd love to help choose the team."
+},
 "role":["a person turning down an offer","someone who doesn't give up easily","say no clearly without damaging the relationship"]
 },
-"write":["Write a polite email declining an invitation or an offer.","Escreva um e-mail educado recusando um convite ou uma proposta.","Dear Mr. Ortiz, thank you very much for inviting me to join the organizing committee. It was considerate of you to think of me, and I must admit the offer is tempting. After sleeping on it, however, I'm afraid I have to decline. I have a family commitment until June, and I wouldn't be able to give the role the time it deserves. I'd rather say so now than let you down later. I was hoping I might still help in a smaller way, perhaps on the day of the event itself. Please don't feel obliged to find something for me. I wish you every success, and I look forward to hearing how it goes. Kind regards, Dana"]
+"write":["Write a polite email declining an invitation or an offer.","Escreva um e-mail educado recusando um convite ou uma proposta.","Dear Mr. Ortiz, thank you very much for inviting me to join the organizing committee. It was considerate of you to think of me, and I must admit the offer is tempting. After sleeping on it, however, I'm afraid I have to decline. I have a family commitment until June, and I wouldn't be able to give the role the time it deserves. I'd rather say so now than let you down later. I was hoping I might still help in a smaller way, perhaps on the day of the event itself. Please don't feel obliged to find something for me. I wish you every success, and I look forward to hearing how it goes. Kind regards, Dana"],
+"book":{
+"book":"The Understudy",
+"chapter":"The woman in row C",
+"voice":"grace",
+"sofar":["Conrad's scarf has been found near the sea, and now every seat is selling. On Dot's phone, someone saved as \"Dentist\" asked, \"Is she any good?\"","O cachecol do Conrad foi achado perto do mar, e agora os ingressos estão esgotando. No celular da Dot, alguém salvo como \"Dentista\" perguntou: \"Ela manda bem?\""],
+"text":[
+["I watched Dot answer it. She came back down the aisle, picked up the phone, read the message and glanced at me, very quickly. Then she typed one word. From where I was sitting it was either \"Yes\" or \"No,\" and I spent the rest of the journey trying to work out which.",""],
+["Should you ever want to lose your appetite, try wondering whether your manager's dentist has a professional interest in your acting.",""],
+["The theater at Cutter's Ferry is a real one, with red seats, a gold-painted balcony and a smell of old dust and new popcorn. Gus walked onto the stage and looked up at the lights in the manner of a child in a candy store. Margo stood in the middle and said \"Hm\" at various volumes, to find out where the sound went.",""],
+["There were posters outside. Overnight someone had pasted a strip across them, under CONRAD VAIL, which said WHERE IS HE? in red. There was a line at the box office. A man with two cameras asked me if I was with the company, and when I said I was, he asked if I could point him to anyone important.",""],
+["At five o'clock we rehearsed, and it was terrible. Terrible in one particular place, to be exact. The stowaway has a long scene with the captain, in which he begs not to be sent back. Benny played it to the balcony, to the ceiling, to a fire extinguisher. With Conrad he had at least looked frightened.",""],
+["\"Could you try saying it to me?\" I said.",""],
+["\"I am saying it to you.\"",""],
+["\"You're saying it past me.\"",""],
+["\"No offense, Ruth,\" said Benny, which is what people say when they've got one ready. \"But the other day you were holding my sandwiches.\"",""],
+["I let it slide. I smiled, even. I went into the wings, sat on a trunk and opened the notebook, although I knew perfectly well what it said. Good only when he believes that somebody who matters is watching. It didn't say the somebody had to exist.",""],
+["I want to put down exactly what I was thinking, because later people had theories. I wasn't thinking about revenge for the sandwiches. I was thinking that the scene didn't work, that four hundred people were going to sit through it, and that I knew how to fix it. I told myself it was for the play.",""],
+["An hour later I found him in the green room, holding forth to Pilar about television. \"Did you see the woman from Channel Six?\" I asked, in an offhand way. \"Small, silver glasses. She was at the box office asking for a seat near the front. Row C, I think.\"",""],
+["\"What woman?\"",""],
+["Pilar, who was threading a needle, raised her eyes. She had been at the box office with me. She knew there'd been no one there but the man with two cameras. She looked at me, she looked at Benny, she bit off the thread, and she said nothing whatsoever.",""],
+["\"Forget it,\" I told him. \"I probably got it wrong. She only asked what time the stowaway scene came on.\"",""],
+["Benny put down his cup. He'd gone quite pale. \"Those were her words? The stowaway scene?\"",""],
+["\"More or less,\" I said. I had a mug of tea in my hand. Without my having decided anything, my other hand had come up to join it.",""],
+["He was outstanding. I can't put it any other way. He knelt on the deck and grabbed the hem of my coat, and his voice cracked, and four hundred people stopped coughing. When he said \"Don't send me back, there's nobody there,\" I forgot that this was Benny, who keeps a list of his own best angles. I wanted to take him home and feed him.",""],
+["He did it all facing slightly toward row C, where a small woman with silver glasses was in fact sitting. There are generally plenty of them.",""],
+["And I was better too, because of him. It's like tennis: you can't play well against somebody who keeps hitting the ball at the fire extinguisher. I did the eleven seconds. I touched the brim. When I said \"Cast off,\" there was a moment of nothing at all, and then they stood up. A standing ovation, in Cutter's Ferry, from people who had come to stare.",""],
+["Margo noticed. \"What have you given that child?\" she whispered, with her back to the house. She says all kinds of things with her back to the house, and not one of them has ever reached the front row. \"Whatever it is, I'd like some.\"",""],
+["Afterwards Benny hung about by the stage door for three quarters of an hour in his costume. \"Maybe she had to file her report,\" he said.",""],
+["\"Maybe,\" I said.",""],
+["\"She'll call, though. Won't she? You could see she was moved.\"",""],
+["I said that you never knew with those people. It's hardly possible to say a more cowardly sentence. The worst of it was that I'd enjoyed the whole thing, the planning, the offhand voice, the look on his face. I hadn't enjoyed anything so much in years, apart from the applause, and I'd got the applause out of it.",""],
+["We were at a motel that night. Dot and I always share, to save money. She took off her shoes, said \"Four hundred at fourteen,\" with real tenderness, and was asleep with the frog on her chest before she got to the answer.",""],
+["The room smelled of other people's shampoo. I lay on top of the covers and worked it out. Conrad's page on Benny was dated June. So all summer, while Benny chattered and I handed round food, Conrad had known where the switch was, and he'd used it when the play needed it. Had he ever used mine? How would I know?",""],
+["At a quarter past one her phone lit up on the table between the beds. Dentist. It didn't ring; she keeps it silent. It just shook, and crawled slowly toward the edge, and I caught it, and once I'd caught it, it seemed to me that I might as well press the green button.",""],
+["I didn't say anything. Neither did the other end. I could hear a room, a clock perhaps, and somebody breathing carefully, the way you breathe when your nose is pressed to the phone. We went on like that for a long time, two people each waiting for the other to begin.",""],
+["Then I heard a small, flat, metal click.",""],
+["I've heard that click before every performance for three years. I've heard it in the wings, on the bus and once, very loudly, during a minute's silence. It's the lid of a tin.",""],
+["\"Conrad?\" I said.",""],
+["The breathing stopped. Behind me the bed creaked. \"Who are you talking to?\" said Dot, wide awake, in the dark.",""],
+["\"Wrong number,\" I said, and looked at the screen. He'd gone.",""],
+["Dot switched on the lamp. Without her glasses she looks much younger and far more tired. For a moment I thought she was going to tell me something. Her mouth was already open. Then she looked at the phone in my hand, and it closed again.",""],
+["She held out her hand for the phone, and I gave it to her. She didn't check who had called. That was her mistake, if you ask me. Anyone who really thought it was a wrong number would have looked. She simply slid it under her pillow, turned to the wall and said, \"Get some sleep, Ruth. You've got a big week.\"",""]
+],
+"words":[
+["rehearsed","ensaiamos","practiced a play before the public sees it"],
+["offhand","despretensioso, casual","as if something were not important"],
+["knelt","se ajoelhou","put one or both knees on the floor"],
+["outstanding","excepcional","extremely good"],
+["cowardly","covarde","showing no courage at all"],
+["tenderness","ternura","a gentle, loving feeling"]
+],
+"quiz":[
+["What is the problem at the rehearsal?",["Benny is not really acting with Ruth","Ruth keeps forgetting the long scene","The sound does not reach the balcony"],"Qual é o problema no ensaio?",4],
+["What does Ruth invent to help Benny?",["A visitor from a television channel","A phone call from a famous director","A review in the local newspaper"],"O que a Ruth inventa para ajudar o Benny?",11],
+["How does Ruth feel about her trick afterwards?",["Uneasy, because she enjoyed it so much","Proud, because nobody was deceived","Angry, because it did not work at all"],"Como a Ruth se sente depois do truque?",24],
+["How does Ruth know who is on the phone?",["She recognizes the sound of his tin","She recognizes his way of laughing","She reads his name on the screen"],"Como a Ruth sabe quem está ao telefone?",30],
+["Why does Ruth think that Dot is hiding something?",["Dot does not check who had called","Dot refuses to share a room with her","Dot throws the phone across the room"],"Por que a Ruth acha que a Dot está escondendo algo?",35]
+],
+"next":["Ruth lied to Benny and it worked. Will she do it again?","A Ruth mentiu para o Benny e deu certo. Ela vai fazer isso de novo?"]
+}
 }

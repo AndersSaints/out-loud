@@ -1,31 +1,86 @@
 {
 "id":"b2-02",
-"can":[["imagine a different past and its results","imaginar um passado diferente e o que teria acontecido"],["talk about big choices and regrets","falar sobre grandes escolhas e arrependimentos"],["encourage somebody to take a chance","incentivar alguém a arriscar"]],
+"voices":{"x52":"leo","wa":"nina","fm":"sam"},
+"can":[
+["imagine a different past and its results","imaginar um passado diferente e o que teria acontecido"],
+["talk about big choices and regrets","falar sobre grandes escolhas e arrependimentos"],
+["encourage somebody to take a chance","incentivar alguém a arriscar"]
+],
+"first":24,
 "words":[
-["opportunity","oportunidade","Studying abroad is a great opportunity, so think about it.","a good chance to do something"],
-["path","caminho","My sister chose a different path and became a chef.","a way of living or a route"],
-["settle down","sossegar, se estabelecer","After ten years of traveling, he wants to settle down.","to start a calm, stable life"],
-["give it a shot","tentar","I've never tried surfing, but I'll give it a shot.","to try something"],
-["take a chance","arriscar","Sometimes you have to take a chance on a new job.","to do something risky"],
-["turn down","recusar","She turned down the job because it was too far away.","to say no to an offer"],
-["end up","acabar (em um lugar ou situação)","We got lost and ended up at a tiny bakery.","to be somewhere you didn't plan"],
-["look back on","relembrar, olhar para trás","When I look back on school, I remember the friends, not the tests.","to think about the past"],
-["move on","seguir em frente","It was a bad breakup, but she's ready to move on.","to leave the past behind"],
-["otherwise","senão, caso contrário","Leave now, otherwise you'll miss the movie.","if not"],
-["ambition","ambição","Her ambition is to open her own clinic.","a strong wish to achieve something"],
-["sacrifice","sacrifício; abrir mão","My parents made a big sacrifice to pay for my classes.","giving up something important"],
-["doubt","dúvida; duvidar","If you're in doubt, ask before you pay.","a feeling of not being sure"],
-["gut feeling","intuição","I had a gut feeling that the deal was too good to be true.","an instinct, not a logical reason"],
-["fate","destino","We met twice in one day, and she says it was fate.","a power that decides what happens"],
-["coincidence","coincidência","We're wearing the same shirt. What a coincidence!","two things happening together by chance"],
-["pursue","buscar, correr atrás de","He left the bank to pursue a career in music.","to work hard to get something"],
-["hold back","segurar, impedir","Don't let fear hold you back. Sign up.","to stop somebody from doing something"],
-["overthink","pensar demais","Just send the message and don't overthink it.","to think too much about something"],
-["no regrets","sem arrependimentos","I spent all my savings on that trip. No regrets!","not feeling sorry about a choice"],
-["go with the flow","deixar rolar","We had no plan, so we decided to go with the flow.","to accept what happens and relax"],
-["crossroads","encruzilhada","At thirty, I was at a crossroads and didn't know what to do.","a moment when you must choose"],
-["grateful","grato","I'm so grateful you stayed to help me clean.","feeling thankful"],
-["alternative","alternativa","If the train is canceled, the bus is the only alternative.","another choice"]
+["opportunity","oportunidade","Studying abroad is a great opportunity, so think about it.","a good chance to do something","Estudar fora é uma ótima oportunidade, então pense nisso."],
+["path","caminho","My sister chose a different path and became a chef.","a way of living or a route","Minha irmã escolheu um caminho diferente e virou chef."],
+["settle down","sossegar, se estabelecer","After ten years of traveling, he wants to settle down.","to start a calm, stable life","Depois de dez anos viajando, ele quer sossegar."],
+["give it a shot","tentar","I've never tried surfing, but I'll give it a shot.","to try something","Nunca tentei surfar, mas vou tentar."],
+["take a chance","arriscar","Sometimes you have to take a chance on a new job.","to do something risky","Às vezes você tem que arriscar em um emprego novo."],
+["turn down","recusar","She turned down the job because it was too far away.","to say no to an offer","Ela recusou o emprego porque era muito longe."],
+["end up","acabar (em um lugar ou situação)","We got lost and ended up at a tiny bakery.","to be somewhere you didn't plan","A gente se perdeu e acabou indo parar em uma padaria minúscula."],
+["look back on","relembrar, olhar para trás","When I look back on school, I remember the friends, not the tests.","to think about the past","Quando olho para trás e penso na escola, lembro dos amigos, não das provas."],
+["move on","seguir em frente","It was a bad breakup, but she's ready to move on.","to leave the past behind","Foi um término difícil, mas ela está pronta para seguir em frente."],
+["otherwise","senão, caso contrário","Leave now, otherwise you'll miss the movie.","if not","Saia agora, senão você vai perder o filme."],
+["ambition","ambição","Her ambition is to open her own clinic.","a strong wish to achieve something","A ambição dela é abrir a própria clínica."],
+["sacrifice","sacrifício; abrir mão","My parents made a big sacrifice to pay for my classes.","giving up something important","Meus pais fizeram um grande sacrifício para pagar as minhas aulas."],
+["doubt","dúvida; duvidar","If you're in doubt, ask before you pay.","a feeling of not being sure","Se estiver na dúvida, pergunte antes de pagar."],
+["gut feeling","intuição","I had a gut feeling that the deal was too good to be true.","an instinct, not a logical reason","Minha intuição dizia que o negócio era bom demais para ser verdade."],
+["fate","destino","We met twice in one day, and she says it was fate.","a power that decides what happens","A gente se encontrou duas vezes no mesmo dia, e ela diz que foi o destino."],
+["coincidence","coincidência","We're wearing the same shirt. What a coincidence!","two things happening together by chance","A gente está com a mesma camisa. Que coincidência!"],
+["pursue","buscar, correr atrás de","He left the bank to pursue a career in music.","to work hard to get something","Ele saiu do banco para correr atrás de uma carreira na música."],
+["hold back","segurar, impedir","Don't let fear hold you back. Sign up.","to stop somebody from doing something","Não deixe o medo te segurar. Se inscreva."],
+["overthink","pensar demais","Just send the message and don't overthink it.","to think too much about something","Só manda a mensagem e não fica pensando demais."],
+["no regrets","sem arrependimentos","I spent all my savings on that trip. No regrets!","not feeling sorry about a choice","Gastei todas as minhas economias naquela viagem. Sem arrependimentos!"],
+["go with the flow","deixar rolar","We had no plan, so we decided to go with the flow.","to accept what happens and relax","A gente não tinha planos, então decidiu deixar rolar."],
+["crossroads","encruzilhada","At thirty, I was at a crossroads and didn't know what to do.","a moment when you must choose","Aos trinta anos, eu estava em uma encruzilhada e não sabia o que fazer."],
+["grateful","grato","I'm so grateful you stayed to help me clean.","feeling thankful","Sou muito grata por você ter ficado para me ajudar a limpar."],
+["alternative","alternativa","If the train is canceled, the bus is the only alternative.","another choice","Se o trem for cancelado, o ônibus é a única alternativa."],
+["funeral","funeral, velório","Grandpa wants a brass band at his funeral, and no sad songs.","the ceremony after someone dies","O vovô quer uma banda no funeral dele, e nada de música triste."],
+["wise","sábio","Aunt Julia is so wise that she never argues before lunch.","having good judgment from experience","A tia Julia é tão sábia que nunca discute antes do almoço."],
+["adopt","adotar","We went in to buy fish food and came out ready to adopt a puppy.","to take into your family or start to use","Entramos para comprar ração de peixe e saímos prontos para adotar um filhote."],
+["former","ex-, antigo","My former boss still calls me to ask where the keys are.","that used to be, in the past","Meu ex-chefe ainda me liga para perguntar onde estão as chaves."],
+["unexpected","inesperado","We had an unexpected visitor at breakfast: a monkey at the window.","not planned or imagined","Tivemos uma visita inesperada no café da manhã: um macaco na janela."],
+["entirely","inteiramente, totalmente","The mess isn't entirely my fault. The dog helped a lot.","completely","A bagunça não é totalmente culpa minha. O cachorro ajudou muito."],
+["theory","teoria","My theory is that socks escape through the back of the washing machine.","an idea that tries to explain something","Minha teoria é que as meias fogem pelo fundo da máquina de lavar."],
+["anniversary","aniversário (de casamento)","It's our tenth wedding anniversary, and he gave me a mop.","the day that marks years since an event","É nosso décimo aniversário de casamento, e ele me deu um esfregão."],
+["gain","ganhar, obter","You'll gain a lot of experience babysitting those three boys.","to get something useful little by little","Você vai ganhar muita experiência cuidando daqueles três meninos."],
+["risky","arriscado","Cutting your own hair before a job interview is a bit risky.","likely to end badly","Cortar o próprio cabelo antes de uma entrevista de emprego é um pouco arriscado."],
+["priest","padre","The priest waited and waited, but the groom was still looking for parking.","a man who leads services in some churches","O padre esperou e esperou, mas o noivo ainda estava procurando vaga."],
+["wherever","aonde quer que","My little cousin follows me wherever I go, even into the bank.","to or in any place","Meu priminho me segue aonde quer que eu vá, até dentro do banco."],
+["fantasy","fantasia (sonho)","My fantasy is a week with no alarm clock and endless pancakes.","a pleasant thing you imagine","Minha fantasia é uma semana sem despertador e com panquecas sem fim."],
+["ceremony","cerimônia","The ceremony was beautiful until the ring rolled under the piano.","a formal event such as a wedding","A cerimônia estava linda até a aliança rolar para debaixo do piano."],
+["struggle","ter dificuldade, lutar","I always struggle to open these jars. Can you try?","to find something very hard to do","Eu sempre tenho dificuldade para abrir esses potes. Você pode tentar?"],
+["nest","ninho","A bird built a nest in our mailbox, so no bills for a month!","a bird's home for its eggs","Um passarinho fez um ninho na nossa caixa de correio, então um mês sem contas!"],
+["maid","empregada, camareira","In old movies, the maid always hears everything through the door.","a woman paid to clean a house or hotel room","Nos filmes antigos, a empregada sempre ouve tudo atrás da porta."],
+["cliff","penhasco","Don't back up for the photo! There's a cliff behind you!","a high steep wall of rock","Não ande para trás para a foto! Tem um penhasco atrás de você!"],
+["fortune","fortuna","That old guitar in the closet might be worth a fortune.","a very large amount of money","Aquele violão velho no armário pode valer uma fortuna."],
+["cruise","cruzeiro","They met on a cruise, both seasick, holding the same bucket.","a vacation on a big ship","Eles se conheceram num cruzeiro, os dois enjoados, segurando o mesmo balde."],
+["genius","gênio","You fixed the router by unplugging it? You're a genius!","an extremely clever person","Você consertou o roteador tirando da tomada? Você é um gênio!"],
+["independence","independência","My little sister declared her independence and moved into the laundry room.","freedom to run your own life","Minha irmãzinha declarou independência e se mudou para a lavanderia."],
+["moral","moral (da história)","So the moral of the story is: never trust a quiet toddler.","the lesson of a story","Então a moral da história é: nunca confie numa criança pequena quieta."],
+["emotional","emotivo, emocionado","Dad gets so emotional at weddings that he cries for strangers.","showing strong feelings","Meu pai fica tão emocionado em casamentos que chora por desconhecidos."],
+["romance","romance (namoro)","Their romance began when he spilled orange juice on her laptop.","a love relationship","O romance deles começou quando ele derramou suco de laranja no notebook dela."],
+["Catholic","católico","She goes to a Catholic school, and the nuns there play great volleyball.","belonging to the church led by the Pope","Ela estuda numa escola católica, e as freiras de lá jogam vôlei muito bem."],
+["Jewish","judaico, judeu","At a Jewish wedding, the groom breaks a glass with his foot.","of the people and religion of Judaism","Num casamento judaico, o noivo quebra um copo com o pé."],
+["occur","ocorrer","Did it occur to you that the oven was still on?","to happen, or to come into your mind","Por acaso te ocorreu que o forno ainda estava ligado?"],
+["random","aleatório, qualquer","A random guy at the bus stop told me to marry my girlfriend.","chosen or met by chance","Um cara qualquer no ponto de ônibus me disse para casar com a minha namorada."],
+["lack","falta","For lack of chairs, the bride's uncle sat on a watermelon.","the state of not having enough","Por falta de cadeiras, o tio da noiva sentou numa melancia."],
+["fiancée","noiva","Meet Rita, my fiancée. She said yes on Friday!","the woman you are going to marry","Esta é a Rita, minha noiva. Ela disse sim na sexta!"],
+["satisfy","satisfazer","One cookie won't satisfy a kid who has just played two games.","to give enough of what someone wants","Um biscoito só não vai satisfazer um menino que acabou de jogar duas partidas."],
+["tale","conto, história","Grandpa tells a tall tale about a fish bigger than his boat.","a story, often with invented parts","O vovô conta uma história exagerada sobre um peixe maior que o barco dele."],
+["impact","impacto","One good teacher can have a huge impact on your life.","a strong effect","Um bom professor pode ter um impacto enorme na sua vida."],
+["conflict","conflito","There's a conflict in my calendar: the dentist and the final are both Friday.","a clash between two things or people","Há um conflito na minha agenda: o dentista e a final são na sexta."],
+["mid","meados de","We're planning to get married in mid July, before the heat melts the cake.","in the middle of","Pretendemos casar em meados de julho, antes que o calor derreta o bolo."],
+["fiancé","noivo","Her fiancé can't dance, so he's taking secret lessons before the wedding.","the man you are going to marry","O noivo dela não sabe dançar, então está fazendo aulas secretas antes do casamento."],
+["passionate","apaixonado, entusiasmado","He's so passionate about trains that he proposed at a station.","having very strong feelings about something","Ele é tão apaixonado por trens que fez o pedido numa estação."],
+["dramatic","dramático","Don't be so dramatic. It's a small pimple, not the end of the world.","showing much more feeling than needed","Não seja tão dramático. É uma espinha pequena, não o fim do mundo."],
+["tragedy","tragédia","Running out of coffee on Monday morning is a real tragedy in this house.","a very sad or terrible event","Ficar sem café na segunda de manhã é uma verdadeira tragédia nesta casa."],
+["pop the question","pedir em casamento","He's going to pop the question tonight, if the waiter finds the ring.","to ask someone to marry you","Ele vai pedir ela em casamento hoje à noite, se o garçom achar a aliança."],
+["make up your mind","decidir-se","Vanilla or mango? Make up your mind, the line is huge!","to decide","Creme ou manga? Decida-se, a fila está enorme!"],
+["have second thoughts","ficar em dúvida, repensar","If you have second thoughts about the tattoo, say so before he starts.","to start doubting a decision","Se você ficar em dúvida sobre a tatuagem, fale antes de ele começar."],
+["follow your heart","seguir o coração","Follow your heart, but take a map and a charger.","to do what you really feel you want","Siga o coração, mas leve um mapa e um carregador."],
+["out of the blue","do nada","No word for ten years, and then, out of the blue, a letter arrived.","suddenly and without warning","Nenhuma notícia por dez anos, e aí, do nada, chegou uma carta."],
+["meant to be","destinado a acontecer","We both ordered pineapple pizza with olives. It was meant to be!","sure to happen, as if by destiny","Nós dois pedimos pizza de abacaxi com azeitona. Era o destino!"],
+["walk down the aisle","entrar na igreja (noiva)","My aunt swore she'd never walk down the aisle, and she's done it twice.","to get married","Minha tia jurou que nunca ia entrar numa igreja de noiva, e já entrou duas vezes."],
+["on a whim","por impulso","I bought a ukulele on a whim, and now the neighbors hate me.","because of a sudden wish, without planning","Comprei um ukulele por impulso, e agora os vizinhos me odeiam."],
+["miss the boat","perder a oportunidade","The tickets sell out fast, so buy today or you'll miss the boat.","to lose a chance by being too slow","Os ingressos acabam rápido, então compre hoje ou você vai perder a oportunidade."]
 ],
 "chunks":[
 ["What would you have done?","O que você teria feito?"],
@@ -63,12 +118,20 @@
 ["What did Grace want to be?",["A lawyer","An agent","A car designer"],""],
 ["What did she do with the big job?",["She said no to it.","She lost it after a year.","She gave it to a friend."],""],
 ["What is surprising about how she bought the café?",["She hadn't seen it first.","She bought it from her mom.","She paid for it with coins."],""]
-]},
+]
+},
 "pattern":{
 "name":"If I'd stayed, I'd have…",
 "en":"For an unreal past, use If + had done, would have done: If I'd left early, I'd have caught it. When the result is now, use would + verb: If I'd stayed, I'd be rich now.",
 "pt":"É o nosso \"se eu tivesse... eu teria...\". Depois do if vem had mais o particípio, e nunca would. Na outra parte vem would have mais o particípio. Se o resultado é de agora (\"eu estaria\", \"eu seria\"), use would mais o verbo simples: I'd be. O apóstrofo 'd pode ser had ou would, e você descobre pelo que vem depois: em I'd known é had, em I'd have é would.",
-"table":[["If I'd known, I'd have called.","Se eu soubesse, teria ligado."],["If she had studied, she would have passed.","Se ela tivesse estudado, teria passado."],["If we hadn't left, we'd have seen him.","Se a gente não tivesse saído, teria visto ele."],["If I'd stayed, I'd be rich now.","Se eu tivesse ficado, estaria rico agora."],["If you'd worn a coat, you wouldn't be cold.","Se você tivesse vestido um casaco, não estaria com frio."],["I wouldn't have met you if I'd gone home.","Eu não teria te conhecido se tivesse ido para casa."]],
+"table":[
+["If I'd known, I'd have called.","Se eu soubesse, teria ligado."],
+["If she had studied, she would have passed.","Se ela tivesse estudado, teria passado."],
+["If we hadn't left, we'd have seen him.","Se a gente não tivesse saído, teria visto ele."],
+["If I'd stayed, I'd be rich now.","Se eu tivesse ficado, estaria rico agora."],
+["If you'd worn a coat, you wouldn't be cold.","Se você tivesse vestido um casaco, não estaria com frio."],
+["I wouldn't have met you if I'd gone home.","Eu não teria te conhecido se tivesse ido para casa."]
+],
 "traps":[
 ["If I would have known, I'd have come.","If I had known, I'd have come.","Em inglês padrão o would não entra na parte do if. Use had."],
 ["If I knew, I had gone yesterday.","If I had known, I would have gone yesterday.","Para o passado, as duas partes mudam: had known e would have gone."],
@@ -85,12 +148,150 @@
 ["If he had saved some money, he ___ a car today.",["would have","had had","will have"]],
 ["What ___ if you had been there?",["would you have done","had you do","would you done"]],
 ["If it ___ rained, we'd have had the picnic.",["hadn't","wouldn't","didn't have"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"I was about to leave when she called",
+"en":"Use these to talk about plans that changed. Was going to means I planned it, was about to means it was going to happen in a moment, and was supposed to means other people expected it. Very often the rest of the story shows that it didn't happen.",
+"pt":"São os nossos eu ia, eu estava quase e era para eu. Eu ia te ligar é I was going to call you, com o to sempre junto. Eu estava quase saindo é I was about to leave. Era para eu ir vira I was supposed to go: em inglês a pessoa é o sujeito da frase, e não existe was supposed that I go.",
+"table":[
+["I was going to tell you on Friday.","Eu ia te contar na sexta."],
+["We were about to sit down when the bell rang.","A gente ia se sentar quando a campainha tocou."],
+["She was supposed to marry a dentist.","Era para ela se casar com um dentista."],
+["They were going to move to Canada.","Eles iam se mudar para o Canadá."],
+["He was just about to pop the question.","Ele estava prestes a fazer o pedido."],
+["You were supposed to bring the rings!","Era para você trazer as alianças!"],
+["Were you going to say something?","Você ia dizer alguma coisa?"]
+],
+"traps":[
+["I was going call you.","I was going to call you.","Eu ia ligar precisa do to: was going to call."],
+["I was supposed that I go with them.","I was supposed to go with them.","Era para eu ir: a pessoa é o sujeito, e depois vem supposed to."],
+["We were about leaving when it started to rain.","We were about to leave when it started to rain.","Estar prestes a é be about to, com o verbo sem -ing."]
+],
+"drills":[
+["I was about ___ the door when I heard my name.",["to close","closing","for closing"]],
+["Kim was going ___ law, but she fell in love with cooking.",["to study","study","studying to"]],
+["The flowers were supposed ___ at nine, and it's almost noon.",["to arrive","arriving","that arrive"]],
+["A: Why didn't you text Lucas? B: I ___ to, but my battery died.",["was going","went","was go"]],
+["We ___ supposed to meet at the church, not at the station!",["were","did","have"]],
+["The groom ___ about to cry when the dog ran down the aisle and saved him.",["was","did","had"]],
+["A: ___ you going to tell me about the job? B: Of course! Tonight.",["Were","Did","Have"]],
+["I wasn't ___ to see the dress before the ceremony. Too late now.",["supposed","suppose","supposing"]],
+["Hurry up, the ferry is ___ to leave! I can see them pulling the rope.",["about","almost","near"]],
+["Grandpa was going to sell the ring, but he ___ his mind.",["changed","was changing to","has change"]],
+["If I hadn't missed that bus, I ___ have met your mother.",["wouldn't","won't","didn't"]],
+["A: What happened to the cruise? B: We were going to book it, but the prices ___ up.",["went","were going to went","have gone to"]]
+],
+"change":[
+{
+"do":["The plan changed. Start with: I was going to...","O plano mudou. Comece com: I was going to..."],
+"items":[
+["I planned to call my aunt.",["I was going to call my aunt."]],
+["I planned to take the night train.",["I was going to take the night train."]],
+["I planned to wear the blue suit.",["I was going to wear the blue suit."]]
+]
+},
+{
+"do":["People expected it. Use was supposed to or were supposed to.","Os outros esperavam isso. Use was supposed to ou were supposed to."],
+"items":[
+["Everybody expected Paul to give a speech.",["Paul was supposed to give a speech."]],
+["Everybody expected the twins to wear yellow.",["The twins were supposed to wear yellow."]],
+["Everybody expected me to take over the family store.",["I was supposed to take over the family store."]]
+]
+}
+],
+"oral":{
+"do":["Say what you were about to do. Start with: I was about to...","Diga o que você estava prestes a fazer. Comece com: I was about to..."],
+"items":[
+["Did you send that message?","I was about to send it.","Eu estava quase mandando."],
+["Did you eat the last slice?","I was about to eat it.","Eu ia comer agora mesmo."],
+["Did you book the tickets?","I was about to book them.","Eu estava quase reservando."],
+["Did you open the present?","I was about to open it.","Eu ia abrir agora."],
+["Did you tell your parents?","I was about to tell them.","Eu estava prestes a contar para eles."],
+["Did you accept the offer?","I was about to accept it.","Eu estava quase aceitando."],
+["Did you delete those photos?","I was about to delete them.","Eu ia apagar agora mesmo."],
+["Did you call Susan?","I was about to call her.","Eu estava quase ligando para ela."]
+]
+}
+},
+{
+"name":"I don't regret going, but I regret to say…",
+"en":"A few verbs change their meaning with -ing or to. Regret doing looks back, and regret to say announces bad news. Mean to do is intend, mean doing is involve. Go on doing is continue, go on to do is what came next. The bike needs fixing means somebody should fix it.",
+"pt":"Aqui o -ing e o to mudam o sentido. Me arrependo de ter vendido é I regret selling; já I regret to say é a fórmula educada de lamento informar. I didn't mean to hurt you é não foi de propósito, e a job that means moving é um emprego que implica mudar. Go on talking é continuar falando, e go on to become é depois acabou virando. The roof needs repairing quer dizer precisa ser consertado.",
+"table":[
+["I don't regret leaving the firm.","Não me arrependo de ter saído da empresa."],
+["We regret to inform you that the cruise is full.","Lamentamos informar que o cruzeiro está lotado."],
+["I didn't mean to read your diary.","Eu não quis ler o seu diário."],
+["Taking the job means selling the house.","Aceitar o emprego significa vender a casa."],
+["She went on talking for an hour.","Ela continuou falando por uma hora."],
+["He went on to open his own restaurant.","Depois ele acabou abrindo o próprio restaurante."],
+["My wedding suit needs cleaning.","Meu terno de casamento precisa ser limpo."]
+],
+"traps":[
+["I regret to sell my bike. I miss it every day.","I regret selling my bike. I miss it every day.","Me arrependo de ter vendido é regret selling. Regret to só serve para dar uma má notícia."],
+["Sorry, I didn't mean waking you.","Sorry, I didn't mean to wake you.","Não foi de propósito: mean to."],
+["The car needs to wash before the ceremony.","The car needs washing before the ceremony.","O carro não lava nada. Precisa ser lavado: needs washing."]
+],
+"drills":[
+["I still regret ___ that rude thing at your birthday. I can't stop thinking about it.",["saying","to say","say"]],
+["Ladies and gentlemen, we regret ___ you that tonight's show has been canceled.",["to tell","telling","tell"]],
+["A: You stepped on my foot! B: Oh, I'm so sorry. I didn't mean ___ it.",["to do","doing","do"]],
+["Saving for the trip means ___ lunch at home every day.",["eating","to eating","eat"]],
+["The hole in the tent is huge. It needs ___ before Friday.",["fixing","to fix","fix"]],
+["She started as a maid and went on ___ the manager of the whole hotel.",["to become","becoming","become"]],
+["The baby woke up, but Grandpa went on ___ his story as if nothing had happened.",["telling","to telling","tell"]],
+["A: Do you regret ___ abroad? B: Not for a second.",["moving","to move","move"]],
+["I've been meaning ___ you for weeks. How have you been?",["to call","calling","call"]],
+["Your hair needs ___ before the photos.",["cutting","to cut","cut"]],
+["A: You were supposed to water my plants. B: I know. I was ___ to, but I forgot.",["going","go","gone"]],
+["If being famous means ___ no private life, no, thank you.",["having","to having","have"]]
+],
+"change":[
+{
+"do":["You're sorry about it now. Start with: I regret...","Você se arrepende. Comece com: I regret..."],
+"items":[
+["I quit the band. That was a mistake.",["I regret quitting the band.","I regret having quit the band.","I regret that I quit the band."]],
+["I lent him the money. That was a mistake.",["I regret lending him the money.","I regret having lent him the money.","I regret that I lent him the money.","I regret lending the money to him."]],
+["I cut my own hair. That was a mistake.",["I regret cutting my own hair.","I regret having cut my own hair.","I regret that I cut my own hair."]]
+]
+},
+{
+"do":["Say it with need and the -ing form.","Diga com need e o verbo com -ing."],
+"items":[
+["Somebody should paint the fence.",["The fence needs painting.","The fence needs to be painted."]],
+["Somebody should feed the cats.",["The cats need feeding.","The cats need to be fed."]],
+["Somebody should iron this shirt.",["This shirt needs ironing.","This shirt needs to be ironed.","The shirt needs ironing.","The shirt needs to be ironed."]]
+]
+}
+],
+"oral":{
+"do":["Say it was an accident. Start with: I didn't mean to...","Diga que foi sem querer. Comece com: I didn't mean to..."],
+"items":[
+["You woke me up!","I didn't mean to wake you up.","Não quis te acordar."],
+["You broke my mug!","I didn't mean to break it.","Não quis quebrar."],
+["You scared the baby!","I didn't mean to scare her.","Não quis assustar a bebê."],
+["You told everybody my secret!","I didn't mean to tell them.","Não era para eu ter contado, foi sem querer."],
+["You hung up on me!","I didn't mean to hang up.","Não quis desligar na sua cara."],
+["You ruined the surprise!","I didn't mean to ruin it.","Não quis estragar."],
+["You hurt your sister's feelings!","I didn't mean to hurt her.","Não quis magoar."],
+["You took my seat!","I didn't mean to take it.","Não quis pegar o seu lugar."]
+]
+}
+}
+],
 "sound":{
 "name":"I'd've, wouldn't have",
 "en":"Would have shrinks to 'd've, and wouldn't have sounds like wouldn-uv. Listen for the tiny extra syllable.",
 "pt":"I'd have soa como \"áidav\": o have vira um \"av\" bem curto colado no d. Wouldn't have vira \"wúdnav\", quase sem o t. Sem esse sonzinho, o ouvinte entende outro tempo verbal. Não separe as palavras nem pronuncie o l de would.",
-"pairs":[["I'd have gone.","I have gone."],["She'd have come.","She has come."],["We'd have won.","We have won."],["They'd have seen it.","They have seen it."],["He'd have left.","He has left."],["You'd have been there.","You have been there."]],
+"pairs":[
+["I'd have gone.","I have gone."],
+["She'd have come.","She has come."],
+["We'd have won.","We have won."],
+["They'd have seen it.","They have seen it."],
+["He'd have left.","He has left."],
+["You'd have been there.","You have been there."]
+],
 "say":["I'd have gone.","I wouldn't have known.","She'd have loved it.","If you'd asked, I'd have helped.","I wouldn't have believed it if you hadn't shown me."]
 },
 "story":{
@@ -107,11 +308,425 @@
 ["How did his first shirt turn out?",["One sleeve was longer.","It had no buttons.","His wife bought it."],""],
 ["What would he probably be doing if he had sold it?",["Driving people around town","Raising goats","Working for his grandmother"],""],
 ["How did the machine come into the family?",["A neighbor gave it instead of money.","Grandpa bought it to make clothes.","It was a wedding present."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"radio interview",
+"title":"The ship Arthur never took",
+"intro":["On her morning show, Maya interviews Arthur about people who missed the boat. When he was thirty, he was about to work on a cruise ship. Find out: why didn't he go?","No programa da manhã, Maya entrevista Arthur sobre gente que perdeu o bonde. Aos trinta anos, ele estava para trabalhar num navio de cruzeiro. Descubra: por que ele não foi?"],
+"people":{"Maya":"maya","Arthur":"arthur"},
+"before":[
+["cruise ship","navio de cruzeiro"],
+["ferry","balsa"],
+["contract","contrato"],
+["gangway","passarela de embarque"],
+["to lie","mentir"]
+],
+"lines":[
+["Maya","This week on the show: the big chance you didn't take. Arthur, you're seventy-eight, and I hear you almost went to sea.",""],
+["Arthur","I was about to. I was thirty, and I had a contract in my pocket to play the piano on a cruise ship.",""],
+["Maya","A cruise ship! Where was it going?",""],
+["Arthur","Everywhere. South first, then all the way around. Two years.",""],
+["Maya","So what happened?",""],
+["Arthur","A ferry happened. The ship was waiting across the bay, and I got on the wrong ferry.",""],
+["Arthur","From the ferry stop you could see the gangway, all lit up, and people in hats going up it.",""],
+["Maya","The wrong ferry.",""],
+["Arthur","It took me to an island with one shop and a lot of birds. By the time I got back, my ship had sailed.",""],
+["Maya","Oh, that's painful. A real stroke of bad luck.",""],
+["Arthur","Well. Luck had some help.",""],
+["Maya","Meaning?",""],
+["Arthur","Meaning I can read. The sign at the dock said \"Island\" in letters this high.",""],
+["Maya","So you couldn't have missed it.",""],
+["Arthur","A goose couldn't have missed it.",""],
+["Maya","Arthur! You got on the wrong ferry on purpose?",""],
+["Arthur","I had second thoughts. My mother was alone. She'd ironed my shirts and cried on every single one.",""],
+["Maya","So you stayed for your mom. Listeners, I'm getting a little emotional here.",""],
+["Arthur","Don't. She was supposed to move in with her sister that spring. She had plenty of company.",""],
+["Maya","So it wasn't your mother.",""],
+["Arthur","It was partly my mother. Say a tenth.",""],
+["Maya","And the other nine tenths?",""],
+["Arthur","Is this going out live?",""],
+["Maya","It's been going out live since six o'clock.",""],
+["Arthur","Hmm. My friends think it was the wrong ferry. I've been telling that story for forty-eight years.",""],
+["Maya","You don't have to tell me. We can play a song.",""],
+["Arthur","No, no. I'm too old to be careful, so I may as well be honest. I couldn't play.",""],
+["Maya","Couldn't play what?",""],
+["Arthur","The piano. Not well enough. The man asked how many songs I knew, and I said four hundred.",""],
+["Maya","And how many did you know?",""],
+["Arthur","Eleven.",""],
+["Maya","Eleven! For two years at sea!",""],
+["Arthur","People on a ship can't leave. I kept seeing their faces on the fourth night.",""],
+["Arthur","The first night, fine. The second night, fine. On the third night somebody asks for a song I don't know.",""],
+["Maya","And you can't exactly go home.",""],
+["Maya","So you lied to get the job, and then you ran away from it.",""],
+["Arthur","I didn't run. I took a ferry.",""],
+["Maya","Do you regret it?",""],
+["Arthur","I regret lying to the man. I don't regret the birds. I sat on that island all afternoon and made up my mind.",""],
+["Maya","To do what?",""],
+["Arthur","To learn the other three hundred and eighty-nine.",""],
+["Maya","And did you?",""],
+["Arthur","I'm up to two hundred and six. There's an old piano in your hallway, you know.",""],
+["Maya","We were supposed to go to the news.",""],
+["Arthur","The news can wait. This is going to be number two hundred and seven.",""]
+],
+"gist":[
+["How does Arthur feel about it all now?",["Sorry about the lie, but glad of what followed","Angry about the ferry that took him away","Sad that he never played the piano again"],"Como o Arthur se sente sobre tudo isso hoje?"],
+["How does Arthur's story change?",["It gets more honest each time","It gets more exciting each time","It gets sadder about his mother"],"Como a história do Arthur muda?"]
+],
+"detail":[
+["What was Arthur going to do on the ship?",["Play the piano","Work in the shop","Iron the shirts"],"O que o Arthur ia fazer no navio?",0,3],
+["What is his first explanation?",["He took the wrong ferry","The ship left a day early","He lost his contract"],"Qual é a primeira explicação dele?",4,9],
+["How does Maya find out it was no accident?",["He says the sign was very clear","He says he had been there before","He says a friend had warned him"],"Como a Maya descobre que não foi sem querer?",10,16],
+["What does Arthur say about his mother?",["She was only a small part of the reason","She asked him not to leave her alone","She moved away before he got the job"],"O que o Arthur diz sobre a mãe?",17,22],
+["What was the real problem?",["He knew far fewer songs than he had claimed","He was afraid of spending two years at sea","He didn't like the man who offered the job"],"Qual era o verdadeiro problema?",28,35],
+["What did he decide on the island?",["To learn the songs he had claimed to know","To tell the man the whole truth","To stop playing the piano for good"],"O que ele decidiu na ilha?",38,43]
+],
+"catch":[
+[1,"was about to"],
+[8,"had sailed"],
+[15,"got on the"],
+[23,"It's been"],
+[42,"I'm up to"],
+[43,"were supposed to"]
+],
+"fast":[
+[14,"couldn't have missed it","ku-dant-av-mis-tit","Have depois de couldn't perde o h e vira um av fraco. O t do final de missed se liga em it: mis-tit."],
+[15,"got on the","gâ-don-da","O t de got entre vogais vira um som rápido, como o r de caro."],
+[29,"how many did you","hau-me-ni-di-dja","Did you costuma virar di-dja."]
+],
+"talk":[
+["Tell me about something you were about to do and didn't. What stopped you?","","I was about to join a theater group last year. I'd even walked to the door, but I heard them laughing inside and suddenly felt shy, so I went home. I regret it a bit, and I'm going to try again when the new classes start.",""],
+["Arthur told a small lie for forty-eight years. Do you understand him? Why?","","I do, actually. A story about a wrong ferry is funny, while saying you weren't good enough is embarrassing. But I think it must have been tiring to repeat it. I'd probably tell my closest friend the truth after a year or so.",""]
+]
+},
+{
+"kind":"family story",
+"title":"Tea at five o'clock",
+"intro":["It is her parents' wedding anniversary, and Priya tells her friends at the table how her mother and father first met. Find out: was it really a mistake?","É aniversário de casamento dos pais da Priya, e ela conta aos amigos à mesa como a mãe e o pai se conheceram. Descubra: foi mesmo um engano?"],
+"people":{"Priya":"priya"},
+"before":[
+["arranged","combinado, arranjado"],
+["aunt","tia"],
+["snack","salgadinho, lanche"],
+["undershirt","camiseta de baixo, regata"],
+["dentist","dentista"]
+],
+"lines":[
+["Priya","Okay, sit down, because today it's forty-five years, and you're going to hear this whether you like it or not.",""],
+["Priya","My parents' marriage was arranged. Well, the first meeting was. Somebody else's first meeting, actually.",""],
+["Priya","My mother was twenty-three. Her aunt had found a young man, a dentist, very serious, good family.",""],
+["Priya","The plan was simple. Tea at five, number fourteen B, Lake Road. An hour, polite questions, home.",""],
+["Priya","The aunt was supposed to go with her, but she had a cold. So my mother went with a box of sweets and her best sari.",""],
+["Priya","And it was raining the way it only rains there. She saw a fourteen, she saw a door, she knocked.",""],
+["Priya","No B. Just fourteen.",""],
+["Priya","A woman opened, took one look at her and said, \"Finally! Come in, you're soaked.\"",""],
+["Priya","Because this woman was also expecting someone. A girl from a sewing class who was going to fix her curtains.",""],
+["Priya","So my mother thinks, what a warm family. And the woman thinks, what an expensive sari for curtains.",""],
+["Priya","Tea arrives. Snacks arrive. And in the corner there's a young man in an old undershirt, repairing a radio.",""],
+["Priya","My mother, very politely, asks him how long he's been interested in teeth.",""],
+["Priya","And he says, \"Whose?\"",""],
+["Priya","No, wait, it gets better. He thinks it's some kind of test. So he says he's always found them useful.",""],
+["Priya","They talked for two hours. About teeth for maybe one minute, and then about radios, films, his terrible cooking.",""],
+["Priya","Meanwhile, at fourteen B, a dentist is sitting in a jacket and tie, looking at a plate of cold snacks.",""],
+["Priya","Poor man. He waited until seven. I'm told he married very happily, so you can stop making that face.",""],
+["Priya","Anyway, my mother got home, and the aunt was furious. \"Where were you?\"",""],
+["Priya","And my mother said, \"At the dentist's. He repairs radios too.\"",""],
+["Priya","For forty years that was the story. A wrong door, a lucky rain. Meant to be.",""],
+["Priya","Then last year I'm washing up with her, just the two of us, and she says, \"You know I can read numbers.\"",""],
+["Priya","I said, \"What?\" She said she'd noticed before the second cup of tea. There was a letter on the table with the address.",""],
+["Priya","She was about to stand up and apologize. Then he dropped a tiny screw into the sweets and blushed.",""],
+["Priya","And she thought, the dentist can wait fifteen minutes.",""],
+["Priya","My father was in the next room. He came in holding a dish cloth and said, \"Fifteen minutes? I was timing you. It was two hours.\"",""],
+["Priya","So he knew as well! He'd seen her looking at the letter, and he quietly put a newspaper over it.",""],
+["Priya","Forty-five years, and each of them thought they were the only one who knew.",""]
+],
+"gist":[
+["What happened on the day her parents met?",["Her mother went to the wrong house and stayed","Her father visited the wrong family by mistake","Her aunt introduced her mother to two men"],"O que aconteceu no dia em que os pais dela se conheceram?"],
+["What did Priya find out later?",["Both parents had hidden something","Her mother had planned the visit","Her father had studied dentistry"],"O que a Priya descobriu depois?"]
+],
+"detail":[
+["Why did her mother go alone?",["Her aunt wasn't well","Her aunt was too busy","It was only next door"],"Por que a mãe dela foi sozinha?",2,6],
+["Who did the woman at number fourteen think she was?",["Someone coming to mend curtains","Someone coming to sell sweets","Someone coming to marry her son"],"Quem a mulher do número catorze achou que ela era?",7,9],
+["What was the young man doing?",["Fixing a radio","Making the tea","Cooking a meal"],"O que o rapaz estava fazendo?",10,13],
+["What happened to the dentist?",["He waited and then married someone else","He came to the house to look for her","He complained to the aunt the same night"],"O que aconteceu com o dentista?",14,18],
+["What made her mother stay?",["He was embarrassed in a sweet way","She was afraid of the heavy rain","She didn't know how to get home"],"O que fez a mãe dela ficar?",20,24],
+["What had her father done?",["Covered the letter so she wouldn't have to leave","Changed the number on the door before she came","Told his mother to invite her for a second visit"],"O que o pai dela tinha feito?",24,26]
+],
+"catch":[
+[4,"was supposed to"],
+[8,"was going to"],
+[11,"he's been"],
+[14,"two hours"],
+[20,"just the two"],
+[22,"was about to"]
+],
+"fast":[
+[4,"supposed to","sa-pous-ta","O d de supposed some na fala comum antes de to: sa-pous-ta."],
+[8,"going to","gou-in-ta","Going to fica bem rápido, muitas vezes perto de gâ-na."],
+[0,"sit down","si-daun","O t de sit quase não se solta antes do d de down."]
+],
+"talk":[
+["Do you know how two people in your family met? Tell the story.","","My grandparents met at a bus stop in Salvador. My grandmother was about to get on the bus when he asked her the time, although he was wearing a watch. She noticed it, gave him the time anyway and missed the bus. They still argue about which bus it was.",""],
+["Do you believe some things are meant to be, or is it all chance?","","I think chance opens the door and then people decide whether to walk in. In this story the wrong number was an accident, but staying for two hours was a choice. If her mother had left politely, nothing would have happened, so I'd say it's mostly choice.",""]
+]
+}
+],
+"reading":{
+"kind":"biography",
+"title":"The woman who was twelve minutes late",
+"voice":"maya",
+"text":[
+["For most of her childhood, Ruth Parker's future was not a matter for discussion. Her mother was an accountant, her aunt was an accountant, and Ruth, who could add long columns of figures in her head, was going to be one too. She didn't particularly mind. Nobody had asked her whether she had any other dream, and she hadn't thought of asking herself.",""],
+["On the morning of her final exam she was twenty-two, well prepared and, so far, on time. She was supposed to arrive at the hall at nine. Halfway there, her old car got a flat tire. She changed it herself, in her best shirt, and ran the last three streets.",""],
+["The clock above the door said twelve minutes past nine. The man on duty pointed at it, shook his head and closed the door. The next exam was a year away.",""],
+["She meant to take it. She even paid the fee. But to earn some money in the meantime, she started helping at a bakery near her apartment, where the work began at four in the morning and nobody cared how well she could count. When the owner retired, he offered her the business. On a whim, and against every piece of advice her family gave her, she said yes.",""],
+["\"I knew exactly what a risky loan looked like,\" she said later. \"I had studied it. I signed one anyway.\"",""],
+["The bakery survived for seventeen years. It was never rich, but it was loved. Ruth got married in it, between the ovens and the front window, and her wedding cake collapsed during the ceremony. Then a supermarket opened across the road, the rent doubled, and she struggled for two more years before she admitted it was over. She has always said that she doesn't regret opening the shop. She does regret waiting so long to close it.",""],
+["Closing was not a simple matter either. There were suppliers to pay, two employees to help into new jobs and a sign to take down, which she did herself on a Sunday morning so that no one would watch. Then she went home and slept for most of a week.",""],
+["At fifty-four she was working in an office again, doing other people's accounts and feeling that she had missed the boat. Then her neighbor's kitchen clock stopped. Ruth borrowed it for a weekend, mainly because she was bored, took it to pieces on the dining table and was still there at dawn on Monday.",""],
+["She spent the next six years learning. An elderly clockmaker, who claimed he did not teach, let her sweep his floor on Saturdays and slowly began to leave broken things where she could reach them. At sixty, the age at which most of her friends were planning cruises, she rented a room above a shoe shop and put a sign in the window.",""],
+["Today, at seventy-one, she restores clocks that other people have given up on. The waiting list is eight months long. Customers tell her the clocks belonged to grandparents, or stood in the room on the night somebody was born. \"They think they're bringing me a machine,\" she says. \"Usually they're bringing me a person.\"",""],
+["Last spring a letter arrived from her old college. The clock above the examination hall had finally stopped, and someone had heard that she was the best in the region. Ruth accepted the job. When she opened the case, she found a note from a technician, written fifty years earlier: \"Runs fast. Twelve minutes. To be repaired when there is money.\"",""],
+["She read it twice. That morning, so long ago, she had arrived at exactly nine.",""],
+["Friends ask whether she was angry. She says she sat down on the floor for a while, and then she started to laugh. If the door had stayed open, she would have passed, and she would probably have been a good accountant for forty years. She repaired the clock, set it to the correct time and sent the college a bill. It was, she admits, a fairly large one.",""]
+],
+"before":[
+["accountant","contador(a)"],
+["flat tire","pneu furado"],
+["loan","empréstimo"],
+["waiting list","lista de espera"],
+["technician","técnico"],
+["bill","conta, cobrança"]
+],
+"gist":[
+["What is this text about?",["A life that changed direction by accident and again by choice","A woman who finally succeeded as an accountant late in life","A family business that was passed down through generations"],"Sobre o que é o texto?"],
+["How does Ruth feel about the discovery at the end?",["Surprised at first, and then able to see the funny side","So angry that she refuses to finish the job","Sorry that she never took the exam a second time"],"Como a Ruth se sente sobre a descoberta no final?"]
+],
+"detail":[
+["Why did Ruth study accounting?",["It was what the family expected of her.","She had dreamed of it since she was little.","It was the only course near her home."],"Por que a Ruth estudou contabilidade?",0],
+["What did she intend to do after being turned away?",["Try the exam again the following year","Look for a full career in baking","Complain about the man at the door"],"O que ela pretendia fazer depois de ser barrada?",3],
+["What does Ruth mean by saying she signed the loan anyway?",["She knew the danger and accepted it.","She did not understand what she was signing.","Her family forced her to borrow the money."],"O que a Ruth quer dizer quando fala que assinou o empréstimo mesmo assim?",4],
+["What is Ruth sorry about, concerning the bakery?",["That she did not shut it sooner","That she ever decided to open it","That she moved it across the road"],"Do que a Ruth se arrepende em relação à padaria?",5],
+["How did the old clockmaker teach her?",["Indirectly, by leaving work within her reach","In regular classes that she paid for on Saturdays","By giving her books to study while she cleaned"],"Como o velho relojoeiro a ensinou?",8],
+["What does Ruth mean when she says customers are bringing her a person?",["The clocks carry memories of someone they loved.","Many customers come mainly to have someone to talk to.","Each clock behaves in its own difficult way."],"O que a Ruth quer dizer quando fala que os clientes trazem uma pessoa?",9],
+["What did the note inside the college clock show?",["Ruth had not really been late.","Ruth had arrived even later than she thought.","Somebody had changed the clock to stop her."],"O que o bilhete dentro do relógio da faculdade mostrava?",11]
+],
+"truth":[
+["Ruth repaired her car without waiting for help.","","true","She changed the tire herself, in her best shirt."],
+["Her family encouraged her to take over the bakery.","","false","She said yes against every piece of advice her family gave her."],
+["Ruth and her husband are still together.","","not said","The text mentions the wedding, but nothing about the marriage afterwards."],
+["People now have to wait more than half a year for her to work on their clocks.","","true","The waiting list is eight months long."],
+["Ruth repaired the college clock for free.","","false","She sent the college a fairly large bill."]
+],
+"guess":[
+["in the meantime",3,["while waiting for something else","at a very cruel moment","for the rest of her life"]],
+["struggled",5,["had a very hard time","made a lot of money","stayed away on purpose"]],
+["dawn",7,["the time when it gets light","the middle of the night","the end of the working day"]],
+["given up on",9,["stopped trying to fix","paid too much for","forgotten at home"]]
+],
+"talk":[
+["Has a small accident ever changed your plans in a good way?","","Actually, yes. I was going to join the swimming team, but I hurt my shoulder a week before. A friend invited me to watch her theater group, and I ended up staying. That was three years ago. I don't know if I would've ever tried acting otherwise.",""],
+["Would you start a completely new career at sixty?","","I hope I would, but I'm not sure. It must be scary to be a beginner again when your friends are slowing down. Still, if I had a passion like Ruth's, I'd rather try and fail than spend ten years thinking that I'd missed the boat.",""]
+]
+},
+"writing":{
+"kind":"diary",
+"title":["The night before the answer","Na véspera da resposta"],
+"situation":["Camila, a young cook, has to answer an offer from a restaurant in Lisbon by tomorrow noon. She writes in her diary.","A Camila, uma cozinheira jovem, precisa responder até amanhã ao meio-dia a uma proposta de um restaurante em Lisboa. Ela escreve no diário."],
+"model":[
+["Say what moment it is and how you feel.","Diga que momento é este e como você se sente.","Sunday, almost midnight. Tomorrow at noon I have to say yes or no to Lisbon, and I've changed my mind about six times since supper."],
+["Tell what you were going to do before the offer.","Conte o que você ia fazer antes da proposta.","A week ago everything was simple. I was going to stay at Dona Rosa's restaurant, save for a car and finally take over the desserts. I was even about to sign a new lease with Julia."],
+["Say what changed everything.","Diga o que mudou tudo.","Then, out of the blue, Paul called. He's a chef in Lisbon. He'd tasted my coconut cake at his cousin's wedding, and he wants me for a year."],
+["Weigh what each choice would cost.","Pese o que cada escolha custaria.","If I go, I'll learn things I could never learn here, but I'll miss Dad's birthday, and Julia will have to find a stranger to share with. If I stay, nothing breaks. The trouble is that I might spend years wondering what that kitchen was like."],
+["End with where you stand tonight.","Termine com o que você sente hoje à noite.","Dad says to sleep on it. Very funny. What I can't ignore is this: when Paul said \"Lisbon,\" I was already thinking about which knives to pack."]
+],
+"modelPt":"",
+"phrases":[
+["I was going to..., but then...","Eu ia..., mas aí..."],
+["I was just about to...","Eu estava quase para..."],
+["Out of the blue, ...","Do nada, ..."],
+["Part of me wants to..., but...","Parte de mim quer..., mas..."],
+["If I go, I'll..., but I'll miss...","Se eu for, vou..., mas vou sentir falta de..."],
+["The thing that worries me most is...","O que mais me preocupa é..."],
+["I keep asking myself whether...","Fico me perguntando se..."],
+["I'd regret it if I didn't...","Eu me arrependeria se não..."]
+],
+"correct":[
+["I was going accept the job.",["I was going to accept the job."],"O plano que você tinha é was going to + verbo. O to não pode faltar."],
+["I keep to think about it.",["I keep thinking about it.","I keep thinking about that.","I keep on thinking about it.","I keep on thinking about that."],"Continuar fazendo algo é keep + -ing, sem to."],
+["If I will go, I'll miss my family.",["If I go, I'll miss my family."],"Depois de if, para falar do futuro, o verbo fica no presente."],
+["I have to do a decision tonight.",["I have to make a decision tonight.","I have to take a decision tonight."],"Tomar uma decisão é make a decision, não do a decision."],
+["I'm thinking in my parents.",["I'm thinking about my parents.","I'm thinking of my parents."],"Pensar em alguém é think about ou think of."],
+["It depends of the salary.",["It depends on the salary."],"Depender de é depend on."]
+],
+"change":[
+{
+"do":["Say it was your plan. Use was going to.","Diga que era o seu plano. Use was going to."],
+"items":[
+["My plan was to study law.",["I was going to study law."]],
+["Our plan was to move in June.",["We were going to move in June."]],
+["Her plan was to sell the bakery.",["She was going to sell the bakery."]]
+]
+},
+{
+"do":["Join with if to imagine the choice. Start with: If...","Junte com if para imaginar a escolha. Comece com: If..."],
+"items":[
+["Maybe I will stay. Then I will save money.",["If I stay, I will save money.","If I stay, then I will save money.","If I stayed, I would save money."]],
+["Maybe I will go. Then I will learn the language.",["If I go, I will learn the language.","If I go, then I will learn the language.","If I went, I would learn the language."]],
+["Maybe I will say no. Then they will ask someone else.",["If I say no, they will ask someone else.","If I say no, then they will ask someone else.","If I said no, they would ask someone else."]]
+]
+}
+],
+"plan":[
+["What is the offer, and when do you have to answer?","Qual é a proposta, e até quando você precisa responder?"],
+["What were you going to do before it arrived?","O que você ia fazer antes de ela chegar?"],
+["What would you win and lose with each choice?","O que você ganharia e perderia com cada escolha?"],
+["What does your first reaction tell you?","O que a sua primeira reação diz?"]
+],
+"task":["You have a big offer far from home: a year of school abroad, a place on a team or a job in another city. Write your diary the night before you answer.","Você recebeu uma proposta grande e longe de casa: um ano de escola no exterior, uma vaga num time ou um emprego em outra cidade. Escreva no diário na véspera da resposta."],
+"length":[140,190],
+"use":["I was going to","If I go","If I stay","Part of me","miss"],
+"check":[
+["Does the reader know what the offer is and when you must answer?","Dá para saber qual é a proposta e até quando responder?"],
+["Is there an old plan with was going to or was about to?","Existe um plano antigo com was going to ou was about to?"],
+["Did you give something good and something bad for both choices?","Você deu um lado bom e um ruim para as duas escolhas?"],
+["Does it sound like you talking to yourself?","Parece você falando consigo mesmo?"],
+["Is there one concrete detail that only you would mention?","Há um detalhe concreto que só você citaria?"]
+],
+"sample":"Sunday, very late.\n\nThe volleyball academy in Curitiba wants me from February, and I have to answer tomorrow. Until this week my year was all planned. I was going to finish school here, play on Saturdays with the same girls and help Grandma with her garden. I was supposed to be captain, too.\n\nThen a coach I'd never seen sent my mother an email. She had watched the final, the one we lost!\n\nPart of me is already packing. Real training every day, a physical therapist, maybe a scholarship later. The other part keeps looking at my dog. If I go, I'll get much better, but I'll miss my sister growing up, and I'll probably sit on the bench for months. If I stay, I'll be the best player on a small team. That sounds nice until I say it twice.\n\nMom says she'll support either choice, and then she cries in the kitchen. Tomorrow I'm going to call the coach and ask who does the laundry there. It's a serious question.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Ten minutes to decide","Dez minutos para decidir"],
+"partner":"kate",
+"name":"Kate",
+"place":["Kate calls you on video from a ferry terminal. She has ten minutes to accept or refuse a job on an island.","A Kate te liga por vídeo de um terminal de balsas. Ela tem dez minutos para aceitar ou recusar um emprego numa ilha."],
+"goal":["Ask sharp questions, look at both sides and help her decide.","Faça perguntas certeiras, olhe os dois lados e ajude a Kate a decidir."],
+"swap":["Say you are so glad they answered: a job offer, and only ten minutes to decide.","Say you would manage a surf school for a year on a small island. Answer before your boat goes.","Say you would sleep above the school, but earn much less than today.","Mention another problem: on Monday you planned to sign for an apartment here.","Admit you almost refused on the phone, but something stopped you.","Say you imagine being seventy and sorry you never tried island life.","Say maybe, then ask directly what they would do in your place.","Say you needed that advice. Ask what to ask the employer before answering.","Praise the question, say you are calling now, and promise your friend the news first."],
+"turns":[
+["Thank goodness you picked up! I've just been offered a job, and I've got ten minutes to answer.","",["Say you're surprised and ask what the job is.",""],"Wow, that's really out of the blue! What kind of job is it?",""],
+["Running a surf school on a tiny island. A whole year. They need a yes or a no before my boat leaves.","",["Ask about one practical thing, such as money or housing.",""],"Okay, let's think. What about the money? And where would you live?",""],
+["A room above the school, and the pay's lower than now. Quite a lot lower, actually.","",["Say what worries you or what you like about that.",""],"Hmm, a free room helps, but I wouldn't like earning so much less.",""],
+["There's something else, though. The thing is, I was going to sign a lease on a flat here on Monday.","",["Ask how she feels about losing that plan.",""],"How would you feel about giving that up? Were you really looking forward to it?",""],
+["Honestly? I was about to say no on the phone, and something stopped me.","",["Ask what stopped her, or say what you think it was.",""],"Maybe you want it more than you think. What exactly stopped you?",""],
+["I keep picturing myself at seventy, saying I could've lived on an island and I didn't go.","",["Argue the other side for a moment.",""],"I get that, but you might also regret leaving your friends and your job here.",""],
+["Maybe. Okay, no more circles. If it were you, what would you do?","",["Give your honest advice and one reason.",""],"I'd go. A year isn't forever, and you can always come back and get a flat.",""],
+["Right. I needed to hear you say it. Is there anything I should ask them before I answer?","",["Suggest one question she should ask them.",""],"Yes, ask what happens if it doesn't work out. Can you leave after three months?",""]
+],
+"end":["Good one. I'm calling them now. Whatever I say, you're the first to know!",""]
+},
+{
+"title":["Delayed","Voo atrasado"],
+"partner":"george",
+"name":"Pilot",
+"place":["Your flight is badly delayed. In an airport cafe, a friendly man in a pilot's uniform shares your table.","O seu voo atrasou muito. Numa cafeteria do aeroporto, um homem simpático com uniforme de piloto divide a mesa com você."],
+"goal":["Swap stories about plans that changed by accident.","Troquem histórias sobre planos que mudaram por acaso."],
+"swap":["Ask to share their table, since everyone will probably be waiting a long time.","Say you should be flying a plane now. Ask where they are going, and why.","Ask if they always planned this trip, or if something made them decide.","Say rain made you a pilot: at eighteen you hid from it in a flying club.","Say you missed a bank interview because someone offered you a plane ride.","Say your wife believes such things are destiny. Ask if they agree.","Say you will tell your wife that. Ask if luck ever made them lose something.","Say the delay could be lucky too, and ask how they will use the time.","Say they are calling your flight, which another pilot will fly. Wish them a good trip."],
+"turns":[
+["Do you mind if I sit here? It looks as if we're all going to be stuck for a while.","",["Say he can sit and say something about the delay.",""],"Not at all, go ahead. I was supposed to be there by now.",""],
+["I was supposed to be flying one of these things, believe it or not. So where are you off to, and what for?","",["Say why you're traveling.",""],"I'm going to see my cousin. It's her wedding anniversary, and I promised I'd be there.",""],
+["Lovely. And was that the plan all along, or did something make you decide?","",["Say how the trip was decided.",""],"I wasn't going to go at all, but I saw a cheap ticket and bought it on a whim.",""],
+["Ha! I became a pilot because of the rain. I was eighteen, and I ran into a flying club to stay dry.","",["React and ask what he should've been doing that day.",""],"No way! So what did you do, just stay there? What were you supposed to be doing?",""],
+["I was meant to be at an interview at a bank. I was just leaving when somebody offered to take me up in a plane.","",["Tell him about a plan of yours that changed by chance.",""],"Something similar happened to me. I was going to join a gym, but I met a friend and ended up dancing.",""],
+["Funny how it goes. My wife says these things are meant to be. Do you believe that?","",["Say what you think and why.",""],"Not really. Things happen at random, but then you have to decide what to do with them.",""],
+["Hmm, I'll tell her you said that. And has luck ever closed a door on you?","",["Tell him about something you missed or lost by chance, or say never.",""],"Once. I got sick before an audition and missed the whole thing. I still think about it.",""],
+["Well, this delay might turn out to be good luck too. What'll you do with the extra time?","",["Say what you'll do while you wait.",""],"I'll call my cousin to say I'm going to be late, and maybe I'll have another coffee.",""]
+],
+"end":["Sounds like a plan. That's my flight they're calling. Well, somebody else's to fly. Safe trip!",""]
+}
+],
+"fluency":{
+"questions":[
+["Do you make up your mind quickly, or do you drive people crazy?","","Big things, quickly. Ask me what I want to eat and we'll be here all night.",""],
+["What's the best thing you've ever done on a whim?","","I got on a bus to the coast after work, still in my office clothes.",""],
+["Do you believe some people are meant to meet?","","Not really. I met my best friend because there was one empty chair.",""],
+["What do you regret not learning when you had the chance?","","Sewing. My aunt offered to teach me, and I went out to play instead.",""],
+["Have you ever won anything just by luck?","","A ham in a school raffle. I don't even eat ham.",""],
+["Which plan of yours do you keep postponing?","","Painting my bedroom. I was going to do it two summers ago.",""],
+["Is it better to follow your heart or to think it through?","","Think first, then follow your heart if it still wants the same thing.",""],
+["What's something that happened to you completely out of the blue?","","A teacher from elementary school wrote to me last month to ask how I was.",""]
+],
+"talk":{
+"topic":["Something I was about to do and didn't","Uma coisa que eu estava prestes a fazer e não fiz"],
+"points":[
+["What you were going to do","O que você ia fazer"],
+["How you felt then","Como você se sentia na hora"],
+["What stopped you","O que te impediu"],
+["Whether you're glad or sorry","Se você ficou feliz ou se arrependeu"]
+],
+"useful":[
+["I was about to... when...","Eu estava prestes a... quando..."],
+["I'd completely made up my mind.","Eu estava totalmente decidido(a)."],
+["I was supposed to..., but...","Era para eu..., mas..."],
+["I had second thoughts.","Pensei melhor e hesitei."],
+["I don't regret...","Não me arrependo de..."]
+],
+"model":"Last June I was about to send an email to my whole company. All three hundred people. I'm Victor, I'm twenty-nine, and I work for a shipping firm in Lima. My boss had taken my report, put her name on it and received a prize for it. I'd written a whole page. It had dates, it had proof, and it had the word \"shame\" in it twice. My finger was on the button when the lights went out. The whole street, for two hours. I sat in the dark feeling very passionate, then less passionate, then hungry. By the time the power came back, I'd changed one thing: the address. I sent it only to her. She didn't answer until the next morning. She didn't really apologize, but my name's on the report now. I've still got the long version saved. I enjoy reading it, and I'm glad nobody else has.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Talk about a choice you made, such as a sport, a course or a school, and what would have happened if you had chosen differently.","pt":"Fale sobre uma escolha que você fez, como um esporte, curso ou escola, e o que teria acontecido se tivesse escolhido diferente.","ask":["What's a choice you're glad you made?","What almost held you back?","What would have happened if you'd said no?"],"model":"I'm really glad I joined the theater group last year. I almost didn't, because I was shy and I kept overthinking it. My cousin told me to give it a shot. If I'd stayed at home, I wouldn't have met my two best friends, and I'd probably still be afraid of speaking in class. At first I doubted myself, but then I decided to go with the flow. Looking back, it was a great opportunity. No regrets at all, and I'm grateful to my cousin."},
-"adult":{"task":"Tell a new friend about a big decision in your life and imagine the alternative.","pt":"Conte a um novo amigo sobre uma grande decisão da sua vida e imagine a alternativa.","ask":["Have you ever turned down a big opportunity?","Where would you be if you'd made the other choice?","Do you have any regrets?"],"model":"Yes, once. Five years ago I turned down a job in another city because my mother was ill. It was a big sacrifice, and I was at a crossroads. If I'd accepted it, I'd have earned a lot more, and I'd probably be a manager now. But I wouldn't have started my own business, and I wouldn't have spent that time with her. When I look back on it, I don't have any regrets. I had a gut feeling that I should stay, and things worked out in the end."},
+"teen":{
+"task":"Talk about a choice you made, such as a sport, a course or a school, and what would have happened if you had chosen differently.",
+"pt":"Fale sobre uma escolha que você fez, como um esporte, curso ou escola, e o que teria acontecido se tivesse escolhido diferente.",
+"ask":["What's a choice you're glad you made?","What almost held you back?","What would have happened if you'd said no?"],
+"model":"I'm really glad I joined the theater group last year. I almost didn't, because I was shy and I kept overthinking it. My cousin told me to give it a shot. If I'd stayed at home, I wouldn't have met my two best friends, and I'd probably still be afraid of speaking in class. At first I doubted myself, but then I decided to go with the flow. Looking back, it was a great opportunity. No regrets at all, and I'm grateful to my cousin."
+},
+"adult":{
+"task":"Tell a new friend about a big decision in your life and imagine the alternative.",
+"pt":"Conte a um novo amigo sobre uma grande decisão da sua vida e imagine a alternativa.",
+"ask":["Have you ever turned down a big opportunity?","Where would you be if you'd made the other choice?","Do you have any regrets?"],
+"model":"Yes, once. Five years ago I turned down a job in another city because my mother was ill. It was a big sacrifice, and I was at a crossroads. If I'd accepted it, I'd have earned a lot more, and I'd probably be a manager now. But I wouldn't have started my own business, and I wouldn't have spent that time with her. When I look back on it, I don't have any regrets. I had a gut feeling that I should stay, and things worked out in the end."
+},
 "role":["someone who is afraid to accept a new opportunity","a friend who once said no to something and still thinks about it","explain your doubts, ask what your friend would have done differently and decide whether to take a chance"]
 },
-"write":["Write about a moment that changed your path. Imagine what would have happened otherwise.","Escreva sobre um momento que mudou o seu caminho. Imagine o que teria acontecido de outra forma.","Three years ago I missed a bus and went into a small bookshop to wait. The owner was looking for someone to help on weekends, and I decided to take a chance. If the bus had been on time, I would never have walked through that door. I wouldn't have discovered that I love talking about books, and I'd probably be studying something else now. Was it fate or just a coincidence? I don't know. I'm simply grateful, because that job showed me a path I hadn't seen. No regrets, not even about that missed bus."]
+"write":["Write about a moment that changed your path. Imagine what would have happened otherwise.","Escreva sobre um momento que mudou o seu caminho. Imagine o que teria acontecido de outra forma.","Three years ago I missed a bus and went into a small bookshop to wait. The owner was looking for someone to help on weekends, and I decided to take a chance. If the bus had been on time, I would never have walked through that door. I wouldn't have discovered that I love talking about books, and I'd probably be studying something else now. Was it fate or just a coincidence? I don't know. I'm simply grateful, because that job showed me a path I hadn't seen. No regrets, not even about that missed bus."],
+"book":{
+"book":"The Weather Station",
+"chapter":"The radio man",
+"voice":"leo",
+"sofar":["During a storm, the radio spoke in Dr. Adams's voice while she was sitting there in silence, and it put Jack in charge. Anna thinks Jack did it.","Durante uma tempestade, o rádio falou com a voz da Dra. Adams enquanto ela estava ali sentada, calada, e pôs o Jack no comando. A Anna acha que foi o Jack."],
+"text":[
+["\"I didn't do it,\" I said. It's a sentence that sounds false even when it's true. I heard it coming out of my mouth, too high, and I watched Anna write something in her notebook. \"Are you writing that down? Seriously?\"",""],
+["\"I write things down,\" said Anna. \"It's what I do. A petrel denies having been near the nest, I write it down.\" Marco asked whether birds often denied things. She told him to go and dry his beard.",""],
+["Marco said that whoever it was, ghost or man, had ruined a good cup of cocoa. He got down on his knees to wipe the floor. Over his head, Anna was still looking at me. She had a way of waiting, without blinking, that probably made birds confess.",""],
+["Dr. Adams ordered us all to bed. In the morning, when the storm had blown itself out, she called me into the radio room and shut the door. The room still smelled of cocoa. She had the big station log open on the desk, and her hand was resting on the page.",""],
+["\"Every time our radio transmits, it keeps a record,\" she said. \"Correct?\" I said it was. \"Show me last night.\" I brought it up on the screen and turned the screen toward her. She didn't lean in. \"Read it to me,\" she said. \"Training.\"",""],
+["She said that a lot. Read me the barometer, Miller. Training. Read me yesterday's figures, training. Read me the label on this can, because a good observer reads labels. I'd been complaining about it to my pillow since June.",""],
+["So I read it. Our radio hadn't sent a single thing since six in the evening. \"Therefore it came from outside,\" she said. \"From outside, or from a recording,\" I said. \"And who would have a recording of you saying that?\"",""],
+["She closed the log. \"I did not send that message, Miller.\" \"I know you didn't,\" I said. \"I was looking right at you.\" \"Then we agree.\" She held out her hand, palm up, and waited. It took me a moment to understand that she wanted the key to the radio room.",""],
+["\"You think it was me,\" I said. \"I think you are clever with radios, and that you sometimes do things in order to be noticed.\" That stung, mainly because it was fair. I'd once rebuilt the coffee machine so that it beeped. I gave her the key.",""],
+["She sat for a while with her face toward the window. For a moment she didn't look like the chief at all. She looked like somebody's aunt who had missed the last bus. Then she straightened her back, and it was over.",""],
+["\"There is something else,\" she said, when I was at the door. \"I would rather you did not mention this on Friday.\" Friday at noon was when Mr. Baker called from the Service, which paid us. \"They will think we have all gone strange.\"",""],
+["I spent the rest of the morning being angry outdoors. You can do that very well on Gannet Island. I cleaned the rain gauge, I picked feathers out of the fence, and I composed a speech that began, \"For the record, Doctor,\" and never got any further.",""],
+["I should say a word about Mr. Baker. He was a cheerful man with a cold who asked the same four questions every week. Everyone healthy? Equipment working? Food holding out? Anything I should know? In seven months the answer to the last one had always been no.",""],
+["At lunch Marco served his Thursday soup, which he also served on Mondays. Anna ate hers standing by the window with her gloves on. \"It's freezing in my room in the mornings,\" she said. \"I could see my breath. Is the heating broken?\"",""],
+["\"Old windows,\" said Marco quickly. \"You want warm, marry a baker.\" He turned to the rest of us and said that he had a theory about last night, and that the theory was his grandmother. She'd been dead for twenty years and had always loved interrupting.",""],
+["\"Your grandmother speaks English with Dr. Adams's voice?\" asked Anna. Marco said the old lady had been very talented. Dr. Adams didn't join in. She was looking at the middle of the table, where the bread was, and feeling around for it with two fingers.",""],
+["I noticed that, the way you notice things that don't mean anything yet. I noticed something else, too. Lying on my bed that evening, I played our conversation back in my head, and one part of it bothered me.",""],
+["She'd said, \"I did not send that message.\" She was the most exact person I'd ever met. She corrected people who said \"less\" when they meant \"fewer.\" If someone had copied or invented her voice, why hadn't she simply told me that she'd never said those words?",""],
+["At supper I tried it out. \"Doctor, have you ever said that sentence? About the instruments?\" The kitchen went quiet. She finished chewing. \"Miller,\" she said, \"the rain gauge needs cleaning.\" \"I cleaned it this morning,\" I said. \"Then it needs admiring.\" Marco laughed so much that he had to sit down.",""],
+["She didn't look offended, and she didn't look surprised. She cut a piece of bread very slowly, keeping one finger on the edge of the knife to guide it. I remember thinking that even her bread was exact.",""],
+["That night I did something I'm good at. I set my alarm for half past two, pulled on two sweaters and sat on my bed with the door open a little, so that I could hear the radio through the wall. I had no real plan. I just wanted to be awake if she started talking again.",""],
+["The house creaked. Marco was snoring, or pretending to. Through the window the stars were very clear and the grass didn't move at all. At two forty, exactly, the little light in the hall went out. There was no storm. There wasn't even any wind.",""]
+],
+"words":[
+["station log","diário de registros da estação","the book where everything that happens is written down"],
+["barometer","barômetro","an instrument that measures the pressure of the air"],
+["rain gauge","pluviômetro","a container that measures how much rain has fallen"],
+["stung","doeu, magoou","hurt somebody's feelings"],
+["snoring","roncando","breathing noisily while you sleep"],
+["creaked","rangeu","made a high noise, like old wood"]
+],
+"quiz":[
+["What does the record in the house radio show?",["The house radio sent nothing that night","Somebody sent the message at midnight","Jack had used it just before the storm"],"O que o registro do rádio da casa mostra?",6],
+["Why does Dr. Adams take the key?",["She suspects Jack wants attention","She needs to repair the microphone","Mr. Baker has asked her to do it"],"Por que a Dra. Adams pega a chave?",8],
+["What is Anna's complaint at lunch?",["Her room is very cold in the mornings","The soup is the same on Thursdays","Somebody has been reading her notes"],"Qual é a reclamação da Anna no almoço?",13],
+["What bothers Jack about \"I did not send that message\"?",["She didn't say that she had never said it","She used a contraction for the first time","She said it before he had asked anything"],"O que incomoda o Jack na frase dela?",17],
+["Why is it odd that the light goes out at two forty?",["The weather is completely calm","The generator was brand new","Marco had just checked the cable"],"Por que é estranho a luz apagar às duas e quarenta?",21]
+],
+"next":["Why do you think the light went out on a calm night?","Por que você acha que a luz apagou numa noite sem vento?"]
+}
 }

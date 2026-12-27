@@ -1,610 +1,706 @@
 {
-  "id": "a2-11",
-  "can": [
-    [
-      "say what will happen if something else happens",
-      "dizer o que vai acontecer se outra coisa acontecer"
-    ],
-    [
-      "find your way and catch a train",
-      "achar o caminho e pegar um trem"
-    ],
-    [
-      "make a quick decision with another person",
-      "tomar uma decisão rápida com outra pessoa"
-    ]
-  ],
-  "words": [
-    [
-      "if",
-      "se",
-      "Ask me if you need help.",
-      "Me pergunte se precisar de ajuda."
-    ],
-    [
-      "miss",
-      "perder (o trem); sentir falta",
-      "Hurry up or we'll miss the bus.",
-      "Anda logo ou a gente vai perder o ônibus."
-    ],
-    [
-      "map",
-      "mapa",
-      "Look at the map. Where are we?",
-      "Olhe o mapa. Onde a gente está?"
-    ],
-    [
-      "road",
-      "estrada, rua",
-      "This road goes to the beach.",
-      "Esta estrada vai para a praia."
-    ],
-    [
-      "bridge",
-      "ponte",
-      "Cross the bridge and you'll see the park.",
-      "Atravesse a ponte e você vai ver o parque."
-    ],
-    [
-      "traffic",
-      "trânsito",
-      "I'm late because the traffic is terrible.",
-      "Estou atrasado porque o trânsito está horrível."
-    ],
-    [
-      "change",
-      "mudar, trocar",
-      "You have to change trains at the next station.",
-      "Você tem que trocar de trem na próxima estação."
-    ],
-    [
-      "cross",
-      "atravessar",
-      "Look left and right before you cross the street.",
-      "Olhe para os dois lados antes de atravessar a rua."
-    ],
-    [
-      "reach",
-      "chegar a, alcançar",
-      "We'll reach the city before dark.",
-      "A gente vai chegar à cidade antes de escurecer."
-    ],
-    [
-      "fast",
-      "rápido",
-      "That car is going too fast.",
-      "Aquele carro está indo rápido demais."
-    ],
-    [
-      "slow",
-      "lento, devagar",
-      "The internet is very slow today.",
-      "A internet está muito lenta hoje."
-    ],
-    [
-      "quickly",
-      "rapidamente, depressa, rápido",
-      "Eat quickly. The movie starts in five minutes.",
-      "Come depressa. O filme começa em cinco minutos."
-    ],
-    [
-      "possible",
-      "possível",
-      "Is it possible to pay by card?",
-      "É possível pagar com cartão?"
-    ],
-    [
-      "impossible",
-      "impossível",
-      "I can't open this bottle. It's impossible!",
-      "Não consigo abrir esta garrafa. É impossível!"
-    ],
-    [
-      "important",
-      "importante",
-      "Don't forget your passport. It's very important.",
-      "Não esqueça o passaporte. É muito importante."
-    ],
-    [
-      "chance",
-      "chance, oportunidade",
-      "This job is a great chance for me.",
-      "Este emprego é uma ótima chance para mim."
-    ],
-    [
-      "choice",
-      "escolha, opção",
-      "We have no choice. The bus is gone, so we walk.",
-      "Não temos escolha. O ônibus já foi, então vamos a pé."
-    ],
-    [
-      "decide",
-      "decidir",
-      "I can't decide. Pizza or chicken?",
-      "Não consigo decidir. Pizza ou frango?"
-    ],
-    [
-      "agree",
-      "concordar",
-      "I agree with you. That's a good idea.",
-      "Concordo com você. É uma boa ideia."
-    ],
-    [
-      "believe",
-      "acreditar",
-      "I don't believe it. Is it really you?",
-      "Não acredito. É você mesmo?"
-    ],
-    [
-      "instead",
-      "em vez disso",
-      "Don't take the car. Take the train instead.",
-      "Não vá de carro. Vá de trem em vez disso."
-    ],
-    [
-      "as soon as",
-      "assim que",
-      "Call me as soon as you arrive.",
-      "Me ligue assim que você chegar."
-    ],
-    [
-      "along",
-      "ao longo de, por",
-      "We walked along the river.",
-      "A gente caminhou ao longo do rio."
-    ],
-    [
-      "battery",
-      "bateria",
-      "My phone battery is almost dead.",
-      "A bateria do meu celular está quase acabando."
-    ],
-    [
-      "charge",
-      "carregar (bateria)",
-      "Can I charge my phone here?",
-      "Posso carregar meu celular aqui?"
-    ],
-    [
-      "text",
-      "mandar mensagem; mensagem de texto",
-      "Don't call me in class. Just text me.",
-      "Não me ligue na aula. Só me mande mensagem."
-    ],
-    [
-      "step",
-      "passo; degrau",
-      "Careful! There's a step by the door.",
-      "Cuidado! Tem um degrau perto da porta."
-    ]
-  ],
-  "chunks": [
-    [
-      "We're going to miss it!",
-      "A gente vai perder!"
-    ],
-    [
-      "What if we're late?",
-      "E se a gente se atrasar?"
-    ],
-    [
-      "My battery is dying.",
-      "Minha bateria está acabando."
-    ],
-    [
-      "Text me when you get there.",
-      "Me manda mensagem quando chegar."
-    ],
-    [
-      "Which platform is it?",
-      "Qual é a plataforma?"
-    ],
-    [
-      "Let's take a taxi instead.",
-      "Vamos de táxi em vez disso."
-    ],
-    [
-      "It's your choice.",
-      "Você que sabe."
-    ],
-    [
-      "We made it!",
-      "Conseguimos!"
-    ]
-  ],
-  "scene": {
-    "place": "Harbor Street, in the morning. Nina has the photo. There is a photo shop stamp on the back, from another town.",
-    "placePt": "Harbor Street, de manhã. A Nina está com a foto. No verso tem o carimbo de uma loja de fotos de outra cidade.",
-    "lines": [
-      [
-        "Nina",
-        "The train leaves at ten. If we run, we'll catch it.",
-        "O trem sai às dez. Se a gente correr, pega."
-      ],
-      [
-        "Leo",
-        "Relax. I've got a map. I know a fast way.",
-        "Calma. Tenho um mapa. Sei um caminho rápido."
-      ],
-      [
-        "Nina",
-        "Leo, this map is older than me.",
-        "Leo, esse mapa é mais velho do que eu."
-      ],
-      [
-        "Leo",
-        "Old roads are good roads. We'll cross the bridge.",
-        "Estrada velha é estrada boa. Vamos atravessar a ponte."
-      ],
-      [
-        "Nina",
-        "The bridge is closed!",
-        "A ponte está fechada!"
-      ],
-      [
-        "Leo",
-        "Okay, a small change of plan. We'll go along the river.",
-        "Tá, uma pequena mudança de plano. Vamos pela beira do rio."
-      ],
-      [
-        "Nina",
-        "That way is impossible. We'll miss it. Let's take a taxi instead.",
-        "Por aí é impossível. A gente vai perder o trem. Vamos de táxi."
-      ],
-      [
-        "Leo",
-        "In this traffic? A taxi is slower than my grandmother.",
-        "Nesse trânsito? Táxi é mais lento que a minha avó."
-      ],
-      [
-        "Nina",
-        "Then run. Quickly! Watch the step!",
-        "Então corre. Depressa! Olha o degrau!"
-      ],
-      [
-        "Leo",
-        "If I fall down, tell Grace she can't have my guitar.",
-        "Se eu cair, avisa a Grace que ela não fica com o meu violão."
-      ],
-      [
-        "Nina",
-        "There it is! Get on!",
-        "Olha ele ali! Sobe!"
-      ],
-      [
-        "Leo",
-        "We made it. I don't believe it. Is this the right train?",
-        "Conseguimos. Não acredito. Esse é o trem certo?"
-      ],
-      [
-        "Nina",
-        "It is. As soon as we arrive, we'll find the shop.",
-        "É, sim. Assim que a gente chegar, procura a loja."
-      ],
-      [
-        "Leo",
-        "Grace just texted. The shop closes at twelve.",
-        "A Grace acabou de mandar mensagem. A loja fecha ao meio-dia."
-      ],
-      [
-        "Nina",
-        "When does this train get there?",
-        "Que horas esse trem chega lá?"
-      ],
-      [
-        "Leo",
-        "Five to twelve. If it isn't late.",
-        "Cinco para o meio-dia. Se não atrasar."
-      ]
-    ],
-    "quiz": [
-      [
-        "Why are Nina and Leo running?",
-        [
-          "To catch a train",
-          "To catch a bus",
-          "To go home"
-        ],
-        "Por que a Nina e o Leo estão correndo?"
-      ],
-      [
-        "What is the problem with the bridge?",
-        [
-          "It's closed.",
-          "It's very old.",
-          "It's full of taxis."
-        ],
-        "Qual é o problema com a ponte?"
-      ],
-      [
-        "What time does the shop close?",
-        [
-          "At twelve",
-          "At ten",
-          "At five"
-        ],
-        "Que horas a loja fecha?"
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "If + present, will",
-    "en": "To talk about a possible future, use the present after if and will in the other part. Do the same after when and as soon as. Never put will right after if in these sentences.",
-    "pt": "Em português a gente diz \"se chover\" e \"quando eu chegar\". Em inglês, depois de if, when e as soon as, o verbo fica no presente: if it rains, when I arrive. O will vai na outra parte da frase. As duas partes podem trocar de lugar: I'll call you if I'm late. Não esqueça o s do he, she e it: if she leaves now.",
-    "table": [
-      [
-        "If we run, we'll catch it.",
-        "Se a gente correr, pega."
-      ],
-      [
-        "If it rains, I'll take a taxi.",
-        "Se chover, vou pegar um táxi."
-      ],
-      [
-        "I'll text you when I arrive.",
-        "Te mando mensagem quando chegar."
-      ],
-      [
-        "As soon as she gets home, she'll call.",
-        "Assim que chegar em casa, ela liga."
-      ],
-      [
-        "If you don't hurry, you'll miss it.",
-        "Se não se apressar, você vai perder."
-      ],
-      [
-        "What will you do if it's closed?",
-        "O que você vai fazer se estiver fechada?"
-      ]
-    ],
-    "traps": [
-      [
-        "If it will rain, I'll stay home.",
-        "If it rains, I'll stay home.",
-        "Depois de if, use o presente. O will fica só na outra parte."
-      ],
-      [
-        "When I will arrive, I'll call.",
-        "When I arrive, I'll call.",
-        "\"Quando eu chegar\" é when I arrive, sem will."
-      ],
-      [
-        "I lost the bus.",
-        "I missed the bus.",
-        "Para \"perdi o ônibus\", use miss. Lose é perder um objeto ou um jogo."
-      ]
-    ],
-    "drills": [
-      [
-        "If we ___ the train, we'll take the next one.",
-        [
-          "miss",
-          "will miss",
-          "missing"
-        ]
-      ],
-      [
-        "If the movie is boring, we ___ home.",
-        [
-          "will go",
-          "went",
-          "going"
-        ]
-      ],
-      [
-        "I'll text you as soon as I ___.",
-        [
-          "arrive",
-          "will arrive",
-          "arrived"
-        ]
-      ],
-      [
-        "If she ___ now, she'll reach the station on time.",
-        [
-          "leaves",
-          "will leave",
-          "leaving"
-        ]
-      ],
-      [
-        "We'll be late if we ___ hurry.",
-        [
-          "don't",
-          "doesn't",
-          "aren't"
-        ]
-      ],
-      [
-        "What will you do if your battery ___?",
-        [
-          "dies",
-          "will die",
-          "die"
-        ]
-      ],
-      [
-        "When I get home, I ___ my phone.",
-        [
-          "will charge",
-          "charged",
-          "charging"
-        ]
-      ],
-      [
-        "If you ___ left here, you'll see the bridge.",
-        [
-          "turn",
-          "turns",
-          "will turn"
-        ]
-      ],
-      [
-        "___ soon as we arrive, we'll call Grace.",
-        [
-          "As",
-          "When",
-          "If"
-        ]
-      ],
-      [
-        "If you don't eat now, you ___ hungry later.",
-        [
-          "will be",
-          "were",
-          "being"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Join your words: an‿hour, pick‿it‿up",
-    "en": "People join the last sound of one word to the next word. Two different groups of words can sound almost the same, so listen to the situation.",
-    "pt": "Quem fala inglês não para entre as palavras. A consoante do final pula para a palavra seguinte: an hour sai como \"a-náuer\", pick it up como \"pikirâp\", com o r fraco de \"caro\". Por isso a nice bucket e an ice bucket soam quase iguais. Fale o grupo inteiro como se fosse uma palavra só e não coloque \"i\" entre elas.",
-    "pairs": [
-      [
-        "pick it up",
-        "pick up"
-      ],
-      [
-        "turn it off",
-        "turn off"
-      ],
-      [
-        "an hour",
-        "our"
-      ],
-      [
-        "an old coat",
-        "old coats"
-      ],
-      [
-        "Is it open?",
-        "It's open."
-      ],
-      [
-        "a cup of ice",
-        "a cup of rice"
-      ]
-    ],
-    "say": [
-      "An hour.",
-      "Pick it up.",
-      "Come on in and sit down.",
-      "If it isn't open, we'll ask an old neighbor.",
-      "Get on it as soon as it arrives, and don't put it off."
-    ]
-  },
-  "story": {
-    "title": "The man with the rings",
-    "text": [
-      [
-        "Jonas is from Germany. Last June his best friend got married in a small town.",
-        "O Jonas é da Alemanha. Em junho passado, o melhor amigo dele se casou numa cidadezinha."
-      ],
-      [
-        "Jonas had one important job: the rings. But he missed the train.",
-        "O Jonas tinha uma tarefa importante: as alianças. Mas ele perdeu o trem."
-      ],
-      [
-        "The next one was in two hours, and his phone battery was dead. A farmer stopped his truck near the station.",
-        "O próximo só passava em duas horas, e o celular estava sem bateria. Um fazendeiro parou a caminhonete perto da estação."
-      ],
-      [
-        "\"If you don't mind the chickens, I'll take you,\" the man said. Jonas had no choice.",
-        "\"Se você não se importar com as galinhas, eu te levo\", disse o homem. O Jonas não tinha escolha."
-      ],
-      [
-        "The truck was slow and the smell was terrible. But Jonas was the first guest to arrive!",
-        "A caminhonete era lenta e o cheiro era horrível. Mas o Jonas foi o primeiro convidado a chegar!"
-      ],
-      [
-        "The other guests were on the next train, and it stopped on a bridge for three hours. Everyone says Jonas is very smart. He doesn't say anything.",
-        "Os outros convidados estavam no trem seguinte, e ele ficou três horas parado numa ponte. Todo mundo diz que o Jonas é muito esperto. Ele não diz nada."
-      ]
-    ],
-    "quiz": [
-      [
-        "What was Jonas's job?",
-        [
-          "To bring the rings",
-          "To drive the guests",
-          "To make the cake"
-        ],
-        "Qual era a tarefa do Jonas?"
-      ],
-      [
-        "What was wrong with his phone?",
-        [
-          "The battery was dead.",
-          "It fell into a river.",
-          "He left it on the train."
-        ],
-        "Qual era o problema com o celular dele?"
-      ],
-      [
-        "How did he get to the town?",
-        [
-          "In a truck with chickens",
-          "On the next train",
-          "In a taxi"
-        ],
-        "Como ele chegou à cidade?"
-      ],
-      [
-        "What happened to the other guests?",
-        [
-          "Their train stopped on a bridge.",
-          "They got there before Jonas.",
-          "They went with the farmer."
-        ],
-        "O que aconteceu com os outros convidados?"
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "You and a friend are late for a movie. Decide what to do.",
-      "pt": "Você e um amigo estão atrasados para o cinema. Decidam o que fazer.",
-      "ask": [
-        "Oh no, look at the time! What will we do if we miss the bus?",
-        "My battery is almost dead. What if your mom calls?",
-        "What will you do if there are no tickets?"
-      ],
-      "model": "If we miss the bus, we'll walk along the river. It's not far, and we can get there in fifteen minutes if we walk fast. I'll text my mom as soon as we arrive. If there are no tickets, we'll eat ice cream instead. Do you agree?",
-      "askPt": [
-        "Ai, não, olha a hora! O que a gente vai fazer se perder o ônibus?",
-        "Minha bateria está quase acabando. E se a sua mãe ligar?",
-        "O que você vai fazer se não tiver ingresso?"
-      ],
-      "modelPt": "Se a gente perder o ônibus, vai andando pela beira do rio. Não é longe, e dá para chegar lá em quinze minutos se a gente andar rápido. Vou mandar uma mensagem para a minha mãe assim que a gente chegar. Se não tiver ingresso, a gente toma sorvete em vez disso. Concorda?"
-    },
-    "adult": {
-      "task": "You are going to miss your train to an important meeting. Call a coworker.",
-      "pt": "Você vai perder o trem para uma reunião importante. Ligue para um colega.",
-      "ask": [
-        "Where are you? The meeting is important!",
-        "What will you do if you miss the train?",
-        "When will you get here?"
-      ],
-      "model": "I'm so sorry. My car didn't start, and the bus was late. If I miss this train, I'll call my brother, and he'll drive me instead. I don't have much choice. My battery is low, but I'll text you as soon as I reach the station. If I'm late, please start without me.",
-      "askPt": [
-        "Onde você está? A reunião é importante!",
-        "O que você vai fazer se perder o trem?",
-        "Quando você vai chegar aqui?"
-      ],
-      "modelPt": "Mil desculpas. Meu carro não pegou e o ônibus atrasou. Se eu perder este trem, ligo para o meu irmão e ele me leva. Não tenho muita escolha. Minha bateria está fraca, mas mando uma mensagem assim que chegar à estação. Se eu me atrasar, por favor, comecem sem mim."
-    },
-    "role": [
-      "a traveler in a hurry",
-      "a calm friend who knows the town",
-      "choose the way, say what will happen if and agree on a plan"
-    ]
-  },
-  "write": [
-    "Write a message to a friend who is waiting for you.",
-    "Escreva uma mensagem para um amigo que está esperando você.",
-    "Hi! I'm on the wrong bus! It's going to the beach, not to your house. If the driver stops soon, I'll get off and run. If he doesn't, I'll go for a swim before dinner! Don't worry if I'm late. And if there's pizza, please don't eat it all!",
-    "Oi! Peguei o ônibus errado! Ele está indo para a praia, e não para a sua casa. Se o motorista parar logo, eu desço e vou correndo. Se ele não parar, vou nadar um pouco antes do jantar! Não se preocupe se eu me atrasar. E, se tiver pizza, por favor, não coma tudo!"
-  ]
+"id":"a2-11",
+"voices":{"wa":"priya","fm":"sam"},
+"can":[
+["say what will happen if something else happens","dizer o que vai acontecer se outra coisa acontecer"],
+["find your way and catch a train","achar o caminho e pegar um trem"],
+["make a quick decision with another person","tomar uma decisão rápida com outra pessoa"]
+],
+"first":27,
+"words":[
+["if","se","Ask me if you need help.","Me pergunte se precisar de ajuda."],
+["miss","perder (o trem); sentir falta","Hurry up or we'll miss the bus.","Anda logo ou a gente vai perder o ônibus."],
+["map","mapa","Look at the map. Where are we?","Olhe o mapa. Onde a gente está?"],
+["road","estrada, rua","This road goes to the beach.","Esta estrada vai para a praia."],
+["bridge","ponte","Cross the bridge and you'll see the park.","Atravesse a ponte e você vai ver o parque."],
+["traffic","trânsito","I'm late because the traffic is terrible.","Estou atrasada porque o trânsito está horrível."],
+["change","mudar, trocar","You have to change trains at the next station.","Você tem que trocar de trem na próxima estação."],
+["cross","atravessar","Look left and right before you cross the street.","Olhe para os dois lados antes de atravessar a rua."],
+["reach","chegar a, alcançar","We'll reach the city before dark.","A gente vai chegar à cidade antes de escurecer."],
+["fast","rápido","That car is going too fast.","Aquele carro está indo rápido demais."],
+["slow","lento, devagar","The internet is very slow today.","A internet está muito lenta hoje."],
+["quickly","rapidamente, depressa, rápido","Eat quickly. The movie starts in five minutes.","Come depressa. O filme começa em cinco minutos."],
+["possible","possível","Is it possible to pay by card?","É possível pagar com cartão?"],
+["impossible","impossível","I can't open this bottle. It's impossible!","Não consigo abrir esta garrafa. É impossível!"],
+["important","importante","Don't forget your passport. It's very important.","Não esqueça o passaporte. É muito importante."],
+["chance","chance, oportunidade","This job is a great chance for me.","Este emprego é uma ótima chance para mim."],
+["choice","escolha, opção","We have no choice. The bus is gone, so we walk.","Não temos escolha. O ônibus já foi, então vamos a pé."],
+["decide","decidir","I can't decide. Pizza or chicken?","Não consigo decidir. Pizza ou frango?"],
+["agree","concordar","I agree with you. That's a good idea.","Concordo com você. É uma boa ideia."],
+["believe","acreditar","I don't believe it. Is it really you?","Não acredito. É você mesmo?"],
+["instead","em vez disso","Don't take the car. Take the train instead.","Não vá de carro. Vá de trem em vez disso."],
+["as soon as","assim que","Call me as soon as you arrive.","Me ligue assim que você chegar."],
+["along","ao longo de, por","We walked along the river.","A gente caminhou ao longo do rio."],
+["battery","bateria","My phone battery is almost dead.","A bateria do meu celular está quase acabando."],
+["charge","carregar (bateria)","Can I charge my phone here?","Posso carregar meu celular aqui?"],
+["text","mandar mensagem; mensagem de texto","Don't call me in class. Just text me.","Não me ligue na aula. Só me mande mensagem."],
+["step","passo; degrau","Careful! There's a step by the door.","Cuidado! Tem um degrau perto da porta."],
+["motorcycle","moto","Put your helmet on before you get on the motorcycle.","Ponha o capacete antes de subir na moto."],
+["route","rota, caminho","This route is longer, but it has no traffic.","Essa rota é mais longa, mas não tem trânsito."],
+["limit","limite","Slow down! The limit here is thirty!","Vai mais devagar! O limite aqui é trinta!"],
+["blank","em branco","Don't leave the name line blank. Write something!","Não deixe a linha do nome em branco. Escreva algo!"],
+["cancel","cancelar","If it snows, they're going to cancel the trip.","Se nevar, eles vão cancelar a viagem."],
+["midnight","meia-noite","The last bus leaves at midnight.","O último ônibus sai à meia-noite."],
+["update","atualizar, atualização","Your app is old. You need to update it.","Seu app está velho. Você precisa atualizar."],
+["tunnel","túnel","We drove into the dark tunnel under the mountain.","Entramos no túnel escuro debaixo da montanha."],
+["speed","velocidade","The train goes at a speed of two hundred miles an hour.","O trem anda a uma velocidade de duzentas milhas por hora."],
+["ad","anúncio","I saw an ad for cheap flights online.","Vi um anúncio de voos baratos na internet."],
+["conference","conferência, congresso","Three hundred doctors are at the conference.","Trezentos médicos estão na conferência."],
+["final","último, final","This is the final call for flight two oh six.","Esta é a última chamada para o voo dois zero seis."],
+["robot","robô","A robot brought the food to our table.","Um robô trouxe a comida até a nossa mesa."],
+["wheel","roda","My suitcase lost one wheel, so I'm carrying it.","Minha mala perdeu uma roda, então estou carregando."],
+["arrival","chegada","Check the arrival time, so I can pick you up.","Veja o horário de chegada, para eu te buscar."],
+["available","disponível","Sorry, no taxi is available right now.","Desculpe, não há nenhum táxi disponível agora."],
+["onto","para cima de","The cat jumped onto the roof of the car.","O gato pulou para cima do teto do carro."],
+["direct","direto","It's a direct flight, so you don't change planes.","É um voo direto, então você não troca de avião."],
+["cab","táxi (cab)","It's raining. Let's get a cab.","Está chovendo. Vamos pegar um táxi."],
+["connect","conectar","I can't connect my phone to the hotel internet.","Não consigo conectar meu celular na internet do hotel."],
+["gum","chiclete","Chew some gum when the plane goes up.","Masque chiclete quando o avião subir."],
+["exit","saída","The bathroom is next to the exit.","O banheiro fica do lado da saída."],
+["motel","hotel de estrada","We slept in a cheap motel next to the highway.","Dormimos num hotel barato na beira da estrada."],
+["file","arquivo","I sent the file, but it was the wrong one!","Mandei o arquivo, mas era o errado!"],
+["towards","em direção a","The bus is coming towards us. Wave!","O ônibus está vindo na nossa direção. Acene!"],
+["slide","escorregador, escorregar","The kids go down the slide again and again.","As crianças descem o escorregador sem parar."],
+["ahead","à frente, adiante","Go straight ahead for two miles.","Siga em frente por duas milhas."],
+["location","localização","Send me your location, and I'll come and get you.","Me mande sua localização que eu vou te buscar."],
+["per","por (cada)","The bikes cost five dollars per hour.","As bikes custam cinco dólares por hora."],
+["press","apertar","Press the red button to stop the bus.","Aperte o botão vermelho para parar o ônibus."],
+["international","internacional","International flights leave from the other building.","Os voos internacionais saem do outro prédio."],
+["delivery","entrega","Delivery takes two days, and it's free.","A entrega leva dois dias e é de graça."],
+["track","rastrear","You can track your package on the app.","Você pode rastrear seu pacote pelo app."],
+["safety","segurança","For your safety, please wear your seat belt.","Para sua segurança, use o cinto."],
+["confirm","confirmar","Please confirm your seat by email.","Por favor, confirme seu assento por email."],
+["forward","para a frente","The line is moving. Step forward, please.","A fila está andando. Dê um passo à frente, por favor."],
+["row","fileira","Your seat is in row twelve, next to the window.","Seu assento é na fileira doze, do lado da janela."],
+["underground","subterrâneo","The parking lot is underground, below the store.","O estacionamento é subterrâneo, embaixo da loja."],
+["check in","fazer o check-in","You have to check in before two.","Você tem que fazer o check-in antes das duas."],
+["carry-on bag","bagagem de mão","One small carry-on bag can go on the plane with you.","Uma bagagem de mão pequena pode ir no avião com você."],
+["round trip","viagem de ida e volta","A round trip ticket is cheaper than two one-way tickets.","Uma passagem de ida e volta é mais barata que duas só de ida."],
+["log in","fazer login, entrar","Type your password to log in.","Digite sua senha para entrar."]
+],
+"chunks":[
+["We're going to miss it!","A gente vai perder!"],
+["What if we're late?","E se a gente se atrasar?"],
+["My battery is dying.","Minha bateria está acabando."],
+["Text me when you get there.","Me manda mensagem quando chegar."],
+["Which platform is it?","Qual é a plataforma?"],
+["Let's take a taxi instead.","Vamos de táxi em vez disso."],
+["It's your choice.","Você que sabe."],
+["We made it!","Conseguimos!"]
+],
+"scene":{
+"place":"Harbor Street, in the morning. Nina has the photo. There is a photo shop stamp on the back, from another town.",
+"placePt":"Harbor Street, de manhã. A Nina está com a foto. No verso tem o carimbo de uma loja de fotos de outra cidade.",
+"lines":[
+["Nina","The train leaves at ten. If we run, we'll catch it.","O trem sai às dez. Se a gente correr, pega."],
+["Leo","Relax. I've got a map. I know a fast way.","Calma. Tenho um mapa. Sei um caminho rápido."],
+["Nina","Leo, this map is older than me.","Leo, esse mapa é mais velho do que eu."],
+["Leo","Old roads are good roads. We'll cross the bridge.","Estrada velha é estrada boa. Vamos atravessar a ponte."],
+["Nina","The bridge is closed!","A ponte está fechada!"],
+["Leo","Okay, a small change of plan. We'll go along the river.","Tá, uma pequena mudança de plano. Vamos pela beira do rio."],
+["Nina","That way is impossible. We'll miss it. Let's take a taxi instead.","Por aí é impossível. A gente vai perder o trem. Vamos de táxi."],
+["Leo","In this traffic? A taxi is slower than my grandmother.","Nesse trânsito? Táxi é mais lento que a minha avó."],
+["Nina","Then run. Quickly! Watch the step!","Então corre. Depressa! Olha o degrau!"],
+["Leo","If I fall down, tell Grace she can't have my guitar.","Se eu cair, avisa a Grace que ela não fica com o meu violão."],
+["Nina","There it is! Get on!","Olha ele ali! Sobe!"],
+["Leo","We made it. I don't believe it. Is this the right train?","Conseguimos. Não acredito. Esse é o trem certo?"],
+["Nina","It is. As soon as we arrive, we'll find the shop.","É, sim. Assim que a gente chegar, procura a loja."],
+["Leo","Grace just texted. The shop closes at twelve.","A Grace acabou de mandar mensagem. A loja fecha ao meio-dia."],
+["Nina","When does this train get there?","Que horas esse trem chega lá?"],
+["Leo","Five to twelve. If it isn't late.","Cinco para o meio-dia. Se não atrasar."]
+],
+"quiz":[
+["Why are Nina and Leo running?",["To catch a train","To catch a bus","To go home"],"Por que a Nina e o Leo estão correndo?"],
+["What is the problem with the bridge?",["It's closed.","It's very old.","It's full of taxis."],"Qual é o problema com a ponte?"],
+["What time does the shop close?",["At twelve","At ten","At five"],"Que horas a loja fecha?"]
+]
+},
+"pattern":{
+"name":"If + present, will",
+"en":"To talk about a possible future, use the present after if and will in the other part. Do the same after when and as soon as. Never put will right after if in these sentences. When something always happens, both parts take the present: If you push this button, the doors open.",
+"pt":"Em português a gente diz \"se chover\" e \"quando eu chegar\". Em inglês, depois de if, when e as soon as, o verbo fica no presente: if it rains, when I arrive. O will vai na outra parte da frase. As duas partes podem trocar de lugar: I'll call you if I'm late. Não esqueça o s do he, she e it: if she leaves now. E quando a frase fala de algo que sempre acontece, as duas partes ficam no presente, sem will: If you push this button, the doors open.",
+"table":[
+["If we run, we'll catch it.","Se a gente correr, pega."],
+["If it rains, I'll take a taxi.","Se chover, vou pegar um táxi."],
+["I'll text you when I arrive.","Te mando mensagem quando chegar."],
+["As soon as she gets home, she'll call.","Assim que chegar em casa, ela liga."],
+["If you don't hurry, you'll miss it.","Se não se apressar, você vai perder."],
+["What will you do if it's closed?","O que você vai fazer se estiver fechada?"],
+["If I drink coffee at night, I don't sleep.","Se eu tomo café à noite, eu não durmo."]
+],
+"traps":[
+["If it will rain, I'll stay home.","If it rains, I'll stay home.","Depois de if, use o presente. O will fica só na outra parte."],
+["When I will arrive, I'll call.","When I arrive, I'll call.","\"Quando eu chegar\" é when I arrive, sem will."],
+["I lost the bus.","I missed the bus.","Para \"perdi o ônibus\", use miss. Lose é perder um objeto ou um jogo."]
+],
+"drills":[
+["If we ___ the train, we'll take the next one.",["miss","will miss","missing"]],
+["If the movie is boring, we ___ home.",["will go","went","going"]],
+["I'll text you as soon as I ___.",["arrive","will arrive","arrived"]],
+["If she ___ now, she'll reach the station on time.",["leaves","will leave","leaving"]],
+["We'll be late if we ___ hurry.",["don't","doesn't","aren't"]],
+["What will you do if your battery ___?",["dies","will die","die"]],
+["When I get home, I ___ my phone.",["will charge","charged","charging"]],
+["If you ___ left here, you'll see the bridge.",["turn","turns","will turn"]],
+["___ soon as we arrive, we'll call Grace.",["As","When","If"]],
+["If you don't eat now, you ___ hungry later.",["will be","were","being"]],
+["If you don't water a plant, it ___.",["dies","die","dying"]]
+]
+},
+"grammar":[
+{
+"name":"I decided to walk to save money.",
+"en":"After hope, plan, decide, forget, learn and want, the next verb takes to: I decided to walk. To also gives the reason for doing something: I walked to save money. Never use for before a verb here.",
+"pt":"Depois de hope, plan, decide, forget, learn e want, o segundo verbo vem com to: I learned to drive. E quando queremos dizer para fazer alguma coisa, o motivo, o inglês usa só to: I went out to buy bread. O para do português puxa a gente a escrever for buy, e isso não existe. Na negativa, not vem antes: We decided not to go.",
+"table":[
+["I decided to take a cab.","Decidi pegar um táxi."],
+["We're planning to go by train.","Estamos planejando ir de trem."],
+["I hope to arrive before midnight.","Espero chegar antes da meia-noite."],
+["Don't forget to check the battery.","Não esqueça de conferir a bateria."],
+["My mom is learning to ride a motorcycle.","Minha mãe está aprendendo a andar de moto."],
+["I stopped at the station to buy a map.","Parei na estação para comprar um mapa."],
+["He texted me to say the flight was canceled.","Ele me mandou mensagem para avisar que o voo foi cancelado."],
+["We decided not to fly.","Decidimos não ir de avião."]
+],
+"traps":[
+["I went to the airport for meet my aunt.","I went to the airport to meet my aunt.","Para meet é to meet. For não vai antes de verbo nesse caso."],
+["She decided take the bus.","She decided to take the bus.","Depois de decide vem to."],
+["We decided to don't drive.","We decided not to drive.","Na negativa é not to, sem don't."]
+],
+"drills":[
+["I'm saving money ___ a new motorcycle.",["to buy","for buy","buying to"]],
+["Ivan forgot ___ his phone, and now the app doesn't work.",["to charge","charge","for charge"]],
+["We hope ___ before the tunnel closes.",["to arrive","arrive","arriving"]],
+["A: Why did you turn around? B: ___ my carry-on bag!",["To get","For get","Get to"]],
+["My grandfather is learning ___ apps on his phone.",["to use","using to","for use"]],
+["The airline wants us ___ in online.",["to check","check","checking"]],
+["They hate traffic, so they decided ___ downtown today.",["not to drive","to don't drive","not drive to"]],
+["I plan ___ the train to the conference.",["to take","take","taking"]],
+["Press this button ___ the robot.",["to stop","for stop","stop to"]],
+["Did you remember ___ the seat?",["to confirm","confirm","confirming to"]],
+["Our driver told us ___ our seat belts for safety.",["to wear","wear","for wear"]],
+["He drove past the exit because he was talking ___ his sister.",["to","for","at of"]]
+],
+"change":[
+{
+"do":["Join them with to.","Junte com to."],
+"items":[
+["I called the company. I wanted to change my flight.",["I called the company to change my flight.","To change my flight, I called the company."]],
+["She stopped at a motel. She wanted to sleep.",["She stopped at a motel to sleep.","To sleep, she stopped at a motel."]],
+["We took a cab. We wanted to save time.",["We took a cab to save time.","To save time, we took a cab."]]
+]
+},
+{
+"do":["Start with I decided to.","Comece com I decided to."],
+"items":[
+["I didn't fly. I took the train.",["I decided to take the train."]],
+["I didn't wait. I walked.",["I decided to walk."]],
+["I didn't call. I sent a text.",["I decided to send a text."]]
+]
+}
+],
+"oral":{
+"do":["Answer why, with To ...","Diga o motivo, com To ..."],
+"items":[
+["Why did you go to the station? Buy a ticket.","To buy a ticket.","Para comprar uma passagem."],
+["Why did you open the app? Call a cab.","To call a cab.","Para chamar um táxi."],
+["Why did you log in? Check the arrival time.","To check the arrival time.","Para ver o horário de chegada."],
+["Why did you stop? Get some gas.","To get some gas.","Para colocar gasolina."],
+["Why did you run? Catch the bus.","To catch the bus.","Para pegar o ônibus."],
+["Why did you text Kim? Give her the location.","To give her the location.","Para passar a localização para ela."],
+["Why did you call the company? Cancel my trip.","To cancel my trip.","Para cancelar minha viagem."],
+["Why did you wake up early? Beat the traffic.","To beat the traffic.","Para fugir do trânsito."]
+]
+}
+},
+{
+"name":"It takes an hour. Text me before leaving.",
+"en":"Use It takes for the time you need: It takes me an hour to get there. Ask How long does it take? After before and after, you can use the -ing verb when the same person does both things.",
+"pt":"Para dizer que algo demora, o inglês começa com it takes: It takes ten minutes. Quem demora entra no meio: It takes me ten minutes to walk there. A pergunta é How long does it take? E depois de before e after, o nosso antes de sair vira before leaving, com -ing. Não use to nem o verbo simples ali: after eating, before driving.",
+"table":[
+["How long does it take to get downtown?","Quanto tempo leva para chegar ao centro?"],
+["It takes about an hour by bus.","Leva mais ou menos uma hora de ônibus."],
+["It takes me ten minutes to walk to work.","Levo dez minutos para ir a pé para o trabalho."],
+["The trip took all night.","A viagem levou a noite toda."],
+["Text me before leaving.","Me mande mensagem antes de sair."],
+["Check the route before driving.","Confira o caminho antes de dirigir."],
+["After landing, we waited an hour for our bags.","Depois de pousar, esperamos uma hora pelas malas."],
+["After missing the ferry, she booked a motel.","Depois de perder a balsa, ela reservou um hotel de estrada."]
+],
+"traps":[
+["It delays one hour to arrive.","It takes one hour to arrive.","Demorar é take. Delay é atrasar."],
+["Call me before to leave.","Call me before leaving.","Depois de before vem o verbo com -ing."],
+["How long time does it take?","How long does it take?","How long já quer dizer quanto tempo."]
+],
+"drills":[
+["It ___ three hours to fly there.",["takes","delays","stays"]],
+["A: How long does it ___ to get to the island? B: Twenty minutes.",["take","takes","delay"]],
+["Please confirm your name before ___ the plane.",["getting on","to get on","get on"]],
+["After ___ for two hours, we heard that the flight was canceled.",["waiting","wait","waited"]],
+["It took ___ a week to find my suitcase.",["them","they","their"]],
+["Always look both ways before ___ the road.",["crossing","to cross","cross"]],
+["___ long does it take by cab?",["How","What","Which"]],
+["After ___ in, she went to look for some gum.",["checking","check","to check"]],
+["The new tunnel is great. Now it only takes me ten minutes ___ home.",["to get","getting","for get"]],
+["I always log out after ___ the airport computers.",["using","use","to use"]],
+["Did it ___ you a long time to find the entrance?",["take","took","stay"]],
+["We decided ___ the ferry, not the plane.",["to take","taking","take to"]]
+],
+"change":[
+{
+"do":["Join them with before or after and -ing.","Junte com before ou after e -ing."],
+"items":[
+["I locked the door. Then I left. Start with: Before leaving.",["Before leaving, I locked the door."]],
+["We had lunch. Then we drove. Start with: After having lunch.",["After having lunch, we drove."]],
+["She checks the map. Then she goes. Start with: She checks the map before.",["She checks the map before going.","She checks the map before leaving."]]
+]
+},
+{
+"do":["Start with It takes me.","Comece com It takes me."],
+"items":[
+["I need an hour to get there.",["It takes me an hour to get there.","It takes me one hour to get there."]],
+["I need five minutes to pack.",["It takes me five minutes to pack."]],
+["I need all day to drive there.",["It takes me all day to drive there."]]
+]
+}
+],
+"oral":{
+"do":["Answer: It takes ... with the time you hear.","Responda: It takes ... com o tempo que você ouvir."],
+"items":[
+["How long does it take by plane? Two hours.","It takes two hours.","Leva duas horas."],
+["How long does it take by train? Half an hour.","It takes half an hour.","Leva meia hora."],
+["How long does it take by bus? Forty minutes.","It takes forty minutes.","Leva quarenta minutos."],
+["How long does it take on foot? A long time.","It takes a long time.","Demora bastante."],
+["How long does it take by cab? Ten minutes.","It takes ten minutes.","Leva dez minutos."],
+["How long does it take by boat? All day.","It takes all day.","Leva o dia todo."],
+["How long does it take to check in? Five minutes.","It takes five minutes.","Leva cinco minutos."],
+["How long does it take to go and come back? A whole week.","It takes a whole week.","Leva uma semana inteira."]
+]
+}
+}
+],
+"sound":{
+"name":"Join your words: an‿hour, pick‿it‿up",
+"en":"People join the last sound of one word to the next word. Two different groups of words can sound almost the same, so listen to the situation.",
+"pt":"Quem fala inglês não para entre as palavras. A consoante do final pula para a palavra seguinte: an hour sai como \"a-náuer\", pick it up como \"pikirâp\", com o r fraco de \"caro\". Por isso a nice bucket e an ice bucket soam quase iguais. Fale o grupo inteiro como se fosse uma palavra só e não coloque \"i\" entre elas.",
+"pairs":[
+["pick it up","pick up"],
+["turn it off","turn off"],
+["an hour","our"],
+["an old coat","old coats"],
+["Is it open?","It's open."],
+["a cup of ice","a cup of rice"]
+],
+"say":["An hour.","Pick it up.","Come on in and sit down.","If it isn't open, we'll ask an old neighbor.","Get on it as soon as it arrives, and don't put it off."]
+},
+"story":{
+"title":"The man with the rings",
+"text":[
+["Jonas is from Germany. Last June his best friend got married in a small town.","O Jonas é da Alemanha. Em junho passado, o melhor amigo dele se casou numa cidadezinha."],
+["Jonas had one important job: the rings. But he missed the train.","O Jonas tinha uma tarefa importante: as alianças. Mas ele perdeu o trem."],
+["The next one was in two hours, and his phone battery was dead. A farmer stopped his truck near the station.","O próximo só passava em duas horas, e o celular estava sem bateria. Um fazendeiro parou a caminhonete perto da estação."],
+["\"If you don't mind the chickens, I'll take you,\" the man said. Jonas had no choice.","\"Se você não se importar com as galinhas, eu te levo\", disse o homem. O Jonas não tinha escolha."],
+["The truck was slow and the smell was terrible. But Jonas was the first guest to arrive!","A caminhonete era lenta e o cheiro era horrível. Mas o Jonas foi o primeiro convidado a chegar!"],
+["The other guests were on the next train, and it stopped on a bridge for three hours. Everyone says Jonas is very smart. He doesn't say anything.","Os outros convidados estavam no trem seguinte, e ele ficou três horas parado numa ponte. Todo mundo diz que o Jonas é muito esperto. Ele não diz nada."]
+],
+"quiz":[
+["What was Jonas's job?",["To bring the rings","To drive the guests","To make the cake"],"Qual era a tarefa do Jonas?"],
+["What was wrong with his phone?",["The battery was dead.","It fell into a river.","He left it on the train."],"Qual era o problema com o celular dele?"],
+["How did he get to the town?",["In a truck with chickens","On the next train","In a taxi"],"Como ele chegou à cidade?"],
+["What happened to the other guests?",["Their train stopped on a bridge.","They got there before Jonas.","They went with the farmer."],"O que aconteceu com os outros convidados?"]
+]
+},
+"listening":[
+{
+"kind":"announcement",
+"title":"Platform one, two, four",
+"intro":["You are at a train station, and you want to get to the coast. Listen to the announcements. Find out which train you can really take.","Você está numa estação de trem e quer ir para o litoral. Ouça os avisos. Descubra que trem dá mesmo para pegar."],
+"people":{"Station announcer":"walter"},
+"before":[
+["platform","plataforma"],
+["canceled","cancelado"],
+["coast","litoral"],
+["instead","em vez disso"],
+["apologize","pedir desculpas"]
+],
+"lines":[
+["Station announcer","Good morning. Here is some information for all passengers.","Bom dia. Uma informação para todos os passageiros."],
+["Station announcer","The nine forty train to the airport is going to leave from platform four.","O trem das nove e quarenta para o aeroporto vai sair da plataforma quatro."],
+["Station announcer","Not platform two. I repeat, four.","Não é a plataforma dois. Repito, quatro."],
+["Station announcer","It takes thirty-five minutes to get to the airport.","A viagem até o aeroporto leva trinta e cinco minutos."],
+["Station announcer","The ten fifteen train to the coast is canceled.","O trem das dez e quinze para o litoral está cancelado."],
+["Station announcer","We're very sorry. There's a problem with a wheel.","Sentimos muito. Há um problema numa roda."],
+["Station announcer","Please don't ask me which wheel. I don't know.","Por favor, não me perguntem qual roda. Eu não sei."],
+["Station announcer","Passengers for the coast, please take the bus instead.","Passageiros para o litoral, peguem o ônibus em vez do trem."],
+["Station announcer","The bus is outside, next to the motorcycle parking.","O ônibus está lá fora, ao lado do estacionamento de motos."],
+["Station announcer","The bus takes two hours. The train takes one.","O ônibus leva duas horas. O trem leva uma."],
+["Station announcer","Don't forget to show your train ticket to the driver.","Não se esqueçam de mostrar a passagem de trem ao motorista."],
+["Station announcer","The driver wants to leave at ten, so please hurry.","O motorista quer sair às dez, então se apressem."],
+["Station announcer","The café is giving free coffee to people with canceled trains.","A lanchonete está dando café de graça para quem teve trem cancelado."],
+["Station announcer","Please finish it before getting on the bus.","Por favor, terminem o café antes de subir no ônibus."],
+["Station announcer","If you have a bike, you can't take it on the bus.","Quem está de bicicleta não pode levá-la no ônibus."],
+["Station announcer","You can leave it at the station. Don't leave it on the tracks.","Pode deixar na estação. Não deixe nos trilhos."],
+["Station announcer","One moment, please. I have an update.","Um momento, por favor. Tenho uma atualização."],
+["Station announcer","The ten fifteen train to the coast is not canceled.","O trem das dez e quinze para o litoral não está cancelado."],
+["Station announcer","Somebody pressed the wrong button. That somebody was me.","Alguém apertou o botão errado. Esse alguém fui eu."],
+["Station announcer","The train is waiting at platform one. It's leaving now.","O trem está esperando na plataforma um. Está saindo agora."],
+["Station announcer","I apologize. You can run now.","Peço desculpas. Agora podem correr."]
+],
+"gist":[
+["How do things end for people going to the coast?",["They can go by train after all.","They have to wait until tomorrow.","They all have to go there by bike."],"Como termina a história para quem vai para o litoral?"],
+["How does the man feel after his mistake?",["Sorry about his mistake","Angry with the passengers","Happy about the new bus"],"Como o homem se sente depois do erro?"]
+],
+"detail":[
+["Where does the airport train leave from?",["Platform four","Platform two","Platform one"],"De onde sai o trem do aeroporto?",1,3],
+["Why is the coast train canceled, at first?",["A wheel has a problem.","The driver is late.","The tracks are wet."],"Por que o trem do litoral é cancelado, a princípio?",4,7],
+["How long does the bus take?",["Two hours","One hour","Thirty-five minutes"],"Quanto tempo leva o ônibus?",8,11],
+["What is free for some people?",["Coffee","The bus","Parking"],"O que é de graça para algumas pessoas?",12,13],
+["What can't you take on the bus?",["A bike","A coffee","A big suitcase"],"O que não dá para levar no ônibus?",14,15],
+["What do passengers for the coast have to do now?",["Run to platform one","Wait for the bus","Go to platform four"],"O que os passageiros para o litoral precisam fazer agora?",16,20]
+],
+"catch":[
+[3,"to get to"],
+[10,"forget to show"],
+[11,"wants to leave"],
+[13,"before getting on"],
+[15,"can leave it"],
+[19,"waiting at"]
+],
+"fast":[
+[3,"It takes","it-teiks","Os dois t viram um só, um pouco mais longo."],
+[11,"wants to leave","uants-ta-liv","To é fraco, soa como ta."],
+[15,"leave it at the","li-vi-rat-da","Leave liga em it, e o t vira um som rápido antes de at."]
+],
+"talk":[
+["Did you ever take the wrong bus or train?","Você já pegou o ônibus ou o trem errado?","Yes, I did. I was reading, and I didn't look at the number. I arrived on the other side of the city.","Já. Eu estava lendo e não olhei o número. Fui parar do outro lado da cidade."],
+["What do you do when your bus or train is late?","O que você faz quando o ônibus ou o trem atrasa?","I text my friends to say I'm going to be late, and then I look at my phone and wait.","Mando mensagem aos amigos avisando que vou atrasar, depois fico no celular esperando."]
+]
+},
+{
+"kind":"directions",
+"title":"The long way again",
+"intro":["Leo is driving to his sister's birthday party, and his phone is telling him the way. He doesn't trust it. Find out why it takes him past the gas station.","O Leo está indo de carro para o aniversário da irmã, e o celular vai indicando o caminho. Ele não confia. Descubra por que o celular insiste em passar pelo posto."],
+"people":{"Phone navigation voice":"kate","Leo":"leo"},
+"before":[
+["app","aplicativo"],
+["gas station","posto de gasolina"],
+["gas","gasolina"],
+["tunnel","túnel"],
+["miles","milhas"]
+],
+"lines":[
+["Phone navigation voice","In two hundred feet, turn left.","Daqui a sessenta metros, vire à esquerda."],
+["Leo","Left? The party's on the right. I can see the hill.","Esquerda? A festa é para a direita. Estou vendo o morro."],
+["Phone navigation voice","Go through the tunnel. You're going to arrive in forty minutes.","Passe pelo túnel. Você vai chegar em quarenta minutos."],
+["Leo","Fine. But it takes ten minutes to get there, not forty.","Tá bom. Mas leva dez minutos para chegar, não quarenta."],
+["Phone navigation voice","Continue for one mile. There is a gas station on your right.","Siga por uma milha. Há um posto de gasolina à sua direita."],
+["Leo","I know. I've already seen it. Twice!","Eu sei. Já vi. Duas vezes!"],
+["Phone navigation voice","Would you like to stop?","Deseja parar?"],
+["Leo","No! I don't want gas, I don't want coffee, I don't want anything.","Não! Não quero gasolina, não quero café, não quero nada."],
+["Leo","I want to get to my sister's party!","Eu quero chegar à festa da minha irmã!"],
+["Phone navigation voice","Recalculating. Turn around when possible.","Recalculando a rota. Retorne quando possível."],
+["Leo","You're a stupid app. I'm going to take the bridge.","Você é um aplicativo burro. Vou pela ponte."],
+["Phone navigation voice","Please don't take the bridge.","Por favor, não vá pela ponte."],
+["Leo","Watch me.","Então olha só."],
+["Leo","Oh. The bridge is closed.","Ah. A ponte está fechada."],
+["Phone navigation voice","I didn't want to say anything.","Eu não quis falar nada."],
+["Leo","Okay, okay. You decide. Which way?","Tá, tá. Você decide. Para onde?"],
+["Phone navigation voice","Go straight, through the tunnel.","Siga em frente, pelo túnel."],
+["Phone navigation voice","There is a gas station on your right.","Há um posto de gasolina à sua direita."],
+["Leo","That's three times. Why do you love this place?","Três vezes. Por que você ama tanto esse lugar?"],
+["Phone navigation voice","Because you have no gas.","Porque você está sem gasolina."],
+["Leo","What?","O quê?"],
+["Leo","Why didn't you say so?","Por que você não falou?"],
+["Phone navigation voice","There's a little red light in front of you. I've tried to help.","Há uma luzinha vermelha na sua frente. Eu tentei ajudar."],
+["Leo","The car's stopping. No, no, no.","O carro está parando. Não, não, não."],
+["Phone navigation voice","You're in the middle of nowhere. The gas station is behind you.","Você está no meio do nada. O posto ficou para trás."],
+["Leo","How long does it take to walk?","Quanto tempo leva a pé?"],
+["Phone navigation voice","Twenty minutes. I'm going to show you a very nice route.","Vinte minutos. Vou te mostrar uma rota muito bonita."]
+],
+"gist":[
+["How does Leo's trip go?",["His car stops on the way.","He gets to the party early.","He loses his phone on the way."],"Como é a viagem do Leo?"],
+["What was the app trying to do?",["Get him to buy gas","Get him to the party late","Show him a pretty place"],"O que o aplicativo estava tentando fazer?"]
+],
+"detail":[
+["Where is the party, according to Leo?",["On the right","On the left","Behind the tunnel"],"Segundo o Leo, onde fica a festa?",0,3],
+["How many times has Leo seen the gas station, at first?",["Two","Three","Four"],"No começo, quantas vezes o Leo já viu o posto?",4,8],
+["What is wrong with the bridge?",["It's closed.","It's too long.","It's too far."],"Qual é o problema da ponte?",9,14],
+["Which way does Leo go after the bridge?",["Through the tunnel","Over the hill","Around the park"],"Por onde o Leo vai depois da ponte?",15,18],
+["What is the red light about?",["The car has no gas.","A door isn't closed.","The phone has no battery."],"O que a luz vermelha indica?",19,23],
+["What does Leo have to do in the end?",["Walk to the gas station","Call his sister for a ride","Leave the car at the bridge"],"O que o Leo precisa fazer no final?",23,26]
+],
+"catch":[
+[3,"it takes"],
+[5,"already seen it"],
+[8,"want to get"],
+[14,"didn't want to"],
+[18,"do you love"],
+[25,"does it take"]
+],
+"fast":[
+[6,"Would you like to","ud-ja-laik-ta","Would you vira quase ud-ja."],
+[12,"Watch me","uótch-mi","As duas palavras saem coladas."],
+[25,"How long does it take","rrau-long-da-zit-teik","Does é fraco e o s liga em it."]
+],
+"talk":[
+["Do you use an app to find your way? Do you trust it?","Você usa aplicativo para achar o caminho? Confia nele?","Yes, I use it in new places. I usually trust it, but one time it sent me to a lake.","Uso em lugares novos. Geralmente confio, mas uma vez ele me mandou para um lago."],
+["Where do you want to travel by car?","Para onde você quer viajar de carro?","I want to drive along the coast with my friends. We can stop at every beach and take pictures. I don't want to drive at night.","Quero ir pelo litoral de carro com meus amigos. Podemos parar em todas as praias e tirar fotos. Não quero dirigir à noite."]
+]
+}
+],
+"reading":{
+"kind":"timetable",
+"title":"From the airport to Pearl Island",
+"voice":"walter",
+"text":[
+["PEARL ISLAND: how to get there from the airport. First go to Port Station, then take a boat.","ILHA PEARL: como chegar saindo do aeroporto. Primeiro vá até a Estação do Porto, depois pegue um barco."],
+["AIRPORT TO PORT STATION","DO AEROPORTO À ESTAÇÃO DO PORTO"],
+["Bus 12. Price $3. The trip takes 50 minutes. Leaves at 3:30, 4:30 and 5:30.","Ônibus 12. Preço: 3 dólares. A viagem leva 50 minutos. Sai às 15h30, 16h30 e 17h30.","Bus twelve. Price $3. The trip takes fifty minutes. Leaves at 3:30, 4:30 and 5:30."],
+["Train. Price $9. The trip takes 20 minutes. Leaves at 3:40, 4:10 and 4:40.","Trem. Preço: 9 dólares. A viagem leva 20 minutos. Sai às 15h40, 16h10 e 16h40.","Train. Price $9. The trip takes twenty minutes. Leaves at 3:40, 4:10 and 4:40."],
+["PORT STATION TO PEARL ISLAND","DA ESTAÇÃO DO PORTO À ILHA PEARL"],
+["Ferry. Price $8. The trip takes 45 minutes. Leaves at 4:30 and 5:30.","Balsa. Preço: 8 dólares. A viagem leva 45 minutos. Sai às 16h30 e 17h30.","Ferry. Price $8. The trip takes forty-five minutes. Leaves at 4:30 and 5:30."],
+["Fast boat. Price $20. The trip takes 20 minutes. Leaves at 5:00 and 6:00.","Lancha rápida. Preço: 20 dólares. A viagem leva 20 minutos. Sai às 17h e 18h.","Fast boat. Price $20. The trip takes twenty minutes. Leaves at 5:00 and 6:00."],
+["WEEKENDS","FINS DE SEMANA"],
+["On Saturdays and Sundays there is no 4:30 ferry. All the other times are the same.","Aos sábados e domingos não há a balsa das 16h30. Todos os outros horários são iguais."],
+["TICKETS","PASSAGENS"],
+["You can pay on the bus with coins or a card. Train and boat tickets are sold at the windows and in the Pearl Island app. Children under six travel free on the bus and the ferry.","No ônibus dá para pagar com moedas ou cartão. As passagens de trem e de barco são vendidas nos guichês e no aplicativo Pearl Island. Crianças com menos de seis anos não pagam no ônibus nem na balsa."],
+["BIKES","BICICLETAS"],
+["Ferry: free. Train: $2 more. Bus and fast boat: no bikes, sorry. Not even very small ones.","Balsa: de graça. Trem: mais 2 dólares. Ônibus e lancha: não levam bicicleta, sentimos muito. Nem as bem pequenas."],
+["GOOD TO KNOW","BOM SABER"],
+["Planes are often late. Buy your boat ticket after you land, not before leaving home.","Os aviões atrasam muito. Compre a passagem do barco depois de pousar, não antes de sair de casa."],
+["The walk from the bus stop or the train to the boats takes five minutes. Running takes three, but please don't run with a suitcase.","A caminhada do ponto de ônibus ou do trem até os barcos leva cinco minutos. Correndo leva três, mas não corra com mala, por favor."],
+["Did you leave something on a boat? Ask at window two in Port Station. Today we have nine umbrellas, four hats and one left shoe.","Esqueceu alguma coisa no barco? Pergunte no guichê dois da Estação do Porto. Hoje temos nove guarda-chuvas, quatro chapéus e um pé esquerdo de sapato."],
+["Hotel Lighthouse guests: our car meets every boat on the island. Don't take the first man who says \"Taxi?\". That is Joe. He doesn't have a taxi. He has a horse.","Hóspedes do Hotel Farol: nosso carro espera todos os barcos na ilha. Não aceite a oferta do primeiro homem que disser \"Táxi?\". É o Joe. Ele não tem táxi. Tem um cavalo."]
+],
+"before":[
+["port","porto"],
+["island","ilha"],
+["ferry","balsa"],
+["land","pousar"],
+["guests","hóspedes"],
+["horse","cavalo"]
+],
+"gist":[
+["What can you learn from this text?",["How to go from a plane to an island","How to book a room by the sea","How to rent a bike at a station"],"O que dá para aprender com este texto?"],
+["What is the funny thing about Joe?",["His \"taxi\" is an animal.","His car is very old.","His boat is too slow."],"O que há de engraçado no Joe?"]
+],
+"detail":[
+["Which is quicker from the airport to Port Station, and how much quicker?",["The train, by 30 minutes","The bus, by 30 minutes","The train, by 20 minutes"],"O que é mais rápido do aeroporto à estação, e quanto?",3],
+["It is Wednesday, 3:20. You want to be on the island before 6:00 and spend as little as you can. What do you take?",["The 3:30 bus and the 4:30 ferry","The 3:40 train and the 4:30 ferry","The 3:30 bus and the 5:00 fast boat"],"É quarta, 15h20. Você quer chegar antes das 18h gastando o mínimo. O que pega?",5],
+["It is Sunday, and the same plane lands. Why is the cheap plan different?",["The early ferry doesn't go that day.","The bus doesn't go to the port then.","The fast boat is cheaper on Sundays."],"É domingo e o avião é o mesmo. Por que o plano barato muda?",8],
+["Maria travels with a bike. Which boat can she take?",["Only the ferry","Only the fast boat","Both of the boats"],"A Maria viaja de bicicleta. Que barco ela pode pegar?",12],
+["Why is it better to buy the boat ticket after landing?",["Your plane may not arrive on time.","The price is lower at the airport.","The boats are never full there."],"Por que é melhor comprar a passagem depois de pousar?",14],
+["Your train gets to Port Station at 4:30. Why can't you take the 4:30 ferry?",["You still need time to walk to it.","The ferry takes too long to arrive.","The train ticket is for the fast boat."],"O trem chega à estação às 16h30. Por que não dá para pegar a balsa das 16h30?",15],
+["Who is going to wait for the hotel guests?",["A car from the hotel","A man with a horse","A taxi from the port"],"Quem vai esperar os hóspedes do hotel?",17]
+],
+"truth":[
+["The train costs three times as much as the bus.","O trem custa três vezes o preço do ônibus.","true","Trem 9 dólares, ônibus 3."],
+["There is a boat from the port at 6:00.","Há um barco saindo do porto às 18h.","true","A lancha sai às 17h e às 18h."],
+["You can take a small bike on the bus.","Dá para levar uma bicicleta pequena no ônibus.","false","Nem as pequenas: not even very small ones."],
+["The ferry has a café.","A balsa tem uma lanchonete.","not said","O texto não fala de comida no barco."],
+["The fast boat takes more time than the ferry.","A lancha demora mais que a balsa.","false","Leva 20 minutos, e a balsa leva 45."]
+],
+"guess":[
+["takes",2,["leva","custa","sai"]],
+["late",14,["atrasados","cheios","baratos"]],
+["stop",15,["ponto","bilhete","motorista"]],
+["meets",17,["espera","vende","limpa"]]
+],
+"talk":[
+["How long does it take you to get to school or work?","Quanto tempo você leva até a escola ou o trabalho?","It takes me about forty minutes by bus, or an hour when the traffic is bad.","Levo uns quarenta minutos de ônibus, ou uma hora quando o trânsito está ruim."],
+["Fast and expensive, or slow and cheap? Why?","Rápido e caro, ou lento e barato? Por quê?","Slow and cheap. I can listen to music or sleep, and I save money for other things.","Lento e barato. Posso ouvir música ou dormir, e economizo para outras coisas."]
+]
+},
+"writing":{
+"kind":"complaint",
+"title":["A complaint about a canceled bus","Uma reclamação por um ônibus cancelado"],
+"situation":["Olivia's night bus was canceled, and she had to find another way. She writes to the bus company.","O ônibus noturno da Olivia foi cancelado, e ela precisou se virar. Ela escreve para a empresa."],
+"model":[
+["Say why you are writing, with the details.","Diga por que escreve, com os detalhes.","Dear Sir or Madam, I am writing about the 9:15 bus to Curitiba on March third. My ticket number is 5820."],
+["Say what happened.","Diga o que aconteceu.","The bus was canceled, but nobody told us. We waited for two hours in the cold."],
+["Say what you had to pay.","Diga o que precisou pagar.","To get to my exam in the morning, I had to take a different bus. It cost $28."],
+["Say clearly what you want.","Diga claramente o que quer.","I would like my money back for both tickets. I have attached them to this email."],
+["End politely.","Termine com educação.","I look forward to hearing from you. Kind regards, Olivia Silva"]
+],
+"modelPt":"Prezados senhores, escrevo sobre o ônibus das 21h15 para Curitiba no dia 3 de março. O número da minha passagem é 5820. O ônibus foi cancelado, mas ninguém nos avisou. Esperamos duas horas no frio. Para chegar à minha prova de manhã, tive que pegar um outro ônibus. Custou 28 dólares. Quero o reembolso das duas passagens. Anexei as duas a este e-mail. Aguardo o retorno de vocês. Atenciosamente, Olivia Silva",
+"phrases":[
+["Dear Sir or Madam,","Prezados senhores,"],
+["I am writing about...","Escrevo sobre..."],
+["The bus / ferry was canceled / late.","O ônibus / A balsa foi cancelado(a) / atrasou."],
+["Nobody told us.","Ninguém nos avisou."],
+["I had to pay... for...","Tive que pagar... por..."],
+["I would like my money back.","Quero meu dinheiro de volta."],
+["I have attached... Kind regards,","Anexei... Atenciosamente,"],
+["I look forward to hearing from you.","Aguardo seu retorno."]
+],
+"correct":[
+["The bus delayed two hours.",["The bus was two hours late.","The bus was delayed for two hours.","The bus was delayed by two hours.","The bus was delayed two hours.","The bus was late by two hours."],"O ônibus sofre o atraso: was late ou was delayed."],
+["I took a taxi for arrive on time.",["I took a taxi to arrive on time.","I took a taxi to get there on time.","I took a taxi to be on time."],"Para com um verbo é to."],
+["I lost my connection because of you.",["I missed my connection because of you."],"Perder um transporte é miss."],
+["I would like my money again.",["I would like my money back.","I'd like to have my money back.","I would like to get my money back.","I would like a refund."],"Dinheiro de volta é money back, e não money again."],
+["I paid $20 in a taxi.",["I paid $20 for a taxi.","I paid $20 for the taxi.","I paid $20 on a taxi.","I spent $20 on a taxi."],"Pagar por uma coisa é pay for."],
+["I look forward to hear from you.",["I look forward to hearing from you.","I'm looking forward to hearing from you."],"Depois de look forward to vem o verbo com -ing."]
+],
+"change":[
+{
+"do":["Make one sentence with to for the purpose.","Faça uma frase só, com to para a finalidade."],
+"items":[
+["I called the company. I wanted to complain.",["I called the company to complain."]],
+["We got up early. We wanted to beat the traffic.",["We got up early to beat the traffic."]],
+["She went online. She wanted to change her ticket.",["She went online to change her ticket."]]
+]
+},
+{
+"do":["Say it with It takes me.","Diga com It takes me."],
+"items":[
+["I need ten minutes to walk to the station.",["It takes me ten minutes to walk to the station."]],
+["I need an hour to drive to work.",["It takes me an hour to drive to work."]],
+["I need five minutes to check in online.",["It takes me five minutes to check in online."]]
+]
+}
+],
+"plan":[
+["Which trip was it: day, time and ticket number?","Que viagem era: dia, hora e número da passagem?"],
+["What went wrong?","O que deu errado?"],
+["What did it cost you?","O que isso te custou?"],
+["What do you want from the company?","O que você quer da empresa?"]
+],
+"task":["Your ferry, train or flight was very late, and you missed something important. Write to the company: what happened, what you paid and what you want.","Sua balsa, trem ou voo atrasou muito e você perdeu algo importante. Escreva à empresa: o que houve, quanto pagou e o que quer."],
+"length":[50,80],
+"use":["I am writing","late","I had to","I would like","Kind regards"],
+"check":[
+["Are the day, time and ticket number there?","Há dia, hora e número da passagem?"],
+["Are the facts in order and in the past?","Os fatos estão em ordem e no passado?"],
+["Did you say the exact amount you paid?","Você disse o valor exato que pagou?"],
+["Is it clear what you want?","Está claro o que você quer?"],
+["Is it firm but polite, with no insults?","O texto está firme, mas educado, sem ofensas?"]
+],
+"sample":"Dear Sir or Madam,\n\nI am writing about the 8:00 ferry on Saturday, July twelfth. It was three hours late, and we got no explanation.\n\nBecause of this, I missed my friend's birthday lunch. I had to pay $18 for a taxi from the port, and the party was already over.\n\nI would like the price of my ticket back. I have attached a photo of it.\n\nKind regards,\nPaul Novak",
+"samplePt":"Prezados senhores,\n\nEscrevo sobre a balsa das 8h de sábado, 12 de julho. Ela atrasou três horas, e não recebemos explicação.\n\nPor causa disso, perdi o almoço de aniversário de um amigo. Tive que pagar 18 dólares num táxi do porto, e a festa já tinha acabado.\n\nQuero o valor da passagem de volta. Anexei uma foto dela.\n\nAtenciosamente,\nPaul Novak"
+},
+"conversations":[
+{
+"title":["The bag is too heavy","A mala está pesada demais"],
+"partner":"maya",
+"name":"Check-in clerk",
+"place":["You are at the airport, at the check-in desk. There is a long line behind you.","Você está no aeroporto, no balcão de check-in. Atrás de você há uma fila enorme."],
+"goal":["Check in, solve the problem with your bag and ask about your connection.","Faça o check-in, resolva o problema da mala e pergunte sobre a conexão."],
+"turns":[
+["Hello! Busy day. Where are you flying to?","Olá! Dia cheio. Para onde você vai?",["Say where you are going.","Diga para onde vai."],"Hello. I'm flying to São Paulo, and then to Recife.","Olá. Vou para São Paulo e depois para Recife."],
+["Lovely. Can I see your passport, please?","Que ótimo. Posso ver o seu passaporte, por favor?",["Give it to her.","Entregue o passaporte."],"Sure, here you are.","Claro, aqui está."],
+["Thanks. Put your bag here. Uh oh, four kilos too heavy!","Obrigada. Ponha a mala aqui. Ih, quatro quilos a mais!",["React and ask what you can do.","Reaja e pergunte o que dá para fazer."],"Four kilos? Oh, no. What can I do?","Quatro quilos? Ah, não. O que eu faço?"],
+["You can pay fifty dollars, or move some things.","Você pode pagar cinquenta dólares ou tirar algumas coisas.",["Choose and say what you are going to do.","Escolha e diga o que vai fazer."],"I'll put my shoes in my carry-on bag.","Vou passar os sapatos para a mala de mão."],
+["All right, that's done. Now, where do you like to sit?","Pronto, resolvido. Agora, onde você gosta de se sentar?",["Ask for a window seat.","Peça um lugar na janela."],"Can I have a window seat, please?","Pode ser na janela, por favor?"],
+["There's one window seat left, next to a tiny baby.","Sobrou um na janela, do lado de um bebezinho.",["Say if you want it.","Diga se quer."],"That's okay. I like babies, when they sleep.","Tudo bem. Gosto de bebês, quando estão dormindo."],
+["Okay. Any questions about your trip?","Certo. Alguma dúvida sobre a viagem?",["Ask how long the connection takes.","Pergunte quanto tempo dura a conexão."],"How long do I have between the two planes?","Quanto tempo tenho entre um voo e outro?"],
+["Only forty minutes, so don't stop for coffee there.","Só quarenta minutos, então não pare para tomar café lá.",["Say what you think and ask where to go now.","Diga o que achou e pergunte para onde ir agora."],"That isn't much! Where do I go now?","É bem pouco! E para onde vou agora?"]
+],
+"end":["Straight ahead, then left. Have a safe trip!","Siga em frente e depois à esquerda. Boa viagem!"]
+},
+{
+"title":["A dead phone on the bus","Celular sem bateria no ônibus"],
+"partner":"walter",
+"name":"Bus driver",
+"place":["You get on a city bus abroad. Your ticket was on your phone, and the phone is dead.","Você entra num ônibus no exterior. A passagem estava no celular, e ele descarregou."],
+"goal":["Explain the problem, pay and find out where to get off.","Explique o problema, pague e descubra onde descer."],
+"turns":[
+["Come on, come on, we're late. Ticket, please!","Vamos, vamos, estamos atrasados. A passagem, por favor!",["Explain what happened to your ticket.","Explique o que houve com a passagem."],"I'm sorry, my ticket is on my phone, and it's dead.","Desculpe, minha passagem está no celular, e ele descarregou."],
+["A dead phone. That's the third one today. So, now what?","Celular descarregado. É o terceiro hoje. E agora?",["Ask how you can pay.","Pergunte como pode pagar."],"Can I pay you now? Do you take cards?","Posso pagar agora? Aceita cartão?"],
+["Cash or card. It's two dollars and fifty cents.","Dinheiro ou cartão. São dois dólares e cinquenta.",["Pay.","Pague."],"Here you are. I have three dollars.","Aqui está. Tenho três dólares."],
+["Okay, sit down, we're moving. Where are you going?","Certo, sente-se, vamos sair. Para onde você vai?",["Say the place.","Diga o lugar."],"I'm going to the art museum.","Vou ao museu de arte."],
+["Hmm. This bus doesn't stop right in front of it.","Hum. Este ônibus não para bem na frente.",["Ask where you should get off.","Pergunte onde deve descer."],"Oh. So where do I get off?","Ah. Então onde eu desço?"],
+["Get off at Park Street, by the big clock.","Desça na Park Street, perto do relógio grande.",["Ask how long it takes.","Pergunte quanto tempo leva."],"Park Street. How long does it take?","Park Street. Quanto tempo demora?"],
+["About twenty minutes, with all this traffic.","Uns vinte minutos, com esse trânsito todo.",["Ask him to help you so you don't miss your stop.","Peça ajuda para não perder o ponto."],"Can you tell me when we get there?","O senhor pode me avisar quando chegar?"],
+["Sure, I'll shout. Is somebody waiting for you there?","Claro, eu grito. Tem alguém esperando você lá?",["Answer.","Responda."],"Yes, a friend. She's probably worried now.","Tem, uma amiga. A essa hora ela deve estar preocupada."]
+],
+"end":["Then hold on. This driver is in a hurry!","Então segure firme. Este motorista está com pressa!"]
+}
+],
+"fluency":{
+"questions":[
+["How long does it take you to get home?","Quanto tempo você leva para chegar em casa?","About forty minutes: one bus, and then ten minutes on foot.","Uns quarenta minutos: um ônibus e depois dez minutos a pé."],
+["How long does it take you to get there?","Quanto tempo você leva para chegar lá?","Half an hour on a good day.","Meia hora num dia bom."],
+["Have you ever missed a plane or a bus?","Você já perdeu um avião ou um ônibus?","A bus, yes. I ran after it, but no luck.","Ônibus, já. Corri atrás, mas não deu."],
+["What do you do when the traffic is really bad?","O que você faz quando o trânsito está péssimo?","I listen to a podcast or I sleep.","Ouço um podcast ou durmo."],
+["How long can you live without your phone?","Quanto tempo você aguenta sem o celular?","About ten minutes. I'm not proud of it.","Uns dez minutos. Não me orgulho disso."],
+["Can you drive or ride a motorcycle?","Você sabe dirigir ou andar de moto?","Not yet, but I've decided to learn this year.","Ainda não, mas decidi aprender este ano."],
+["Is your phone battery usually full?","A bateria do seu celular costuma estar cheia?","No, it's always at twelve percent.","Não, está sempre em doze por cento."],
+["Do you plan your trips early or late?","Você planeja viagem cedo ou em cima da hora?","The night before, when my bag is still empty.","Na véspera, com a mala ainda vazia."]
+],
+"talk":{
+"topic":["A trip that didn't go as planned","Uma viagem que não saiu como planejado"],
+"points":[
+["Where you wanted to go","Aonde você queria ir"],
+["How you were traveling","Como você estava indo"],
+["What went wrong","O que deu errado"],
+["What you did in the end","O que você fez no fim"]
+],
+"useful":[
+["We planned to...","A gente planejava..."],
+["It was supposed to take...","Era para levar..."],
+["After driving for...","Depois de dirigir por..."],
+["We decided to...","Decidimos..."],
+["In the end, it was...","No fim, foi..."]
+],
+"model":"I'm Mike, a father of three from Texas. Last summer I decided to take my kids to a famous beach. It takes three hours, and I didn't want to use a map. After driving for five hours, we arrived at a farm with a lot of sheep and one very old lady. She told us the beach was far away. It was getting dark, so she invited us to stay. We helped with the animals for two days. My kids want to go back, not to the beach.",
+"modelPt":"Sou o Mike, pai de três, do Texas. No verão passado decidi levar meus filhos a uma praia famosa. São três horas de viagem, e eu não quis usar mapa. Depois de dirigir por cinco horas, chegamos a uma fazenda com um monte de ovelhas e uma senhora bem idosa. Ela disse que a praia ficava muito longe. Estava escurecendo, então ela nos convidou para ficar. Passamos dois dias ajudando com os bichos. Meus filhos querem voltar, mas não para a praia."
+}
+},
+"speak":{
+"teen":{
+"task":"You and a friend are late for a movie. Decide what to do.",
+"pt":"Você e um amigo estão atrasados para o cinema. Decidam o que fazer.",
+"ask":["Oh no, look at the time! What will we do if we miss the bus?","My battery is almost dead. What if your mom calls?","What will you do if there are no tickets?"],
+"model":"If we miss the bus, we'll walk along the river. It's not far, and we can get there in fifteen minutes if we walk fast. I'll text my mom as soon as we arrive. If there are no tickets, we'll eat ice cream instead. Do you agree?",
+"askPt":["Ai, não, olha a hora! O que a gente vai fazer se perder o ônibus?","Minha bateria está quase acabando. E se a sua mãe ligar?","O que você vai fazer se não tiver ingresso?"],
+"modelPt":"Se a gente perder o ônibus, vai andando pela beira do rio. Não é longe, e dá para chegar lá em quinze minutos se a gente andar rápido. Vou mandar uma mensagem para a minha mãe assim que a gente chegar. Se não tiver ingresso, a gente toma sorvete em vez disso. Concorda?"
+},
+"adult":{
+"task":"You are going to miss your train to an important meeting. Call a coworker.",
+"pt":"Você vai perder o trem para uma reunião importante. Ligue para um colega.",
+"ask":["Where are you? The meeting is important!","What will you do if you miss the train?","When will you get here?"],
+"model":"I'm so sorry. My car didn't start, and the bus was late. If I miss this train, I'll call my brother, and he'll drive me instead. I don't have much choice. My battery is low, but I'll text you as soon as I reach the station. If I'm late, please start without me.",
+"askPt":["Onde você está? A reunião é importante!","O que você vai fazer se perder o trem?","Quando você vai chegar aqui?"],
+"modelPt":"Mil desculpas. Meu carro não pegou e o ônibus atrasou. Se eu perder este trem, ligo para o meu irmão e ele me leva. Não tenho muita escolha. Minha bateria está fraca, mas mando uma mensagem assim que chegar à estação. Se eu me atrasar, por favor, comecem sem mim."
+},
+"role":["a traveler in a hurry","a calm friend who knows the town","choose the way, say what will happen if and agree on a plan"]
+},
+"write":["Write a message to a friend who is waiting for you.","Escreva uma mensagem para um amigo que está esperando você.","Hi! I'm on the wrong bus! It's going to the beach, not to your house. If the driver stops soon, I'll get off and run. If he doesn't, I'll go for a swim before dinner! Don't worry if I'm late. And if there's pizza, please don't eat it all!","Oi! Peguei o ônibus errado! Ele está indo para a praia, e não para a sua casa. Se o motorista parar logo, eu desço e vou correndo. Se ele não parar, vou nadar um pouco antes do jantar! Não se preocupe se eu me atrasar. E, se tiver pizza, por favor, não coma tudo!"],
+"book":{
+"book":"The Night Baker",
+"chapter":"The wrong size",
+"voice":"leo",
+"sofar":["In a storm, Theo went to the river to save a boy from thirty years ago. He only stopped when he heard Danny on the phone.","Numa tempestade, o Theo foi até o rio salvar um menino de trinta anos atrás. Só parou quando ouviu o Danny ao telefone."],
+"text":[
+["Before hanging up, Daniel said, \"I'm coming.\" It usually takes an hour to drive from Linden. That night, it took ten. The bridge was closed, and there was a tree across the other road.","Antes de desligar, o Daniel disse: \"Estou indo.\" De Linden até aqui, de carro, costuma levar uma hora. Naquela noite, levou dez. A ponte estava interditada, e havia uma árvore atravessada na outra estrada."],
+["He sent me short messages. \"Trying to go through the hills.\" \"Motel full. Sleeping in the van.\" \"I decided to turn back.\" Twelve minutes later: \"I decided not to.\"","Ele me mandava mensagens curtas. \"Tentando ir pelos morros.\" \"Motel lotado. Vou dormir na van.\" \"Decidi voltar.\" Doze minutos depois: \"Decidi não voltar.\""],
+["At nine in the morning, a white van with a loaf of bread on the side stopped on River Street. The driver didn't get out. I watched him through the window for half an hour. Twice he started the engine to go home, and twice he stopped it. I didn't move. I think that even the bread was quiet.","Às nove da manhã, uma van branca com um pão pintado na lateral parou na River Street. O motorista não desceu. Fiquei olhando pela janela durante meia hora. Ele ligou o motor duas vezes para ir embora, e desligou duas vezes. Eu nem me mexi. Acho que até o pão ficou quieto."],
+["Mrs. Carter went out to him. She didn't wait to put on her coat. She was carrying a square tin box, and she held it up to his window. He opened the door and got out. He was much bigger than she remembered.","A sra. Carter foi até ele. Nem parou para vestir o casaco. Levava uma caixa de lata quadrada e a ergueu até a janela dele. Ele abriu a porta e desceu. Era muito maior do que ela se lembrava."],
+["\"It's all there,\" she said. Her voice was not very strong. \"Two thousand one hundred and forty dollars.\"","\"Está tudo aí\", ela disse. A voz dela não saiu muito firme. \"Dois mil cento e quarenta dólares.\""],
+["\"You counted it,\" he said.","\"A senhora contou\", ele disse."],
+["\"Every June,\" she said.","\"Todo mês de junho\", ela disse."],
+["He didn't touch the box. \"I didn't come here to get money. I want to hear you say it. Not to me. I know it. Say it where everybody can hear.\"","Ele não tocou na caixa. \"Não vim aqui buscar dinheiro. Quero ouvir a senhora dizer. Não para mim. Eu já sei. Diga onde todo mundo possa ouvir.\""],
+["Mrs. Carter looked along the street: the bank, the post office, Lee's. Julia was at the door with her mouth open, and for the first time in her life she had nothing to say. \"Saturday,\" said Mrs. Carter. Saturday was the busiest day.","A sra. Carter olhou pela rua: o banco, o correio, a Lee's. A Julia estava na porta, de boca aberta, e pela primeira vez na vida não tinha nada a dizer. \"Sábado\", disse a sra. Carter. Sábado era o dia de mais movimento."],
+["After leaving the box in her hands, he asked me to walk with him. He didn't need to ask the way. In front of the house, he stopped to fix his shirt, and then to fix it again. The lamp was on in the middle of the morning.","Depois de deixar a caixa nas mãos dela, ele me pediu para ir junto. Não precisava perguntar o caminho. Na frente da casa, parou para arrumar a camisa, e depois para arrumar de novo. O abajur estava aceso em plena manhã."],
+["Mrs. Diaz opened the door before he could knock. I wanted to leave, but my feet didn't agree. She didn't scream, and she didn't cry. She looked at his face. Then she looked at his shoulders, for a very long time.","A sra. Diaz abriu a porta antes que ele batesse. Eu quis ir embora, mas os meus pés não concordaram. Ela não gritou nem chorou. Olhou para o rosto dele. Depois olhou para os ombros dele, durante muito tempo."],
+["\"I got the wrong size,\" she said.","\"Comprei o tamanho errado\", ela disse."],
+["She took his big hand and pulled him inside. A minute later, the lamp went out.","Ela pegou a mão grande dele e o puxou para dentro. Um minuto depois, o abajur se apagou."]
+],
+"words":[
+["bridge","ponte","a road that goes over a river"],
+["van","van","a car that is big enough to carry many things"],
+["engine","motor","the part of a car that makes it move"],
+["tin box","caixa de lata","a box made of thin metal"],
+["remembered","lembrava","had in the memory"],
+["scream","gritar","shout very loudly because of a strong feeling"]
+],
+"quiz":[
+["Why did the trip take ten hours?",["The storm closed the roads","The engine of the van stopped","He stopped to visit friends"],"Por que a viagem levou dez horas?",0],
+["What does \"I decided not to\" mean?",["He is coming after all","He is going back home","He is staying at a motel"],"O que quer dizer \"I decided not to\"?",1],
+["What does Daniel want from Mrs. Carter?",["The truth, in front of the town","The money, with something extra","A job for him in the bakery"],"O que o Daniel quer da sra. Carter?",7],
+["What does \"Every June\" tell us about Mrs. Carter?",["She never forgot what she did","She spent some money each year","She sent the box to the bank"],"O que \"Todo mês de junho\" nos diz sobre a sra. Carter?",6],
+["What does it mean when the lamp goes out?",["Mrs. Diaz doesn't have to wait anymore","Mrs. Diaz doesn't want any visitors","The storm cut the light again"],"O que significa o abajur se apagar?",12]
+],
+"next":["Will Mrs. Carter really say it on Saturday?","A sra. Carter vai mesmo dizer no sábado?"]
+}
 }

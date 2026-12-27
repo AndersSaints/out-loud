@@ -1,0 +1,314 @@
+{
+"id":"c1-test",
+"voices":{"fm":"maya"},
+"listening":[
+{
+"kind":"conversation at work",
+"title":"Five stars for the fireplace",
+"intro":["Grace has just read a restaurant review in the Sunday paper, and she's talking to Leo before opening her café. Find out what's wrong and what they decide to do.","A Grace acabou de ler uma crítica de restaurante no jornal de domingo e conversa com o Leo antes de abrir o café. Descubra o que há de errado e o que eles decidem fazer."],
+"people":{"Grace":"grace","Leo":"leo"},
+"lines":[
+["Grace","Leo, sit down. No, don't sit down, there's no time. Have you seen the Sunday paper?",""],
+["Leo","Grace, I'm twenty four. I've barely seen a paper.",""],
+["Grace","Page thirty. Paul Stone, the food man. Five stars. Five! For us!",""],
+["Leo","Get out. When was he here?",""],
+["Grace","No idea. That's the beauty of it, he never announces himself. Listen. \"The Blue Door Cafe is the discovery of the year.\"",""],
+["Leo","Okay, that's huge. Is that why there's a line down the sidewalk?",""],
+["Grace","The queue, yes. They've been out there since half past seven. I've already ordered a banner.",""],
+["Leo","Before we've even opened? You haven't finished reading it.",""],
+["Grace","I'm getting there. Stand still, and try to look like someone who works at the discovery of the year.",""],
+["Grace","\"I arrived, cold and cranky, and was shown to a seat beside the great stone fireplace.\"",""],
+["Leo","The what?",""],
+["Grace","Well, he's a writer. I expect he means the radiator.",""],
+["Leo","The radiator's under the window, and it hasn't worked since February.",""],
+["Grace","Artistic license. \"A one-eyed cat slept on the chair opposite.\"",""],
+["Leo","Grace. We don't have a cat.",""],
+["Grace","Somebody's cat might have wandered in.",""],
+["Leo","With one eye. And sat down to lunch.",""],
+["Grace","Fine, it's a bit odd. But listen to this part. \"The lobster soup alone is worth the journey.\"",""],
+["Leo","We've never served lobster. The closest we get is when you wear that red apron.",""],
+["Grace","Could he have had the tomato soup and, um, got carried away?",""],
+["Leo","Nobody gets that carried away. Does it say anything that's actually us?",""],
+["Grace","\"The door is a deep, cheerful blue.\"",""],
+["Leo","Grace, our door's green.",""],
+["Grace","It's a bluish green.",""],
+["Leo","You painted it green last spring. You said blue was too obvious.",""],
+["Grace","Oh, no. No, no. He's been to a different one, hasn't he?",""],
+["Leo","Give me that. Look, at the bottom. It's got our address, our phone number, everything.",""],
+["Grace","So the paper thinks it's us.",""],
+["Leo","And so do all those people. A guy just asked me through the window if the cat's friendly.",""],
+["Grace","What did you say?",""],
+["Leo","I said it depends on the day. I panicked.",""],
+["Grace","Right. Listen. What if we just, sort of, go along with it? For one weekend. You borrow a cat.",""],
+["Leo","And build a fireplace?",""],
+["Grace","Candles. Lots of candles.",""],
+["Leo","Come on. Someone orders the lobster, you bring them tomato, and by Monday he's writing a second article.",""],
+["Grace","This is the only full house I've had since Christmas, Leo.",""],
+["Leo","I know. But they came for somebody else's lunch. Is there another Blue Door anywhere?",""],
+["Grace","Hang on. Let me look. Yes. There's one two hours up the coast. Run by a woman called Rosa.",""],
+["Leo","Call her.",""],
+["Grace","And say what? Sorry, I've stolen your customers?",""],
+["Leo","You didn't steal them. They got delivered to the wrong address. Call.",""],
+["Grace","And if she's absolutely furious?",""],
+["Leo","Then she's furious. She'll be far more furious if she hears it from a stranger.",""],
+["Grace","All right, all right. It's ringing. Hello, is that Rosa? This is Grace, from the other Blue Door.",""],
+["Leo","What's she saying?",""],
+["Grace","She says she's been wondering why nobody came. She bought thirty lobsters.",""],
+["Leo","Oh, the poor woman.",""],
+["Grace","Rosa, listen, I've got about forty hungry people and you've got too much soup. How would you feel about a van?",""],
+["Leo","We don't have a van.",""],
+["Grace","Your friend Sam has a van. Tell him there's free lunch in it for him.",""],
+["Leo","And the people outside? What are you going to tell them?",""],
+["Grace","The truth. No fireplace, no cat, carrot cake now, and Rosa's soup at two, for anyone who can wait.",""],
+["Leo","Some of them will leave.",""],
+["Grace","Some of them will. The rest might find they like a green door.",""],
+["Leo","And Mr. Stone? Somebody ought to tell him.",""],
+["Grace","I'll write to the paper tonight. Very politely. Though I did enjoy having five stars for a whole morning.",""],
+["Leo","What about the banner? It says, as praised in the Sunday paper.",""],
+["Grace","Put it up. Then take a marker and add, \"almost.\"",""]
+],
+"gist":[
+["What is the problem with the review?",["It describes another café but gives Grace's address.","It praises food that Grace stopped serving long ago.","It was written by someone who never ate anywhere."],"Qual é o problema com a crítica?"],
+["How does Grace's attitude change?",["From excitement, through excuses, to being honest","From worry, through anger, to giving up completely","From doubt, through relief, to keeping the secret"],"Como a atitude da Grace muda?"]
+],
+"detail":[
+["What does Leo think Grace is doing too soon?",["Celebrating before she's read it all","Opening before the staff are ready","Serving before the cooking is done"],"O que o Leo acha que a Grace está fazendo cedo demais?",0,7],
+["What does Grace first suggest the fireplace really is?",["A fancy word for the old radiator","A fancy word for the kitchen oven","A fancy word for the candle shelf"],"O que a Grace primeiro sugere que a lareira é na verdade?",9,12],
+["What finally convinces Grace that he went somewhere else?",["The color of the door in the review","The price of the soup in the review","The name of the owner in the review"],"O que finalmente convence a Grace de que ele foi a outro lugar?",20,26],
+["What does Leo think will happen if they pretend?",["They'll be found out and written about again.","They'll spend more money than they can earn.","They'll lose Sam's help for the weekend."],"O que o Leo acha que vai acontecer se eles fingirem?",31,35],
+["What has happened to Rosa?",["She prepared for customers who didn't come.","She had to close because of the article.","She received Grace's deliveries by mistake."],"O que aconteceu com a Rosa?",39,46],
+["What will the people in line be offered?",["Cake now and the other café's soup later","A free lunch if they come back on Monday","A ride up the coast to the other café"],"O que será oferecido às pessoas na fila?",50,53]
+],
+"catch":[
+[6,"They've been"],
+[15,"might have wandered"],
+[19,"got carried away"],
+[25,"hasn't he"],
+[31,"sort of"],
+[49,"in it for him"]
+]
+},
+{
+"kind":"training talk",
+"title":"Before you start the engine",
+"intro":["Walter, who has driven the number twelve bus for many years, is talking to a group of new drivers. Find out why one passenger matters so much to him.","O Walter, que dirige o ônibus número doze há muitos anos, está falando com um grupo de motoristas novos. Descubra por que uma passageira é tão importante para ele."],
+"people":{"Walter":"walter"},
+"lines":[
+["Walter","Morning, everybody. Sit wherever you like, except the driver's seat. I've had it set just the way I want it.",""],
+["Walter","I'm Walter. I've driven the number twelve for longer than some of you have been alive, and they've asked me to tell you how it's done.",""],
+["Walter","The company's given you a manual. It's ninety pages. Read it, because there's a test, and I won't help you cheat.",""],
+["Walter","It'll tell you how to check your mirrors, how to report a fault, and what to do with a suitcase nobody wants to claim.",""],
+["Walter","Last spring the thing nobody claimed was a wedding cake. The top layer only. I still wonder what happened to the other two.",""],
+["Walter","What it won't tell you is that at seven in the morning, nobody wants to hear how you are.",""],
+["Walter","Say good morning once, to the air in general. If they want more, they'll come and get it.",""],
+["Walter","Some people do want to talk. You'll know them, because they start before the doors are open.",""],
+["Walter","Second thing. You'll see somebody running for the bus. Your schedule says go. Your mirror says wait.",""],
+["Walter","My rule is, if I've seen their face, I wait. And my eyesight's excellent.",""],
+["Walter","Last winter a man ran three blocks in a bathrobe. Of course I waited. I wanted to hear why.",""],
+["Walter","I didn't say that. If your supervisor asks, I told you to stick to the schedule at all times.",""],
+["Walter","Third thing. Money. Someone's going to get on without enough of it. A kid, usually, or an old man pretending he forgot.",""],
+["Walter","The manual says ask them to get off. I have never once managed it, and nobody's fired me yet.",""],
+["Walter","You're supposed to note it on your sheet. Under reason, I put good manners. So far the office hasn't objected.",""],
+["Walter","Now. There's one passenger I want to tell you about, and I'd like you to listen properly. Phones away.",""],
+["Walter","She gets on at Union Street at nine forty. Small, white hair, green coat, even in July.",""],
+["Walter","She won't pay. Don't ask her to. She sits in the first seat on the right and rides the whole loop, sometimes twice.",""],
+["Walter","She isn't going anywhere. Her memory's not what it was, and the bus is a place where she still knows what's what.",""],
+["Walter","Her daughter knows all about it. The daughter's number is on a card behind your sun visor.",""],
+["Walter","If she's still on board at noon, you call, and at the next Union Street stop the daughter will be waiting.",""],
+["Walter","Don't make a fuss, and don't talk to her like she's five. She'd hate that, and she'd be right.",""],
+["Walter","What she will do is give you advice. She'll tell you you're braking too late.",""],
+["Walter","She'll tell you you took the corner at Harbor Street like you were delivering potatoes. Say, yes, ma'am, thank you.",""],
+["Walter","Some of you are smiling. The thing is, she's usually right.",""],
+["Walter","I know, because her name is Ruth Baker, and she drove this route for twenty six years.",""],
+["Walter","She sat beside me my first month, when I was so nervous I signaled left and turned right.",""],
+["Walter","She never once raised her voice. She just said, Walter, the bus can tell you're scared, and it's enjoying itself.",""],
+["Walter","She doesn't know my name anymore. Most days she thinks I'm the new fella. So every morning I get trained again.",""],
+["Walter","New fella. I've got a bad knee and a date for my retirement party, and I'm the new fella.",""],
+["Walter","Yesterday she told me I showed promise. Took me long enough.",""],
+["Walter","Right. Where was I? Lost property. Umbrellas go in the box, wallets go to the office, and sandwiches go nowhere near me.",""],
+["Walter","Questions? No? Good. Who wants to drive first? And before you start the engine, look in the mirror.",""],
+["Walter","Is anyone running?",""]
+],
+"gist":[
+["What is Walter mainly doing in this talk?",["Passing on what experience has taught him","Going through the company's rules one by one","Warning the new drivers about difficult traffic"],"O que o Walter está fazendo, principalmente, nesta fala?"],
+["How does he feel about the woman in the green coat?",["Grateful and protective, with some sadness","Polite but tired, with some irritation","Amused and patient, with little respect"],"Como ele se sente em relação à mulher de casaco verde?"]
+],
+"detail":[
+["What does he advise about greeting people early in the day?",["Keep it short and let them decide about more","Greet each passenger personally at the door","Say nothing at all unless somebody else does"],"O que ele aconselha sobre cumprimentar as pessoas de manhã?",5,7],
+["What does he really do when someone is running for the bus?",["He waits if he has caught sight of a face.","He leaves as soon as the schedule says so.","He waits only if a supervisor is watching."],"O que ele faz de verdade quando alguém vem correndo?",8,11],
+["Why does the woman ride the bus?",["It's somewhere that still makes sense to her.","She's trying to get to her daughter's house.","She has nowhere warm to spend the morning."],"Por que a mulher anda de ônibus?",15,18],
+["When should a driver phone her daughter?",["When the woman hasn't got off by midday","When the woman complains about the driving","When the woman gets on without any money"],"Quando o motorista deve ligar para a filha dela?",19,20],
+["Why should the new drivers take her comments seriously?",["She used to do the job herself for years.","She reports mistakes to the company.","She has ridden the route since it opened."],"Por que os motoristas novos devem levar a sério o que ela diz?",22,27],
+["What does Walter mean by \"I get trained again\"?",["She treats him as a beginner each day.","He has to repeat the test every year.","She forgets to tell him the new rules."],"O que o Walter quer dizer com \"eu sou treinado de novo\"?",28,30]
+],
+"catch":[
+[3,"nobody wants to claim"],
+[9,"if I've seen"],
+[13,"managed it"],
+[20,"If she's still"],
+[24,"usually right"],
+[30,"Took me"]
+]
+}
+],
+"reading":{
+"kind":"feature article",
+"title":"The month without meetings",
+"voice":"maya",
+"text":[
+["When Helen Novak took over a kitchen design company in Curitiba last March, she did what new directors often do and asked people what was wrong. She expected to hear about pay, or the parking. She had a budget ready for one and a polite speech ready for the other. What she heard, from almost all of the hundred and forty employees, was meetings. One designer had counted nineteen in a single week. An engineer said he did his real work after six, when the last of them was over.",""],
+["Novak's answer was a memo of four lines. For one month there would be no meetings of any kind. Nothing with a room booked, nothing on a screen, no quick catch-up that was neither quick nor a catch-up. Questions were to be written down. Anyone who broke the rule would have to bring cake for their whole floor, which in one department amounted to thirty-two people.",""],
+["The first week, by every account, was glorious. \"I finished a drawing I'd been carrying around since January,\" says Marco Diaz, the designer who did the counting. \"I went home while it was still light. My daughter asked if I'd been fired.\" Messages were short and polite. The meeting room on the second floor was taken over by a man from accounting, who used it to eat his lunch in complete silence.",""],
+["The second week was quieter still, and that should perhaps have worried someone. Two teams, it later turned out, spent five days designing the same cupboard. A truck was sent to deliver an order that the customer had postponed, a fact known to precisely one person, who had written it down and sent it to the wrong list. The driver waited outside a locked house for most of an hour. A new employee went nine days without learning the name of anyone who sat near her.",""],
+["Then there was the writing. A question that might have taken half a minute to settle across a table now arrived as six paragraphs, followed by a reply of eight, copied to people who had no idea why. \"In a room, you can see that someone's confused and stop,\" says Rita Silva, who runs the workshop. She has worked there for sixteen years and does not care for typing. \"On a screen, they just get politer and politer until they hate you.\"",""],
+["By the third week, the company had developed what staff now call the staircase. The back stairs, between the second and third floors, have a window and a wide landing, and no rule had mentioned them. People began to run into each other there with remarkable regularity, often at ten o'clock, frequently holding notebooks. Asked about this, they explained that they were getting some exercise. One group had brought a folding chair.",""],
+["Novak found out because she was using the staircase herself. \"I needed to ask the finance manager one thing,\" she says, \"and I knew where he'd be, because I'd seen him there the day before, pretending to tie his shoe.\" She arrived to find seven people, an agenda written on the back of a pizza box and her own deputy taking the minutes. Nobody moved. After a moment she asked if there was any cake.",""],
+["A tidier story would end with the director admitting that she had been wrong all along. She does not think she was, or not entirely. Before the experiment, the company spent roughly eleven hours per person per week in meetings. Today it spends four. She calls this a modest change, a matter of asking what each meeting is for. Meetings now last fifteen minutes unless someone can explain why not, everyone invited must be needed for a decision, and anyone who is not may leave without apologizing.",""],
+["Not everything returned. The weekly project report, read aloud by each team in turn while the others looked at their phones, has not been seen since, and no one has asked after it. What did come back, to Novak's surprise, was the Monday gathering, an unplanned half hour in which people had talked mostly about their weekends and which she had always regarded as the most pointless of all. She had even drafted a note, never sent, proposing to end it.",""],
+["It was the first thing employees asked for. Diaz, who had complained louder than most, signed the request. \"That's where I found out Rita's mother was sick, so I didn't chase her about a deadline,\" he says. \"That's where you hear a truck isn't needed. Nobody puts it on the agenda, because there isn't one.\" He is aware of how this sounds, coming from him. \"Don't quote me to the people who counted with me,\" he adds. \"I had a whole chart.\"",""],
+["Other firms have been in touch, wanting to know the formula. Novak tells them there isn't one, and that a month with no meetings is an expensive way to find out which ones you need. She would still do it again. As for the cake rule, it was quietly dropped after the experiment, although the third floor, which did very well out of it, has raised concerns.",""]
+],
+"gist":[
+["What did the company learn from the experiment?",["Some talk it thought useless was needed.","Some meetings it thought vital did harm.","Some staff it thought busy did little."],"O que a empresa aprendeu com a experiência?"],
+["How would you describe the writer's tone?",["Amused, but fair to both sides","Admiring, but only of the director","Worried, but sorry for the staff"],"Como você descreveria o tom do autor?"]
+],
+"detail":[
+["Why had Novak prepared a budget and a speech?",["She thought she knew what people would complain about.","She intended to announce cuts in several departments.","She had to present the company's plans to its owners."],"Por que a Novak tinha preparado um orçamento e um discurso?",0],
+["Why did Diaz's daughter wonder if he had lost his job?",["He was home much earlier than usual.","He was spending all day drawing at home.","He seemed unusually worried about money."],"Por que a filha do Diaz se perguntou se ele tinha perdido o emprego?",2],
+["Why did the truck set off for nothing?",["The news of a change reached the wrong people.","The customer forgot to tell anybody at the company.","The driver refused to read any written messages."],"Por que o caminhão saiu à toa?",3],
+["What does Rita Silva think is lost in writing?",["The chance to notice that someone isn't following","The chance to keep a record of what was decided","The chance to think carefully before answering"],"O que a Rita Silva acha que se perde na escrita?",4],
+["How did Novak know where to find the finance manager?",["She'd seen him there, trying not to be noticed.","He'd sent her a note saying where he would be.","He'd always had his lunch there at that hour."],"Como a Novak sabia onde encontrar o gerente financeiro?",6],
+["What may an employee now do during a meeting?",["Walk out if the decision doesn't involve them","Ask for it to be moved to the staircase","Read a report while the others are talking"],"O que um funcionário agora pode fazer numa reunião?",7],
+["What does \"He is aware of how this sounds\" suggest?",["He knows it's funny for him to defend a meeting.","He knows he's only repeating what the director says.","He knows nobody ever listened to his complaint."],"O que \"Ele sabe como isso soa\" dá a entender?",9]
+],
+"truth":[
+["Breaking the no-meeting rule had a price.","","true","Anyone who broke it had to bring cake for the whole floor."],
+["The director also used the stairs to get around her own rule.","","true","She went there to ask the finance manager something."],
+["The company sold more kitchens after the experiment.","","not said","Sales are never mentioned."],
+["The weekly project report was brought back because people missed it.","","false","It has not been seen since, and no one has asked after it."],
+["Some of the other firms have already copied the experiment.","","not said","They have asked for the formula, but we don't hear what they did."]
+],
+"guess":[
+["glorious",2,["absolutely wonderful","rather confusing","very tiring"]],
+["settle",4,["decide and finish","put off until later","write down carefully"]],
+["landing",5,["flat area between stairs","handrail beside the steps","door at the top of the stairs"]],
+["chase",9,["keep pushing someone for something","secretly do the work for someone","complain about someone to the boss"]]
+]
+},
+"writing":{
+"kind":"recommendation",
+"title":["A recommendation for someone you know","Uma recomendação para alguém que você conhece"],
+"correct":[
+["I can't help to notice how patient she is.",["I can't help noticing how patient she is.","I can't help but notice how patient she is."],"Depois de can't help, o verbo vai com -ing."],
+["You needn't to have brought your own chair.",["You needn't have brought your own chair.","You didn't need to bring your own chair.","You did not need to bring your own chair.","You didn't need to have brought your own chair.","You didn't have to bring your own chair.","You did not have to bring your own chair."],"Needn't vem direto com have, sem to."],
+["This room is nowhere near as bright than the first one.",["This room is nowhere near as bright as the first one.","This room is nowhere near as bright as the first."],"A comparação é as... as, não as... than."],
+["The number of volunteers are growing every month.",["The number of volunteers is growing every month.","The number of volunteers grows every month."],"The number of pede o verbo no singular."],
+["Hardly we had sat down when the phone rang.",["Hardly had we sat down when the phone rang.","We had hardly sat down when the phone rang."],"Começando com Hardly, o had vem antes do sujeito."],
+["Such a problems are very common.",["Such problems are very common.","Problems like this are very common.","Problems like these are very common.","Such a problem is very common.","These problems are very common.","This kind of problem is very common.","Those problems are very common."],"No plural, such vai sem o artigo \"a\": such problems."]
+],
+"change":[
+{
+"do":["Join the sentences. Start with Having.","Junte as frases. Comece com Having."],
+"items":[
+["She finished the course. Then she looked for a job.",["Having finished the course, she looked for a job.","Having finished the course, she then looked for a job."]],
+["I read your message. Then I called her.",["Having read your message, I called her.","Having read your message, I then called her."]],
+["They had lived abroad, so they understood the problem.",["Having lived abroad, they understood the problem."]]
+]
+},
+{
+"do":["Put the key idea first. Start with The one thing that.","Coloque a ideia principal primeiro. Comece com The one thing that."],
+"items":[
+["Only the noise bothers me.",["The one thing that bothers me is the noise."]],
+["Only her patience surprised me.",["The one thing that surprised me was her patience.","The one thing that surprised me is her patience."]],
+["Only the price worries us.",["The one thing that worries us is the price."]]
+]
+}
+],
+"plan":[
+["Who are you recommending, what for, and how do you know each other?","Quem você está recomendando, para quê, e de onde vocês se conhecem?"],
+["Which two qualities matter most for this place?","Quais duas qualidades importam mais para essa vaga?"],
+["What did the person do that proves each one?","O que a pessoa fez que prova cada uma?"],
+["Which small weakness can you mention honestly and kindly?","Que pequeno ponto fraco você pode citar com honestidade e gentileza?"]
+],
+"task":["Someone you know is applying for a volunteer place, a room in a shared house or a part-time job, and has asked you to recommend them. Write to the person who will decide: how you know the applicant, two strengths with examples, one honest weakness and your conclusion.","Alguém que você conhece está se candidatando a uma vaga de voluntário, um quarto numa casa compartilhada ou um trabalho de meio período e pediu a sua recomendação. Escreva para quem vai decidir: como você conhece a pessoa, dois pontos fortes com exemplos, um ponto fraco sincero e a sua conclusão."],
+"length":[180,250],
+"use":["known","since","whenever","recommend","If"],
+"check":[
+["Does the first paragraph say who you are and how long you have known the person?","O primeiro parágrafo diz quem você é e há quanto tempo conhece a pessoa?"],
+["Does every strength come with something the person really did?","Cada ponto forte vem com algo que a pessoa fez de verdade?"],
+["Is the weakness honest without ruining the application?","O ponto fraco é sincero sem acabar com a candidatura?"],
+["Is the tone polite but still like a real person?","O tom é educado, mas ainda soa como gente de verdade?"],
+["Is it clear at the end what you advise the reader to do?","Fica claro no fim o que você aconselha o leitor a fazer?"]
+],
+"sample":"Dear Mr. Martin,\n\nJulia Parker has asked me to recommend her for a place as a volunteer guide at the city museum, and I am very happy to do so. I have known her for three years, since we joined the same neighborhood theater group, where I look after the costumes and she does a bit of everything.\n\nJulia's great strength is that she notices when people are lost. At our last open day, a family who spoke very little English stood by the door looking as if they wanted to leave. Having lived abroad herself, she walked over, drew them a map on a napkin and stayed with them until they were laughing.\n\nShe is also remarkably well prepared. Whenever she is asked to introduce a play, she reads far more than anyone expects, then throws most of it away and tells one good story. If I have a reservation, it is that she finds it hard to stop. Her introductions have been known to delay the first act. A visible clock would solve this, and she would be the first to laugh about it.\n\nIn short, I recommend her without hesitation. Your visitors will be in excellent hands, although they may get home a little late.\n\nSincerely,\nRita Adams",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["Two bookings, one hall","Duas reservas, um salão"],
+"partner":"grace",
+"name":"Manager",
+"place":["You arrive at a community hall that you booked for your grandfather's surprise party on Saturday, and there are chess tables everywhere.","Você chega a um salão comunitário que reservou para a festa surpresa do seu avô no sábado e encontra mesas de xadrez por toda parte."],
+"goal":["Sort out the double booking and save the party.","Resolva a reserva duplicada e salve a festa."],
+"turns":[
+["Hello! Are you here for the chess? Players sign in at that table, and it's silence from two o'clock, please.","",["Say why you're really here.",""],"Actually, no. I've booked this hall for a surprise party today, from three o'clock. There must be some mistake.",""],
+["A party? Oh, dear. Have you got anything that shows you booked the hall? I've only been in this job since Monday.","",["Say what proof you have.",""],"Yes, I've got the confirmation email on my phone, and I paid the deposit three weeks ago.",""],
+["Never mind, I've found your name on the computer. But the chess club has had this Saturday since last year. What would you like me to do?","",["Say what you expect, firmly but politely.",""],"I understand it isn't your fault, but I paid for this hall. I'd like you to find a solution before my guests turn up.",""],
+["I can't move the club, I'm afraid. What I can do is give you your money back, plus ten dollars. How does that sound?","",["Turn it down and explain why.",""],"That's kind, but money won't help. Forty people are on their way, and it's too late to find another place.",""],
+["All right, no refund. Well, there's the garden at the back. It's lovely, but it might rain. What do you think?","",["Say what you think and ask for something that would help.",""],"It could work, if you can lend us some kind of cover. Is there a tent or a large umbrella we could use?",""],
+["If rain's the worry, there's a big tent in the cellar. The trouble is, it takes three people to put it up.","",["Offer a way to get it done.",""],"No problem. My cousin and I can give you a hand. We've got about an hour before anyone arrives.",""],
+["Good. Now, the chess people. The window faces the garden, and they're very sensitive to noise. Can your party be quiet?","",["Offer a compromise that you can keep.",""],"We can't be silent, but we could keep the music off until they finish. What time will that be?",""],
+["That might work. Their final should be over around five. Oh, and somebody's grandfather has just sat down to play. Is he yours?","",["React and say what you'll do about him.",""],"Oh no, that's him! He loves chess. Let him play, and we'll surprise him when he comes out.",""]
+],
+"end":["Well, that's one guest who came early. I'll fetch the tent, and I won't say a word to him.",""]
+},
+{
+"title":["An interview for the year ahead","Uma entrevista sobre o ano que vem"],
+"partner":"george",
+"name":"George Ellis",
+"place":["George Ellis is interviewing you about your life, your plans and your opinions.","O George Ellis está entrevistando você sobre a sua vida, os seus planos e as suas opiniões."],
+"goal":["Give full answers with reasons and examples.","Dê respostas completas, com motivos e exemplos."],
+"turns":[
+["Hello, come in and make yourself comfortable. To break the ice, what does an ordinary weekday look like for you?","",["Describe a normal day.",""],"I'm usually up early, I spend most of the day studying or working, and in the evening I try to get some fresh air.",""],
+["And when you've got a free afternoon and nobody wants anything from you, where do you go?","",["Say where you go and why.",""],"There's a square near my place with a few big trees. I like it because nobody expects me to do anything there.",""],
+["Lovely. Tell me about somebody who's had a real influence on you. What did they actually do?","",["Name a person and give an example.",""],"My aunt. Whenever I wanted to give up, she'd sit with me and we'd work through the problem one step at a time.",""],
+["What's something you've got noticeably better at over the past year or so, and how did that happen?","",["Talk about some progress.",""],"Speaking up. I used to wait until I was sure, but having made plenty of mistakes, I've realized they rarely matter.",""],
+["Looking ahead, what would you like to be doing in five years? Feel free to say you don't know.","",["Say what you hope or plan to do.",""],"I'd like to be working with people from other countries, though I'm not certain in which field yet.",""],
+["Suppose you were offered a very well paid job that you found completely pointless. Would you take it?","",["Weigh it up and decide.",""],"I might, for a while, given that bills have to be paid. But I wouldn't stay if it left me miserable.",""],
+["Some people say we've stopped listening to anyone who disagrees with us. Is that fair, do you think?","",["Give your opinion and support it.",""],"To a certain extent. Online it's very easy to dismiss people, but face to face we're often much more patient.",""],
+["Last one, and it's a big one. What do you believe now that you wouldn't have accepted a few years ago?","",["Explain how your view has changed.",""],"That asking for help isn't a weakness. I needn't have struggled alone so often, and I wish I'd known it sooner.",""]
+],
+"end":["Thank you. That was frank and thoughtful, and I enjoyed it. I've still got the hard part, which is writing it all down.",""]
+}
+],
+"fluency":{
+"questions":[
+["How do you break the ice when you don't know anyone at a party?","","I head for the food. It gives me something to do with my hands and an easy opening line.",""],
+["What's a little thing that makes you overreact, if you're honest?","","People reading over my shoulder. I close the screen as if I were hiding state secrets.",""],
+["Is there a food that was an acquired taste for you?","","Olives. I spent years picking them off pizza, and now I steal them from other people's plates.",""],
+["What kind of offer would you find really hard to turn down?","","A free trip anywhere with mountains. I'd say yes and only then ask what the catch was.",""],
+["When friends come over, how do you let them know it's late?","","I don't. I just start yawning and washing glasses, and one of them usually gets the message.",""],
+["If you had a real say in how your town is run, what would you change first?","","The sidewalks. Given that half of them are broken, walking anywhere feels like an obstacle course.",""],
+["Which story about you will your family never let you live down?","","The day I waved back at someone who was waving at the person behind me, and then kept waving.",""],
+["What slips your mind more often than it should?","","Birthdays. I know the month, more or less, and then a reminder arrives and saves me.",""]
+],
+"talk":{
+"topic":["A piece of advice I ignored","Um conselho que eu ignorei"],
+"points":[
+["What the advice was and who gave it","Qual era o conselho e quem deu"],
+["Why you didn't take it","Por que você não seguiu"],
+["What happened next","O que aconteceu depois"],
+["What you think about it now","O que você pensa sobre isso hoje"]
+],
+"useful":[
+["Looking back,...","Olhando para trás,..."],
+["At the time, I was convinced that...","Na época, eu tinha certeza de que..."],
+["Had I listened, I would have...","Se eu tivesse escutado, teria..."],
+["The last thing I wanted was...","A última coisa que eu queria era..."],
+["Annoying as it is to admit,...","Por mais chato que seja admitir,..."]
+],
+"model":"When I was eighteen, my grandmother told me never to cut my own hair the night before anything important. She said it calmly, as if it were a well-known law of nature. I had a job interview the next morning, and the last thing I wanted was to pay for a haircut. Besides, I'd watched a video. It looked extremely easy. The left side went beautifully. The right side didn't, so I evened it out. Then I had to even out what I'd just evened out. By midnight I looked like a newly hatched bird. I went to the interview in a wool hat, in January, in Brazil, which is the middle of summer. The interviewer asked if I was feeling all right. I told her the whole story, and she laughed so much that she had to stop and wipe her eyes. I got the job. Annoying as it is to admit, my grandmother was right. She still asks to see my hair before anything serious.",
+"modelPt":""
+}
+}
+}

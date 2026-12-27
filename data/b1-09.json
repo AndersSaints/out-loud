@@ -1,6 +1,12 @@
 {
 "id":"b1-09",
-"can":[["use common phrasal verbs","usar os phrasal verbs mais comuns"],["explain how to fix or use something","explicar como consertar ou usar uma coisa"],["ask for tools and for help with a problem","pedir ferramentas e ajuda para um problema"]],
+"voices":{"wa":"grace","fm":"priya"},
+"can":[
+["use common phrasal verbs","usar os phrasal verbs mais comuns"],
+["explain how to fix or use something","explicar como consertar ou usar uma coisa"],
+["ask for tools and for help with a problem","pedir ferramentas e ajuda para um problema"]
+],
+"first":29,
 "words":[
 ["figure out","descobrir, entender como se faz","I can't figure out how to open this box.","Não consigo descobrir como se abre esta caixa."],
 ["find out","ficar sabendo, descobrir (uma informação)","Call the station to find out what time the train leaves.","Ligue para a estação para saber a que horas sai o trem."],
@@ -30,7 +36,55 @@
 ["test","testar; teste, prova","Let's test the microphone before the show.","Vamos testar o microfone antes do show."],
 ["broken","quebrado","My phone screen is broken.","A tela do meu celular está quebrada."],
 ["grab","pegar (rápido)","Grab your bag. The bus is here!","Pegue a sua bolsa. O ônibus chegou!"],
-["stick","grudar, emperrar","This drawer always sticks. Pull it hard.","Esta gaveta sempre emperra. Puxe com força."]
+["stick","grudar, emperrar","This drawer always sticks. Pull it hard.","Esta gaveta sempre emperra. Puxe com força."],
+["tire","pneu","A nail went right into my front tire, so I walked home.","Um prego entrou bem no meu pneu da frente, então voltei a pé."],
+["broom","vassoura","Grab a broom! There's flour all over the floor.","Pegue uma vassoura! Tem farinha no chão inteiro."],
+["mattress","colchão","My mattress is so old that it has a hole shaped like me.","Meu colchão é tão velho que tem um buraco com o meu formato."],
+["freezer","freezer, congelador","Why is the TV remote in the freezer with the ice cream?","Por que o controle da TV está no freezer com o sorvete?"],
+["unlock","destrancar","I can't unlock the door with a banana. Where's the key?","Não consigo destrancar a porta com uma banana. Cadê a chave?"],
+["do the housework","fazer o serviço de casa","On Saturdays we put on loud music and do the housework.","Aos sábados a gente põe música alta e faz o serviço de casa."],
+["erase","apagar (com borracha)","Don't erase the board yet! I'm still copying.","Não apague o quadro ainda! Estou copiando."],
+["curtain","cortina","The cat climbed up the curtain and now it can't get down.","O gato subiu pela cortina e agora não consegue descer."],
+["balcony","sacada","Our balcony is so small that only one chair and a tomato fit.","Nossa sacada é tão pequena que só cabem uma cadeira e um tomate."],
+["washing","roupa lavada (ou para lavar)","It's starting to rain, and the washing is still outside!","Está começando a chover, e a roupa lavada ainda está lá fora!"],
+["replacement","peça de reposição, substituto","The glass in the oven door broke, so we've ordered a replacement.","O vidro da porta do forno quebrou, então pedimos uma peça de reposição."],
+["take out the trash","levar o lixo para fora","It's your turn to take out the trash. I did it yesterday!","É sua vez de levar o lixo para fora. Eu levei ontem!"],
+["plug","plugue, tomada (pino)","The plug doesn't fit this outlet, so I can't charge anything.","O plugue não entra nesta tomada, então não consigo carregar nada."],
+["glue","cola","Careful with that strong glue, or you'll be holding the cup forever.","Cuidado com essa cola forte, ou você vai segurar a xícara para sempre."],
+["bench","banco (de praça)","An old man sleeps on that park bench every afternoon.","Um senhor dorme naquele banco da praça toda tarde."],
+["shelf","prateleira","The cookies are on the top shelf, where Dad thinks nobody looks.","Os biscoitos estão na prateleira de cima, onde meu pai acha que ninguém olha."],
+["automatically","automaticamente","The lights turn off automatically, usually when I'm in the shower.","As luzes se apagam automaticamente, geralmente quando estou no banho."],
+["flat tire","pneu furado","We were almost at the wedding when we got a flat tire.","Estávamos quase chegando ao casamento quando ficamos com um pneu furado."],
+["electrical","elétrico","Don't touch it! An electrical problem is a job for an electrician.","Não toque! Problema elétrico é serviço para eletricista."],
+["nail","prego","Hit the nail, not your thumb. We've been through this.","Acerte o prego, não o dedão. Já conversamos sobre isso."],
+["carpet","carpete, tapete","Who spilled grape juice on the white carpet?","Quem derramou suco de uva no tapete branco?"],
+["lid","tampa","Put the lid on the pot, or the soup will redecorate the ceiling.","Ponha a tampa na panela, ou a sopa vai redecorar o teto."],
+["torch","tocha","The runner carried the torch up the hill, sneezing all the way.","O corredor levou a tocha morro acima, espirrando o caminho inteiro."],
+["power cut","queda de luz","There's a power cut, so tonight we're eating all the ice cream.","Caiu a luz, então hoje vamos comer todo o sorvete."],
+["polish","polir, lustrar","Grandpa likes to polish his old car until it blinds the neighbors.","O vovô gosta de polir o carro velho até cegar os vizinhos."],
+["hallway","corredor (de casa)","Please don't leave your boots in the middle of the hallway.","Por favor, não deixe suas botas no meio do corredor."],
+["tin","lata (de metal), estanho","Grandma keeps her buttons in an old cookie tin.","A vovó guarda os botões numa lata velha de biscoitos."],
+["household","doméstico, da casa","Vinegar is a cheap household product that cleans almost anything.","Vinagre é um produto doméstico barato que limpa quase tudo."],
+["lock yourself out","trancar-se do lado de fora","If you lock yourself out, I'm not climbing through the window again.","Se você se trancar do lado de fora, eu não vou pular a janela de novo."],
+["click","estalo, clique","I heard a click, and then the drawer finally opened.","Ouvi um estalo, e aí a gaveta finalmente abriu."],
+["drain","ralo","There's so much hair in the drain that it could use a name.","Tem tanto cabelo no ralo que já dá para dar um nome a ele."],
+["wooden","de madeira","Stir the sauce with a wooden spoon, not with your finger.","Mexa o molho com uma colher de madeira, não com o dedo."],
+["backyard","quintal","We're having a barbecue in the backyard. Bring your own chair!","Vamos fazer um churrasco no quintal. Traga sua cadeira!"],
+["domestic","doméstico (animal ou voo)","A lion is not a domestic animal, so the answer is no.","Leão não é animal doméstico, então a resposta é não."],
+["do the laundry","lavar a roupa","I have no clean socks, so I guess I'll do the laundry.","Não tenho meia limpa, então acho que vou lavar a roupa."],
+["load","carga","The truck lost its load, and now the road is full of oranges.","O caminhão perdeu a carga, e agora a estrada está cheia de laranjas."],
+["tube","tubo","Who squeezed the toothpaste tube from the middle?","Quem apertou o tubo de pasta de dente pelo meio?"],
+["brick","tijolo","One red brick is loose, and there's something hidden behind it.","Um tijolo vermelho está solto, e tem alguma coisa escondida atrás dele."],
+["lighting","iluminação","The lighting in here is so bad that I kissed the wrong aunt.","A iluminação aqui é tão ruim que beijei a tia errada."],
+["wear out","gastar(-se) até estragar","Kids wear out their shoes in about two weeks.","Crianças gastam os sapatos até estragar em umas duas semanas."],
+["iron","ferro de passar","Did you turn off the iron? I smell something burning.","Você desligou o ferro de passar? Estou sentindo cheiro de queimado."],
+["spare key","chave reserva","We leave a spare key with the neighbor, just in case.","Deixamos uma chave reserva com o vizinho, por via das dúvidas."],
+["concrete","concreto","They're going to cover the garden with concrete. Poor worms!","Vão cobrir o jardim com concreto. Coitadas das minhocas!"],
+["mechanic","mecânico","The mechanic listened to my car and started laughing.","O mecânico escutou meu carro e começou a rir."],
+["trap","armadilha","The mouse ate the cheese and left the trap untouched.","O rato comeu o queijo e deixou a armadilha intacta."],
+["put together","montar (as peças)","It took us five hours to put together a chair with three legs.","Levamos cinco horas para montar uma cadeira de três pernas."],
+["practical","prático (útil)","A practical present would be socks. A fun one would be a drone.","Um presente prático seria meia. Um divertido seria um drone."],
+["by hand","à mão","This sweater shrinks in the machine, so wash it by hand.","Este suéter encolhe na máquina, então lave à mão."]
 ],
 "chunks":[
 ["Can you give me a hand?","Pode me dar uma mãozinha?"],
@@ -66,12 +120,20 @@
 ["What is Leo trying to fix?",["An old sound system","A coffee machine","A bike"],"O que o Leo está tentando consertar?"],
 ["What happens when they switch it on?",["The lights go off in the café.","Loud music starts.","The door opens."],"O que acontece quando eles ligam?"],
 ["What does Nina find?",["A repair bill with Arthur's name","A new tape","Some money"],"O que a Nina encontra?"]
-]},
+]
+},
 "pattern":{
 "name":"Phrasal verbs: turn it off, look after her",
 "en":"A phrasal verb is a verb plus a small word, with its own meaning. With many of them, it or them goes in the middle: turn it off. With look after and look for, it goes at the end: look after her.",
 "pt":"Phrasal verb é um verbo com uma palavrinha que muda o sentido: look é olhar, look for é procurar, look after é cuidar. Em muitos deles, it, them, him e her vão no meio: turn it off, throw it away. Em look for, look after e run out of, vão no final. Aprenda cada um como se fosse uma palavra só.",
-"table":[["Turn it off.","Desligue isso."],["Put your shoes on.","Coloque os sapatos."],["Don't throw them away.","Não jogue fora."],["Who looks after her?","Quem cuida dela?"],["I'm looking for it.","Estou procurando."],["He's run out of money.","Ele ficou sem dinheiro."]],
+"table":[
+["Turn it off.","Desligue isso."],
+["Put your shoes on.","Coloque os sapatos."],
+["Don't throw them away.","Não jogue fora."],
+["Who looks after her?","Quem cuida dela?"],
+["I'm looking for it.","Estou procurando."],
+["He's run out of money.","Ele ficou sem dinheiro."]
+],
 "traps":[
 ["Switch off it.","Switch it off.","Quando é it ou them, ele vai no meio: switch it off."],
 ["I'm looking my keys.","I'm looking for my keys.","Em português \"procurar\" é um verbo só. Em inglês o for faz parte: sem ele, a frase não faz sentido."],
@@ -88,12 +150,150 @@
 ["The bus broke ___ halfway to school.",["down","out","off"]],
 ["You're almost at the top. Don't give ___!",["up","off","on"]],
 ["A: The lamp doesn't work. B: Did you plug ___?",["it in","in it","it on to"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"My dad made me fix it",
+"en":"Make somebody do something means to force them. Let somebody do something means to allow it. Help somebody do something means to make it easier. After the person, make and let take the plain verb, without to.",
+"pt":"Make, let e help formam um trio: depois deles vem a pessoa e o verbo puro, sem to. My dad made me clean é meu pai me fez limpar, me obrigou. She let me drive é ela me deixou dirigir. He helped me move é ele me ajudou a fazer a mudança. Em português dizemos me ajudou a; em inglês, depois de make e let não vai to nunca, e depois de help ele é opcional.",
+"table":[
+["My dad made me fix it.","Meu pai me fez consertar."],
+["He let me use his tools.","Ele me deixou usar as ferramentas dele."],
+["Can you help me move this mattress?","Você me ajuda a mudar este colchão de lugar?"],
+["Mom never lets us play near the drain.","Minha mãe nunca deixa a gente brincar perto do ralo."],
+["The smell made me open all the windows.","O cheiro me fez abrir todas as janelas."],
+["Let me check the plug.","Deixa eu ver a tomada."],
+["My sister helped me hang the curtains.","Minha irmã me ajudou a pendurar as cortinas."]
+],
+"traps":[
+["My mom made me to clean the balcony.","My mom made me clean the balcony.","Depois de make e da pessoa, o verbo vem sem to."],
+["He let me to borrow the ladder.","He let me borrow the ladder.","Let não leva to."],
+["Let I try.","Let me try.","Depois de let vem me, him, her, us, them."]
+],
+"drills":[
+["Grandpa let me ___ his old hammer.",["use","to use","using"]],
+["The broken heater made us ___ in our coats.",["sleep","to sleep","sleeping"]],
+["Can you help me ___ this shelf? It's really heavy.",["hold","holding","held"]],
+["My parents don't ___ me ride my bike at night.",["let","allow","permit"]],
+["A: Why are you washing the car? B: My brother ___ me do it. I lost a bet.",["made","forced","obliged"]],
+["If the lid is stuck, let ___ try.",["me","I","my"]],
+["Our landlord won't let ___ paint the walls.",["us","we","to us"]],
+["The mechanic showed me how ___ a flat tire.",["to change","change","changing"]],
+["That song always makes my dad ___.",["cry","to cry","crying"]],
+["If I ___ you, I'd let a professional look at those wires.",["were","am","would be"]],
+["She asked me ___ her put the bed together.",["to help","help","helping"]],
+["The more he helped me, ___ it took. He talks too much!",["the longer","longer","the longest"]]
+],
+"change":[
+{
+"do":["Say it with let me.","Diga com let me."],
+"items":[
+["My aunt says I can use her drill.",["My aunt lets me use her drill."]],
+["My brother says I can borrow his bike.",["My brother lets me borrow his bike."]],
+["My dad says I can drive his car.",["My dad lets me drive his car."]]
+]
+},
+{
+"do":["Say it with made me. It was not your choice.","Diga com made me. Não foi escolha sua."],
+"items":[
+["I swept the hallway because Mom told me I had to.",["Mom made me sweep the hallway.","My mom made me sweep the hallway.","My mother made me sweep the hallway."]],
+["I ironed my shirt because Dad told me I had to.",["Dad made me iron my shirt.","My dad made me iron my shirt.","My father made me iron my shirt."]],
+["I washed the dishes because my sister told me I had to.",["My sister made me wash the dishes.","My sister made me do the dishes."]]
+]
+}
+],
+"oral":{
+"do":["Offer to help: Let me help you ...","Ofereça ajuda: Let me help you ..."],
+"items":[
+["I have to carry this bench.","Let me help you carry it.","Deixa eu te ajudar a carregar."],
+["I have to clean the backyard.","Let me help you clean it.","Deixa eu te ajudar a limpar."],
+["I have to hang these curtains.","Let me help you hang them.","Deixa eu te ajudar a pendurar."],
+["I have to fix the faucet.","Let me help you fix it.","Deixa eu te ajudar a consertar."],
+["I have to move these bricks.","Let me help you move them.","Deixa eu te ajudar a mudar de lugar."],
+["I have to paint the fence.","Let me help you paint it.","Deixa eu te ajudar a pintar."],
+["I have to find my keys.","Let me help you find them.","Deixa eu te ajudar a achar."],
+["I have to fold the laundry.","Let me help you fold it.","Deixa eu te ajudar a dobrar."]
+]
+}
+},
+{
+"name":"You'd better unplug it",
+"en":"You'd better means do it, or there will be a problem. It's time to means now is the moment. Be supposed to shows what people expect or what the rule is, often when it isn't happening.",
+"pt":"You'd better é o nosso é melhor você, com tom de aviso. O d é de had, mas o sentido é de agora, e o verbo vem sem to: You'd better stop. It's time to é está na hora de. Be supposed to é o nosso era para ou deveria: I'm supposed to be at work, era para eu estar no trabalho. O negativo de had better é had better not.",
+"table":[
+["You'd better unplug it.","É melhor você tirar da tomada."],
+["You'd better not touch that wire.","É melhor você não encostar nesse fio."],
+["It's time to call someone.","Está na hora de chamar alguém."],
+["It's time to take out the trash.","Está na hora de levar o lixo para fora."],
+["This lamp is supposed to turn on automatically.","Esta luminária era para acender sozinha."],
+["I'm supposed to do the laundry today.","Era para eu lavar roupa hoje."],
+["You're not supposed to put metal in there.","Não é para colocar metal aí dentro."]
+],
+"traps":[
+["You better to stop.","You'd better stop.","Had better vem com o verbo puro, sem to."],
+["It's supposed that I feed the dog.","I'm supposed to feed the dog.","A pessoa é o sujeito: I'm supposed to."],
+["You'd better don't open it.","You'd better not open it.","O negativo é had better not."]
+],
+"drills":[
+["The floor is wet. You'd better ___ careful.",["be","to be","being"]],
+["It's almost midnight. It's time ___ off the TV.",["to turn","turning","turn"]],
+["The freezer is ___ to keep things frozen, but my ice cream is soup.",["supposed","suppose","supposing"]],
+["You'd better ___ open that tin with a knife. Use the opener.",["not","don't","no"]],
+["A: There's water under the washing machine! B: We'd better ___ the plumber.",["call","to call","calling"]],
+["What time ___ the mechanic supposed to arrive?",["is","does","has"]],
+["We'd better ___ a spare key, or we'll lock ourselves out again.",["make","to make","making"]],
+["It's time ___ these old boots. Look at the holes!",["to replace","replacing","replace"]],
+["You ___ supposed to wash that sweater by hand. Now it fits the cat.",["were","did","had"]],
+["The smell of gas made us ___ the house at once.",["leave","to leave","left"]],
+["I don't know where ___ this broken glass.",["to put","put","putting"]],
+["The ladder is ___ painted, so don't use it yet.",["being","been","be"]]
+],
+"change":[
+{
+"do":["Give a warning with You'd better.","Dê um aviso com You'd better."],
+"items":[
+["Take an umbrella.",["You'd better take an umbrella.","You had better take an umbrella."]],
+["Don't touch the iron.",["You'd better not touch the iron.","You had better not touch the iron."]],
+["Charge the flashlight.",["You'd better charge the flashlight.","You had better charge the flashlight."]]
+]
+},
+{
+"do":["Say it with be supposed to.","Diga com be supposed to."],
+"items":[
+["People expect me to water the plants.",["I'm supposed to water the plants.","I am supposed to water the plants."]],
+["People expect him to make his bed.",["He's supposed to make his bed.","He is supposed to make his bed."]],
+["People expect us to share the housework.",["We're supposed to share the housework.","We are supposed to share the housework."]]
+]
+}
+],
+"oral":{
+"do":["Answer: Yes, it's time to ...","Responda: Yes, it's time to ..."],
+"items":[
+["Should we go?","Yes, it's time to go.","Sim, está na hora de ir."],
+["Should we eat?","Yes, it's time to eat.","Sim, está na hora de comer."],
+["Should we clean up?","Yes, it's time to clean up.","Sim, está na hora de arrumar."],
+["Should we change the lock?","Yes, it's time to change it.","Sim, está na hora de trocar."],
+["Should we get a new mattress?","Yes, it's time to get a new one.","Sim, está na hora de comprar um novo."],
+["Should we polish these shoes?","Yes, it's time to polish them.","Sim, está na hora de engraxar."],
+["Should we wake up Dad?","Yes, it's time to wake him up.","Sim, está na hora de acordar ele."],
+["Should we empty the freezer?","Yes, it's time to empty it.","Sim, está na hora de esvaziar."]
+]
+}
+}
+],
 "sound":{
 "name":"Stress the small word: turn it OFF",
 "en":"In phrasal verbs like turn off and pick up, the small word is strong: turn it OFF, pick it UP.",
 "pt":"Aqui a palavrinha ganha força. Diga o verbo, passe rápido pelo it e solte a voz no final: turn it OFF. As três palavras grudam, \"târniróf\". O brasileiro costuma dar força no verbo e engolir o final, e aí ninguém sabe se é para desligar ou aumentar.",
-"pairs":[["Turn it off.","Turn it up."],["Pick it up.","Pick a cup."],["Put it on.","Put it in."],["Take it off.","Take it out."],["Look it up.","Look it over."],["Fill it up.","Fill it out."]],
+"pairs":[
+["Turn it off.","Turn it up."],
+["Pick it up.","Pick a cup."],
+["Put it on.","Put it in."],
+["Take it off.","Take it out."],
+["Look it up.","Look it over."],
+["Fill it up.","Fill it out."]
+],
 "say":["Turn it on.","Throw it out.","Try the blue one on.","Fill it in and give it back.","Look it up, write it down and figure it out."]
 },
 "story":{
@@ -111,11 +311,411 @@
 ["Why did Greta try to fix it herself?",["She didn't want to pay for a repair.","She is a professional.","Her mother told her to."],"Por que a Greta tentou consertar sozinha?"],
 ["What did she find in the pipe?",["Her mother's ring","A key","Seven screws"],"O que ela achou no cano?"],
 ["How is the machine now?",["It still doesn't work.","It works perfectly.","It was thrown away."],"Como está a máquina agora?"]
-]},
+]
+},
+"listening":[
+{
+"kind":"video call",
+"title":"Something black going around",
+"intro":["Nick has just moved into his first apartment. He calls his mother for help with something at home. Find out what goes wrong.","O Nick acabou de se mudar para o primeiro apartamento. Ele liga para a mãe pedindo ajuda com uma coisa em casa. Descubra o que dá errado."],
+"people":{"Mom":"priya","Nick":"sam"},
+"before":[
+["washing machine","máquina de lavar"],
+["drawer","gaveta"],
+["load","carga de roupa"],
+["unplug","tirar da tomada"],
+["phone case","capinha de celular"]
+],
+"lines":[
+["Nick","Mom? Can you see me? I need you. It's the washing machine.","Mãe? Está me vendo? Preciso de você. É a máquina de lavar."],
+["Mom","Three weeks on your own, and you're only calling about this now?","Três semanas morando sozinho, e só agora você liga por causa disso?"],
+["Nick","I had enough clean clothes for three weeks. I don't have them anymore.","Eu tinha roupa limpa para três semanas. Não tenho mais."],
+["Mom","All right. Turn me around and let me see it.","Está bem. Me vira e me deixa ver a máquina."],
+["Mom","Good. You're supposed to separate the whites from the colors. Did you?","Ótimo. É para separar as roupas brancas das coloridas. Você separou?"],
+["Nick","I made two piles. Then I put both piles in.","Fiz duas pilhas. Aí coloquei as duas."],
+["Mom","Nicholas.","Nicholas."],
+["Nick","It's one load! It saves water. You always told me to save water.","É uma carga só! Economiza água. Você sempre me mandou economizar água."],
+["Mom","We'll talk about that later. See the little drawer at the top? The soap goes there.","Depois a gente conversa sobre isso. Está vendo a gavetinha em cima? O sabão vai ali."],
+["Nick","Oh. So I'm not supposed to pour it on the shirts.","Ah. Então não é para jogar em cima das camisas."],
+["Mom","You'd better not. Now turn the big knob to warm and press start.","Melhor não. Agora gira o botão grande para morno e aperta start."],
+["Nick","Done. Listen to that! I'm a genius. I did the laundry.","Pronto. Escuta só! Eu sou um gênio. Lavei roupa."],
+["Mom","You pushed a button. While it's washing, show me your kitchen.","Você apertou um botão. Enquanto lava, me mostra a cozinha."],
+["Nick","No, wait. Mom, what's that noise?","Não, espera. Mãe, que barulho é esse?"],
+["Mom","Probably the machine. They're not supposed to be quiet.","Deve ser a máquina. Ela não foi feita para ser silenciosa."],
+["Nick","It's not that kind of noise. Listen.","Não é desse tipo de barulho. Escuta."],
+["Mom","What noise? I can't hear it very well.","Que barulho? Não estou ouvindo direito."],
+["Nick","Click. Click. Every time it goes around. There's something black in there.","Clec. Clec. A cada volta. Tem uma coisa preta lá dentro."],
+["Mom","Get closer. Hmm. It's flat. Did you check your pockets?","Chega mais perto. Hum. É achatada. Você olhou os bolsos?"],
+["Nick","Was I supposed to?","Era para olhar?"],
+["Mom","Yes! My dad made me check every pocket, and I still do.","Era! Meu pai me obrigava a olhar todos os bolsos, e até hoje eu olho."],
+["Mom","It's time to stop the machine. Unplug it if you have to.","Está na hora de parar a máquina. Tira da tomada se precisar."],
+["Nick","It won't open! The door's locked.","Não abre! A porta está travada."],
+["Mom","Wait a minute. It unlocks automatically. Don't pull it.","Espera um minuto. Ela destrava sozinha. Não puxa."],
+["Nick","Mom, I think it's my phone. My phone's in there!","Mãe, acho que é meu celular. Meu celular está lá dentro!"],
+["Mom","Nick. What are you calling me on?","Nick. Você está me ligando com o quê?"],
+["Nick","My... phone. Okay. Good point.","Do meu... celular. É. Tem razão."],
+["Nick","It's open. Oh. It's just my phone case. I took it off this morning.","Abriu. Ah. É só a capinha do celular. Eu tirei hoje de manhã."],
+["Mom","Well, it's never been so clean. Now close that door and let it finish.","Bom, ela nunca esteve tão limpa. Agora fecha essa porta e deixa terminar."],
+["Nick","And Mom, one more thing. Why is my white shirt pink?","E mãe, mais uma coisa. Por que minha camisa branca está rosa?"],
+["Mom","Because you made two piles, and then you made one.","Porque você fez duas pilhas e depois fez uma só."],
+["Nick","Can you stay until it stops? In case it does something.","Você pode ficar até ela parar? Caso ela apronte alguma."]
+],
+"gist":[
+["Why does Nick call his mother?",["He doesn't know how to wash his clothes.","He has broken his new mobile phone.","He wants to show her his new kitchen."],"Por que o Nick liga para a mãe?"],
+["What is the thing that makes the noise?",["The cover of his phone","His phone itself","A button from a shirt"],"O que está fazendo o barulho?"]
+],
+"detail":[
+["Why is Nick calling only now?",["He has just run out of clean clothes.","He has only just bought the machine.","His phone didn't work for three weeks."],"Por que o Nick só está ligando agora?",0,3],
+["What did Nick do with the two piles?",["He washed them both together.","He washed only the white one.","He left the colored one for later."],"O que o Nick fez com as duas pilhas?",4,7],
+["Where does the soap go?",["In a small drawer","On top of the shirts","Inside the round door"],"Onde vai o sabão?",8,10],
+["What did the mother's father make her do?",["Look in all the pockets","Unplug the machine first","Separate every color"],"O que o pai da mãe a obrigava a fazer?",17,20],
+["Why can't Nick open the door at first?",["The machine keeps it locked for a while.","He pulled it too hard and broke it.","His mother told him to keep it closed."],"Por que o Nick não consegue abrir a porta no começo?",21,23],
+["How does the mother show that the phone isn't inside?",["He is using it to talk to her.","She can see it on the table.","He left it at work this morning."],"Como a mãe mostra que o celular não está lá dentro?",24,27]
+],
+"catch":[
+[3,"let me see"],
+[4,"supposed to"],
+[10,"You'd better not"],
+[20,"made me"],
+[23,"Don't pull it"],
+[27,"took it off"]
+],
+"fast":[
+[3,"let me see","lé-mi-si","O t de let fica preso, quase sem som, antes do m, e as três palavras saem juntas."],
+[9,"supposed to","sâ-pôus-tu","O d de supposed se junta com o t de to, num som só, e o s soa como o de sapo, e não como z."],
+[27,"took it off","tu-ki-dóf","O k de took se liga em it, e o t de it, entre vogais, soa quase como o r de caro."]
+],
+"talk":[
+["Which housework do you do at home? Who taught you?","Que tarefas de casa você faz? Quem te ensinou?","I do the laundry and I take out the trash. My mom taught me when I was thirteen. She made me do it every Saturday, and now I'm actually quite good at it.","Eu lavo a roupa e levo o lixo para fora. Minha mãe me ensinou quando eu tinha treze anos. Ela me fazia fazer todo sábado, e hoje até que mando bem."],
+["Have you ever had a problem with a machine at home? What did you do?","Você já teve problema com algum aparelho em casa? O que fez?","Once our freezer stopped working at night. My dad told me to unplug it and wait. Then we had to eat a lot of ice cream, so nobody complained too much.","Uma vez nosso freezer parou de noite. Meu pai me mandou tirar da tomada e esperar. Aí tivemos que comer muito sorvete, então ninguém reclamou muito."]
+]
+},
+{
+"kind":"shopping",
+"title":"The thing that stops the things",
+"intro":["Kate walks into a hardware store just before closing time. She needs something, but the word has completely gone from her head. Find out what she needs.","A Kate entra numa loja de ferragens pouco antes de fechar. Ela precisa de uma coisa, mas a palavra sumiu da cabeça. Descubra do que ela precisa."],
+"people":{"Shop assistant":"walter","Kate":"kate"},
+"before":[
+["glue","cola"],
+["nail","prego"],
+["tube","tubo, bisnaga"],
+["shelf","prateleira"],
+["lid","tampa"]
+],
+"lines":[
+["Shop assistant","Evening. We close in five minutes. What can I do for you?","Boa noite. A gente fecha em cinco minutos. Em que posso ajudar?"],
+["Kate","Hi! I need a, um... oh, what's it called? Sorry, I flew in last night.","Oi! Preciso de um, hum... como é que chama? Desculpa, cheguei de avião ontem à noite."],
+["Kate","My brain's still on the plane.","Meu cérebro ainda está no avião."],
+["Shop assistant","Take your time. But take it quickly.","Pode pensar com calma. Mas pense rápido."],
+["Kate","It's for keeping things in. Well, it stops things getting out.","É para guardar as coisas. Quer dizer, impede as coisas de sair."],
+["Shop assistant","A door?","Uma porta?"],
+["Kate","Smaller. It goes on top. If you don't have one, the ants come.","Menor. Vai em cima. Se você não tiver, vêm as formigas."],
+["Shop assistant","Something's broken, and ants get in. You want glue. This tube sticks anything.","Alguma coisa quebrou e as formigas entram. Você quer cola. Esta bisnaga cola tudo."],
+["Kate","No, no sticking! I've got to take it off every day.","Não, nada de colar! Eu tenho que tirar todo dia."],
+["Shop assistant","Take it off every day. All right. Nails are no good, then.","Tirar todo dia. Certo. Então prego não serve."],
+["Kate","Definitely no nails. It's round. It makes a sort of pop noise.","Prego, de jeito nenhum. É redondo. Faz um tipo de ploc."],
+["Shop assistant","A rubber thing? For a drain?","Um negócio de borracha? Para ralo?"],
+["Kate","There's no water! It lives on my kitchen shelf, with cookies in it.","Não tem água! Fica na prateleira da cozinha, com biscoitos dentro."],
+["Kate","My aunt made them. She'll want the whole thing back.","Minha tia que fez. Ela vai querer tudo de volta."],
+["Shop assistant","Ah. If I were you, I'd just eat them. Problem solved.","Ah. Se eu fosse você, comia tudo. Problema resolvido."],
+["Kate","There are about sixty.","São uns sessenta."],
+["Shop assistant","Then you'd better start soon.","Então é melhor começar logo."],
+["Kate","I can't! My aunt counts them too.","Não posso! Minha tia também conta."],
+["Shop assistant","So your cookies are in a box, and the box is open.","Então os seus biscoitos estão numa caixa, e a caixa está aberta."],
+["Kate","Not a box. It's metal. Blue. My neighbor's dog ran off with the... the hat.","Não é caixa. É de metal. Azul. O cachorro do vizinho saiu correndo com o... o chapéu."],
+["Shop assistant","The hat of the metal thing.","O chapéu da coisa de metal."],
+["Kate","Yes! You've got it!","Isso! O senhor entendeu!"],
+["Shop assistant","A lid, young lady. You need a lid for your tin.","Uma tampa, mocinha. Você precisa de uma tampa para a sua lata."],
+["Kate","A lid! Oh, that's embarrassing. Three letters.","Tampa! Ai, que vergonha. Três letras em inglês."],
+["Shop assistant","We've had worse. A man once asked me for a left-handed bench.","Já tivemos pior. Um homem uma vez me pediu um banco para canhoto."],
+["Kate","Anyway. One blue lid, please.","Enfim. Uma tampa azul, por favor."],
+["Shop assistant","We don't sell lids. We sell tins with lids.","A gente não vende tampa. Vende lata com tampa."],
+["Kate","Can't you just sell me the top of one? I'll pay. I'll even beg.","Não dá para o senhor me vender só a parte de cima de uma? Eu pago. Até imploro."],
+["Shop assistant","My boss counts them. If he finds a tin with no lid, I'm the one who's in trouble.","Meu chefe conta as latas. Se ele acha uma lata sem tampa, quem se enrola sou eu."],
+["Kate","So I've got to buy a whole tin. With nothing in it.","Então eu tenho que comprar uma lata inteira. Sem nada dentro."],
+["Shop assistant","You've got cookies. Put them in it.","Biscoito você já tem. É só botar dentro."],
+["Kate","Oh, you're kidding. How much is that?","Ah, o senhor está brincando. Quanto fica isso?"],
+["Shop assistant","Eight dollars for the lid. I'll let you have the tin for free.","Oito dólares a tampa. A lata eu deixo você levar de graça."]
+],
+"gist":[
+["How does the shop assistant try to help?",["He guesses one thing after another.","He walks her around all the shelves.","He phones his boss to ask about it."],"Como o vendedor tenta ajudar?"],
+["What does Kate really need?",["Something to cover a tin","Something to stick a tin together","Something to catch ants"],"Do que a Kate precisa de verdade?"]
+],
+"detail":[
+["Why does Kate say her brain is still on the plane?",["She arrived only last night.","She works as a pilot.","She is flying again tonight."],"Por que a Kate diz que o cérebro ainda está no avião?",1,4],
+["Why doesn't Kate want glue?",["She has to take the thing off every day.","She already has a tube of glue at home.","The tube of glue costs more than the lid."],"Por que a Kate não quer cola?",7,9],
+["What is inside the thing on her shelf?",["Cookies","Nails","Water"],"O que tem dentro do objeto que fica na prateleira dela?",11,13],
+["Who took the missing part?",["A dog from next door","Her aunt","The ants"],"Quem levou a parte que está faltando?",18,21],
+["What did a man once ask for?",["A bench for left-handed people","A lid with three letters","A tin without a lid"],"O que um homem pediu uma vez?",22,24],
+["What is the deal at the end?",["She pays for the lid and gets the tin free.","She pays for the tin and gets two lids.","She gets a lid for free because it's late."],"Qual é o acerto no final?",25,32]
+],
+"catch":[
+[0,"can I do"],
+[8,"take it off"],
+[9,"are no good"],
+[19,"ran off with"],
+[26,"tins with"],
+[32,"let you have"]
+],
+"fast":[
+[8,"got to","gó-ta","Na fala do dia a dia, got to soa como gotta."],
+[19,"ran off with","ré-nóf-ui","O n de ran se liga em off: soa como ra-nof."],
+[32,"let you","lé-tchu","O t de let com o you vira um som de tch."]
+],
+"talk":[
+["What do you do when you forget a word in English?","O que você faz quando esquece uma palavra em inglês?","I try to describe it. I say it's a thing for cutting, or it's like a box, but smaller. Sometimes I use my hands too. In the end, people usually understand me.","Eu tento descrever. Digo que é uma coisa para cortar, ou que é tipo uma caixa, só que menor. Às vezes uso as mãos também. No fim, o pessoal quase sempre entende."],
+["Is there a store near your home that has everything?","Tem perto da sua casa alguma loja que vende de tudo?","Yes, there's a small hardware store on the corner of my street. The owner is an old man who knows where every nail is. If I don't know the name of something, I just show him a photo.","Tem, sim, uma lojinha de ferragens na minha esquina. O dono é um senhor que sabe onde está cada prego. Se não sei o nome de alguma coisa, mostro uma foto."]
+]
+}
+],
+"reading":{
+"kind":"instructions",
+"title":"Your new wooden shelf",
+"voice":"george",
+"text":[
+["OAK CORNER BOOKSHELF. Put it together yourself in thirty minutes. Our customers say two hours. Please read everything before you start.","ESTANTE DE MADEIRA OAK CORNER. Monte você mesmo em trinta minutos. Nossos clientes dizem que são duas horas. Leia tudo antes de começar."],
+["In the box: two side boards, four shelves, one thin back board, sixteen screws, a tube of glue, twenty small nails and three metal corners.","Na caixa: duas tábuas laterais, quatro prateleiras, uma placa fina para o fundo, dezesseis parafusos, um tubo de cola, vinte preguinhos e três cantoneiras de metal."],
+["You will need: a screwdriver, a hammer, an old towel and a second person. Children like to help, but don't let them hold the hammer.","Você vai precisar de: uma chave de fenda, um martelo, uma toalha velha e uma segunda pessoa. Crianças gostam de ajudar, mas não deixe que segurem o martelo."],
+["STEP 1. Put the towel on the floor, so that the wood doesn't get damaged. Open the box and count the pieces. You had better do this now, not at midnight.","PASSO 1. Ponha a toalha no chão, para a madeira não estragar. Abra a caixa e conte as peças. É melhor fazer isso agora, e não à meia-noite."],
+["STEP 2. Lay one side board on the towel. Put a little glue in the four long holes and push in the four shelves. Make sure the smooth edge of each shelf is at the front.","PASSO 2. Deite uma lateral sobre a toalha. Ponha um pouco de cola nos quatro encaixes e encaixe as quatro prateleiras. Confira se a borda lisa de cada prateleira está na frente."],
+["STEP 3. Put the second side board on top. Ask your helper to hold it while you put in eight screws. Turn everything over carefully and put in the other eight.","PASSO 3. Ponha a segunda lateral por cima. Peça ao ajudante que a segure enquanto você coloca oito parafusos. Vire tudo com cuidado e coloque os outros oito."],
+["STEP 4. Now it looks like a ladder. Lay it on its front, with the open back facing the ceiling.","PASSO 4. Agora parece uma escada. Deite a estante de frente, com o fundo aberto virado para o teto."],
+["STEP 5. Stand the shelf up against the wall and enjoy it. Put your favorite books on it.","PASSO 5. Coloque a estante de pé contra a parede e aproveite. Ponha seus livros favoritos nela."],
+["STEP 6. Put the back board on the back of the shelf and fix it with the twenty nails. Hit them gently. The wood is not your enemy.","PASSO 6. Coloque a placa de fundo na parte de trás da estante e pregue com os vinte preguinhos. Bata de leve. A madeira não é sua inimiga."],
+["STEP 7. You should have nothing left over. Well done!","PASSO 7. Não deve sobrar nada. Muito bem!"],
+["WARNING. The glue needs four hours to dry. Don't let anybody climb on the shelf, sit on it or use it as a ladder, even if it looks like one.","ATENÇÃO. A cola precisa de quatro horas para secar. Não deixe ninguém subir na estante, sentar nela ou usá-la como escada, mesmo que pareça uma."],
+["Customer comments","Comentários de clientes"],
+["Jack, three stars: \"I did the steps in the order on the paper. My wife made me take all my books off again, and then she made me read the instructions. Somebody at this company should read them too.\"","Jack, três estrelas: \"Fiz os passos na ordem do papel. Minha esposa me fez tirar todos os livros, e depois me fez ler as instruções. Alguém nessa empresa também deveria ler.\""],
+["Rosa, two stars: \"The shelf is nice, but I had three metal pieces left over. I put them in the drawer with all the other mysterious pieces of my life. Yesterday my cat jumped on the top shelf, and the whole thing moved. A lot.\"","Rosa, duas estrelas: \"A estante é bonita, mas sobraram três peças de metal. Guardei na gaveta junto com todas as outras peças misteriosas da minha vida. Ontem meu gato pulou na prateleira de cima, e a estante inteira balançou. Muito.\""],
+["Answer from the company: \"Dear Rosa, please take those pieces out of your drawer. They are supposed to hold the shelf to the wall. They're the most important part, and we forgot to mention them. We're going to print new instructions. Please keep the cat on the floor until then.\"","Resposta da empresa: \"Cara Rosa, por favor, tire essas peças da gaveta. Elas servem para prender a estante na parede. São a parte mais importante, e esquecemos de mencioná-las. Vamos imprimir instruções novas. Até lá, mantenha o gato no chão.\""],
+["Rosa: \"Have you ever tried to keep a cat on the floor?\"","Rosa: \"Vocês já tentaram manter um gato no chão?\""]
+],
+"before":[
+["shelf","prateleira, estante"],
+["screw","parafuso"],
+["hammer","martelo"],
+["glue","cola"],
+["edge","borda"],
+["drawer","gaveta"]
+],
+"gist":[
+["What is wrong with the instructions?",["The order is wrong and some information is missing.","The pictures are missing and the box is too small.","The language is too difficult for most customers."],"O que há de errado com as instruções?"],
+["What do the comments show?",["Following the paper exactly can cause trouble.","Most customers finish the job very quickly.","The company never answers its customers."],"O que os comentários mostram?"]
+],
+"detail":[
+["Why should you put a towel on the floor?",["To protect the pieces from marks","To keep the glue warm while it dries","To stop the noise of the hammer"],"Por que se deve pôr uma toalha no chão?",3],
+["What must be at the front of the shelves?",["The side that feels smooth","The side with more glue","The side with the holes"],"O que deve ficar na frente das prateleiras?",4],
+["What is the helper's job in step three?",["Holding a board still","Putting in the screws","Counting all the pieces"],"Qual é a função do ajudante no passo três?",5],
+["Which two steps should change places?",["Five and six","Two and three","Three and four"],"Que dois passos deveriam trocar de lugar?",7],
+["Why did Jack have to take his books off?",["The back still had to be put on.","The glue on the shelves was wet.","The books were too heavy for it."],"Por que o Jack teve que tirar os livros?",12],
+["What are the three extra pieces for?",["Fixing the shelf to the wall","Making the shelf a little taller","Replacing screws that break"],"Para que servem as três peças que sobraram?",14],
+["What does Rosa's last question mean?",["The company is asking for something impossible.","The company has never seen her cat.","Her cat has already learned its lesson."],"O que a última pergunta da Rosa quer dizer?",15]
+],
+"truth":[
+["The company thinks the job takes half an hour, but customers need longer.","A empresa acha que o trabalho leva meia hora, mas os clientes precisam de mais.","true","Trinta minutos contra duas horas."],
+["It is a good idea to let a child use the hammer.","É uma boa ideia deixar uma criança usar o martelo.","false","O texto diz para não deixar."],
+["Jack bought the shelf as a present for his wife.","O Jack comprou a estante de presente para a esposa.","not said","Ele não conta para quem era."],
+["According to step seven, some pieces should remain in the box.","Segundo o passo sete, devem sobrar algumas peças na caixa.","false","Ele diz que não deve sobrar nada."],
+["The company admits that it made a mistake.","A empresa admite que cometeu um erro.","true","Ela diz: we forgot to mention them."]
+],
+"guess":[
+["damaged",3,["broken or marked","dry and clean","painted again"]],
+["smooth",4,["flat and soft to touch","very sharp and pointed","dark in color"]],
+["gently",8,["not very hard","very quickly","with both hands"]],
+["climb on",10,["go up onto","take apart","hide behind"]]
+],
+"talk":[
+["Are you good at putting things together?","Você se dá bem montando coisas?","Not really. I never read the instructions first, so I usually have to start again. My sister is much better. She makes me hold the pieces while she does all the difficult parts.","Não muito. Nunca leio as instruções antes, então geralmente tenho que recomeçar. Minha irmã é muito melhor. Ela me faz segurar as peças enquanto faz toda a parte difícil."],
+["What job at home did somebody make you do when you were younger?","Que tarefa de casa faziam você fazer quando era mais jovem?","My father made me wash the car every Saturday. I hated it, but he let me listen to my music while I was doing it. Now I actually like washing cars, although I don't have one.","Meu pai me fazia lavar o carro todo sábado. Eu detestava, mas ele me deixava ouvir minhas músicas enquanto lavava. Hoje até gosto de lavar carro, embora não tenha um."]
+]
+},
+"writing":{
+"kind":"list",
+"title":["A list for the repair person","Uma lista para quem vai consertar"],
+"situation":["Carla has asked a repair person, Mr. Stone, to come on Saturday. She sends him a list of everything that is broken or loose.","A Carla pediu para o sr. Stone, que faz consertos, ir à casa dela no sábado. Ela manda uma lista de tudo o que está quebrado ou solto."],
+"model":[
+["Say hello and say what the list is for.","Cumprimente e diga para que é a lista.","Hi Mr. Stone, here's the list for Saturday. The urgent one comes first."],
+["Give the urgent job: what, where and since when.","Comece pelo urgente: o quê, onde e desde quando.","Urgent: the pipe under the kitchen sink has been leaking since Monday. We put a bowl under it, and my son has to empty it every few hours."],
+["Add the other jobs, one by one.","Acrescente os outros serviços, um por um.","Bathroom: the door doesn't lock, so we sing while we're inside. Bedroom: a shelf came loose last week. Please don't trust it."],
+["Say what you have already tried.","Diga o que já tentou.","Balcony: one board is loose. I tried to fix it with glue, and now my slipper is part of the floor."],
+["Ask about tools, time or price.","Pergunte sobre ferramentas, horário ou preço.","Should I buy anything before you come? We have nails, but Dad made me promise not to use them. See you at ten, Carla"]
+],
+"modelPt":"Oi, sr. Stone, aqui vai a lista para sábado. O urgente vem primeiro. Urgente: o cano embaixo da pia da cozinha está vazando desde segunda. Colocamos uma tigela embaixo, e meu filho tem que esvaziá-la de tempos em tempos. Banheiro: a porta não tranca, então a gente canta enquanto está lá dentro. Quarto: uma prateleira se soltou na semana passada. Por favor, não confie nela. Varanda: uma tábua está solta. Tentei consertar com cola, e agora meu chinelo faz parte do piso. Preciso comprar alguma coisa antes de o senhor vir? Temos pregos, mas o meu pai me fez prometer que não vou usá-los. Até as dez, Carla",
+"phrases":[
+["Here's the list for...","Aqui vai a lista para..."],
+["The most urgent one is...","O mais urgente é..."],
+["... has been leaking since...","... está vazando desde..."],
+["... doesn't work / doesn't lock.","... não funciona / não tranca."],
+["... is loose / cracked / stuck.","... está solto(a) / rachado(a) / emperrado(a)."],
+["It stopped working... ago.","Parou de funcionar há..."],
+["I tried to fix it with..., but...","Tentei consertar com..., mas..."],
+["Should I buy anything before you come?","Preciso comprar algo antes de você vir?"]
+],
+"correct":[
+["My father made me to clean the drain.",["My father made me clean the drain.","My dad made me clean the drain."],"Depois de make alguém, o verbo vem sem to."],
+["He didn't let me to touch the plug.",["He didn't let me touch the plug.","He did not let me touch the plug.","He wouldn't let me touch the plug.","He didn't allow me to touch the plug."],"Depois de let alguém, o verbo vem sem to."],
+["The shower isn't working since Friday.",["The shower hasn't been working since Friday.","The shower hasn't worked since Friday."],"Desde sexta até agora: present perfect, e não presente."],
+["You better to turn off the electricity.",["You'd better turn off the electricity.","You had better turn off the electricity.","You'd better turn the electricity off.","You had better turn the electricity off."],"A forma é you had better (you'd better) mais o verbo sem to."],
+["The tire of my bike is pierced.",["My bike has a flat tire.","My bike tire is flat.","The tire on my bike is flat.","The tire of my bike is punctured.","The tire of my bike is flat.","The tire on my bike is punctured.","My bike tire is punctured.","My bike has a punctured tire.","My bike has a puncture.","I have a flat tire on my bike.","My bicycle has a flat tire.","My bicycle tire is flat.","I have a flat tire."],"Pneu furado é flat tire."],
+["It's supposed that the landlord pays for this.",["The landlord is supposed to pay for this.","The landlord is supposed to pay for that.","The landlord is supposed to pay for it."],"A pessoa vem na frente: somebody is supposed to do something."]
+],
+"change":[
+{
+"do":["Say it with make or let.","Diga com make ou let."],
+"items":[
+["My mom said I had to take out the trash, so I did.",["My mom made me take out the trash.","Mom made me take out the trash.","My mom made me take the trash out.","My mother made me take out the trash."]],
+["Dad said I could use his tools.",["Dad let me use his tools.","Dad let me use the tools.","My dad let me use his tools.","My dad let me use the tools."]],
+["The coach said we had to run, so we did.",["The coach made us run.","Our coach made us run."]]
+]
+},
+{
+"do":["Give advice with You'd better.","Dê um conselho com You'd better."],
+"items":[
+["It's a good idea to call a mechanic, or you'll have problems.",["You'd better call a mechanic.","You'd better call a mechanic, or you'll have problems.","You'd better call a mechanic, or you will have problems.","You had better call a mechanic.","You had better call a mechanic, or you'll have problems.","You had better call a mechanic, or you will have problems."]],
+["Don't open it, it's dangerous.",["You'd better not open it.","You'd better not open it, it's dangerous.","You'd better not open it. It's dangerous.","You'd better not open it, because it's dangerous.","You'd better not open it because it's dangerous.","You had better not open it.","You had better not open it, it's dangerous.","You had better not open it. It's dangerous.","You had better not open it, because it's dangerous.","You had better not open it because it's dangerous."]],
+["It's a good idea to take your spare key, or you'll lock yourself out.",["You'd better take your spare key.","You'd better take your spare key with you.","You'd better take your spare key, or you'll lock yourself out.","You had better take your spare key.","You had better take your spare key, or you'll lock yourself out.","You'd better take your spare key with you, or you'll lock yourself out.","You had better take your spare key with you.","You had better take your spare key with you, or you'll lock yourself out."]]
+]
+}
+],
+"plan":[
+["What is broken, and in which room?","O que está quebrado, e em que cômodo?"],
+["Since when? What happened?","Desde quando? O que aconteceu?"],
+["Which job can't wait, and why?","Que serviço não pode esperar, e por quê?"],
+["Have you tried to fix anything? What happened?","Você tentou consertar algo? O que aconteceu?"]
+],
+"task":["A friend who is good with tools is coming to your home, real or invented, to help. Send a list: what is broken or loose, where, since when and what is urgent.","Um amigo que manda bem com ferramentas vai à sua casa, real ou inventada, para ajudar. Mande uma lista: o que está quebrado ou solto, onde, desde quando e o que é urgente."],
+"length":[90,130],
+"use":["Urgent","since","doesn't work","loose","tried to"],
+"check":[
+["Is the urgent job first and clearly marked?","O urgente está em primeiro e bem marcado?"],
+["Does every item have a thing and a place?","Cada item tem a coisa e o lugar?"],
+["Did you use has been or since for problems that are still there?","Você usou has been ou since para os problemas que continuam?"],
+["After make and let, is the verb without to?","Depois de make e let, o verbo está sem to?"],
+["Is each item short enough to read while working?","Cada item é curto o bastante para ler trabalhando?"]
+],
+"sample":"Hey Nick,\n\nThanks for offering to help! Here's what's wrong at my place.\n\nUrgent: the freezer door doesn't close, and it has been making a lake on the floor since last night.\nLiving room: the big lamp doesn't work. I changed the bulb, so I guess it's the plug.\nBedroom: the closet door is loose and opens by itself at night. It's not funny.\nKitchen: one leg of the table is shorter than the others. We've been using a dictionary under it for a year.\nFront door: the lock is stuck. I tried to fix it with cooking oil, and now it smells like fried potatoes.\n\nCan you bring your tools? My mom will make us lunch.",
+"samplePt":"E aí, Nick,\n\nObrigado por se oferecer para ajudar! Veja o que está errado aqui em casa.\n\nUrgente: a porta do freezer não fecha, e desde ontem à noite está fazendo um lago no chão.\nSala: o abajur grande não funciona. Troquei a lâmpada, então acho que é a tomada.\nQuarto: a porta do armário está solta e abre sozinha à noite. Não tem graça.\nCozinha: uma perna da mesa é mais curta que as outras. Há um ano usamos um dicionário embaixo dela.\nPorta da frente: a fechadura está emperrada. Tentei resolver com óleo de cozinha, e agora ela cheira a batata frita.\n\nVocê pode trazer as suas ferramentas? Minha mãe vai fazer o almoço para a gente."
+},
+"conversations":[
+{
+"title":["Locked out on the balcony","Do lado de fora, na sacada"],
+"partner":"leo",
+"name":"Leo",
+"place":["You're locked out on your balcony with your phone. You call Leo.","Você ficou do lado de fora, na sacada, só com o celular. Você liga para o Leo."],
+"goal":["Get Leo inside and tell him how to let you back in.","Faça o Leo entrar e explique como abrir a porta para você."],
+"turns":[
+["Hey, what's up? I'm just doing my laundry.","E aí, tudo certo? Estou só lavando roupa.",["Explain that you're locked out on the balcony.","Explique que a porta trancou e você ficou na sacada."],"Leo, I need help. I'm locked out on my balcony!","Leo, preciso de ajuda. A porta trancou e eu fiquei na sacada!"],
+["No way! How did you manage that?","Mentira! Como você conseguiu essa?",["Say how it happened.","Diga como aconteceu."],"The wind shut the door, and it locks automatically.","O vento bateu a porta, e ela tranca sozinha."],
+["Okay, don't panic. Is there a spare key anywhere?","Tá, calma. Tem alguma chave reserva em algum lugar?",["Say where the spare key should be.","Diga onde a chave reserva deve estar."],"There should be one under the flowerpot next to the front door.","Deve ter uma embaixo do vaso ao lado da porta da frente."],
+["Give me ten minutes. Anything I can bring you while I'm at it?","Me dá dez minutos. Quer que eu leve alguma coisa, já que vou aí?",["Ask him to bring something, or just to hurry.","Peça para ele trazer algo ou só para se apressar."],"Just hurry up, please. I'm only wearing shorts and a T-shirt.","Só vem rápido, por favor. Estou só de short e camiseta."],
+["Right, I'm here, and I've got a key. I'm in the hallway. Where do I go?","Pronto, cheguei e estou com uma chave. Estou no corredor. Para onde eu vou?",["Guide him through your home.","Guie-o pela casa."],"Go straight through the living room and turn left at the kitchen.","Atravessa a sala direto e vira à esquerda na cozinha."],
+["Whoa, there's a pan on the stove, and it's smoking. What should I do?","Opa, tem uma panela no fogo soltando fumaça. O que eu faço?",["Tell him what to do, quickly.","Diga depressa o que fazer."],"Turn off the stove and put the pan in the sink!","Desliga o fogão e põe a panela na pia!"],
+["Done. Now I can see you, but this balcony door won't open. It's stuck.","Feito. Agora estou te vendo, mas a porta da sacada não abre. Emperrou.",["Explain how to open it.","Explique como abrir."],"You've got to pull it toward you and then lift the handle.","Você tem que puxar para você e depois levantar a maçaneta."],
+["Got it! You're free. So what are you going to do so this doesn't happen again?","Abriu! Você está livre. E o que vai fazer para isso não acontecer de novo?",["Say what you'll change.","Diga o que você vai mudar."],"I'd better give you a spare key, I think.","Acho melhor eu te dar uma chave reserva."]
+],
+"end":["Good plan. And you owe me. My laundry's still sitting in the washer!","Bom plano. E você fica me devendo. Minha roupa ainda está largada na máquina!"]
+},
+{
+"title":["At the roadside garage","Na oficina de estrada"],
+"partner":"walter",
+"name":"Mechanic",
+"place":["You're on a trip, and there's something wrong with your car or bike.","Você está viajando e o seu carro, moto ou bicicleta deu problema."],
+"goal":["Explain the problem and agree on time and price.","Explique o problema e acerte o prazo e o preço."],
+"turns":[
+["Morning. Take your time. What seems to be the trouble?","Bom dia. Sem pressa. Qual é o problema?",["Say what's wrong with your car or bike.","Diga o que há de errado."],"Good morning. My bike's got a flat tire, and the brakes feel strange.","Bom dia. Minha bicicleta está com o pneu furado, e o freio está estranho."],
+["Uh huh. And how did that happen?","Hum. E como foi isso?",["Explain what happened.","Explique o que aconteceu."],"I was riding down a hill when I heard a loud noise.","Eu estava descendo um morro quando ouvi um barulho alto."],
+["Have you tried fixing it yourself? People usually have.","Você tentou consertar? O pessoal geralmente tenta.",["Say what you tried.","Diga o que você tentou."],"I tried to pump it up, but the air came straight out.","Tentei encher, mas o ar saiu na mesma hora."],
+["Well, let me have a look. Hmm. I'll need a new part for that.","Bom, deixa eu ver. Hum. Vou precisar de uma peça nova.",["Ask how much it'll cost.","Pergunte quanto vai custar."],"Oh. How much is that going to cost?","Ah. E quanto vai custar?"],
+["With labor, about sixty dollars. It's mostly the part.","Com a mão de obra, uns sessenta dólares. O caro é a peça.",["Say if that's okay or ask for something cheaper.","Diga se está bom ou peça algo mais barato."],"That's a bit more than I expected. Is there a cheaper part?","É um pouco mais do que eu esperava. Tem uma peça mais barata?"],
+["You know, there's also a used one for forty. It's not pretty, but it'll do the job.","Sabe, também tem uma usada por quarenta. Não é bonita, mas resolve.",["Choose the new one or the used one.","Escolha a nova ou a usada."],"I'll take the used one, as long as it's safe.","Fico com a usada, desde que seja segura."],
+["All right. I can have it ready by Saturday.","Certo. Consigo aprontar até sábado.",["Say you need it sooner, and why.","Diga que precisa antes e por quê."],"Is there any chance you could do it today? I've got to leave tonight.","Tem como fazer hoje? Preciso viajar hoje à noite."],
+["Today, huh? I could, if I skip my nap. Come back at five. Sound good?","Hoje, é? Dá, se eu pular meu cochilo. Volte às cinco. Pode ser?",["Agree, repeat the time and check the price.","Aceite, repita o horário e confirme o preço."],"Great. So I'll be here at five. What's the final price again?","Ótimo. Então volto às cinco. Qual é o preço final mesmo?"]
+],
+"end":["Same price as before. I never change it after my coffee.","O mesmo preço de antes. Nunca mudo depois do café."]
+}
+],
+"fluency":{
+"questions":[
+["Which chore do you secretly enjoy?","De que tarefa de casa você gosta em segredo?","Hanging up clothes. It's quiet, and nobody comes near in case I ask for help.","Pendurar roupa. É silencioso, e ninguém chega perto com medo de eu pedir ajuda."],
+["Which job at home would you pay somebody else to do?","Que serviço de casa você pagaria para alguém fazer?","Cleaning the bathroom. I'd pay a lot and never ask questions.","Limpar o banheiro. Pagaria bem e não faria perguntas."],
+["Where do you go at home when you want to be left alone?","Para onde você vai em casa quando quer ficar em paz?","The backyard. There's an old bench that nobody else likes.","Para o quintal. Tem um banco velho de que mais ninguém gosta."],
+["What did your parents make you do when you were little?","O que seus pais obrigavam você a fazer quando criança?","They made me make my bed, even on days when I was going back to it.","Me obrigavam a arrumar a cama, mesmo nos dias em que eu ia voltar para ela."],
+["What's broken at your place right now?","O que está quebrado na sua casa agora?","A drawer in the kitchen. We've all learned to pull it in a special way.","Uma gaveta da cozinha. Todo mundo aprendeu a puxar de um jeito especial."],
+["Do you read the instructions before you put something together?","Você lê o manual antes de montar alguma coisa?","Only after something's left over and the chair moves.","Só depois que sobra uma peça e a cadeira balança."],
+["What do you do first when there's a power cut?","O que você faz primeiro quando falta luz?","I look out of the window to see if the neighbors are in the dark too.","Olho pela janela para ver se os vizinhos também estão no escuro."],
+["Have you ever locked yourself out?","Você já se trancou do lado de fora?","Twice. The second time I had to climb in through my sister's window.","Duas vezes. Na segunda tive que entrar pela janela da minha irmã."]
+],
+"talk":{
+"topic":["Something I tried to fix and made worse","Algo que tentei consertar e piorei"],
+"points":[
+["What was wrong","Qual era o problema"],
+["Why you decided to fix it yourself","Por que resolveu consertar"],
+["Where it went wrong","Onde desandou"],
+["Who saved the day, and what you learned","Quem salvou e o que você aprendeu"]
+],
+"useful":[
+["It all started when...","Tudo começou quando..."],
+["I thought I'd better...","Achei melhor..."],
+["Instead of..., it...","Em vez de..., a coisa..."],
+["My... made me...","Meu... me fez..."],
+["Next time, I'll let somebody...","Da próxima vez, vou deixar alguém..."]
+],
+"model":"My name's Karen, I'm fifty, and I'm a very good dentist. I am not a plumber. It all started when the kitchen sink wouldn't drain. My husband said it was time to call someone, so naturally I watched one video and got under the sink. I took off a plastic pipe, and about a week of soup landed in my face. Then I couldn't put the pipe back. I tried glue. I tried tape. In the end there was water all the way to the hallway. The plumber turned out to be one of my patients. He's usually very nervous around me. That day he was so calm and so happy! He made me hold the bucket.",
+"modelPt":"Meu nome é Karen, tenho cinquenta anos e sou uma ótima dentista. Encanadora eu não sou. Tudo começou quando a pia da cozinha parou de escoar. Meu marido disse que era hora de chamar alguém, então, claro, vi um vídeo e me enfiei embaixo da pia. Tirei um cano de plástico, e caiu na minha cara mais ou menos uma semana de sopa. Depois não consegui colocar o cano de volta. Tentei cola. Tentei fita. No fim, tinha água até o corredor. O encanador acabou sendo um dos meus pacientes. Ele costuma ficar muito nervoso comigo. Naquele dia estava tão calmo e tão feliz! Ele me fez segurar o balde."
+}
+},
 "speak":{
-"teen":{"task":"Your friend can't set up a new game console. Help him or her.","pt":"Seu amigo não consegue instalar um videogame novo. Ajude.","ask":["I can't figure out how to set this up. Can you give me a hand?","I've plugged it in, but nothing is happening. What should I do?","It still doesn't work. Should I give up?"],"model":"Sure, let me figure it out. First, take everything out of the box, but don't throw the box away. Then plug it in and switch it on with the big button. Nothing? Look for the other wire and plug it in too. Don't give up! We can look up the problem online. If it's broken, put it all back in the box and take it to the store."},
-"adult":{"task":"Something at home has broken down. Explain the problem to a neighbor who can help.","pt":"Alguma coisa quebrou na sua casa. Explique o problema a um vizinho que pode ajudar.","ask":["Hi! Is everything all right over there?","Have you tried turning it off and on again?","Do you have any tools?"],"model":"My fridge has broken down, and there's food for a party in it. I can't figure out what happened. Yes, I turned it off and on twice. I plugged it in somewhere else too. I looked it up, and the video says a wire may be broken. I've run out of ideas. I have a few tools, but I don't know how to use them. Can you give me a hand?"},
+"teen":{
+"task":"Your friend can't set up a new game console. Help him or her.",
+"pt":"Seu amigo não consegue instalar um videogame novo. Ajude.",
+"ask":["I can't figure out how to set this up. Can you give me a hand?","I've plugged it in, but nothing is happening. What should I do?","It still doesn't work. Should I give up?"],
+"model":"Sure, let me figure it out. First, take everything out of the box, but don't throw the box away. Then plug it in and switch it on with the big button. Nothing? Look for the other wire and plug it in too. Don't give up! We can look up the problem online. If it's broken, put it all back in the box and take it to the store."
+},
+"adult":{
+"task":"Something at home has broken down. Explain the problem to a neighbor who can help.",
+"pt":"Alguma coisa quebrou na sua casa. Explique o problema a um vizinho que pode ajudar.",
+"ask":["Hi! Is everything all right over there?","Have you tried turning it off and on again?","Do you have any tools?"],
+"model":"My fridge has broken down, and there's food for a party in it. I can't figure out what happened. Yes, I turned it off and on twice. I plugged it in somewhere else too. I looked it up, and the video says a wire may be broken. I've run out of ideas. I have a few tools, but I don't know how to use them. Can you give me a hand?"
+},
 "role":["a person with something broken","a confident neighbor who wants to help","describe the problem and give or follow steps with phrasal verbs"]
 },
-"write":["Explain to a house guest how to use something in your home.","Explique a um hóspede como usar alguma coisa da sua casa.","Here's how to use our coffee machine. First, plug it in next to the window. Fill it up with water and put the coffee in. Then switch it on with the green button. The button sticks sometimes, so press it hard. When you finish, turn it off and clean it up. If we run out of coffee, there's more in the red box. Please don't break it!"]
+"write":["Explain to a house guest how to use something in your home.","Explique a um hóspede como usar alguma coisa da sua casa.","Here's how to use our coffee machine. First, plug it in next to the window. Fill it up with water and put the coffee in. Then switch it on with the green button. The button sticks sometimes, so press it hard. When you finish, turn it off and clean it up. If we run out of coffee, there's more in the red box. Please don't break it!"],
+"book":{
+"book":"Room 9",
+"chapter":"In the dark",
+"voice":"grace",
+"sofar":["Lucas has said it at last: he was driving, and Oscar took the blame for him. When Olivia looked up, Oscar was on the stairs with the soup.","O Lucas finalmente contou: era ele quem dirigia, e o Oscar levou a culpa no lugar dele. Quando a Olivia levantou os olhos, o Oscar estava na escada com a sopa."],
+"text":[
+["Oscar didn't come up and he didn't say anything. He turned around with the tray, very carefully, and carried it back to the kitchen. I heard the soup go down the sink, all of it, and then the little pot of honey go back on its shelf with a bang.",""],
+["The next day he made a terrible noise. He dropped pans, shut cupboards with his foot and burned a whole tray of bread. He told the Parkers that they could have eggs or eggs. At four o'clock it began to snow hard, and at six all the lights went out.",""],
+["\"Power cut!\" shouted Mr. Parker happily from somewhere. Oscar put a flashlight in my hand. \"Come with me. You'd better learn where the fuses are, because you never know who's going to be here next week.\"",""],
+["\"How am I supposed to see in this?\" asked Mrs. Parker, who had reached a difficult part of a sock. Mrs. Novak came out of the office with candles and let each of us have exactly one. Mr. Parker asked for two, for his bird notebook, and she made him prove that he needed them.",""],
+["The fuse box was in the cellar. Oscar couldn't bend his leg on those steep steps, so he sat down and went from one to the next like a small child. It took a long time. He made me keep the light on the steps and not on him.",""],
+["It wasn't the fuses. The whole valley was dark. We could have gone back up, but he stayed where he was, on the bottom step, next to the potatoes. \"Turn that thing off,\" he said. \"You're wasting it.\" I switched off the flashlight.",""],
+["For a while there was nothing but his breathing. The cellar smelled of earth and apples. Somewhere over our heads, very far away, a person coughed. Both of us heard it. I heard Oscar stop breathing and start again.",""],
+["\"Nobody asked me to say it,\" said Oscar in the dark. \"I want that to be clear. He didn't ask. I was lying in the snow, and I thought, he's got his big chance, and I've got six medals. I didn't know about the leg yet. I thought I'd be skiing again in April.\"",""],
+["I stayed as still as I could. \"Then I waited,\" said Oscar. \"I waited for him to come to the hospital and say thank you. Or say no, I'm going to tell them. Either one. He came once. He sat there with his hat on his knees and talked about the weather.\"",""],
+["\"So you heard him last night,\" I said. \"Heard who?\" said Oscar. \"I was carrying soup.\" \"Oscar, he's sorry,\" I said. \"He's been standing outside your window in the mornings. He's...\" \"Nobody stands outside my window,\" said Oscar. \"Nine is nobody to me. Put the light on, I'm cold.\"",""],
+["We went up. He lit candles, made tea on the gas stove and didn't drink it. I saw him look at the drawer where the dish towels live, and then at me. He sat there, waiting for me to go to bed, so I went.",""],
+["\"Is he still down there?\" asked the door of nine, when I passed it with my candle. \"Yes,\" I said. \"Did he hear?\" asked Lucas. \"He says he didn't,\" I said. \"He never could lie,\" said Lucas, and then neither of us said anything, because that wasn't true. Oscar had done it once, very well.",""],
+["The lights came back before it was light outside. When I got down to the kitchen, Mrs. Novak was standing by the table in her robe. Oscar had his coat on. There was a key on the table between them, the big one for the kitchen door.",""],
+["\"I've got a job in the city,\" said Oscar. He wasn't looking at either of us. \"A school kitchen. They've been asking me since the summer. I start in January, but I'm leaving on Saturday. I'll cook for your winter supper on Thursday, and that's the last thing.\"",""]
+],
+"words":[
+["sink","pia","the place in a kitchen where you wash things"],
+["cupboards","armários de cozinha","pieces of furniture with doors, for plates and food"],
+["fuses","fusíveis","small parts that stop the electricity when there is a problem"],
+["cellar","porão","a room under a house"],
+["flashlight","lanterna","a small light that you carry in your hand"],
+["valley","vale","the low land between mountains"]
+],
+"quiz":[
+["Why does Oscar want Olivia to learn about the fuses?",["He is thinking of not being there","He is too tired to do it tonight","He wants to talk to Mrs. Novak"],"Por que o Oscar quer que a Olivia aprenda sobre os fusíveis?",2],
+["What did Oscar expect when he took the blame?",["To be skiing again in a few months","To get money from his friend's mother","To go to college instead of his friend"],"O que o Oscar esperava quando levou a culpa?",7],
+["What did Lucas do at the hospital?",["He spoke about unimportant things","He cried and said he would confess","He stayed away and sent a message"],"O que o Lucas fez no hospital?",8],
+["What does Oscar say when Olivia asks about last night?",["That he was only carrying soup","That he forgives his old friend","That he will go up and see him"],"O que o Oscar diz quando a Olivia pergunta sobre ontem à noite?",9],
+["What does the key on the table mean?",["Oscar is leaving his job","Oscar is locking the cellar","Oscar wants to open room nine"],"O que significa a chave em cima da mesa?",12]
+],
+"next":["Is there anything that could make Oscar stay?","Existe alguma coisa que faria o Oscar ficar?"]
+}
 }

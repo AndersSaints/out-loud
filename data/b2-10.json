@@ -1,31 +1,85 @@
 {
 "id":"b2-10",
-"can":[["compare customs in different countries","comparar costumes de países diferentes"],["say what you used to do and what you're used to now","dizer o que você costumava fazer e com o que já se acostumou"],["handle awkward cultural moments","lidar com situações culturais constrangedoras"]],
+"voices":{"wa":"leo","fm":"grace"},
+"can":[
+["compare customs in different countries","comparar costumes de países diferentes"],
+["say what you used to do and what you're used to now","dizer o que você costumava fazer e com o que já se acostumou"],
+["handle awkward cultural moments","lidar com situações culturais constrangedoras"]
+],
+"first":24,
 "words":[
-["custom","costume (de um povo)","It's a local custom to take off your shoes at the door.","something people in a place usually do"],
-["habit","hábito, costume","Biting my nails is a bad habit.","something you do again and again"],
-["culture shock","choque cultural","Eating dinner at five was a real culture shock for me.","the strange feeling in a very different culture"],
-["stereotype","estereótipo","The idea that all French people wear berets is a stereotype.","a fixed, too simple idea about a group"],
-["etiquette","etiqueta, boas maneiras","Phone etiquette says you don't play videos out loud on the bus.","the rules of polite behavior"],
-["greeting","cumprimento","A bow is a common greeting in Japan.","what you say or do when you meet someone"],
-["personal space","espaço pessoal","Please step back a little. I need my personal space.","the area around you that feels private"],
-["punctual","pontual","Trains here are very punctual, so don't be late.","arriving at the exact time"],
-["gesture","gesto","A thumbs up is a friendly gesture here.","a movement of the hands or head with a meaning"],
-["stand in line","ficar na fila","We had to stand in line for an hour to get in.","to wait one behind another"],
-["fit in","se enturmar, se encaixar","At my new school it took a while to fit in.","to feel part of a group"],
-["stick out","chamar atenção, destoar","In that bright suit you'll stick out at the office.","to be very easy to notice because you're different"],
-["catch on","pegar (a ideia ou a moda)","He didn't know the game, but he caught on quickly.","to understand, or to become popular"],
-["adapt","se adaptar","Children adapt to a new home faster than adults.","to change so you can live in a new situation"],
-["generation","geração","My grandparents' generation didn't have computers.","people born around the same time"],
-["diverse","diverso","Our class is very diverse, with students from ten countries.","made of many different kinds"],
-["open-minded","de mente aberta","Be open-minded and try the food before you say no.","willing to accept new ideas"],
-["judge","julgar","Don't judge me. I like pineapple on pizza.","to decide if someone is good or bad"],
-["respect","respeitar; respeito","We should respect the rules of the temple.","to treat as important"],
-["awkward","constrangedor, sem jeito","There was an awkward silence after his joke.","uncomfortable or embarrassing"],
-["take offense","se ofender","Please don't take offense, but your music is too loud.","to feel insulted"],
-["when in Rome","em Roma, faça como os romanos","I don't usually eat with my hands, but when in Rome!","do what local people do"],
-["second nature","quase automático","After a year, driving on the left was second nature.","something you do without thinking"],
-["unusual","incomum, diferente","It's unusual to see snow here in April.","not common"]
+["custom","costume (de um povo)","It's a local custom to take off your shoes at the door.","something people in a place usually do","É um costume local tirar os sapatos na porta."],
+["habit","hábito, costume","Biting my nails is a bad habit.","something you do again and again","Roer as unhas é um mau hábito."],
+["culture shock","choque cultural","Eating dinner at five was a real culture shock for me.","the strange feeling in a very different culture","Jantar às cinco foi um verdadeiro choque cultural para mim."],
+["stereotype","estereótipo","The idea that all French people wear berets is a stereotype.","a fixed, too simple idea about a group","A ideia de que todo francês usa boina é um estereótipo."],
+["etiquette","etiqueta, boas maneiras","Phone etiquette says you don't play videos out loud on the bus.","the rules of polite behavior","A etiqueta do celular diz que não se deve colocar vídeo em voz alta no ônibus."],
+["greeting","cumprimento","A bow is a common greeting in Japan.","what you say or do when you meet someone","Fazer uma reverência é um cumprimento comum no Japão."],
+["personal space","espaço pessoal","Please step back a little. I need my personal space.","the area around you that feels private","Por favor, chegue um pouco para trás. Preciso do meu espaço pessoal."],
+["punctual","pontual","Trains here are very punctual, so don't be late.","arriving at the exact time","Os trens aqui são muito pontuais, então não se atrase."],
+["gesture","gesto","A thumbs up is a friendly gesture here.","a movement of the hands or head with a meaning","O joinha é um gesto simpático aqui."],
+["stand in line","ficar na fila","We had to stand in line for an hour to get in.","to wait one behind another","A gente teve que ficar na fila por uma hora para entrar."],
+["fit in","se enturmar, se encaixar","At my new school it took a while to fit in.","to feel part of a group","Na minha escola nova, demorou um pouco para eu me enturmar."],
+["stick out","chamar atenção, destoar","In that bright suit you'll stick out at the office.","to be very easy to notice because you're different","Com esse terno chamativo, você vai destoar no escritório."],
+["catch on","pegar (a ideia ou a moda)","He didn't know the game, but he caught on quickly.","to understand, or to become popular","Ele não conhecia o jogo, mas pegou o jeito rápido."],
+["adapt","se adaptar","Children adapt to a new home faster than adults.","to change so you can live in a new situation","Crianças se adaptam a uma casa nova mais rápido que adultos."],
+["generation","geração","My grandparents' generation didn't have computers.","people born around the same time","A geração dos meus avós não tinha computadores."],
+["diverse","diverso","Our class is very diverse, with students from ten countries.","made of many different kinds","Nossa turma é muito diversa, com alunos de dez países."],
+["open-minded","de mente aberta","Be open-minded and try the food before you say no.","willing to accept new ideas","Tenha a mente aberta e prove a comida antes de dizer não."],
+["judge","julgar","Don't judge me. I like pineapple on pizza.","to decide if someone is good or bad","Não me julgue. Eu gosto de abacaxi na pizza."],
+["respect","respeitar; respeito","We should respect the rules of the temple.","to treat as important","A gente deve respeitar as regras do templo."],
+["awkward","constrangedor, sem jeito","There was an awkward silence after his joke.","uncomfortable or embarrassing","Ficou um silêncio constrangedor depois da piada dele."],
+["take offense","se ofender","Please don't take offense, but your music is too loud.","to feel insulted","Por favor, não se ofenda, mas a sua música está alta demais."],
+["when in Rome","em Roma, faça como os romanos","I don't usually eat with my hands, but when in Rome!","do what local people do","Eu não costumo comer com as mãos, mas em Roma, faça como os romanos!"],
+["second nature","quase automático","After a year, driving on the left was second nature.","something you do without thinking","Depois de um ano, dirigir do lado esquerdo já era quase automático."],
+["unusual","incomum, diferente","It's unusual to see snow here in April.","not common","É incomum ver neve aqui em abril."],
+["outfit","roupa, look","Send me a photo of your outfit before I buy the same one by accident.","clothes worn together","Me mande uma foto do seu look antes que eu compre um igual sem querer."],
+["parade","desfile","We couldn't cross the street because of the parade.","a public line of people and music moving through town","Não conseguimos atravessar a rua por causa do desfile."],
+["grill","grelhar","Dad insists on going out in the rain to grill the sausages.","to cook over direct heat","Meu pai faz questão de sair na chuva para grelhar as linguiças."],
+["resident","morador","You can only park here if you're a resident of this street.","a person who lives in a place","Só pode estacionar aqui quem é morador desta rua."],
+["gorgeous","lindíssimo, deslumbrante","Your grandmother's embroidery is gorgeous! Did she do it by hand?","very beautiful","O bordado da sua avó é lindíssimo! Ela fez à mão?"],
+["pole","poste, mastro","Somebody tied a red balloon to the top of the pole outside the school.","a long thin stick standing up","Alguém amarrou um balão vermelho no alto do mastro na frente da escola."],
+["collar","gola, colarinho","You've got soy sauce on your shirt collar, and here come her parents.","the part of a shirt around the neck","Tem molho de soja na gola da sua camisa, e lá vêm os pais dela."],
+["chew","mastigar","My grandpa says to chew every bite twenty times, so lunch lasts until dinner.","to crush food with your teeth","Meu avô manda mastigar cada garfada vinte vezes, então o almoço dura até o jantar."],
+["perform","apresentar-se","The dancers will perform in the square right after the fireworks.","to dance, sing or act for an audience","Os dançarinos vão se apresentar na praça logo depois dos fogos."],
+["solid","maciço, sólido","The table is solid wood, so don't try to move it alone.","hard and the same all through","A mesa é de madeira maciça, então não tente mover sozinho."],
+["gather","reunir-se","On New Year's Eve, thousands of people gather on the beach in white.","to come together in one place","Na véspera de Ano-Novo, milhares de pessoas se reúnem na praia de branco."],
+["tag","etiqueta (pendurada)","You wore that shirt to the wedding with the price tag still on it!","a small label attached to something","Você foi ao casamento com essa camisa ainda com a etiqueta do preço pendurada!"],
+["silk","seda","The scarf is real silk, so don't wipe your nose on it.","a soft shiny cloth made from the threads of silkworms","O lenço é de seda pura, então não limpe o nariz nele."],
+["swallow","engolir","I didn't like the dried fish, but I had to smile and swallow it.","to make food go down your throat","Não gostei do peixe seco, mas tive que sorrir e engolir."],
+["citizen","cidadão","After ten years here, she's finally a citizen and can vote.","a legal member of a country","Depois de dez anos aqui, ela finalmente é cidadã e pode votar."],
+["raw","cru","In Japan I ate raw fish for breakfast and asked for more.","not cooked","No Japão comi peixe cru no café da manhã e pedi mais."],
+["diner","lanchonete (americana)","Let's get pancakes at the old diner, where the waitress calls everyone honey.","a small cheap American restaurant","Vamos comer panquecas na lanchonete velha, onde a garçonete chama todo mundo de querido."],
+["gross","nojento","You licked the knife? That's gross!","very unpleasant, disgusting","Você lambeu a faca? Que nojento!"],
+["cheerleader","líder de torcida","The cheerleader landed on her feet, and the whole stadium breathed again.","a person who leads the crowd with dance at games","A líder de torcida caiu de pé, e o estádio inteiro voltou a respirar."],
+["chop","picar","Chop the onions while I pretend to read the recipe.","to cut into pieces with a knife","Pique as cebolas enquanto eu finjo ler a receita."],
+["junior","aluno do penúltimo ano","My cousin's a junior in high school, so he has one more year after this one.","a high school student with one more year after this one","Meu primo está no penúltimo ano do ensino médio, então ainda tem mais um ano depois deste."],
+["hood","capuz","Take your hood off at the table, or my mother will take it off for you.","the part of a jacket that covers your head","Tire o capuz na mesa, ou minha mãe vai tirar por você."],
+["steam","vapor","The steam from the soup fogged up my glasses, and I greeted a lamp.","the hot mist from boiling water","O vapor da sopa embaçou meus óculos, e cumprimentei um abajur."],
+["lawn","gramado","In this town, your neighbors judge you by your lawn.","an area of short grass around a house","Nesta cidade, os vizinhos julgam você pelo gramado."],
+["rub","esfregar","At minus ten degrees, the guide told us to rub our hands together.","to move something back and forth against another","A menos dez graus, o guia mandou a gente esfregar as mãos."],
+["spray","borrifar","Don't spray foam on strangers, unless it's Carnival and they started it.","to send liquid out in tiny drops","Não borrife espuma em desconhecidos, a não ser que seja carnaval e eles tenham começado."],
+["senior","aluno do último ano","As a senior, my brother thinks he owns the school hallway.","a student in the last year","Como aluno do último ano, meu irmão acha que é dono do corredor da escola."],
+["belief","crença","There's a popular belief that eating lentils on New Year's brings money.","something people think is true","Existe uma crença popular de que comer lentilha no Ano-Novo traz dinheiro."],
+["powder","pó, talco","At our festival, everyone throws colored powder, so don't wear white.","very fine dry bits","No nosso festival, todo mundo joga pó colorido, então não vá de branco."],
+["diaper","fralda","My first task as an exchange student was changing the baby's diaper.","what a baby wears instead of underwear","Minha primeira tarefa como intercambista foi trocar a fralda do bebê."],
+["relate","identificar-se","As the oldest child, I can really relate to that story.","to understand because you've felt something similar","Como filho mais velho, consigo me identificar muito com essa história."],
+["unique","único, sem igual","Every family has a unique way of singing Happy Birthday, and ours is painful.","being the only one of its kind","Cada família tem um jeito único de cantar parabéns, e o nosso é sofrido."],
+["disturb","incomodar, perturbar","Sorry to disturb you during lunch, but your car is rolling away.","to interrupt or bother someone","Desculpe incomodar no almoço, mas seu carro está descendo a rua sozinho."],
+["Latin","latino","The party had Latin music, and even my shy dad was dancing.","from or in the style of Latin America","A festa tinha música latina, e até meu pai tímido estava dançando."],
+["string","cordão, barbante","They hang tiny paper flags on a string across the whole street.","a thin cord","Eles penduram bandeirinhas de papel num barbante de um lado ao outro da rua."],
+["mass","missa","In my grandma's town, everyone goes to mass before the big lunch.","the main Catholic church service","Na cidade da minha avó, todo mundo vai à missa antes do almoço."],
+["flow","fluxo","I got carried along by the flow of the crowd and ended up in the parade.","a steady movement in one direction","Fui levado pelo fluxo da multidão e acabei dentro do desfile."],
+["organ","órgão (instrumento)","The church organ is so loud that the windows shake.","a big keyboard instrument with pipes","O órgão da igreja é tão alto que as janelas tremem."],
+["entertain","entreter","While I finish cooking, can you entertain the guests with your card tricks?","to keep people amused","Enquanto termino de cozinhar, você pode entreter os convidados com seus truques de cartas?"],
+["make a good impression","causar uma boa impressão","Want to make a good impression? Praise the food before you taste it.","to make people think well of you","Quer causar uma boa impressão? Elogie a comida antes de provar."],
+["table manners","modos à mesa","His table manners are perfect until there's spaghetti.","the polite way to behave while eating","Os modos à mesa dele são perfeitos até aparecer espaguete."],
+["potluck dinner","jantar colaborativo","It's a potluck dinner, and somehow all eight of us brought potato salad.","a meal where each guest brings a dish","É um jantar colaborativo, e de algum jeito nós oito levamos salada de batata."],
+["dress code","regra de vestimenta","Is there a dress code, or can I go in my team jersey?","rules about what to wear","Tem regra de vestimenta, ou posso ir com a camisa do meu time?"],
+["comfort zone","zona de conforto","Ordering food in another language is way out of my comfort zone.","the situations where you feel safe","Pedir comida em outra língua fica bem fora da minha zona de conforto."],
+["get the hang of it","pegar o jeito","Chopsticks are hard at first, but you'll get the hang of it.","to learn how to do something","Hashi é difícil no começo, mas você vai pegar o jeito."],
+["unwritten rule","regra não escrita","It's an unwritten rule here that you never take the last cookie.","something everybody follows without being told","É uma regra não escrita aqui que ninguém pega o último biscoito."],
+["make a fuss","fazer alarde, fazer escândalo","Please don't make a fuss about my birthday. Just a small cake!","to give something too much attention","Por favor, não faça alarde no meu aniversário. Só um bolinho!"],
+["make eye contact","olhar nos olhos","When you toast with them, you have to make eye contact.","to look straight into someone's eyes","Quando brindar com eles, você tem que olhar nos olhos."]
 ],
 "chunks":[
 ["Is it rude to do that here?","É falta de educação fazer isso aqui?"],
@@ -64,12 +118,20 @@
 ["What did Nina use to do at lunch?",["Take a long time over it","Eat on a bike","Skip it"],""],
 ["What happened when Nina greeted Leo's boss?",["He jumped back into a shelf.","He kissed her other cheek.","He nodded for ten minutes."],""],
 ["What does Grace agree to do?",["Have a longer lunch","Arrive late","Cook at nine"],""]
-]},
+]
+},
 "pattern":{
 "name":"used to, be used to, get used to",
 "en":"Used to + verb is a past habit or situation that has stopped. Be used to + noun or -ing means it feels normal. Get used to + noun or -ing means it is becoming normal.",
 "pt":"São três coisas parecidas. I used to dance é \"eu dançava\" ou \"eu costumava dançar\", algo que não acontece mais. I'm used to é \"estou acostumado\", e depois vem substantivo ou verbo com -ing. I'm getting used to é \"estou me acostumando\". No presente, não existe \"I use to\": para hábitos de hoje use usually.",
-"table":[["I used to live with my parents.","Eu morava com os meus pais."],["Did you use to play an instrument?","Você tocava algum instrumento?"],["I'm used to the cold now.","Já estou acostumado com o frio."],["She's used to getting up early.","Ela está acostumada a acordar cedo."],["I'm getting used to the food.","Estou me acostumando com a comida."],["You'll get used to it.","Você se acostuma."]],
+"table":[
+["I used to live with my parents.","Eu morava com os meus pais."],
+["Did you use to play an instrument?","Você tocava algum instrumento?"],
+["I'm used to the cold now.","Já estou acostumada com o frio."],
+["She's used to getting up early.","Ela está acostumada a acordar cedo."],
+["I'm getting used to the food.","Estou me acostumando com a comida."],
+["You'll get used to it.","Você se acostuma."]
+],
 "traps":[
 ["I'm used to drive on the left.","I'm used to driving on the left.","Aqui to é preposição, então o verbo leva -ing."],
 ["I use to run every morning now.","I usually run every morning now.","Used to só existe no passado. Para o presente, use usually."],
@@ -86,12 +148,152 @@
 ["There ___ be a movie theater here, before the bank.",["used to","use","was used"]],
 ["I'm not used to so much ___.",["noise","be noisy","making a noisy"]],
 ["We didn't ___ have a car when I was little.",["use to","used","using to"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"the Amazon, the Netherlands, Mount Fuji",
+"en":"Use the with rivers, seas, oceans, groups of islands or mountains, and countries with a plural or a word like States or Kingdom. Use no article with most countries, cities, single mountains, lakes, or ideas in general: life is short.",
+"pt":"Em português quase todo país leva artigo: o Brasil, a França. Em inglês quase nenhum: Brazil, France. Levam the os nomes no plural ou com States, Kingdom e Republic, além de rios, mares, oceanos, arquipélagos e cordilheiras. Monte sozinho e lago não levam. E quando se fala de uma coisa em geral, como a vida ou a comida, o inglês tira o artigo: food is important here.",
+"table":[
+["We took a boat up the Amazon.","Subimos o Amazonas de barco."],
+["My aunt lives in the Netherlands.","Minha tia mora na Holanda."],
+["Mount Fuji is on my list.","O monte Fuji está na minha lista."],
+["They flew over the Andes.","Eles sobrevoaram os Andes."],
+["Brazil is huge.","O Brasil é enorme."],
+["Have you been to the United States?","Você já foi aos Estados Unidos?"],
+["Family dinners matter here.","Os jantares em família são importantes aqui."],
+["The food at that diner is great.","A comida daquele restaurante é ótima."]
+],
+"traps":[
+["The Brazil has a lot of festivals.","Brazil has a lot of festivals.","Brazil não leva artigo em inglês."],
+["I went to United States last year.","I went to the United States last year.","Estados Unidos leva the."],
+["The life in a small town is calm.","Life in a small town is calm.","A vida, falando em geral, é só life."]
+],
+"drills":[
+["Kim grew up in ___, so snow doesn't scare her.",["Canada","the Canada","a Canada"]],
+["The ferry crosses ___ Mediterranean overnight.",["the","(nothing)","a"]],
+["We're going to hike near ___ Everest. Well, past a poster of it.",["Mount","the Mount","a Mount"]],
+["My pen pal is from ___ Philippines.",["the","(nothing)","a"]],
+["They met on a bridge over ___ Nile.",["the","(nothing)","an"]],
+["___ are different in every country.",["Good manners","A good manners","The good manner"]],
+["Grace was born in ___ United Kingdom.",["the","(nothing)","a"]],
+["We swam in ___, and it was freezing.",["Lake Titicaca","the Lake Titicaca","a Lake Titicaca"]],
+["___ music at last night's parade was amazing.",["The","A","An"]],
+["I'd never seen ___ Alps before. I couldn't stop taking pictures.",["the","a","an"]],
+["Whatever they serve in ___, I'll try it at least once.",["Japan","the Japan","a Japan"]],
+["The guest sat down at the head of ___ table, where Grandma always sits.",["the","(nothing)","some of"]]
+],
+"change":[
+{
+"do":["Talk about things in general. Start with the noun, without the.","Fale em geral. Comece pelo substantivo, sem the."],
+"items":[
+["I think all kinds of history are interesting.",["History is interesting.","History of all kinds is interesting.","All history is interesting."]],
+["I think all festivals are fun.",["Festivals are fun.","All festivals are fun."]],
+["I think all kinds of rice are good for you.",["Rice is good for you.","Rice of all kinds is good for you."]]
+]
+},
+{
+"do":["Answer with a full sentence. Start with: It's in...","Responda com a frase inteira. Comece com: It's in..."],
+"items":[
+["Which country is Tokyo in? Think of Japan.",["It's in Japan."]],
+["Which country is Amsterdam in? Think of the word Netherlands.",["It's in the Netherlands."]],
+["Which country is Chicago in? Think of the words United States.",["It's in the United States."]]
+]
+}
+],
+"oral":{
+"do":["Say: No, but I'd love to see...","Diga: No, but I'd love to see..."],
+"items":[
+["Have you seen any big river? Think of the word Amazon.","No, but I'd love to see the Amazon.","Não, mas adoraria conhecer o Amazonas."],
+["Have you seen any famous mountain? Think of the words Mount Fuji.","No, but I'd love to see Mount Fuji.","Não, mas adoraria ver o monte Fuji."],
+["Have you seen any big mountain range? Think of the word Andes.","No, but I'd love to see the Andes.","Não, mas adoraria ver os Andes."],
+["Have you seen any country in Europe? Think of the word Portugal.","No, but I'd love to see Portugal.","Não, mas adoraria conhecer Portugal."],
+["Have you seen any ocean? Think of the word Pacific.","No, but I'd love to see the Pacific.","Não, mas adoraria ver o Pacífico."],
+["Have you seen any big waterfalls? Think of the words Niagara Falls.","No, but I'd love to see Niagara Falls.","Não, mas adoraria ver as cataratas do Niágara."],
+["Have you seen any islands? Think of the word Bahamas.","No, but I'd love to see the Bahamas.","Não, mas adoraria conhecer as Bahamas."],
+["Have you seen any famous park? Think of the words Central Park.","No, but I'd love to see Central Park.","Não, mas adoraria conhecer o Central Park."]
+]
+}
+},
+{
+"name":"I think so. I hope not. So do we.",
+"en":"I think so and I hope so agree with a guess, and I hope not and I'm afraid not say no. To say me too, use so plus the helping verb plus the person: So do I. After a negative, use neither: Neither can we.",
+"pt":"Para acho que sim o inglês diz I think so, e não I think yes. Espero que não é I hope not. E o eu também muda conforme a frase anterior: repete o verbo auxiliar dela (do, am, have, can). A: I love parades. B: So do I. Depois de uma frase negativa, eu também não se diz com neither: A: I can't dance. B: Neither can I. A ordem é invertida: primeiro o verbo, depois a pessoa.",
+"table":[
+["A: Is it rude? B: I think so.","A: É falta de educação? B: Acho que sim."],
+["A: Will they make a fuss? B: I hope not.","A: Eles vão fazer um escândalo? B: Espero que não."],
+["A: Is there a dress code? B: I don't think so.","A: Tem regra de roupa? B: Acho que não."],
+["A: Are we late? B: I'm afraid so.","A: A gente está atrasado? B: Infelizmente, sim."],
+["A: I love this dish. B: So do we.","A: Adoro este prato. B: Nós também."],
+["A: I was nervous. B: So was I.","A: Eu estava nervoso. B: Eu também."],
+["A: I've never tried it. B: Neither have I.","A: Nunca provei. B: Eu também não."],
+["A: I can't eat it. B: Neither can my dad.","A: Não consigo comer isso. B: Meu pai também não."]
+],
+"traps":[
+["A: Is it far? B: I think yes.","A: Is it far? B: I think so.","Acho que sim é I think so."],
+["A: Is the diner closed? B: I hope no.","A: Is the diner closed? B: I hope not.","Espero que não é I hope not, com not."],
+["A: I don't like raw fish. B: So do I.","A: I don't like raw fish. B: Neither do I.","Depois de uma frase negativa, eu também não se diz com neither."]
+],
+"drills":[
+["A: Is the potluck on Saturday? B: I think ___.",["so","yes","it so"]],
+["A: Do we have to wear a tie? B: I hope ___! I don't own one.",["not","no","neither"]],
+["A: I've been to three potlucks this month. B: So ___ I.",["have","am","was"]],
+["A: I was so embarrassed at that dinner. B: So ___ I!",["was","did","were"]],
+["A: I can't get the hang of chopsticks. B: Neither ___ I.",["can","do","am"]],
+["A: My family takes their shoes off at the door. B: So ___ ours.",["does","do","is"]],
+["A: We didn't know the unwritten rules. B: ___ did we.",["Neither","So","Either"]],
+["A: Is the store still open? B: I'm afraid ___. The lights are off.",["not","no","don't"]],
+["A: I'd love to see the parade. B: So ___ I.",["would","am","had"]],
+["A: I'm not used to making so much eye contact. B: Neither ___ my brother.",["is","does","has"]],
+["A: Will they serve something raw? B: I don't think ___.",["so","not","it"]],
+["The Netherlands ___ famous for bikes, and so is this town.",["is","be","being"]]
+],
+"change":[
+{
+"do":["Agree with: So ... I.","Concorde com: So ... I."],
+"items":[
+["I love street food.",["So do I."]],
+["I've been to Peru.",["So have I."]],
+["I'm hungry.",["So am I."]]
+]
+},
+{
+"do":["Agree with: Neither ... I.","Concorde com: Neither ... I."],
+"items":[
+["I don't eat meat.",["Neither do I."]],
+["I can't stand loud parties.",["Neither can I."]],
+["I didn't bring a gift.",["Neither did I."]]
+]
+}
+],
+"oral":{
+"do":["Answer with I think so, I hope so or I hope not, as you are told.","Responda com I think so, I hope so ou I hope not, conforme o que for pedido."],
+"items":[
+["Is the dinner tonight? You think it is.","I think so.","Acho que sim."],
+["Will they serve something raw? You don't want that.","I hope not.","Espero que não."],
+["Will there be dancing? You really want that.","I hope so.","Espero que sim."],
+["Has Nina arrived? You think she has.","I think so.","Acho que sim."],
+["Is it going to rain on the parade? You don't want that.","I hope not.","Espero que não."],
+["Did George get the address? You think he did.","I think so.","Acho que sim."],
+["Will there be cake? You really want that.","I hope so.","Espero que sim."],
+["Is the speech going to be long? You don't want that.","I hope not.","Espero que não."]
+]
+}
+}
+],
 "sound":{
 "name":"hafta, sposta, useta",
 "en":"Have to sounds like hafta, supposed to like sposta, and used to like useta.",
 "pt":"Have to vira \"réfta\", com f. Em used to e supposed to, o d e o t se juntam num t só: \"iústa\", com s, e não \"iúzed tu\", e \"s'pôusta\". Não coloque \"i\" antes do s de supposed nem depois do d.",
-"pairs":[["I have to go.","I have two goals."],["I used to know.","I used the snow."],["I have to wait.","I have two weights."],["She has to leave.","She has two leaves."],["She used to paint.","She used the paint."],["We used to plan.","We used two plans."]],
+"pairs":[
+["I have to go.","I have two goals."],
+["I used to know.","I used the snow."],
+["I have to wait.","I have two weights."],
+["She has to leave.","She has two leaves."],
+["She used to paint.","She used the paint."],
+["We used to plan.","We used two plans."]
+],
 "say":["I have to go.","She has to stand in line.","You're supposed to be punctual.","I used to hate it, but I'm used to it.","You're supposed to take off your shoes here, so I had to get used to it."]
 },
 "story":{
@@ -107,11 +309,439 @@
 ["Why were his neighbors worried?",["His greeting seemed too cold.","He stood too close.","He was too loud."],""],
 ["How did people on the Swedish bus react?",["Nobody answered him.","They all hugged him.","The driver asked him to leave."],""],
 ["What did his mother ask?",["That he stop hugging his father","That he go back to Colombia","That he talk about money"],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"Umbrellas with no rain",
+"intro":["In a city in northeast Brazil, a British guide shows visitors a street festival. One person in his group comes from there. Find out what happens to her.","Numa cidade do Nordeste do Brasil, um guia britânico mostra uma festa de rua a turistas. Uma pessoa do grupo é de lá. Descubra o que acontece com ela."],
+"people":{"Guide":"george","Nina":"nina"},
+"before":[
+["parade","desfile"],
+["drums","tambores"],
+["brass","metais (instrumentos de sopro)"],
+["boil","ferver"],
+["get the hang of it","pegar o jeito"]
+],
+"lines":[
+["Guide","Right, everybody, stay close. If you get lost, look for my yellow hat. What you're seeing now is the famous Carnival of Pernambuco.",""],
+["Guide","The young man there, jumping with a tiny umbrella, is doing what we call samba.",""],
+["Nina","Um, sorry. I don't want to make a fuss, but that's frevo.",""],
+["Guide","Frevo. Of course. A kind of samba.",""],
+["Nina","Not really. It's much faster, and the music's mostly brass. Trumpets, trombones. The name comes from the word for boiling.",""],
+["Guide","Boiling. Lovely. You've done your reading.",""],
+["Nina","I'm from Recife. I came with the group because my friend's visiting.",""],
+["Guide","Ah. So you're a resident. How terribly nice. Moving on! The umbrella, as you'd expect, is there in case of rain.",""],
+["Nina","It's February. It's thirty-two degrees.",""],
+["Guide","For the sun, then.",""],
+["Nina","It's smaller than my head! People say it goes back to fighters who carried umbrellas in street parades, and used them when there was trouble.",""],
+["Guide","Fighters. Is that so?",""],
+["Nina","That's the story. Now the dancers use them to balance, and to show off.",""],
+["Guide","Ladies and gentlemen, the umbrella is a weapon. Please don't stand near it.",""],
+["Guide","Now, this group coming around the corner is different. Listen to those drums. You can feel them in your chest. These people are dressed as...",""],
+["Guide","Nina? Would you like to?",""],
+["Nina","It's maracatu. It's a royal parade. There's a king and a queen, and the big umbrella goes over them.",""],
+["Nina","It's connected to the ceremonies that Africans and their children held here, a very long time ago, when they crowned their own kings.",""],
+["Guide","That was beautifully put. Honestly. Better than my booklet.",""],
+["Nina","Your booklet?",""],
+["Guide","I have a confession. I've never been to this festival. My colleague's ill. I read it on the plane.",""],
+["Nina","You read one booklet?",""],
+["Guide","Half. I fell asleep at frevo. So here's an idea. You take the microphone.",""],
+["Nina","Me? In English? In front of fifteen people?",""],
+["Guide","You've been doing it for ten minutes. They've stopped looking at me altogether.",""],
+["Nina","Okay, um... hi. So the most important unwritten rule today is that nobody just watches.",""],
+["Nina","If a dancer holds out an umbrella to you, you take it. In my family, saying no is kind of rude.",""],
+["Guide","Is that true, or are you making it up?",""],
+["Nina","Look behind you.",""],
+["Guide","Oh. Oh, no. No, thank you. I've got a bad knee. I'm British.",""],
+["Nina","Neither is an excuse. Bend your legs!",""],
+["Guide","Like this?",""],
+["Nina","Lower. Now kick. You're getting the hang of it!",""],
+["Guide","I'm not. That woman with the white hair is laughing at me.",""],
+["Nina","That's my aunt Rosa. She's about to... oh, she's seen me.",""],
+["Guide","She's holding out another umbrella.",""],
+["Nina","I can't. I'm the only person in my family who can't dance this.",""],
+["Guide","What was that unwritten rule again?",""],
+["Nina","I hate you. Hold the microphone.",""],
+["Guide","Ladies and gentlemen, on your left, a resident of Recife, getting it completely wrong and having a marvelous time.",""]
+],
+"gist":[
+["Why does Nina start speaking up?",["The guide is getting things wrong.","The guide asks her to help him.","Her friend can't understand the guide."],"Por que a Nina começa a falar?"],
+["How does the visit end for the guide and Nina?",["They're both pulled into the dancing.","They argue and go different ways.","They leave early because of the rain."],"Como a visita termina para o guia e a Nina?"]
+],
+"detail":[
+["What does Nina say about frevo?",["It's faster than samba and uses mostly brass.","It's a slower kind of samba played on drums.","It's a dance that only older people still know."],"O que a Nina diz sobre o frevo?",2,6],
+["According to the story Nina tells, where do the little umbrellas come from?",["From fighters who carried them in parades","From dancers who needed shade in February","From visitors who were afraid of the rain"],"Segundo a história que a Nina conta, de onde vêm as sombrinhas?",7,13],
+["How does Nina describe maracatu?",["As a royal parade with a history from Africa","As a fight between two groups of drummers","As a dance that tells how Recife was built"],"Como a Nina descreve o maracatu?",14,19],
+["What does the guide confess?",["He has never been to the festival before.","He has never worked as a guide before.","He has lost the booklet about the dances."],"O que o guia confessa?",18,24],
+["What is the unwritten rule, according to Nina?",["You shouldn't refuse if a dancer invites you.","You shouldn't touch a dancer's umbrella.","You shouldn't talk while the drums play."],"Qual é a regra não escrita, segundo a Nina?",25,31],
+["Why doesn't Nina want to dance with her aunt?",["She thinks she's no good at it.","She has hurt her knee that day.","She has to finish the tour first."],"Por que a Nina não quer dançar com a tia?",32,39]
+],
+"catch":[
+[2,"want to make a"],
+[6,"I'm from"],
+[23,"in front of"],
+[26,"holds out an"],
+[32,"hang of it"],
+[37,"was that"]
+],
+"fast":[
+[32,"getting the hang of it","gué-ding-dha-réng-a-vit","O t de getting soa como r de caro, e hang of it sai ligado."],
+[12,"show off","chôu-óf","O ou de show desliza direto para off."],
+[34,"She's about to","chiz-a-báu-ta","O t de about e o de to viram um som só."]
+],
+"talk":[
+["Which festival or celebration would you show a visitor, and what would you warn them about?","","I'd take them to the June festival in my grandmother's town. There's music, corn cake and people dancing in checked shirts. I'd warn them about two things: they should arrive hungry, and somebody will definitely pull them into the dance.",""],
+["Have you ever had to explain your own culture to someone? How did it go?","","A student from Germany stayed with us for a week, and he asked why everyone kisses and hugs when they've just met. I didn't really know what to say. I'd never thought about it, because for me it's simply normal.",""]
+]
+},
+{
+"kind":"radio call-in",
+"title":"Shoes off, shoes on",
+"intro":["Maya's question on Harbor Radio today: should guests take their shoes off? Two callers disagree. Find out what they discover about each other.","A pergunta da Maya na Harbor Radio hoje: a visita deve tirar os sapatos? Dois ouvintes discordam. Descubra o que eles percebem um sobre o outro."],
+"people":{"Maya":"maya","Frank":"walter","Julia":"priya"},
+"before":[
+["host","anfitrião, anfitriã"],
+["soles","solas"],
+["socks","meias"],
+["slippers","chinelos, pantufas"],
+["upstairs","no andar de cima"]
+],
+"lines":[
+["Maya","You're on Harbor Radio. Today it's shoes. You walk into a friend's home. Off or on? Frank, you're first.",""],
+["Frank","On. And I think it's rude to ask. You invite a man to dinner, you get the whole man. Shoes and all.",""],
+["Maya","Even if the floor's clean?",""],
+["Frank","Especially then. What if he's got a hole in his sock?",""],
+["Maya","Has this happened to you?",""],
+["Frank","Thanksgiving. My big toe met the whole family.",""],
+["Maya","Okay. We've got Julia on line two. Julia, you think the opposite.",""],
+["Julia","I do. Where I grew up, you wouldn't dream of walking into a house in shoes. Think about where those soles have been.",""],
+["Frank","My soles have been on a bus. It's a clean bus.",""],
+["Julia","I'm sure it's lovely. But the host's the one who cleans the floor. So the host decides.",""],
+["Frank","So the guest just stands there in his socks, feeling about five years old?",""],
+["Julia","You offer him slippers.",""],
+["Frank","Other people's slippers! No, thank you.",""],
+["Maya","Julia, is it really that important to you?",""],
+["Julia","It's not only the dirt. It's the noise. I have a neighbor upstairs who wears shoes indoors. Boots, I think.",""],
+["Maya","Oh, that's hard.",""],
+["Julia","Five thirty in the morning. Clomp to the kitchen. Clomp to the window. Clomp back, because he forgot something.",""],
+["Frank","...Well, maybe he's got an early job.",""],
+["Julia","Then he can get dressed by the door. And he sings.",""],
+["Frank","What does he sing?",""],
+["Julia","Always the same line of the same old song. Never the second line.",""],
+["Frank","The second line's hard to remember.",""],
+["Maya","Frank?",""],
+["Frank","Julia, this building of yours. Has it got a green front door that sticks?",""],
+["Julia","...Yes.",""],
+["Frank","And a mailbox with no number on it?",""],
+["Julia","That's mine. Are you in three oh one?",""],
+["Frank","Good morning, neighbor.",""],
+["Maya","No way. You two have never met?",""],
+["Julia","I work nights at the hospital three days a week. I've heard him a thousand times. I've never seen him.",""],
+["Frank","So you're awake when I get up?",""],
+["Julia","I am now.",""],
+["Frank","I'm sorry. I really am. Why didn't you knock?",""],
+["Julia","I didn't want to be the difficult new neighbor.",""],
+["Frank","You've been there two years.",""],
+["Julia","So it's a little late to start, isn't it?",""],
+["Maya","Listeners, I didn't plan this. Is there a solution?",""],
+["Frank","I'll buy slippers. For my own place. Not for visiting.",""],
+["Julia","I hope they're soft ones.",""],
+["Frank","I hope so too. And the singing?",""],
+["Julia","The singing can stay, if you learn the second line.",""],
+["Frank","That's asking a lot.",""],
+["Julia","Come to dinner on Sunday and we'll look it up.",""],
+["Frank","I'd love to. Uh, at your place, would I have to...",""],
+["Julia","Yes.",""],
+["Frank","Then I'd better go and buy socks.",""],
+["Maya","Me too, by the way. Mine are terrible. Next caller!",""]
+],
+"gist":[
+["Where does the argument between Frank and Julia end up?",["In a friendly arrangement between them","In a fight that Maya has to stop","In two people who are even more certain"],"Onde vai parar a discussão entre o Frank e a Julia?"],
+["What surprise comes up during the call?",["They live one above the other.","They used to work on the same bus.","They met at a dinner years ago."],"Que surpresa aparece durante a ligação?"]
+],
+"detail":[
+["Why does Frank dislike taking his shoes off?",["He once had a hole in his sock in front of others.","He has a problem with his foot that people can see.","He once lost his shoes at a friend's Thanksgiving."],"Por que o Frank não gosta de tirar os sapatos?",0,5],
+["Who should decide, according to Julia?",["The person who lives in the home","The person who is visiting","Whoever has the cleaner shoes"],"Quem deve decidir, segundo a Julia?",6,12],
+["What bothers Julia about her neighbor?",["The noise he makes early in the morning","The dirt he leaves on the stairs","The boots he leaves outside the door"],"O que incomoda a Julia no vizinho?",14,21],
+["Why have the two neighbors never met?",["She works nights and has only heard him.","He moved into the building a week ago.","They use two different front doors."],"Por que os dois vizinhos nunca se conheceram?",23,30],
+["Why didn't Julia knock on his door?",["She didn't want to seem a difficult neighbor.","She didn't know which apartment he was in.","She was afraid that he would be rude to her."],"Por que a Julia não bateu na porta dele?",31,36],
+["What do they agree on in the end?",["He'll wear slippers and have dinner at her place.","He'll stop singing and she'll buy him slippers.","She'll work days and he'll get up a bit later."],"O que eles combinam no final?",37,44]
+],
+"catch":[
+[1,"ask"],
+[4,"Has this"],
+[10,"feeling about"],
+[23,"Has it got a"],
+[32,"didn't you"],
+[43,"would I have to"]
+],
+"fast":[
+[9,"But the host's the one","bât-dha-rôusts-dha-uân","The fica bem fraco dos dois lados de host's, e a frase corre sem pausa."],
+[32,"Why didn't you","uái-díd-nchiu","O t de didn't com o y de you puxa para tch."],
+[45,"I'd better go","áid-bé-dar-gôu","O t de better soa como o r de caro."]
+],
+"talk":[
+["In your home, do guests take their shoes off? Do you mind?","","We don't ask anybody to do it. Most of us walk around in flip-flops, and guests usually keep their shoes on. If I visit someone and see shoes by the door, I take mine off too, although I always hope my socks match.",""],
+["What would you do if a neighbor was too noisy?","","I'd wait a few days, because maybe it's something unusual, like a party. If it went on, I'd knock and explain it nicely. I wouldn't send an angry note. You have to see these people in the elevator for years.",""]
+]
+}
+],
+"reading":{
+"kind":"travel story",
+"title":"Four tables and one bad mistake",
+"voice":"kate",
+"text":[
+["I used to think I had good table manners. I don't talk with my mouth full, I keep my elbows where they belong and I always offer to help. Then I spent a year moving from one family's spare room to another, and discovered that manners don't travel. They have to be learned again at every door.",""],
+["My first dinner was in Chengdu, in China. I had been taught as a child to finish everything on my plate, so I did. My host, Mrs. Wu, immediately filled it. I finished that too. She filled it again, looking a little worried. By the fourth round I could hardly breathe.",""],
+["Her daughter finally explained. In their house an empty plate said, \"I'm still hungry, is that all?\" A little food left at the end meant that you had been well fed. I left one dumpling. Mrs. Wu looked at it, then at me, and relaxed for the first time that evening. So did I.",""],
+["Nor was it only the plate. In that family you received things with both hands, you let the oldest person start and you never left your chopsticks standing up in the rice, because it reminds people of funerals. I did it once. The silence was very short and very clear.",""],
+["In Osaka, in Japan, the lesson was about noise. My host, a retired bus mechanic, served noodles in a steaming broth, and then he and his wife began to eat them with a sound like a drain. I ate mine in perfect silence, winding them carefully around my chopsticks.",""],
+["After a while he asked, very politely, whether I didn't like them. Slurping, it turned out, cools the noodles and tells the cook that they're good. I tried. I inhaled some soup, coughed for a full minute and sprayed the tablecloth. He nodded with satisfaction, as though that were a fine first attempt.",""],
+["In Recife, I was invited to a birthday dinner \"at eight.\" I'm a punctual person. I rang the bell at eight exactly, holding flowers. The door was opened by a woman with a towel around her head. The birthday boy was at the supermarket. \"You came at eight!\" she said, as if I had arrived through the roof.",""],
+["I was given a knife and a bag of onions and put to work. The other guests appeared at around half past nine, and nobody apologized, because there was nothing to apologize for. I've since learned that the Netherlands or Switzerland would have been glad to have me.",""],
+["As it happens, those two hours in the kitchen were the best of the night. I chopped, she fried and her mother told me exactly who was not speaking to whom. By the time the first guest rang the bell, I already knew which chair to avoid. Arriving on time had been a mistake, but not one I'd take back.",""],
+["But my worst moment was in Addis Ababa, in Ethiopia, where a family shared one enormous plate and ate with their hands, using pieces of soft flat bread. I was getting the hang of it and feeling rather proud. Then the grandfather wrapped a generous mouthful of meat in bread and held it out to me across the table.",""],
+["I thanked him, took it from his fingers with mine and put it on my side of the plate to enjoy later.",""],
+["Nobody moved. Then the youngest child screamed with laughter and fell off her chair. The custom is called gursha. You don't take the food. You open your mouth and let the person put it in. It's a way of saying that you belong at the table, and I had just said, \"Thanks, I'll think about it.\"",""],
+["The grandfather wasn't offended. He made another one, twice the size, and waited. I opened my mouth like a baby bird. The whole family applauded.",""],
+["People ask me which country has the best manners. I honestly can't say. Each of those families was trying to make a stranger comfortable, and each had its own unwritten rules for doing it. My advice is modest. Watch the youngest person who can use a spoon, do what they do, and if someone over seventy holds out food, don't argue.",""]
+],
+"before":[
+["host","anfitrião, anfitriã"],
+["dumpling","bolinho cozido, guioza"],
+["slurping","comer fazendo barulho"],
+["broth","caldo"],
+["punctual","pontual"],
+["chopsticks","hashis, pauzinhos"]
+],
+"gist":[
+["What did the writer learn during the year?",["Good manners depend on where you are.","Some countries have far better manners than others.","It is safest to eat alone when you travel."],"O que o autor aprendeu durante o ano?"],
+["What do the families in the story have in common?",["They wanted their guest to feel at home.","They were annoyed by the guest's mistakes.","They explained their rules before the meal."],"O que as famílias da história têm em comum?"]
+],
+"detail":[
+["Why did Mrs. Wu keep filling the plate?",["An empty plate suggested the guest wanted more.","The guest kept asking her politely for another portion.","She wanted to get rid of the food before morning."],"Por que a sra. Wu continuava enchendo o prato?",2],
+["Why was the man in Osaka unsure about his guest?",["The silence made it seem the food wasn't enjoyed.","The guest had refused to try using chopsticks.","The noise had clearly upset his visitor."],"Por que o homem em Osaka ficou em dúvida sobre a visita?",5],
+["How did the woman in Recife react to the guest's arrival?",["She was amazed that anyone had come on time.","She was upset that the guest was so late.","She was worried that a window was broken."],"Como a mulher de Recife reagiu à chegada da visita?",6],
+["What does the writer mean about the Netherlands and Switzerland?",["Punctual guests would fit in better there.","People there are more generous to guests.","Dinners there usually begin much later."],"O que o autor quer dizer sobre a Holanda e a Suíça?",7],
+["What should the writer have done with the food from the grandfather?",["Eaten it straight from his hand","Saved it politely until the end","Offered it back to the old man"],"O que o autor deveria ter feito com a comida do avô?",11],
+["How did the grandfather respond to the mistake?",["He gave the guest a second chance.","He left the table without a word.","He asked the child to explain the rule."],"Como o avô reagiu ao erro?",12],
+["Why does the writer suggest watching a young child?",["A child shows the basic rules of the house in action.","Children are usually the only ones who speak English.","Adults don't like being looked at while they eat."],"Por que o autor sugere observar uma criança pequena?",13]
+],
+"truth":[
+["The writer had learned as a child not to leave food.","","true","I had been taught as a child to finish everything on my plate."],
+["The mechanic in Osaka cooked the noodles himself.","","not said","He served them, but the text does not say who cooked them."],
+["The guest managed to slurp well on the first try.","","false","The writer coughed for a minute and sprayed the tablecloth."],
+["The other guests in Recife said they were sorry for arriving after nine.","","false","Nobody apologized."],
+["The writer had been doing quite well at eating by hand before the mistake.","","true","I was getting the hang of it."]
+],
+"guess":[
+["relaxed",2,["stopped being tense","started to feel tired","became very serious"]],
+["winding",4,["turning them round and round","cutting them into pieces","blowing on them gently"]],
+["offended",12,["hurt or insulted","surprised or amused","tired or bored"]],
+["modest",13,["small and simple","very expensive","hard to follow"]]
+],
+"talk":[
+["What time would you arrive if friends invited you for eight?","","It depends on the friends. For a party, I'd probably get there around nine, otherwise I might be the only one. But if it's a dinner with food in the oven, I'd try to be there by half past eight. For a job interview I'd be early, of course.",""],
+["Which rule at your family's table might confuse a visitor?","","At my grandmother's house, nobody can leave the table until the coffee is finished, even if you don't drink coffee. Also, if you say the food is good, she gives you more. So do my aunts. A visitor would need to praise slowly, maybe one dish at a time.",""]
+]
+},
+"writing":{
+"kind":"story",
+"title":["A day too early","Um dia antes da hora"],
+"situation":["A travel website asks readers for the time they got a custom completely wrong. Felipe writes about an evening in Germany.","Um site de viagens pede que os leitores contem uma vez em que erraram feio um costume. O Felipe escreve sobre uma noite na Alemanha."],
+"model":[
+["Start with a line that makes the reader curious.","Comece com uma frase que dê curiosidade.","I have never seen a smile disappear as fast as Frau Weber's did."],
+["Set the scene and say what you believed.","Monte a cena e diga no que você acreditava.","I'd been staying with her family in the south of Germany for three weeks, and I thought I was getting the hang of things. I took my shoes off. I sorted the trash. Her birthday was on a Thursday, but on Wednesday evening she brought out a cake for some neighbors."],
+["Tell what you did.","Conte o que você fez.","Where I come from, you never miss a chance to sing. So I jumped up, switched off the light and started \"Happy Birthday\" at the top of my voice, clapping."],
+["Describe the reaction.","Descreva a reação.","Nobody joined in. Her husband stared at his plate. Finally, their daughter whispered that many Germans believe it's bad luck to celebrate early. The cake was for a neighbor's new job."],
+["Finish with what happened next and what you learned.","Termine com o que veio depois e o que você aprendeu.","Frau Weber did laugh, eventually. At midnight she knocked on my door and said, \"Now.\" I've never sung so carefully in my life."]
+],
+"modelPt":"",
+"phrases":[
+["I have never seen...","Nunca vi..."],
+["I thought I was getting the hang of it.","Achei que já estava pegando o jeito."],
+["Where I come from, ...","Lá de onde eu venho, ..."],
+["It turned out that...","Acabou que..."],
+["There was an awkward silence.","Fez-se um silêncio constrangedor."],
+["Without thinking, I...","Sem pensar, eu..."],
+["Luckily, they saw the funny side.","Por sorte, eles levaram na brincadeira."],
+["Ever since then, I've...","Desde então, eu..."]
+],
+"correct":[
+["When I arrived in the England, it was raining.",["When I arrived in England, it was raining."],"A maioria dos países não leva the."],
+["All the people was looking at me.",["All the people were looking at me.","Everyone was looking at me.","Everybody was looking at me."],"People é plural: people were."],
+["I stayed very ashamed.",["I was very embarrassed.","I felt very embarrassed.","I got very embarrassed.","I was very ashamed.","I felt very ashamed.","I got very ashamed."],"Ficar com vergonha é be, feel ou get, nunca stay. Para uma gafe, o mais natural é embarrassed; ashamed pesa mais."],
+["Now I'm used to eat dinner at six.",["Now I'm used to eating dinner at six.","Now I'm used to having dinner at six."],"Em be used to, o to é preposição, por isso vem -ing."],
+["In my country, the people kiss on the cheek.",["In my country, people kiss on the cheek."],"Falando de pessoas em geral, people não leva the."],
+["\"Did I do something wrong?\" \"I think yes.\"",["\"Did I do something wrong?\" \"I think so.\""],"A resposta curta é I think so, nunca I think yes."]
+],
+"change":[
+{
+"do":["Say what happened before. Start with: I didn't know that...","Diga o que não se sabia na hora. Comece com: I didn't know that..."],
+"items":[
+["They had already eaten.",["I didn't know that they had already eaten.","I didn't know that they had eaten already."]],
+["She had cooked for hours.",["I didn't know that she had cooked for hours."]],
+["He had taken off his shoes.",["I didn't know that he had taken off his shoes.","I didn't know that he had taken his shoes off."]]
+]
+},
+{
+"do":["Answer with so or not. Start with the words you see.","Responda com so ou not. Comece com as palavras indicadas."],
+"items":[
+["Is it rude? Start with: I hope...",["I hope not.","I hope so."]],
+["Will they laugh about it? Start with: I think...",["I think so."]],
+["Is she angry with me? Start with: I'm afraid...",["I'm afraid so.","I'm afraid not."]]
+]
+}
+],
+"plan":[
+["Which custom did you get wrong, and where?","Que costume você errou, e onde?"],
+["What did you think was the right thing to do?","O que você achava que era o certo?"],
+["How did people react, in words, faces or silence?","Como as pessoas reagiram: com palavras, caras ou silêncio?"],
+["How did it end, and what do you do now?","Como terminou, e o que você faz hoje?"]
+],
+"task":["Tell the story of a time you got a custom or an unwritten rule wrong: at another family's home, at a new school or job, or on a trip. It may be invented.","Conte uma vez em que você errou um costume ou uma regra não escrita: na casa de outra família, numa escola ou num emprego novo, ou numa viagem. Pode ser inventada."],
+"length":[140,190],
+"use":["I thought","So I","turned out","Luckily","ever since"],
+"check":[
+["Does the first line make people want the second?","A primeira frase faz a pessoa querer ler a segunda?"],
+["Can the reader see what you thought before the mistake?","Dá para ver o que você pensava antes do erro?"],
+["Did you show the reaction with something people did?","Você mostrou a reação com algo que as pessoas fizeram?"],
+["Are past simple and past perfect used for the right moments?","O past simple e o past perfect estão nos momentos certos?"],
+["Is the ending short, with no lesson in big words?","O final é curto, sem lição de moral?"]
+],
+"sample":"My first week at a company in Chicago, I emptied a room with one friendly question. On Monday, a woman I hardly knew said, \"We should have lunch sometime!\" I thought she meant it the way my aunts mean it, which is immediately. So I opened my calendar. \"Great! Today or tomorrow?\" I asked, in front of four people.\n\nShe looked as if I'd asked to borrow her car. She checked her phone, said something about a very busy month and remembered a meeting. Two other people suddenly needed coffee.\n\nIt turned out that the sentence is often just a warm way of saying goodbye. Luckily, my neighbor at the next desk explained this before I could invite anyone else. He also said that if people name a day, they really mean it.\n\nThree weeks later, the same woman stopped by and said, \"Thursday at twelve?\" I wrote it down calmly, like a local. Ever since then, I've waited for people to name a day. I still find it hard.",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["At the door with flowers","Na porta, com flores"],
+"partner":"priya",
+"name":"Priya",
+"place":["You're invited to dinner abroad, at the home of a classmate's or colleague's family. Priya, their mother, opens the door, and your gift turns out to be the wrong kind.","Você vai jantar no exterior, a convite da família de alguém da sua turma ou do trabalho. A Priya, que é a mãe, abre a porta, e o seu presente não é bem o mais indicado."],
+"goal":["Apologize lightly and find out what guests are expected to do.","Peça desculpas com leveza e descubra o que se espera dos convidados."],
+"swap":["Welcome them, but say white lilies surprise you: people here use them at funerals.","Say not to worry, you will display them. Ask if finding the house was easy.","Say they are on time, and ask them to guess your one door rule.","Say shoes come off, offer slippers, and ask about food they avoid.","Say that's fine, but warn that your mother will keep serving them food.","Explain they should not empty the plate, or she thinks they're hungry.","Laugh, and ask how people in their home greet older people.","Say a small head bow is enough for Grandma. Ask for any last questions.","Say Grandma eats first, and to offer help two times. Invite them inside."],
+"turns":[
+["Come in, come in! Oh, for us? White lilies. How... unexpected. We usually take those to funerals.","",["Apologize without making a fuss.",""],"Oh, I'm so sorry! I had no idea. Where I'm from, they're just pretty flowers.",""],
+["Please don't worry, we'll put them by the window. You couldn't have known. Did you find us easily?","",["Answer and say something polite.",""],"Yes, quite easily, thanks. It's a lovely street. I was afraid of being late.",""],
+["You're right on time. Now, we've got one rule at this door. Can you guess?","",["Guess the rule, or ask about it.",""],"Is it about shoes? Should I take mine off?",""],
+["It's shoes. Off, please, and there are slippers for you. Is there anything you don't eat?","",["Say what you don't eat, or that you eat everything.",""],"I don't eat much meat, but I'll happily try everything else.",""],
+["No problem at all. My mother will keep filling your plate, though. She can't help it.","",["Ask how to say no politely.",""],"So what should I do when I'm full? I don't want to offend her.",""],
+["Leave a little food on the plate. If you finish it, she thinks you're still hungry.","",["Compare with what people do at home.",""],"Good to know! At home it's the opposite, so I would've eaten it all.",""],
+["Ha! And how do people at your house greet someone older?","",["Describe the custom at home.",""],"We usually give them a hug or a kiss on the cheek, even if we've just met.",""],
+["Here, a small bow of the head will do for Grandma. Anything else you'd like to ask before we go in?","",["Ask about waiting to eat and about helping afterwards.",""],"Should I wait for someone to start eating, and can I offer to do the dishes?",""]
+],
+"end":["Wait for Grandma, and offer twice. We'll say no both times. Come and meet everybody!",""]
+},
+{
+"title":["Before the exchange","Antes do intercâmbio"],
+"partner":"george",
+"name":"Mr. Evans",
+"place":["You call Mr. Evans, who organizes your exchange trip, to ask about the customs where you're going.","Você liga para o Mr. Evans, que organiza o seu intercâmbio, para perguntar sobre os costumes do lugar."],
+"goal":["Ask about greetings, clothes and food, explain one need and check the rules.","Pergunte sobre cumprimentos, roupas e comida, explique uma necessidade sua e confira as regras."],
+"swap":["Answer the phone as Oliver Evans, exchange office, and ask how to help.","Praise them, as most people call after upsetting someone. Invite their questions.","Advise no hugs at first, only a handshake or smile, then watch.","Say nothing formal, but cover shoulders and knees at temples. Ask about food.","Say you are writing it down. Ask if they want you to tell the family.","Mention an unwritten rule: never wear street shoes inside the house.","Advise bringing their own slippers, which will please the family. Ask about other worries.","Say they will manage by pointing and smiling. Ask them to repeat the rules.","Say they are better prepared than you were, and you will email everything tonight."],
+"turns":[
+["Exchange office, Oliver Evans speaking. I gather you're one of our travelers. What can I do for you?","",["Say why you're calling.",""],"Hello, Mr. Evans. I've got a few questions about customs before the trip.",""],
+["Very sensible. Most people only ring once they've upset somebody. Fire away.","",["Ask how to greet people.",""],"How should I greet the family? Is it all right to hug them?",""],
+["Don't hug them, not at first. A handshake or a smile is safest. Wait and see what they do.","",["Ask about clothes.",""],"And is there a dress code for the school or for the welcome dinner?",""],
+["Nothing formal. Just cover your shoulders and knees if we visit a temple. Any concerns about food?","",["Explain a need or a limit you have.",""],"Yes, actually. I'm allergic to peanuts, so I need to be really careful.",""],
+["Right, I'm writing that down. Would you like me to tell the family, or will you?","",["Choose and explain why.",""],"Could you tell them, please? I'd also like to mention it myself when I get there.",""],
+["Right you are. One unwritten rule, by the way: don't walk around the house in outdoor shoes.","",["React and ask if you need your own slippers.",""],"Okay, no problem. Should I take my own slippers, or will they have some?",""],
+["And do take your own slippers, they'll be pleased. Anything else worrying you?","",["Mention one more worry.",""],"I'm a bit worried about the language. What if I don't get the hang of it?",""],
+["You will. Point and smile for a week. Now, just so I know you've got it, what are the rules?","",["Summarize two or three rules.",""],"No hugging at first, cover my knees at temples, and no outdoor shoes in the house.",""]
+],
+"end":["Splendid. You're better prepared than I was. I'll send it all in writing tonight.",""]
+}
+],
+"fluency":{
+"questions":[
+["How late is too late when you're invited somewhere?","","For a party, an hour is fine. For my grandma's lunch, five minutes is a crime.",""],
+["Do you hug people you've only just met?","","It depends on their face. If they step back, I turn it into a wave.",""],
+["Which dish would you make a foreigner try first?","","Cheese bread, hot. Nobody has ever turned it down.",""],
+["Is there a table manner you can't stand people ignoring?","","Chewing with your mouth open. I have to look at the wall.",""],
+["What's the strictest dress code you've ever had to follow?","","My cousin's wedding. Everybody in blue, including a baby and two dogs.",""],
+["What do guests usually bring to a potluck where you live?","","Dessert. Somehow there are five desserts and nobody's brought a fork.",""],
+["Which festival would you fly across the world to see?","","A lantern festival somewhere in Asia. I've only seen it on screens.",""],
+["Do you make eye contact with strangers on the street?","","In a small town, yes. In a big city I study my phone.",""]
+],
+"talk":{
+"topic":["A habit from home that surprises foreigners","Um costume de casa que surpreende estrangeiros"],
+"points":[
+["The habit","O costume"],
+["Why people do it where you're from","Por que fazem isso na sua terra"],
+["Who was surprised and what they did","Quem se surpreendeu e o que fez"],
+["Whether you've kept it","Se você manteve o costume"]
+],
+"useful":[
+["Where I come from, it's normal to...","De onde eu venho, é normal..."],
+["It had never crossed my mind that...","Nunca tinha passado pela minha cabeça que..."],
+["They looked at me as if...","Me olharam como se..."],
+["It's an unwritten rule that...","É uma regra não escrita que..."],
+["Now they've started doing it too.","Agora começaram a fazer também."]
+],
+"model":"On my first day at a software company in Berlin, I had lunch with my new team. I'm Laura, I'm thirty-six, and I'm from Salvador. Afterwards I went to the bathroom with my toothbrush, as you do. My whole family does it. A woman from my office walked in, saw me with a mouth full of foam and said, \"Are you all right? Are you sleeping here?\" She thought I had nowhere to live. By three o'clock my boss had heard, and he very gently asked if I needed help finding an apartment. I explained that in Brazil lots of us brush our teeth after lunch at work. He looked amazed, then thoughtful. A month later there was a new shelf by the sink with four toothbrushes on it. One of them is his. We don't talk about it.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"Explain to a visitor from abroad how things work at your school or at a family party.","pt":"Explique a um visitante estrangeiro como as coisas funcionam na sua escola ou numa festa de família.","ask":["How do people usually say hello here?","What should I never do at your house?","What's something you had to get used to?"],"model":"Here people kiss on the cheek or hug, even the first time. It's our custom, so don't take offense if someone gets very close. Personal space is smaller here. You're not supposed to leave a party without saying goodbye to everybody, and that takes forever. When in Rome, right? I used to think it was boring, but now it's second nature. Something I had to get used to at first was the noise at my grandma's. Just be open-minded and eat what she gives you."},
-"adult":{"task":"Talk about a culture shock you had, at home or traveling.","pt":"Fale sobre um choque cultural que você teve, em casa ou viajando.","ask":["Have you ever had a culture shock?","What did you use to think about that country?","How long did it take to get used to it?"],"model":"Yes, when I worked in Germany for a few months. I used to believe the stereotype that everyone there was cold, which isn't true. The unusual thing for me was how punctual people were. A meeting at nine started at nine. I wasn't used to standing in line so quietly either, and I stuck out because I talked to strangers. It took about two months to adapt. Now I judge less, I respect different habits more, and I've started arriving early everywhere, which my friends can't quite believe."},
+"teen":{
+"task":"Explain to a visitor from abroad how things work at your school or at a family party.",
+"pt":"Explique a um visitante estrangeiro como as coisas funcionam na sua escola ou numa festa de família.",
+"ask":["How do people usually say hello here?","What should I never do at your house?","What's something you had to get used to?"],
+"model":"Here people kiss on the cheek or hug, even the first time. It's our custom, so don't take offense if someone gets very close. Personal space is smaller here. You're not supposed to leave a party without saying goodbye to everybody, and that takes forever. When in Rome, right? I used to think it was boring, but now it's second nature. Something I had to get used to at first was the noise at my grandma's. Just be open-minded and eat what she gives you."
+},
+"adult":{
+"task":"Talk about a culture shock you had, at home or traveling.",
+"pt":"Fale sobre um choque cultural que você teve, em casa ou viajando.",
+"ask":["Have you ever had a culture shock?","What did you use to think about that country?","How long did it take to get used to it?"],
+"model":"Yes, when I worked in Germany for a few months. I used to believe the stereotype that everyone there was cold, which isn't true. The unusual thing for me was how punctual people were. A meeting at nine started at nine. I wasn't used to standing in line so quietly either, and I stuck out because I talked to strangers. It took about two months to adapt. Now I judge less, I respect different habits more, and I've started arriving early everywhere, which my friends can't quite believe."
+},
 "role":["a newcomer who keeps breaking local rules of politeness","a helpful neighbor who explains the etiquette","ask what you're supposed to do, compare with home and admit what you're not used to yet"]
 },
-"write":["Write tips for a foreigner who is coming to live in your city.","Escreva dicas para um estrangeiro que vem morar na sua cidade.","Welcome! First, get used to being hugged. It's a normal greeting here, and nobody means to invade your personal space. Second, don't expect everyone to be punctual at parties. If the invitation says eight, you're supposed to arrive around nine. However, be on time for the doctor. Lunch is the big meal, and you'll see people stand in line at small restaurants. You might find it unusual at first. I used to complain about the street parties, but now I miss them when I travel. Stay open-minded and you'll fit in fast."]
+"write":["Write tips for a foreigner who is coming to live in your city.","Escreva dicas para um estrangeiro que vem morar na sua cidade.","Welcome! First, get used to being hugged. It's a normal greeting here, and nobody means to invade your personal space. Second, don't expect everyone to be punctual at parties. If the invitation says eight, you're supposed to arrive around nine. However, be on time for the doctor. Lunch is the big meal, and you'll see people stand in line at small restaurants. You might find it unusual at first. I used to complain about the street parties, but now I miss them when I travel. Stay open-minded and you'll fit in fast."],
+"book":{
+"book":"The Weather Station",
+"chapter":"A hundred and thirty",
+"voice":"leo",
+"sofar":["The chief has told the Service the truth, and the four are living in the kitchen to save fuel. At night, Jack has gone to hear the end of her message.","A chefe contou a verdade ao Serviço, e os quatro estão morando na cozinha para economizar combustível. De madrugada, o Jack foi ouvir o final da mensagem dela."],
+"text":[
+["I'd clipped the battery back in, and the plug was in my hand. The little socket was right in front of me, and my breath was making clouds in the flashlight beam. It would take ten seconds. I'd go up, stop the generator, run back down, and I'd know. With any luck, no boat would be listening.",""],
+["Behind me the sea slapped under the floor. I had three endings ready, and in each one I heard myself being praised, warned or laughed at. I'd been telling myself that it was about me, so it was mine. A man can believe almost anything at that hour, with a plug in his hand.",""],
+["I stood there until I couldn't feel my fingers. Finally I thought about her at the barometer, looking a little to one side of it, sure that it said what she thought it said. Her whole life now was trusting what people told her was there. I wound the wire around the plug and put it back on the shelf.",""],
+["When I lay down again, the third mattress spoke. \"Well?\" \"I didn't listen.\" There was a long pause. \"You went down a hundred and thirty steps in the night in order not to listen.\" \"Yes.\" \"That is a very Miller thing to do,\" she said, and turned over.",""],
+["In the morning she didn't mention it. We went out on the rope as usual, and I described a small cloud as a torn pillow. She closed her eyes, named it, and said that it was adequate. I assumed she meant the cloud.",""],
+["The real storm came at the end of February. It wasn't dramatic at first. The snow simply began to travel sideways, and by the afternoon there was no sky, no ground and no yard. I held my hand out from the door and couldn't see my glove.",""],
+["A little before six something cracked outside, and the radio went from its usual hiss to nothing at all. \"That's the mast,\" said Marco. He had his boots on before I'd understood. He took pliers and a coil of wire. \"Ten minutes. Put the soup on low.\"",""],
+["\"Should I go with him?\" I asked. \"Who'd watch the soup?\" said Marco. He winked, pulled his hat over his ears and leaned on the door. It opened with a roar, the lamp nearly went out, and he stepped into a solid white wall.",""],
+["After twenty-five minutes Anna turned the soup off. After thirty I went out on the doorstep and shouted. The wind took the words away before I'd finished them. I tied a line to my belt, walked about eight steps, turned around once, and had absolutely no idea where the house was.",""],
+["Anna hauled me back like a sack of potatoes. The chief was standing inside the door, buttoning the red coat. \"You can't,\" I said. \"You can't see out there.\" \"Neither can you, Miller.\" She pulled her hat down to her eyebrows. \"The difference is that I have been practicing.\"",""],
+["We went out tied together, she in front. She took the rope in her left hand and began to count. I had snow in my eyes, in my nose and inside my ears, and I shut my eyes because there was no point in having them open. All I had was her back and the numbers.",""],
+["I tried to talk to her at first. I asked if she was all right, and whether we ought to turn back. \"Be quiet, Miller. You are using up my numbers.\" So I shut my mouth, which also kept the snow out of it, and held on.",""],
+["\"Twelve. Thirteen. The loose stone is here.\" It was. \"Twenty. Step down.\" I stepped down. She didn't hurry and she didn't stop. At forty-two she touched the instrument box, said hello to it, I think, and turned toward the mast.",""],
+["There was no rope to the mast. She stood still with her chin up, feeling the wind on one cheek. \"Sing something,\" she shouted. \"What?\" \"Loud. So that he hears.\" The only song I could think of was the one about palm trees, and I bellowed it into the storm.",""],
+["From somewhere on our right, a terrible voice joined in a whole line late. Marco was sitting with his back against the broken mast, hugging it, white all over. He'd been sitting there all along, he told us later, facing what he took to be the house. It was the sea.",""],
+["She took us home the same way, counting backwards, with Marco hanging on to my belt and complaining about my singing. When we fell into the kitchen, she sat down on the floor in her coat and couldn't get up again for a while. Her hands were shaking. Anna held the cup for her.",""],
+["We gave him tea and put him by the stove. He told everybody, very proudly, that my singing was the worst thing he'd ever heard, including engines. The chief said that it had been exactly loud enough. From her, I think, that was a medal.",""],
+["It was only when Marco took off his glove that we saw the blood. The broken wire had opened the palm of his hand. He washed it, laughed at it and wrapped it in a dish towel. Three days later it was twice its normal size, and there was a red line going up toward his elbow.",""],
+["The mast was in two pieces and part of it was in the sea, so the big radio was dead. Marco lay by the stove talking nonsense about diesel. Anna looked at the red line, looked at me, and said what we were all carefully not saying.",""],
+["\"There's one box on this island that still has an antenna,\" she said. \"And it sends whatever you record on it. You've got to record over her.\" I looked at the chief. She'd turned her face to the wall.",""]
+],
+"words":[
+["beam","facho de luz","a line of light"],
+["mast","mastro","a tall pole that holds an antenna"],
+["pliers","alicate","a tool for holding or cutting wire"],
+["hauled","puxou com força","pulled something heavy"],
+["bellowed","berrei","shouted or sang very loudly"],
+["palm","palma da mão","the inside of your hand"]
+],
+"quiz":[
+["What does Jack do in the boathouse?",["He puts the plug back and doesn't listen","He hears the end and pretends he hasn't","He records his own voice over the message"],"O que o Jack faz na casa de barcos?",2],
+["Why can Dr. Adams lead them through the snow?",["She has learned to walk by counting steps","Her eyes work much better in white light","She is wearing a brighter coat than Jack"],"Por que a Dra. Adams consegue guiá-los pela neve?",10],
+["Why does she ask Jack to sing?",["So that Marco can hear where they are","So that he stops being afraid of the wind","So that Anna can find the way to the door"],"Por que ela pede ao Jack para cantar?",13],
+["What happens to Marco's hand?",["The cut gets badly infected","It freezes to the broken mast","He burns it on the hot stove"],"O que acontece com a mão do Marco?",17],
+["What does Anna say Jack has to do?",["Put a new message in the old box","Climb up and repair the big antenna","Walk to the point and call the boat"],"O que a Anna diz que o Jack tem que fazer?",19]
+],
+"next":["What should Jack do about the old recording?","O que o Jack deve fazer com a gravação antiga?"]
+}
 }

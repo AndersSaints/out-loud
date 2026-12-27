@@ -1,606 +1,702 @@
 {
-  "id": "b1-12",
-  "can": [
-    [
-      "talk about feelings and strong moments",
-      "falar de sentimentos e momentos marcantes"
-    ],
-    [
-      "use so and such to say how strong something was",
-      "usar so e such para dizer a intensidade de algo"
-    ],
-    [
-      "tell somebody something delicate with care",
-      "dizer a alguém uma coisa delicada com cuidado"
-    ]
-  ],
-  "words": [
-    [
-      "emotion",
-      "emoção",
-      "His voice was full of emotion.",
-      "A voz dele estava cheia de emoção."
-    ],
-    [
-      "mood",
-      "humor, estado de espírito",
-      "Dad is in a good mood because it's Friday.",
-      "O papai está de bom humor porque é sexta."
-    ],
-    [
-      "joy",
-      "alegria",
-      "The children jumped with joy when it snowed.",
-      "As crianças pularam de alegria quando nevou."
-    ],
-    [
-      "pleasure",
-      "prazer",
-      "It's a pleasure to meet you at last.",
-      "É um prazer finalmente conhecer você."
-    ],
-    [
-      "fear",
-      "medo",
-      "Her fear of flying is real, so she always takes the train.",
-      "O medo de avião dela é sério, então ela sempre vai de trem."
-    ],
-    [
-      "shock",
-      "choque, susto",
-      "The news was a shock. Nobody expected it.",
-      "A notícia foi um choque. Ninguém esperava."
-    ],
-    [
-      "tear",
-      "lágrima",
-      "A tear ran down his face.",
-      "Uma lágrima escorreu pelo rosto dele."
-    ],
-    [
-      "breath",
-      "fôlego, respiração",
-      "Take a deep breath before you start.",
-      "Respire fundo antes de começar."
-    ],
-    [
-      "soul",
-      "alma",
-      "She sings with all her soul.",
-      "Ela canta com toda a alma."
-    ],
-    [
-      "spirit",
-      "espírito, ânimo",
-      "The team lost, but their spirit is still strong.",
-      "O time perdeu, mas o ânimo continua forte."
-    ],
-    [
-      "courage",
-      "coragem",
-      "It takes courage to say sorry first.",
-      "É preciso coragem para pedir desculpas primeiro."
-    ],
-    [
-      "silence",
-      "silêncio",
-      "After the question, there was a long silence.",
-      "Depois da pergunta, houve um longo silêncio."
-    ],
-    [
-      "meaning",
-      "significado",
-      "What's the meaning of this word?",
-      "Qual é o significado desta palavra?"
-    ],
-    [
-      "forever",
-      "para sempre",
-      "I'll remember this day forever.",
-      "Vou me lembrar deste dia para sempre."
-    ],
-    [
-      "goodbye",
-      "adeus, despedida",
-      "He left without saying goodbye.",
-      "Ele foi embora sem se despedir."
-    ],
-    [
-      "deserve",
-      "merecer",
-      "You've worked hard. You deserve a rest.",
-      "Você trabalhou muito. Merece um descanso."
-    ],
-    [
-      "regret",
-      "arrepender-se; arrependimento",
-      "I regret selling my old guitar.",
-      "Eu me arrependo de ter vendido meu violão velho."
-    ],
-    [
-      "honestly",
-      "sinceramente",
-      "Honestly, I didn't like the movie.",
-      "Sinceramente, não gostei do filme."
-    ],
-    [
-      "wonderful",
-      "maravilhoso",
-      "We had a wonderful time at the beach.",
-      "A gente se divertiu demais na praia."
-    ],
-    [
-      "horrible",
-      "horrível, terrível",
-      "This medicine has a horrible taste.",
-      "Este remédio tem um gosto horrível."
-    ],
-    [
-      "awful",
-      "péssimo, terrível",
-      "The weather was awful: cold, wind and rain.",
-      "O tempo estava péssimo: frio, vento e chuva."
-    ],
-    [
-      "ridiculous",
-      "ridículo, absurdo",
-      "Ten dollars for a bottle of water? That's ridiculous.",
-      "Dez dólares numa garrafa de água? Isso é um absurdo."
-    ],
-    [
-      "silly",
-      "bobo",
-      "Don't be silly. Of course you can come.",
-      "Deixa de ser bobo. Claro que você pode vir."
-    ],
-    [
-      "incredible",
-      "incrível",
-      "The view from the top is incredible.",
-      "A vista lá de cima é incrível."
-    ],
-    [
-      "completely",
-      "completamente",
-      "I completely forgot your name. Sorry!",
-      "Esqueci completamente o seu nome. Desculpa!"
-    ],
-    [
-      "such",
-      "tão, um... tão",
-      "It was such a nice day that we walked home.",
-      "Estava um dia tão bonito que voltamos a pé."
-    ],
-    [
-      "himself / herself",
-      "ele mesmo, ela mesma; se",
-      "She taught herself to play the piano.",
-      "Ela aprendeu piano sozinha."
-    ]
-  ],
-  "chunks": [
-    [
-      "I don't know what to say.",
-      "Não sei o que dizer."
-    ],
-    [
-      "Take your time.",
-      "Leve o tempo que precisar."
-    ],
-    [
-      "That means a lot to me.",
-      "Isso significa muito para mim."
-    ],
-    [
-      "I was so afraid.",
-      "Eu estava com tanto medo."
-    ],
-    [
-      "It's such a long time ago.",
-      "Faz tanto tempo."
-    ],
-    [
-      "Do you need a minute?",
-      "Você precisa de um minuto?"
-    ],
-    [
-      "It's never too late.",
-      "Nunca é tarde demais."
-    ],
-    [
-      "Not today.",
-      "Hoje não."
-    ]
-  ],
-  "scene": {
-    "place": "A small house by the sea. Arthur Hale, 78, sits at the kitchen table. The tape has just stopped.",
-    "placePt": "Uma casinha perto do mar. Arthur Hale, 78 anos, está sentado à mesa da cozinha. A fita acabou de parar.",
-    "lines": [
-      [
-        "Nina",
-        "Mr. Hale? Are you all right?",
-        "Sr. Hale? O senhor está bem?"
-      ],
-      [
-        "Arthur",
-        "Give me a minute. It's such a shock to meet that young man.",
-        "Me dá um minuto. É um choque tão grande encontrar esse rapaz."
-      ],
-      [
-        "Arthur",
-        "That's a tear. It doesn't mean anything.",
-        "Isso é uma lágrima. Não quer dizer nada."
-      ],
-      [
-        "Arthur",
-        "He talks so much. And he's so sure that he's got time.",
-        "Como ele fala. E tem tanta certeza de que ainda há tempo."
-      ],
-      [
-        "Nina",
-        "Why didn't you send it?",
-        "Por que o senhor não mandou?"
-      ],
-      [
-        "Arthur",
-        "I had the address. I had the stamps. I didn't have the courage.",
-        "Eu tinha o endereço. Tinha os selos. Não tive coragem."
-      ],
-      [
-        "Arthur",
-        "I was so afraid of her answer that I chose to have no answer.",
-        "Eu tinha tanto medo da resposta que preferi não ter resposta nenhuma."
-      ],
-      [
-        "Nina",
-        "But it was under my bed.",
-        "Mas estava embaixo da minha cama."
-      ],
-      [
-        "Arthur",
-        "Her bed. I put it there myself. Silly, isn't it? As if she might come back.",
-        "A cama dela. Eu mesmo coloquei lá. Bobagem, né? Como se ela fosse voltar."
-      ],
-      [
-        "Nina",
-        "It isn't silly. Do you regret it?",
-        "Não é bobagem. O senhor se arrepende?"
-      ],
-      [
-        "Arthur",
-        "Honestly? Every morning. Then I make my egg.",
-        "Sinceramente? Toda manhã. Depois faço o meu ovo."
-      ],
-      [
-        "Nina",
-        "She might still be alive. I could try to find her.",
-        "Ela pode estar viva. Eu poderia tentar encontrá-la."
-      ],
-      [
-        "Arthur",
-        "No. She has her life. She doesn't deserve an old man's noise.",
-        "Não. Ela tem a vida dela. Não merece o barulho de um velho."
-      ],
-      [
-        "Nina",
-        "Doesn't she deserve to know?",
-        "Ela não merece saber?"
-      ],
-      [
-        "Arthur",
-        "That's an awful question. Is the door still blue?",
-        "Essa é uma pergunta horrível. A porta ainda é azul?"
-      ],
-      [
-        "Nina",
-        "It's still blue. And Side B is completely empty.",
-        "Continua azul. E o lado B está completamente vazio."
-      ],
-      [
-        "Arthur",
-        "Is it? Well. Not today. Sit down. I make such bad coffee.",
-        "Está? Bom. Hoje não. Senta. Eu faço um café tão ruim."
-      ]
-    ],
-    "quiz": [
-      [
-        "Why didn't Arthur send the tape?",
-        [
-          "He was afraid of the answer.",
-          "He didn't have the address.",
-          "He lost it at the airport."
-        ],
-        "Por que o Arthur não mandou a fita?"
-      ],
-      [
-        "Who put the tape under the bed?",
-        [
-          "Arthur himself",
-          "Clara",
-          "Grace"
-        ],
-        "Quem colocou a fita embaixo da cama?"
-      ],
-      [
-        "What does Nina say about Side B?",
-        [
-          "There's nothing on it.",
-          "It has a message from Clara.",
-          "It's broken."
-        ],
-        "O que a Nina diz sobre o lado B?"
-      ]
-    ]
-  },
-  "pattern": {
-    "name": "so… that, such a… that",
-    "en": "Use so before an adjective alone: so tired. Use such before an adjective and a noun: such a long day. Add that to tell the result.",
-    "pt": "É o nosso \"tão... que\" e \"tanto... que\". So vai antes do adjetivo sozinho: so happy. Such vai quando há um substantivo: such a happy day, ou such good friends, sem a no plural. Com much e many, use so: so many people. Na conversa, o that pode sumir.",
-    "table": [
-      [
-        "I was so afraid that I didn't move.",
-        "Eu estava com tanto medo que não me mexi."
-      ],
-      [
-        "It was such a shock that she sat down.",
-        "Foi um choque tão grande que ela se sentou."
-      ],
-      [
-        "He's such a nice man.",
-        "Ele é um homem tão gentil."
-      ],
-      [
-        "It's so quiet here.",
-        "Aqui é tão silencioso."
-      ],
-      [
-        "They're such good friends.",
-        "Eles são tão amigos."
-      ],
-      [
-        "There were so many stars.",
-        "Havia tantas estrelas."
-      ]
-    ],
-    "traps": [
-      [
-        "It was a so beautiful day.",
-        "It was such a beautiful day.",
-        "\"Um dia tão bonito\" em inglês é such a + adjetivo + substantivo."
-      ],
-      [
-        "He is such tall.",
-        "He is so tall.",
-        "Sem substantivo depois, use so."
-      ],
-      [
-        "I was so tired that I fell asleep without to eat.",
-        "I was so tired that I fell asleep without eating.",
-        "Depois de without o verbo ganha -ing: without eating."
-      ]
-    ],
-    "drills": [
-      [
-        "The tape was ___ old that it almost broke.",
-        [
-          "so",
-          "such",
-          "such a"
-        ]
-      ],
-      [
-        "It was ___ a long day that I fell asleep on the bus.",
-        [
-          "such",
-          "so",
-          "too"
-        ]
-      ],
-      [
-        "She's ___ a wonderful singer.",
-        [
-          "such",
-          "so",
-          "very"
-        ]
-      ],
-      [
-        "They were ___ noisy neighbors that we moved out.",
-        [
-          "such",
-          "so",
-          "such a"
-        ]
-      ],
-      [
-        "I had ___ many questions that I didn't know where to start.",
-        [
-          "so",
-          "such",
-          "very"
-        ]
-      ],
-      [
-        "He was so nervous ___ his hands were shaking.",
-        [
-          "that",
-          "than",
-          "what"
-        ]
-      ],
-      [
-        "It's such ___ awful coffee place that nobody goes there.",
-        [
-          "an",
-          "a",
-          "the"
-        ]
-      ],
-      [
-        "The water was ___ cold that we got out at once.",
-        [
-          "so",
-          "such",
-          "too much"
-        ]
-      ],
-      [
-        "A: How was the concert? B: ___ incredible that I cried.",
-        [
-          "So",
-          "Such",
-          "Such an"
-        ]
-      ],
-      [
-        "It was such ___ that everybody started laughing.",
-        [
-          "a surprise",
-          "surprised",
-          "surprising"
-        ]
-      ]
-    ]
-  },
-  "sound": {
-    "name": "Pauses change the meaning",
-    "en": "A short stop can change who you are talking to and what you mean. Listen for the pause and the voice.",
-    "pt": "Onde você para muda o sentido. Let's eat, Grandma é um convite; sem a pausa, a avó vira o almoço. Faça uma paradinha de verdade na vírgula e no ponto. No ponto, a voz desce. Ler sem respirar, tudo junto, confunde quem ouve.",
-    "pairs": [
-      [
-        "Let's eat, Grandma.",
-        "Let's eat Grandma."
-      ],
-      [
-        "No, wait.",
-        "No wait."
-      ],
-      [
-        "I know, Leo.",
-        "I know Leo."
-      ],
-      [
-        "I'm sorry, I love you.",
-        "I'm sorry I love you."
-      ],
-      [
-        "Don't stop.",
-        "Don't. Stop."
-      ],
-      [
-        "Call me, Arthur.",
-        "Call me Arthur."
-      ]
-    ],
-    "say": [
-      "No, wait.",
-      "Well. Not today.",
-      "Honestly, I don't know.",
-      "I'm sorry. I really am.",
-      "Wait, don't go yet. Sit down, and tell me everything."
-    ],
-    "styles": [
-      "pause",
-      "pause"
-    ]
-  },
-  "story": {
-    "title": "Story of the week: thank you, a little late",
-    "text": [
-      [
-        "Ingrid is a retired nurse from Sweden. This is her story, and she says it still takes her breath away.",
-        "A Ingrid é uma enfermeira aposentada da Suécia. Esta é a história dela, e ela diz que até hoje perde o fôlego."
-      ],
-      [
-        "When she was ten, she was so shy that she could hardly say her own name. A music teacher, Mrs. Berg, let her sing alone after class. The other children were not allowed in, so there was no one to laugh.",
-        "Aos dez anos, ela era tão tímida que mal conseguia dizer o próprio nome. Uma professora de música, a Sra. Berg, deixava que ela cantasse sozinha depois da aula. As outras crianças não podiam entrar, então não havia ninguém para rir."
-      ],
-      [
-        "Those afternoons gave her courage for the rest of her life. But she moved away and never said goodbye or thank you.",
-        "Aquelas tardes deram a ela coragem para o resto da vida. Mas ela se mudou e nunca se despediu nem agradeceu."
-      ],
-      [
-        "She regretted it for fifty years. Last winter she finally wrote a letter. She felt so silly that she almost threw it away.",
-        "Ela se arrependeu disso durante cinquenta anos. No inverno passado, finalmente escreveu uma carta. Ela se sentiu tão boba que quase jogou a carta fora."
-      ],
-      [
-        "Mrs. Berg's daughter answered. Her mother was ninety-four, and she remembered the girl very well. \"She says you sang awfully.\"",
-        "A filha da Sra. Berg respondeu. A mãe tinha noventa e quatro anos e se lembrava muito bem da menina. \"Ela diz que você cantava muito mal.\""
-      ],
-      [
-        "In the envelope there was a small tape. For half a century, Mrs. Berg had kept it next to her bed. Ingrid listened to it once. Her voice was horrible, and it was such a joy to hear it.",
-        "No envelope havia uma fitinha. Durante meio século, a Sra. Berg a tinha guardado ao lado da cama. A Ingrid ouviu uma vez. A voz dela era horrível, e foi uma alegria tão grande ouvir aquilo."
-      ]
-    ],
-    "quiz": [
-      [
-        "What was Ingrid like at ten?",
-        [
-          "Very shy",
-          "Very confident",
-          "Very lazy"
-        ],
-        "Como era a Ingrid aos dez anos?"
-      ],
-      [
-        "What had she never done?",
-        [
-          "Thanked her teacher",
-          "Sung in front of anyone",
-          "Visited Sweden again"
-        ],
-        "O que ela nunca tinha feito?"
-      ],
-      [
-        "Who answered the letter?",
-        [
-          "The teacher's daughter",
-          "The teacher's husband",
-          "A nurse"
-        ],
-        "Quem respondeu a carta?"
-      ],
-      [
-        "What had Mrs. Berg kept?",
-        [
-          "A recording of Ingrid",
-          "An old school photo",
-          "Ingrid's first letter"
-        ],
-        "O que a Sra. Berg tinha guardado?"
-      ]
-    ]
-  },
-  "speak": {
-    "teen": {
-      "task": "Tell a friend about a moment when you felt something very strong.",
-      "pt": "Conte a um amigo sobre um momento em que você sentiu uma coisa muito forte.",
-      "ask": [
-        "When was the last time you were really happy or really scared?",
-        "What did you do when it happened?",
-        "Did you tell anyone how you felt?"
-      ],
-      "model": "Last year I gave a talk at a school event. I was so nervous that I couldn't take a breath. There was a long silence, and I wanted to run away. Then I saw my grandma in the front row, and I found the courage to start. It was such a wonderful feeling that I'll remember it forever. Honestly, my hands were shaking at the beginning, but the joy was incredible."
-    },
-    "adult": {
-      "task": "Tell a friend about something you almost didn't do, because you were afraid.",
-      "pt": "Conte a um amigo sobre algo que você quase não fez, por medo.",
-      "ask": [
-        "Is there something you were once too afraid to do?",
-        "What made you change your mind?",
-        "Do you regret anything about it?"
-      ],
-      "model": "I almost didn't call my brother. We hadn't talked for two years after a silly fight. I was so proud that I waited for him to call. One night I was in such a bad mood that I looked at our old photos, and I cried. I took a deep breath and called. It was a shock for him. I don't regret it at all. I only regret the two years."
-    },
-    "role": [
-      "an old person who remembers a mistake",
-      "a young visitor who asks gentle questions",
-      "ask with care, talk about feelings and use so or such twice"
-    ]
-  },
-  "write": [
-    "Write a short message to somebody you never thanked.",
-    "Escreva uma mensagem curta para alguém a quem você nunca agradeceu.",
-    "Dear Mr. Santos, you probably don't remember me. I lived next door to you ten years ago, and I was so scared of your dog that I never walked past your door. You were such a patient neighbor that I slowly made friends with him. You told me I was brave, and nobody had said that before. Honestly, it still means a lot to me. I have two dogs now, so here it is at last: thank you. Carla"
-  ]
+"id":"b1-12",
+"voices":{"wa":"priya","fm":"priya"},
+"can":[
+["talk about feelings and strong moments","falar de sentimentos e momentos marcantes"],
+["use so and such to say how strong something was","usar so e such para dizer a intensidade de algo"],
+["tell somebody something delicate with care","dizer a alguém uma coisa delicada com cuidado"]
+],
+"first":27,
+"words":[
+["emotion","emoção","His voice was full of emotion.","A voz dele estava cheia de emoção."],
+["mood","humor, estado de espírito","Dad is in a good mood because it's Friday.","O papai está de bom humor porque é sexta."],
+["joy","alegria","The children jumped with joy when it snowed.","As crianças pularam de alegria quando nevou."],
+["pleasure","prazer","It's a pleasure to meet you at last.","É um prazer finalmente conhecer você."],
+["fear","medo","Her fear of flying is real, so she always takes the train.","O medo de avião dela é sério, então ela sempre vai de trem."],
+["shock","choque, susto","The news was a shock. Nobody expected it.","A notícia foi um choque. Ninguém esperava."],
+["tear","lágrima","A tear ran down his face.","Uma lágrima escorreu pelo rosto dele."],
+["breath","fôlego, respiração","Take a deep breath before you start.","Respire fundo antes de começar."],
+["soul","alma","She sings with all her soul.","Ela canta com toda a alma."],
+["spirit","espírito, ânimo","The team lost, but their spirit is still strong.","O time perdeu, mas o ânimo continua forte."],
+["courage","coragem","It takes courage to say sorry first.","É preciso coragem para pedir desculpas primeiro."],
+["silence","silêncio","After the question, there was a long silence.","Depois da pergunta, houve um longo silêncio."],
+["meaning","significado","What's the meaning of this word?","Qual é o significado desta palavra?"],
+["forever","para sempre","I'll remember this day forever.","Vou me lembrar deste dia para sempre."],
+["goodbye","adeus, despedida","He left without saying goodbye.","Ele foi embora sem se despedir."],
+["deserve","merecer","You've worked hard. You deserve a rest.","Você trabalhou muito. Merece um descanso."],
+["regret","arrepender-se; arrependimento","I regret selling my old guitar.","Eu me arrependo de ter vendido meu violão velho."],
+["honestly","sinceramente","Honestly, I didn't like the movie.","Sinceramente, não gostei do filme."],
+["wonderful","maravilhoso","We had a wonderful time at the beach.","A gente se divertiu demais na praia."],
+["horrible","horrível, terrível","This medicine has a horrible taste.","Este remédio tem um gosto horrível."],
+["awful","péssimo, terrível","The weather was awful: cold, wind and rain.","O tempo estava péssimo: frio, vento e chuva."],
+["ridiculous","ridículo, absurdo","Ten dollars for a bottle of water? That's ridiculous.","Dez dólares numa garrafa de água? Isso é um absurdo."],
+["silly","bobo","Don't be silly. Of course you can come.","Deixa de ser bobo. Claro que você pode vir."],
+["incredible","incrível","The view from the top is incredible.","A vista lá de cima é incrível."],
+["completely","completamente","I completely forgot your name. Sorry!","Esqueci completamente o seu nome. Desculpa!"],
+["such","tão, um... tão","It was such a nice day that we walked home.","Estava um dia tão bonito que voltamos a pé."],
+["himself / herself","ele mesmo, ela mesma; se","She taught herself to play the piano.","Ela aprendeu piano sozinha."],
+["peaceful","tranquilo, sossegado","It's so peaceful here without your alarm clock.","Aqui é tão tranquilo sem o seu despertador."],
+["chemistry","química","In chemistry we mixed two liquids, and the classroom turned purple.","Na aula de química misturamos dois líquidos, e a sala ficou roxa."],
+["dragon","dragão","The dragon in our school play sneezed, and its head fell off.","O dragão da nossa peça da escola espirrou, e a cabeça dele caiu."],
+["remain","permanecer","Please remain in your seats until the roller coaster stops.","Por favor, permaneçam sentados até a montanha-russa parar."],
+["predict","prever","Nobody can predict what my little brother will say at dinner.","Ninguém consegue prever o que meu irmãozinho vai dizer no jantar."],
+["burst out crying","cair no choro","The baby saw Dad without his beard and burst out crying.","O bebê viu meu pai sem barba e caiu no choro."],
+["extreme","extremo, radical","His idea of an extreme sport is running for the bus.","Para ele, um esporte radical é correr atrás do ônibus."],
+["biology","biologia","We're studying frogs in biology, and one has escaped.","Estamos estudando sapos em biologia, e um fugiu."],
+["amazed","maravilhado, espantado","I was amazed that Grandpa knew all the words to that rap song.","Fiquei espantada que o vovô soubesse a letra toda daquele rap."],
+["bury","enterrar","Where did the dog bury my left shoe this time?","Onde o cachorro foi enterrar meu sapato esquerdo desta vez?"],
+["rocket","foguete","They launched a rocket to the moon, and I watched it in pajamas.","Lançaram um foguete para a lua, e eu assisti de pijama."],
+["make a wish","fazer um pedido (desejo)","Blow out the candles and make a wish, but don't tell anyone!","Apague as velas e faça um pedido, mas não conte a ninguém!"],
+["physics","física","According to physics, what goes up must come down, including my phone.","Segundo a física, tudo que sobe desce, inclusive o meu celular."],
+["scientific","científico","Is there any scientific proof that socks disappear in washing machines?","Existe alguma prova científica de que meias somem na máquina de lavar?"],
+["horror","terror, horror","I can't watch a horror movie unless all the lights are on.","Não consigo ver filme de terror se não estiver com todas as luzes acesas."],
+["within","dentro de (um prazo ou limite)","Your pizza will arrive within thirty minutes, or it's free.","Sua pizza chega dentro de trinta minutos, ou sai de graça."],
+["figure","número, cifra","\"A million fans? Where did you get that figure?\" \"From my mom.\"","\"Um milhão de fãs? De onde você tirou esse número?\" \"Da minha mãe.\""],
+["from then on","daí em diante","I fell into the pool once, and from then on I took lessons.","Caí na piscina uma vez, e daí em diante fiz aulas."],
+["philosophy","filosofia","My philosophy is simple: never argue before breakfast.","Minha filosofia é simples: nunca discuta antes do café da manhã."],
+["frightening","assustador","That noise at night was really frightening, until it said meow.","Aquele barulho à noite era muito assustador, até que fez miau."],
+["grand","grandioso","The hotel has a grand staircase, and our room is behind the kitchen.","O hotel tem uma escadaria grandiosa, e o nosso quarto fica atrás da cozinha."],
+["pray","rezar","When the old elevator stops between floors, even my uncle starts to pray.","Quando o elevador velho para entre os andares, até meu tio começa a rezar."],
+["improvement","melhora, progresso","You only burned one egg today. That's a real improvement!","Você só queimou um ovo hoje. Isso é um progresso e tanto!"],
+["make history","fazer história","If our team wins one game, we'll make history.","Se nosso time ganhar um jogo, vamos fazer história."],
+["civilization","civilização","An ancient civilization built these walls without a single crane.","Uma civilização antiga construiu estes muros sem um único guindaste."],
+["magnificent","magnífico","From the top of the tower, the view is absolutely magnificent.","Do alto da torre, a vista é absolutamente magnífica."],
+["reflection","reflexo","My parrot fell in love with its own reflection in the toaster.","Meu papagaio se apaixonou pelo próprio reflexo na torradeira."],
+["cemetery","cemitério","His great-grandparents are buried in the old cemetery behind the church.","Os bisavós dele estão enterrados no velho cemitério atrás da igreja."],
+["hesitate","hesitar","If you need help, don't hesitate to call, even at midnight.","Se precisar de ajuda, não hesite em ligar, mesmo à meia-noite."],
+["bring back","trazer de volta (lembranças)","That smell of popcorn can really bring back my childhood.","Esse cheiro de pipoca consegue mesmo trazer de volta a minha infância."],
+["spectacular","espetacular","His goal was spectacular. Sadly, it was in his own net.","O gol dele foi espetacular. Pena que foi contra."],
+["defeat","derrotar","Nobody in the family can defeat Grandma at cards.","Ninguém na família consegue derrotar a vovó nas cartas."],
+["triangle","triângulo","Cut the sandwich into a triangle, please. It tastes better that way.","Corte o sanduíche em triângulo, por favor. Fica mais gostoso assim."],
+["development","desenvolvimento","The development of the new phone took years, and it still drops calls.","O desenvolvimento do celular novo levou anos, e a ligação ainda cai."],
+["technique","técnica","There's a special technique for folding these sheets, and nobody knows it.","Existe uma técnica especial para dobrar esses lençóis, e ninguém sabe qual é."],
+["time capsule","cápsula do tempo","We're putting letters in a time capsule to be opened in fifty years.","Vamos pôr cartas numa cápsula do tempo para ser aberta daqui a cinquenta anos."],
+["beautifully","lindamente","She sings beautifully, but only when she thinks nobody's home.","Ela canta lindamente, mas só quando acha que não tem ninguém em casa."],
+["contain","conter","This box may contain nuts, or possibly a small hamster.","Esta caixa pode conter nozes, ou talvez um pequeno hamster."],
+["dot","ponto, pontinho","From the plane, our house was just a tiny dot.","Do avião, nossa casa era só um pontinho minúsculo."],
+["puzzle","quebra-cabeça","The puzzle has a thousand pieces, and the last one is inside the dog.","O quebra-cabeça tem mil peças, e a última está dentro do cachorro."],
+["native","nativo","The koala is native to Australia, not to your backyard.","O coala é nativo da Austrália, não do seu quintal."],
+["shooting star","estrela cadente","Look, a shooting star! No, wait, it's just a plane.","Olha, uma estrela cadente! Não, espera, é só um avião."],
+["various","diversos, vários","He was late for various reasons, and all of them were his cat.","Ele se atrasou por diversos motivos, e todos eram o gato."],
+["recent","recente","In a recent photo, my uncle suddenly has a lot of hair.","Numa foto recente, meu tio de repente tem muito cabelo."],
+["cycle","ciclo","Rain, sea, clouds, rain: we learned the water cycle at school.","Chuva, mar, nuvens, chuva: aprendemos o ciclo da água na escola."],
+["method","método","My method for waking up is three alarms and an angry mother.","Meu método para acordar são três despertadores e uma mãe brava."],
+["sight","visão, cena","A moose on a surfboard is a sight you don't forget.","Um alce numa prancha de surfe é uma cena que a gente não esquece."],
+["be moved to tears","emocionar-se até chorar","You'd have to be made of stone not to be moved to tears.","Só sendo de pedra para não se emocionar até chorar."],
+["a once in a lifetime chance","uma chance única na vida","A trip to see the pyramids is a once in a lifetime chance.","Uma viagem para ver as pirâmides é uma chance única na vida."],
+["give goosebumps","arrepiar, dar arrepios","Grandpa's ghost stories still give goosebumps to the whole family.","As histórias de fantasma do vovô ainda dão arrepios na família inteira."]
+],
+"chunks":[
+["I don't know what to say.","Não sei o que dizer."],
+["Take your time.","Leve o tempo que precisar."],
+["That means a lot to me.","Isso significa muito para mim."],
+["I was so afraid.","Eu estava com tanto medo."],
+["It's such a long time ago.","Faz tanto tempo."],
+["Do you need a minute?","Você precisa de um minuto?"],
+["It's never too late.","Nunca é tarde demais."],
+["Not today.","Hoje não."]
+],
+"scene":{
+"place":"A small house by the sea. Arthur Hale, 78, sits at the kitchen table. The tape has just stopped.",
+"placePt":"Uma casinha perto do mar. Arthur Hale, 78 anos, está sentado à mesa da cozinha. A fita acabou de parar.",
+"lines":[
+["Nina","Mr. Hale? Are you all right?","Sr. Hale? O senhor está bem?"],
+["Arthur","Give me a minute. It's such a shock to meet that young man.","Me dá um minuto. É um choque tão grande encontrar esse rapaz."],
+["Arthur","That's a tear. It doesn't mean anything.","Isso é uma lágrima. Não quer dizer nada."],
+["Arthur","He talks so much. And he's so sure that he's got time.","Como ele fala. E tem tanta certeza de que ainda há tempo."],
+["Nina","Why didn't you send it?","Por que o senhor não mandou?"],
+["Arthur","I had the address. I had the stamps. I didn't have the courage.","Eu tinha o endereço. Tinha os selos. Não tive coragem."],
+["Arthur","I was so afraid of her answer that I chose to have no answer.","Eu tinha tanto medo da resposta que preferi não ter resposta nenhuma."],
+["Nina","But it was under my bed.","Mas estava embaixo da minha cama."],
+["Arthur","Her bed. I put it there myself. Silly, isn't it? As if she might come back.","A cama dela. Eu mesmo coloquei lá. Bobagem, né? Como se ela fosse voltar."],
+["Nina","It isn't silly. Do you regret it?","Não é bobagem. O senhor se arrepende?"],
+["Arthur","Honestly? Every morning. Then I make my egg.","Sinceramente? Toda manhã. Depois faço o meu ovo."],
+["Nina","She might still be alive. I could try to find her.","Ela pode estar viva. Eu poderia tentar encontrá-la."],
+["Arthur","No. She has her life. She doesn't deserve an old man's noise.","Não. Ela tem a vida dela. Não merece o barulho de um velho."],
+["Nina","Doesn't she deserve to know?","Ela não merece saber?"],
+["Arthur","That's an awful question. Is the door still blue?","Essa é uma pergunta horrível. A porta ainda é azul?"],
+["Nina","It's still blue. And Side B is completely empty.","Continua azul. E o lado B está completamente vazio."],
+["Arthur","Is it? Well. Not today. Sit down. I make such bad coffee.","Está? Bom. Hoje não. Senta. Eu faço um café tão ruim."]
+],
+"quiz":[
+["Why didn't Arthur send the tape?",["He was afraid of the answer.","He didn't have the address.","He lost it at the airport."],"Por que o Arthur não mandou a fita?"],
+["Who put the tape under the bed?",["Arthur himself","Clara","Grace"],"Quem colocou a fita embaixo da cama?"],
+["What does Nina say about Side B?",["There's nothing on it.","It has a message from Clara.","It's broken."],"O que a Nina diz sobre o lado B?"]
+]
+},
+"pattern":{
+"name":"so… that, such a… that",
+"en":"Use so before an adjective alone: so tired. Use such before an adjective and a noun: such a long day. Add that to tell the result.",
+"pt":"É o nosso \"tão... que\" e \"tanto... que\". So vai antes do adjetivo sozinho: so happy. Such vai quando há um substantivo: such a happy day, ou such good friends, sem a no plural. Com much e many, use so: so many people. Na conversa, o that pode sumir.",
+"table":[
+["I was so afraid that I didn't move.","Eu estava com tanto medo que não me mexi."],
+["It was such a shock that she sat down.","Foi um choque tão grande que ela se sentou."],
+["He's such a nice man.","Ele é um homem tão gentil."],
+["It's so quiet here.","Aqui é tão silencioso."],
+["They're such good friends.","Eles são tão amigos."],
+["There were so many stars.","Havia tantas estrelas."]
+],
+"traps":[
+["It was a so beautiful day.","It was such a beautiful day.","\"Um dia tão bonito\" em inglês é such a + adjetivo + substantivo."],
+["He is such tall.","He is so tall.","Sem substantivo depois, use so."],
+["I was so tired that I fell asleep without to eat.","I was so tired that I fell asleep without eating.","Depois de without o verbo ganha -ing: without eating."]
+],
+"drills":[
+["The tape was ___ old that it almost broke.",["so","such","such a"]],
+["It was ___ a long day that I fell asleep on the bus.",["such","so","too"]],
+["She's ___ a wonderful singer.",["such","so","very"]],
+["They were ___ noisy neighbors that we moved out.",["such","so","such a"]],
+["I had ___ many questions that I didn't know where to start.",["so","such","very"]],
+["He was so nervous ___ his hands were shaking.",["that","than","what"]],
+["It's such ___ awful coffee place that nobody goes there.",["an","a","the"]],
+["The water was ___ cold that we got out at once.",["so","such","too much"]],
+["A: How was the concert? B: ___ incredible that I cried.",["So","Such","Such an"]],
+["It was such ___ that everybody started laughing.",["a surprise","surprised","surprising"]]
+]
+},
+"grammar":[
+{
+"name":"My teacher, who was born in Belém",
+"en":"Extra information goes between commas, with who for people, which for things and where for places. The sentence still works without it. Don't use that after a comma. Whose shows who something belongs to.",
+"pt":"É aquela informação a mais que a gente põe entre vírgulas, com que ou onde: Minha professora, que nasceu em Belém, nunca desistiu de mim. A informação entre vírgulas é um extra; se tirar, a frase continua de pé. Aqui who é para pessoas, which para coisas e where para lugares. Em português o que serve para tudo, mas em inglês that não entra depois da vírgula. Whose é o nosso cujo, muito mais usado que o cujo.",
+"table":[
+["My teacher, who was born in Belém, never gave up on me.","Minha professora, que nasceu em Belém, nunca desistiu de mim."],
+["The museum, which opens at ten, is free on Sundays.","O museu, que abre às dez, é de graça aos domingos."],
+["Recife, where I grew up, has beautiful bridges.","Recife, onde eu cresci, tem pontes lindas."],
+["My grandma, who is eighty, loves physics.","Minha avó, que tem oitenta anos, adora física."],
+["That night, which I'll never forget, we saw a shooting star.","Naquela noite, que nunca vou esquecer, vimos uma estrela cadente."],
+["Mr. Stone, whose class I loved, retired in June.","O Sr. Stone, cuja aula eu adorava, se aposentou em junho."],
+["In the end, we visited Ouro Preto, where he is buried.","No fim, visitamos Ouro Preto, onde ele está enterrado."]
+],
+"traps":[
+["My brother, that lives in Salvador, is a chemistry teacher.","My brother, who lives in Salvador, is a chemistry teacher.","Depois de vírgula não use that. Para pessoa, who."],
+["Ouro Preto, which I was born, is magnificent.","Ouro Preto, where I was born, is magnificent.","Para lugar onde algo acontece, é where."],
+["My uncle, who he builds rockets, is very shy.","My uncle, who builds rockets, is very shy.","O who já é o sujeito. Não repita he."]
+],
+"drills":[
+["Marie Silva, ___ taught me biology, moved to Curitiba.",["who","which","where"]],
+["The time capsule, ___ we buried in 2015, is under that tree.",["which","who","where"]],
+["The village ___ my father was born doesn't have a name on most maps.",["where","which","what"]],
+["My cousin, ___ dog can open doors, is coming to stay.",["whose","who","which"]],
+["The planetarium, ___ is near my school, has a new show about comets.",["which","where","who"]],
+["Dr. Nair, ___ hardly ever cries, was moved to tears.",["who","which","whose"]],
+["We slept in a tent on the hill, ___ you can see the whole sky.",["where","which","that"]],
+["I watched the eclipse with my dad, who ___ already seen two.",["had","was","did"]],
+["I still have the drawing ___ my little sister made for me.",["that","who","where"]],
+["My great-grandfather, who ___ drive a train, never learned to drive a car.",["could","can to","managed"]],
+["She told me ___ my eyes and make a wish.",["to close","close","closing"]],
+["Those ancient pyramids ___ been studied for centuries.",["have","are","did"]]
+],
+"change":[
+{
+"do":["Put the second sentence inside the first, between commas.","Coloque a segunda frase dentro da primeira, entre vírgulas."],
+"items":[
+["My aunt is a scientist. She lives in Brazil.",["My aunt, who lives in Brazil, is a scientist."]],
+["Carlos never gets scared. He loves horror movies.",["Carlos, who loves horror movies, never gets scared."]],
+["The statue is very old. It stands near the station.",["The statue, which stands near the station, is very old."]]
+]
+},
+{
+"do":["Do the same with where.","Faça o mesmo com where."],
+"items":[
+["Salvador is beautiful. I spent my childhood there.",["Salvador, where I spent my childhood, is beautiful."]],
+["The library is closed today. I usually study there.",["The library, where I usually study, is closed today."]],
+["My old school is a museum now. My parents met there.",["My old school, where my parents met, is a museum now."]]
+]
+}
+],
+"oral":{
+"do":["Put the first idea inside the second one, with who.","Coloque a primeira ideia dentro da segunda, com who."],
+"items":[
+["Julia is a nurse. She sings very well.","Julia, who is a nurse, sings very well.","A Julia, que é enfermeira, canta muito bem."],
+["Omar is my neighbor. He fixes rockets.","Omar, who is my neighbor, fixes rockets.","O Omar, que é meu vizinho, conserta foguetes."],
+["Sofia is ten. She loves physics.","Sofia, who is ten, loves physics.","A Sofia, que tem dez anos, adora física."],
+["Pedro is a poet. He hates mornings.","Pedro, who is a poet, hates mornings.","O Pedro, que é poeta, odeia a manhã."],
+["Helen is my aunt. She studies dragons in old books.","Helen, who is my aunt, studies dragons in old books.","A Helen, que é minha tia, estuda dragões em livros antigos."],
+["Marco is from Rio. He speaks three languages.","Marco, who is from Rio, speaks three languages.","O Marco, que é do Rio, fala três línguas."],
+["Ruth is ninety. She still dances.","Ruth, who is ninety, still dances.","A Ruth, que tem noventa anos, ainda dança."],
+["Victor is very tall. He played my dragon.","Victor, who is very tall, played my dragon.","O Victor, que é muito alto, fez o papel do meu dragão."]
+]
+}
+},
+{
+"name":"You'll be able to see it, but you'll have to wait",
+"en":"Can and must have no future form. Say will be able to for a future ability or possibility, and will have to for a future need. In the negative: won't be able to, won't have to.",
+"pt":"Em português juntamos vai poder e vai ter que sem pensar. Em inglês não existe will can nem will must, porque can e must não aceitam will. Entram os substitutos: will be able to (vai poder, vai conseguir) e will have to (vai ter que). Won't have to quer dizer não vai precisar. Na pergunta, o will vem primeiro: Will you be able to come?",
+"table":[
+["One day you'll be able to see it.","Um dia você vai poder ver."],
+["But you'll have to wait.","Mas vai ter que esperar."],
+["We won't be able to open the capsule until 2050.","Não vamos poder abrir a cápsula até 2050."],
+["You won't have to get up early.","Você não vai precisar acordar cedo."],
+["Will people be able to live on Mars?","Será que as pessoas vão conseguir morar em Marte?"],
+["Will I have to bring a telescope?","Vou ter que levar um telescópio?"],
+["She'll have to practice this technique for months.","Ela vai ter que treinar essa técnica por meses."]
+],
+"traps":[
+["Soon you will can predict it.","Soon you will be able to predict it.","Will e can não ficam juntos. Use will be able to."],
+["Tomorrow we will must leave early.","Tomorrow we will have to leave early.","Vai ter que é will have to."],
+["I won't able to go to the show.","I won't be able to go to the show.","Falta o be: will be able to."]
+],
+"drills":[
+["The comet comes back in seventy years. I ___ be able to see it twice.",["won't","don't","am not"]],
+["After this course, you'll be ___ to watch films without subtitles.",["able","can","could"]],
+["The museum is closed today, so we'll ___ to come back.",["have","must","need have"]],
+["In a few years, ___ cars be able to fly?",["will","do","are"]],
+["It's a once in a lifetime chance, so you'll have ___ quickly.",["to decide","decide","deciding"]],
+["A: Will you ___ able to help me bury the box? B: Sure.",["be","can","to be"]],
+["My exams finish on Friday. After that, I won't ___ to study for weeks.",["have","must","having"]],
+["The scientist, ___ team built the rocket, couldn't watch the launch.",["whose","who","which"]],
+["I looked through the telescope and managed ___ the rings.",["to see","seeing","see"]],
+["This is a special moment. You'd better ___ a note of it.",["make","to make","making"]],
+["We can't see the stars now, but we'll be able to when the clouds ___.",["go away","will go away","going away"]],
+["The lights of the city are so bright that you ___ see the sky at night.",["can't","don't can","aren't able"]]
+],
+"change":[
+{
+"do":["Put it in the future with will.","Passe para o futuro com will."],
+"items":[
+["I can't sleep.",["I won't be able to sleep.","I will not be able to sleep."]],
+["He must study harder.",["He will have to study harder.","He'll have to study harder."]],
+["We can visit the lab.",["We will be able to visit the lab.","We'll be able to visit the lab."]]
+]
+},
+{
+"do":["Make it a question about the future.","Faça uma pergunta no futuro."],
+"items":[
+["You'll be able to come.",["Will you be able to come?"]],
+["We'll have to pay.",["Will we have to pay?"]],
+["They'll be able to repeat the experiment.",["Will they be able to repeat the experiment?"]]
+]
+}
+],
+"oral":{
+"do":["Say not now, later: Not yet, but I'll be able to ... soon.","Diga que ainda não: Not yet, but I'll be able to ... soon."],
+"items":[
+["Can you drive?","Not yet, but I'll be able to drive soon.","Ainda não, mas logo vou poder dirigir."],
+["Can you vote?","Not yet, but I'll be able to vote soon.","Ainda não, mas logo vou poder votar."],
+["Can you play that song?","Not yet, but I'll be able to play it soon.","Ainda não, mas logo vou conseguir tocar."],
+["Can you walk without help?","Not yet, but I'll be able to walk soon.","Ainda não, mas logo vou conseguir andar."],
+["Can you read Japanese?","Not yet, but I'll be able to read it soon.","Ainda não, mas logo vou conseguir ler."],
+["Can you visit us?","Not yet, but I'll be able to visit you soon.","Ainda não, mas logo vou poder visitar vocês."],
+["Can you solve the puzzle?","Not yet, but I'll be able to solve it soon.","Ainda não, mas logo vou conseguir resolver."],
+["Can you make a pudding?","Not yet, but I'll be able to make one soon.","Ainda não, mas logo vou saber fazer."]
+]
+}
+}
+],
+"sound":{
+"name":"Pauses change the meaning",
+"en":"A short stop can change who you are talking to and what you mean. Listen for the pause and the voice.",
+"pt":"Onde você para muda o sentido. Let's eat, Grandma é um convite; sem a pausa, a avó vira o almoço. Faça uma paradinha de verdade na vírgula e no ponto. No ponto, a voz desce. Ler sem respirar, tudo junto, confunde quem ouve.",
+"pairs":[
+["Let's eat, Grandma.","Let's eat Grandma."],
+["No, wait.","No wait."],
+["I know, Leo.","I know Leo."],
+["I'm sorry, I love you.","I'm sorry I love you."],
+["Don't stop.","Don't. Stop."],
+["Call me, Arthur.","Call me Arthur."]
+],
+"say":["No, wait.","Well. Not today.","Honestly, I don't know.","I'm sorry. I really am.","Wait, don't go yet. Sit down, and tell me everything."],
+"styles":["pause","pause"]
+},
+"story":{
+"title":"Story of the week: thank you, a little late",
+"text":[
+["Ingrid is a retired nurse from Sweden. This is her story, and she says it still takes her breath away.","A Ingrid é uma enfermeira aposentada da Suécia. Esta é a história dela, e ela diz que até hoje perde o fôlego."],
+["When she was ten, she was so shy that she could hardly say her own name. A music teacher, Mrs. Berg, let her sing alone after class. The other children were not allowed in, so there was no one to laugh.","Aos dez anos, ela era tão tímida que mal conseguia dizer o próprio nome. Uma professora de música, a Sra. Berg, deixava que ela cantasse sozinha depois da aula. As outras crianças não podiam entrar, então não havia ninguém para rir."],
+["Those afternoons gave her courage for the rest of her life. But she moved away and never said goodbye or thank you.","Aquelas tardes deram a ela coragem para o resto da vida. Mas ela se mudou e nunca se despediu nem agradeceu."],
+["She regretted it for fifty years. Last winter she finally wrote a letter. She felt so silly that she almost threw it away.","Ela se arrependeu disso durante cinquenta anos. No inverno passado, finalmente escreveu uma carta. Ela se sentiu tão boba que quase jogou a carta fora."],
+["Mrs. Berg's daughter answered. Her mother was ninety-four, and she remembered the girl very well. \"She says you sang awfully.\"","A filha da Sra. Berg respondeu. A mãe tinha noventa e quatro anos e se lembrava muito bem da menina. \"Ela diz que você cantava muito mal.\""],
+["In the envelope there was a small tape. For half a century, Mrs. Berg had kept it next to her bed. Ingrid listened to it once. Her voice was horrible, and it was such a joy to hear it.","No envelope havia uma fitinha. Durante meio século, a Sra. Berg a tinha guardado ao lado da cama. A Ingrid ouviu uma vez. A voz dela era horrível, e foi uma alegria tão grande ouvir aquilo."]
+],
+"quiz":[
+["What was Ingrid like at ten?",["Very shy","Very confident","Very lazy"],"Como era a Ingrid aos dez anos?"],
+["What had she never done?",["Thanked her teacher","Sung in front of anyone","Visited Sweden again"],"O que ela nunca tinha feito?"],
+["Who answered the letter?",["The teacher's daughter","The teacher's husband","A nurse"],"Quem respondeu a carta?"],
+["What had Mrs. Berg kept?",["A recording of Ingrid","An old school photo","Ingrid's first letter"],"O que a Sra. Berg tinha guardado?"]
+]
+},
+"listening":[
+{
+"kind":"guided tour",
+"title":"Opened much too early",
+"intro":["A museum guide shows visitors a box that a school filled many years ago. One visitor looks at it very closely. Find out why.","Uma guia de museu mostra aos visitantes uma caixa que uma escola encheu há muitos anos. Um visitante olha muito de perto. Descubra por quê."],
+"people":{"Guide":"maya","Walter":"walter"},
+"before":[
+["time capsule","cápsula do tempo"],
+["bury","enterrar"],
+["predict","prever"],
+["drawing","desenho"],
+["remain","continuar, ficar"]
+],
+"lines":[
+["Guide","And this, everybody, is our time capsule, which came from Harbor Street School.","E esta, pessoal, é a nossa cápsula do tempo, que veio da escola da Harbor Street."],
+["Guide","The children buried it in 1973, and it was supposed to remain closed for a hundred years.","As crianças enterraram em 1973, e era para ficar fechada por cem anos."],
+["Walter","A hundred? It's open.","Cem? Está aberta."],
+["Guide","Yes. Last spring a man who was repairing a water pipe hit it with his machine.","Está. Na última primavera, um homem que consertava um cano acertou a caixa com a máquina."],
+["Guide","So we're reading it about fifty years early. Please don't tell the children.","Então estamos lendo uns cinquenta anos antes da hora. Por favor, não contem para as crianças."],
+["Walter","The children have gray hair by now.","As crianças já estão de cabelo branco."],
+["Guide","True. Inside, there's a newspaper, a can of peas, which we haven't opened, and some drawings.","É verdade. Dentro tem um jornal, uma lata de ervilha, que não abrimos, e alguns desenhos."],
+["Guide","The teacher asked them to predict the future. This girl drew people who live under the sea.","A professora pediu para eles preverem o futuro. Esta menina desenhou gente morando no fundo do mar."],
+["Guide","This boy thought that one day we'll be able to eat a whole dinner in one pill.","Este menino achava que um dia a gente vai conseguir comer um jantar inteiro numa pílula."],
+["Walter","I hope not. What's that one, with wings?","Tomara que não. O que é aquele ali, com asas?"],
+["Guide","That's my favorite. It's a flying bus. Look, the passengers are waving out of the windows.","É o meu favorito. É um ônibus voador. Olha, os passageiros dando tchau nas janelas."],
+["Walter","The driver has a mustache.","O motorista tem bigode."],
+["Guide","He does! Good eyes.","Tem! Que olho bom."],
+["Walter","Can you hold it up to the light? And the number on the front, is it twelve?","Pode levantar contra a luz? E o número na frente, é doze?"],
+["Guide","It's twelve. How did you know that?","É doze. Como o senhor sabia?"],
+["Walter","It's my dad's mustache. I drew that.","É o bigode do meu pai. Fui eu que desenhei."],
+["Guide","You're joking.","O senhor está brincando."],
+["Walter","Turn it over. It should say Walter Quinn, age ten.","Vira do outro lado. Deve estar escrito Walter Quinn, dez anos."],
+["Guide","Walter Quinn, age ten. And there's a sentence. When I'm big, I'll fly this bus to the moon.","Walter Quinn, dez anos. E tem uma frase: quando eu for grande, vou voar neste ônibus até a lua."],
+["Walter","Huh.","Hum."],
+["Guide","Do you, um, do anything with buses?","O senhor, hum, trabalha com ônibus?"],
+["Walter","I've driven the number twelve for a very long time. It doesn't get far off the ground.","Dirijo o número doze há muito tempo. Ele não sai muito do chão."],
+["Guide","That's amazing. Are you all right?","Que incrível. O senhor está bem?"],
+["Walter","I'm fine. I'd forgotten that boy. He was so sure.","Estou. Eu tinha esquecido aquele menino. Ele tinha tanta certeza."],
+["Guide","Did you ever want to fly, later on?","O senhor quis voar, mais tarde?"],
+["Walter","I did. I could drive anything, but I couldn't pay for flying lessons.","Quis. Eu sabia dirigir qualquer coisa, mas não tinha como pagar aulas de voo."],
+["Guide","We're going to close the box again in June. You'll have to wait a while to see it.","Vamos fechar a caixa de novo em junho. O senhor vai ter que esperar um bom tempo para ver."],
+["Walter","Can I put something in first? A bus ticket. And a note for the next kid.","Posso botar uma coisa antes? Uma passagem de ônibus. E um bilhete para a próxima criança."],
+["Walter","It'll say, the bus doesn't fly yet. Keep working on it.","Vai estar escrito: o ônibus ainda não voa. Continue tentando."]
+],
+"gist":[
+["Why is Walter so interested in one drawing?",["He made it himself as a child.","His father made it for his class.","It shows the bus that he drives now."],"Por que o Walter se interessa tanto por um desenho?"],
+["How does Walter feel after reading the sentence?",["Moved by the child that he was","Angry that the box was opened","Sorry that he became a driver"],"Como o Walter se sente depois de ler a frase?"]
+],
+"detail":[
+["Why is the box open so soon?",["A workman hit it by accident.","The children asked to see it.","The museum wanted to show it."],"Por que a caixa foi aberta tão cedo?",0,4],
+["What has nobody opened?",["A can of peas","A newspaper","A letter"],"O que ninguém abriu?",5,7],
+["What did one boy predict?",["A meal in a single pill","Houses under the sea","A trip to the moon by car"],"O que um menino previu?",7,9],
+["Whose mustache did Walter draw on the driver?",["His father's","His own","His teacher's"],"De quem era o bigode que o Walter desenhou no motorista?",10,15],
+["What did the ten-year-old Walter want to do?",["Fly the bus to the moon","Repair buses for his town","Drive the number twelve"],"O que o Walter de dez anos queria fazer?",17,19],
+["What does Walter want to do before the box is closed?",["Add a ticket and a message","Take his old drawing home","Paint new wings on the bus"],"O que o Walter quer fazer antes de fecharem a caixa?",26,28]
+],
+"catch":[
+[1,"was supposed to"],
+[8,"be able to"],
+[15,"drew that"],
+[17,"Turn it over"],
+[23,"I'd forgotten"],
+[28,"It'll say"]
+],
+"fast":[
+[8,"be able to","bi-êi-bou-tu","Be e able se ligam, e o l de able soa quase como u."],
+[17,"Turn it over","târ-ni-tôu-ver","O n de turn liga em it, e o t entre vogais fica rápido."],
+[26,"have to","héf-ta","Have to sai como uma palavra, com som de f."]
+],
+"talk":[
+["What would you put in a time capsule?","O que você colocaria numa cápsula do tempo?","I'd put in a photo of my street, because it will change a lot. I'd also add my old phone and a letter to the person who opens it, with a few questions about their life.","Eu colocaria uma foto da minha rua, porque ela vai mudar muito. Também poria meu celular velho e uma carta para quem abrir, com algumas perguntas sobre a vida da pessoa."],
+["What did you want to be when you were ten? Do you still want it?","O que você queria ser aos dez anos? Ainda quer?","When I was ten, I wanted to be a vet, because I loved my dog. Now I'm studying design. I don't regret it, but I still stop to talk to every dog on the street.","Aos dez anos eu queria ser veterinário(a), porque adorava meu cachorro. Hoje estudo design. Não me arrependo, mas ainda paro para conversar com todo cachorro na rua."]
+]
+},
+{
+"kind":"lecture",
+"title":"Why a smell takes you back",
+"intro":["Dr. Priya Nair gives a short talk to a room of teenagers about memory. Find out what she asks them to try, and what surprised her once.","A doutora Priya Nair dá uma palestra curta sobre memória para uma sala de adolescentes. Descubra o que ela pede para eles testarem, e o que a surpreendeu um dia."],
+"people":{"Dr. Nair":"priya"},
+"before":[
+["memory","memória, lembrança"],
+["smell","cheiro"],
+["brain","cérebro"],
+["feelings","sentimentos"],
+["method","método"]
+],
+"lines":[
+["Dr. Nair","Hello, everyone. I'm a doctor, so you're expecting something serious. Instead, I want you to close your eyes.","Olá, pessoal. Sou médica, então vocês esperam algo sério. Em vez disso, quero que fechem os olhos."],
+["Dr. Nair","Yes, you too, in the back. Now think of the smell of your first school.","Sim, você também, aí no fundo. Agora pensem no cheiro da primeira escola de vocês."],
+["Dr. Nair","Wait a few seconds. Did something else arrive with it? A face, a hallway, a teacher who shouted?","Esperem uns segundos. Veio mais alguma coisa junto? Um rosto, um corredor, um professor que gritava?"],
+["Dr. Nair","You didn't ask for those. They came for free. So why does that happen?","Vocês não pediram por essas coisas. Vieram de brinde. Então por que isso acontece?"],
+["Dr. Nair","Your nose has a very short road into your brain.","O nariz tem um caminho muito curto até o cérebro."],
+["Dr. Nair","It goes almost straight to the parts which work with feelings and memories.","Ele vai quase direto para as partes que lidam com sentimentos e memórias."],
+["Dr. Nair","What you see and hear has to make more stops on the way.","O que a gente vê e ouve precisa fazer mais paradas no caminho."],
+["Dr. Nair","Songs are powerful too, for another reason. You hear them again and again, usually when you're feeling something.","Músicas também têm força, por outro motivo. A gente escuta várias vezes, em geral quando está sentindo algo."],
+["Dr. Nair","People often remember the music from their teenage years best. So be careful what you listen to.","Muita gente lembra melhor a música da adolescência. Então cuidado com o que vocês escutam."],
+["Dr. Nair","You'll have to live with it.","Vocês vão ter que conviver com ela."],
+["Dr. Nair","But here's the strange part. A memory isn't a video which stays the same.","Mas aqui vem a parte estranha. Uma lembrança não é um vídeo que fica igual."],
+["Dr. Nair","Every time you bring it back, you build it again, and you can change small things without noticing.","Toda vez que a gente traz a lembrança de volta, monta tudo de novo, e pode mudar detalhes sem perceber."],
+["Dr. Nair","I grew up in India, and there was a sweet smell which always meant my grandmother.","Eu cresci na Índia, e havia um cheiro doce que sempre significava a minha avó."],
+["Dr. Nair","For thirty years I told people it was her perfume. It was very romantic.","Por trinta anos eu disse às pessoas que era o perfume dela. Era muito romântico."],
+["Dr. Nair","Then my mother laughed and said, she never had any perfume. That was her mosquito cream.","Aí minha mãe riu e disse: ela nunca teve perfume nenhum. Era o creme contra mosquito."],
+["Dr. Nair","The feeling was true. My explanation was completely wrong.","O sentimento era verdadeiro. Minha explicação estava totalmente errada."],
+["Dr. Nair","Now here's something you can try tonight. It isn't a serious scientific method, but it's fun.","Agora uma coisa que vocês podem testar hoje à noite. Não é um método científico sério, mas é divertido."],
+["Dr. Nair","Choose a smell that you don't usually notice. An orange, some soap, a new pencil.","Escolham um cheiro em que vocês não costumam reparar. Uma laranja, um sabonete, um lápis novo."],
+["Dr. Nair","Smell it while you're doing something you'd like to remember, such as laughing with a friend.","Sintam o cheiro enquanto fazem algo que querem lembrar, como rir com um amigo."],
+["Dr. Nair","Then leave it alone for a month. After that, smell it again and see what comes back.","Depois deixem quieto por um mês. Então cheirem de novo e vejam o que volta."],
+["Dr. Nair","If nothing happens, you'll have to tell me. If something does happen, call your friend.","Se nada acontecer, vão ter que me contar. Se acontecer alguma coisa, liguem para o amigo."],
+["Dr. Nair","And please don't choose mosquito cream.","E por favor, não escolham creme contra mosquito."]
+],
+"gist":[
+["What is the talk mainly about?",["How smells and songs bring back memories","How doctors repair the memory of old people","How students can remember more for tests"],"Sobre o que é a palestra, principalmente?"],
+["What does the doctor's own story show?",["A memory can feel real and still have mistakes.","Grandmothers remember smells better than children.","People forget every smell after thirty years."],"O que a história da própria médica mostra?"]
+],
+"detail":[
+["What does she ask the students to think of?",["The smell of their first school","The face of their first teacher","A song from their first school"],"Em que ela pede para os alunos pensarem?",0,3],
+["Why are smells so strong for memory?",["They reach the feeling parts of the brain quickly.","They make more stops than pictures and sounds.","The nose can remember things without the brain."],"Por que os cheiros são tão fortes para a memória?",4,6],
+["Which music do people often remember best?",["The music from when they were teenagers","The music their parents used to play","The music they heard only once"],"Que música as pessoas costumam lembrar melhor?",7,9],
+["What can happen when you remember something?",["Some details can change.","The memory gets deleted.","Nothing in it can change."],"O que pode acontecer quando a gente lembra de algo?",10,11],
+["What was the smell of her grandmother really?",["A cream against insects","An expensive perfume","A soap with oranges"],"O que era de verdade o cheiro da avó dela?",12,15],
+["What should the students do a month later?",["Smell the same thing again","Write down the whole day","Send her the thing they chose"],"O que os alunos devem fazer um mês depois?",17,21]
+],
+"catch":[
+[2,"with it"],
+[3,"ask for those"],
+[9,"have to"],
+[11,"bring it back"],
+[14,"had any"],
+[19,"leave it alone"]
+],
+"fast":[
+[6,"has to","hés-tu","Has to soa com s, não com z, por causa do t que vem depois."],
+[11,"bring it back","bri-ngit-bék","O som nasal no fim de bring se liga em it, sem um g forte, e o t fica preso antes do b."],
+[17,"that you","dhé-tchu","O t de that com o y de you vira um som de tch."]
+],
+"talk":[
+["Is there a smell or a song that takes you back? Where does it take you?","Tem algum cheiro ou música que te leva de volta? Para onde?","The smell of coffee in the morning takes me to my grandparents' house in Belo Horizonte. I was about six. I can see the yellow kitchen and hear my grandfather singing, very badly.","O cheiro de café de manhã me leva para a casa dos meus avós em Belo Horizonte. Eu tinha uns seis anos. Vejo a cozinha amarela e ouço meu avô cantando, muito mal."],
+["Do you and your family remember the same things in different ways?","Você e sua família lembram das mesmas coisas de jeitos diferentes?","Yes, all the time. I say that my brother broke the window with a ball. He says it was me, and my mom says it was the wind. We'll never know, but we still argue about it.","Sim, o tempo todo. Eu digo que meu irmão quebrou a janela com a bola. Ele diz que fui eu, e minha mãe diz que foi o vento. Nunca vamos saber, mas ainda discutimos."]
+]
+}
+],
+"reading":{
+"kind":"biography",
+"title":"The girl who drew on flour sacks",
+"voice":"grace",
+"text":[
+["Dalva Moreira, who was born in 1941 in a village in the north of Brazil, saw her first telescope when she was nineteen. By then she had been studying the sky for twelve years.","Dalva Moreira, que nasceu em 1941 num povoado no Norte do Brasil, viu um telescópio pela primeira vez aos dezenove anos. A essa altura, já estudava o céu havia doze."],
+["Her village had no electricity, so the nights were completely black. Her mother, Celina, who washed clothes for richer families, used to work in the yard until very late. Dalva sat beside her and asked questions. Why did that star move? Why was that one red? Celina, who couldn't read, gave the same answer every time: \"Look again tomorrow and tell me.\"","O povoado não tinha luz elétrica, então as noites eram completamente escuras. A mãe, Celina, que lavava roupa para famílias mais ricas, costumava trabalhar no quintal até muito tarde. Dalva se sentava ao lado dela e fazia perguntas. Por que aquela estrela se movia? Por que aquela era vermelha? Celina, que não sabia ler, dava sempre a mesma resposta: \"Olhe de novo amanhã e me conte.\""],
+["So Dalva looked again. There was no money for paper, but there were empty flour sacks from the bakery. She cut them open and drew the sky on them with burnt wood, one sack for each month, with a small dot for every star. When a light was in a new place, she added the date.","Então Dalva olhava de novo. Não havia dinheiro para papel, mas havia sacos de farinha vazios da padaria. Ela os abria e desenhava o céu neles com carvão, um saco para cada mês, com um pontinho para cada estrela. Quando uma luz aparecia num lugar novo, ela anotava a data."],
+["A new teacher, who had come from the city, saw the sacks drying after a storm and thought they were old maps. When she understood who had made them, she lent Dalva her only science book. Later she wrote to an observatory. The answer took a year to arrive, and it offered Dalva a job: cleaning.","Uma professora nova, que tinha vindo da cidade, viu os sacos secando depois de um temporal e achou que eram mapas antigos. Quando entendeu quem os tinha feito, emprestou a Dalva seu único livro de ciências. Mais tarde, escreveu para um observatório. A resposta levou um ano para chegar e oferecia um emprego a Dalva: na limpeza."],
+["She took it. For six years she cleaned floors during the day and studied at night. The astronomers, who at first hardly noticed her, began to ask her opinion about their photographs. She remembered the sky so well that she could see at once when something in a picture was new.","Ela aceitou. Durante seis anos, limpou o chão de dia e estudou à noite. Os astrônomos, que no começo mal a notavam, passaram a pedir sua opinião sobre as fotografias. Ela se lembrava tão bem do céu que via na hora quando havia algo novo numa foto."],
+["In 1979, when she was finally an astronomer herself, she noticed a faint spot that shouldn't have been there. It was a small comet. Her colleagues gave it a long number. Dalva gave it a name, Celina, and she used it so often that the others gave up and used it too.","Em 1979, quando finalmente já era astrônoma, ela notou uma manchinha fraca que não deveria estar ali. Era um pequeno cometa. Os colegas deram a ele um número comprido. Dalva lhe deu um nome, Celina, e o usou tanto que os outros desistiram e passaram a usar também."],
+["Her mother had died two years before. \"She never saw it,\" Dalva said in an interview. \"But she's the reason I kept looking. She didn't know the answers, and she never pretended that she did.\"","A mãe tinha morrido dois anos antes. \"Ela nunca o viu\", disse Dalva numa entrevista. \"Mas foi por causa dela que continuei olhando. Ela não sabia as respostas e nunca fingiu que sabia.\""],
+["The comet will return in 2058. Dalva, who knew that she would not be there, prepared for it. She left a box at her village school, which now has her name. In it there is one of the flour sacks and a letter to the children.","O cometa vai voltar em 2058. Dalva, que sabia que não estaria lá, se preparou para isso. Ela deixou uma caixa na escola do povoado, que hoje leva seu nome. Dentro há um dos sacos de farinha e uma carta para as crianças."],
+["\"You will be able to see her without a telescope if the night is very dark,\" the letter says. \"You will have to stay up late, so tell your parents that I said it was all right. And if you see something that I didn't, don't write to me. Draw it.\"","\"Vocês vão conseguir vê-la sem telescópio se a noite estiver bem escura\", diz a carta. \"Vão ter que ficar acordados até tarde, então avisem seus pais que eu disse que pode. E se virem alguma coisa que eu não vi, não escrevam para mim. Desenhem.\""]
+],
+"before":[
+["telescope","telescópio"],
+["flour sacks","sacos de farinha"],
+["burnt wood","carvão, madeira queimada"],
+["observatory","observatório"],
+["comet","cometa"],
+["pretended","fingiu"]
+],
+"gist":[
+["What is this biography about?",["A poor girl who became an astronomer","A teacher who opened an observatory","A mother who wrote books about stars"],"Sobre o que é esta biografia?"],
+["What helped Dalva most, in her own words?",["A mother who made her go on watching","A teacher who bought her a telescope","A job that paid her very good money"],"O que mais ajudou Dalva, segundo ela mesma?"]
+],
+"detail":[
+["Why was it easy to see the stars from Dalva's village?",["There were no electric lights.","There were never any clouds.","The houses were on a high hill."],"Por que era fácil ver as estrelas no povoado de Dalva?",1],
+["What did Celina do when her daughter asked about the sky?",["She sent her to find out by watching.","She explained what she had read.","She told her to stop asking and sleep."],"O que Celina fazia quando a filha perguntava sobre o céu?",1],
+["Why did Dalva draw on sacks?",["Her family couldn't buy paper.","Her teacher asked her to do it.","They lasted longer in the rain."],"Por que Dalva desenhava em sacos?",2],
+["What was the first job that the observatory gave her?",["One that had nothing to do with studying stars","One as a helper who took the photographs","One as a teacher of science for children"],"Qual foi o primeiro emprego que o observatório deu a ela?",3],
+["Why did the astronomers start to ask what she thought?",["She could quickly find changes in the sky.","She had written a book about the planets.","She took better photographs than they did."],"Por que os astrônomos começaram a pedir a opinião dela?",4],
+["What happened to the name Celina?",["The other scientists finally accepted it.","The other scientists changed it to a number.","It was chosen by Celina before she died."],"O que aconteceu com o nome Celina?",5],
+["What does Dalva ask the children of the future to do?",["Put on paper what they discover","Send her letters about the comet","Stay at home and go to bed early"],"O que Dalva pede às crianças do futuro?",8]
+],
+"truth":[
+["Dalva was already watching the sky when she was seven.","Dalva já observava o céu aos sete anos.","true","Aos dezenove, ela já estudava o céu havia doze anos."],
+["Celina was able to see the comet with her daughter.","Celina conseguiu ver o cometa com a filha.","false","Ela morreu dois anos antes da descoberta."],
+["Dalva had children of her own.","Dalva teve filhos.","not said","O texto não fala sobre isso."],
+["The school in the village is named after Dalva today.","Hoje a escola do povoado leva o nome de Dalva.","true","A escola agora tem o nome dela."],
+["Dalva expected to see the comet again in 2058.","Dalva esperava ver o cometa de novo em 2058.","false","Ela sabia que não estaria lá."]
+],
+"guess":[
+["used to",1,["often did in the past","wanted to do one day","never liked to do"]],
+["lent",3,["let her have for a time","sold at a low price","read aloud to her"]],
+["faint",5,["hard to see","very bright","perfectly round"]],
+["stay up",8,["not go to bed","stand on a chair","wake up early"]]
+],
+"talk":[
+["Who encouraged you to be curious when you were a child?","Quem incentivou sua curiosidade quando você era criança?","My uncle, who drives a truck, always brought me stones from different places. He didn't know much about them, but we looked them up together. I still have the box under my bed.","Meu tio, que é caminhoneiro, sempre me trazia pedras de lugares diferentes. Ele não sabia muito sobre elas, mas a gente pesquisava junto. Ainda guardo a caixa embaixo da cama."],
+["What do you think people will be able to do in 2058?","O que você acha que as pessoas vão conseguir fazer em 2058?","I think doctors will be able to cure many illnesses, and people won't have to work five days a week. But they'll still have to wash the dishes. I don't believe anybody will solve that.","Acho que os médicos vão conseguir curar muitas doenças, e as pessoas não vão precisar trabalhar cinco dias por semana. Mas ainda vão ter que lavar louça. Não acredito que alguém resolva isso."]
+]
+},
+"writing":{
+"kind":"speech",
+"title":["One minute at the end of the course","Um minuto no fim do curso"],
+"situation":["It is the last night of an evening computer course. Sônia, who is fifty-two, gives a short speech to the class.","É a última noite de um curso noturno de informática. A Sônia, de cinquenta e dois anos, faz um pequeno discurso para a turma."],
+"model":[
+["Greet the audience and start with something honest.","Cumprimente o público e comece com algo sincero.","Good evening, everyone. I was asked to speak for one minute, which is exactly how long it took me to find the power button on the first day."],
+["Tell one moment you will remember.","Conte um momento que você vai lembrar.","The moment I'll never forget is from March. Our teacher, who never lost her patience, helped me make my first video call to my son in Japan. When I saw his face, I burst out crying."],
+["Say what changed from then on.","Diga o que mudou a partir dali.","From then on, I wasn't afraid of the computer. Well, except for the printer."],
+["Share one hope for the future.","Divida uma esperança para o futuro.","My hope is that we'll be able to keep in touch. We'll have to practice, so please answer my messages."],
+["Thank people and finish.","Agradeça e encerre.","Thank you, all of you. You made this course a happy place."]
+],
+"modelPt":"Boa noite a todos. Me pediram para falar por um minuto, que é exatamente o tempo que levei para achar o botão de ligar no primeiro dia. O momento que nunca vou esquecer é de março. Nossa professora, que nunca perdeu a paciência, me ajudou a fazer a minha primeira chamada de vídeo com meu filho no Japão. Quando vi o rosto dele, caí no choro. A partir daí, não tive mais medo do computador. Bem, menos da impressora. Minha esperança é que a gente consiga manter contato. Vamos ter que praticar, então respondam às minhas mensagens, por favor. Obrigada a todos. Vocês fizeram deste curso um lugar feliz.",
+"phrases":[
+["Good evening, everyone.","Boa noite a todos."],
+["The moment I'll never forget is...","O momento que nunca vou esquecer é..."],
+["..., who..., helped me to...","..., que..., me ajudou a..."],
+["From then on, ...","A partir daí, ..."],
+["It brings back...","Isso me traz lembranças de..."],
+["I hope we'll be able to...","Espero que a gente consiga..."],
+["We'll have to... so that...","Vamos ter que... para que..."],
+["Thank you, all of you.","Obrigado(a) a todos."]
+],
+"correct":[
+["My teacher, that lives near me, is retiring.",["My teacher, who lives near me, is retiring."],"Depois de vírgula, para pessoas, use who, e não that."],
+["Next year we will can visit each other.",["Next year we will be able to visit each other.","Next year we'll be able to visit each other.","Next year we can visit each other."],"Dois modais não andam juntos: will be able to."],
+["You will must practice every week.",["You will have to practice every week.","You'll have to practice every week.","You must practice every week.","You have to practice every week."],"Will must não existe: use will have to."],
+["I'll always remember of this class.",["I'll always remember this class.","I will always remember this class."],"Remember não pede of."],
+["This song remembers me my first day.",["This song reminds me of my first day.","This song reminded me of my first day.","This song takes me back to my first day.","This song brings back my first day.","This song makes me remember my first day."],"Remember é lembrar de algo. Fazer alguém lembrar é remind someone of."],
+["I will miss of you all.",["I will miss you all.","I will miss all of you.","I'll miss you all.","I'll miss all of you.","I'll miss every one of you."],"Miss não leva of antes de you."]
+],
+"change":[
+{
+"do":["Put the extra information in the middle, with who, which or where.","Coloque a informação extra no meio, com who, which ou where."],
+"items":[
+["Mr. Young taught us history. He is from Salvador.",["Mr. Young, who is from Salvador, taught us history.","Mr. Young, who taught us history, is from Salvador."]],
+["Our classroom was very small. It had one window.",["Our classroom, which had one window, was very small.","Our classroom, which was very small, had one window."]],
+["The library is closing. We studied there.",["The library, where we studied, is closing."]]
+]
+},
+{
+"do":["Put it in the future with will be able to or will have to.","Passe para o futuro com will be able to ou will have to."],
+"items":[
+["I can read books in English.",["I will be able to read books in English."]],
+["We have to say goodbye.",["We will have to say goodbye."]],
+["She can't come to the party.",["She won't be able to come to the party.","She will not be able to come to the party."]]
+]
+}
+],
+"plan":[
+["Who is listening to you?","Quem está ouvindo você?"],
+["Which single moment do you remember best? What did you see and feel?","De qual momento você se lembra melhor? O que viu e sentiu?"],
+["What changed for you after that?","O que mudou para você depois disso?"],
+["What do you hope for yourself or for the group?","O que você espera para si ou para o grupo?"]
+],
+"task":["Write a one-minute speech for the end of a school year, a course or a season in a team: one moment you will remember and one hope.","Escreva um discurso de um minuto para o fim de um ano letivo, de um curso ou de uma temporada num time: um momento que você vai lembrar e uma esperança."],
+"length":[90,130],
+"use":["never forget","who","From then on","will","Thank you"],
+"check":[
+["Does it take about one minute to read aloud?","Leva mais ou menos um minuto para ler em voz alta?"],
+["Did you tell one moment with details, and not a list?","Você contou um momento com detalhes, e não uma lista?"],
+["Is there a comma before and after the extra who or which part?","Há vírgula antes e depois do trecho extra com who ou which?"],
+["Is it will be able to and will have to, never will can?","É will be able to e will have to, nunca will can?"],
+["Are your sentences short enough to say in one breath?","As frases são curtas para dizer num fôlego só?"]
+],
+"sample":"Hello, everybody!\n\nI'm Tom, and I'm the worst singer in this school, so relax, this is only a speech.\n\nThe moment I'll never forget happened at the science fair. Our rocket, which we had built from two bottles, didn't move at all. We waited, we counted again, and Anna began to leave. Then it suddenly flew over the gym and landed on the principal's car. It was spectacular! From then on, people called us the astronauts.\n\nNext year we'll be in different classes, and some of us will have to take two buses to meet. I hope we'll still do it.\n\nThank you to Mr. Carter, who didn't shout, and to all of you. I'll miss you.",
+"samplePt":"Olá, pessoal!\n\nEu sou o Tom e sou o pior cantor desta escola, então relaxem, é só um discurso.\n\nO momento que nunca vou esquecer aconteceu na feira de ciências. Nosso foguete, que tínhamos feito com duas garrafas, nem se mexeu. Esperamos, contamos de novo, e a Anna começou a ir embora. Aí ele de repente voou por cima do ginásio e aterrissou no carro do diretor. Foi espetacular! A partir daí, passaram a chamar a gente de astronautas.\n\nNo ano que vem vamos estar em turmas diferentes, e alguns de nós vão ter que pegar dois ônibus para se ver. Espero que a gente faça isso mesmo assim.\n\nObrigado ao professor Carter, que não gritou, e a todos vocês. Vou sentir a sua falta."
+},
+"conversations":[
+{
+"title":["The time capsule","A cápsula do tempo"],
+"partner":"arthur",
+"name":"Arthur",
+"place":["It's late at a museum. An old man stands next to you by an empty time capsule.","Fim do dia num museu. Um senhor está ao seu lado diante de uma cápsula do tempo vazia."],
+"goal":["Say what you'd put inside and talk about the future.","Diga o que colocaria dentro e converse sobre o futuro."],
+"turns":[
+["They're filling this capsule next month. What would you put in it?","Vão encher esta cápsula no mês que vem. O que você colocaria?",["Choose one thing.","Escolha uma coisa."],"I think I'd put a family photo in it.","Acho que colocaria uma foto da família."],
+["Interesting. And why that, out of everything in the world?","Interessante. E por que isso, entre tudo o que há no mundo?",["Explain your choice.","Explique a escolha."],"Because people will be able to see how we really lived.","Porque as pessoas vão poder ver como a gente vivia de verdade."],
+["They won't open it for fifty years. What do you think people will be able to do by then?","Só vão abrir daqui a cinquenta anos. O que as pessoas vão poder fazer até lá?",["Make a prediction.","Faça uma previsão."],"Maybe they'll be able to travel to Mars on vacation.","Talvez possam passar férias em Marte."],
+["Could be. And what do you think they'll have to do without?","Pode ser. E sem o que você acha que vão ter que viver?",["Predict something we'll lose or change.","Preveja algo que vamos perder ou mudar."],"They might have to live with much less water.","Talvez tenham que viver com bem menos água."],
+["I once put something away for a long time. It was a song. Do you save old things?","Uma vez guardei algo por muito tempo. Era uma canção. Você guarda coisas antigas?",["Answer and mention something you've kept.","Responda e cite algo que você guardou."],"Yes, I've still got a bus ticket from my first trip alone.","Guardo, ainda tenho a passagem da primeira viagem que fiz por conta própria."],
+["I see. And would you write a letter for the capsule, too?","Entendi. E você escreveria também uma carta para a cápsula?",["Answer and say what you'd write, or why not.","Responda e diga o que escreveria, ou por que não."],"Yes. I'd tell them what made us laugh.","Escreveria. Contaria a eles o que fazia a gente rir."],
+["Well, now. The guide says everybody can add one small thing. Any ideas for me?","Pois é. O guia diz que cada um pode colocar uma coisinha. Alguma ideia para mim?",["Suggest something for him to put in.","Sugira algo para ele colocar."],"You should put in your song, so that someone can hear it.","O senhor devia colocar a sua canção, para alguém poder ouvir."],
+["Me? Oh, I don't know. What would you say to convince me?","Eu? Ah, não sei. O que você diria para me convencer?",["Encourage him.","Incentive-o."],"It's a once in a lifetime chance. Don't miss it!","É uma chance única na vida. Não perca!"]
+],
+"end":["I'll think about it on the way home. They're closing. Goodbye, my friend.","Vou pensar nisso no caminho. Estão fechando. Até mais!"]
+},
+{
+"title":["On Harbor Radio","No ar na Harbor Radio"],
+"partner":"nina",
+"name":"Nina",
+"place":["Nina is interviewing you for Harbor Radio on a video call.","A Nina está entrevistando você para a Harbor Radio numa chamada de vídeo."],
+"goal":["Tell listeners about something that amazed you.","Conte aos ouvintes algo que deixou você maravilhado."],
+"turns":[
+["Hi, you're on the air! Tonight's topic is moments that amazed us. What's yours?","Oi, você está no ar! O tema de hoje são momentos que nos maravilharam. Qual é o seu?",["Say what amazed you.","Diga o que te maravilhou."],"Hi, Nina. Mine's the first time I saw a shooting star.","Oi, Nina. O meu foi a primeira vez que vi uma estrela cadente."],
+["Ooh, I want to hear this. Where were you, and who was with you?","Ah, quero ouvir essa. Onde você estava e com quem?",["Say where you were and who was there.","Diga onde estava e quem estava junto."],"I was on my uncle's farm, and my cousin was with me.","Eu estava no sítio do meu tio, com meu primo."],
+["Set the scene for us. What was going on just before?","Monta a cena para a gente. O que estava acontecendo logo antes?",["Say what you were doing just before.","Diga o que fazia logo antes."],"We were complaining because there was no internet.","A gente estava reclamando porque não tinha internet."],
+["And then it happened. What did you see, exactly?","E aí aconteceu. O que você viu, exatamente?",["Describe what you saw.","Descreva o que viu."],"A bright line crossed the whole sky, and then it disappeared.","Um risco brilhante cruzou o céu inteiro e depois sumiu."],
+["How did it make you feel?","O que você sentiu?",["Describe your feelings.","Descreva os sentimentos."],"I felt tiny, but in a good way. It gave me goosebumps.","Me senti um grãozinho, mas de um jeito bom. Me deu arrepios."],
+["And right after that, did you say or do anything?","E logo depois, você disse ou fez alguma coisa?",["Say what you said or did.","Diga o que disse ou fez."],"My cousin told me to make a wish, but I was too slow.","Meu primo mandou eu fazer um pedido, mas demorei demais."],
+["Has it changed anything for you since then?","Isso mudou alguma coisa para você desde então?",["Say if something changed.","Diga se algo mudou."],"From then on, I always looked up when I was outside at night.","A partir daí, passei a olhar para cima sempre que saía à noite."],
+["Last question. A listener asks, how can somebody have a moment like that?","Última pergunta. Um ouvinte quer saber: como viver um momento assim?",["Give your advice.","Dê o seu conselho."],"Turn off your phone and wait. You'll have to be patient.","Desligue o celular e espere. Vai precisar de paciência."]
+],
+"end":["Beautiful. Thank you for sharing it. And to our listeners, go and look up!","Lindo. Obrigada por contar. E vocês que estão ouvindo, olhem para o céu!"]
+}
+],
+"fluency":{
+"questions":[
+["What's your earliest memory?","Qual é a sua lembrança mais antiga?","A blue ball rolling under a car, and me crying like it was the end.","Uma bola azul rolando para baixo de um carro, e eu chorando como se fosse o fim."],
+["Which toy did you love most as a child?","Qual brinquedo você mais amava quando criança?","A plastic dinosaur with three legs. It had four when I got it.","Um dinossauro de plástico de três pernas. Tinha quatro quando ganhei."],
+["What was the last thing that made you cry happy tears?","Qual foi a última coisa que te fez chorar de alegria?","A video of my friend's baby hearing for the first time.","Um vídeo do bebê de uma amiga ouvindo pela primeira vez."],
+["Which invention couldn't you live without?","Sem que invenção você não conseguiria viver?","The washing machine. I've washed by hand once, and once was enough.","A máquina de lavar. Já lavei na mão uma vez, e bastou."],
+["Is there a moment in history you'd like to see with your own eyes?","Tem algum momento da história que você queria ver com os próprios olhos?","The first time somebody cooked food. I'd love to see their face.","A primeira vez que alguém cozinhou a comida. Queria ver a cara da pessoa."],
+["Do you want to know what will happen in the future?","Você quer saber o que vai acontecer no futuro?","No way. I don't even like it when somebody tells me the end of a film.","De jeito nenhum. Não gosto nem que me contem o final de um filme."],
+["Which science would you like to understand better?","Que ciência você gostaria de entender melhor?","Physics. I still don't know why planes stay up there.","Física. Até hoje não sei por que o avião fica lá em cima."],
+["What do you hope you'll be able to do ten years from now?","O que você espera conseguir fazer daqui a dez anos?","I hope I'll be able to talk to anybody in English without sweating.","Espero conseguir conversar com qualquer pessoa em inglês sem suar."]
+],
+"talk":{
+"topic":["A moment that amazed me","Um momento que me maravilhou"],
+"points":[
+["When and where it was","Quando e onde foi"],
+["What you were expecting","O que você esperava"],
+["What you saw or heard","O que viu ou ouviu"],
+["Why you still remember it","Por que ainda se lembra"]
+],
+"useful":[
+["I'll never forget the day...","Nunca vou esquecer o dia em que..."],
+["I was expecting..., but...","Eu esperava..., mas..."],
+["It was so... that I...","Foi tão... que eu..."],
+["It gave me goosebumps.","Me deu arrepios."],
+["From then on,...","A partir daí,..."]
+],
+"model":"My name's Rosa, and I sell vegetables at a market in Minas. When I turned fifty, my son, who studies physics, gave me a telescope. I thought it was a waste of money, and I left it in its box for two months. One clear night there was a power cut, so I had nothing to do. I put it together on the sidewalk and pointed it at a bright dot. It had a ring! A real ring, like in a children's drawing. I shouted so loudly that the neighbors came out in their pajamas. They stood in line until midnight to look. I've seen Saturn hundreds of times since then, and I still say good evening to it.",
+"modelPt":"Meu nome é Rosa e vendo verduras numa feira em Minas. Quando fiz cinquenta anos, meu filho, que estuda física, me deu um telescópio. Achei que era dinheiro jogado fora e deixei na caixa por dois meses. Numa noite de céu limpo faltou luz, então eu não tinha nada para fazer. Montei o telescópio na calçada e apontei para um pontinho brilhante. Ele tinha um anel! Um anel de verdade, como em desenho de criança. Gritei tão alto que os vizinhos saíram de pijama. Ficaram na fila até meia-noite para olhar. Já vi Saturno centenas de vezes desde então, e ainda dou boa-noite para ele."
+}
+},
+"speak":{
+"teen":{
+"task":"Tell a friend about a moment when you felt something very strong.",
+"pt":"Conte a um amigo sobre um momento em que você sentiu uma coisa muito forte.",
+"ask":["When was the last time you were really happy or really scared?","What did you do when it happened?","Did you tell anyone how you felt?"],
+"model":"Last year I gave a talk at a school event. I was so nervous that I couldn't take a breath. There was a long silence, and I wanted to run away. Then I saw my grandma in the front row, and I found the courage to start. It was such a wonderful feeling that I'll remember it forever. Honestly, my hands were shaking at the beginning, but the joy was incredible."
+},
+"adult":{
+"task":"Tell a friend about something you almost didn't do, because you were afraid.",
+"pt":"Conte a um amigo sobre algo que você quase não fez, por medo.",
+"ask":["Is there something you were once too afraid to do?","What made you change your mind?","Do you regret anything about it?"],
+"model":"I almost didn't call my brother. We hadn't talked for two years after a silly fight. I was so proud that I waited for him to call. One night I was in such a bad mood that I looked at our old photos, and I cried. I took a deep breath and called. It was a shock for him. I don't regret it at all. I only regret the two years."
+},
+"role":["an old person who remembers a mistake","a young visitor who asks gentle questions","ask with care, talk about feelings and use so or such twice"]
+},
+"write":["Write a short message to somebody you never thanked.","Escreva uma mensagem curta para alguém a quem você nunca agradeceu.","Dear Mr. Santos, you probably don't remember me. I lived next door to you ten years ago, and I was so scared of your dog that I never walked past your door. You were such a patient neighbor that I slowly made friends with him. You told me I was brave, and nobody had said that before. Honestly, it still means a lot to me. I have two dogs now, so here it is at last: thank you. Carla"],
+"book":{
+"book":"Room 9",
+"chapter":"Bring it down",
+"voice":"grace",
+"sofar":["Lucas walked up to the old lift hut and hurt his ankle. Oscar found him, but can't drive home, and is holding out the keys.","O Lucas subiu até a velha cabana do teleférico e machucou o tornozelo. O Oscar o encontrou, mas não consegue dirigir na volta e está estendendo as chaves."],
+"text":[
+["He took them. Two miles took us fifty minutes. Lucas drove with his nose almost on the glass, stopping at every bend, and Oscar, who had both blankets by then, told him that his grandmother drove faster. Lucas said that his grandmother was dead. \"She'd still be faster,\" said Oscar.",""],
+["In the kitchen Lucas told his mother. He didn't make it long. That first year, she said later, she had been angry with Oscar for showing off and nearly taking her boy up there with him. She listened to the end. Then she slapped the table so hard that the spoons jumped.",""],
+["\"And I gave you the good towels!\" she told her son, which wasn't what any of us had expected. She turned to Oscar. Her chin was shaking. \"I said things about you in that shop.\" \"I know,\" said Oscar. \"It's a small shop.\"",""],
+["The snowplow had been by, and Mr. Carter arrived at ten with his engineer. They found a lot of empty rooms, the Parkers in their socks, and in the kitchen a man with his foot in a bucket. \"Fantastic,\" said Mr. Carter doubtfully. \"And this is?\" \"A guest,\" said Mrs. Novak. \"I'm thinking of putting him out.\"",""],
+["She gave Mr. Carter a cup of coffee and his card back. \"Not this winter,\" she said. Then she put the blue tin on the table and began, for the first time, to open the envelopes. The money wouldn't pay for the whole roof. It would pay for the part over the dining room, and after that, who knew.",""],
+["Nobody hugged anybody. Lucas asked if there was any pudding, and Oscar said there had been. \"I'm still going to the city,\" he added. Lucas looked at his foot for a while. \"I wish you wouldn't,\" he said. \"Do you?\" said Oscar. \"We'll see.\"",""],
+["\"Are we all right?\" asked Lucas. \"Sit down,\" said Oscar. \"I am sitting down,\" said Lucas. \"Then stay there,\" said Oscar. He turned his back and began to break eggs into a bowl. He didn't sing. I waited all morning for it.",""],
+["Saturday was the day Oscar was leaving. He made breakfast, and then he made lunch. The big key to the kitchen door was still on the table. Mrs. Novak didn't pick it up and neither did Oscar. She laid the places around it. I moved it once, to wipe the table, and they both told me to put it back.",""],
+["On Sunday, a few minutes before six, I shut myself in room nine, which was empty now, because I knew what the pipes did with everything I said in my own room. I didn't wait for the phone to ring. I called my mother. \"Mom, there's no office,\" I said. \"There never was one. I left college in October.\"",""],
+["She was quiet, and then she wasn't. She asked what was wrong with me, and what she was supposed to tell my aunts, and how long I'd been planning to go on like this. She said she couldn't talk to me right now, and she hung up.",""],
+["I sat on the bed and looked at the wall. I don't know how Lucas did it for two months. I couldn't stand it for twenty minutes. Then the phone rang again. \"Are they giving you enough to eat?\" said my mother, in a very small voice.",""],
+["While I was telling her about the soup, somebody knocked twice. When I opened the door, there was nobody there. There was a tray on the floor, with a bowl, a spoon and a paper napkin. It had been folded into a boat, very badly, by someone with enormous fingers.",""],
+["There was black writing on one side. \"Plates don't walk,\" it said. \"Bring it down when you've finished.\" Downstairs someone was singing about a dumpling, and then a second voice came in, completely out of tune. I told my mom I'd call her back, and I picked up the tray.",""]
+],
+"words":[
+["bend","curva","a place where a road turns"],
+["slapped","deu um tapa","hit something with an open hand"],
+["bucket","balde","a round open container with a handle, for water"],
+["hugged","abraçou","put their arms around somebody to show love"],
+["hung up","desligou o telefone","ended a phone call"],
+["out of tune","desafinado","singing the wrong notes"]
+],
+"quiz":[
+["Why had Mrs. Novak been angry with Oscar?",["She thought he had put her son in danger","She thought he had taken her son's money","He had told the newspaper about her hotel"],"Por que a sra. Novak tinha raiva do Oscar?",1],
+["What does Mrs. Novak do about the hotel?",["She keeps it for this winter","She sells it to Mr. Carter","She gives it to her son"],"O que a sra. Novak faz com o hotel?",4],
+["Is everything all right between Oscar and Lucas?",["Not yet, but Oscar lets him stay close","Yes, they are best friends once more","No, Oscar tells him to go away for good"],"Está tudo bem entre o Oscar e o Lucas?",6],
+["What does her mother ask when she calls back?",["If Olivia is getting enough food","When Olivia is going back to study","Who else knows that she left college"],"O que a mãe pergunta quando liga de volta?",10],
+["Who probably made the last boat?",["Oscar, who has very big hands","Lucas, who always folds boats","Mrs. Novak, who counts things"],"Quem provavelmente fez o último barquinho?",11]
+],
+"next":["Do you think Oscar will go to the city in the end?","Você acha que o Oscar vai mesmo para a cidade?"]
+}
 }

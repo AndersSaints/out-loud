@@ -1,31 +1,87 @@
 {
 "id":"b2-06",
-"can":[["say what you wish were different","dizer o que você queria que fosse diferente"],["talk about homesickness and feelings","falar sobre saudade de casa e sentimentos"],["comfort somebody who misses home","consolar alguém que sente falta de casa"]],
+"voices":{"wa":"leo","fm":"kate"},
+"can":[
+["say what you wish were different","dizer o que você queria que fosse diferente"],
+["talk about homesickness and feelings","falar sobre saudade de casa e sentimentos"],
+["comfort somebody who misses home","consolar alguém que sente falta de casa"]
+],
+"first":24,
 "words":[
-["homesick","com saudade de casa","I was so homesick that I called my mom twice a day.","sad because you are far from home"],
-["miss out on","perder, ficar de fora de","Come on Saturday, or you'll miss out on the fun.","to not get something good others get"],
-["comfort","conforto; consolar","My dog always comes to comfort me when I cry.","a feeling of ease, or to make someone feel better"],
-["lonely","solitário, sozinho","The first week in a new town can be lonely.","sad because you are alone"],
-["adjust","se adaptar","It took me a month to adjust to the night shift.","to get used to a new situation"],
-["belong","pertencer, se sentir parte","After joining the team, I finally feel that I belong.","to be in the right place or group"],
-["tradition","tradição","It's a family tradition to have fish on Sundays.","something people have done for a long time"],
-["childhood","infância","I spent my childhood climbing my neighbor's mango tree.","the time when you are a child"],
-["nostalgia","nostalgia","That old cartoon fills me with nostalgia.","a sweet, sad feeling about the past"],
-["cheer up","animar, se animar","I brought you ice cream to cheer you up.","to make somebody feel happier"],
-["open up","se abrir","He doesn't open up about his problems, even to friends.","to talk about your feelings"],
-["be there for","estar ao lado de","Good friends will be there for you when things go wrong.","to support somebody when they need it"],
-["bottle up","guardar (sentimentos)","If you bottle up your anger, it comes out later.","to hide feelings and not express them"],
-["cope with","lidar com, aguentar","Running helps me cope with stress.","to manage something difficult"],
-["overwhelmed","sobrecarregado","With three tests in one day, I felt overwhelmed.","feeling that it is too much to handle"],
-["relief","alívio","What a relief! I found my passport.","a happy feeling when a worry ends"],
-["appreciate","valorizar, agradecer","I really appreciate your help with the boxes.","to be thankful or see the value of something"],
-["take for granted","não dar o devido valor","We take clean water for granted until it stops.","to not value what you always have"],
-["hit home","cair a ficha, tocar fundo","The news didn't hit home until I saw the empty chair.","to make you really feel something"],
-["burst into tears","cair no choro","She read the letter and burst into tears.","to suddenly start crying"],
-["hang in there","aguentar firme","The exams end on Friday. Hang in there!","don't give up"],
-["bond","vínculo, ligação","There's a special bond between the twins.","a strong connection between people"],
-["upbringing","criação (que se recebeu)","His upbringing on a farm taught him to get up early.","the way your family raised you"],
-["long-distance","à distância","A long-distance friendship needs effort from both sides.","between places or people far apart"]
+["homesick","com saudade de casa","I was so homesick that I called my mom twice a day.","sad because you are far from home","Eu estava com tanta saudade de casa que ligava para a minha mãe duas vezes por dia."],
+["miss out on","perder, ficar de fora de","Come on Saturday, or you'll miss out on the fun.","to not get something good others get","Venha no sábado, senão você vai perder a diversão."],
+["comfort","conforto; consolar","My dog always comes to comfort me when I cry.","a feeling of ease, or to make someone feel better","Meu cachorro sempre vem me consolar quando eu choro."],
+["lonely","solitário, sozinho","The first week in a new town can be lonely.","sad because you are alone","A primeira semana em uma cidade nova pode ser solitária."],
+["adjust","se adaptar","It took me a month to adjust to the night shift.","to get used to a new situation","Levei um mês para me adaptar ao turno da noite."],
+["belong","pertencer, se sentir parte","After joining the team, I finally feel that I belong.","to be in the right place or group","Depois de entrar para o time, finalmente sinto que faço parte."],
+["tradition","tradição","It's a family tradition to have fish on Sundays.","something people have done for a long time","É uma tradição de família comer peixe aos domingos."],
+["childhood","infância","I spent my childhood climbing my neighbor's mango tree.","the time when you are a child","Passei a infância subindo na mangueira do meu vizinho."],
+["nostalgia","nostalgia","That old cartoon fills me with nostalgia.","a sweet, sad feeling about the past","Aquele desenho antigo me enche de nostalgia."],
+["cheer up","animar, se animar","I brought you ice cream to cheer you up.","to make somebody feel happier","Eu trouxe sorvete para te animar."],
+["open up","se abrir","He doesn't open up about his problems, even to friends.","to talk about your feelings","Ele não se abre sobre os problemas dele, nem com os amigos."],
+["be there for","estar ao lado de","Good friends will be there for you when things go wrong.","to support somebody when they need it","Bons amigos vão estar ao seu lado quando as coisas derem errado."],
+["bottle up","guardar (sentimentos)","If you bottle up your anger, it comes out later.","to hide feelings and not express them","Se você guardar a raiva, ela sai depois."],
+["cope with","lidar com, aguentar","Running helps me cope with stress.","to manage something difficult","Correr me ajuda a lidar com o estresse."],
+["overwhelmed","sobrecarregado","With three tests in one day, I felt overwhelmed.","feeling that it is too much to handle","Com três provas em um dia só, eu me senti sobrecarregada."],
+["relief","alívio","What a relief! I found my passport.","a happy feeling when a worry ends","Que alívio! Achei o meu passaporte."],
+["appreciate","valorizar, agradecer","I really appreciate your help with the boxes.","to be thankful or see the value of something","Eu agradeço muito a sua ajuda com as caixas."],
+["take for granted","não dar o devido valor","We take clean water for granted until it stops.","to not value what you always have","A gente não dá o devido valor à água limpa até ela faltar."],
+["hit home","cair a ficha, tocar fundo","The news didn't hit home until I saw the empty chair.","to make you really feel something","A ficha só caiu quando eu vi a cadeira vazia."],
+["burst into tears","cair no choro","She read the letter and burst into tears.","to suddenly start crying","Ela leu a carta e caiu no choro."],
+["hang in there","aguentar firme","The exams end on Friday. Hang in there!","don't give up","As provas acabam na sexta. Aguente firme!"],
+["bond","vínculo, ligação","There's a special bond between the twins.","a strong connection between people","Existe um vínculo especial entre os gêmeos."],
+["upbringing","criação (que se recebeu)","His upbringing on a farm taught him to get up early.","the way your family raised you","A criação que ele teve em uma fazenda ensinou ele a acordar cedo."],
+["long-distance","à distância","A long-distance friendship needs effort from both sides.","between places or people far apart","Uma amizade à distância precisa de esforço dos dois lados."],
+["port","porto (de navios)","Our ferry leaves from the old port, next to the fish market.","a town or place where ships load and stop","Nossa balsa sai do porto antigo, ao lado do mercado de peixe."],
+["anytime","a qualquer hora","Come over anytime, but if it's after midnight, bring pizza.","at any time at all","Aparece aqui a qualquer hora, mas se for depois da meia-noite, traga pizza."],
+["adore","adorar","I adore my aunt, even though she still pinches my nose.","to love very much","Eu adoro minha tia, mesmo ela ainda apertando meu nariz."],
+["supper","janta","Dad calls us for supper at six, and whoever's late washes the pots.","an evening meal at home","O papai chama para a janta às seis, e quem se atrasa lava as panelas."],
+["signal","sinal (de celular)","Mom, you're freezing! I've got one bar of signal on this hill.","what lets your phone connect","Mãe, você está travando! Estou com um risquinho de sinal neste morro."],
+["goose","ganso","A goose chased my cousin all around the farm, hissing.","a big white or gray water bird with a long neck","Um ganso correu atrás do meu primo pela fazenda toda, chiando."],
+["beauty","beleza","The beauty of my hometown is that nothing is more than ten minutes away.","the quality that makes something lovely or good","A beleza da minha cidade é que nada fica a mais de dez minutos."],
+["anxious","ansioso, aflito","Dad gets anxious if I don't text him when the plane lands.","worried and nervous","Meu pai fica aflito se eu não mando mensagem quando o avião pousa."],
+["pity","pena, lástima","What a pity you can't taste this cake through the phone!","something that makes you feel sorry","Que pena que você não pode provar este bolo pelo celular!"],
+["roast","assado","Grandma's Sunday roast takes all morning, and the whole street can smell it.","meat cooked in the oven","O assado de domingo da vovó leva a manhã toda, e a rua inteira sente o cheiro."],
+["throughout","durante todo, do começo ao fim","My little sister talked throughout the movie, including the sad part.","from beginning to end","Minha irmãzinha falou durante todo o filme, inclusive na parte triste."],
+["tissue","lencinho de papel","Pass me a tissue. This airport goodbye is getting to me.","a soft piece of paper for your nose","Me passe um lencinho. Essa despedida no aeroporto está me pegando."],
+["tune","melodia","I can't remember the words, but the tune has been in my head all week.","the notes of a song","Não lembro a letra, mas a melodia está na minha cabeça a semana toda."],
+["cozy","aconchegante","With the rain outside and this blanket, the room feels so cozy.","warm, comfortable and pleasant","Com a chuva lá fora e este cobertor, o quarto fica tão aconchegante."],
+["harbor","enseada, porto abrigado","The little boats stay safe in the harbor while the storm passes.","a protected area of water for boats","Os barquinhos ficam protegidos na enseada enquanto a tempestade passa."],
+["ginger","gengibre","Mom puts fresh ginger in my tea whenever I start coughing.","a spicy root used in food and drinks","Minha mãe põe gengibre fresco no meu chá sempre que começo a tossir."],
+["loyal","leal","My old dog is so loyal that he waits outside the bathroom.","always supporting the same person","Meu cachorro velho é tão leal que espera na porta do banheiro."],
+["bubble","bolha","The baby laughed so hard that a soap bubble landed in her mouth.","a ball of air inside a thin liquid skin","O bebê riu tanto que uma bolha de sabão foi parar na boca dele."],
+["terrify","aterrorizar","Those old dolls in the guest room still terrify me.","to make someone extremely afraid","Aquelas bonecas velhas do quarto de hóspedes ainda me aterrorizam."],
+["shore","margem, praia","We swam out to the rock and waved at Mom on the shore.","the land at the edge of the sea or a lake","Nadamos até a pedra e acenamos para a mamãe na margem."],
+["yacht","iate","He says he grew up on a yacht. It was a canoe with a towel.","an expensive boat for pleasure","Ele diz que cresceu num iate. Era uma canoa com uma toalha."],
+["shortly","em breve, logo","Dinner will be ready shortly, so stop eating the cheese!","very soon","O jantar já vai ficar pronto em breve, então pare de comer o queijo!"],
+["root","raiz","I tripped on a tree root on the way to my old school.","the part of a plant under the ground","Tropecei na raiz de uma árvore no caminho da minha antiga escola."],
+["stir","mexer (com colher)","Stir the sauce, or it'll stick to the bottom of the pan.","to move a liquid around with a spoon","Mexa o molho, ou ele vai grudar no fundo da panela."],
+["depressed","deprimido","He's been so depressed since the move that he won't even touch his guitar.","very unhappy for a long time","Ele anda tão deprimido desde a mudança que nem encosta no violão."],
+["palm","palma (da mão)","Grandpa hid a coin in the palm of his hand and pretended it vanished.","the inside of your hand","O vovô escondeu uma moeda na palma da mão e fingiu que ela sumiu."],
+["thankful","grato","I'm thankful for this soup after three weeks of airplane food.","glad and grateful","Sou muito grata por esta sopa depois de três semanas de comida de avião."],
+["cast","elenco","The whole cast of my favorite childhood show is getting back together!","all the actors in a film or show","O elenco inteiro do meu programa favorito de infância vai se reunir de novo!"],
+["whistle","assobiar","My uncle can whistle so loudly that taxis stop two streets away.","to make a high sound with your lips","Meu tio sabe assobiar tão alto que os táxis param a duas ruas dali."],
+["gentle","delicado, suave","Be gentle with that photo album. It's older than Dad.","careful and soft, not rough","Vá com delicadeza nesse álbum de fotos. Ele é mais velho que o papai."],
+["resort","resort","The resort has five pools, but I miss the hose in our backyard.","a place with everything for a vacation","O resort tem cinco piscinas, mas sinto falta da mangueira do nosso quintal."],
+["bark","latir","Our neighbor's dogs bark every time a leaf moves.","to make the noise a dog makes","Os cachorros do vizinho latem toda vez que uma folha se mexe."],
+["shell","concha","I've had this shell that sounds like the beach since I was five.","the hard outside of a sea animal","Tenho esta concha que faz barulho de praia desde os cinco anos."],
+["shadow","sombra (silhueta)","As a child I was sure the shadow on my wall had teeth.","the dark shape made when something blocks light","Quando criança, eu tinha certeza de que a sombra na parede tinha dentes."],
+["hike","fazer trilha","We used to hike up to the waterfall with bread in our pockets.","to take a long walk in nature","A gente costumava fazer trilha até a cachoeira com pão no bolso."],
+["incredibly","incrivelmente","Those first weeks abroad, the nights felt incredibly long.","to a degree that's hard to believe","Naquelas primeiras semanas fora, as noites pareciam incrivelmente longas."],
+["creepy","sinistro, arrepiante","That clown painting is creepy. Its eyes follow me to the door.","strange in a way that frightens you","Aquele quadro de palhaço é sinistro. Os olhos me seguem até a porta."],
+["zombie","zumbi","After the overnight flight, I walked through customs like a zombie.","a dead person who walks, in films","Depois do voo da madrugada, passei pela alfândega como um zumbi."],
+["spill","derramar","Every time I try to carry two mugs, I spill something.","to let liquid fall by accident","Toda vez que tento levar duas canecas, acabo derramando alguma coisa."],
+["drown","afogar-se","Don't worry, you won't drown: the water only comes up to your knees.","to die or be in danger underwater","Calma, você não vai se afogar: a água só chega até os joelhos."],
+["shallow","raso","Don't dive here, the river is too shallow.","not deep","Não mergulhe aqui, o rio é raso demais."],
+["miss someone like crazy","morrer de saudade de alguém","You don't know what it is to miss someone like crazy until your dog's on a video call.","to feel someone's absence very strongly","Você não sabe o que é morrer de saudade de alguém até seu cachorro aparecer numa chamada de vídeo."],
+["heart-to-heart","conversa franca","My sister and I had a long heart-to-heart on the kitchen floor at 2:00.","an honest talk about feelings","Minha irmã e eu tivemos uma longa conversa franca no chão da cozinha às 2:00."],
+["make yourself at home","ficar à vontade","Come in, make yourself at home, but don't sit on the cat.","to relax as if it were your own house","Entre, fique à vontade, mas não sente no gato."],
+["worlds apart","completamente diferentes","My brother loves parties and I love silence. We're worlds apart.","extremely different from each other","Meu irmão adora festa e eu adoro silêncio. Somos completamente diferentes."],
+["down in the dumps","pra baixo, na fossa","You look down in the dumps. Want me to make some pancakes?","sad","Você está com uma cara de quem está na fossa. Quer que eu faça panquecas?"],
+["a taste of home","um gostinho de casa","Mom mailed me some guava paste, a taste of home in a shoebox.","something that reminds you of where you're from","Minha mãe me mandou goiabada pelo correio, um gostinho de casa numa caixa de sapato."],
+["home sweet home","lar, doce lar","My own pillow and my own noisy fan: home sweet home!","said when you're happy to be back","Meu travesseiro e meu ventilador barulhento: lar, doce lar!"],
+["through thick and thin","nos bons e maus momentos","Bia has stuck with me through thick and thin, even through my bangs.","in good times and bad times","A Bia ficou comigo nos bons e maus momentos, até na época da minha franja."],
+["a change of scenery","mudar de ares","You've been staring at that wall for days. You need a change of scenery.","time in a different place","Faz dias que você olha para essa parede. Você precisa mudar de ares."]
 ],
 "chunks":[
 ["I wish I were there.","Queria estar aí."],
@@ -64,12 +120,20 @@
 ["How long was Nina's call with Davi?",["Very short","Ten minutes","The whole evening"],""],
 ["How does Nina explain saudade?",["Missing someone and being glad to have them","A kind of food from home","Being angry about living far away"],""],
 ["What does Leo decide to do?",["Make the sweet with her","Buy a ticket to Recife","Call Davi himself"],""]
-]},
+]
+},
 "pattern":{
 "name":"I wish, If only",
 "en":"To wish something were different now, use the past: I wish I lived closer. For regrets about the past, use had done. For things you want others to change, use would.",
 "pt":"I wish é o nosso \"queria que\" ou \"quem me dera\". O verbo volta um tempo: para falar de agora, use o passado (I wish I had a car). Para se arrepender do passado, use had mais particípio. Would serve para reclamar de um comportamento dos outros. If only é a mesma ideia, mais forte.",
-"table":[["I wish I were taller.","Queria ser mais alto."],["I wish I lived closer.","Queria morar mais perto."],["I wish I could go.","Quem me dera poder ir."],["I wish I had called.","Queria ter ligado."],["I wish you'd listen.","Queria que você escutasse."],["If only it weren't so far.","Se ao menos não fosse tão longe."]],
+"table":[
+["I wish I were taller.","Queria ser mais alto."],
+["I wish I lived closer.","Queria morar mais perto."],
+["I wish I could go.","Quem me dera poder ir."],
+["I wish I had called.","Queria ter ligado."],
+["I wish you'd listen.","Queria que você escutasse."],
+["If only it weren't so far.","Se ao menos não fosse tão longe."]
+],
 "traps":[
 ["I wish I am with you.","I wish I were with you.","Depois de wish o presente vai para o passado, mesmo falando de agora."],
 ["I wish that you come.","I wish you could come.","\"Queria que você viesse\" não usa o presente. Use could ou would."],
@@ -86,12 +150,150 @@
 ["I wish I ___ so much last night. My stomach hurts.",["hadn't eaten","don't eat","haven't eaten"]],
 ["We live far away. I wish we ___ near my parents.",["lived","live","will live"]],
 ["I ___ I had more time to talk.",["wish","hope that if","want"]]
-]},
+]
+},
+"grammar":[
+{
+"name":"Every Sunday my grandfather would whistle that tune",
+"en":"Would plus a verb tells what somebody did again and again in the past. Start with used to to set the time, then go on with would. Use would only for actions. For states like live, be, have or know, keep used to.",
+"pt":"É o nosso fazia, brincava, assobiava de quando contamos a infância. Em geral a história começa com used to e continua com would, que aqui não quer dizer iria nem faria. A diferença: would só serve para ações que se repetiam. Para situações, como morar, ser, ter e conhecer, use used to: I used to live in Natal. E o que aconteceu uma vez só fica no passado simples.",
+"table":[
+["Every Sunday he would whistle that tune.","Todo domingo ele assobiava aquela música."],
+["My mom would sing while she cooked.","Minha mãe cantava enquanto cozinhava."],
+["We'd hide under the table during storms.","A gente se escondia debaixo da mesa nas tempestades."],
+["I used to have a goose called Biscuit.","Eu tinha um ganso chamado Biscuit."],
+["It would follow me to school.","Ele me seguia até a escola."],
+["My aunt would never tell us her recipe.","Minha tia nunca contava a receita para a gente."],
+["Would you walk home alone back then?","Você voltava a pé sem ninguém naquela época?"]
+],
+"traps":[
+["I would live in a port town when I was little.","I used to live in a port town when I was little.","Morar é uma situação, não uma ação repetida: used to."],
+["My sister would have long hair as a child.","My sister used to have long hair as a child.","Ter cabelo comprido é um estado, então used to."],
+["Every night my dad was going to tell us a story.","Every night my dad would tell us a story.","Contava toda noite é would tell. Was going to é ia contar."]
+],
+"drills":[
+["As a boy, I ___ to be terrified of the dark.",["used","would","use"]],
+["There used to ___ a palm tree right in front of our house.",["be","being","been"]],
+["On rainy afternoons my grandma ___ roast peanuts and tell us creepy tales.",["would","use to","was use to"]],
+["A: Did you ___ to have a dog? B: Two, and they barked all night.",["use","used","using"]],
+["We ___ know everybody on our street. Now I don't even know who's next door.",["used to","would","use to"]],
+["Every summer we would ___ to the shore and come back the color of shrimp.",["drive","driving","drove"]],
+["My brother ___ answer the phone in a zombie voice every single time it rang.",["would","used","was used"]],
+["I ___ into that pool only once, but nobody has let me forget it.",["fell","would fall","used to fall"]],
+["It's strange: I've lived here for two years, and I still can't get used to ___ supper at six.",["having","have","had"]],
+["If only my uncle ___ here now. He always knew what to cook when we were sick.",["were","be","is"]],
+["I didn't ___ to like ginger, and now I put it in everything.",["use","used","using"]],
+["My parents wouldn't ___ us go past the harbor wall.",["let","to let","letting"]]
+],
+"change":[
+{
+"do":["Say it with would.","Diga com would."],
+"items":[
+["My father carried me on his shoulders every evening.",["My father would carry me on his shoulders every evening.","Every evening my father would carry me on his shoulders."]],
+["We built a tent with blankets every Saturday.",["We would build a tent with blankets every Saturday.","Every Saturday we would build a tent with blankets."]],
+["The neighbor gave us candy every time.",["The neighbor would give us candy every time.","Every time, the neighbor would give us candy."]]
+]
+},
+{
+"do":["Say it in another way with used to.","Diga de outro jeito, com used to."],
+"items":[
+["I don't live near the port anymore.",["I used to live near the port."]],
+["My cousin isn't shy anymore, but she was.",["My cousin used to be shy.","My cousin used to be very shy."]],
+["We don't have a mango tree anymore.",["We used to have a mango tree."]]
+]
+}
+],
+"oral":{
+"do":["Say it with would.","Diga com would."],
+"items":[
+["When it rained, I played cards.","When it rained, I would play cards.","Quando chovia, eu jogava baralho."],
+["When I was scared, I called my mom.","When I was scared, I would call my mom.","Quando eu tinha medo, chamava a minha mãe."],
+["When I couldn't sleep, I counted cars.","When I couldn't sleep, I would count cars.","Quando eu não conseguia dormir, contava carros."],
+["When the lights went out, I told stories.","When the lights went out, I would tell stories.","Quando faltava luz, eu contava histórias."],
+["When I was bored, I drew on the wall.","When I was bored, I would draw on the wall.","Quando batia o tédio, eu desenhava na parede."],
+["When my grandparents came, I hid their shoes.","When my grandparents came, I would hide their shoes.","Quando meus avós vinham, eu escondia os sapatos deles."],
+["When I broke something, I blamed the cat.","When I broke something, I would blame the cat.","Quando eu quebrava alguma coisa, punha a culpa no gato."],
+["When school finished, I ran to the beach.","When school finished, I would run to the beach.","Quando a aula acabava, eu corria para a praia."]
+]
+}
+},
+{
+"name":"You sound as if you haven't slept",
+"en":"As if and as though say how something seems from what you see or hear. They go after verbs like look, sound, feel and act, and a full sentence follows. In casual talk people often say like instead.",
+"pt":"É o nosso parece que, como se. Você está com voz de quem não dormiu vira you sound as if you haven't slept. Depois de as if vem uma frase completa, com sujeito e verbo. Quando a ideia é claramente irreal, o verbo vai para o passado: he acts as if he owned the place, age como se fosse o dono. Para parece que ele está triste, diga it looks as if he's sad, ou he looks sad.",
+"table":[
+["You sound as if you haven't slept.","Pela voz, parece que você não dormiu."],
+["She looks as though she's been crying.","Parece que ela andou chorando."],
+["It smells as if somebody's roasting coffee.","Pelo cheiro, parece que alguém está torrando café."],
+["I feel as if I'd never left.","Sinto como se eu nunca tivesse ido embora."],
+["He acts as if he owned the yacht.","Ele age como se fosse o dono do iate."],
+["It looks as though it's going to pour.","Parece que vai cair um temporal."],
+["You talk as if we were never coming back.","Você fala como se a gente nunca mais fosse voltar."]
+],
+"traps":[
+["It seems like that he misses home.","It seems as if he misses home.","Depois de like ou as if não entra that."],
+["You look as if to be tired.","You look as if you're tired.","Depois de as if vem uma frase com sujeito e verbo, e não to be."],
+["She sounds as she has a cold.","She sounds as if she has a cold.","Como se é as if. Só as não basta."]
+],
+"drills":[
+["Your room looks as ___ a goose had slept in it.",["if","like","than"]],
+["You sound as if you ___ been running. Are you okay?",["have","did","are"]],
+["The dog is acting as though he ___ seen me before. I've only been gone a month!",["had never","has ever","did never"]],
+["Grandpa talks about the war movie as if he ___ in it. He was only the driver for one day.",["had starred","has star","starring"]],
+["It looks ___ it's going to rain.",["as though","as","so that"]],
+["I ate three plates of my mom's food. I feel as if I ___ going to burst.",["am","be","to be"]],
+["She looks ___ a ghost! Somebody get her a chair.",["as if she's seen","like seeing to","as though to see"]],
+["A: How was the video call with home? B: Great. It felt ___ I was sitting at their table.",["as if","so","that"]],
+["Stop looking at me as though I ___ eaten the last cookie. It wasn't me!",["had","have been","did"]],
+["My aunt's house always smelled ___ fresh bread.",["like","as if","as though"]],
+["He sounds homesick, ___ he?",["doesn't","isn't","hasn't"]],
+["When I was little, the old house would creak as if somebody ___ walking upstairs.",["was","be","being"]]
+],
+"change":[
+{
+"do":["Join them with as if. Start with the first sentence.","Junte com as if. Comece pela primeira frase."],
+"items":[
+["You look tired. Maybe you've walked all day.",["You look as if you've walked all day.","You look as if you have walked all day.","You look as if you've been walking all day.","You look as if you have been walking all day.","You look tired, as if you've walked all day.","You look tired, as if you've been walking all day."]],
+["He sounds sad. Maybe he misses his friends.",["He sounds as if he misses his friends.","He sounds as if he's missing his friends.","He sounds as if he is missing his friends.","He sounds as if he missed his friends.","He sounds sad, as if he misses his friends.","He sounds sad, as if he's missing his friends."]],
+["The kitchen smells good. Maybe somebody is making soup.",["The kitchen smells as if somebody is making soup.","The kitchen smells as if somebody's making soup.","The kitchen smells as if someone is making soup.","The kitchen smells as if someone's making soup.","The kitchen smells good, as if somebody is making soup.","The kitchen smells good, as if somebody's making soup."]]
+]
+},
+{
+"do":["Say it with as though.","Diga com as though."],
+"items":[
+["It seems that she knows the song.",["It seems as though she knows the song.","It sounds as though she knows the song.","She sounds as though she knows the song.","It looks as though she knows the song."]],
+["It seems that they're having a party.",["It seems as though they're having a party.","It seems as though they are having a party.","It sounds as though they're having a party.","It sounds as though they are having a party.","It looks as though they're having a party."]],
+["It seems that the signal is gone.",["It seems as though the signal is gone.","It looks as though the signal is gone."]]
+]
+}
+],
+"oral":{
+"do":["Answer with: Yes, you look as if you've been...","Responda com: Yes, you look as if you've been..."],
+"items":[
+["I stayed up all night. Can you tell?","Yes, you look as if you've been up all night.","Sim, parece que você passou a noite acordado."],
+["I hiked all morning. Can you tell?","Yes, you look as if you've been hiking.","Sim, parece que você andou fazendo trilha."],
+["I cried all through the movie. Can you tell?","Yes, you look as if you've been crying.","Sim, parece que você andou chorando."],
+["I sat in the sun all afternoon. Can you tell?","Yes, you look as if you've been sitting in the sun.","Sim, parece que você tomou sol."],
+["I painted the whole kitchen. Can you tell?","Yes, you look as if you've been painting.","Sim, parece que você andou pintando."],
+["I swam for two hours. Can you tell?","Yes, you look as if you've been swimming.","Sim, parece que você andou nadando."],
+["I baked all morning. Can you tell?","Yes, you look as if you've been baking.","Sim, parece que você andou fazendo bolo."],
+["I ran all the way here. Can you tell?","Yes, you look as if you've been running.","Sim, parece que você andou correndo."]
+]
+}
+}
+],
 "sound":{
 "name":"wouldja, dontcha",
 "en":"When d or t meets you, they blend: would you sounds like wouldja and don't you like dontcha.",
 "pt":"Quando d encontra you, sai um som de \"dj\": \"uúdja\". Quando t encontra you, sai um \"tch\": \"dôuntcha\". Não faça pausa entre as palavras. Cuidado: parece o nosso \"tchi\", mas em inglês não vale para todo ti. Aqui o som nasce quando a palavra seguinte começa com o som da letra y, como em you ou your.",
-"pairs":[["Would you like it?","Would they like it?"],["Don't you know?","Don't we know?"],["Did you go?","Did he go?"],["Can't you stay?","Can't he stay?"],["Could you help?","Could we help?"],["Won't you come?","Won't he come?"]],
+"pairs":[
+["Would you like it?","Would they like it?"],
+["Don't you know?","Don't we know?"],
+["Did you go?","Did he go?"],
+["Can't you stay?","Can't he stay?"],
+["Could you help?","Could we help?"],
+["Won't you come?","Won't he come?"]
+],
 "say":["Would you?","Don't you miss it?","Could you call me back?","Did you tell your mom what you wished for?","Why don't you come over? Would you like that?"]
 },
 "story":{
@@ -107,11 +309,428 @@
 ["When did she start crying?",["During a call home","At work with a patient","On the plane"],""],
 ["What surprised Joy?",["Her mother had once wanted to go abroad.","Her mother had seen snow before.","Her cousins were moving to Norway."],""],
 ["What will happen in April?",["Her mother will visit her.","Joy will move home.","Joy will change jobs."],""]
-]},
+]
+},
+"listening":[
+{
+"kind":"family video call",
+"title":"Happy birthday from very far",
+"intro":["It is her mother's birthday, and Kate calls home to Australia on video. Her mum and her little brother both want to talk at once. Find out: what has changed at home?","É aniversário da mãe da Kate, e ela liga por vídeo para casa, na Austrália. A mãe e o irmão mais novo querem falar ao mesmo tempo. Descubra: o que mudou em casa?"],
+"people":{"Kate":"kate","Mum":"grace","Little brother":"sam"},
+"before":[
+["candle","vela"],
+["drums","bateria (instrumento)"],
+["signal","sinal (de internet)"],
+["to bark","latir"],
+["pillow","travesseiro"]
+],
+"lines":[
+["Kate","Happy birthday, Mum! Can you see me?",""],
+["Mum","I can see a chin. Is that you? Josh, is that your sister's chin?",""],
+["Kate","That's my chin, yes. Hang on, I'll hold the phone further away.",""],
+["Little brother","Hi, Katie! You look terrible.",""],
+["Mum","She doesn't look terrible. You do look tired, love. You look as if you haven't slept.",""],
+["Kate","It's five in the morning here. I set three alarms.",""],
+["Mum","Five! Oh, you didn't have to do that.",""],
+["Kate","It's your birthday. Of course I did. What's that noise?",""],
+["Little brother","That's Noodle. He heard your voice and he's gone completely nuts.",""],
+["Mum","He's looking behind the telly. Noodle! She's not in there!",""],
+["Kate","Aw, hello, boy! Who's a good dog?",""],
+["Little brother","Don't! Now he's barking at the front door. He thinks you've come home.",""],
+["Kate","Don't say that, you'll set me off. So what are you having for supper?",""],
+["Mum","Roast lamb. And Josh has made a ginger cake. Well, he's made something.",""],
+["Little brother","It's a bit flat in the middle. It's got sixty candles so you won't notice.",""],
+["Mum","Fifty-six!",""],
+["Kate","I wish I could smell that roast. I've been living on toast. Mum, can you walk me round? I want to see the house.",""],
+["Mum","It's just the same. Here's the kitchen, here's your postcard on the fridge, here's the...",""],
+["Kate","You've still got that? It's got a camel on it. I sent it as a joke.",""],
+["Mum","Well, it's the only post I've had from you.",""],
+["Little brother","Not upstairs, Mum.",""],
+["Kate","Why not upstairs?",""],
+["Mum","No reason. The signal's bad up there.",""],
+["Kate","The signal's fine up there. I used to talk in bed for hours. Show me my room.",""],
+["Mum","Well. We may have moved one or two things.",""],
+["Kate","Are those... drums?",""],
+["Little brother","Aren't they beautiful?",""],
+["Kate","Where's my bed?",""],
+["Little brother","In the garage. It's very happy there. It's got the lawnmower for company.",""],
+["Kate","My posters! My shells! I had a whole shelf of shells!",""],
+["Mum","They're in a box, love, all wrapped in newspaper. I wrapped them myself.",""],
+["Mum","I couldn't stand coming in here every morning and seeing it so tidy. It was as if you'd just popped out.",""],
+["Kate","Oh, Mum.",""],
+["Mum","I'd stand here with your pillow like an idiot. At least drums make some noise.",""],
+["Mum","Your dad's started wearing earplugs to breakfast.",""],
+["Little brother","A lot of noise. Listen!",""],
+["Mum","Not now! The neighbors!",""],
+["Mum","Sorry, you're frozen. Katie? You've gone all square.",""],
+["Kate","I'm here. I can hear you. I can hear all of you.",""],
+["Kate","Okay, well, this is awkward, because your present's an email. Have you opened it?",""],
+["Mum","Hang on. Glasses. It says... \"Flight booking.\" Katie. Is this real?",""],
+["Kate","June. Three whole weeks.",""],
+["Mum","Josh. Josh, she's coming home.",""],
+["Little brother","Great! Where's she going to sleep?",""],
+["Mum","In her room.",""],
+["Little brother","You mean my studio?",""],
+["Mum","She can have your bed. You've always said how cozy the garage is.",""],
+["Little brother","I said it was cozy for the dog!",""]
+],
+"gist":[
+["What does Kate find out has changed at home?",["Her room is being used by somebody else.","Her dog has been given to another family.","Her kitchen has been completely rebuilt."],"O que a Kate descobre que mudou em casa?"],
+["How does her mother feel about Kate being away?",["She misses her badly but tries to hide it","She is glad to finally have the extra space","She is angry that Kate hardly ever calls"],"Como a mãe se sente com a Kate longe?"]
+],
+"detail":[
+["Why does Kate look tired?",["It's very early where she is","She has just finished work","The dog kept her awake"],"Por que a Kate parece cansada?",3,7],
+["What does the dog do when he hears her?",["He looks for her around the house","He hides behind the kitchen door","He tries to jump on the cake"],"O que o cachorro faz quando ouve a voz dela?",8,11],
+["What does her brother say about the cake?",["It didn't rise in the middle","It hasn't got any candles","It was bought at a shop"],"O que o irmão diz sobre o bolo?",13,15],
+["Why doesn't the family want to show upstairs?",["Her room is being used differently","The internet doesn't work up there","The stairs are being repaired"],"Por que a família não quer mostrar o andar de cima?",21,28],
+["Why did her mother change the room?",["The tidy room made her miss Kate","Her brother had nowhere to sleep","The neighbors asked her to do it"],"Por que a mãe mudou o quarto?",30,34],
+["What is Kate's present to her mother?",["A visit home in June","A book of her photos","A new phone for calls"],"Qual é o presente da Kate para a mãe?",39,46]
+],
+"catch":[
+[5,"set three alarms"],
+[11,"you've come home"],
+[14,"It's got"],
+[16,"I wish I could"],
+[23,"used to talk"],
+[31,"It was as if"]
+],
+"fast":[
+[16,"walk me round","uók-mi-raund","O l de walk não se pronuncia, e o k gruda em me."],
+[23,"used to","ius-ta","O d de used some antes de to: ius-ta."],
+[31,"as if you'd","a-zi-fiud","As, if e you'd se juntam numa sequência só."]
+],
+"talk":[
+["What would you miss most if you lived on the other side of the world?","","I'd miss the noise at home like crazy. My grandmother would sing while she cooked, and my brother would complain about it, and I'd pretend I couldn't study. Video calls are great, but it isn't the same as sitting at the table with them.",""],
+["How would you feel if your room got turned into something else?","","At first I'd be furious, especially if nobody asked me. But if I'd been away for a year, I suppose it'd be reasonable. I'd just want them to keep my things safe and leave me a bed, even a very small one.",""]
+]
+},
+{
+"kind":"podcast",
+"title":"The tapioca that went wrong",
+"intro":["In her podcast, Nina talks about the sounds and smells of Recife, and about the day she tried to make tapioca in her apartment abroad. Find out: what did the neighbors think it was?","No podcast dela, Nina fala dos sons e cheiros de Recife e do dia em que tentou fazer tapioca no apartamento dela no exterior. Descubra: o que os vizinhos acharam que era?"],
+"people":{"Nina":"nina"},
+"before":[
+["flour","farinha"],
+["street sellers","vendedores ambulantes"],
+["pan","frigideira, panela"],
+["pottery","cerâmica"],
+["coaster","porta-copo"]
+],
+"lines":[
+["Nina","Hi, it's Nina. Today's episode is about a taste of home, and how I completely ruined it.",""],
+["Nina","But first, close your eyes. Unless you're driving. Please don't if you're driving.",""],
+["Nina","Let's start with rain in Recife. It doesn't begin politely. One minute it's sunny, and the next it sounds as though someone's pouring gravel on the roof.",""],
+["Nina","Then it stops, everything steams, and the street sellers come out.",""],
+["Nina","There was a man who would shout about sweet corn every single afternoon. \"Hot corn! Sweet corn!\" Only he sang it.",""],
+["Nina","And the gas truck played a little tune. I hated that tune. I'd pay money to hear it now.",""],
+["Nina","And Sundays. On Sundays you could smell the whole building's lunch. Garlic from downstairs, beans from next door.",""],
+["Nina","My grandmother would start cooking at seven in the morning and pretend it was no trouble.",""],
+["Nina","So, last month I was really down in the dumps. It was gray, I was eating crackers for dinner, and I thought, tapioca.",""],
+["Nina","For those who don't know, it's a sort of white pancake. One ingredient, a hot pan, three minutes. A child can do it.",""],
+["Nina","The store didn't have the right thing. They had a bag that said cassava flour. Cassava, great, that's the plant. How different can it be?",""],
+["Nina","Very. Worlds apart. What you need is the wet starch. What I had was basically yellow sand.",""],
+["Nina","I added water. I added more water. I got a paste, and I spread it in the pan.",""],
+["Nina","It didn't turn white. It turned gray, then brown, and then it went completely hard.",""],
+["Nina","The second one, same thing. By the fifth one I was getting emotional, and I had a pile of round gray discs.",""],
+["Nina","The smoke alarm went off, so I opened the door, and there was my neighbor, Mrs. Baker.",""],
+["Nina","She looked past me at the table and said, \"Oh, how lovely. I didn't know you did pottery.\"",""],
+["Nina","And I was too embarrassed to say, that's lunch. So I said, \"Just a little.\"",""],
+["Nina","She asked if she could have one, as a coaster for her teacup. What was I supposed to say?",""],
+["Nina","Since then, two other people in the building have asked for a set. Mr. Stone on the second floor wants six, in the same color.",""],
+["Nina","I've told my grandmother. She laughed so much she had to sit down. Then she asked how much I'm charging.",""],
+["Nina","The good news is, Mrs. Baker knows a Brazilian shop across town. She drove me there on Saturday.",""],
+["Nina","I made a real one in her kitchen. She tried it, chewed for a long time and said it was nice.",""],
+["Nina","Then she asked, very seriously, whether it still needed to go in the oven.",""]
+],
+"gist":[
+["How does Nina tell the story of her cooking?",["She laughs at her own mistake","She blames the store for it","She is sorry that she ever tried"],"Como a Nina conta a história da comida?"],
+["What happens between Nina and her neighbors?",["They take her failed food for craft work","They complain about the smell of her cooking","They teach her how to make a dish properly"],"O que acontece entre a Nina e os vizinhos?"]
+],
+"detail":[
+["How does Nina describe the rain in Recife?",["It starts suddenly and very loudly","It is soft and lasts the whole day","It comes only late in the afternoon"],"Como a Nina descreve a chuva em Recife?",1,3],
+["What does she say about the gas truck's tune?",["She'd like to hear it again now","She still finds it very annoying","She used to sing it with a seller"],"O que ela diz sobre a musiquinha do caminhão de gás?",4,5],
+["What made her decide to cook tapioca?",["She was feeling low one gray day","Her neighbor asked her to make it","Her grandmother sent her a recipe"],"Por que ela decidiu fazer tapioca?",8,9],
+["Why didn't it work?",["She bought a different product","The pan never got hot enough","She forgot to add any water"],"Por que não deu certo?",10,14],
+["What did Mrs. Baker take the discs for?",["Something made of clay","Something to clean with","Something for the garden"],"O que a sra. Baker achou que eram os discos?",15,19],
+["What did Mrs. Baker do on Saturday?",["Took Nina to the right store","Bought a whole set of coasters","Cooked a Brazilian lunch"],"O que a sra. Baker fez no sábado?",21,23]
+],
+"catch":[
+[5,"I'd pay"],
+[7,"would start"],
+[10,"can it be"],
+[15,"went off"],
+[18,"was I supposed"],
+[20,"had to sit"]
+],
+"fast":[
+[5,"hated that","rei-did-dét","O t de hated vira um som rápido, como o r de caro, e o d final gruda em that."],
+[11,"What you need","uâ-tchu-nid","O t de what junto com o y de you soa como tch."],
+[15,"went off","uen-tóf","O t de went gruda em off."]
+],
+"talk":[
+["Which smell or sound takes you straight back to your childhood?","","The smell of coffee mixed with wet ground. My grandfather would get up before everyone, make coffee and open the back door, even if it was pouring. Whenever I smell that now, I feel as if I'm seven again and there's no school.",""],
+["Have you ever tried to make something from home and failed? What happened?","","I tried to make my mom's cheese bread for a school party. I used the wrong kind of cheese and they came out as flat as cookies. People ate them anyway, which was kind. My mom asked for a photo, and then she couldn't stop laughing.",""]
+]
+}
+],
+"reading":{
+"kind":"short story",
+"title":"The goose that sneezed",
+"voice":"walter",
+"text":[
+["The first story was recorded in the port of Busan, at a quarter past one in the morning, in the only quiet place Ramon could find, which was a storeroom full of rope.",""],
+["\"Once upon a time,\" he whispered into his phone, \"there was a goose who was afraid of water.\" He stopped. He had no idea what happened next. He had never told his daughter a story in his life. At home that was her mother's job, or her grandmother's, and he was the one who came home once a year with chocolate.",""],
+["But Lia was five, and on their last video call she had asked him, very seriously, what he did at night. He said that he worked. She asked who put him to bed. So he sent her the goose.",""],
+["After that there was a new part from every port. In Singapore the goose tried to learn to swim in a teacup. In Durban she met a dog who had lost his bark and was too polite to say so. In Santos she was terrified by a cargo crane, which she took for her very tall aunt. Ramon never planned anything. He would walk up and down the deck, anxious and tired, until something ridiculous came to him.",""],
+["The recordings were not good. There was wind on them, and the engine. In Rotterdam he had a terrible cold, and the goose sneezed in the middle of crossing a bridge. Somewhere near Valparaíso the ship's horn went off so loudly that he shouted, \"Oh, be quiet!\" and then, because he was too sleepy to start again, carried on.",""],
+["He assumed she listened to each one once. His wife's messages were short. \"She liked it.\" \"She's asleep.\" \"Send more.\"",""],
+["The last one he sent from the middle of an ocean, when the connection was so weak that it took three days to arrive. In it the goose finally swam. He thought it was a pretty good ending, and he was a little proud.",""],
+["He got home on a Saturday in December, after eleven months. The house smelled of garlic rice and ginger. Lia, who had been a small round person when he left, was long and thin now and had two gaps in her teeth. She looked at him for some time from behind her mother, as if she were comparing him with something. The voice matched. The rest of him apparently needed checking.",""],
+["His wife told him not to take it personally. \"She knows your voice from the phone,\" she said. \"She just didn't know it came with legs.\" He laughed, although it hurt a little. All those nights on deck he had imagined this homecoming, and in every version somebody ran to him.",""],
+["He didn't push. He unpacked, fixed the gate, sat on the step and waited. She came closer on Monday. On Tuesday night she climbed into bed with a blanket, moved over and patted the space beside her.",""],
+["\"The bridge one,\" she said.",""],
+["Ramon was delighted. He did the bridge one properly this time, without wind or engines, in his best voice. The goose stepped onto the bridge, looked down at the river, took a deep breath and walked bravely to the other side.",""],
+["There was a silence. \"No,\" said Lia. \"She sneezes.\"",""],
+["\"That wasn't part of the story, sweetheart. Papa had a cold.\"",""],
+["\"She sneezes,\" Lia repeated gently, as you would to someone who was not very bright. \"Two times. Then she says excuse me to the fish.\"",""],
+["He had forgotten the fish. He tried again. He sneezed twice and apologized to the fish. Lia nodded and closed her eyes, and he thought it was over. When the goose reached the far side, however, Lia opened one eye.",""],
+["\"And the big noise,\" she said. \"And you say be quiet.\"",""],
+["So he sat in the dark, in a silent house, a long way from the nearest large ship, and imitated its horn as loudly as he could. His wife appeared at the door. The neighbor's dog began to bark. Lia, without opening her eyes, smiled and pulled the blanket up to her chin.",""],
+["His next contract starts in February. He has been practicing.",""]
+],
+"before":[
+["storeroom","depósito"],
+["deck","convés"],
+["sneezes","espirra"],
+["horn","apito do navio"],
+["gaps","falhas, buracos"],
+["contract","contrato"]
+],
+"gist":[
+["What is the story mainly about?",["A father and daughter staying close across a great distance","A sailor who dreams of becoming a writer for children","A girl who is afraid of water and learns to overcome it"],"Sobre o que é principalmente a história?"],
+["What does Ramon discover when he gets home?",["His daughter knows every detail of his recordings.","His daughter has lost interest in his stories.","His daughter prefers the way her mother tells them."],"O que o Ramon descobre quando chega em casa?"]
+],
+"detail":[
+["Why did Ramon record the first story?",["Her question showed that she thought about him at night.","His wife had asked him to help put the child to bed.","He had promised to do it before leaving home that year."],"Por que o Ramon gravou a primeira história?",2],
+["How did he invent the new parts?",["He waited until a silly idea arrived.","He wrote them out before each port.","He copied stories from his mother."],"Como ele inventava as novas partes?",3],
+["What made him go on after shouting at the horn?",["He was too tired to record it all again.","He thought the shout would make her laugh.","His phone had no space for a new recording."],"O que o fez continuar depois de gritar com a buzina?",4],
+["What does \"The rest of him apparently needed checking\" mean?",["She recognized his voice but was not yet used to him.","She was worried that he had become ill while away.","She thought another man was pretending to be her father."],"O que significa a frase sobre o resto dele precisar ser conferido?",7],
+["What did Ramon think had improved in his new version?",["It had none of the interruptions.","It had a much happier ending.","It had more animals on the bridge."],"O que o Ramon achou que tinha melhorado na nova versão?",11],
+["How does Lia explain the story to her father?",["Patiently, as if he were a bit slow","Angrily, because he has spoiled it","Shyly, because she hardly knows him"],"Como a Lia explica a história ao pai?",14],
+["What has Ramon probably been practicing?",["Making the noises her favorite parts need","Recording in places with no wind","Telling the story without any mistakes"],"O que o Ramon provavelmente anda treinando?",18]
+],
+"truth":[
+["Before the goose, Ramon was usually the one who told Lia bedtime stories.","","false","He had never told her a story in his life."],
+["Ramon was away for almost a whole year.","","true","He got home after eleven months."],
+["Lia's mother listened to the recordings with her.","","not said","She sends short messages, but the text never says that she listened too."],
+["Lia ran to hug her father as soon as he arrived.","","false","She looked at him from behind her mother and only came closer on Monday."],
+["There are no large ships anywhere near Ramon's house.","","true","It is a long way from the nearest large ship."]
+],
+"guess":[
+["ridiculous",3,["very silly","very wise","rather sad"]],
+["assumed",5,["believed without checking","hoped very strongly","found out by accident"]],
+["patted",9,["touched lightly with her hand","covered with a heavy blanket","looked at for a long time"]],
+["imitated",17,["copied the sound of","complained about","listened carefully to"]]
+],
+"talk":[
+["Was there a story or a song you wanted to hear again and again?","","Yes! My grandmother would sing a song about a little boat every night. She had a low voice and she always got one line wrong. Later I heard the real version and I was so disappointed. As far as I'm concerned, her mistake is the correct one.",""],
+["How can people stay close when they live far apart?","","I think small, regular things work better than long calls once a month. You can send a voice message while you're walking, or a photo of your lunch. It sounds silly, but it makes you feel as if you were part of each other's day.",""]
+]
+},
+"writing":{
+"kind":"email",
+"title":["To a friend who feels far away","Para um amigo que se sente longe"],
+"situation":["Olivia moved to Toronto two months ago and wrote that she feels lonely. Her old friend Tiago answers.","A Olivia se mudou para Toronto há dois meses e escreveu que está se sentindo sozinha. O Tiago, amigo antigo, responde."],
+"model":[
+["Show that you read the news and care.","Mostre que leu as novidades e se importa.","Hi Liv, I've read your email twice. You sound as if you haven't had a proper chat in weeks, and I'm really sorry it's been so hard."],
+["Share a memory you have in common.","Lembre algo que vocês viveram juntos.","Do you remember the summer the power kept going out? We'd sit on your front steps and eat all the ice cream before it melted, and your mom would pretend to be angry. You were the one who got the neighbors talking. You haven't lost that. It's just stuck under a big winter coat."],
+["Give honest advice, without pretending it's easy.","Dê um conselho sincero, sem fingir que é fácil.","I won't tell you it'll be fine by Friday. It takes time. But I'd stop waiting to be invited. Join something that meets every week, even if it's a choir for people who can't sing. Seeing the same faces is what does it."],
+["Offer one concrete plan and close warmly.","Proponha um plano concreto e se despeça com carinho.","Here's my plan: Sunday at eleven your time, we both make cheese bread on camera. Mine will be better, obviously. Find the flour before then. Miss you like crazy, Tiago"]
+],
+"modelPt":"",
+"phrases":[
+["You sound as if...","Pelo seu jeito, parece que..."],
+["I'm really sorry it's been so hard.","Sinto muito que esteja sendo tão difícil."],
+["Do you remember the time we...?","Lembra quando a gente...?"],
+["I won't pretend that...","Não vou fingir que..."],
+["If I were you, I'd...","Se eu fosse você, eu..."],
+["Have you thought about...ing?","Você já pensou em...?"],
+["Here's my plan: ...","Meu plano é o seguinte: ..."],
+["I'm only a message away.","Estou à distância de uma mensagem."]
+],
+"correct":[
+["I miss of you a lot.",["I miss you a lot."],"Miss não leva preposição: I miss you."],
+["Do you remember of our trip?",["Do you remember our trip?"],"Remember vem direto com o complemento, sem of."],
+["When we were kids, we would live near the beach.",["When we were kids, we used to live near the beach.","When we were kids, we lived near the beach."],"Would só serve para ações repetidas. Para estados, como morar, use used to ou o passado simples."],
+["You sound as if you didn't sleep for days.",["You sound as if you haven't slept for days.","You sound as if you hadn't slept for days."],"Algo que vem acontecendo até agora pede present perfect."],
+["If I was you, I would to join a club.",["If I was you, I would join a club.","If I were you, I would join a club."],"Depois de would vem o verbo sem to."],
+["I'm looking forward to see you.",["I'm looking forward to seeing you."],"Em look forward to, o to é preposição, por isso vem -ing."]
+],
+"change":[
+{
+"do":["Say it was a habit. Use would.","Diga que era um hábito. Use would."],
+"items":[
+["Every Saturday we rode to the river.",["Every Saturday we would ride to the river.","We would ride to the river every Saturday."]],
+["Every night your dad told that story.",["Every night your dad would tell that story.","Your dad would tell that story every night."]],
+["After school I always called you.",["After school I would always call you.","I would always call you after school.","After school I would call you.","I would call you after school."]]
+]
+},
+{
+"do":["Make the advice softer. Start with: Have you thought about...","Suavize o conselho. Comece com: Have you thought about..."],
+"items":[
+["Join a sports team.",["Have you thought about joining a sports team?"]],
+["Talk to your roommate.",["Have you thought about talking to your roommate?"]],
+["Take a cooking class.",["Have you thought about taking a cooking class?"]]
+]
+}
+],
+"plan":[
+["What did your friend tell you, and how do they sound?","O que a pessoa contou, e como ela parece estar?"],
+["Which small memory would make them smile?","Que lembrança pequena faria essa pessoa sorrir?"],
+["What advice would you honestly give?","Que conselho você daria de verdade?"],
+["What can you do together, on which day?","O que vocês podem fazer juntos, e em que dia?"]
+],
+"task":["A cousin or a friend has started at a new school or job in another city and feels left out. Write an email: a shared memory, honest advice and one plan.","Um primo ou amigo começou numa escola ou num emprego em outra cidade e está se sentindo de fora. Escreva um e-mail: uma lembrança, um conselho sincero e um plano."],
+"length":[140,190],
+"use":["Do you remember","would","You sound","If I were you","plan"],
+"check":[
+["Does the beginning answer what your friend feels?","O começo responde ao que a pessoa está sentindo?"],
+["Is the memory specific: a place, a thing, a habit?","A lembrança é específica: um lugar, uma coisa, um hábito?"],
+["Did you avoid saying only \"Don't worry\"?","Você evitou dizer só \"Don't worry\"?"],
+["Is there a plan with a day or a time?","Há um plano com dia ou hora?"],
+["Does it sound like you, with short forms and a smile?","Parece você, com formas curtas e um sorriso?"]
+],
+"sample":"Hey Bruno,\n\nThanks for telling me. You sound as though you've been eating lunch alone and calling it \"studying.\" I did that for a whole semester, so I know the trick.\n\nDo you remember Grandpa's fishing trips? He would wake us at five, we'd complain all the way to the lake, and we'd never catch anything. You still talked to every single person on the dock. That boy hasn't gone anywhere.\n\nI'm not going to pretend it's easy to walk into a group that already has its own jokes. It isn't. If I were you, I'd forget the group and pick one person. Ask the one who sits nearest to show you where to get decent food. People love being the expert.\n\nHere's the plan: I'm coming on the bus on the 21st. You've got two weeks to find a good burger place and one human being to bring along. I'm paying for the burgers, so no excuses.\n\nBig hug,\nLaura",
+"samplePt":""
+},
+"conversations":[
+{
+"title":["The first night","A primeira noite"],
+"partner":"grace",
+"name":"Grace",
+"place":["It's your first night with a host family on an exchange trip. Grace, your host, finds you at the kitchen table.","É a sua primeira noite com a família que te recebeu num intercâmbio. A Grace, dona da casa, te encontra na mesa da cozinha."],
+"goal":["Say what you miss and reassure her without pretending.","Conte do que sente falta e tranquilize a Grace sem fingir."],
+"swap":["Say they barely ate dinner and seem far away. Ask if they're okay.","Say that is natural, and ask what they would be doing at home now.","Ask how different the food here is from their food.","Ask what they miss most, even something small.","Say how sweet, and ask if anything in your house seems strange.","Ask them to tell you if something is wrong. You worry about a bad start.","Ask what could help them feel more comfortable here this week.","Agree. Ask if they prefer calling family or having a drink before bed.","Like the idea, tell them to relax and feel at home, and say good night."],
+"turns":[
+["You've hardly touched your supper, love. You look as if you're miles away. Are you all right?","",["Say how you really feel.",""],"I'm okay, just a bit tired. It feels strange to be so far from home.",""],
+["Of course it does. What would you be doing now, if you were at home?","",["Describe a usual evening at home.",""],"We'd probably be having dinner, and everybody would be talking at the same time.",""],
+["I see. And what about the food? Is it very different from yours?","",["Compare the food with what you eat at home.",""],"It's quite different. At home we'd usually have rice and beans, but this is nice too.",""],
+["And what do you miss most, do you think? It needn't be anything big.","",["Name one small thing and explain it.",""],"I miss my dog. Every morning he'd wake me up by putting his nose in my ear.",""],
+["Oh, that's lovely. Is there anything we do here that seems odd to you?","",["Mention one difference, or something you expect to be different.",""],"Eating so early feels a bit odd. It's as if the day finishes before I'm ready.",""],
+["Mm. You will tell me if something bothers you? I do worry that we've made a bad start.","",["Reassure her honestly.",""],"Not at all. You've been really kind. I just need a few days to get used to it.",""],
+["Good. Is there anything that'd make you feel more at home this week?","",["Ask for something or suggest something.",""],"Could I cook something from home one night? You could all help me.",""],
+["We can do that. Now, would you rather ring your family, or have a cup of something and go to bed?","",["Choose and say why.",""],"I'll call my family first. If I hear their voices, I'll probably sleep better.",""]
+],
+"end":["Good idea. Take your time, and make yourself at home. Night night.",""]
+},
+{
+"title":["Rain at the campsite","Chuva no acampamento"],
+"partner":"sam",
+"name":"Sam",
+"place":["Sam calls you from a rainy campsite on a school or work trip. He wants to go home tonight.","O Sam te liga de um acampamento debaixo de chuva, numa viagem da escola ou do trabalho. Ele quer ir embora hoje à noite."],
+"goal":["Listen, argue for one more day and offer something specific to do.","Escute, defenda mais um dia e ofereça algo concreto para fazer."],
+"swap":["Say you are in your wet tent, and will take tonight's last bus home.","Say it is everything: rain, food, a snoring neighbor. You want your bed.","Say you are not sure. Others seem happy, so maybe you are the problem.","Say maybe, but you keep remembering your mother's kitchen, which feels silly.","Challenge them to convince you, because your bus goes in sixty minutes.","Ask what you would do all day, apart from sitting in water.","Ask what happens if the next day is equally awful.","Accept the plan, and ask them to keep talking on the phone a while.","Agree, but first tell them about lunch: gray food that was called soup."],
+"turns":[
+["Hey, it's me. I'm in my tent, everything's wet, and I'm getting the last bus home tonight.","",["Show you're listening and ask what's wrong.",""],"Oh, Sam, you sound as though you've had a horrible day. What happened?",""],
+["It's not one thing. The rain, the food, sleeping next to a guy who snores. I just want my own bed.","",["Say you understand, with an example of your own.",""],"I get it. On my first trip I'd cry every night, and I used to hide it.",""],
+["I don't know. Everybody else seems to be having a great time. It's probably just me.","",["Reassure him about the others.",""],"I doubt it. They probably look as if they're fine, but some of them must miss home too.",""],
+["Maybe. But I keep thinking about my mom's kitchen. It's stupid.","",["Tell him it isn't stupid and why.",""],"It's not stupid at all. It just means you've got a home that's worth missing.",""],
+["Give me one good reason to stay. The bus leaves in an hour.","",["Argue for one more day.",""],"If you go tonight, you might regret it. Give it one more day, and then decide.",""],
+["One more day of what, though? Sitting in a puddle?","",["Offer something specific to do.",""],"Find somebody who's also fed up and make hot chocolate together. It really helps.",""],
+["Huh. And what if tomorrow's just as bad?","",["Say what you'll do if it is.",""],"Then call me, and I'll help you find a bus. I won't try to stop you.",""],
+["Okay. That sounds fair. Would you stay on the phone a bit longer, though?","",["Agree and suggest something to talk about.",""],"Of course I will. Tell me the worst thing you've had to eat there.",""]
+],
+"end":["Okay, but first you've got to hear about lunch. It was gray, and they called it soup.",""]
+}
+],
+"fluency":{
+"questions":[
+["What did you use to be scared of at bedtime?","","The coat on my door. In the dark it was definitely a tall, patient man.",""],
+["Which game would you play for hours as a kid?","","Store. I'd sell my family their own things at terrible prices.",""],
+["What makes a room feel cozy to you?","","A lamp in the corner, rain outside and somebody clattering around in the next room.",""],
+["If you moved abroad tomorrow, what food would you pack?","","My mom's coffee. They might have better coffee there, but it wouldn't be hers.",""],
+["Did you have a favorite hiding place?","","Under the stairs. Everybody knew, and they kindly pretended they didn't.",""],
+["How do you cheer yourself up when you're down in the dumps?","","I put on an old song and clean something. By the end I feel almost human.",""],
+["Who used to tell you stories?","","My great-aunt. She'd always fall asleep before the ending, so I made up my own.",""],
+["Are you the kind of person who gets homesick?","","Only on Sundays. The rest of the week I'm too busy to notice.",""]
+],
+"talk":{
+"topic":["A smell or a sound that takes me back","Um cheiro ou um som que me faz voltar no tempo"],
+"points":[
+["The smell or sound","O cheiro ou o som"],
+["Where you were and how old","Onde você estava e que idade tinha"],
+["What you'd do there and with whom","O que você fazia lá e com quem"],
+["What happens when you notice it now","O que acontece quando você sente hoje"]
+],
+"useful":[
+["It takes me straight back to...","Me leva direto de volta para..."],
+["Every Saturday we'd...","Todo sábado a gente..."],
+["It's as if I were eight again.","É como se eu tivesse oito anos de novo."],
+["I can still hear her saying...","Ainda ouço ela dizendo..."],
+["I didn't know then that...","Na época eu não sabia que..."]
+],
+"model":"For me it's the smell of a swimming pool. I'm twenty-seven now, but one breath of it and I'm seven years old again, shaking at the shallow end. My grandfather used to take me every Saturday. He couldn't swim. I didn't find that out for years. He'd stand in water up to his waist, with his hat on, and shout instructions. \"Kick! Longer arms! You look like a frog!\" He'd read them all in a library book the night before. Somehow it worked. By December I could cross the whole pool, and he clapped as though I'd crossed the ocean. Last month I delivered a package to a sports center, caught that smell at the door and just stood there. The woman at the desk asked if I was all right. I said I was waiting for a signature.",
+"modelPt":""
+}
+},
 "speak":{
-"teen":{"task":"A new exchange student looks sad. Talk to him or her and share a time you missed something.","pt":"Um intercambista novo parece triste. Converse e conte uma vez em que você sentiu falta de algo.","ask":["What do you wish you could do right now?","What do you miss from when you were little?","What cheers you up when you feel lonely?"],"model":"Right now I wish I could be back on my old street. I miss my childhood there, with all the neighbors sitting outside. It was a tradition every Sunday. When I was a kid, I took it for granted. When I feel lonely, music cheers me up, and calling my best friend helps too. I try not to bottle things up, because that only makes it worse. It takes time to adjust, but it gets easier. Hang in there, and I'll be there for you if you want to talk."},
-"adult":{"task":"Tell a friend about somebody or somewhere you miss.","pt":"Conte a um amigo sobre alguém ou algum lugar de que você sente saudade.","ask":["Do you ever feel homesick?","What do you wish were different?","How do you cope with being far from people you love?"],"model":"Yes, especially on holidays. I moved for work four years ago, and at first I felt overwhelmed. I wish I lived closer to my parents, and if only the tickets weren't so expensive! I used to take their Sunday lunches for granted. Now I appreciate them much more. To cope with it, I call every evening, even for five minutes. We have a strong bond, so the long-distance thing works, even when we're tired. It's still a relief when I finally get on the plane home."},
+"teen":{
+"task":"A new exchange student looks sad. Talk to him or her and share a time you missed something.",
+"pt":"Um intercambista novo parece triste. Converse e conte uma vez em que você sentiu falta de algo.",
+"ask":["What do you wish you could do right now?","What do you miss from when you were little?","What cheers you up when you feel lonely?"],
+"model":"Right now I wish I could be back on my old street. I miss my childhood there, with all the neighbors sitting outside. It was a tradition every Sunday. When I was a kid, I took it for granted. When I feel lonely, music cheers me up, and calling my best friend helps too. I try not to bottle things up, because that only makes it worse. It takes time to adjust, but it gets easier. Hang in there, and I'll be there for you if you want to talk."
+},
+"adult":{
+"task":"Tell a friend about somebody or somewhere you miss.",
+"pt":"Conte a um amigo sobre alguém ou algum lugar de que você sente saudade.",
+"ask":["Do you ever feel homesick?","What do you wish were different?","How do you cope with being far from people you love?"],
+"model":"Yes, especially on holidays. I moved for work four years ago, and at first I felt overwhelmed. I wish I lived closer to my parents, and if only the tickets weren't so expensive! I used to take their Sunday lunches for granted. Now I appreciate them much more. To cope with it, I call every evening, even for five minutes. We have a strong bond, so the long-distance thing works, even when we're tired. It's still a relief when I finally get on the plane home."
+},
 "role":["someone who has just moved to another country and is homesick","a new friend who wants to help but says the wrong things","open up about what you miss, say what you wish and accept or refuse some comfort"]
 },
-"write":["Write a message to someone far away for their birthday.","Escreva uma mensagem de aniversário para alguém que está longe.","Happy birthday, Grandma! I wish I were there to give you a huge hug and eat your cake. It's the first time I've missed out on the party, and it really hit home this morning. I've been a bit homesick, but please don't worry, I'm adjusting. I keep remembering my childhood in your kitchen. I never thought I'd feel so much nostalgia for a wooden spoon. I appreciate everything you did for me. If only you could see the view from my window. I'll call you tonight."]
+"write":["Write a message to someone far away for their birthday.","Escreva uma mensagem de aniversário para alguém que está longe.","Happy birthday, Grandma! I wish I were there to give you a huge hug and eat your cake. It's the first time I've missed out on the party, and it really hit home this morning. I've been a bit homesick, but please don't worry, I'm adjusting. I keep remembering my childhood in your kitchen. I never thought I'd feel so much nostalgia for a wooden spoon. I appreciate everything you did for me. If only you could see the view from my window. I'll call you tonight."],
+"book":{
+"book":"The Weather Station",
+"chapter":"Five hundred gallons",
+"voice":"leo",
+"sofar":["Dr. Adams is losing her sight and Jack has promised to keep it quiet. The box is disconnected, but at night he has caught Marco turning off the generator.","A Dra. Adams está perdendo a visão e o Jack prometeu não contar. A caixa está desconectada, mas de madrugada ele pegou o Marco desligando o gerador."],
+"text":[
+["\"I've got a very good explanation,\" said Marco. He was wearing a wool hat, a bathrobe and rubber boots. \"Great,\" I said. \"I didn't say I had it now,\" said Marco. He looked at my feet. \"You'll come down with something. Come in the kitchen.\"",""],
+["He lit the gas and warmed up some soup without asking if I wanted any. We sat at the long table with the flashlight standing on its end between us. He talked about flour for a while. Then he talked about engines. I waited. I'd learned that from Anna.",""],
+["It was a strange place to be at three in the morning. The bread dough was sitting under a cloth, breathing. His socks were drying over the stove. On the shelf was the only photo he had brought, a girl in a green sweatshirt pretending not to want to be photographed.",""],
+["\"The third of October,\" he said finally. \"I filled the day tank. My daughter called me on the radio while I was doing it, about her exams. I went in to talk to her. I left the valve open.\" He turned his spoon over. \"I remembered at breakfast.\"",""],
+["By breakfast, almost five hundred gallons of diesel had run into the ground under the shed. He'd covered the place with gravel. \"You know what happens if I report that?\" he said. \"Careless loss of fuel. I go home on the April ship without my year's bonus. That bonus is Laura's last year of nursing school.\"",""],
+["\"Why didn't you just tell us?\" I asked. \"Us?\" He waved his spoon at the bedrooms. \"The chief? She'd write it down. She can't help it, it's who she is. One look at my face and she'd know.\" I didn't point out that one look was the last thing he needed to worry about.",""],
+["So he'd done the math. If he switched off the generator at two forty and started it again at five thirty, when he got up to bake, the fuel that was left might last until April. Everyone was asleep. The only person who had to be awake was whoever read the instruments at three.",""],
+["\"So you took my three o'clock readings,\" I said. \"You were so grateful,\" said Marco. \"You gave me a chocolate bar.\" I had. \"And the heaters go off,\" I said, \"and Anna wakes up blue.\" \"I gave her an extra blanket,\" said Marco. \"I gave her mine.\"",""],
+["\"What if something had happened at three in the morning? A call from a boat?\" I asked. \"The radio's got its battery,\" said Marco. \"And the freezer?\" \"Jack, it's forty-six degrees in the house. The whole island is a freezer.\" He had an answer for everything, and he'd clearly been asking himself the questions for weeks.",""],
+["I should've been furious. Because of him, the box had talked, and I'd been treated like a criminal. But then I remembered that the box was mine, and that the voice was the chief's, and that all three of us had been extremely busy that year not telling each other things.",""],
+["\"And that night in the radio room, you knew what had happened?\" I asked. \"I knew I hadn't touched the switch,\" he said. \"That was the storm, a real cable. I mended it. I had no idea about your lady in the radio.\" He leaned closer. \"Jack. You won't tell, will you?\"",""],
+["That made two. In one day I'd become the keeper of secrets on Gannet Island. I couldn't tell Marco why the chief suddenly needed me so much, and I couldn't tell the chief why her feet were cold. I said I'd think about it, and I ate the soup.",""],
+["The next morning I read the barometer and the thermometers aloud, and she wrote them down in enormous figures. \"Your sevens look like ones,\" I said, just to see. \"Those are your sevens, Miller,\" she said. \"I copied them for realism.\"",""],
+["It was a good week, actually. We worked like two halves of one observer. She told me what the sky was about to do, from the edges of her eyes and the ache in her knees, and I told her what the numbers said. I began to see why people had put up with her for thirty years.",""],
+["Around noon I passed Anna on her way to the north slope. \"You've been very cheerful,\" she said. \"You carried the chief's cup. You read her the label on the salt.\" I said I was a helpful person. \"No, you're not,\" said Anna, without any anger, and went on her way.",""],
+["At night Marco turned off the power, and nothing happened, because the box was dead. In the morning he wrote \"No interruptions,\" and I signed underneath it. My own name, in ink. I looked at it for a long time afterwards, and then I went to clean the rain gauge, which didn't need it.",""],
+["Friday came. At noon we all crowded into the radio room, because Mr. Baker liked to say hello to everyone. He had his usual cold. Everyone healthy? Yes, said Dr. Adams. Equipment working? Perfectly. Food holding out? Marco said he'd eat Anna if it didn't.",""],
+["Mr. Baker laughed and blew his nose. \"Now, one odd thing,\" he said. \"I've had the captain of a fishing boat on the line, the Kittiwake. Sensible man. He was passing north of you on the night of the twelfth, and he says he picked up a message.\"",""],
+["Nobody moved. \"A woman,\" said Mr. Baker, \"saying that she can't read her instruments.\" Dr. Adams was holding the microphone very tightly. I watched her mouth open and close. \"You've got two women out there, Diana, and one of them counts birds.\" He waited. \"Miller, are you there?\"",""],
+["\"Yes, sir,\" I said. \"You're the youngest,\" said Mr. Baker, \"so you're probably too stupid to lie well. Is there anything I should know?\"",""]
+],
+"words":[
+["bathrobe","roupão","a long soft coat that you wear at home before or after a bath"],
+["valve","válvula","the part that opens or closes a pipe"],
+["gravel","cascalho","very small stones"],
+["careless","descuidado","without paying enough attention"],
+["mended","consertei","repaired something that was broken"],
+["ache","dor","a pain that continues and is not very strong"]
+],
+"quiz":[
+["What happened on the third of October?",["Marco left a valve open and lost a lot of fuel","Marco's daughter failed an important exam","A storm broke the tank next to the shed"],"O que aconteceu no dia três de outubro?",3],
+["Why didn't Marco report it?",["He would lose money for his daughter's studies","He was sure the ship would bring more in winter","He thought the chief had already seen the gravel"],"Por que o Marco não contou?",4],
+["Why did Marco offer to do the three o'clock readings?",["So that nobody else would be awake in the dark","So that Jack would have time to read the manual","Because the chief could not walk to the box"],"Por que o Marco se ofereceu para fazer as leituras das três?",6],
+["Why can't Jack explain things to either of them?",["Each of them has asked him to keep a secret","He has lost the key and can't use the radio","He doesn't understand what either of them said"],"Por que o Jack não pode explicar as coisas a nenhum dos dois?",11],
+["How did Mr. Baker find out about the message?",["A fishing boat heard it and told him","Anna sent him her own recording","It was written in the station log"],"Como o sr. Baker ficou sabendo da mensagem?",17]
+],
+"next":["What would you answer to Mr. Baker?","O que você responderia ao sr. Baker?"]
+}
 }
