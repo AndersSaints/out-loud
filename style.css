@@ -146,6 +146,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 .next, .unit-head { background: var(--lv); color: var(--on-lv); }
 .next .pt, .unit-head .pt { color: inherit; font-size: 1.125rem; }
 .next .wrap, .unit-head .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-top: 1rem; padding-bottom: 1.5rem; }
+.hello { margin-bottom: .75rem; font-size: 1.25rem; font-weight: 700; } .next .hello .pt { font-size: 1rem; }
 .next h1, .unit-head h1 { font-size: 2rem; letter-spacing: -.035em; }
 .next h1 ~ p, .unit-head h1 ~ p { margin-top: .4rem; }
 .sticker { position: relative; display: block; }
@@ -172,6 +173,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 .lesson + .lesson { margin-top: .75rem; } .lesson summary, .book summary { flex-wrap: wrap; } .lesson summary > .two { flex: 1 1 4rem; } .lesson .steps { margin-top: .25rem; }
 .number { display: grid; place-items: center; flex: none; width: 2.5rem; height: 2.5rem; margin-left: .5rem; border-radius: 50%; background: var(--lv-soft); color: var(--lv-text); font-size: 1.125rem; font-weight: 800; } [open] > summary > .number { background: var(--lv); color: var(--on-lv); } summary > .number.full { background: var(--good); color: var(--on-ink); } .number .icon { stroke-width: 3; }
 .skills > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: 1rem; } .skills dt { display: flex; align-items: center; gap: .75rem; font-weight: 600; line-height: 1.25; } .skills dt .icon { color: var(--lv-text); } .skills dd { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; margin: 0; } .skills .track { flex: 1 1 1.5rem; } .skills small { min-width: min(4.75rem, 100%); margin-left: auto; color: var(--soft); text-align: right; white-space: nowrap; }
+.flame { display: flex; gap: .5rem; } .flame .icon { color: var(--streak); }
 .share b { font-size: 2.5rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; display: inline-block; margin-right: .3rem; }
 .track { display: block; height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; }
 .track i { display: block; height: 100%; border-radius: 99px; background: var(--lv); transition: width .5s var(--out); }
@@ -322,6 +324,7 @@ blockquote { padding: 1rem 1.1rem; border-radius: var(--r); background: var(--ca
 .prize .won { width: 3rem; height: 3rem; right: -.75rem; top: -.75rem; animation: stick .5s 1.95s var(--out) both; }
 .prize .confetti { position: absolute; inset: 0; pointer-events: none; --far: 2.4; } .prize .confetti i { top: 45%; width: .75rem; height: 1.125rem; animation: fly 1.4s 1.45s var(--out); } .prize .confetti i:nth-child(n+9) { --far: -1.8; }
 .prize ~ * { animation: enter .5s 1.7s var(--out) backwards; }
+.opened { max-width: 21rem; text-wrap: balance; }
 .screen:has(.prize) { overflow-x: hidden; }   /* confetti flies out at the sides */
 @keyframes turn {
   0% { transform: translateY(3rem) scale(.7) rotateY(180deg); animation-timing-function: var(--out); }

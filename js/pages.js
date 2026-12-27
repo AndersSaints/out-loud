@@ -1,6 +1,6 @@
 // The pages around the lessons.
 import { html, node, both, icon, cover, square, wordPicture, homeScreen, GO_ON } from './ui.js';
-import { state, save, loadCopy, dueWords, streak, today as day, answerWord, finishStep, PASS } from './store.js';
+import { state, save, loadCopy, dueWords, habit, today as day, answerWord, finishStep, PASS } from './store.js';
 import { course, isKid, levels, unitsOf, levelOf, unitById, stepsOf, finished, nextStep, stepOk, nextUnit, wordOf, own, speechKnown, load, ahead, rounds, lessonsOf, practised, testSteps, testName, testReady, SKILLS } from './course.js';
 import { player } from './lesson.js';
 import { meaning, spelling, dictation, tap } from './screens.js';
@@ -85,11 +85,11 @@ function skills() {
 
 export function home() {
   const u = nextUnit(); ahead(u.id);
-  const s = nextStep(u), l = lessonNow(u, s), known = Object.keys(state.words).filter(own).length, days = streak(state.days), share = speechKnown(), begun = state.steps[u.id];
+  const s = nextStep(u), l = lessonNow(u, s), known = Object.keys(state.words).filter(own).length, { total, now, longest, away } = habit(state.days), share = speechKnown(), begun = state.steps[u.id];
   return node(html`<div>
     <section class="next" data-level="${levelOf(u.id).id}"><div class="wrap">
       ${sticker(u)}
-      <div><h1 lang="en">${u.title}</h1><p class="pt" lang="pt-BR">${u.pt}</p><p>${place(u)}${l && html`, ${named(u, l.n)[0].toLowerCase()} of ${lessonsOf(u).length}: <span class="keep">${l.left} minutes left</span>`}</p>
+      <div>${away >= 7 && html`<p class="hello">${both('Welcome back!', 'Que bom que você voltou!')}</p>`}<h1 lang="en">${u.title}</h1><p class="pt" lang="pt-BR">${u.pt}</p><p>${place(u)}${l && html`, ${named(u, l.n)[0].toLowerCase()} of ${lessonsOf(u).length}: <span class="keep">${l.left} minutes left</span>`}</p>
         <p class="go"><a class="btn light" href="#/u/${u.id}${s ? `/${s.id}` : ''}">${icon('play')}${s ? both(begun ? `Continue: ${s.en}` : 'Start', begun ? s.pt : 'Começar') : both('You finished the course. Open it again', 'Você terminou o curso. Abrir de novo')}</a>
         <a class="quiet" href="#/u/${u.id}">${isKid() ? both('See the whole lesson', 'Ver a lição toda') : both('See the whole unit', 'Ver a unidade toda')}</a></p></div></div></section>
     <div class="wrap columns today">
@@ -97,8 +97,10 @@ export function home() {
       <section class="far"><h2>${both('Your English so far', 'Seu inglês até agora')}</h2><div class="panel">
         ${share >= 1 && html`<p class="share"><b>${share.toFixed(0)}%</b> ${both('of the words people say every day are words you have learned here.', 'das palavras que as pessoas falam no dia a dia você já aprendeu aqui.')}</p>
           <div class="track" role="img" aria-label="${share.toFixed(0)} percent"><i style="width:${share}%"></i></div>`}
-        ${known ? html`<p>${both(`${plural(known, 'word')} in your album.${days ? ` ${plural(days, 'day')} in a row.` : ''}`, `${plural(known, 'palavra')} no seu álbum.${days ? ` ${plural(days, 'dia seguido', 'dias seguidos')}.` : ''}`)}</p>`
-          : html`<p>${both('Your first words will appear here after the first lesson.', 'Suas primeiras palavras vão aparecer aqui depois da primeira lição.')}</p>`}
+        <p>${both(`${known ? `${plural(known, 'word')} in your album.` : 'Your first words will appear here after the first lesson.'}${total ? ` ${plural(total, 'day')} of practice.` : ''}`,
+          `${known ? `${plural(known, 'palavra')} no seu álbum.` : 'Suas primeiras palavras vão aparecer aqui depois da primeira lição.'}${total ? ` ${plural(total, 'dia')} de prática.` : ''}`)}</p>
+        ${now > 0 && html`<p class="flame">${icon('flame')}${both(`Your flame: ${plural(now, 'day')}${longest ? ', your longest so far' : ''}. It stays lit if you miss only one day in seven.`,
+          `Sua chama: ${plural(now, 'dia')}${longest ? ', a mais longa até agora' : ''}. Ela continua acesa se você faltar só um dia a cada sete.`)}</p>`}
         ${!isKid() && Object.values(state.texts).some(t => t.text) && html`<p><a href="#/texts">${both('Read my own texts', 'Ler meus próprios textos')}</a></p>`}
         <p><a href="#/plan">${isKid() ? both('For parents: how does this course work?', 'Para os pais: como o curso funciona?') : both('How long until I speak well?', 'Quanto tempo até falar bem?')}</a></p></div></section>
       ${!isKid() && skills()}</div></div>`);
@@ -159,14 +161,18 @@ function stepDone(u, s, score, results) {
   const before = finished(u), fresh = learned(u, s, results), kid = u.id[0] === 'k', first = results.filter(r => r.ok).length, lesson = lessonsOf(u)[s.lesson - 1], last = lesson.left && lesson.steps.every(x => x.id === s.id || stepOk(u, x)) && (s.id !== 'check' || score >= PASS);
   finishStep(u.id, s.id, score, s.id === 'speak' || s.id === 'talk' ? 'talk' : 'step', ...(last ? ['lesson'] : []));
   const passed = s.id !== 'check' || score >= PASS, next = passed ? nextStep(u) : s, prize = !before && finished(u);
-  return node(html`<div class="done-page" data-level="${levelOf(u.id).id}">
+  const more = prize && !kid && u.id.slice(0, 2) >= (state.level ?? 'a1') && course.tape.filter(([, key]) => key?.startsWith(`${u.id}/`) && state.words[key]).length;   // like the tape page: lower levels count as known
+  const page = node(html`<div class="done-page" data-level="${levelOf(u.id).id}">
     ${prize ? html`<div class="prize">${sticker(u)}<span class="confetti">${Array(16).fill(html`<i></i>`)}</span></div><h2>${both('A new sticker for your album!', 'Uma figurinha nova no seu álbum!')}</h2>`
       : html`${kid ? square('face/tico-yes', 'party') : passed && html`<span class="mark">${icon('check')}</span>`}<h2>${last ? both(`${named(u, lesson.n)[0]} is done!`, `${named(u, lesson.n)[1]} completa!`) : passed ? both('Done!', 'Pronto!') : both('Almost there', 'Quase lá')}</h2>`}
     ${results.length > 1 && (first || !kid) && html`<p>${both(`${first} of ${results.length} right the first time`, `${first} de ${results.length} certas de primeira`)}</p>`}
     ${!passed && html`<p>${both('You need 80% for the sticker. Review the words and the pattern, then try again.', 'Você precisa de 80% para ganhar a figurinha. Reveja as palavras e o padrão e tente de novo.')}</p>`}
     ${fresh.length > 0 && html`<p>${both('New in your album. The hard ones come back for review today, the others tomorrow.', 'Novas no seu álbum. As difíceis voltam para revisão ainda hoje, as outras amanhã.')}</p><div class="cards">${fresh.map(wordCard)}</div>`}
-    ${prize && !kid && /-12$/.test(u.id) && html`<p><a class="btn plain" href="#/tape">${icon('play')}${both('Listen to the tape again', 'Ouvir a fita de novo')}</a></p>`}
+    ${more > 0 && html`<p class="opened">${both(`You now understand ${plural(more, 'more word')} on the old tape from 1987.`, `Agora você entende mais ${plural(more, 'palavra')} da fita antiga de 1987.`)}</p>`}
+    ${(more > 0 || (prize && !kid && /-12$/.test(u.id))) && html`<p><a class="btn plain" href="#/tape">${icon('play')}${both('Listen to the tape', 'Ouvir a fita')}</a></p>`}
     <p class="after">${next ? html`<a class="btn" href="#/u/${u.id}/${next.id}">${next.id === s.id ? both('Try again', 'Tentar de novo') : both(`Next: ${next.en}`, next.pt)}</a>` : !kid && /-12$/.test(u.id) ? html`<a class="btn" href="#/final/${levelOf(u.id).id}">${both(`Next: ${testName(levelOf(u.id).id)[0]}`, testName(levelOf(u.id).id)[1])}</a>` : html`<a class="btn" href="#/">${GO_ON}</a>`}<a class="btn plain" href="#/u/${u.id}">${both('Stop here', 'Parar por aqui')}</a></p></div>`);
+  page.querySelector('[href="#/tape"]')?.addEventListener('click', () => history.replaceState(null, '', `#/u/${u.id}`));   // Back from the tape opens the unit, not the check from question 1 again
+  return page;
 }
 
 export function words() {

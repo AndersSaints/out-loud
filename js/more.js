@@ -70,7 +70,7 @@ export function tape() {
     <p><button type="button" class="btn" data-play="tape">${icon('play')}${both('Play the tape', 'Tocar a fita')}</button></p>
     <p class="share"><b>${Math.round((known / words.length) * 100)}%</b> ${both('of its words are words you have learned.', 'das palavras dela você já aprendeu.')}</p>
     <p class="transcript panel" lang="en">${words.map(w => (sure(w) ? html`<span>${w[0]}</span> ` : html`<span class="blank"><span class="sr">unknown word</span>${'\u2002'.repeat(Math.ceil(w[0].length / 2))}</span> `))}</p>
-    <p>${both('The rest appears as you learn. Come back at the end of every level.', 'O resto aparece conforme você aprende. Volte no fim de cada nível.')}</p></div></section>`);
+    <p>${both('The rest appears as you learn.', 'O resto aparece conforme você aprende.')}</p></div></section>`);
 }
 
 // The same page for the kids course speaks to the parents.

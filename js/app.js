@@ -25,7 +25,7 @@ function frame() {
   const link = (to, name, en, pt, also = []) => html`<a href="#/${to}" ${[to, ...also].includes(here) && html`aria-current="page"`}>${icon(name)}${both(en, pt)}</a>`;
   document.getElementById('nav').innerHTML = html`${link('', 'home', 'Today', 'Hoje')}${link('course', 'album', 'Course', 'Curso', ['u', 'final'])}${link('practice', 'practice', 'Practice', 'Praticar', ['videos', 'tape', 'review', 'texts'])}${link('words', 'words', 'Words', 'Palavras')}`;
   document.getElementById('who').innerHTML = html`${{ kid: 'Kids', teen: 'Teens', adult: 'Adults' }[state.age]}<span class="sr">, change who is learning</span>`;
-  document.getElementById('days').innerHTML = days ? html`${icon('flame')}<b>${days}</b><span class="sr">${days === 1 ? 'day' : 'days'} in a row</span>` : '';
+  document.getElementById('days').innerHTML = days ? html`${icon('flame')}<span class="sr">Your flame:</span><b>${days}</b><span class="sr">${days === 1 ? 'day' : 'days'}</span>` : '';
 }
 
 const trouble = e => {
