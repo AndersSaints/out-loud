@@ -8,7 +8,7 @@ import * as more from './more.js';
 import { texts } from './compose.js';
 import { finalTest, testPart } from './final.js';
 
-const main = document.getElementById('main');
+const main = document.getElementById('main'), wait = document.getElementById('wait');
 const routes = [
   [/^$/, pages.home, 'Today'], [/^who$/, pages.welcome, 'Who is learning?'], [/^start$/, pages.start, 'Start'], [/^test$/, () => more.test(), 'Level test'],
   [/^course$/, pages.album, 'Course'], [/^u\/([\w-]+)$/, pages.unit, 'Unit'], [/^u\/([\w-]+)\/(\w+)$/, pages.step, 'Lesson'],
@@ -35,11 +35,18 @@ const trouble = e => {
   return page;
 };
 
-let turn = 0;
+let turn = 0, slow;
 async function go() {
   const mine = ++turn, path = location.hash.replace(/^#\/?/, '');
   stop();
   release();
+  clearTimeout(slow);
+  slow = setTimeout(() => {   // the next page still has to load something: say so, or the tap looks dead
+    frame();
+    document.body.classList.remove('in-lesson');
+    wait.replaceChildren(wait.firstElementChild);   // only the text: go() would take the hidden first screen in it for open
+    main.replaceChildren(wait);
+  }, 300);
   let page, title = 'Out Loud';
   try {
     const found = routes.find(([r]) => r.test(path)) ?? routes[0];
@@ -50,6 +57,7 @@ async function go() {
     title = `${(h?.querySelector('.two > span') ?? h)?.textContent ?? found[2]} | Out Loud`;
   } catch (e) { page = trouble(e); }
   if (mine !== turn) return;
+  clearTimeout(slow);
   frame();
   document.title = title;
   document.body.classList.toggle('in-lesson', page.matches('.player, .welcome'));
