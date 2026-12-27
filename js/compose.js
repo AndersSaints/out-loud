@@ -4,6 +4,7 @@ import { state, save } from './store.js';
 import { typed, contains, plain, heardWords } from './text.js';
 import { unitById, testName } from './course.js';
 import { copyButton } from './talk.js';
+import { hints } from './hints.js';
 
 const CHECK = both('Check', 'Conferir');
 const count = t => t.split(/\s+/).filter(w => /[\p{L}\d]/u.test(w)).length;
@@ -56,12 +57,11 @@ export function compose(s, ctx) {
     <p class="amount"></p>
     <h3>${both('Try to use these', 'Tente usar estas')}</h3><ul class="uses">${s.use.map(u => html`<li lang="en">${icon('check')}${u}</li>`)}</ul><div class="results"></div></div>`);
   const [area, amount, out] = ['textarea', '.amount', '.results'].map(q => box.querySelector(q)), uses = box.querySelectorAll('.uses li');
-  const loading = import('./hints.js').catch(() => null); // without a connection there are no hints, but the lesson goes on
-  async function check() {
-    const found = (await loading)?.hints(area.value);
+  function check() {
+    const found = hints(area.value);
     out.innerHTML = html`<div class="panel"><h3>${both(...quality(count(area.value), s.length))}</h3>
-      ${found?.length ? html`<p>${both('Look at these places again:', 'Olhe de novo estes pontos:')}</p><ul class="hints">${found.map(h => html`<li><b lang="en">${h.found}</b><span lang="pt-BR">${h.why}</span></li>`)}</ul>`
-        : found && html`<p>${both('I found no common mistakes. This check cannot see everything, so read your text aloud once.', 'Não achei erros típicos. Esta conferência não vê tudo, então leia seu texto em voz alta uma vez.')}</p>`}
+      ${found.length ? html`<p>${both('Look at these places again:', 'Olhe de novo estes pontos:')}</p><ul class="hints">${found.map(h => html`<li><b lang="en">${h.found}</b><span lang="pt-BR">${h.why}</span></li>`)}</ul>`
+        : html`<p>${both('I found no common mistakes. This check cannot see everything, so read your text aloud once.', 'Não achei erros típicos. Esta conferência não vê tudo, então leia seu texto em voz alta uma vez.')}</p>`}
       ${!s.once && html`<h3>${both('Your own check', 'Sua conferência')}</h3>${ticks(s.check)}`}</div>`;
     reveal(out, 'start');
     ctx.main(both('My text is ready', 'Meu texto está pronto'), ctx.next);
