@@ -1,7 +1,7 @@
 // Runs before anything is drawn. Somebody who has not started yet sees the first screen, which is part of index.html, while the app loads.
 const root = document.documentElement, asFile = location.protocol === 'file:';
 // The Android app opens the course with ?app=android. A course link tapped in another app comes without it. Then the referrer names the app, but a reload can lose that, so the address keeps it.
-if (document.referrer.startsWith('android-app://com.creativemindplay.outloud')) history.replaceState(null, '', '?app=android' + location.hash);
+if (document.referrer.startsWith('android-app://com.creativemindplay.easytolearn')) history.replaceState(null, '', '?app=android' + location.hash);
 window.inApp = /[?&]app=android\b/.test(location.search);
 root.classList.toggle('app', inApp);
 let kept = null;

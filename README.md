@@ -1,4 +1,4 @@
-# Out Loud
+# Easy to Learn
 
 An English course for Brazilians, from the first word to C2. Teens and adults get 72 units with six lessons each: words, grammar, listening, reading, writing and speaking. Every level ends with a test of all of that. Kids get 48 lessons of their own. The course runs in the browser. There is nothing to install, and students do not need an account.
 

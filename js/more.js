@@ -146,7 +146,7 @@ export function settings() {
     dispatchEvent(new Event('settings'));
   };
   page.querySelector('.save').onclick = () => {
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' })), download: 'out-loud-progress.json' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' })), download: 'easy-to-learn-progress.json' });
     a.click();
     URL.revokeObjectURL(a.href);
   };

@@ -47,14 +47,14 @@ async function go() {
     wait.replaceChildren(wait.firstElementChild);   // only the text: go() would take the hidden first screen in it for open
     main.replaceChildren(wait);
   }, 300);
-  let page, title = 'Out Loud';
+  let page, title = 'Easy to Learn';
   try {
     const found = routes.find(([r]) => r.test(path)) ?? routes[0];
     const open = state.age ? found[1] : pages.welcome;
     if (open === pages.welcome) ahead('course'); else await openCourse();
     page = await open(...(path.match(found[0]) ?? []).slice(1));
     const h = page.querySelector('h1');
-    title = `${(h?.querySelector('.two > span') ?? h)?.textContent ?? found[2]} | Out Loud`;
+    title = `${(h?.querySelector('.two > span') ?? h)?.textContent ?? found[2]} | Easy to Learn`;
   } catch (e) { page = trouble(e); }
   if (mine !== turn) return;
   clearTimeout(slow);
