@@ -16,9 +16,13 @@ Every lesson was played from start to end by a test program in Chromium, in Fire
 
 ## Give it to students
 
-Send them this link: https://anderssaints.github.io/out-loud/
+Send them this link: https://learn.creativemindplay.com/
 
-The course is on GitHub Pages, which costs nothing. The [limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) are 1 GB for the site and about 100 GB of traffic a month. The course is about 870 MB, so there is room for changes but not for many new lessons. One unit loads 6 to 14 MB of sound and a kids' lesson about 1 MB. That is enough traffic for about 1,500 students who each do a unit a week. GitHub Pages is [not for selling things](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#pages). If you want to charge for the course one day, move it to another host first. Any host that serves plain files works, as long as the address starts with `https://`. Without that the browser blocks the microphone.
+The course is on a rented server in Germany, which only sends files. Any other host that does this works too, as long as the address starts with `https://`. Without that the browser blocks the microphone. The course is about 870 MB. One unit loads 6 to 14 MB of sound and a kids' lesson about 1 MB.
+
+Until December 2026 the course was at https://anderssaints.github.io/out-loud/. GitHub Pages still answers there with the files of this repository, and `js/address.js` sends everybody on to the new address, together with the progress saved in that browser. Keep GitHub Pages switched on. It takes sites of up to [1 GB](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Without it old links stop working, and students who have not opened the new address yet lose their progress.
+
+Icons that students made at the old address: on an Android phone or a computer, open the icon once, so that the progress moves. Then remove it and install the course again from the new address. An icon on an iPhone or iPad keeps its own progress, so it stays at the old address and works as before. To move it, save a copy in Settings, make a new icon at the new address and load the copy there.
 
 Each student's progress stays in their own browser. In Settings they can save a copy and load it on another device. There is no teacher page and no list of students.
 
@@ -32,15 +36,21 @@ The "Check my words" button sends what the student says to the company that make
 
 ## Change the online course
 
-Everything in this repository is public. After a change, run the checks (step 5 below) and send it to GitHub from the course folder. The new version is online a few minutes later:
+Everything in this repository is public. It is also the backup of the course, because the server has none. After a change, run the checks (step 5 below) and send it to GitHub from the course folder:
 
 ```bash
 git add -A && git commit -m "Change unit a1-04" && git push
 ```
 
+Then copy the files that students need to the server. `LOGIN` stands for the login name and the address of the server:
+
+```bash
+rsync -rt --delete --chmod=D755,F644 --exclude='.*' --exclude-from=.gitignore --exclude=/make --exclude=/tests --exclude=/README.md ./ LOGIN:/var/www/easytolearn/
+```
+
 `git push` only works for people who may write to the repository. On a new computer, sign in once with `gh auth login` ([GitHub CLI](https://cli.github.com/)). Git also asks once for a name and an e-mail address. Both are public in every change, so use the [private address GitHub gives you](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address).
 
-To take the course offline, open the repository on GitHub, then Settings, Pages, and choose "Unpublish site".
+To take the course offline, remove its files from the server. "Unpublish site" on GitHub, under Settings, Pages, only switches off the old address.
 
 ## What is where
 

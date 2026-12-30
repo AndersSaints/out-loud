@@ -10,16 +10,21 @@ noKids();
 export function save() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* see above */ }
 }
-if (globalThis.tapped) { state.age = globalThis.tapped; save(); }   // chosen before the app was here, see js/address.js
 
 // The course is open in another tab too: take what that tab saved, so that this one does not write old progress over it.
 globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue) { Object.assign(state, JSON.parse(e.newValue)); noKids(); } });
 
 // Is this file really a copy of somebody's progress?
-const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
-export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every(k => isMap(c[k])) && [...Object.values(c.steps), ...Object.values(c.days)].every(isMap) && Object.keys(c.days).every(d => /^-?\d{1,5}$/.test(d)) && Object.values(c.clips).every(Array.isArray)
-  && (c.texts === undefined || (isMap(c.texts) && Object.values(c.texts).every(t => isMap(t) && typeof t.text === 'string' && Array.isArray(t.notes))))   // older copies have no texts
-  && Object.values(c.words).every(w => Array.isArray(w) && w.length === 2 && w.every(Number.isFinite)) && [null, 'kid', 'teen', 'adult'].includes(c.age) && (c.level === null || /^[abc][12]$/.test(c.level));
+const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x), isPlain = x => Object(x) !== x;   // plain: a number, a text or null. A page that compares a score stops at an object
+export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every(k => isMap(c[k])) && [...Object.values(c.steps), ...Object.values(c.days)].every(m => isMap(m) && Object.values(m).every(isPlain)) && Object.keys(c.days).every(d => /^-?\d{1,5}$/.test(d)) && Object.values(c.clips).every(Array.isArray)
+  && (c.texts === undefined || (isMap(c.texts) && Object.values(c.texts).every(t => isMap(t) && typeof t.text === 'string' && Array.isArray(t.notes) && t.notes.every(isPlain))))   // older copies have no texts
+  && Object.values(c.words).every(w => Array.isArray(w) && w.length === 2 && w.every(Number.isInteger) && w[0] >= 0) && [null, 'kid', 'teen', 'adult'].includes(c.age) && isPlain(c.level) && (c.level === null || /^[abc][12]$/.test(c.level));
+
+// Progress from the old address of the course, see js/address.js. What this browser already has at the new one stays. The old progress fills the gaps, empty texts and notes too, and of two scores the better one counts.
+const join = (here, there) => isMap(here) && there ? { ...there, ...Object.fromEntries(Object.entries(here).map(([k, v]) => [k, join(v, there[k])])) }
+  : there != null && (here == null || here === '' || here.every?.(v => v === '') || (typeof here === 'number' && there > here)) ? there : here;
+if (isCopy(globalThis.moved)) { Object.assign(state, join(saved, { ...globalThis.moved, voiceOk: false })); save(); noKids(); }
+if (globalThis.tapped) { state.age = globalThis.tapped; save(); }   // chosen before the app was here, see js/address.js
 
 // Takes the progress from a saved copy. Each browser asks again before it sends a voice, so that answer stays out.
 export async function loadCopy(file) {
