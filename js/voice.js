@@ -6,7 +6,9 @@ import { isKid } from './course.js';
 import { state, save } from './store.js';
 
 const MIC = {
-  NotAllowedError: ['The microphone is blocked. Tap the icon next to the page address to allow it, then try again. You can also just say it aloud and go on.', 'O microfone está bloqueado. Toque no ícone ao lado do endereço da página para liberar e tente de novo. Você também pode só falar em voz alta e continuar.'],
+  // The Android app shows no page address. "Site Settings" is English on every phone.
+  NotAllowedError: globalThis.inApp ? ['The microphone is blocked. Press and hold the Out Loud icon on your phone, tap "Site Settings" and then Microphone. Come back and try again. You can also just say it aloud and go on.', 'O microfone está bloqueado. No celular, segure o ícone do Out Loud, toque em "Site Settings" e depois em Microfone. Volte e tente de novo. Você também pode só falar em voz alta e continuar.']
+    : ['The microphone is blocked. Tap the icon next to the page address to allow it, then try again. You can also just say it aloud and go on.', 'O microfone está bloqueado. Toque no ícone ao lado do endereço da página para liberar e tente de novo. Você também pode só falar em voz alta e continuar.'],
   NotFoundError: ['No microphone found. Say it aloud and go on.', 'Nenhum microfone encontrado. Fale em voz alta e continue.'],
 };
 const NO_CHECK = {

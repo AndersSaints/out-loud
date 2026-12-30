@@ -4,6 +4,8 @@ const empty = { age: null, help: true, sounds: true, level: null, steps: {}, wor
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { /* no storage: the course still works, progress is not kept */ }
 export const state = { ...empty, ...saved };
+const noKids = (age = null) => { if (globalThis.inApp && state.age === 'kid') state.age = age; };   // the Android app has no Kids course (js/address.js), so it asks for the age again
+noKids();
 
 export function save() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* see above */ }
@@ -11,7 +13,7 @@ export function save() {
 if (globalThis.tapped) { state.age = globalThis.tapped; save(); }   // chosen before the app was here, see js/address.js
 
 // The course is open in another tab too: take what that tab saved, so that this one does not write old progress over it.
-globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue) Object.assign(state, JSON.parse(e.newValue)); });
+globalThis.addEventListener?.('storage', e => { if (e.key === KEY && e.newValue) { Object.assign(state, JSON.parse(e.newValue)); noKids(); } });
 
 // Is this file really a copy of somebody's progress?
 const isMap = x => !!x && typeof x === 'object' && !Array.isArray(x);
@@ -22,9 +24,10 @@ export const isCopy = c => isMap(c) && ['steps', 'words', 'days', 'clips'].every
 // Takes the progress from a saved copy. Each browser asks again before it sends a voice, so that answer stays out.
 export async function loadCopy(file) {
   try {
-    const copy = JSON.parse(await file.text());
+    const copy = JSON.parse(await file.text()), { age } = state;
     if (!isCopy(copy)) return false;
     for (const k of Object.keys(state)) if (k in copy && k !== 'voiceOk') state[k] = copy[k];
+    noKids(age);
     save();
     return true;
   } catch { return false; }

@@ -37,8 +37,10 @@ export function welcome() {
   first.onchange = async () => {
     const [file] = copy.files;
     copy.value = '';   // so that the same file can be chosen again
-    if (await loadCopy(file) && state.age) return go('#/');
-    news.innerHTML = both('This file is not a copy of your progress.', 'Este arquivo não é uma cópia do seu progresso.');
+    const ok = await loadCopy(file);
+    if (ok && state.age) return go('#/');
+    news.innerHTML = ok ? both('Your progress is back.', 'Seu progresso voltou.') : both('This file is not a copy of your progress.', 'Este arquivo não é uma cópia do seu progresso.');
+    news.scrollIntoView({ block: 'nearest' });   // it is below the buttons, a small phone hides it
   };
   if (copy.files.length) first.onchange();   // chosen before the app was here
   return first;
@@ -111,7 +113,7 @@ export function album() {
   return node(html`<div class="album"><h1 class="sr">Course</h1>${levels(isKid()).map(l => html`<section class="level" data-level="${l.id}">
     <header><div class="wrap"><h2>${l.name}</h2><p>${both(...l.does)}</p></div></header>
     <ol class="slots wrap">${unitsOf(l.id).map(u => html`<li><a href="#/u/${u.id}" ${u === here && html`class="here" aria-current="true"`}>${sticker(u)}<span class="name"><span lang="en">${number(u)}. ${u.title}</span><span class="pt" lang="pt-BR">${u.pt}</span></span>${u === here && html`<span class="pill">${both('You are here', 'Você está aqui')}</span>`}</a></li>`)}${l.id[0] !== 'k' && html`<li><a href="#/final/${l.id}"><span class="sticker">${cover('page/final')}${testReady(l.id) && html`<span class="won">${icon('check')}<span class="sr">Done.</span></span>`}</span><span class="name"><span lang="en">${testName(l.id)[0]}</span><span class="pt" lang="pt-BR">${testName(l.id)[1]}</span></span></a></li>`}</ol></section>`)}
-    <div class="wrap page"><p>${isKid() ? html`<a href="#/settings">${both('Ready for the teen and adult course?', 'Terminou? Mude para o curso de adolescentes.')}</a>` : html`<a href="#/settings">${both('Is this for a child? Change to the kids course.', 'É para uma criança? Mude para o curso infantil.')}</a>`}</p></div></div>`);
+    ${!globalThis.inApp && html`<div class="wrap page"><p>${isKid() ? html`<a href="#/settings">${both('Ready for the teen and adult course?', 'Terminou? Mude para o curso de adolescentes.')}</a>` : html`<a href="#/settings">${both('Is this for a child? Change to the kids course.', 'É para uma criança? Mude para o curso infantil.')}</a>`}</p></div>`}</div>`);
 }
 
 export function unit(id) {

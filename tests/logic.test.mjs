@@ -76,6 +76,25 @@ test('only a real copy of the progress can be loaded', () => {
   assert.ok(isCopy({ ...copy, days: { '-1': { step: 1 } } }), 'a phone in Brazil whose clock went back to 1970');
   for (const bad of [null, [], {}, { ...copy, level: 5 }, { ...copy, age: 'dog' }, { ...copy, steps: null }, { ...copy, words: { x: 'y' } }, { ...copy, words: { x: [1, null] } }, { ...copy, days: { 1: 1 } }, { ...copy, days: { yesterday: { step: 1 } } }, { ...copy, days: { '-1e15': { step: 1 } } }, { ...copy, days: { 20000.5: { step: 1 } } }, { ...copy, clips: { abc: 3 } }, { ...copy, texts: { x: 'y' } }]) assert.ok(!isCopy(bad), JSON.stringify(bad));
 });
+test('the Android app, for people aged 13 and over, never starts in the Kids course', async () => {
+  const child = { age: 'kid', level: null, steps: {}, words: { 'k-01/0': [1, 20000] }, days: {}, clips: {} }, before = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  assert.ok(isCopy(child), 'the website takes it');
+  Object.defineProperty(globalThis, 'localStorage', { value: { getItem: () => JSON.stringify(child) }, configurable: true });
+  globalThis.inApp = true;
+  try {
+    const { state, loadCopy } = await import('../js/store.js?app');
+    assert.equal(state.age, null, 'the app asks for the age');
+    assert.deepEqual(state.words, child.words, 'and loses nothing');
+    state.age = 'adult';
+    state.words = {};
+    assert.ok(await loadCopy({ text: async () => JSON.stringify(child) }));
+    assert.deepEqual([state.age, state.words], ['adult', child.words], "a child's saved copy brings its words, not the Kids course");
+  } finally {
+    delete globalThis.inApp;
+    delete globalThis.localStorage;
+    if (before) Object.defineProperty(globalThis, 'localStorage', before);
+  }
+});
 test('a corrected sentence counts only when the mistake is gone', () => {
   const is = (input, answers, given, what) => assert.equal(typed(input, answers, given), what, `${input} << ${given}`);
   is('i am from recife', ["I'm from Recife."], 'I from Recife.', 'right');
