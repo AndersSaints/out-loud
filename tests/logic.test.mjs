@@ -125,6 +125,12 @@ test('the app has no pattern that stops older iPhones', () => {
   const css = fs.readFileSync('style.css', 'utf8').replace(/@supports[^{]*\{(?:[^{}]*\{[^{}]*\})*\s*\}/g, '');
   assert.doesNotMatch(css, /color-mix|underline wavy/, 'style.css: Safari before 16.2 shows nothing for color-mix(), so it needs a plain colour outside @supports');
 });
+test('index.html tells every browser not to translate the course', () => {
+  const page = fs.readFileSync('index.html', 'utf8');
+  assert.match(page, /<head>[^]*<meta name="google" content="notranslate">[^]*<\/head>/);   // Chrome's automatic translation asks only for this
+  assert.match(page, /<html [^>]*translate="no"/);                                          // Google's translator, when somebody taps "Translate"
+  assert.match(page, /<body [^>]*translate="no"/);                                          // Firefox starts at the body and does not look above it
+});
 test('index.html announces every part of the app, so that all of them load at the same time', () => {
   const parts = new Set(), follow = f => { if (parts.has(f)) return; parts.add(f); for (const [, next] of fs.readFileSync(`js/${f}`, 'utf8').matchAll(/^(?:import|export)\b[^'"]*from '\.\/([\w-]+\.js)'/gm)) follow(next); };
   follow('app.js');
